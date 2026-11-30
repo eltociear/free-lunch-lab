@@ -4163,6 +4163,116 @@ module.exports = {
   },
   "BI_NEWS": [
     {
+      "updated": "2026-11-30",
+      "items": [
+        {
+          "id": "kr-rural-2027-selection-delayed",
+          "date": "2026-11-29",
+          "region": "kr",
+          "tag": "policy",
+          "timeline": [
+            "korea-rural"
+          ],
+          "sources": [
+            {
+              "name": "Daejeon Ilbo",
+              "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2317203"
+            },
+            {
+              "name": "Ministry of Agriculture, Food and Rural Affairs",
+              "url": "https://www.mafra.go.kr/bbs/home/792/579390/artclView.do"
+            }
+          ],
+          "title": {
+            "en": "South Korea pushes back the naming of new rural basic income counties to early December",
+            "ja": "韓国、農漁村基本所得の2027年新規対象郡の発表を12月初めに延期",
+            "zh": "韩国推迟公布2027年农渔村基本收入新试点郡，改至12月初",
+            "hi": "दक्षिण कोरिया ने ग्रामीण बेसिक इनकम की नई काउंटियों की घोषणा दिसंबर की शुरुआत तक टाली",
+            "es": "Corea del Sur aplaza a principios de diciembre el anuncio de los nuevos condados de renta básica rural",
+            "de": "Südkorea verschiebt die Benennung neuer Landkreise für das ländliche Grundeinkommen auf Anfang Dezember",
+            "ar": "كوريا الجنوبية تؤجل إعلان المقاطعات الجديدة للدخل الأساسي الريفي إلى مطلع ديسمبر"
+          },
+          "summary": {
+            "en": "The agriculture ministry moved its announcement of the 2027 rural basic income pilot counties from 19 November to early December, Daejeon Ilbo reported. Of 52 eligible counties, 34 applied and 27 passed the first document screening; about 18 are to be chosen, subject to the National Assembly’s 2027 budget. Nothing is decided yet.",
+            "ja": "農林畜産食品部は、2027年の農漁村基本所得の新規対象郡の発表を11月19日から12月初めに延期したと大田日報が報じました。対象52郡のうち34郡が応募し27郡が書類審査を通過、18郡前後を選ぶ予定で、国会の2027年度予算次第です。まだ決定ではありません。",
+            "zh": "据《大田日报》报道，韩国农林畜产食品部把2027年农渔村基本收入新试点郡的公布时间从11月19日推迟到12月初。52个符合条件的郡中有34个申请、27个通过首轮材料审查，计划选出约18个，最终取决于国会的2027年预算。目前尚未决定。",
+            "hi": "दैजॉन इल्बो के अनुसार, कृषि मंत्रालय ने 2027 के ग्रामीण बेसिक इनकम पायलट की नई काउंटियों की घोषणा 19 नवंबर से टालकर दिसंबर की शुरुआत कर दी है। पात्र 52 काउंटियों में से 34 ने आवेदन किया और 27 पहली दस्तावेज़ जाँच में पास हुईं; लगभग 18 चुनी जानी हैं, जो राष्ट्रीय सभा के 2027 बजट पर निर्भर है। अभी कुछ तय नहीं है।",
+            "es": "Según Daejeon Ilbo, el ministerio de agricultura aplazó del 19 de noviembre a principios de diciembre el anuncio de los condados del piloto de renta básica rural de 2027. De 52 condados elegibles, 34 se presentaron y 27 superaron la primera revisión documental; se elegirán unos 18, según el presupuesto 2027 de la Asamblea Nacional. Aún no hay nada decidido.",
+            "de": "Das Landwirtschaftsministerium hat die Bekanntgabe der Pilotkreise für das ländliche Grundeinkommen 2027 vom 19. November auf Anfang Dezember verschoben, berichtet die Daejeon Ilbo. Von 52 infrage kommenden Landkreisen bewarben sich 34, 27 bestanden die erste Aktenprüfung; etwa 18 sollen ausgewählt werden, vorbehaltlich des Haushalts 2027. Entschieden ist noch nichts.",
+            "ar": "أفادت صحيفة ⁦Daejeon Ilbo⁩ بأن وزارة الزراعة أجّلت إعلان مقاطعات التجربة الريفية للدخل الأساسي لعام 2027 من 19 نوفمبر إلى مطلع ديسمبر. من أصل 52 مقاطعة مؤهلة تقدمت 34 واجتازت 27 منها الفحص الأول للوثائق، ويُنتظر اختيار نحو 18 مقاطعة رهنًا بموازنة 2027 في الجمعية الوطنية. ولم يُحسم شيء بعد."
+          }
+        },
+        {
+          "id": "pe-cool-earth-second-trial",
+          "date": "2026-11-25",
+          "region": "pe",
+          "tag": "pilot",
+          "sources": [
+            {
+              "name": "New Scientist",
+              "url": "https://www.newscientist.com/article/2600784-new-basic-income-trial-in-peru-aims-to-prove-rainforest-protection-merits/"
+            },
+            {
+              "name": "Basic Income Earth Network",
+              "url": "https://basicincome.org/news/2026/11/can-giving-indigenous-communities-an-unconditional-income-help-protect-the-amazon-rainforest/"
+            }
+          ],
+          "title": {
+            "en": "Cool Earth plans a new Peruvian Amazon trial with control communities",
+            "ja": "クール・アース、ペルー・アマゾンで対照群を置く新たな給付試験を計画",
+            "zh": "Cool Earth计划在秘鲁亚马孙开展设有对照社区的新试验",
+            "hi": "कूल अर्थ पेरू के अमेज़न में नियंत्रण समुदायों वाला नया ट्रायल शुरू करने की योजना बना रहा है",
+            "es": "Cool Earth planea un nuevo ensayo en la Amazonía peruana con comunidades de control",
+            "de": "Cool Earth plant neuen Versuch im peruanischen Amazonas mit Kontrollgemeinden",
+            "ar": "منظمة ⁦Cool Earth⁩ تخطط لتجربة جديدة في الأمازون البيروفي مع مجتمعات ضابطة"
+          },
+          "summary": {
+            "en": "UK charity Cool Earth plans a new unconditional cash trial in the Peruvian Amazon: nearly 400 Indigenous people would get about £57 a month for at least two years, possibly four. Unlike its 2023 pilot, it adds two control communities and closer monitoring to test whether the payments help protect forest. It is a plan, not results.",
+            "ja": "英国の慈善団体クール・アースが、ペルー・アマゾンで新たな無条件現金給付の試験を計画しています。先住民の約400人に月約57ポンドを少なくとも2年、最長4年配る予定です。2023年の試験と違い、対照群の2地域と環境の詳しい観測を加え、森林保護に役立つかを検証します。まだ計画で、結果ではありません。",
+            "zh": "英国慈善机构Cool Earth计划在秘鲁亚马孙开展新的无条件现金试验：近400名原住民每月领取约57英镑，至少两年，最长四年。与2023年的试点不同，新试验增设两个对照社区并加强环境监测，检验发放现金是否有助于保护森林。这只是计划，还没有结果。",
+            "hi": "ब्रिटेन की चैरिटी कूल अर्थ पेरू के अमेज़न में नया बिना शर्त नकद ट्रायल करने की योजना बना रही है: लगभग 400 मूल निवासियों को कम से कम दो साल, संभवतः चार साल तक हर महीने करीब £57 मिलेंगे। 2023 के पायलट से अलग, इसमें दो नियंत्रण समुदाय और पर्यावरण की करीबी निगरानी जोड़ी गई है, ताकि पता चले कि पैसा जंगल बचाने में मदद करता है या नहीं। यह योजना है, नतीजे नहीं।",
+            "es": "La organización británica Cool Earth planea un nuevo ensayo de transferencias sin condiciones en la Amazonía peruana: casi 400 personas indígenas recibirían unas 57 libras al mes durante al menos dos años, quizá cuatro. A diferencia de su piloto de 2023, suma dos comunidades de control y un seguimiento ambiental más estricto para ver si el dinero ayuda a proteger el bosque. Es un plan, no resultados.",
+            "de": "Die britische Organisation Cool Earth plant im peruanischen Amazonas einen neuen Versuch mit bedingungslosen Geldzahlungen: Fast 400 Indigene sollen mindestens zwei, womöglich vier Jahre lang rund 57 Pfund im Monat erhalten. Anders als beim Pilotprojekt von 2023 gibt es zwei Kontrollgemeinden und eine genauere Umweltbeobachtung, um zu prüfen, ob das Geld den Wald schützt. Es ist ein Plan, keine Ergebnisse.",
+            "ar": "تخطط جمعية ⁦Cool Earth⁩ البريطانية لتجربة جديدة للتحويلات النقدية غير المشروطة في الأمازون البيروفي: نحو 400 من السكان الأصليين يتلقون قرابة 57 جنيهًا إسترلينيًا شهريًا لعامين على الأقل وربما أربعة. وعلى خلاف تجربتها عام 2023 تضيف مجتمعين ضابطين ورصدًا بيئيًا أدق لاختبار ما إذا كانت الدفعات تساعد في حماية الغابة. إنها خطة وليست نتائج."
+          }
+        },
+        {
+          "id": "us-brookline-uptogether-ends",
+          "date": "2026-11-08",
+          "region": "us",
+          "tag": "pilot",
+          "sources": [
+            {
+              "name": "Brookline.News",
+              "url": "https://brookline.news/dozens-of-brookline-public-housing-residents-got-750-a-month-for-a-year-heres-how-they-used-the-money/"
+            },
+            {
+              "name": "Basic Income Earth Network",
+              "url": "https://basicincome.org/news/2026/11/dozens-of-brookline-public-housing-residents-got-750-a-month-for-a-year-heres-how-they-used-the-money/"
+            }
+          ],
+          "title": {
+            "en": "Brookline, Massachusetts ends a year of $750 monthly payments to 53 public housing residents",
+            "ja": "米マサチューセッツ州ブルックライン、公営住宅の住民53人への月750ドル・1年間の給付が終了",
+            "zh": "美国马萨诸塞州布鲁克莱恩为53名公共住房居民发放一年每月750美元的试点结束",
+            "hi": "अमेरिका के ब्रुकलाइन में 53 सार्वजनिक आवास निवासियों को हर महीने $750 देने वाला एक साल का पायलट खत्म",
+            "es": "Brookline (Massachusetts) concluye un año de pagos de 750 dólares mensuales a 53 residentes de vivienda pública",
+            "de": "Brookline in Massachusetts beendet ein Jahr mit 750 Dollar monatlich für 53 Bewohner von Sozialwohnungen",
+            "ar": "بروكلين في ماساتشوستس تنهي عامًا من دفع 750 دولارًا شهريًا لـ53 من سكان السكن العام"
+          },
+          "summary": {
+            "en": "A pilot in Brookline paid 53 public and subsidized housing residents $750 a month for 12 months and marked its end at an event. UpTogether’s own survey found every resident who had been behind on rent at the start had caught up, and 60% took part more in their community. It is the program’s survey, not an independent evaluation.",
+            "ja": "ブルックラインの試験事業は、公営住宅などの住民53人に月750ドルを12か月配り、終了を祝う催しを開きました。運営団体アップトゥギャザーの調査では、開始時に家賃が滞っていた人は全員が追いつき、6割が地域活動を増やしました。事業側の調査で、独立した評価ではありません。",
+            "zh": "布鲁克莱恩的一项试点向53名公共及补贴住房居民每月发放750美元，共12个月，并举办活动宣告结束。运营方UpTogether自己的调查显示，开始时拖欠房租的居民已全部补上，60%的人更多参与社区活动。这是项目方的调查，并非独立评估。",
+            "hi": "ब्रुकलाइन के एक पायलट में सार्वजनिक और सब्सिडी वाले आवास के 53 निवासियों को 12 महीने तक हर महीने $750 दिए गए और एक कार्यक्रम में इसका समापन मनाया गया। संचालक UpTogether के अपने सर्वे के अनुसार शुरुआत में किराया बकाया रखने वाले सभी निवासियों ने बकाया चुका दिया और 60% ने समुदाय में ज़्यादा भागीदारी की। यह कार्यक्रम का अपना सर्वे है, स्वतंत्र मूल्यांकन नहीं।",
+            "es": "Un piloto en Brookline pagó 750 dólares al mes durante 12 meses a 53 residentes de vivienda pública y subsidiada, y marcó su final con un acto. La encuesta de la propia UpTogether halló que todos los residentes que iban atrasados con el alquiler al inicio se pusieron al día y que el 60 % participó más en su comunidad. Es la encuesta del programa, no una evaluación independiente.",
+            "de": "Ein Pilotprojekt in Brookline zahlte 53 Bewohnern von öffentlichem und gefördertem Wohnraum 12 Monate lang 750 Dollar im Monat und beging das Ende mit einer Veranstaltung. Laut einer Umfrage von UpTogether selbst holten alle, die anfangs mit der Miete im Rückstand waren, auf, und 60 % engagierten sich mehr in ihrer Gemeinde. Es ist die Umfrage des Programms, keine unabhängige Auswertung.",
+            "ar": "دفعت تجربة في بروكلين 750 دولارًا شهريًا لمدة 12 شهرًا إلى 53 من سكان السكن العام والمدعوم، واحتفلت بنهايتها في فعالية. ووجد استطلاع أجرته ⁦UpTogether⁩ نفسها أن جميع من كانوا متأخرين في الإيجار عند البداية سددوا المتأخرات، وأن 60% زادوا مشاركتهم في مجتمعهم. وهذا استطلاع البرنامج وليس تقييمًا مستقلًا."
+          }
+        }
+      ]
+    },
+    {
       "updated": "2026-11-27",
       "items": [
         {
