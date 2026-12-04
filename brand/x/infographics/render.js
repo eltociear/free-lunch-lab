@@ -819,6 +819,65 @@ const GRAPHICS = {
       };
     },
   },
+  // X post image for the data essay japan-uniform-payment-vs-targeted: the 2020 ¥100,000, the 2024 flat tax cut, the worker relief payment (under consideration)
+  // and ¥100,000 for everyone today against the reported full scheme; all numbers from data/japan-payments-2026.json (the file the build checks the essay against). 1200x675, ja/en.
+  'payments': {
+    w: 1200, h: 675, langs: ['ja', 'en'],
+    build: lang => {
+      const P = require('../../../data/japan-payments-2026.json');
+      const F = Object.fromEntries(P.facts.map(x => [x.id, x]));
+      const n = v => v.toLocaleString('en-US');
+      const pop = F.population.value, full = F.wrpFullCost.value, now = pop * F.scpDesign.value, paid = F.scpPaid.value;
+      const p626 = F.scpPaid.jun26Share;
+      const tr = v => (v / 1e12).toFixed(2), yrs = (now / full).toFixed(1), per = Math.round(full / pop), perM = Math.round(full / pop / 12);
+      const T3 = {
+        ja: { eb: 'データエッセイ', hl: 'なぜ今回は「一律給付」じゃないのか', sb: '2020年の10万円、2024年の定額減税、就業者負担軽減支援金を、配り方と費用で比べる',
+          c: [['2020年 全員に1回', `${F.scpDesign.value / 1e4}<small>万円</small>`, `給付は${tr(paid)}兆円。6月26日までに届いたのは${p626}%`],
+            ['2024年 定額減税', `${F.flatCut.value / 1e4}<small>万円</small>`, `所得税3万円＋住民税1万円。減収は約${(F.flatCutCost.value / 1e12).toFixed(2)}兆円`],
+            ['支援金 年最大（検討中）', `${F.wrpMax.value / 1e4}<small>万円</small>`, `働く人の${F.wrpShare.value}%以上。初回は2027年秋（報道）。法案は参院で審議中`],
+            ['いま全員に10万円なら', `${tr(now)}<small>兆円</small>`, `本格導入後の年${full / 1e12}兆円（報道）の${yrs}年分`]],
+          big: `年${full / 1e12}兆円を全員で割ると1人年${n(per)}円（月${n(perM)}円）。政府は新制度を「一律の金額での給付とは異なる」と説明`, wm: '不労所得研究所', path: 'ja/' },
+        en: { eb: 'Data essay', hl: 'Why no cash for all this time?', sb: 'Japan’s 2020 ¥100,000, the 2024 flat tax cut and the worker relief payment, compared',
+          c: [['2020: everyone, once', `¥${n(F.scpDesign.value)}`, `¥${tr(paid)} trillion paid; ${p626}% had arrived by 26 June`],
+            ['2024: flat tax cut', `¥${n(F.flatCut.value)}`, `¥30,000 income tax + ¥10,000 residence tax; about ¥${(F.flatCutCost.value / 1e12).toFixed(2)} trillion`],
+            ['Relief payment, max a year', `¥${n(F.wrpMax.value)}`, `Under consideration, ${F.wrpShare.value}%+ of workers; first paid autumn 2027 (reported)`],
+            ['¥100,000 for all today', `¥${tr(now)}<small>tn</small>`, `${yrs} years of the reported ¥${full / 1e12} trillion a year full scheme`]],
+          big: `¥${full / 1e12} trillion a year spread over everyone is ¥${n(per)} a person (¥${n(perM)} a month). The government calls the new scheme “unlike payments of a uniform amount”`, wm: 'Free <em>Lunch</em> Lab', path: '' },
+      }[lang];
+      return {
+        bare: true,
+        moon: [1146, 58, 24],
+        body: `
+<p class="eb"><span>${T3.eb}</span></p>
+<h1 class="hl">${T3.hl}</h1>
+<p class="sb">${T3.sb}</p>
+<div class="cards">${T3.c.map(([k, v, d]) => `<section class="c"><p class="k">${k}</p><p class="v">${v}</p><p class="d">${d}</p></section>`).join('')}</div>
+<p class="big">${T3.big}</p>
+<div class="ft">
+  <svg width="56" height="39" viewBox="-8 -8 256 184">${bento}</svg>
+  <p class="wm ${lang}">${T3.wm}</p>
+  <p class="url">neteru-nyukin.eltociear.workers.dev/${T3.path}essays/japan-uniform-payment-vs-targeted/</p>
+</div>`,
+        css: `
+.page{padding:30px 52px 22px}
+.eb span{display:inline-block;font-size:18px;font-weight:700;color:#14182E;background:#6CF0B0;padding:3px 14px;border-radius:999px}
+.hl{margin-top:10px;font-family:"Dela Gothic One",sans-serif;font-weight:400;font-size:46px;line-height:1.12;padding-right:80px;white-space:nowrap;text-shadow:0 6px 40px rgba(120,100,255,.45)}
+.sb{margin-top:8px;font-size:21px;line-height:1.4;color:#C9D0F0}
+.cards{margin-top:16px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;flex:1;min-height:0}
+.c{border-radius:18px;background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.14);padding:14px 16px;display:flex;flex-direction:column}
+.k{font-size:18px;color:#A9B2D8;font-weight:700;line-height:1.3}
+.v{margin-top:6px;font-family:"Dela Gothic One",sans-serif;font-weight:400;font-size:${lang === 'ja' ? 34 : 32}px;line-height:1.1;color:#FFD66B;white-space:nowrap}
+.v small{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:.45em;margin-left:2px}
+.d{margin-top:12px;font-size:19px;line-height:1.45;color:#E3E8FF;word-break:auto-phrase}
+.big{margin:14px 0 12px;font-size:20px;font-weight:900;line-height:1.35;color:#FFD66B;border:2px solid rgba(255,214,107,.6);background:rgba(255,214,107,.08);border-radius:14px;padding:10px 18px}
+.ft{margin-top:auto;display:flex;align-items:center;gap:14px;padding-top:10px;border-top:2px solid rgba(255,255,255,.12)}
+.ft .wm{font-size:24px}
+.ft .wm.ja{font-size:26px}
+.url{margin-left:auto;font-size:15px;color:#EEF1FF;background:rgba(255,255,255,.08);border:2px solid rgba(255,214,107,.55);padding:6px 16px;border-radius:999px}
+`,
+      };
+    },
+  },
   // X post image for the data essay ireland-basic-income-arts-lottery: the odds of a place, three rounds, the tranches so far and the cost of paying everyone who applied;
   // all numbers from data/ireland-bia-2026.json (the file the build checks the essay against). 1200x675, ja/en.
   'bia': {

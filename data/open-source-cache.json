@@ -1,5 +1,5 @@
 {
-  "fetchedOn": "2026-11-27",
+  "fetchedOn": "2026-12-04",
   "repos": {
     "git.duniter.org:clients/cesium-grp/cesium": {
       "stars": 8,
@@ -17,14 +17,14 @@
     },
     "git.duniter.org:clients/gecko": {
       "stars": 8,
-      "lastCommit": "2026-11-26",
+      "lastCommit": "2026-11-28",
       "archived": false,
       "license": "AGPL-3.0",
       "language": "Dart"
     },
     "git.duniter.org:clients/ginkgo": {
       "stars": 8,
-      "lastCommit": "2026-11-26",
+      "lastCommit": "2026-12-01",
       "archived": false,
       "license": "AGPL-3.0",
       "language": "Dart"
@@ -45,7 +45,7 @@
     },
     "git.duniter.org:nodes/rust/duniter-v2s": {
       "stars": 10,
-      "lastCommit": "2026-11-14",
+      "lastCommit": "2026-12-02",
       "archived": false,
       "license": "AGPL-3.0",
       "language": "Rust"
@@ -58,7 +58,7 @@
       "language": "TypeScript"
     },
     "github.com:BrightID/BrightID": {
-      "stars": 245,
+      "stars": 244,
       "lastCommit": "2025-10-20",
       "archived": false,
       "license": "ISC",
@@ -135,7 +135,7 @@
       "language": "JavaScript"
     },
     "github.com:PSLmodels/Tax-Calculator": {
-      "stars": 324,
+      "stars": 325,
       "lastCommit": "2026-11-22",
       "archived": false,
       "license": null,
@@ -150,14 +150,14 @@
     },
     "github.com:PolicyEngine/policyengine-uk": {
       "stars": 53,
-      "lastCommit": "2026-11-25",
+      "lastCommit": "2026-12-01",
       "archived": false,
       "license": "AGPL-3.0",
       "language": "Python"
     },
     "github.com:PolicyEngine/policyengine-us": {
-      "stars": 178,
-      "lastCommit": "2026-11-26",
+      "stars": 180,
+      "lastCommit": "2026-12-04",
       "archived": false,
       "license": "AGPL-3.0",
       "language": "Python"
@@ -255,7 +255,7 @@
     },
     "github.com:gradido/gradido": {
       "stars": 10,
-      "lastCommit": "2026-11-26",
+      "lastCommit": "2026-12-02",
       "archived": false,
       "license": "Apache-2.0",
       "language": "TypeScript"
@@ -297,28 +297,28 @@
     },
     "github.com:okTurtles/group-income": {
       "stars": 350,
-      "lastCommit": "2026-11-22",
+      "lastCommit": "2026-12-02",
       "archived": false,
       "license": "AGPL-3.0",
       "language": "JavaScript"
     },
     "github.com:openfisca/openfisca-core": {
       "stars": 252,
-      "lastCommit": "2026-11-24",
+      "lastCommit": "2026-11-30",
       "archived": false,
       "license": "AGPL-3.0",
       "language": "Python"
     },
     "github.com:socialincome-san/public": {
-      "stars": 166,
-      "lastCommit": "2026-11-26",
+      "stars": 167,
+      "lastCommit": "2026-12-04",
       "archived": false,
       "license": null,
       "language": "TypeScript"
     },
     "github.com:worldcoin/world-id-protocol": {
       "stars": 44,
-      "lastCommit": "2026-11-26",
+      "lastCommit": "2026-12-03",
       "archived": false,
       "license": "MIT",
       "language": "Rust"

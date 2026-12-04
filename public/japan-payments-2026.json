@@ -1,0 +1,529 @@
+{
+  "name": "Free Lunch Lab: Japan’s ¥100,000 payment, flat tax cut and worker relief payment: the figures",
+  "description": "The figures behind the essay comparing Japan’s 2020 Special Cash Payment, the 2024 flat tax cut and the Worker Burden Relief Payment: amounts, who gets them, costs, payment speed, the bill’s status and population, each with its source, date and status.",
+  "source": "https://neteru-nyukin.eltociear.workers.dev/essays/japan-uniform-payment-vs-targeted/",
+  "repository": "https://github.com/eltociear/free-lunch-lab",
+  "license": "CC BY 4.0 (figures from the Japanese government, Diet, research and news sources named in each entry)",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "about": "Figures behind the data essay japan-uniform-payment-vs-targeted (why no cash for everyone this time? Japan's 2020 Special Cash Payment, the 2024 flat tax cut and the Worker Burden Relief Payment compared). Each fact gives its value, the period or date it refers to, the source and the day it was checked; facts about the Worker Burden Relief Payment carry the status used in worker-relief-2026.json (decided: in the bill or government documents; considering: the government said in the Diet that it is considering it; reported: reported by the press; open: not decided) and name the fact there under 'wrp', and build.js checks that value and source are the same. build.js checks that every language of the essay carries the digits listed under 'digits' (any one of the alternatives in a nested list), and recomputes the reported full scheme spread over every resident (a year and a month), the cost of ¥100,000 for every resident today, how many years of the reported full scheme that equals, the 2020 payment against the full scheme and against the October reference plan, the 2020 administrative cost as a share of the budget, the flat tax cut against the 2020 payment and the years a worker on the maximum would need to reach ¥100,000.",
+  "essay": "japan-uniform-payment-vs-targeted",
+  "retrieved": "2026-12-04",
+  "facts": [
+    {
+      "id": "scpDesign",
+      "value": 100000,
+      "unit": "yen per person, once, to everyone recorded in the Basic Resident Register on 27 April 2020 (foreign residents included); the head of household applied and received the money for the household",
+      "date": "2020-04-27",
+      "note": "Ministry of Internal Affairs and Communications: budget (FY2020 first supplementary budget) ¥12,880,293 million, of which payments ¥12,734,414 million and administrative costs ¥145,879 million; run by municipalities, the state paying 10/10 of payments and administration",
+      "source": "https://www.soumu.go.jp/menu_seisaku/gyoumukanri_sonota/covid-19/kyufukin.html",
+      "asOf": "2026-12-04",
+      "budget": 12880293000000,
+      "admin": 145879000000,
+      "digits": [
+        [
+          "100000",
+          "10"
+        ],
+        "27",
+        [
+          "8802",
+          "1288"
+        ],
+        [
+          "1458",
+          "1459",
+          "145900"
+        ]
+      ]
+    },
+    {
+      "id": "scpPaid",
+      "value": 12670000000000,
+      "jun26": 9120000000000,
+      "jun26Share": 71.6,
+      "jul31": 12320000000000,
+      "planShare": 99.7,
+      "unit": "yen paid in all (final, 31 March 2021), 99.7% of the amounts municipalities planned to pay; ¥9.12 trillion (71.6%) paid by 26 June 2020 and ¥12.32 trillion by 31 July 2020",
+      "date": "2021-03-31",
+      "note": "same figure as jpPayment in inflation-2026.json; payments began in May 2020",
+      "source": "https://www.soumu.go.jp/main_content/000715720.pdf",
+      "asOf": "2026-12-04",
+      "digits": [
+        "1267",
+        "997",
+        "912",
+        "716",
+        "1232"
+      ]
+    },
+    {
+      "id": "scpSwitch",
+      "value": 300000,
+      "unit": "yen per household, the government's first plan (households whose income fell sharply), replaced on 16 April 2020 by ¥100,000 for everyone",
+      "date": "2020-04-16",
+      "note": "Kaneda, Kubota and Tanaka (2021), as cited in the essay japan-special-cash-payment; Japanese bank accounts were not linked to resident records, so municipalities collected and checked account numbers one by one",
+      "source": "https://doi.org/10.1007/s42973-021-00080-0",
+      "asOf": "2026-12-04",
+      "digits": [
+        [
+          "300000",
+          "30"
+        ],
+        "16"
+      ]
+    },
+    {
+      "id": "scpWards",
+      "value": [
+        85,
+        34.5
+      ],
+      "unit": "% of applicants paid by 30 June 2020 in Nerima ward and in Edogawa ward (Tokyo)",
+      "date": "2020-06-30",
+      "note": "Kubota, Onishi and Toyama (2021), as cited in the essay japan-special-cash-payment",
+      "source": "https://doi.org/10.1016/j.jebo.2021.05.006",
+      "asOf": "2026-12-04",
+      "digits": [
+        "85",
+        "345"
+      ]
+    },
+    {
+      "id": "flatCut",
+      "value": 40000,
+      "unit": "yen per person: ¥30,000 off 2024 income tax and ¥10,000 off FY2024 residence tax (income-based part), for the taxpayer and each spouse or dependant living in Japan; only for residents with total income of ¥18.05 million or less (about ¥20 million of salary); the cut cannot exceed the tax due",
+      "date": "2024-06-01",
+      "note": "National Tax Agency, 'How to apply the flat cut in 2024 income tax to withholding on salaries' (January 2024): non-residents are not covered; Ministry of Finance: '¥40,000 per person in income tax and residence tax together'",
+      "source": "https://www.nta.go.jp/publication/pamph/gensen/0023012-317.pdf",
+      "asOf": "2026-12-04",
+      "digits": [
+        [
+          "40000",
+          "4"
+        ],
+        [
+          "30000",
+          "3"
+        ],
+        [
+          "10000",
+          "1"
+        ],
+        [
+          "1805"
+        ],
+        "2024"
+      ]
+    },
+    {
+      "id": "flatCutCost",
+      "value": 3284000000000,
+      "unit": "yen, estimated revenue loss from the flat tax cut, income tax and residence tax together (about); income tax ¥2,302.0 billion",
+      "year": "FY2024",
+      "note": "Ministry of Finance, FY2024 tax reform outline, reference 1, note 2: 'about ¥3,284.0 billion together with the loss in residence tax and others'; income tax line ▲23,020 (¥100 million)",
+      "source": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2024/06taikou_08.htm",
+      "asOf": "2026-12-04",
+      "digits": [
+        [
+          "2840",
+          "328",
+          "3284",
+          "32840"
+        ],
+        [
+          "2302",
+          "230",
+          "23020",
+          "3020"
+        ]
+      ]
+    },
+    {
+      "id": "flatCutPayroll",
+      "value": "2024-06-01",
+      "unit": "employees: deducted by the employer from income tax withheld on the first salary paid on or after 1 June 2024 and on later salaries (monthly cut), settled in the year-end adjustment; payslips had to show the amount deducted",
+      "date": "2024-06-01",
+      "note": "National Tax Agency, Flat tax cut Q&A (February 2024, revised December 2024), question 10-8: the payslip must show the monthly cut actually deducted, e.g. '定額減税額（所得税）×××円'",
+      "source": "https://www.nta.go.jp/publication/pamph/gensen/0024001-021.pdf",
+      "asOf": "2026-12-04",
+      "digits": [
+        "6"
+      ]
+    },
+    {
+      "id": "adjustPay",
+      "value": 10000,
+      "unit": "yen units: the adjustment payment (調整給付) paid by municipalities from 2024 to people whose tax was expected to be smaller than their cut, the shortfall rounded up to the next ¥10,000; a shortfall payment followed from 2025 once 2024 tax was known, and people outside both the cut and the low-income household payments (for example family employees of a sole trader) received ¥40,000 as a rule",
+      "date": "2025-03-19",
+      "note": "Cabinet Secretariat and Cabinet Office, outline of the adjustment payment (1 April 2024) and of the shortfall payment (19 March 2025)",
+      "source": "https://www.chisou.go.jp/tiiki/rinjikoufukin/juutenshien/fusokugaku.pdf",
+      "asOf": "2026-12-04",
+      "digits": [
+        [
+          "10000",
+          "1"
+        ],
+        "2025"
+      ]
+    },
+    {
+      "id": "lowIncomeHh",
+      "value": [
+        70000,
+        100000,
+        50000
+      ],
+      "unit": "yen: ¥70,000 per household exempt from residence tax (from December 2023), ¥100,000 per household paying only the flat per-capita part of residence tax and per household newly exempt in FY2024, plus ¥50,000 per child aged 18 or under in these households",
+      "date": "2024-04-01",
+      "note": "Cabinet Secretariat and Cabinet Office, outline of the low-income support and payments supplementing the flat tax cut (1 April 2024); the tax cut and these payments were announced together in December 2023 as one package",
+      "source": "https://www.chisou.go.jp/tiiki/rinjikoufukin/juutenshien/0401_cyouseikyuhugaiyou.pdf",
+      "asOf": "2026-12-04",
+      "digits": [
+        [
+          "70000",
+          "7"
+        ],
+        [
+          "100000",
+          "10"
+        ],
+        [
+          "50000",
+          "5"
+        ],
+        "18"
+      ]
+    },
+    {
+      "id": "reserveFund",
+      "value": 1131060000000,
+      "unit": "yen from the FY2023 reserve fund (Cabinet decision of 22 December 2023) for municipal low-income support and payments supplementing the flat tax cut, which covers the adjustment payment and the payments to households newly exempt; no separate national total for the adjustment payment alone was found",
+      "date": "2023-12-22",
+      "source": "https://www.bb.mof.go.jp/server/2023/dlpdf/DL2023e1014.pdf",
+      "asOf": "2026-12-04",
+      "digits": [
+        [
+          "1311",
+          "113",
+          "11311",
+          "1131"
+        ]
+      ]
+    },
+    {
+      "id": "basicPolicy",
+      "value": "2026-08-05",
+      "unit": "Cabinet decision, basic policy on the refundable tax credit: aimed at low and middle income working-age workers whose net burden needs improving in international comparison, and at easing work limits caused by income thresholds; 'unlike payments of a uniform amount in past economic packages', an income-linked benefit paid every year; individual-based, single people included; introduction in FY2029",
+      "date": "2026-08-05",
+      "note": "the interim report attached to it (29 July 2026) also records views that a quick flat payment should be made instead of the temporary cut in the food consumption tax",
+      "source": "https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20260805/01_siryou1.pdf",
+      "asOf": "2026-12-04",
+      "digits": [
+        "2029"
+      ]
+    },
+    {
+      "id": "uniform2025",
+      "value": 20000,
+      "unit": "yen per person, the 2025 uniform payment plan (¥40,000 for children and for adults in residence-tax-exempt households), dropped in the coalition agreement",
+      "date": "2025-10-20",
+      "note": "same fact as uniform2025 in japan-benefits-2026.json: the payment 'will not be carried out'",
+      "source": "https://storage2.jimin.jp/pdf/news/information/211626.pdf",
+      "asOf": "2026-12-04",
+      "digits": [
+        [
+          "20000",
+          "2"
+        ],
+        "2025"
+      ]
+    },
+    {
+      "id": "uniformNow",
+      "value": "none",
+      "unit": "uniform cash payment to everyone decided or proposed by the government",
+      "date": "2026-12-04",
+      "note": "same as uniformNow in japan-benefits-2026.json (checked 23 November 2026); a news search on 4 December 2026 found no new government plan for one",
+      "source": "https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20260805/01_siryou1.pdf",
+      "asOf": "2026-12-04"
+    },
+    {
+      "id": "population",
+      "value": 122598000,
+      "unit": "people, total population of Japan (final estimate, 2025 census basis)",
+      "date": "2026-06-01",
+      "note": "Statistics Bureau, Population Estimates, November 2026 report (20 November 2026); the provisional estimate for 1 November 2026 is 122.43 million; the cost essay and the calculator still use 122,812,000 for 1 May 2026 on the 2020 census basis",
+      "source": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf",
+      "asOf": "2026-12-04",
+      "digits": [
+        [
+          "122598000",
+          "1226",
+          "2259",
+          "12259"
+        ]
+      ]
+    },
+    {
+      "id": "wrpMax",
+      "wrp": "maxPerWorker",
+      "status": "considering",
+      "value": 25000,
+      "unit": "yen per person per year, maximum ('support base amount'), FY2027-28",
+      "date": "2026-11-13",
+      "source": "https://www.jiji.com/jc/article?k=2026111300707&g=pol",
+      "asOf": "2026-12-04",
+      "digits": [
+        [
+          "25000"
+        ]
+      ]
+    },
+    {
+      "id": "wrpChild",
+      "wrp": "perChild",
+      "status": "considering",
+      "value": 5000,
+      "unit": "yen per child under 16 per year, FY2027-28",
+      "date": "2026-11-13",
+      "source": "https://www.tokyo-np.co.jp/article/527904",
+      "asOf": "2026-12-04",
+      "digits": [
+        [
+          "5000"
+        ],
+        "16"
+      ]
+    },
+    {
+      "id": "wrpShare",
+      "wrp": "coverageShare",
+      "status": "considering",
+      "value": 50,
+      "unit": "% of workers or more (about 30 million people)",
+      "date": "2026-11-13",
+      "source": "https://www.tokyo-np.co.jp/article/527904",
+      "asOf": "2026-12-04",
+      "digits": [
+        [
+          "50",
+          "5"
+        ],
+        [
+          "30000000",
+          "30",
+          "3"
+        ]
+      ]
+    },
+    {
+      "id": "wrpIncomeLow",
+      "wrp": "incomeImageLow",
+      "status": "considering",
+      "value": 1000000,
+      "unit": "yen annual income, lower end of the 'rough image' (to ¥4.5 million)",
+      "date": "2026-11-16",
+      "source": "https://news.yahoo.co.jp/articles/d49e9f989b6e9b568c08754073e30c209be89024",
+      "asOf": "2026-12-04",
+      "digits": [
+        [
+          "1000000",
+          "1",
+          "100",
+          "10"
+        ],
+        [
+          "4500000",
+          "45",
+          "450"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFloor",
+      "wrp": "incomeFloorStated",
+      "status": "considering",
+      "value": 560000,
+      "unit": "yen annual income at which payments start (floor under consideration)",
+      "date": "2026-11-19",
+      "source": "https://news.yahoo.co.jp/articles/51723a0d8b8a8c7f2a4e1ab311e10e18e61be6f8",
+      "asOf": "2026-12-04",
+      "digits": [
+        [
+          "560000",
+          "56"
+        ]
+      ]
+    },
+    {
+      "id": "wrpOctTotal",
+      "wrp": "octTotal",
+      "status": "reported",
+      "value": 600000000000,
+      "unit": "yen a year in total, October 'one reference' plan (revenue from 1 point of the food consumption tax), about 20 million people, about ¥30,000 on average",
+      "date": "2026-10-17",
+      "source": "https://kumanichi.com/articles/2047683",
+      "asOf": "2026-12-04",
+      "digits": [
+        [
+          "600000000000",
+          "6000",
+          "600",
+          "6"
+        ]
+      ]
+    },
+    {
+      "id": "wrpMonths",
+      "wrp": "payWithinMonths",
+      "status": "decided",
+      "value": 2,
+      "unit": "months from certification to payment; once a year, based on the previous year's income",
+      "date": "2026-10-09",
+      "source": "https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20261009/siryou2.pdf",
+      "asOf": "2026-12-04",
+      "digits": [
+        [
+          "2"
+        ]
+      ]
+    },
+    {
+      "id": "wrpAccounts",
+      "wrp": "accountRegistration",
+      "status": "decided",
+      "value": 50,
+      "unit": "% of people with a registered public-funds receipt account (about)",
+      "date": "2026-07-29",
+      "source": "https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20260729-4/01_siryou1.pdf",
+      "asOf": "2026-12-04",
+      "digits": [
+        [
+          "50",
+          "5"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFirstPay",
+      "wrp": "firstPaymentReported",
+      "status": "reported",
+      "value": "2027 autumn",
+      "unit": "first payment (reported)",
+      "date": "2026-11-13",
+      "source": "https://www.nikkei.com/article/DGXZQOUA042J30U6A101C2000000/",
+      "asOf": "2026-12-04",
+      "digits": [
+        [
+          "2027"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFullMax",
+      "wrp": "fullSchemeMax",
+      "status": "reported",
+      "value": 270000,
+      "unit": "yen per year, maximum for some dual-earner couples with two children in the full scheme from FY2029 (plan under consideration in the government)",
+      "date": "2026-11-24",
+      "source": "https://news.yahoo.co.jp/articles/a230baefbc16dfb47d2a46bae9ac8b364c997e1c",
+      "asOf": "2026-12-04",
+      "digits": [
+        [
+          "270000",
+          "27"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFullCost",
+      "wrp": "fullSchemeCost",
+      "status": "reported",
+      "value": 2700000000000,
+      "unit": "yen a year, scale of the full scheme seen as needed within the government (about)",
+      "date": "2026-11-24",
+      "source": "https://news.yahoo.co.jp/articles/a230baefbc16dfb47d2a46bae9ac8b364c997e1c",
+      "asOf": "2026-12-04",
+      "digits": [
+        [
+          "2700000000000",
+          "27"
+        ]
+      ]
+    },
+    {
+      "id": "wrpLeftOut",
+      "status": "decided",
+      "value": "FY2028",
+      "unit": "the bill's review clause: for low-income workers and people unable to work because of illness or similar who are outside the payment, the government will reach a conclusion within FY2028 and take measures from FY2029 if needed; for older people and others not working, a conclusion by 2030 (the next pension law revision)",
+      "date": "2026-10-09",
+      "note": "bill outline (yōkō) 9 October 2026, article 36(4) and (5); the 15 September 2026 outline adds that working older people whose net burden is at the level of working-age people are covered",
+      "source": "https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20261009/siryou2.pdf",
+      "asOf": "2026-12-04",
+      "digits": [
+        "2028",
+        "2030"
+      ]
+    },
+    {
+      "id": "wrpSessionEnds",
+      "wrp": "sessionEnds",
+      "status": "open",
+      "value": "2026-12-12",
+      "unit": "date the Diet session ends",
+      "date": "2026-11-29",
+      "source": "https://www.shugiin.go.jp/",
+      "asOf": "2026-12-04",
+      "digits": [
+        [
+          "12"
+        ]
+      ]
+    },
+    {
+      "id": "billResumed",
+      "status": "reported",
+      "value": "2026-12-02",
+      "unit": "date the House of Councillors special committee resumed deliberations on the bill, after no sessions from 25 to 27 November (about 12 hours over four days before the halt)",
+      "date": "2026-12-02",
+      "note": "agreed on 27 November by the LDP and CDP upper house Diet affairs chiefs (Kyodo); Yomiuri, 29 November: the opposition agreed to 2 December but refused a session on 30 November, and extending the session is spreading as an option in the ruling camp; TV Tokyo, 2 December: the opposition refuses to agree to a vote schedule and passage before the session ends is not in sight",
+      "source": "https://news.yahoo.co.jp/articles/589a8c9dfbe489e7c34e6634c65437dc5adeae39",
+      "asOf": "2026-12-04",
+      "digits": [
+        [
+          "2"
+        ],
+        [
+          "12"
+        ]
+      ]
+    },
+    {
+      "id": "billDec7",
+      "status": "reported",
+      "value": "2026-12-07",
+      "unit": "date of the next special committee session, agreed on 4 December: six hours of questions, three of them with Prime Minister Takaichi; no vote date set as of 4 December",
+      "date": "2026-12-04",
+      "note": "Kyodo via Tokyo Shimbun, 4 December 2026",
+      "source": "https://www.tokyo-np.co.jp/article/532649",
+      "asOf": "2026-12-04",
+      "digits": [
+        [
+          "7"
+        ],
+        [
+          "6"
+        ]
+      ]
+    },
+    {
+      "id": "bien",
+      "value": "periodic; cash payment; individual; universal; unconditional",
+      "unit": "the five characteristics in BIEN's definition: 'A Basic Income is a periodic cash payment unconditionally delivered to all on an individual basis, without means-test or work requirement'",
+      "note": "Basic Income Earth Network, About basic income",
+      "source": "https://basicincome.org/about-basic-income/",
+      "asOf": "2026-12-04",
+      "digits": []
+    }
+  ]
+}

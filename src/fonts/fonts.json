@@ -1447,6 +1447,10 @@
    {
     "file": "zen-kaku-gothic-new-400-ja-fb8bb3e7de.woff2",
     "chars": "豪"
+   },
+   {
+    "file": "zen-kaku-gothic-new-400-ja-4b09397a8f.woff2",
+    "chars": "拒挽祝"
    }
   ],
   "ja:body:700": [
@@ -1761,6 +1765,10 @@
    {
     "file": "zen-kaku-gothic-new-700-ja-b3be5ed6cc.woff2",
     "chars": "豪"
+   },
+   {
+    "file": "zen-kaku-gothic-new-700-ja-6224693340.woff2",
+    "chars": "拒挽祝"
    }
   ],
   "ja:display": [
@@ -1971,6 +1979,14 @@
    {
     "file": "dela-gothic-one-400-ja-eb96891fc3.woff2",
     "chars": "光暮納苦豪"
+   },
+   {
+    "file": "dela-gothic-one-400-ja-16cc77d1ef.woff2",
+    "chars": "ゃ絞速"
+   },
+   {
+    "file": "dela-gothic-one-400-ja-ea2a21a2d5.woff2",
+    "chars": "宅延漁照画群"
    }
   ],
   "ja:dot": [
@@ -2355,6 +2371,10 @@
    {
     "file": "noto-sans-sc-400-zh-b74dbe9dc5.woff2",
     "chars": "á函坛督诞"
+   },
+   {
+    "file": "noto-sans-sc-400-zh-7701f33773.woff2",
+    "chars": "召"
    }
   ],
   "zh:body:700": [
@@ -2685,6 +2705,10 @@
    {
     "file": "noto-sans-sc-700-zh-b525d5a6cb.woff2",
     "chars": "á函坛督诞"
+   },
+   {
+    "file": "noto-sans-sc-700-zh-7293643a9a.woff2",
+    "chars": "召"
    }
   ],
   "zh:display": [
@@ -2895,6 +2919,14 @@
    {
     "file": "noto-sans-sc-900-zh-f431b4ea90.woff2",
     "chars": "光悉艰讲"
+   },
+   {
+    "file": "noto-sans-sc-900-zh-ddde98b3f3.woff2",
+    "chars": "速"
+   },
+   {
+    "file": "noto-sans-sc-900-zh-87a8623126.woff2",
+    "chars": "房渔照至迟"
    }
   ],
   "zh:dot": [

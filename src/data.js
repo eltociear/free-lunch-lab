@@ -2937,6 +2937,16 @@ module.exports = {
   ],
   "NEWS": [
     {
+      "date": "2026-12-04",
+      "en": "Published the data essay “Why no cash for all this time? Japan’s 3 payments compared”",
+      "ja": "データエッセイ『なぜ今回は「一律給付」じゃないのか？ 10万円給付金・定額減税・支援金を比べる』を公開",
+      "zh": "发布数据随笔《这次为何不“全民发钱”？日本三种给付方式比较》",
+      "hi": "डेटा निबंध “इस बार सबको एक जैसा नकद क्यों नहीं? जापान के तीन भुगतानों की तुलना” प्रकाशित",
+      "es": "Publicado el ensayo de datos «¿Por qué esta vez no hay dinero para todos? Tres pagos de Japón»",
+      "de": "Datenessay „Warum diesmal kein Geld für alle? Drei Zahlungen Japans im Vergleich“ veröffentlicht",
+      "ar": "نشرنا مقال البيانات «لماذا لا مال للجميع هذه المرة؟ ثلاث دفعات يابانية»"
+    },
+    {
       "date": "2026-11-30",
       "en": "Updated the Worker Burden Relief Payment page and the roundup of national benefits: the House of Councillors special committee is due to resume on 2 December, about 12 hours of questioning so far, reports that the ruling side is considering extending the session, and the ¥27.3 a litre fuel subsidy checked again",
       "ja": "就業者負担軽減支援金のページと国の給付金の一覧を更新（参議院の特別委員会が12月2日に再開される予定、これまでの質疑は約12時間、与党が会期延長を検討していると報じられていること、ガソリンなどの補助の27.3円の再確認）",
@@ -11881,6 +11891,33 @@ module.exports = {
       }
     },
     {
+      "id": "japan-payments-2026",
+      "files": [
+        "japan-payments-2026.json",
+        "japan-payments-2026.csv"
+      ],
+      "page": "essays/japan-uniform-payment-vs-targeted/",
+      "lic": "odLicSrc",
+      "name": {
+        "en": "Japan’s ¥100,000 payment, flat tax cut and worker relief payment: the figures",
+        "ja": "10万円給付金・定額減税・就業者負担軽減支援金の数字",
+        "zh": "日本10万日元给付金、定额减税与就业者支援金：相关数字",
+        "hi": "जापान का 1,00,000 येन भुगतान, टैक्स कटौती और कामगार राहत भुगतान: आंकड़े",
+        "es": "El pago de 100.000 ¥ de Japón, la rebaja fiscal y el pago a trabajadores: las cifras",
+        "de": "Japans 100.000-¥-Zahlung, Steuersenkung und Entlastungszahlung: die Zahlen",
+        "ar": "دفعة اليابان البالغة 100,000 ين والخفض الضريبي ودفعة العاملين: الأرقام"
+      },
+      "desc": {
+        "en": "The figures behind the essay comparing Japan’s 2020 Special Cash Payment, the 2024 flat tax cut and the Worker Burden Relief Payment: amounts, who gets them, costs, payment speed, the bill’s status and population, each with its source, date and status.",
+        "ja": "2020年の特別定額給付金、2024年の定額減税、就業者負担軽減支援金を比べたエッセイに使った数字。金額、対象、費用、届く速さ、法案の状況、人口。それぞれ出典と日付、状態つき。",
+        "zh": "比较日本2020年特别定额给付金、2024年定额减税和就业者负担减轻支援金一文所用的数字：金额、对象、费用、到账速度、法案进展和人口，每项均附来源、日期和状态。",
+        "hi": "जापान के 2020 के विशेष नकद भुगतान, 2024 की टैक्स कटौती और कामगार राहत भुगतान की तुलना वाले निबंध के आंकड़े: रकम, किसे, लागत, भुगतान की गति, विधेयक की स्थिति और आबादी, हर एक स्रोत, तारीख़ और स्थिति के साथ।",
+        "es": "Las cifras del ensayo que compara el Pago Especial en Efectivo de 2020, la rebaja fiscal fija de 2024 y el Pago de Alivio para Trabajadores: cuantías, destinatarios, costes, rapidez, estado del proyecto y población, con fuente, fecha y estado.",
+        "de": "Die Zahlen hinter dem Essay zu Japans Sonderzahlung 2020, der pauschalen Steuersenkung 2024 und der Entlastungszahlung für Erwerbstätige: Beträge, Empfänger, Kosten, Tempo, Stand des Gesetzentwurfs und Bevölkerung, jeweils mit Quelle, Datum und Status.",
+        "ar": "الأرقام التي يقوم عليها مقال مقارنة الدفعة النقدية الخاصة لعام 2020 والخفض الضريبي لعام 2024 ودفعة تخفيف العبء عن العاملين في اليابان: المبالغ والمستفيدون والكلفة والسرعة وحال مشروع القانون والسكان، لكل منها مصدره وتاريخه."
+      }
+    },
+    {
       "id": "worker-relief-2026",
       "files": [
         "worker-relief-2026.json",
@@ -19949,6 +19986,1281 @@ module.exports = {
   ],
   "ESSAYS": [
     {
+      "id": "japan-uniform-payment-vs-targeted",
+      "date": "2026-12-04",
+      "related": [
+        "refundable-tax-credit-vs-basic-income",
+        "japan-special-cash-payment",
+        "japan-basic-income-cost",
+        "basic-income-inflation"
+      ],
+      "title": {
+        "ja": "なぜ今回は「一律給付」じゃないのか？ 10万円給付金・定額減税・支援金を比べる",
+        "en": "Why no cash for all this time? Japan’s 3 payments compared",
+        "zh": "这次为何不“全民发钱”？日本三种给付方式比较",
+        "hi": "इस बार सबको एक जैसा नकद क्यों नहीं? जापान के तीन भुगतानों की तुलना",
+        "es": "¿Por qué esta vez no hay dinero para todos? Tres pagos de Japón",
+        "de": "Warum diesmal kein Geld für alle? Drei Zahlungen Japans im Vergleich",
+        "ar": "لماذا لا مال للجميع هذه المرة؟ ثلاث دفعات يابانية"
+      },
+      "desc": {
+        "ja": "2020年は全員に10万円、2024年は1人4万円の定額減税、今回は働く人に年25,000円程度の支援金（検討中）。配り方、受け取れない人、届く速さ、費用を公的な数字で比べます。",
+        "en": "¥100,000 for all in 2020, a ¥40,000 tax cut in 2024, about ¥25,000 a year for workers now: who is left out, and the cost.",
+        "zh": "2020年人人10万日元，2024年每人4万日元的定额减税，这次是给劳动者每年约25,000日元的支援金（研究中）。比较谁被排除、多快到账、花多少钱。",
+        "hi": "2020 में सबको 1,00,000 येन, 2024 में 40,000 येन की टैक्स कटौती, अब कामगारों को साल में लगभग 25,000 येन: कौन छूटता है, कितनी जल्दी, कितनी लागत।",
+        "es": "100.000 ¥ para todos en 2020, un recorte fiscal de 40.000 ¥ en 2024 y unos 25.000 ¥ al año para quien trabaja: quién queda fuera, rapidez y coste.",
+        "de": "100.000 ¥ für alle 2020, 40.000 ¥ Steuersenkung 2024, jetzt etwa 25.000 ¥ im Jahr für Erwerbstätige: wer leer ausgeht, wie schnell, zu welchen Kosten.",
+        "ar": "100,000 ين للجميع في 2020، وخفض ضريبي بـ40,000 ين في 2024، ونحو 25,000 ين سنويًا للعاملين الآن: من يُستبعد، وبأي سرعة، وبأي كلفة."
+      },
+      "blocks": {
+        "ja": [
+          [
+            "p",
+            "「今回は、全員に配る一律の給付金はないのか」。2026年の秋から、そう考える人は少なくありません。このサイトの{給付金のまとめ|/guides/japan-benefits-2026/}でも、国民全員への一律の現金給付は「未定・予定なし」です。かわりに国会で審議されているのは、働く人に所得に応じて毎年払う{就業者負担軽減支援金|/guides/worker-relief-payment/}です。このエッセイは、2020年の特別定額給付金（1人10万円）、2024年の定額減税（1人4万円）、そして就業者負担軽減支援金の3つを、配り方、費用、届くまでの時間、受け取れない人で並べます。意見や提言は書かず、数字にはすべて出典をつけます。"
+          ],
+          [
+            "h",
+            "政府は、なぜ一律にしないと説明しているか"
+          ],
+          [
+            "p",
+            "2026年8月5日に閣議決定された「給付付き税額控除」の基本方針は、目的を2つ挙げています。諸外国と比べて純負担率の改善が必要だとされた中低所得の現役勤労者の手取りを、所得に応じて増やすこと。いわゆる「年収の壁」による働き控えを和らげることです。そのうえで、新しい制度は「これまでの経済対策等における一律の金額での給付とは異なり」、所得に連動したきめ細かな給付を毎年度続ける制度だと、国民に分かりやすく伝えるよう求めています。対象は個人単位で単身者も含み、本格導入は2029年度です。[10]"
+          ],
+          [
+            "p",
+            "一律の給付の案は、その前に消えていました。2025年の参院選で与党が掲げた1人2万円（子どもと住民税非課税世帯の大人は4万円）の給付は、2025年10月20日の自民党と日本維新の会の連立政権合意書で「実施しない」とされました。[11] 2026年の社会保障国民会議の中間とりまとめには、食料品の消費税率を一時的に下げるのではなく、速やかに定額の給付をすべきだという意見も記録されています。[10] 2026年12月4日の時点で、政府が決めた、または提案した国民全員への一律の現金給付は見当たりません。"
+          ],
+          [
+            "h",
+            "3つを並べる"
+          ],
+          [
+            "t",
+            " | 特別定額給付金（2020年） | 定額減税（2024年） | 就業者負担軽減支援金（2027年度から、法案審議中）\n形 | 現金を1回 | 所得税と住民税から1回差し引く。引ききれない分は調整給付（現金） | 現金を年1回（前の年の所得をもとに）\n1人あたり | 10万円 | 4万円（所得税3万円＋住民税1万円）を本人と扶養親族の人数分 | 最大25,000円程度、16歳未満の子1人につき5,000円程度（検討中）\n対象 | 2020年4月27日に住民基本台帳にあった全員（外国籍の住民も） | 合計所得1,805万円以下の居住者の納税者と、その扶養親族 | 働く人の5割以上、約3,000万人（検討中）\n費用 | 12.67兆円を給付（予算12兆8,802億円、うち事務費1,458億円）[1][2] | 減収の見込み約3兆2,840億円（所得税2兆3,020億円）[6] | 2027・2028年度は消費税1%分の税収の範囲。10月の参考案は年約6,000億円、本格導入後は年2.7兆円程度（いずれも報道）[19][21]\n届け方 | 世帯主が申請し、市区町村が振り込む | 勤め先が6月以降の給与で差し引き、年末調整で精算。調整給付は市区町村 | 市区町村が認定し、2か月以内に振り込む。初回は2027年秋（報道）"
+          ],
+          [
+            "h",
+            "2020年：全員に10万円"
+          ],
+          [
+            "p",
+            "特別定額給付金は、2020年4月27日に住民基本台帳に記録されていたすべての人（外国籍の住民を含む）に、1人10万円を1回払いました。受け取る権利は世帯主にあり、世帯主が家族の分をまとめて申請し、市区町村が振り込みました。予算は12兆8,802億円で、うち給付が12兆7,344億円、事務費が1,458億円です。国が全額を負担しました。[1] 事務費は予算の1.1%にあたります。"
+          ],
+          [
+            "p",
+            "政府は最初、収入が大きく減った世帯に1世帯30万円を配る計画でしたが、2020年4月16日に全員に1人10万円へ切り替えました。[3] 振り込みは5月に始まり、6月26日までに9.12兆円（71.6%）、7月31日までに12.32兆円が払われました。最終的な給付額は12.67兆円で、市区町村が予定した額の99.7%です。[2] 日本では銀行口座と住民の記録がつながっていなかったので、市区町村は口座番号を一つずつ集めて確かめました。[3] 6月30日までに受け取った申請者の割合は、東京都の練馬区で85%、江戸川区で34.5%でした。[4] 何に使われたかは{10万円の給付金のエッセイ|/essays/japan-special-cash-payment/}で見ています。"
+          ],
+          [
+            "h",
+            "2024年：1人4万円の定額減税"
+          ],
+          [
+            "p",
+            "定額減税は、2024年分の所得税から3万円、2024年度分の住民税（所得割）から1万円、あわせて1人4万円を差し引きました。本人だけでなく、同一生計の配偶者と扶養親族（いずれも居住者）の人数分が加わります。対象は日本の居住者で、合計所得金額が1,805万円以下（給与だけなら年収2,000万円以下）の人です。差し引けるのは納める税額までです。[5] 財務省は、減収を所得税で2兆3,020億円、住民税などとあわせて約3兆2,840億円と見込みました。[6] 2020年に払った12.67兆円の約26%です。"
+          ],
+          [
+            "p",
+            "会社員の場合、減税をしたのは勤め先です。2024年6月1日以後に最初に払う給与から、源泉徴収する所得税を月ごとに差し引き（月次減税）、年末調整で精算しました。給与明細には、差し引いた額を「定額減税額（所得税）×××円」のように書くことが求められました。[5][7]"
+          ],
+          [
+            "p",
+            "税額が4万円×人数より少ない人は、減税しきれません。その差は市区町村が「調整給付」として現金で払いました。2024年に手に入る税の情報で見込みを立て、差額を1万円単位に切り上げて払う形です。2024年の所得税が確定したあとの2025年には、足りなかった人に「不足額給付」を追加で払い、定額減税の対象にも低所得世帯向けの給付の対象にもならなかった人（たとえば個人事業主の家族として働く事業専従者）には、原則4万円を払いました。[8]"
+          ],
+          [
+            "p",
+            "税をほとんど納めていない世帯には、別の給付がありました。住民税非課税世帯に1世帯7万円（2023年12月から）、住民税の均等割だけを納める世帯と2024年度に新たに非課税になった世帯に1世帯10万円、これらの世帯の18歳以下の子どもに1人5万円です。政府はこれらを、定額減税と一つのまとまりとして2023年12月に発表しました。[8] 2023年12月22日には、低所得者支援と定額減税を補う給付のために、予備費から1兆1,311億円が使われました。調整給付だけの全国の総額は、見つけられませんでした。[9]"
+          ],
+          [
+            "h",
+            "今回：就業者負担軽減支援金"
+          ],
+          [
+            "p",
+            "就業者負担軽減支援金は、2027年4月から2年間、食料品の消費税率を8%から1%に下げるあいだ、消費税1%分の税収の範囲で、働く中低所得の人に所得に応じた現金を年1回払う制度です。2029年度からの本格的な制度までの「つなぎ」とされています。[10][13] 金額と線引きは、法律が成立したあとに政令で決まります。ここでは数字ごとに、法案に書かれたものか、政府が国会で検討中と答えたものか、報道だけのものかを分けます。"
+          ],
+          [
+            "p",
+            "法案に書かれていること。個人単位で、前の年の勤労所得が下限を超え、合計所得が上限以下で、税と社会保険料の負担が一定の基準を超える人が対象です。働いていて負担が現役並みの年金受給者も対象になります。市区町村が受給資格を認定し、認定から2か月以内に振り込みます。公金受取口座を登録していれば申請なしで認定するのが原則ですが、登録率は5割程度です。費用は国が3分の2以上を負担します。[13][14][22]"
+          ],
+          [
+            "p",
+            "検討中（政府の国会答弁）のこと。高市首相は2026年11月13日、1人最大25,000円程度を基本に、16歳未満の子ども1人につき5,000円程度を上乗せし、対象を働く人の5割以上、約3,000万人とする方向で検討していると答えました。[15][16] 片山財務相は11月16日に年収100万〜450万円を「大づかみのイメージ」とし、11月19日には支給が始まる年収を56万円程度とすることを検討すると答えました。[17][18]"
+          ],
+          [
+            "p",
+            "報道だけのこと。10月に政府が「一つの参考」として示した案は、対象約2,000万人、1人平均で年3万円程度、総額で年約6,000億円でした。[19] 初回の支給は2027年秋と報じられています。[20] 2029年度からの本格導入では、共働きで子ども2人の一部の世帯に最大で年27万円、規模は年2.7兆円程度が政府内で必要と見られていると報じられています。いずれも政府の文書にはありません。[21]"
+          ],
+          [
+            "p",
+            "法案の状況（2026年12月4日時点）。法案は11月6日に衆議院を通り、11月11日に参議院の特別委員会に付託されました。参議院の議案情報には、まだ委員会の採決も本会議の採決も載っていません。[23] 文部科学相への問責決議案をめぐって委員会は11月25日から27日まで開かれず、それまでの審議は4日間で約12時間でした。審議は12月2日に再開し、12月4日には、高市首相が出席して6時間の質疑（うち首相は3時間）を行う委員会を12月7日に開くことで与野党が合意しました。採決の日程は決まっていません。会期末は12月12日で、与党内では会期の延長論が出ていると報じられています。[24][25][26] 12月2日の実際の再開と12月4日の合意は、このサイトの{支援金のまとめ|/guides/worker-relief-payment/}が11月30日に確認したあとの動きです。"
+          ],
+          [
+            "h",
+            "計算してみる（例として）"
+          ],
+          [
+            "p",
+            "ここからの数字は、上の数字から計算した例で、予測でも提案でもありません。人口は、総務省統計局の2026年6月1日の確定値、1億2259万8000人（2025年国勢調査が基準）を使います。[12]"
+          ],
+          [
+            "p",
+            "本格導入後の規模として報じられている年2.7兆円を、日本に住む全員で割ると、1人あたり年22,023円、月1,835円です。[12][21] 支援金は全員には配られないので、受け取る人1人あたりの額はこれより大きくなります。"
+          ],
+          [
+            "p",
+            "いま全員に10万円を1回配ると、給付だけで12兆2,598億円（12.26兆円）です。2020年と同じく、事務費は別にかかります。これは年2.7兆円の4.5年分です。2020年に実際に払った12.67兆円は、年2.7兆円の4.7年分、10月の参考案の年約6,000億円なら21年分にあたります。[2][19][21]"
+          ],
+          [
+            "p",
+            "1人あたりで見ると、10万円は、支援金の最大25,000円程度を4年受け取った額です。定額減税の4万円は、その1.6年分です。"
+          ],
+          [
+            "h",
+            "誰が受け取れないか"
+          ],
+          [
+            "p",
+            "2020年の10万円。基準日の2020年4月27日に住民基本台帳に記録されていなかった人は対象外です。基準日より後に生まれた子どもも含まれません。[1]"
+          ],
+          [
+            "p",
+            "2024年の定額減税。日本に住んでいない人（非居住者）と、合計所得金額が1,805万円を超える人は対象外です。[5] 税を納めていない人は減税そのものを受けられず、住民税非課税世帯などへの給付や、2025年の不足額給付で補う形でした。[8]"
+          ],
+          [
+            "p",
+            "就業者負担軽減支援金。前の年の勤労所得が下限に届かない人、合計所得が上限を超える人、税と社会保険料の負担が基準に届かない人は対象外です。失業中の人、病気や障害で働けない人、働いていない年金受給者など、働いていない人は対象になりません。本格導入後は、配偶者の所得が一定額を超える人も外れます。子どもは、働く親への加算として数えられます。法案は、制度の対象にならない低所得の就業者と、病気などで働くことが難しい人への対応を2028年度中に検討して結論を出し、必要なら2029年度以降に措置を講じるとしています。働いていない高齢者などについては、2030年までに結論を出すとしています。[13][14]"
+          ],
+          [
+            "h",
+            "速さと絞り込み"
+          ],
+          [
+            "p",
+            "3つの記録からわかるのは、次のことです。2020年は、対象を絞る1世帯30万円の案から、全員への1人10万円に切り替わりました。それでも口座の確認に時間がかかり、6月26日の時点で払われたのは71.6%で、区によって届く時期に大きな差が出ました。[2][3][4]"
+          ],
+          [
+            "p",
+            "2024年の定額減税は、勤め先の給与計算と市区町村の税の仕組みを使いました。会社員には6月の給与から届き始めましたが、減税しきれない人には調整給付、その見込みが足りなかった人には2025年の不足額給付が続き、支払いは2025年までかかりました。[5][8]"
+          ],
+          [
+            "p",
+            "支援金は、前の年の所得をもとに年1回、認定から2か月以内に払う設計です。公金受取口座を登録していれば申請はいりませんが、登録率は5割程度です。所得が急に減っても、それが支援金に反映されるのは翌年以降です。初回の支給は2027年秋と報じられていて、実際にどれだけの速さで届くかを示すデータは、まだありません。[13][20][22]"
+          ],
+          [
+            "h",
+            "ベーシックインカムとどう違うか"
+          ],
+          [
+            "p",
+            "ベーシックインカム世界ネットワーク（BIEN）は、ベーシックインカムを「資力調査や就労要件なしに、すべての人に個人単位で無条件に支払われる定期的な現金給付」と定義し、5つの特徴を挙げています。[27] 3つを当てはめると、次のとおりです。"
+          ],
+          [
+            "t",
+            "BIENの特徴 | 特別定額給付金（2020年） | 定額減税（2024年） | 就業者負担軽減支援金\n定期的 | いいえ：1回 | いいえ：1回 | はい：年1回\n現金 | はい | 一部：減税で、引ききれない分だけ現金 | はい\n個人単位 | いいえ：世帯主が受け取る | いいえ：納税者が扶養親族の分も受ける | はい（本格導入後は配偶者の所得による制限）\n普遍的 | ほぼ：住民登録のある全員 | いいえ：納税者とその扶養親族で、所得1,805万円以下 | いいえ：所得の下限と上限のあいだの、働く人\n無条件 | はい | いいえ：税を納めていること | いいえ：勤労所得と一定の負担があること"
+          ],
+          [
+            "p",
+            "支援金のような給付付き税額控除がベーシックインカムとどう違うかは、アメリカやイギリスの例とともに{給付付き税額控除のエッセイ|/essays/refundable-tax-credit-vs-basic-income/}で、全員に毎月配ると費用がいくらになるかは{日本のベーシックインカムの費用のエッセイ|/essays/japan-basic-income-cost/}で見ています。"
+          ],
+          [
+            "h",
+            "データでわからないこと"
+          ],
+          [
+            "p",
+            "支援金の金額、所得の下限と上限、対象の人数は、まだ決まっていません。本格導入後の年2.7兆円や最大27万円は報道で、政府の文書にはありません。法案が会期中に成立するかどうかもわかりません。調整給付と不足額給付に全国でいくら払われ、何人が受け取ったかの総額は見つけられず、定額減税で勤め先や市区町村にかかった事務の費用も、全国の数字は見当たりません。2020年の10万円と2024年の減税が家計や景気に与えた効果は、別々の研究がそれぞれの方法で測っていて、同じものさしでは比べられません。1人あたりの計算は全員で割った平均で、実際に受け取る人の額ではありません。このエッセイの数字は、出典と日付とともに{japan-payments-2026.json|/japan-payments-2026.json}にまとめています。"
+          ]
+        ],
+        "en": [
+          [
+            "p",
+            "“Is there no cash payment for everyone this time?” Since autumn 2026 many people in Japan have been asking. On this site’s {roundup of national benefits|/guides/japan-benefits-2026/}, a uniform cash payment to everyone is listed as not decided and not planned. What the Diet is debating instead is the {Worker Burden Relief Payment|/guides/worker-relief-payment/}, paid every year to people in work according to their income. This essay sets three approaches side by side: the 2020 Special Cash Payment (¥100,000 a person), the 2024 flat tax cut (¥40,000 a person) and the Worker Burden Relief Payment, comparing how each pays, what it costs, how long it takes and who is left out. It makes no recommendation, and every figure has a source."
+          ],
+          [
+            "h",
+            "Why the government says it is not paying everyone the same"
+          ],
+          [
+            "p",
+            "The basic policy on a refundable tax credit, decided by the Cabinet on 5 August 2026, names two aims: to raise take-home pay, in line with income, for low and middle income working-age workers, whose net burden it says needs improving when compared with other countries; and to ease the way income thresholds hold people back from working more. It asks that the public be told clearly that the new scheme, “unlike payments of a uniform amount in past economic packages”, is an income-linked benefit paid every year. It is individual-based, includes single people, and is to be fully introduced in FY2029.[10]"
+          ],
+          [
+            "p",
+            "A uniform payment had already been dropped. The ¥20,000 a person (¥40,000 for children and for adults in households exempt from residence tax) that the ruling parties promised in the 2025 upper house election “will not be carried out”, according to the coalition agreement between the LDP and Nippon Ishin no Kai of 20 October 2025.[11] The interim report of the Social Security National Council in 2026 also records the view that a quick flat payment should be made instead of a temporary cut in the consumption tax on food.[10] As of 4 December 2026 no uniform cash payment to everyone has been decided or proposed by the government."
+          ],
+          [
+            "h",
+            "The three side by side"
+          ],
+          [
+            "t",
+            " | Special Cash Payment (2020) | Flat tax cut (2024) | Worker Burden Relief Payment (from FY2027, bill before the Diet)\nForm | Cash, once | Taken off income tax and residence tax, once; what cannot be taken off is paid in cash as an adjustment payment | Cash, once a year (based on the previous year’s income)\nPer person | ¥100,000 | ¥40,000 (¥30,000 income tax + ¥10,000 residence tax) for the taxpayer and each dependant | Up to about ¥25,000, plus about ¥5,000 per child under 16 (under consideration)\nWho | Everyone in the Basic Resident Register on 27 April 2020, foreign residents included | Resident taxpayers with total income of ¥18.05 million or less, and their dependants | 50% or more of workers, about 30 million people (under consideration)\nCost | ¥12.67 trillion paid (budget ¥12.88 trillion, of which ¥145.9 billion administration)[1][2] | Revenue loss estimated at about ¥3.28 trillion (income tax ¥2.30 trillion)[6] | FY2027-28: within the revenue from 1 point of consumption tax; about ¥600 billion a year in the October reference plan, about ¥2.7 trillion a year in the full scheme (both reported)[19][21]\nHow it arrives | Head of household applies, municipality pays into a bank account | Employer deducts it from salaries from June and settles it at the year-end adjustment; municipalities pay the adjustment payment | Municipality certifies and pays within 2 months; first payment in autumn 2027 (reported)"
+          ],
+          [
+            "h",
+            "2020: ¥100,000 for everyone"
+          ],
+          [
+            "p",
+            "The Special Cash Payment paid ¥100,000 once to everyone recorded in the Basic Resident Register on 27 April 2020, foreign residents included. The right to it lay with the head of household, who applied for the whole family; municipalities paid it into a bank account. The budget was ¥12.88 trillion: ¥12.73 trillion for payments and ¥145.9 billion for administration, all paid by the state.[1] Administration was 1.1% of the budget."
+          ],
+          [
+            "p",
+            "The government first planned ¥300,000 per household for households whose income had fallen sharply, then on 16 April 2020 switched to ¥100,000 for everyone.[3] Payments began in May. By 26 June ¥9.12 trillion (71.6%) had been paid, and ¥12.32 trillion by 31 July. The final total was ¥12.67 trillion, 99.7% of what municipalities had planned to pay.[2] Japanese bank accounts were not linked to resident records, so municipalities had to collect and check account numbers one by one.[3] By 30 June, 85% of applicants in Nerima ward in Tokyo had been paid, against 34.5% in Edogawa ward.[4] How the money was spent is the subject of {our essay on the ¥100,000|/essays/japan-special-cash-payment/}."
+          ],
+          [
+            "h",
+            "2024: a flat tax cut of ¥40,000 a person"
+          ],
+          [
+            "p",
+            "The flat tax cut took ¥30,000 off 2024 income tax and ¥10,000 off FY2024 residence tax (the income-based part), ¥40,000 a person in all, counted for the taxpayer and for each spouse or dependant living in the same household (residents only). It covered residents of Japan with total income of ¥18.05 million or less (a salary of up to ¥20 million). It could not exceed the tax due.[5] The Ministry of Finance put the revenue loss at ¥2.30 trillion in income tax and about ¥3.28 trillion with residence tax and the rest.[6] That is about 26% of the ¥12.67 trillion paid in 2020."
+          ],
+          [
+            "p",
+            "For employees, the cut was made by the employer. From the first salary paid on or after 1 June 2024 it was taken off the income tax withheld each month, then settled at the year-end adjustment. Payslips had to show the amount deducted.[5][7]"
+          ],
+          [
+            "p",
+            "People whose tax was smaller than ¥40,000 times the number of people counted could not get the full cut. Municipalities paid the difference in cash as an adjustment payment, estimated from the tax information available in 2024 and rounded up to the next ¥10,000. In 2025, once 2024 tax was final, a shortfall payment went to people who had received too little, and people who fell outside both the tax cut and the low-income household payments (for example family members working in a sole trader’s business) received ¥40,000 as a rule.[8]"
+          ],
+          [
+            "p",
+            "Households that paid little or no tax got separate payments: ¥70,000 per household exempt from residence tax (from December 2023), ¥100,000 per household paying only the flat per-capita part of residence tax or newly exempt in FY2024, and ¥50,000 for each child aged 18 or under in these households. The government announced these together with the tax cut, as one package, in December 2023.[8] On 22 December 2023 the Cabinet released ¥1.13 trillion from the reserve fund for low-income support and the payments supplementing the tax cut. A national total for the adjustment payment alone could not be found.[9]"
+          ],
+          [
+            "h",
+            "This time: the Worker Burden Relief Payment"
+          ],
+          [
+            "p",
+            "The Worker Burden Relief Payment would pay cash once a year, in line with income, to low and middle income people in work, for the two years from April 2027 in which the consumption tax on food is cut from 8% to 1%, within the revenue from 1 point of consumption tax. It is described as a bridge to the full scheme from FY2029.[10][13] Amounts and thresholds will be set by cabinet order after the law passes. Below, each figure is marked as in the bill, under consideration (the government’s answers in the Diet) or reported only."
+          ],
+          [
+            "p",
+            "In the bill: eligibility is individual. A person qualifies if their earned income in the previous year was above a floor, their total income was at or below a ceiling and the taxes and social insurance contributions they paid were above a set level. Pensioners who work and pay as much as working-age people are included. The municipality certifies eligibility and pays within 2 months of certification. People with a registered public-funds receipt account are, as a rule, certified without applying, but only about 50% of people have registered one. The state pays at least two-thirds of the cost.[13][14][22]"
+          ],
+          [
+            "p",
+            "Under consideration: on 13 November 2026 Prime Minister Takaichi said the government was considering up to about ¥25,000 a person as the base, about ¥5,000 more per child under 16, and coverage of 50% or more of workers, about 30 million people.[15][16] On 16 November Finance Minister Katayama gave incomes of ¥1 million to ¥4.5 million as a “rough image”, and on 19 November said a floor of about ¥560,000 a year would be considered.[17][18]"
+          ],
+          [
+            "p",
+            "Reported only: the “one reference” plan the government showed in October covered about 20 million people, about ¥30,000 a person on average and about ¥600 billion a year in all.[19] The first payment has been reported for autumn 2027.[20] For the full scheme from FY2029, up to ¥270,000 a year for some dual-earner couples with two children, and about ¥2.7 trillion a year in all, are reported to be seen as needed within the government. None of these is in a government document.[21]"
+          ],
+          [
+            "p",
+            "Where the bill stands (4 December 2026): it passed the House of Representatives on 6 November and was referred to a special committee of the House of Councillors on 11 November. The upper house’s bill record shows no committee or plenary vote yet.[23] Over the censure motion against the education minister, the committee did not sit from 25 to 27 November, after about 12 hours of debate over four days. Debate resumed on 2 December, and on 4 December the ruling and opposition sides agreed to hold a committee session on 7 December with six hours of questions, three of them with Prime Minister Takaichi. No vote date has been set. The session ends on 12 December, and extending it is reported to be under discussion in the ruling camp.[24][25][26] The actual resumption on 2 December and the agreement of 4 December came after the last check of this site’s {guide to the payment|/guides/worker-relief-payment/} on 30 November."
+          ],
+          [
+            "h",
+            "Some arithmetic (illustrations)"
+          ],
+          [
+            "p",
+            "The figures in this section are illustrations computed from the figures above, not forecasts or proposals. Population is the Statistics Bureau’s final estimate for 1 June 2026, 122,598,000 (122.6 million, on the 2025 census basis).[12]"
+          ],
+          [
+            "p",
+            "Spread over everyone living in Japan, the ¥2.7 trillion a year reported for the full scheme comes to ¥22,023 a person a year, or ¥1,835 a month.[12][21] The payment does not go to everyone, so the amount per recipient is larger."
+          ],
+          [
+            "p",
+            "Paying ¥100,000 once to everyone today would cost ¥12.26 trillion in payments alone; as in 2020, administration would come on top. That equals 4.5 years of the ¥2.7 trillion full scheme. The ¥12.67 trillion actually paid in 2020 equals 4.7 years of the full scheme, or 21 years of the October reference plan’s ¥600 billion a year.[2][19][21]"
+          ],
+          [
+            "p",
+            "Per person, ¥100,000 is what a worker on the maximum of about ¥25,000 would receive over 4 years. The ¥40,000 tax cut equals 1.6 years of it."
+          ],
+          [
+            "h",
+            "Who is left out"
+          ],
+          [
+            "p",
+            "The 2020 payment: anyone not recorded in the Basic Resident Register on 27 April 2020, including children born after that date.[1]"
+          ],
+          [
+            "p",
+            "The 2024 tax cut: non-residents, and people with total income above ¥18.05 million.[5] People who paid no tax got nothing from the cut itself; they were covered, if at all, by the payments to households exempt from residence tax and, in 2025, by the shortfall payment.[8]"
+          ],
+          [
+            "p",
+            "The Worker Burden Relief Payment: people whose earned income in the previous year was below the floor, whose total income was above the ceiling, or whose tax and social insurance burden was below the set level. People not in work, such as the unemployed, people unable to work because of illness or disability, and pensioners who do not work, are not covered. In the full scheme, people whose spouse earns more than a set amount drop out as well. Children count only as an add-on for a working parent. The bill says the government will reach a conclusion within FY2028 on low-income workers and people unable to work because of illness who fall outside the payment, and take measures from FY2029 if needed; for older people and others who are not working, it will reach a conclusion by 2030.[13][14]"
+          ],
+          [
+            "h",
+            "Speed and targeting"
+          ],
+          [
+            "p",
+            "The record shows the following. In 2020 a targeted plan of ¥300,000 per household gave way to ¥100,000 for everyone. Even so, checking bank accounts took time: by 26 June only 71.6% had been paid, and the timing varied widely between wards.[2][3][4]"
+          ],
+          [
+            "p",
+            "The 2024 tax cut ran through employers’ payrolls and municipal tax systems. Employees began to see it in their June salaries, but people who could not get the full cut needed the adjustment payment, and those whose estimate fell short needed the shortfall payment in 2025, so payments ran into 2025.[5][8]"
+          ],
+          [
+            "p",
+            "The relief payment is designed to pay once a year, based on the previous year’s income, within 2 months of certification. Registered accounts remove the need to apply, but only about 50% of people have one. A sudden fall in income reaches the payment only in a later year. The first payment is reported for autumn 2027, and there are no data yet on how fast it actually arrives.[13][20][22]"
+          ],
+          [
+            "h",
+            "How this differs from a basic income"
+          ],
+          [
+            "p",
+            "The Basic Income Earth Network (BIEN) defines a basic income as “a periodic cash payment unconditionally delivered to all on an individual basis, without means-test or work requirement”, and lists five characteristics.[27] Applied to the three:"
+          ],
+          [
+            "t",
+            "BIEN characteristic | Special Cash Payment (2020) | Flat tax cut (2024) | Worker Burden Relief Payment\nPeriodic | No: once | No: once | Yes: once a year\nCash | Yes | Partly: a tax cut, with cash only for what could not be taken off | Yes\nIndividual | No: paid to the head of household | No: the taxpayer receives it for dependants too | Yes (in the full scheme, limited by the spouse’s income)\nUniversal | Almost: everyone registered as a resident | No: taxpayers and their dependants, income up to ¥18.05 million | No: people in work between an income floor and a ceiling\nUnconditional | Yes | No: you must pay tax | No: earned income and a minimum burden required"
+          ],
+          [
+            "p",
+            "How refundable tax credits such as this payment differ from a basic income, with examples from the US and the UK, is covered in {our essay on refundable tax credits|/essays/refundable-tax-credit-vs-basic-income/}; what paying everyone every month would cost is in {What would a basic income cost Japan?|/essays/japan-basic-income-cost/}"
+          ],
+          [
+            "h",
+            "What the data can’t tell us"
+          ],
+          [
+            "p",
+            "The amounts of the relief payment, its income floor and ceiling, and the number of people it will reach are not yet decided. The ¥2.7 trillion a year and the maximum of ¥270,000 for the full scheme are press reports, not in any government document. Whether the bill passes in this session is not known. National totals for what was paid, and to how many people, through the adjustment and shortfall payments could not be found, nor national figures for what the tax cut cost employers and municipalities to administer. The effects of the 2020 payment and the 2024 tax cut on households and the economy were measured by different studies in different ways and cannot be compared on one scale. The per-person figures are averages over everyone, not what any recipient gets. The figures in this essay, with their sources and dates, are in {japan-payments-2026.json|/japan-payments-2026.json}."
+          ]
+        ],
+        "zh": [
+          [
+            "p",
+            "“这次没有发给所有人的统一给付金吗？”从2026年秋天起，日本有不少人这样问。在本站的{日本国家给付金汇总|/guides/japan-benefits-2026/}中，发给全体国民的统一现金给付被列为“未定、无计划”。国会正在审议的，是按收入每年发给在职者的{就业者负担减轻支援金|/guides/worker-relief-payment/}。本文把三种做法并排比较：2020年的特别定额给付金（每人10万日元）、2024年的定额减税（每人4万日元）和就业者负担减轻支援金，看它们怎么发、花多少钱、多久到账、谁拿不到。本文不提出主张或建议，每个数字都注明出处。"
+          ],
+          [
+            "h",
+            "政府如何解释不统一发放"
+          ],
+          [
+            "p",
+            "2026年8月5日内阁会议决定的“可退还税收抵免”基本方针列出两个目的：一是按收入提高中低收入在职劳动者的实际到手收入，方针认为与其他国家相比，他们的净负担率需要改善；二是缓解所谓“年收入墙”造成的少干活现象。方针要求向国民清楚说明，新制度“不同于以往经济对策中按统一金额发放的给付”，是每年持续发放、与收入挂钩的细致给付。它以个人为单位，包括单身者，计划在2029财年全面实施。[10]"
+          ],
+          [
+            "p",
+            "统一发放的方案在此之前就已取消。执政党在2025年参议院选举中承诺的每人2万日元（儿童和免缴住民税家庭的成年人为4万日元），按照自民党与日本维新会2025年10月20日的联合执政协议“不予实施”。[11] 2026年社会保障国民会议的中期总结中，也记录了应尽快发放定额给付、而不是临时下调食品消费税的意见。[10] 截至2026年12月4日，政府没有决定、也没有提出向全体国民统一发放现金。"
+          ],
+          [
+            "h",
+            "三者并列"
+          ],
+          [
+            "t",
+            " | 特别定额给付金（2020年） | 定额减税（2024年） | 就业者负担减轻支援金（2027财年起，法案审议中）\n形式 | 现金，一次 | 从所得税和住民税中扣减一次；扣不完的部分以调整给付（现金）发放 | 现金，每年一次（按上一年收入）\n每人金额 | 10万日元 | 4万日元（所得税3万日元＋住民税1万日元），按本人和抚养亲属人数计 | 最多约25,000日元，16岁以下子女每人约5,000日元（研究中）\n对象 | 2020年4月27日登记在居民基本台账上的所有人（包括外国籍居民） | 合计所得1,805万日元以下的居民纳税人及其抚养亲属 | 在职者的50%以上，约3,000万人（研究中）\n费用 | 实际发放12.67万亿日元（预算12.88万亿日元，其中事务费1,458亿日元）[1][2] | 预计减收约3.284万亿日元（所得税2.302万亿日元）[6] | 2027—2028财年在消费税1个百分点税收范围内；10月参考方案每年约6,000亿日元，全面实施后每年约2.7万亿日元（均为报道）[19][21]\n发放方式 | 户主申请，市区町村汇款 | 雇主从6月起在工资中扣减，年终调整时结算；调整给付由市区町村发放 | 市区町村认定后2个月内汇款；首次发放为2027年秋（报道）"
+          ],
+          [
+            "h",
+            "2020年：人人10万日元"
+          ],
+          [
+            "p",
+            "特别定额给付金向2020年4月27日登记在居民基本台账上的所有人（包括外国籍居民）一次性发放每人10万日元。领取权属于户主，由户主为全家统一申请，市区町村汇入银行账户。预算为12.88万亿日元，其中给付12.73万亿日元、事务费1,458亿日元，全部由国家负担。[1] 事务费相当于预算的1.1%。"
+          ],
+          [
+            "p",
+            "政府最初计划向收入大幅减少的家庭每户发放30万日元，2020年4月16日改为人人10万日元。[3] 汇款从5月开始，到6月26日发放了9.12万亿日元（71.6%），到7月31日发放了12.32万亿日元。最终发放12.67万亿日元，为各市区町村计划额的99.7%。[2] 日本的银行账户没有与居民记录相连，市区町村只能逐一收集并核对账号。[3] 到6月30日，东京都练马区已有85%的申请人收到钱，江户川区只有34.5%。[4] 这笔钱花在了哪里，见{关于10万日元给付金的文章|/essays/japan-special-cash-payment/}。"
+          ],
+          [
+            "h",
+            "2024年：每人4万日元的定额减税"
+          ],
+          [
+            "p",
+            "定额减税从2024年所得税中扣减3万日元，从2024财年住民税（所得部分）中扣减1万日元，合计每人4万日元，本人之外，同住的配偶和抚养亲属（均限居民）也各计一份。对象是合计所得1,805万日元以下（仅有工资时年收入2,000万日元以下）的日本居民，扣减额不超过应纳税额。[5] 财务省预计所得税减收2.302万亿日元，连同住民税等合计约3.284万亿日元。[6] 约为2020年实际发放的12.67万亿日元的26%。"
+          ],
+          [
+            "p",
+            "对于工薪族，减税由雇主执行：从2024年6月1日以后首次支付的工资起，在每月代扣的所得税中扣减，年终调整时结算。工资单上必须写明实际扣减的金额。[5][7]"
+          ],
+          [
+            "p",
+            "税额少于“4万日元×人数”的人无法全部享受减税，差额由市区町村以“调整给付”形式发放现金：根据2024年可获得的税务信息估算，差额向上取整到1万日元。2025年所得税确定后，又向不足的人追加发放“不足额给付”；既不在定额减税范围内、也不属于低收入家庭给付对象的人（例如在个体经营者家中工作的家属），原则上领取4万日元。[8]"
+          ],
+          [
+            "p",
+            "几乎不纳税的家庭另有给付：免缴住民税家庭每户7万日元（2023年12月起），只缴住民税均等部分的家庭和2024财年新免税的家庭每户10万日元，这些家庭中18岁以下的子女每人加5万日元。政府在2023年12月把这些与定额减税作为一揽子措施一起公布。[8] 2023年12月22日，内阁从预备费中拨出1.131万亿日元，用于低收入者支援和补充定额减税的给付。未能找到仅调整给付一项的全国总额。[9]"
+          ],
+          [
+            "h",
+            "这一次：就业者负担减轻支援金"
+          ],
+          [
+            "p",
+            "就业者负担减轻支援金是在2027年4月起两年内食品消费税从8%降到1%期间，在消费税1个百分点税收的范围内，按收入每年一次向中低收入在职者发放现金的制度，被定位为通向2029财年全面制度的“过渡”。[10][13] 金额和界线将在法律通过后由政令规定。下面把每个数字分为写在法案里的、政府在国会答辩中称正在研究的、以及只见于报道的三类。"
+          ],
+          [
+            "p",
+            "法案中写明的：以个人为单位，上一年劳动所得超过下限、合计所得不超过上限、税和社会保险费负担超过一定标准的人为对象。在工作且负担与在职年龄人群相当的养老金领取者也包括在内。市区町村认定资格，认定后2个月内汇款。登记了公金领取账户的人原则上无需申请即可认定，但登记率只有约5成。国家负担三分之二以上的费用。[13][14][22]"
+          ],
+          [
+            "p",
+            "研究中的（政府国会答辩）：高市首相2026年11月13日表示，正朝着以每人最多约25,000日元为基础、16岁以下子女每人加约5,000日元、对象为在职者的5成以上（约3,000万人）的方向研究。[15][16] 片山财务大臣11月16日把年收入100万至450万日元作为“大致印象”，11月19日表示将研究把开始发放的年收入定为约56万日元。[17][18]"
+          ],
+          [
+            "p",
+            "只见于报道的：政府10月作为“一个参考”提出的方案，对象约2,000万人，平均每人每年约3万日元，总额每年约6,000亿日元。[19] 据报道，首次发放在2027年秋。[20] 另据报道，2029财年全面实施后，部分双职工、两个孩子的家庭每年最多可领27万日元，政府内部认为规模需要每年约2.7万亿日元。这些都不在政府文件中。[21]"
+          ],
+          [
+            "p",
+            "法案进展（截至2026年12月4日）：法案于11月6日在众议院通过，11月11日交付参议院特别委员会。参议院的议案信息中尚无委员会或全体会议表决的记录。[23] 因围绕文部科学大臣问责决议案的对立，委员会11月25日至27日未开会，此前四天共审议约12小时。审议于12月2日恢复；12月4日朝野商定，12月7日召开委员会，质询6小时，其中3小时由高市首相出席。表决日期尚未确定。会期到12月12日结束，据报道执政阵营内出现了延长会期的意见。[24][25][26] 12月2日的实际恢复和12月4日的商定，都发生在本站{支援金指南|/guides/worker-relief-payment/}11月30日核对之后。"
+          ],
+          [
+            "h",
+            "算一算（示例）"
+          ],
+          [
+            "p",
+            "本节数字是根据上文数字计算的示例，不是预测，也不是建议。人口采用总务省统计局2026年6月1日的确定值122,598,000人（以2025年人口普查为基准）。[12]"
+          ],
+          [
+            "p",
+            "把报道中全面实施后每年约2.7万亿日元的规模平摊到日本所有居民身上，每人每年22,023日元，每月1,835日元。[12][21] 支援金并不发给所有人，所以每位领取者的金额会更高。"
+          ],
+          [
+            "p",
+            "如果现在给每个人发一次10万日元，仅给付就要12.26万亿日元，和2020年一样，事务费另计。这相当于每年2.7万亿日元的4.5年。2020年实际发放的12.67万亿日元相当于全面制度的4.7年，或10月参考方案每年约6,000亿日元的21年。[2][19][21]"
+          ],
+          [
+            "p",
+            "按人头算，10万日元相当于领取最多约25,000日元的劳动者4年的金额；定额减税的4万日元相当于1.6年。"
+          ],
+          [
+            "h",
+            "谁拿不到"
+          ],
+          [
+            "p",
+            "2020年的10万日元：基准日2020年4月27日未登记在居民基本台账上的人，包括在那之后出生的孩子。[1]"
+          ],
+          [
+            "p",
+            "2024年的定额减税：非居民，以及合计所得超过1,805万日元的人。[5] 不纳税的人得不到减税本身，只能靠免缴住民税家庭的给付和2025年的不足额给付来补。[8]"
+          ],
+          [
+            "p",
+            "就业者负担减轻支援金：上一年劳动所得低于下限、合计所得高于上限，或税和社会保险费负担低于标准的人。不工作的人，例如失业者、因病或残疾无法工作的人、不工作的养老金领取者，都不在对象之内。全面实施后，配偶收入超过一定金额的人也被排除。子女只作为对在职父母的加算计入。法案规定，对于不在制度对象内的低收入劳动者和因病等难以就业的人，政府将在2028财年内得出结论，必要时从2029财年起采取措施；对于不工作的老年人等，在2030年前得出结论。[13][14]"
+          ],
+          [
+            "h",
+            "速度与精准"
+          ],
+          [
+            "p",
+            "从记录可以看到：2020年，针对性的每户30万日元方案让位于人人10万日元，但核对账户仍然费时，到6月26日只发放了71.6%，各区到账时间差别很大。[2][3][4]"
+          ],
+          [
+            "p",
+            "2024年的定额减税借助雇主的工资核算和市区町村的税务系统。工薪族从6月工资起开始受益，但扣不完的人需要调整给付，估算不足的人又需要2025年的不足额给付，发放一直持续到2025年。[5][8]"
+          ],
+          [
+            "p",
+            "支援金的设计是按上一年收入每年发放一次，认定后2个月内到账。登记账户的人无需申请，但登记率只有约5成。收入骤降要到以后的年份才会反映在支援金上。据报道首次发放在2027年秋，目前还没有关于实际到账速度的数据。[13][20][22]"
+          ],
+          [
+            "h",
+            "与基本收入有何不同"
+          ],
+          [
+            "p",
+            "基本收入地球网络（BIEN）把基本收入定义为“无需经济状况调查或工作要求，以个人为单位无条件发给所有人的定期现金给付”，并列出五个特征。[27] 套用到三者上："
+          ],
+          [
+            "t",
+            "BIEN的特征 | 特别定额给付金（2020年） | 定额减税（2024年） | 就业者负担减轻支援金\n定期 | 否：一次 | 否：一次 | 是：每年一次\n现金 | 是 | 部分：减税，只有扣不完的部分发现金 | 是\n个人 | 否：发给户主 | 否：纳税人连同抚养亲属的份额一起享受 | 是（全面实施后受配偶收入限制）\n普遍 | 几乎：所有登记居民 | 否：纳税人及其抚养亲属，所得1,805万日元以下 | 否：收入在上下限之间的在职者\n无条件 | 是 | 否：须纳税 | 否：须有劳动所得和一定负担"
+          ],
+          [
+            "p",
+            "像支援金这样的可退还税收抵免与基本收入有何不同，以及美国和英国的例子，见{关于可退还税收抵免的文章|/essays/refundable-tax-credit-vs-basic-income/}；每月发给所有人要花多少钱，见{在日本给每个人发基本收入，要花多少钱？|/essays/japan-basic-income-cost/}"
+          ],
+          [
+            "h",
+            "数据无法告诉我们的"
+          ],
+          [
+            "p",
+            "支援金的金额、收入下限和上限以及覆盖人数都尚未确定。全面实施后每年2.7万亿日元和最多27万日元来自报道，不在政府文件中。法案能否在本届会期内通过也未可知。未能找到调整给付和不足额给付在全国发了多少钱、发给多少人的总数，也没有找到定额减税给雇主和市区町村带来的事务成本的全国数字。2020年的10万日元和2024年的减税对家庭和经济的影响由不同研究以不同方法衡量，无法用同一把尺子比较。人均数字是除以全体人口的平均值，不是任何领取者实际拿到的金额。本文的数字及其出处和日期收录在{japan-payments-2026.json|/japan-payments-2026.json}。"
+          ]
+        ],
+        "hi": [
+          [
+            "p",
+            "“क्या इस बार सबको मिलने वाला एक जैसा नकद भुगतान नहीं है?” 2026 की शरद से जापान में बहुत से लोग यह पूछ रहे हैं। इस साइट के {राष्ट्रीय भुगतानों के सारांश|/guides/japan-benefits-2026/} में सभी नागरिकों को एक जैसा नकद भुगतान “तय नहीं, योजना नहीं” के रूप में दर्ज है। संसद में इसकी जगह {कामगारों के बोझ में राहत का भुगतान|/guides/worker-relief-payment/} पर बहस हो रही है, जो काम करने वालों को उनकी आय के हिसाब से हर साल मिलेगा। यह निबंध तीन तरीक़ों को साथ रखता है: 2020 का विशेष नकद भुगतान (हर व्यक्ति को 1,00,000 येन), 2024 की एकमुश्त टैक्स कटौती (हर व्यक्ति 40,000 येन) और यह नया भुगतान; और देखता है कि हर एक कैसे दिया गया, कितना ख़र्च हुआ, कितना समय लगा और कौन छूट गया। इसमें कोई सिफ़ारिश नहीं है, और हर आंकड़े का स्रोत दिया गया है।"
+          ],
+          [
+            "h",
+            "सरकार सबको एक जैसा न देने की क्या वजह बताती है"
+          ],
+          [
+            "p",
+            "5 अगस्त 2026 को मंत्रिमंडल ने रिफ़ंडेबल टैक्स क्रेडिट पर जो बुनियादी नीति तय की, उसमें दो लक्ष्य हैं: कम और मध्यम आय वाले कामकाजी उम्र के कामगारों की हाथ में आने वाली आय उनकी आय के हिसाब से बढ़ाना, जिनका शुद्ध बोझ नीति के अनुसार दूसरे देशों की तुलना में सुधारने की ज़रूरत है; और आय की उन सीमाओं का असर घटाना जो लोगों को ज़्यादा काम करने से रोकती हैं। नीति कहती है कि लोगों को साफ़ बताया जाए कि नई व्यवस्था “पिछले आर्थिक पैकेजों में एक जैसी रकम वाले भुगतानों से अलग” है, यानी हर साल आय से जुड़ा भुगतान। यह व्यक्तिगत आधार पर है, अकेले रहने वाले भी शामिल हैं, और पूरी व्यवस्था वित्त वर्ष 2029 में आएगी।[10]"
+          ],
+          [
+            "p",
+            "एक जैसा भुगतान उससे पहले ही हटा दिया गया था। 2025 के ऊपरी सदन के चुनाव में सत्तारूढ़ दलों ने हर व्यक्ति को 20,000 येन (बच्चों और आवासीय कर से छूट वाले घरों के वयस्कों को 40,000 येन) का वादा किया था; 20 अक्टूबर 2025 के LDP और निप्पॉन इशिन नो काई के गठबंधन समझौते के अनुसार यह “लागू नहीं किया जाएगा”।[11] 2026 में सामाजिक सुरक्षा राष्ट्रीय परिषद की अंतरिम रिपोर्ट में यह राय भी दर्ज है कि खाने पर उपभोग कर अस्थायी रूप से घटाने के बजाय जल्दी एक तय रकम का भुगतान किया जाए।[10] 4 दिसंबर 2026 तक सरकार ने सभी को एक जैसा नकद भुगतान न तय किया है, न प्रस्तावित।"
+          ],
+          [
+            "h",
+            "तीनों साथ-साथ"
+          ],
+          [
+            "t",
+            " | विशेष नकद भुगतान (2020) | एकमुश्त टैक्स कटौती (2024) | कामगार राहत भुगतान (वित्त वर्ष 2027 से, विधेयक संसद में)\nरूप | नकद, एक बार | आयकर और आवासीय कर से एक बार कटौती; जो न कट सके वह समायोजन भुगतान के रूप में नकद | नकद, साल में एक बार (पिछले साल की आय पर)\nप्रति व्यक्ति | 1,00,000 येन | 40,000 येन (30,000 आयकर + 10,000 आवासीय कर), करदाता और हर आश्रित के लिए | लगभग 25,000 येन तक, 16 साल से कम हर बच्चे पर लगभग 5,000 येन (विचाराधीन)\nकिसे | 27 अप्रैल 2020 को निवासी रजिस्टर में दर्ज सभी लोग, विदेशी निवासी भी | 18.05 मिलियन येन तक कुल आय वाले निवासी करदाता और उनके आश्रित | 50% या ज़्यादा कामगार, लगभग 3 करोड़ लोग (विचाराधीन)\nलागत | 12.67 ट्रिलियन येन दिए गए (बजट 12.88 ट्रिलियन येन, इसमें 145.9 अरब येन प्रशासन)[1][2] | अनुमानित राजस्व हानि लगभग 3.28 ट्रिलियन येन (आयकर 2.30 ट्रिलियन येन)[6] | वित्त वर्ष 2027-28: उपभोग कर के 1 अंक के राजस्व के भीतर; अक्टूबर की संदर्भ योजना में साल में लगभग 600 अरब येन, पूरी व्यवस्था में साल में लगभग 2.7 ट्रिलियन येन (दोनों रिपोर्ट)[19][21]\nकैसे पहुँचता है | परिवार का मुखिया आवेदन करता है, नगरपालिका बैंक खाते में भेजती है | नियोक्ता जून से वेतन में घटाता है और साल के अंत के समायोजन में हिसाब करता है; समायोजन भुगतान नगरपालिका देती है | नगरपालिका प्रमाणित करती है और 2 महीने में भुगतान करती है; पहला भुगतान 2027 की शरद में (रिपोर्ट)"
+          ],
+          [
+            "h",
+            "2020: सबको 1,00,000 येन"
+          ],
+          [
+            "p",
+            "विशेष नकद भुगतान में 27 अप्रैल 2020 को बुनियादी निवासी रजिस्टर में दर्ज हर व्यक्ति को, विदेशी निवासियों समेत, एक बार 1,00,000 येन मिले। इसका हक़ परिवार के मुखिया का था, जिसने पूरे परिवार के लिए आवेदन किया; नगरपालिकाओं ने पैसा बैंक खाते में भेजा। बजट 12.88 ट्रिलियन येन था: 12.73 ट्रिलियन भुगतान के लिए और 145.9 अरब येन प्रशासन के लिए, पूरा केंद्र सरकार ने चुकाया।[1] प्रशासन बजट का 1.1% था।"
+          ],
+          [
+            "p",
+            "सरकार ने पहले उन घरों को 3,00,000 येन प्रति घर देने की योजना बनाई थी जिनकी आय बहुत गिर गई थी, फिर 16 अप्रैल 2020 को इसे सबके लिए 1,00,000 येन कर दिया।[3] भुगतान मई में शुरू हुए। 26 जून तक 9.12 ट्रिलियन येन (71.6%) और 31 जुलाई तक 12.32 ट्रिलियन येन दिए जा चुके थे। अंतिम कुल 12.67 ट्रिलियन येन रहा, नगरपालिकाओं की योजना का 99.7%।[2] जापान में बैंक खाते निवासी रिकॉर्ड से जुड़े नहीं थे, इसलिए नगरपालिकाओं को खाता नंबर एक-एक करके जुटाने और जाँचने पड़े।[3] 30 जून तक टोक्यो के नेरिमा वार्ड में 85% आवेदकों को पैसा मिल चुका था, जबकि एदोगावा वार्ड में 34.5% को।[4] यह पैसा कहाँ ख़र्च हुआ, यह {1,00,000 येन वाले निबंध|/essays/japan-special-cash-payment/} में है।"
+          ],
+          [
+            "h",
+            "2024: हर व्यक्ति 40,000 येन की टैक्स कटौती"
+          ],
+          [
+            "p",
+            "एकमुश्त टैक्स कटौती में 2024 के आयकर से 30,000 येन और वित्त वर्ष 2024 के आवासीय कर (आय वाले हिस्से) से 10,000 येन घटाए गए, कुल 40,000 येन प्रति व्यक्ति; यह करदाता के अलावा साथ रहने वाले जीवनसाथी और हर आश्रित (सिर्फ़ निवासी) के लिए भी गिना गया। यह उन निवासियों के लिए था जिनकी कुल आय 18.05 मिलियन येन तक थी (सिर्फ़ वेतन हो तो 20 मिलियन येन तक), और कटौती देय कर से ज़्यादा नहीं हो सकती थी।[5] वित्त मंत्रालय ने राजस्व हानि आयकर में 2.30 ट्रिलियन येन और आवासीय कर आदि मिलाकर लगभग 3.28 ट्रिलियन येन आँकी।[6] यह 2020 में दिए गए 12.67 ट्रिलियन येन का लगभग 26% है।"
+          ],
+          [
+            "p",
+            "कर्मचारियों के लिए कटौती नियोक्ता ने की। 1 जून 2024 या उसके बाद दिए गए पहले वेतन से यह हर महीने काटे जाने वाले आयकर से घटाई गई और साल के अंत के समायोजन में हिसाब किया गया। वेतन पर्ची में घटाई गई रकम दिखाना ज़रूरी था।[5][7]"
+          ],
+          [
+            "p",
+            "जिनका कर गिने गए लोगों की संख्या गुणा 40,000 येन से कम था, उन्हें पूरी कटौती नहीं मिल सकी। नगरपालिकाओं ने यह अंतर समायोजन भुगतान के रूप में नकद दिया, 2024 में मिली कर जानकारी से अनुमान लगाकर और अगले 10,000 येन तक बढ़ाकर। 2025 में, जब 2024 का कर तय हो गया, जिन्हें कम मिला था उन्हें कमी का भुगतान मिला, और जो न कटौती में आए न कम आय वाले घरों के भुगतानों में (जैसे किसी एकल कारोबारी के कारोबार में काम करने वाले परिवारजन), उन्हें आम तौर पर 40,000 येन मिले।[8]"
+          ],
+          [
+            "p",
+            "जो घर कम या कोई कर नहीं देते थे, उनके लिए अलग भुगतान थे: आवासीय कर से छूट वाले हर घर को 70,000 येन (दिसंबर 2023 से), सिर्फ़ आवासीय कर का तय प्रति-व्यक्ति हिस्सा देने वाले या वित्त वर्ष 2024 में नए छूट वाले हर घर को 1,00,000 येन, और ऐसे घरों में 18 साल या कम उम्र के हर बच्चे पर 50,000 येन। सरकार ने इन्हें दिसंबर 2023 में टैक्स कटौती के साथ एक पैकेज के रूप में घोषित किया।[8] 22 दिसंबर 2023 को मंत्रिमंडल ने कम आय वालों की मदद और कटौती को पूरा करने वाले भुगतानों के लिए आरक्षित निधि से 1.13 ट्रिलियन येन जारी किए। सिर्फ़ समायोजन भुगतान का राष्ट्रीय कुल नहीं मिल सका।[9]"
+          ],
+          [
+            "h",
+            "इस बार: कामगार राहत भुगतान"
+          ],
+          [
+            "p",
+            "कामगारों के बोझ में राहत का भुगतान, अप्रैल 2027 से उन दो सालों के लिए जब खाने पर उपभोग कर 8% से घटकर 1% होगा, उपभोग कर के 1 अंक के राजस्व के भीतर, कम और मध्यम आय वाले कामगारों को आय के हिसाब से साल में एक बार नकद देगा। इसे वित्त वर्ष 2029 की पूरी व्यवस्था तक का पुल बताया गया है।[10][13] रकम और सीमाएँ क़ानून पास होने के बाद सरकारी आदेश से तय होंगी। नीचे हर आंकड़े के साथ लिखा है कि वह विधेयक में है, विचाराधीन है (संसद में सरकार के जवाब) या सिर्फ़ रिपोर्ट हुआ है।"
+          ],
+          [
+            "p",
+            "विधेयक में: पात्रता व्यक्तिगत है। व्यक्ति पात्र है अगर पिछले साल की कमाई एक निचली सीमा से ऊपर हो, कुल आय एक ऊपरी सीमा तक हो, और चुकाया गया कर और सामाजिक बीमा अंशदान एक तय स्तर से ज़्यादा हो। जो पेंशनभोगी काम करते हैं और कामकाजी उम्र के लोगों जितना चुकाते हैं, वे भी शामिल हैं। नगरपालिका पात्रता प्रमाणित करती है और प्रमाणन के 2 महीने के भीतर भुगतान करती है। जिनका सार्वजनिक भुगतान पाने का खाता पंजीकृत है, उन्हें आम तौर पर बिना आवेदन प्रमाणित किया जाता है, पर लगभग 50% लोगों ने ही खाता पंजीकृत किया है। केंद्र सरकार कम से कम दो-तिहाई लागत देती है।[13][14][22]"
+          ],
+          [
+            "p",
+            "विचाराधीन: 13 नवंबर 2026 को प्रधानमंत्री ताकाइची ने कहा कि सरकार आधार के रूप में प्रति व्यक्ति लगभग 25,000 येन तक, 16 साल से कम हर बच्चे पर लगभग 5,000 येन अतिरिक्त, और 50% या ज़्यादा कामगारों यानी लगभग 3 करोड़ लोगों को शामिल करने पर विचार कर रही है।[15][16] 16 नवंबर को वित्त मंत्री कातायामा ने 1 मिलियन से 4.5 मिलियन येन (10 से 45 लाख येन) की आय को “मोटा अंदाज़ा” बताया, और 19 नवंबर को कहा कि साल में लगभग 5,60,000 येन की निचली सीमा पर विचार होगा।[17][18]"
+          ],
+          [
+            "p",
+            "सिर्फ़ रिपोर्ट: अक्टूबर में सरकार की “एक संदर्भ” योजना में लगभग 2 करोड़ लोग, औसतन प्रति व्यक्ति साल में लगभग 30,000 येन और कुल साल में लगभग 600 अरब येन थे।[19] पहला भुगतान 2027 की शरद में बताया गया है।[20] वित्त वर्ष 2029 की पूरी व्यवस्था के लिए, दो बच्चों वाले कुछ दोहरी कमाई वाले दंपतियों को साल में 2,70,000 येन तक, और कुल साल में लगभग 2.7 ट्रिलियन येन, सरकार के भीतर ज़रूरी माने जाने की रिपोर्ट है। इनमें से कोई भी सरकारी दस्तावेज़ में नहीं है।[21]"
+          ],
+          [
+            "p",
+            "विधेयक कहाँ है (4 दिसंबर 2026): 6 नवंबर को प्रतिनिधि सभा से पास हुआ और 11 नवंबर को पार्षद सभा की विशेष समिति को भेजा गया। पार्षद सभा के विधेयक रिकॉर्ड में अभी कोई समिति या पूर्ण सदन का मतदान नहीं है।[23] शिक्षा मंत्री के ख़िलाफ़ निंदा प्रस्ताव के विवाद के कारण समिति 25 से 27 नवंबर तक नहीं बैठी; उससे पहले चार दिनों में लगभग 12 घंटे बहस हुई थी। बहस 2 दिसंबर को फिर शुरू हुई, और 4 दिसंबर को सत्ता और विपक्ष ने 7 दिसंबर को समिति की बैठक पर सहमति दी, जिसमें 6 घंटे सवाल होंगे, उनमें 3 घंटे प्रधानमंत्री ताकाइची मौजूद रहेंगी। मतदान की तारीख़ तय नहीं है। सत्र 12 दिसंबर को ख़त्म होता है, और रिपोर्ट के अनुसार सत्तारूढ़ खेमे में सत्र बढ़ाने पर चर्चा है।[24][25][26] 2 दिसंबर को बहस का असल में फिर शुरू होना और 4 दिसंबर का समझौता इस साइट की {भुगतान वाली गाइड|/guides/worker-relief-payment/} की 30 नवंबर की आख़िरी जाँच के बाद हुए।"
+          ],
+          [
+            "h",
+            "कुछ हिसाब (उदाहरण)"
+          ],
+          [
+            "p",
+            "इस हिस्से के आंकड़े ऊपर के आंकड़ों से निकाले गए उदाहरण हैं, पूर्वानुमान या प्रस्ताव नहीं। आबादी सांख्यिकी ब्यूरो का 1 जून 2026 का अंतिम अनुमान है: 122,598,000, यानी लगभग 122.6 मिलियन (2025 की जनगणना के आधार पर)।[12]"
+          ],
+          [
+            "p",
+            "पूरी व्यवस्था के लिए रिपोर्ट हुए साल के 2.7 ट्रिलियन येन को जापान में रहने वाले हर व्यक्ति पर बाँटें तो साल में 22,023 येन, यानी महीने में 1,835 येन प्रति व्यक्ति बनते हैं।[12][21] भुगतान सबको नहीं मिलता, इसलिए पाने वाले हर व्यक्ति की रकम इससे ज़्यादा होगी।"
+          ],
+          [
+            "p",
+            "आज सबको एक बार 1,00,000 येन देने पर सिर्फ़ भुगतान में 12.26 ट्रिलियन येन लगेंगे; 2020 की तरह प्रशासन का ख़र्च अलग होगा। यह 2.7 ट्रिलियन येन वाली पूरी व्यवस्था के 4.5 साल के बराबर है। 2020 में सच में दिए गए 12.67 ट्रिलियन येन पूरी व्यवस्था के 4.7 साल, या अक्टूबर की संदर्भ योजना के साल के 600 अरब येन के 21 साल के बराबर हैं।[2][19][21]"
+          ],
+          [
+            "p",
+            "प्रति व्यक्ति देखें तो 1,00,000 येन उतना है जितना लगभग 25,000 येन की अधिकतम रकम पाने वाला कामगार 4 साल में पाएगा। 40,000 येन की टैक्स कटौती उसके 1.6 साल के बराबर है।"
+          ],
+          [
+            "h",
+            "कौन छूटता है"
+          ],
+          [
+            "p",
+            "2020 का भुगतान: हर वह व्यक्ति जो 27 अप्रैल 2020 को बुनियादी निवासी रजिस्टर में दर्ज नहीं था, उस तारीख़ के बाद पैदा हुए बच्चे भी।[1]"
+          ],
+          [
+            "p",
+            "2024 की टैक्स कटौती: अनिवासी, और 18.05 मिलियन येन से ज़्यादा कुल आय वाले लोग।[5] जो कोई कर नहीं देते थे उन्हें कटौती से कुछ नहीं मिला; उनकी भरपाई, अगर हुई, तो आवासीय कर से छूट वाले घरों के भुगतानों से और 2025 में कमी के भुगतान से हुई।[8]"
+          ],
+          [
+            "p",
+            "कामगार राहत भुगतान: जिनकी पिछले साल की कमाई निचली सीमा से कम थी, जिनकी कुल आय ऊपरी सीमा से ज़्यादा थी, या जिनका कर और सामाजिक बीमा का बोझ तय स्तर से कम था। जो काम नहीं करते, जैसे बेरोज़गार, बीमारी या विकलांगता के कारण काम न कर पाने वाले, और काम न करने वाले पेंशनभोगी, वे शामिल नहीं हैं। पूरी व्यवस्था में जिनके जीवनसाथी की कमाई तय रकम से ज़्यादा है, वे भी बाहर होंगे। बच्चे सिर्फ़ काम करने वाले माता-पिता के अतिरिक्त हिस्से के रूप में गिने जाते हैं। विधेयक कहता है कि सरकार इस भुगतान से बाहर रहने वाले कम आय वाले कामगारों और बीमारी आदि से काम न कर पाने वालों पर वित्त वर्ष 2028 के भीतर निष्कर्ष निकालेगी और ज़रूरत हो तो वित्त वर्ष 2029 से क़दम उठाएगी; काम न करने वाले बुज़ुर्गों आदि पर 2030 तक निष्कर्ष निकालेगी।[13][14]"
+          ],
+          [
+            "h",
+            "गति और लक्ष्य"
+          ],
+          [
+            "p",
+            "रिकॉर्ड यह दिखाता है। 2020 में प्रति घर 3,00,000 येन की लक्षित योजना की जगह सबके लिए 1,00,000 येन आए। फिर भी बैंक खाते जाँचने में समय लगा: 26 जून तक सिर्फ़ 71.6% दिया गया था, और वार्डों के बीच समय में बड़ा फ़र्क़ था।[2][3][4]"
+          ],
+          [
+            "p",
+            "2024 की टैक्स कटौती नियोक्ताओं के वेतन हिसाब और नगरपालिकाओं की कर व्यवस्था से चली। कर्मचारियों को जून के वेतन से इसका असर दिखने लगा, लेकिन जिन्हें पूरी कटौती नहीं मिल सकी उन्हें समायोजन भुगतान चाहिए था, और जिनका अनुमान कम पड़ा उन्हें 2025 में कमी का भुगतान, इसलिए भुगतान 2025 तक चले।[5][8]"
+          ],
+          [
+            "p",
+            "राहत भुगतान का ढाँचा यह है कि पिछले साल की आय के आधार पर साल में एक बार, प्रमाणन के 2 महीने के भीतर भुगतान हो। पंजीकृत खाते से आवेदन की ज़रूरत नहीं रहती, पर लगभग 50% लोगों के पास ही ऐसा खाता है। आय अचानक गिरे तो उसका असर भुगतान पर किसी बाद के साल में ही आता है। पहला भुगतान 2027 की शरद में बताया गया है, और यह असल में कितनी जल्दी पहुँचता है, इसका अभी कोई आंकड़ा नहीं है।[13][20][22]"
+          ],
+          [
+            "h",
+            "यह बेसिक इनकम से कैसे अलग है"
+          ],
+          [
+            "p",
+            "बेसिक इनकम अर्थ नेटवर्क (BIEN) बेसिक इनकम को “एक नियमित नकद भुगतान जो साधन-जाँच या काम की शर्त के बिना, बिना शर्त, सभी को व्यक्तिगत आधार पर दिया जाए” के रूप में परिभाषित करता है और पाँच विशेषताएँ बताता है।[27] तीनों पर लागू करें तो:"
+          ],
+          [
+            "t",
+            "BIEN की विशेषता | विशेष नकद भुगतान (2020) | टैक्स कटौती (2024) | कामगार राहत भुगतान\nनियमित | नहीं: एक बार | नहीं: एक बार | हाँ: साल में एक बार\nनकद | हाँ | आंशिक: टैक्स कटौती, नकद सिर्फ़ उतना जो न कट सके | हाँ\nव्यक्तिगत | नहीं: परिवार के मुखिया को | नहीं: करदाता आश्रितों का हिस्सा भी पाता है | हाँ (पूरी व्यवस्था में जीवनसाथी की आय से सीमित)\nसार्वभौमिक | लगभग: हर पंजीकृत निवासी | नहीं: करदाता और उनके आश्रित, आय 18.05 मिलियन येन तक | नहीं: निचली और ऊपरी आय सीमा के बीच काम करने वाले\nबिना शर्त | हाँ | नहीं: कर देना ज़रूरी | नहीं: कमाई और न्यूनतम बोझ ज़रूरी"
+          ],
+          [
+            "p",
+            "इस भुगतान जैसे रिफ़ंडेबल टैक्स क्रेडिट बेसिक इनकम से कैसे अलग हैं, अमेरिका और ब्रिटेन के उदाहरणों के साथ, यह {रिफ़ंडेबल टैक्स क्रेडिट वाले निबंध|/essays/refundable-tax-credit-vs-basic-income/} में है; सबको हर महीने देने का ख़र्च {जापान में सबको बेसिक इनकम देने का ख़र्च कितना?|/essays/japan-basic-income-cost/} में है।"
+          ],
+          [
+            "h",
+            "आंकड़े क्या नहीं बता सकते"
+          ],
+          [
+            "p",
+            "राहत भुगतान की रकम, उसकी निचली और ऊपरी आय सीमा, और वह कितने लोगों तक पहुँचेगा, यह अभी तय नहीं है। पूरी व्यवस्था के लिए साल के 2.7 ट्रिलियन येन और अधिकतम 2,70,000 येन अख़बारों की रिपोर्ट हैं, किसी सरकारी दस्तावेज़ में नहीं। विधेयक इस सत्र में पास होगा या नहीं, यह पता नहीं। समायोजन और कमी के भुगतानों में कुल कितना और कितने लोगों को दिया गया, इसके राष्ट्रीय आंकड़े नहीं मिले, और न ही यह कि टैक्स कटौती चलाने में नियोक्ताओं और नगरपालिकाओं का कितना ख़र्च हुआ। 2020 के भुगतान और 2024 की कटौती का घरों और अर्थव्यवस्था पर असर अलग-अलग अध्ययनों ने अलग-अलग तरीक़ों से मापा है, जिन्हें एक पैमाने पर नहीं रखा जा सकता। प्रति व्यक्ति आंकड़े सब पर बाँटा गया औसत हैं, किसी पाने वाले की असली रकम नहीं। इस निबंध के आंकड़े, स्रोत और तारीख़ के साथ, {japan-payments-2026.json|/japan-payments-2026.json} में हैं।"
+          ]
+        ],
+        "es": [
+          [
+            "p",
+            "«¿Esta vez no hay un pago en efectivo para todos?». Desde el otoño de 2026 mucha gente en Japón se lo pregunta. En el {resumen de ayudas nacionales|/guides/japan-benefits-2026/} de este sitio, un pago uniforme en efectivo para todos figura como no decidido y no previsto. Lo que debate la Dieta es otra cosa: el {Pago de Alivio de la Carga para Trabajadores|/guides/worker-relief-payment/}, que se pagaría cada año a quienes trabajan según sus ingresos. Este ensayo pone lado a lado tres enfoques: el Pago Especial en Efectivo de 2020 (100.000 ¥ por persona), la rebaja fiscal fija de 2024 (40.000 ¥ por persona) y el nuevo pago, y compara cómo paga cada uno, cuánto cuesta, cuánto tarda y a quién deja fuera. No hace recomendaciones, y cada cifra tiene su fuente."
+          ],
+          [
+            "h",
+            "Por qué el Gobierno dice que no paga lo mismo a todos"
+          ],
+          [
+            "p",
+            "La política básica sobre un crédito fiscal reembolsable, aprobada por el Consejo de Ministros el 5 de agosto de 2026, fija dos objetivos: aumentar, según sus ingresos, la renta disponible de los trabajadores en edad laboral con ingresos bajos y medios, cuya carga neta, dice, debe mejorar en comparación con otros países; y suavizar el efecto de los umbrales de ingresos que frenan a la gente a trabajar más. Pide explicar con claridad que el nuevo sistema, «a diferencia de los pagos de una cantidad uniforme de los paquetes económicos anteriores», es una prestación ligada a los ingresos que se paga cada año. Es individual, incluye a quienes viven solos y se implantará del todo en el año fiscal 2029.[10]"
+          ],
+          [
+            "p",
+            "El pago uniforme ya se había abandonado. Los 20.000 ¥ por persona (40.000 ¥ para niños y para adultos de hogares exentos del impuesto de residencia) que los partidos de gobierno prometieron en las elecciones a la cámara alta de 2025 «no se llevarán a cabo», según el acuerdo de coalición entre el PLD y Nippon Ishin no Kai del 20 de octubre de 2025.[11] El informe intermedio del Consejo Nacional de Seguridad Social de 2026 recoge también la opinión de que debía hacerse pronto un pago fijo en lugar de una rebaja temporal del impuesto al consumo sobre los alimentos.[10] A 4 de diciembre de 2026, el Gobierno no ha decidido ni propuesto ningún pago uniforme en efectivo para todos."
+          ],
+          [
+            "h",
+            "Los tres, lado a lado"
+          ],
+          [
+            "t",
+            " | Pago Especial en Efectivo (2020) | Rebaja fiscal fija (2024) | Pago de Alivio para Trabajadores (desde el año fiscal 2027, proyecto de ley en la Dieta)\nForma | Efectivo, una vez | Se descuenta una vez del impuesto sobre la renta y del de residencia; lo que no se puede descontar se paga en efectivo como pago de ajuste | Efectivo, una vez al año (según los ingresos del año anterior)\nPor persona | 100.000 ¥ | 40.000 ¥ (30.000 ¥ de renta + 10.000 ¥ de residencia) por el contribuyente y por cada dependiente | Hasta unos 25.000 ¥, más unos 5.000 ¥ por hijo menor de 16 años (en estudio)\nQuién | Todas las personas inscritas en el registro de residentes el 27 de abril de 2020, también extranjeros | Contribuyentes residentes con ingresos totales de hasta 18,05 millones de ¥ y sus dependientes | El 50% o más de los trabajadores, unos 30 millones de personas (en estudio)\nCoste | 12,67 billones de ¥ pagados (presupuesto de 12,88 billones, de ellos 145.900 millones de administración)[1][2] | Pérdida de recaudación estimada en unos 3,28 billones de ¥ (2,30 billones en el impuesto sobre la renta)[6] | Años fiscales 2027-28: dentro de la recaudación de 1 punto del impuesto al consumo; unos 600.000 millones de ¥ al año en el plan de referencia de octubre y unos 2,7 billones al año en el sistema completo (ambos según la prensa)[19][21]\nCómo llega | El cabeza de familia lo solicita y el municipio lo ingresa en una cuenta | El empleador lo descuenta del salario desde junio y lo liquida en el ajuste de fin de año; el municipio paga el pago de ajuste | El municipio certifica y paga en 2 meses; primer pago en otoño de 2027 (según la prensa)"
+          ],
+          [
+            "h",
+            "2020: 100.000 ¥ para todos"
+          ],
+          [
+            "p",
+            "El Pago Especial en Efectivo dio una vez 100.000 ¥ a cada persona inscrita en el registro básico de residentes el 27 de abril de 2020, incluidos los residentes extranjeros. El derecho correspondía al cabeza de familia, que lo solicitaba para todo el hogar; los municipios lo ingresaban en una cuenta bancaria. El presupuesto fue de 12,88 billones de ¥: 12,73 billones para los pagos y 145.900 millones para la administración, todo a cargo del Estado.[1] La administración supuso el 1,1% del presupuesto."
+          ],
+          [
+            "p",
+            "El Gobierno planeó primero 300.000 ¥ por hogar para los hogares cuyos ingresos habían caído mucho, y el 16 de abril de 2020 pasó a 100.000 ¥ para todos.[3] Los pagos empezaron en mayo. Al 26 de junio se habían pagado 9,12 billones de ¥ (el 71,6%) y al 31 de julio, 12,32 billones. El total final fue de 12,67 billones, el 99,7% de lo que los municipios tenían previsto.[2] En Japón las cuentas bancarias no estaban vinculadas a los registros de residentes, así que los municipios tuvieron que reunir y comprobar los números de cuenta uno a uno.[3] Al 30 de junio había cobrado el 85% de los solicitantes en el distrito de Nerima, en Tokio, frente al 34,5% en el de Edogawa.[4] En qué se gastó el dinero lo vemos en {nuestro ensayo sobre los 100.000 ¥|/essays/japan-special-cash-payment/}."
+          ],
+          [
+            "h",
+            "2024: una rebaja fiscal fija de 40.000 ¥ por persona"
+          ],
+          [
+            "p",
+            "La rebaja fiscal fija restó 30.000 ¥ del impuesto sobre la renta de 2024 y 10.000 ¥ del impuesto de residencia del año fiscal 2024 (la parte según ingresos), 40.000 ¥ por persona, contando al contribuyente y a cada cónyuge o dependiente del mismo hogar (solo residentes). Se aplicó a residentes en Japón con ingresos totales de hasta 18,05 millones de ¥ (un salario de hasta 20 millones) y no podía superar el impuesto debido.[5] El Ministerio de Finanzas estimó la pérdida de recaudación en 2,30 billones de ¥ en el impuesto sobre la renta y unos 3,28 billones con el de residencia y otros.[6] Es alrededor del 26% de los 12,67 billones pagados en 2020."
+          ],
+          [
+            "p",
+            "Para los asalariados, la rebaja la aplicó el empleador. Desde el primer salario pagado a partir del 1 de junio de 2024 se descontó cada mes de la retención del impuesto sobre la renta y se liquidó en el ajuste de fin de año. Las nóminas tenían que mostrar la cantidad descontada.[5][7]"
+          ],
+          [
+            "p",
+            "Quienes pagaban menos impuesto que 40.000 ¥ por el número de personas contadas no podían recibir la rebaja completa. Los municipios pagaron la diferencia en efectivo como pago de ajuste, estimada con la información fiscal disponible en 2024 y redondeada al alza a los 10.000 ¥ siguientes. En 2025, ya fijado el impuesto de 2024, hubo un pago por la diferencia a quienes recibieron de menos, y quienes no entraban ni en la rebaja ni en los pagos a hogares de bajos ingresos (por ejemplo, familiares que trabajan en el negocio de un autónomo) recibieron, como regla, 40.000 ¥.[8]"
+          ],
+          [
+            "p",
+            "Los hogares que pagaban poco o ningún impuesto recibieron pagos aparte: 70.000 ¥ por hogar exento del impuesto de residencia (desde diciembre de 2023), 100.000 ¥ por hogar que solo paga la cuota fija por persona de ese impuesto o que quedó exento en el año fiscal 2024, y 50.000 ¥ por cada hijo de 18 años o menos en esos hogares. El Gobierno los anunció junto con la rebaja, como un solo paquete, en diciembre de 2023.[8] El 22 de diciembre de 2023 el Consejo de Ministros liberó 1,13 billones de ¥ del fondo de reserva para el apoyo a bajos ingresos y los pagos que completan la rebaja. No se encontró un total nacional del pago de ajuste por separado.[9]"
+          ],
+          [
+            "h",
+            "Esta vez: el Pago de Alivio para Trabajadores"
+          ],
+          [
+            "p",
+            "El Pago de Alivio de la Carga para Trabajadores pagaría en efectivo una vez al año, según los ingresos, a quienes trabajan con ingresos bajos y medios, durante los dos años desde abril de 2027 en que el impuesto al consumo sobre los alimentos baja del 8% al 1%, dentro de la recaudación de 1 punto de ese impuesto. Se presenta como un puente hacia el sistema completo del año fiscal 2029.[10][13] Las cuantías y los umbrales se fijarán por decreto una vez aprobada la ley. Abajo se indica si cada cifra figura en el proyecto de ley, está en estudio (respuestas del Gobierno en la Dieta) o solo la ha publicado la prensa."
+          ],
+          [
+            "p",
+            "En el proyecto de ley: el derecho es individual. Una persona cumple si sus ingresos del trabajo del año anterior superaron un mínimo, sus ingresos totales no pasaron de un máximo y los impuestos y cotizaciones sociales que pagó superaron un nivel fijado. Se incluyen los pensionistas que trabajan y pagan tanto como la población en edad laboral. El municipio certifica el derecho y paga en los 2 meses siguientes. Quienes tienen registrada una cuenta para cobrar fondos públicos quedan certificados, como regla, sin solicitarlo, pero solo un 50% aproximado de la población la ha registrado. El Estado paga al menos dos tercios del coste.[13][14][22]"
+          ],
+          [
+            "p",
+            "En estudio: el 13 de noviembre de 2026 la primera ministra Takaichi dijo que se estudiaban hasta unos 25.000 ¥ por persona como base, unos 5.000 ¥ más por hijo menor de 16 años y una cobertura del 50% o más de los trabajadores, unos 30 millones de personas.[15][16] El 16 de noviembre la ministra de Finanzas, Katayama, dio ingresos de 1 a 4,5 millones de ¥ como «idea aproximada», y el 19 de noviembre dijo que se estudiaría un mínimo de unos 560.000 ¥ al año.[17][18]"
+          ],
+          [
+            "p",
+            "Solo según la prensa: el plan «de referencia» que el Gobierno mostró en octubre abarcaba unos 20 millones de personas, unos 30.000 ¥ de media por persona y unos 600.000 millones de ¥ al año en total.[19] El primer pago se ha situado en el otoño de 2027.[20] Para el sistema completo desde el año fiscal 2029 se informa de que dentro del Gobierno se ven necesarios hasta 270.000 ¥ al año para algunas parejas con dos ingresos y dos hijos, y unos 2,7 billones de ¥ al año en total. Nada de esto figura en un documento oficial.[21]"
+          ],
+          [
+            "p",
+            "Dónde está el proyecto (4 de diciembre de 2026): la cámara baja lo aprobó el 6 de noviembre y el 11 de noviembre pasó a una comisión especial de la Cámara de Consejeros, cuyo registro aún no muestra ninguna votación en comisión ni en el pleno.[23] Por la moción de censura contra el ministro de Educación, la comisión no se reunió del 25 al 27 de noviembre, tras unas 12 horas de debate en cuatro días. El debate se reanudó el 2 de diciembre, y el 4 de diciembre gobierno y oposición acordaron una sesión de la comisión el 7 de diciembre con 6 horas de preguntas, 3 de ellas con la primera ministra Takaichi. No hay fecha de votación. El periodo de sesiones termina el 12 de diciembre, y según la prensa en el bloque de gobierno se discute prorrogarlo.[24][25][26] La reanudación efectiva del 2 de diciembre y el acuerdo del 4 de diciembre son posteriores a la última comprobación de la {guía sobre el pago|/guides/worker-relief-payment/} de este sitio, el 30 de noviembre."
+          ],
+          [
+            "h",
+            "Algunas cuentas (ilustraciones)"
+          ],
+          [
+            "p",
+            "Las cifras de esta sección son ilustraciones calculadas a partir de las anteriores, no previsiones ni propuestas. La población es la estimación definitiva de la Oficina de Estadística para el 1 de junio de 2026: 122.598.000 personas (122,6 millones, base del censo de 2025).[12]"
+          ],
+          [
+            "p",
+            "Repartidos entre todos los que viven en Japón, los 2,7 billones de ¥ al año atribuidos al sistema completo dan 22.023 ¥ por persona al año, o 1.835 ¥ al mes.[12][21] El pago no llega a todos, así que la cantidad por perceptor es mayor."
+          ],
+          [
+            "p",
+            "Pagar hoy 100.000 ¥ una vez a todos costaría 12,26 billones de ¥ solo en pagos; como en 2020, la administración iría aparte. Equivale a 4,5 años del sistema completo de 2,7 billones. Los 12,67 billones pagados de verdad en 2020 equivalen a 4,7 años del sistema completo, o a 21 años de los 600.000 millones anuales del plan de referencia de octubre.[2][19][21]"
+          ],
+          [
+            "p",
+            "Por persona, 100.000 ¥ es lo que cobraría en 4 años un trabajador con el máximo de unos 25.000 ¥. La rebaja de 40.000 ¥ equivale a 1,6 años de ese máximo."
+          ],
+          [
+            "h",
+            "Quién queda fuera"
+          ],
+          [
+            "p",
+            "El pago de 2020: quien no figuraba en el registro básico de residentes el 27 de abril de 2020, incluidos los nacidos después de esa fecha.[1]"
+          ],
+          [
+            "p",
+            "La rebaja de 2024: los no residentes y las personas con ingresos totales de más de 18,05 millones de ¥.[5] Quien no pagaba impuestos no recibió nada de la rebaja en sí; en su caso, lo cubrieron los pagos a hogares exentos del impuesto de residencia y, en 2025, el pago por la diferencia.[8]"
+          ],
+          [
+            "p",
+            "El Pago de Alivio: quienes tuvieron el año anterior ingresos del trabajo por debajo del mínimo, ingresos totales por encima del máximo o una carga de impuestos y cotizaciones por debajo del nivel fijado. Quienes no trabajan, como los desempleados, quienes no pueden trabajar por enfermedad o discapacidad y los pensionistas que no trabajan, no están cubiertos. En el sistema completo también quedan fuera quienes tienen un cónyuge que gana más de cierta cantidad. Los hijos solo cuentan como un suplemento para el padre o la madre que trabaja. El proyecto dice que el Gobierno llegará a una conclusión dentro del año fiscal 2028 sobre los trabajadores de bajos ingresos y las personas que no pueden trabajar por enfermedad que queden fuera del pago, y tomará medidas desde el año fiscal 2029 si hace falta; sobre las personas mayores y otras que no trabajan, llegará a una conclusión antes de 2030.[13][14]"
+          ],
+          [
+            "h",
+            "Rapidez y focalización"
+          ],
+          [
+            "p",
+            "Los registros muestran lo siguiente. En 2020 un plan focalizado de 300.000 ¥ por hogar dio paso a 100.000 ¥ para todos. Aun así, comprobar las cuentas llevó tiempo: al 26 de junio solo se había pagado el 71,6%, y los plazos variaron mucho entre distritos.[2][3][4]"
+          ],
+          [
+            "p",
+            "La rebaja de 2024 pasó por las nóminas de los empleadores y los sistemas fiscales municipales. Los asalariados la notaron desde el salario de junio, pero quienes no podían recibirla entera necesitaron el pago de ajuste, y aquellos cuyo cálculo se quedó corto, el pago por la diferencia de 2025, de modo que los pagos se prolongaron hasta 2025.[5][8]"
+          ],
+          [
+            "p",
+            "El Pago de Alivio está diseñado para pagarse una vez al año, según los ingresos del año anterior, en los 2 meses siguientes a la certificación. Las cuentas registradas evitan tener que solicitarlo, pero solo un 50% aproximado de la población tiene una. Una caída brusca de ingresos llega al pago solo en un año posterior. El primer pago se sitúa en el otoño de 2027, y aún no hay datos sobre lo rápido que llega en la práctica.[13][20][22]"
+          ],
+          [
+            "h",
+            "En qué se diferencia de una renta básica"
+          ],
+          [
+            "p",
+            "La Red Mundial de Renta Básica (BIEN) define la renta básica como «un pago periódico en efectivo entregado incondicionalmente a todos de forma individual, sin comprobación de recursos ni requisito de trabajo», y enumera cinco características.[27] Aplicadas a los tres:"
+          ],
+          [
+            "t",
+            "Característica de BIEN | Pago Especial (2020) | Rebaja fiscal (2024) | Pago de Alivio para Trabajadores\nPeriódico | No: una vez | No: una vez | Sí: una vez al año\nEn efectivo | Sí | En parte: una rebaja fiscal; efectivo solo por lo que no se pudo descontar | Sí\nIndividual | No: se paga al cabeza de familia | No: el contribuyente lo recibe también por sus dependientes | Sí (en el sistema completo, limitado por los ingresos del cónyuge)\nUniversal | Casi: todos los residentes inscritos | No: contribuyentes y sus dependientes, con ingresos de hasta 18,05 millones de ¥ | No: quienes trabajan con ingresos entre un mínimo y un máximo\nIncondicional | Sí | No: hay que pagar impuestos | No: se exigen ingresos del trabajo y una carga mínima"
+          ],
+          [
+            "p",
+            "En qué se diferencian de una renta básica los créditos fiscales reembolsables como este pago, con ejemplos de Estados Unidos y el Reino Unido, se explica en {nuestro ensayo sobre los créditos fiscales reembolsables|/essays/refundable-tax-credit-vs-basic-income/}; lo que costaría pagar a todos cada mes está en {¿Cuánto le costaría a Japón una renta básica?|/essays/japan-basic-income-cost/}"
+          ],
+          [
+            "h",
+            "Lo que los datos no pueden decirnos"
+          ],
+          [
+            "p",
+            "Las cuantías del Pago de Alivio, su mínimo y su máximo de ingresos y el número de personas a las que llegará aún no están decididos. Los 2,7 billones de ¥ al año y el máximo de 270.000 ¥ del sistema completo son informaciones de prensa, no figuran en ningún documento oficial. No se sabe si la ley se aprobará en este periodo de sesiones. No se encontraron totales nacionales de lo pagado, ni a cuántas personas, con los pagos de ajuste y por la diferencia, ni cifras nacionales de lo que costó a empleadores y municipios administrar la rebaja. Los efectos del pago de 2020 y de la rebaja de 2024 en los hogares y la economía los midieron estudios distintos con métodos distintos, y no pueden compararse con una misma vara. Las cifras por persona son medias sobre toda la población, no lo que cobra ningún perceptor. Las cifras de este ensayo, con sus fuentes y fechas, están en {japan-payments-2026.json|/japan-payments-2026.json}."
+          ]
+        ],
+        "de": [
+          [
+            "p",
+            "„Gibt es diesmal keine Barzahlung für alle?“ Seit dem Herbst 2026 fragen das viele Menschen in Japan. In der {Übersicht über staatliche Leistungen|/guides/japan-benefits-2026/} dieser Website steht eine einheitliche Barzahlung an alle als nicht beschlossen und nicht geplant. Das Parlament berät stattdessen über die {Entlastungszahlung für Erwerbstätige|/guides/worker-relief-payment/}, die Erwerbstätigen jedes Jahr nach ihrem Einkommen gezahlt würde. Dieser Essay stellt drei Ansätze nebeneinander: die Sonderzahlung von 2020 (100.000 ¥ pro Person), die pauschale Steuersenkung von 2024 (40.000 ¥ pro Person) und die neue Zahlung, und vergleicht, wie jede zahlt, was sie kostet, wie lange sie dauert und wer leer ausgeht. Er gibt keine Empfehlung, und jede Zahl ist belegt."
+          ],
+          [
+            "h",
+            "Warum die Regierung nicht allen dasselbe zahlen will"
+          ],
+          [
+            "p",
+            "Die Grundsatzentscheidung zu einer erstattungsfähigen Steuergutschrift, vom Kabinett am 5. August 2026 beschlossen, nennt zwei Ziele: das Nettoeinkommen von Erwerbstätigen im Erwerbsalter mit niedrigem und mittlerem Einkommen nach ihrem Einkommen zu erhöhen, deren Nettobelastung im Vergleich mit anderen Ländern verbessert werden müsse; und zu mildern, dass Einkommensschwellen Menschen davon abhalten, mehr zu arbeiten. Sie verlangt, der Öffentlichkeit klar zu sagen, dass das neue System „anders als Zahlungen eines einheitlichen Betrags in früheren Konjunkturpaketen“ eine jedes Jahr gezahlte, einkommensabhängige Leistung ist. Es gilt pro Person, schließt Alleinstehende ein und soll im Fiskaljahr 2029 voll eingeführt werden.[10]"
+          ],
+          [
+            "p",
+            "Eine einheitliche Zahlung war schon vorher gestrichen worden. Die 20.000 ¥ pro Person (40.000 ¥ für Kinder und für Erwachsene in Haushalten ohne Einwohnersteuer), die die Regierungsparteien bei der Oberhauswahl 2025 versprochen hatten, werden laut Koalitionsvereinbarung von LDP und Nippon Ishin no Kai vom 20. Oktober 2025 „nicht umgesetzt“.[11] Der Zwischenbericht des Nationalen Rats für soziale Sicherheit von 2026 hält auch die Ansicht fest, statt einer befristeten Senkung der Verbrauchsteuer auf Lebensmittel solle rasch eine Pauschalzahlung kommen.[10] Stand 4. Dezember 2026 hat die Regierung keine einheitliche Barzahlung an alle beschlossen oder vorgeschlagen."
+          ],
+          [
+            "h",
+            "Die drei nebeneinander"
+          ],
+          [
+            "t",
+            " | Sonderzahlung (2020) | Pauschale Steuersenkung (2024) | Entlastungszahlung für Erwerbstätige (ab Fiskaljahr 2027, Gesetzentwurf im Parlament)\nForm | Bargeld, einmal | Einmal von Einkommen- und Einwohnersteuer abgezogen; was nicht abgezogen werden kann, als Ausgleichszahlung in bar | Bargeld, einmal im Jahr (nach dem Einkommen des Vorjahres)\nPro Person | 100.000 ¥ | 40.000 ¥ (30.000 ¥ Einkommensteuer + 10.000 ¥ Einwohnersteuer) für Steuerzahler und jede unterhaltene Person | Bis etwa 25.000 ¥, dazu etwa 5.000 ¥ je Kind unter 16 (in Prüfung)\nWer | Alle am 27. April 2020 im Einwohnerregister Erfassten, auch Ausländer | Ansässige Steuerzahler mit Gesamteinkommen bis 18,05 Mio. ¥ und ihre Angehörigen | 50 % oder mehr der Erwerbstätigen, etwa 30 Millionen Menschen (in Prüfung)\nKosten | 12,67 Billionen ¥ ausgezahlt (Budget 12,88 Billionen, davon 145,9 Mrd. Verwaltung)[1][2] | Geschätzte Mindereinnahmen etwa 3,28 Billionen ¥ (Einkommensteuer 2,30 Billionen)[6] | Fiskaljahre 2027-28: im Rahmen der Einnahmen aus 1 Punkt Verbrauchsteuer; etwa 600 Mrd. ¥ im Jahr im Referenzplan vom Oktober, etwa 2,7 Billionen ¥ im Jahr im vollen System (beides Presseberichte)[19][21]\nWie es ankommt | Haushaltsvorstand beantragt, Gemeinde überweist | Arbeitgeber zieht es ab Juni vom Lohn ab und rechnet beim Jahresausgleich ab; die Ausgleichszahlung leistet die Gemeinde | Gemeinde stellt fest und zahlt binnen 2 Monaten; erste Zahlung im Herbst 2027 (Presseberichte)"
+          ],
+          [
+            "h",
+            "2020: 100.000 ¥ für alle"
+          ],
+          [
+            "p",
+            "Die Sonderzahlung gab jeder Person, die am 27. April 2020 im Basis-Einwohnerregister erfasst war, ausländische Einwohner eingeschlossen, einmal 100.000 ¥. Der Anspruch lag beim Haushaltsvorstand, der für die ganze Familie beantragte; die Gemeinden überwiesen auf ein Bankkonto. Das Budget betrug 12,88 Billionen ¥: 12,73 Billionen für die Zahlungen und 145,9 Mrd. für die Verwaltung, alles vom Staat getragen.[1] Die Verwaltung machte 1,1 % des Budgets aus."
+          ],
+          [
+            "p",
+            "Die Regierung plante zunächst 300.000 ¥ pro Haushalt für Haushalte mit stark gesunkenem Einkommen und stellte am 16. April 2020 auf 100.000 ¥ für alle um.[3] Die Zahlungen begannen im Mai. Bis 26. Juni waren 9,12 Billionen ¥ (71,6 %) ausgezahlt, bis 31. Juli 12,32 Billionen. Am Ende waren es 12,67 Billionen, 99,7 % dessen, was die Gemeinden eingeplant hatten.[2] In Japan waren Bankkonten nicht mit den Einwohnerdaten verknüpft, daher mussten die Gemeinden die Kontonummern einzeln sammeln und prüfen.[3] Bis 30. Juni hatten im Tokioter Bezirk Nerima 85 % der Antragsteller ihr Geld, in Edogawa 34,5 %.[4] Wofür das Geld ausgegeben wurde, steht in {unserem Essay über die 100.000 ¥|/essays/japan-special-cash-payment/}."
+          ],
+          [
+            "h",
+            "2024: eine pauschale Steuersenkung von 40.000 ¥ pro Person"
+          ],
+          [
+            "p",
+            "Die pauschale Steuersenkung zog 30.000 ¥ von der Einkommensteuer 2024 und 10.000 ¥ von der Einwohnersteuer des Fiskaljahrs 2024 (einkommensabhängiger Teil) ab, 40.000 ¥ pro Person, gezählt für den Steuerzahler und jeden im Haushalt lebenden Ehepartner oder Angehörigen (nur Ansässige). Sie galt für in Japan Ansässige mit einem Gesamteinkommen bis 18,05 Mio. ¥ (Gehalt bis 20 Mio. ¥) und durfte die geschuldete Steuer nicht übersteigen.[5] Das Finanzministerium schätzte die Mindereinnahmen auf 2,30 Billionen ¥ bei der Einkommensteuer und etwa 3,28 Billionen mit Einwohnersteuer und Übrigem.[6] Das sind etwa 26 % der 2020 gezahlten 12,67 Billionen."
+          ],
+          [
+            "p",
+            "Bei Angestellten nahm der Arbeitgeber die Senkung vor. Ab dem ersten nach dem 1. Juni 2024 gezahlten Gehalt wurde sie jeden Monat von der einbehaltenen Einkommensteuer abgezogen und beim Jahresausgleich abgerechnet. Lohnabrechnungen mussten den abgezogenen Betrag ausweisen.[5][7]"
+          ],
+          [
+            "p",
+            "Wer weniger Steuer zahlte als 40.000 ¥ mal die Zahl der gezählten Personen, bekam die Senkung nicht voll. Die Gemeinden zahlten die Differenz als Ausgleichszahlung in bar, geschätzt aus den 2024 verfügbaren Steuerdaten und auf die nächsten 10.000 ¥ aufgerundet. 2025, als die Steuer für 2024 feststand, folgte eine Nachzahlung an alle, die zu wenig bekommen hatten, und wer weder unter die Steuersenkung noch unter die Zahlungen für Haushalte mit niedrigem Einkommen fiel (etwa Angehörige, die im Betrieb eines Selbständigen mitarbeiten), erhielt in der Regel 40.000 ¥.[8]"
+          ],
+          [
+            "p",
+            "Haushalte, die wenig oder keine Steuer zahlten, bekamen eigene Zahlungen: 70.000 ¥ je Haushalt ohne Einwohnersteuer (ab Dezember 2023), 100.000 ¥ je Haushalt, der nur den festen Pro-Kopf-Teil der Einwohnersteuer zahlt oder im Fiskaljahr 2024 neu befreit wurde, und 50.000 ¥ je Kind bis 18 Jahre in diesen Haushalten. Die Regierung kündigte sie im Dezember 2023 zusammen mit der Steuersenkung als ein Paket an.[8] Am 22. Dezember 2023 gab das Kabinett 1,13 Billionen ¥ aus der Reserve für die Unterstützung niedriger Einkommen und die ergänzenden Zahlungen frei. Eine landesweite Summe nur für die Ausgleichszahlung ließ sich nicht finden.[9]"
+          ],
+          [
+            "h",
+            "Diesmal: die Entlastungszahlung für Erwerbstätige"
+          ],
+          [
+            "p",
+            "Die Entlastungszahlung für Erwerbstätige würde Erwerbstätigen mit niedrigem und mittlerem Einkommen einmal im Jahr nach ihrem Einkommen Bargeld zahlen, in den zwei Jahren ab April 2027, in denen die Verbrauchsteuer auf Lebensmittel von 8 % auf 1 % sinkt, im Rahmen der Einnahmen aus 1 Punkt Verbrauchsteuer. Sie gilt als Brücke zum vollen System ab dem Fiskaljahr 2029.[10][13] Beträge und Schwellen werden nach Verabschiedung des Gesetzes per Verordnung festgelegt. Unten steht bei jeder Zahl, ob sie im Gesetzentwurf steht, in Prüfung ist (Antworten der Regierung im Parlament) oder nur berichtet wurde."
+          ],
+          [
+            "p",
+            "Im Gesetzentwurf: Der Anspruch ist individuell. Anspruch hat, wessen Erwerbseinkommen im Vorjahr über einer Untergrenze lag, wessen Gesamteinkommen eine Obergrenze nicht überstieg und wessen Steuern und Sozialabgaben über einem festgelegten Niveau lagen. Rentner, die arbeiten und so viel zahlen wie Menschen im Erwerbsalter, sind eingeschlossen. Die Gemeinde stellt den Anspruch fest und zahlt binnen 2 Monaten. Wer ein Konto für öffentliche Zahlungen registriert hat, wird in der Regel ohne Antrag festgestellt, doch nur etwa 50 % haben eines registriert. Der Staat trägt mindestens zwei Drittel der Kosten.[13][14][22]"
+          ],
+          [
+            "p",
+            "In Prüfung: Am 13. November 2026 sagte Premierministerin Takaichi, geprüft würden bis etwa 25.000 ¥ pro Person als Basis, etwa 5.000 ¥ mehr je Kind unter 16 und eine Abdeckung von 50 % oder mehr der Erwerbstätigen, etwa 30 Millionen Menschen.[15][16] Am 16. November nannte Finanzministerin Katayama Einkommen von 1 bis 4,5 Mio. ¥ als „grobes Bild“, am 19. November sagte sie, eine Untergrenze von etwa 560.000 ¥ im Jahr werde geprüft.[17][18]"
+          ],
+          [
+            "p",
+            "Nur berichtet: Der „Referenz“-Plan, den die Regierung im Oktober zeigte, umfasste etwa 20 Millionen Menschen, im Schnitt etwa 30.000 ¥ pro Person und insgesamt etwa 600 Mrd. ¥ im Jahr.[19] Die erste Zahlung wird für den Herbst 2027 berichtet.[20] Für das volle System ab dem Fiskaljahr 2029 sollen innerhalb der Regierung bis zu 270.000 ¥ im Jahr für manche Doppelverdiener-Paare mit zwei Kindern und insgesamt etwa 2,7 Billionen ¥ im Jahr als nötig gelten. Nichts davon steht in einem Regierungsdokument.[21]"
+          ],
+          [
+            "p",
+            "Wo der Entwurf steht (4. Dezember 2026): Das Unterhaus verabschiedete ihn am 6. November, am 11. November ging er an einen Sonderausschuss des Oberhauses, dessen Aufzeichnung noch keine Abstimmung im Ausschuss oder im Plenum zeigt.[23] Wegen des Misstrauensantrags gegen den Bildungsminister tagte der Ausschuss vom 25. bis 27. November nicht, nach etwa 12 Stunden Beratung an vier Tagen. Die Beratung wurde am 2. Dezember fortgesetzt, und am 4. Dezember einigten sich Regierung und Opposition auf eine Ausschusssitzung am 7. Dezember mit 6 Stunden Fragen, 3 davon mit Premierministerin Takaichi. Ein Abstimmungstermin steht nicht fest. Die Sitzungsperiode endet am 12. Dezember; im Regierungslager wird Berichten zufolge eine Verlängerung erwogen.[24][25][26] Die tatsächliche Wiederaufnahme am 2. Dezember und die Einigung vom 4. Dezember liegen nach der letzten Prüfung des {Leitfadens zur Zahlung|/guides/worker-relief-payment/} dieser Website am 30. November."
+          ],
+          [
+            "h",
+            "Etwas Rechnen (Beispiele)"
+          ],
+          [
+            "p",
+            "Die Zahlen in diesem Abschnitt sind aus den Zahlen oben berechnete Beispiele, keine Prognosen oder Vorschläge. Die Bevölkerung ist die endgültige Schätzung des Statistikamts für den 1. Juni 2026: 122.598.000 Menschen (122,6 Millionen, Basis Volkszählung 2025).[12]"
+          ],
+          [
+            "p",
+            "Auf alle in Japan Lebenden verteilt, ergeben die für das volle System berichteten 2,7 Billionen ¥ im Jahr 22.023 ¥ pro Person und Jahr oder 1.835 ¥ im Monat.[12][21] Die Zahlung geht nicht an alle, der Betrag pro Empfänger ist also höher."
+          ],
+          [
+            "p",
+            "Heute allen einmal 100.000 ¥ zu zahlen, kostete allein an Zahlungen 12,26 Billionen ¥; wie 2020 käme die Verwaltung dazu. Das entspricht 4,5 Jahren des vollen Systems mit 2,7 Billionen. Die 2020 tatsächlich gezahlten 12,67 Billionen entsprechen 4,7 Jahren des vollen Systems oder 21 Jahren der 600 Mrd. im Jahr aus dem Referenzplan vom Oktober.[2][19][21]"
+          ],
+          [
+            "p",
+            "Pro Person sind 100.000 ¥ so viel, wie ein Erwerbstätiger mit dem Höchstbetrag von etwa 25.000 ¥ in 4 Jahren erhielte. Die Steuersenkung von 40.000 ¥ entspricht 1,6 Jahren davon."
+          ],
+          [
+            "h",
+            "Wer leer ausgeht"
+          ],
+          [
+            "p",
+            "Die Zahlung 2020: alle, die am 27. April 2020 nicht im Basis-Einwohnerregister erfasst waren, auch danach geborene Kinder.[1]"
+          ],
+          [
+            "p",
+            "Die Steuersenkung 2024: Nichtansässige und Menschen mit einem Gesamteinkommen über 18,05 Mio. ¥.[5] Wer keine Steuer zahlte, bekam von der Senkung selbst nichts; gedeckt wurde das, wenn überhaupt, durch die Zahlungen an Haushalte ohne Einwohnersteuer und 2025 durch die Nachzahlung.[8]"
+          ],
+          [
+            "p",
+            "Die Entlastungszahlung: wer im Vorjahr ein Erwerbseinkommen unter der Untergrenze, ein Gesamteinkommen über der Obergrenze oder eine Steuer- und Abgabenlast unter dem festgelegten Niveau hatte. Wer nicht erwerbstätig ist, etwa Arbeitslose, Menschen, die wegen Krankheit oder Behinderung nicht arbeiten können, und Rentner ohne Arbeit, ist nicht erfasst. Im vollen System fallen auch Menschen heraus, deren Ehepartner mehr als einen bestimmten Betrag verdient. Kinder zählen nur als Zuschlag für einen erwerbstätigen Elternteil. Der Entwurf sagt, die Regierung werde im Fiskaljahr 2028 zu einem Ergebnis kommen, was mit Geringverdienern und krankheitsbedingt Arbeitsunfähigen geschieht, die nicht unter die Zahlung fallen, und bei Bedarf ab dem Fiskaljahr 2029 Maßnahmen ergreifen; zu Älteren und anderen, die nicht arbeiten, bis 2030.[13][14]"
+          ],
+          [
+            "h",
+            "Tempo und Zielgenauigkeit"
+          ],
+          [
+            "p",
+            "Die Aufzeichnungen zeigen Folgendes. 2020 wich ein gezielter Plan von 300.000 ¥ pro Haushalt den 100.000 ¥ für alle. Trotzdem dauerte die Prüfung der Konten: Bis 26. Juni waren erst 71,6 % gezahlt, und der Zeitpunkt unterschied sich stark zwischen den Bezirken.[2][3][4]"
+          ],
+          [
+            "p",
+            "Die Steuersenkung 2024 lief über die Lohnabrechnung der Arbeitgeber und die Steuersysteme der Gemeinden. Angestellte spürten sie ab dem Junigehalt, doch wer sie nicht voll bekam, brauchte die Ausgleichszahlung, und bei zu niedriger Schätzung die Nachzahlung 2025, sodass die Zahlungen bis 2025 reichten.[5][8]"
+          ],
+          [
+            "p",
+            "Die Entlastungszahlung soll einmal im Jahr nach dem Einkommen des Vorjahres binnen 2 Monaten nach der Feststellung kommen. Registrierte Konten ersparen den Antrag, doch nur etwa 50 % haben eines. Ein plötzlicher Einkommensverlust schlägt sich erst in einem späteren Jahr in der Zahlung nieder. Die erste Zahlung wird für den Herbst 2027 berichtet; wie schnell sie tatsächlich ankommt, dazu gibt es noch keine Daten.[13][20][22]"
+          ],
+          [
+            "h",
+            "Was sie von einem Grundeinkommen unterscheidet"
+          ],
+          [
+            "p",
+            "Das Basic Income Earth Network (BIEN) definiert ein Grundeinkommen als „eine regelmäßige Geldzahlung, die bedingungslos an alle auf individueller Basis geleistet wird, ohne Bedürftigkeitsprüfung oder Arbeitsverpflichtung“, und nennt fünf Merkmale.[27] Auf die drei angewendet:"
+          ],
+          [
+            "t",
+            "BIEN-Merkmal | Sonderzahlung (2020) | Steuersenkung (2024) | Entlastungszahlung für Erwerbstätige\nRegelmäßig | Nein: einmal | Nein: einmal | Ja: einmal im Jahr\nBargeld | Ja | Teilweise: eine Steuersenkung, bar nur, was nicht abgezogen werden konnte | Ja\nIndividuell | Nein: an den Haushaltsvorstand | Nein: der Steuerzahler erhält sie auch für Angehörige | Ja (im vollen System durch das Einkommen des Ehepartners begrenzt)\nUniversell | Fast: alle registrierten Einwohner | Nein: Steuerzahler und Angehörige, Einkommen bis 18,05 Mio. ¥ | Nein: Erwerbstätige zwischen einer Einkommensunter- und -obergrenze\nBedingungslos | Ja | Nein: man muss Steuern zahlen | Nein: Erwerbseinkommen und eine Mindestbelastung nötig"
+          ],
+          [
+            "p",
+            "Wie sich erstattungsfähige Steuergutschriften wie diese Zahlung von einem Grundeinkommen unterscheiden, mit Beispielen aus den USA und Großbritannien, steht in {unserem Essay über erstattungsfähige Steuergutschriften|/essays/refundable-tax-credit-vs-basic-income/}; was es kostete, allen jeden Monat zu zahlen, in {Was würde ein Grundeinkommen Japan kosten?|/essays/japan-basic-income-cost/}"
+          ],
+          [
+            "h",
+            "Was die Daten nicht sagen können"
+          ],
+          [
+            "p",
+            "Die Beträge der Entlastungszahlung, ihre Einkommensunter- und -obergrenze und die Zahl der Empfänger sind noch nicht festgelegt. Die 2,7 Billionen ¥ im Jahr und der Höchstbetrag von 270.000 ¥ für das volle System sind Presseberichte und stehen in keinem Regierungsdokument. Ob das Gesetz in dieser Sitzungsperiode verabschiedet wird, ist offen. Landesweite Summen, wie viel über die Ausgleichs- und Nachzahlungen an wie viele Menschen ging, ließen sich nicht finden, ebenso wenig landesweite Zahlen dazu, was die Steuersenkung Arbeitgeber und Gemeinden an Verwaltung kostete. Die Wirkungen der Zahlung 2020 und der Steuersenkung 2024 auf Haushalte und Wirtschaft wurden von verschiedenen Studien mit verschiedenen Methoden gemessen und lassen sich nicht auf einer Skala vergleichen. Die Pro-Kopf-Zahlen sind Durchschnitte über alle, nicht das, was ein Empfänger bekommt. Die Zahlen dieses Essays stehen mit Quellen und Daten in {japan-payments-2026.json|/japan-payments-2026.json}."
+          ]
+        ],
+        "ar": [
+          [
+            "p",
+            "«أليست هناك هذه المرة دفعة نقدية للجميع؟» منذ خريف 2026 يطرح كثيرون في اليابان هذا السؤال. وفي {ملخص الإعانات الوطنية|/guides/japan-benefits-2026/} على هذا الموقع، تُدرج الدفعة النقدية الموحدة للجميع على أنها غير مقررة وغير مخطط لها. أما ما يناقشه البرلمان فهو {دفعة تخفيف العبء عن العاملين|/guides/worker-relief-payment/}، التي تُدفع كل عام للعاملين بحسب دخلهم. يضع هذا المقال ثلاث طرق جنبًا إلى جنب: الدفعة النقدية الخاصة لعام 2020 (100,000 ين للفرد)، والخفض الضريبي الثابت لعام 2024 (40,000 ين للفرد)، والدفعة الجديدة، ويقارن كيف تُدفع كل منها، وكم تكلّف، وكم تستغرق، ومن يُستبعد منها. لا يقدّم المقال توصيات، ولكل رقم مصدره."
+          ],
+          [
+            "h",
+            "لماذا تقول الحكومة إنها لا تدفع للجميع المبلغ نفسه"
+          ],
+          [
+            "p",
+            "تحدد السياسة الأساسية بشأن الائتمان الضريبي القابل للاسترداد، التي أقرها مجلس الوزراء في 5 أغسطس 2026، هدفين: رفع الدخل الصافي، بحسب الدخل، للعاملين في سن العمل من ذوي الدخل المنخفض والمتوسط، الذين تقول إن عبئهم الصافي يحتاج إلى تحسين مقارنةً بالدول الأخرى؛ وتخفيف أثر عتبات الدخل التي تمنع الناس من العمل أكثر. وتطلب أن يُشرح للجمهور بوضوح أن النظام الجديد، «خلافًا للدفعات ذات المبلغ الموحد في حزم التحفيز السابقة»، إعانة مرتبطة بالدخل تُدفع كل عام. وهو فردي، ويشمل من يعيشون بمفردهم، ويُطبَّق كاملًا في السنة المالية 2029.[10]"
+          ],
+          [
+            "p",
+            "كانت الدفعة الموحدة قد أُلغيت قبل ذلك. فمبلغ 20,000 ين للفرد (40,000 ين للأطفال وللبالغين في الأسر المعفاة من ضريبة الإقامة) الذي وعدت به أحزاب الحكم في انتخابات مجلس المستشارين عام 2025 «لن يُنفَّذ»، بحسب اتفاق الائتلاف بين الحزب الليبرالي الديمقراطي وحزب نيبون إيشين نو كاي في 20 أكتوبر 2025.[11] ويسجّل التقرير المرحلي للمجلس الوطني للضمان الاجتماعي في 2026 أيضًا رأيًا يدعو إلى دفعة ثابتة سريعة بدلًا من خفض مؤقت لضريبة الاستهلاك على الأغذية.[10] وحتى 4 ديسمبر 2026 لم تقرر الحكومة ولم تقترح أي دفعة نقدية موحدة للجميع."
+          ],
+          [
+            "h",
+            "الطرق الثلاث جنبًا إلى جنب"
+          ],
+          [
+            "t",
+            " | الدفعة النقدية الخاصة (2020) | الخفض الضريبي الثابت (2024) | دفعة تخفيف العبء عن العاملين (من السنة المالية 2027، مشروع قانون أمام البرلمان)\nالشكل | نقدًا، مرة واحدة | يُخصم مرة واحدة من ضريبة الدخل وضريبة الإقامة، وما لا يمكن خصمه يُدفع نقدًا دفعةَ تسوية | نقدًا، مرة في السنة (بحسب دخل السنة السابقة)\nللفرد | 100,000 ين | 40,000 ين (30,000 ضريبة دخل + 10,000 ضريبة إقامة) عن دافع الضريبة وكل معال | حتى نحو 25,000 ين، ونحو 5,000 ين عن كل طفل دون 16 عامًا (قيد الدراسة)\nمن | كل المسجلين في سجل السكان في 27 أبريل 2020، ومنهم الأجانب | دافعو الضرائب المقيمون بدخل إجمالي حتى 18.05 مليون ين ومعالوهم | ⁦50%⁩ أو أكثر من العاملين، نحو 30 مليون شخص (قيد الدراسة)\nالكلفة | دُفع 12.67 تريليون ين (الميزانية 12.88 تريليون، منها 145.9 مليار للإدارة)[1][2] | خسارة إيرادات تقديرية بنحو 3.28 تريليون ين (2.30 تريليون في ضريبة الدخل)[6] | السنتان الماليتان 2027 و2028: في حدود إيرادات نقطة واحدة من ضريبة الاستهلاك؛ نحو 600 مليار ين سنويًا في الخطة المرجعية لأكتوبر، ونحو 2.7 تريليون ين سنويًا في النظام الكامل (كلاهما بحسب الصحافة)[19][21]\nكيف تصل | يتقدم رب الأسرة بالطلب وتحوّل البلدية المبلغ إلى حساب | يخصمها صاحب العمل من الرواتب منذ يونيو ويسوّيها في التسوية السنوية، وتدفع البلدية دفعة التسوية | تعتمد البلدية الاستحقاق وتدفع خلال شهرين؛ أول دفعة في خريف 2027 (بحسب الصحافة)"
+          ],
+          [
+            "h",
+            "2020: مئة ألف ين للجميع"
+          ],
+          [
+            "p",
+            "دفعت الدفعة النقدية الخاصة مرة واحدة 100,000 ين لكل شخص مسجل في سجل السكان الأساسي في 27 أبريل 2020، ومنهم السكان الأجانب. وكان الحق لرب الأسرة، الذي تقدّم بالطلب عن الأسرة كلها، وحوّلت البلديات المبلغ إلى حساب مصرفي. بلغت الميزانية 12.88 تريليون ين: 12.73 تريليون للدفعات و145.9 مليار للإدارة، تحمّلتها الدولة كلها.[1] وكانت الإدارة ⁦1.1%⁩ من الميزانية."
+          ],
+          [
+            "p",
+            "خططت الحكومة أولًا لدفع 300,000 ين لكل أسرة انخفض دخلها بشدة، ثم تحولت في 16 أبريل 2020 إلى 100,000 ين للجميع.[3] بدأت الدفعات في مايو. وبحلول 26 يونيو دُفع 9.12 تريليون ين (⁦71.6%⁩)، وبحلول 31 يوليو 12.32 تريليون. وبلغ المجموع النهائي 12.67 تريليون، أي ⁦99.7%⁩ مما خططت البلديات لدفعه.[2] لم تكن الحسابات المصرفية في اليابان مربوطة بسجلات السكان، فكان على البلديات جمع أرقام الحسابات والتحقق منها واحدًا واحدًا.[3] وبحلول 30 يونيو كان ⁦85%⁩ من المتقدمين في حي نيريما بطوكيو قد تسلّموا المال، مقابل ⁦34.5%⁩ في حي إيدوغاوا.[4] وفيمَ أُنفق المال يتناوله {مقالنا عن المئة ألف ين|/essays/japan-special-cash-payment/}."
+          ],
+          [
+            "h",
+            "2024: خفض ضريبي ثابت بـ40,000 ين للفرد"
+          ],
+          [
+            "p",
+            "خصم الخفض الضريبي الثابت 30,000 ين من ضريبة الدخل لعام 2024 و10,000 ين من ضريبة الإقامة للسنة المالية 2024 (الجزء المرتبط بالدخل)، أي 40,000 ين للفرد، تُحسب لدافع الضريبة ولكل زوج أو معال في الأسرة نفسها (المقيمون فقط). وشمل المقيمين في اليابان بدخل إجمالي حتى 18.05 مليون ين (راتب حتى 20 مليون ين)، ولم يكن يتجاوز الضريبة المستحقة.[5] وقدّرت وزارة المالية خسارة الإيرادات بـ2.30 تريليون ين في ضريبة الدخل، ونحو 3.28 تريليون مع ضريبة الإقامة وغيرها.[6] وهذا نحو ⁦26%⁩ من الـ12.67 تريليون المدفوعة في 2020."
+          ],
+          [
+            "p",
+            "بالنسبة إلى الموظفين، أجرى صاحب العمل الخفض. فمن أول راتب يُدفع في 1 يونيو 2024 أو بعده، خُصم من ضريبة الدخل المقتطعة كل شهر، ثم سُوّي في التسوية السنوية. وكان على كشوف الرواتب أن تُظهر المبلغ المخصوم.[5][7]"
+          ],
+          [
+            "p",
+            "من كانت ضريبته أقل من 40,000 ين مضروبة في عدد الأشخاص المحسوبين لم يحصل على الخفض كاملًا. ودفعت البلديات الفرق نقدًا دفعةَ تسوية، مقدّرةً من المعلومات الضريبية المتاحة في 2024 ومقرّبةً إلى الأعلى إلى أقرب 10,000 ين. وفي 2025، بعد أن ثبتت ضريبة 2024، صُرفت دفعة عن النقص لمن تلقّوا أقل من حقهم، ومن لم يشملهم الخفض ولا دفعات الأسر منخفضة الدخل (مثل أفراد الأسرة العاملين في عمل تاجر فردي) تلقّوا 40,000 ين كقاعدة.[8]"
+          ],
+          [
+            "p",
+            "حصلت الأسر التي تدفع ضريبة قليلة أو لا تدفع على دفعات منفصلة: 70,000 ين لكل أسرة معفاة من ضريبة الإقامة (منذ ديسمبر 2023)، و100,000 ين لكل أسرة لا تدفع إلا الجزء الثابت للفرد من تلك الضريبة أو أُعفيت حديثًا في السنة المالية 2024، و50,000 ين عن كل طفل في سن 18 عامًا أو أقل في هذه الأسر. وأعلنتها الحكومة مع الخفض الضريبي حزمةً واحدة في ديسمبر 2023.[8] وفي 22 ديسمبر 2023 أفرج مجلس الوزراء عن 1.13 تريليون ين من صندوق الاحتياط لدعم ذوي الدخل المنخفض وللدفعات المكملة للخفض. ولم يُعثر على مجموع وطني لدفعة التسوية وحدها.[9]"
+          ],
+          [
+            "h",
+            "هذه المرة: دفعة تخفيف العبء عن العاملين"
+          ],
+          [
+            "p",
+            "ستدفع دفعة تخفيف العبء عن العاملين نقدًا مرة في السنة، بحسب الدخل، للعاملين من ذوي الدخل المنخفض والمتوسط، خلال العامين اللذين تنخفض فيهما ضريبة الاستهلاك على الأغذية من ⁦8%⁩ إلى ⁦1%⁩ ابتداءً من أبريل 2027، في حدود إيرادات نقطة واحدة من ضريبة الاستهلاك. وتوصف بأنها جسر إلى النظام الكامل في السنة المالية 2029.[10][13] وتُحدَّد المبالغ والعتبات بمرسوم بعد إقرار القانون. وفيما يلي يُذكر عن كل رقم هل هو في مشروع القانون، أم قيد الدراسة (أجوبة الحكومة في البرلمان)، أم منشور في الصحافة فقط."
+          ],
+          [
+            "p",
+            "في مشروع القانون: الاستحقاق فردي. يستحق الشخص إذا تجاوز دخله من العمل في السنة السابقة حدًا أدنى، ولم يتجاوز دخله الإجمالي حدًا أعلى، وكانت الضرائب واشتراكات التأمين الاجتماعي التي دفعها فوق مستوى محدد. ويشمل ذلك المتقاعدين الذين يعملون ويدفعون بقدر من هم في سن العمل. تعتمد البلدية الاستحقاق وتدفع خلال شهرين من الاعتماد. ومن سجّل حسابًا لتلقي الأموال العامة يُعتمد كقاعدة دون طلب، لكن نحو ⁦50%⁩ فقط سجّلوا حسابًا. وتتحمل الدولة ثلثي الكلفة على الأقل.[13][14][22]"
+          ],
+          [
+            "p",
+            "قيد الدراسة: في 13 نوفمبر 2026 قالت رئيسة الوزراء تاكاييتشي إن الحكومة تدرس ما يصل إلى نحو 25,000 ين للفرد أساسًا، ونحو 5,000 ين إضافية عن كل طفل دون 16 عامًا، وتغطية ⁦50%⁩ أو أكثر من العاملين، أي نحو 30 مليون شخص.[15][16] وفي 16 نوفمبر قدّمت وزيرة المالية كاتاياما دخلًا من 1 إلى 4.5 مليون ين «صورةً تقريبية»، وفي 19 نوفمبر قالت إن حدًا أدنى بنحو 560,000 ين سنويًا سيُدرس.[17][18]"
+          ],
+          [
+            "p",
+            "منشور في الصحافة فقط: شملت الخطة «المرجعية» التي عرضتها الحكومة في أكتوبر نحو 20 مليون شخص، بمتوسط نحو 30,000 ين للفرد، ونحو 600 مليار ين سنويًا في المجموع.[19] وأفادت التقارير بأن أول دفعة في خريف 2027.[20] وللنظام الكامل من السنة المالية 2029 تفيد التقارير بأن داخل الحكومة يُرى أن ما يصل إلى 270,000 ين سنويًا لبعض الأزواج العاملين معًا ولديهم طفلان، ونحو 2.7 تريليون ين سنويًا في المجموع، أمر لازم. ولا شيء من ذلك في وثيقة حكومية.[21]"
+          ],
+          [
+            "p",
+            "أين يقف مشروع القانون (4 ديسمبر 2026): أقرّه مجلس النواب في 6 نوفمبر، وأُحيل في 11 نوفمبر إلى لجنة خاصة في مجلس المستشارين، ولا يُظهر سجلّه بعدُ أي تصويت في اللجنة أو في الجلسة العامة.[23] وبسبب اقتراح اللوم ضد وزير التعليم لم تنعقد اللجنة من 25 إلى 27 نوفمبر، بعد نحو 12 ساعة من النقاش على مدى أربعة أيام. واستُؤنف النقاش في 2 ديسمبر، وفي 4 ديسمبر اتفق الحكم والمعارضة على جلسة للجنة في 7 ديسمبر فيها 6 ساعات من الأسئلة، 3 منها بحضور رئيسة الوزراء تاكاييتشي. ولم يُحدد موعد للتصويت. تنتهي الدورة في 12 ديسمبر، وتفيد التقارير بأن تمديدها مطروح للنقاش داخل معسكر الحكم.[24][25][26] واستئناف النقاش فعليًا في 2 ديسمبر واتفاق 4 ديسمبر لاحقان لآخر مراجعة لـ{دليل الدفعة|/guides/worker-relief-payment/} على هذا الموقع في 30 نوفمبر."
+          ],
+          [
+            "h",
+            "بعض الحساب (أمثلة توضيحية)"
+          ],
+          [
+            "p",
+            "الأرقام في هذا القسم أمثلة محسوبة من الأرقام السابقة، وليست توقعات ولا مقترحات. والسكان هم التقدير النهائي لمكتب الإحصاء في 1 يونيو 2026: 122,598,000 نسمة (122.6 مليون، على أساس تعداد 2025).[12]"
+          ],
+          [
+            "p",
+            "إذا وُزّع مبلغ 2.7 تريليون ين سنويًا المنسوب إلى النظام الكامل على كل من يعيش في اليابان، فالنتيجة 22,023 ين للفرد سنويًا، أو 1,835 ين شهريًا.[12][21] والدفعة لا تذهب إلى الجميع، فنصيب كل مستفيد أكبر."
+          ],
+          [
+            "p",
+            "دفع 100,000 ين مرة واحدة للجميع اليوم سيكلّف 12.26 تريليون ين للدفعات وحدها، وكما في 2020 تضاف كلفة الإدارة. وهذا يساوي 4.5 سنوات من النظام الكامل البالغ 2.7 تريليون. أما الـ12.67 تريليون التي دُفعت فعلًا في 2020 فتساوي 4.7 سنوات من النظام الكامل، أو 21 سنة من الـ600 مليار سنويًا في الخطة المرجعية لأكتوبر.[2][19][21]"
+          ],
+          [
+            "p",
+            "للفرد، 100,000 ين هي ما يتلقاه عامل يحصل على الحد الأقصى البالغ نحو 25,000 ين خلال 4 سنوات. والخفض الضريبي البالغ 40,000 ين يعادل 1.6 سنة منه."
+          ],
+          [
+            "h",
+            "من يُستبعد"
+          ],
+          [
+            "p",
+            "دفعة 2020: كل من لم يكن مسجلًا في سجل السكان الأساسي في 27 أبريل 2020، ومنهم الأطفال المولودون بعد ذلك التاريخ.[1]"
+          ],
+          [
+            "p",
+            "خفض 2024: غير المقيمين، ومن يزيد دخلهم الإجمالي على 18.05 مليون ين.[5] ومن لم يكن يدفع ضريبة لم ينل من الخفض نفسه شيئًا، وغُطّي، إن غُطّي، بدفعات الأسر المعفاة من ضريبة الإقامة، وفي 2025 بدفعة النقص.[8]"
+          ],
+          [
+            "p",
+            "دفعة تخفيف العبء: من كان دخله من العمل في السنة السابقة دون الحد الأدنى، أو دخله الإجمالي فوق الحد الأعلى، أو عبؤه من الضرائب والتأمين الاجتماعي دون المستوى المحدد. ولا تشمل من لا يعملون، كالعاطلين، ومن لا يستطيعون العمل بسبب المرض أو الإعاقة، والمتقاعدين الذين لا يعملون. وفي النظام الكامل يُستبعد أيضًا من يكسب زوجه أو زوجته أكثر من مبلغ محدد. ولا يُحسب الأطفال إلا إضافةً لأحد الوالدين العاملين. ويقول مشروع القانون إن الحكومة ستصل إلى خلاصة خلال السنة المالية 2028 بشأن العاملين منخفضي الدخل ومن يعجزون عن العمل بسبب المرض ممن يقعون خارج الدفعة، وتتخذ تدابير من السنة المالية 2029 إن لزم؛ وبشأن كبار السن وغيرهم ممن لا يعملون، ستصل إلى خلاصة بحلول 2030.[13][14]"
+          ],
+          [
+            "h",
+            "السرعة والاستهداف"
+          ],
+          [
+            "p",
+            "يُظهر السجل ما يلي. في 2020 حلّت 100,000 ين للجميع محلّ خطة موجهة بـ300,000 ين لكل أسرة. ومع ذلك استغرق التحقق من الحسابات وقتًا: فحتى 26 يونيو لم يُدفع إلا ⁦71.6%⁩، وتفاوت التوقيت كثيرًا بين الأحياء.[2][3][4]"
+          ],
+          [
+            "p",
+            "مرّ خفض 2024 عبر كشوف رواتب أصحاب العمل وأنظمة الضرائب في البلديات. وبدأ الموظفون يرونه في رواتب يونيو، لكن من لم يحصلوا عليه كاملًا احتاجوا إلى دفعة التسوية، ومن قصُر تقديرهم احتاجوا إلى دفعة النقص في 2025، فامتدت الدفعات إلى 2025.[5][8]"
+          ],
+          [
+            "p",
+            "صُممت دفعة تخفيف العبء لتُدفع مرة في السنة بحسب دخل السنة السابقة، خلال شهرين من الاعتماد. والحسابات المسجلة تغني عن الطلب، لكن نحو ⁦50%⁩ فقط لديهم حساب. وأي هبوط مفاجئ في الدخل لا يظهر في الدفعة إلا في سنة لاحقة. وأفادت التقارير بأن أول دفعة في خريف 2027، ولا توجد بعدُ بيانات عن سرعة وصولها فعليًا.[13][20][22]"
+          ],
+          [
+            "h",
+            "بمَ تختلف عن الدخل الأساسي"
+          ],
+          [
+            "p",
+            "تعرّف الشبكة العالمية للدخل الأساسي الدخلَ الأساسي بأنه «دفعة نقدية دورية تُقدَّم دون شروط للجميع على أساس فردي، دون اختبار للموارد أو اشتراط للعمل»، وتذكر خمس خصائص.[27] وعند تطبيقها على الطرق الثلاث:"
+          ],
+          [
+            "t",
+            "خاصية الشبكة | الدفعة النقدية الخاصة (2020) | الخفض الضريبي (2024) | دفعة تخفيف العبء عن العاملين\nدورية | لا: مرة واحدة | لا: مرة واحدة | نعم: مرة في السنة\nنقدية | نعم | جزئيًا: خفض ضريبي، والنقد فقط لما تعذّر خصمه | نعم\nفردية | لا: تُدفع لرب الأسرة | لا: يتلقاها دافع الضريبة عن معاليه أيضًا | نعم (في النظام الكامل يحدّها دخل الزوج أو الزوجة)\nشاملة | تقريبًا: كل السكان المسجلين | لا: دافعو الضرائب ومعالوهم بدخل حتى 18.05 مليون ين | لا: العاملون بين حد أدنى وحد أعلى للدخل\nغير مشروطة | نعم | لا: يجب دفع الضريبة | لا: يُشترط دخل من العمل وحد أدنى من العبء"
+          ],
+          [
+            "p",
+            "كيف تختلف الائتمانات الضريبية القابلة للاسترداد، مثل هذه الدفعة، عن الدخل الأساسي، مع أمثلة من الولايات المتحدة والمملكة المتحدة، يتناوله {مقالنا عن الائتمانات الضريبية القابلة للاسترداد|/essays/refundable-tax-credit-vs-basic-income/}؛ وكلفة الدفع للجميع كل شهر في {كم يكلّف الدخل الأساسي في اليابان؟|/essays/japan-basic-income-cost/}"
+          ],
+          [
+            "h",
+            "ما لا تستطيع البيانات قوله"
+          ],
+          [
+            "p",
+            "مبالغ دفعة تخفيف العبء، وحدّاها الأدنى والأعلى للدخل، وعدد من ستصلهم لم تُحدَّد بعد. ومبلغ 2.7 تريليون ين سنويًا والحد الأقصى البالغ 270,000 ين للنظام الكامل تقارير صحفية لا ترد في أي وثيقة حكومية. ولا يُعرف هل سيُقرّ القانون في هذه الدورة. ولم يُعثر على مجاميع وطنية لما دُفع، ولعدد من دُفع لهم، عبر دفعتي التسوية والنقص، ولا على أرقام وطنية لكلفة إدارة الخفض على أصحاب العمل والبلديات. وآثار دفعة 2020 وخفض 2024 على الأسر والاقتصاد قاستها دراسات مختلفة بطرق مختلفة، ولا يمكن مقارنتها بمقياس واحد. والأرقام للفرد متوسطات على الجميع، لا ما يتلقاه أي مستفيد. والأرقام الواردة في هذا المقال، مع مصادرها وتواريخها، في {⁦japan-payments-2026.json⁩|/japan-payments-2026.json}."
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "n": 1,
+          "label": "Ministry of Internal Affairs and Communications — Special Cash Payment: overview (budget ¥12,880,293 million, of which payments ¥12,734,414 million and administration ¥145,879 million; everyone in the Basic Resident Register on 27 Apr 2020; in Japanese)",
+          "url": "https://www.soumu.go.jp/menu_seisaku/gyoumukanri_sonota/covid-19/kyufukin.html"
+        },
+        {
+          "n": 2,
+          "label": "Ministry of Internal Affairs and Communications — Special Cash Payment: amounts paid to date (¥9.12 trillion, 71.6%, by 26 Jun 2020; final ¥12.67 trillion, 99.7%, 31 Mar 2021; PDF, in Japanese)",
+          "url": "https://www.soumu.go.jp/main_content/000715720.pdf"
+        },
+        {
+          "n": 3,
+          "label": "Michiru Kaneda, So Kubota and Satoshi Tanaka — “Who spent their COVID-19 stimulus payment? Evidence from personal finance software in Japan”, The Japanese Economic Review 72, 409–437 (2021): the switch from ¥300,000 per household on 16 Apr 2020; accounts not linked to resident records",
+          "url": "https://doi.org/10.1007/s42973-021-00080-0"
+        },
+        {
+          "n": 4,
+          "label": "So Kubota, Koichiro Onishi and Yuta Toyama — “Consumption responses to COVID-19 payments: Evidence from a natural experiment and bank account data”, Journal of Economic Behavior & Organization 188 (2021): 85% paid in Nerima and 34.5% in Edogawa by 30 Jun 2020",
+          "url": "https://doi.org/10.1016/j.jebo.2021.05.006"
+        },
+        {
+          "n": 5,
+          "label": "National Tax Agency — How to apply the flat cut in 2024 income tax to withholding on salaries (Jan 2024; PDF, in Japanese): ¥30,000 per person, total income of ¥18.05 million or less, residents only, from the first salary paid on or after 1 Jun 2024",
+          "url": "https://www.nta.go.jp/publication/pamph/gensen/0023012-317.pdf"
+        },
+        {
+          "n": 6,
+          "label": "Ministry of Finance — FY2024 tax reform outline, reference 1: revenue effects (flat tax cut ¥2,302.0 billion in income tax; about ¥3,284.0 billion with residence tax and others; in Japanese)",
+          "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2024/06taikou_08.htm"
+        },
+        {
+          "n": 7,
+          "label": "National Tax Agency — Flat tax cut in 2024 income tax: Q&A (withholding; Feb 2024, revised Dec 2024; PDF, in Japanese), question 10-8: the payslip shows the monthly cut",
+          "url": "https://www.nta.go.jp/publication/pamph/gensen/0024001-021.pdf"
+        },
+        {
+          "n": 8,
+          "label": "Cabinet Secretariat and Cabinet Office — Low-income support and payments supplementing the flat tax cut: outline of the adjustment payment (1 Apr 2024) and of the shortfall payment (19 Mar 2025) (PDFs, in Japanese): ¥70,000 and ¥100,000 per household, ¥50,000 per child, rounding up to ¥10,000, ¥40,000 in type II",
+          "url": "https://www.chisou.go.jp/tiiki/rinjikoufukin/juutenshien/0401_cyouseikyuhugaiyou.pdf",
+          "url2": "https://www.chisou.go.jp/tiiki/rinjikoufukin/juutenshien/fusokugaku.pdf"
+        },
+        {
+          "n": 9,
+          "label": "Ministry of Finance — FY2023 reserve fund: use by ministry (Cabinet decision of 22 Dec 2023; ¥1,131,060 million for low-income support and payments supplementing the flat tax cut; PDF, in Japanese)",
+          "url": "https://www.bb.mof.go.jp/server/2023/dlpdf/DL2023e1014.pdf"
+        },
+        {
+          "n": 10,
+          "label": "Cabinet Secretariat — Basic policy on introducing the refundable tax credit (Cabinet decision, 5 Aug 2026), with the Social Security National Council’s interim report attached (PDF, in Japanese): “unlike payments of a uniform amount in past economic packages”",
+          "url": "https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20260805/01_siryou1.pdf"
+        },
+        {
+          "n": 11,
+          "label": "LDP and Nippon Ishin no Kai — Coalition agreement (20 Oct 2025; PDF, in Japanese): the uniform cash payment “will not be carried out”",
+          "url": "https://storage2.jimin.jp/pdf/news/information/211626.pdf"
+        },
+        {
+          "n": 12,
+          "label": "Statistics Bureau of Japan — Population Estimates, November 2026 report (20 Nov 2026; PDF): final estimate for 1 Jun 2026, 122,598,000 (2025 census basis)",
+          "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf"
+        },
+        {
+          "n": 13,
+          "label": "Cabinet Secretariat and Ministry of Finance — Outline (yōkō) of the bill on the temporary cut in the consumption tax rate on food and the Worker Burden Relief Payment (9 Oct 2026; PDF, in Japanese): payment within 2 months, review clauses for FY2028 and 2030",
+          "url": "https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20261009/siryou2.pdf"
+        },
+        {
+          "n": 14,
+          "label": "Cabinet Secretariat — Outline for the temporary cut in the consumption tax rate on food and the Worker Burden Relief Payment (Cabinet decision, 15 Sep 2026; PDF, in Japanese): working older people with a net burden at working-age level are covered",
+          "url": "https://www.cas.go.jp/jp/seisaku/shouhizei_futankeigenshienkin/dai1/sanko2.pdf"
+        },
+        {
+          "n": 15,
+          "label": "Jiji Press — Base amount ¥25,000, flat amount and child add-on ¥5,000, 50% or more of workers (13 Nov 2026, in Japanese)",
+          "url": "https://www.jiji.com/jc/article?k=2026111300707&g=pol"
+        },
+        {
+          "n": 16,
+          "label": "Kyodo News via Tokyo Shimbun — PM: up to about ¥25,000 as the base, about ¥5,000 extra per child, more than half of workers (13 Nov 2026, in Japanese)",
+          "url": "https://www.tokyo-np.co.jp/article/527904"
+        },
+        {
+          "n": 17,
+          "label": "Jiji Press via Yahoo! News — Finance Minister: about 30 million people with incomes of ¥1 million to ¥4.5 million (16 Nov 2026, in Japanese)",
+          "url": "https://news.yahoo.co.jp/articles/d49e9f989b6e9b568c08754073e30c209be89024"
+        },
+        {
+          "n": 18,
+          "label": "Jiji Press via Yahoo! News — Finance Minister Katayama: income floor of about ¥560,000 under consideration (19 Nov 2026, in Japanese)",
+          "url": "https://news.yahoo.co.jp/articles/51723a0d8b8a8c7f2a4e1ab311e10e18e61be6f8"
+        },
+        {
+          "n": 19,
+          "label": "Kyodo News via Kumamoto Nichinichi Shimbun — Government floats an average of about ¥30,000, about 20 million people, about ¥600 billion a year (17 Oct 2026, in Japanese)",
+          "url": "https://kumanichi.com/articles/2047683"
+        },
+        {
+          "n": 20,
+          "label": "Nikkei — First payment of the relief payment in autumn 2027 (13 Nov 2026, in Japanese)",
+          "url": "https://www.nikkei.com/article/DGXZQOUA042J30U6A101C2000000/"
+        },
+        {
+          "n": 21,
+          "label": "Asahi Shimbun via Yahoo! News — Up to ¥270,000 a year under consideration for couples with two children in the relief payment after the tax cut; about ¥2.7 trillion a year (24 Nov 2026, in Japanese)",
+          "url": "https://news.yahoo.co.jp/articles/a230baefbc16dfb47d2a46bae9ac8b364c997e1c"
+        },
+        {
+          "n": 22,
+          "label": "Social Security National Council — Interim report (29 Jul 2026; PDF, in Japanese): registration of public-funds receipt accounts at about 50%",
+          "url": "https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20260729-4/01_siryou1.pdf"
+        },
+        {
+          "n": 23,
+          "label": "House of Councillors — Bill information, Cabinet Bill No. 1, 222nd Diet (checked 4 Dec 2026; in Japanese)",
+          "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222001.htm"
+        },
+        {
+          "n": 24,
+          "label": "Kyodo News via Yahoo! News — Upper house special committee on the tax cut bills to resume on 2 December (27 Nov 2026, in Japanese); Yomiuri Shimbun via Yahoo! News — Opposition refuses a session on the 30th; talk of extending the session spreads in the ruling camp (29 Nov 2026, in Japanese)",
+          "url": "https://news.yahoo.co.jp/articles/589a8c9dfbe489e7c34e6634c65437dc5adeae39",
+          "url2": "https://news.yahoo.co.jp/articles/08a0226c1c070f6a55039334a7498182bfb842f7"
+        },
+        {
+          "n": 25,
+          "label": "TV Tokyo — No prospect yet of passing the consumption tax cut bills; calls in the ruling party to extend the session (2 Dec 2026, in Japanese)",
+          "url": "https://txbiz.tv-tokyo.co.jp/hiru/news/post_353740"
+        },
+        {
+          "n": 26,
+          "label": "Kyodo News via Tokyo Shimbun — Upper house consumption tax committee to meet on 7 December with the Prime Minister (4 Dec 2026, in Japanese)",
+          "url": "https://www.tokyo-np.co.jp/article/532649"
+        },
+        {
+          "n": 27,
+          "label": "Basic Income Earth Network (BIEN) — About basic income: definition and five characteristics",
+          "url": "https://basicincome.org/about-basic-income/"
+        }
+      ]
+    },
+    {
       "id": "ireland-basic-income-arts-lottery",
       "date": "2026-11-26",
       "related": [
@@ -22731,6 +24043,7 @@ module.exports = {
       "id": "basic-income-inflation",
       "date": "2026-11-19",
       "related": [
+        "japan-uniform-payment-vs-targeted",
         "ai-unemployment-basic-income",
         "us-basic-income-cost",
         "japan-basic-income-cost",
@@ -27254,6 +28567,7 @@ module.exports = {
       "id": "japan-basic-income-cost",
       "date": "2026-11-17",
       "related": [
+        "japan-uniform-payment-vs-targeted",
         "traditional-crafts-basic-income",
         "basic-income-inflation",
         "ai-unemployment-basic-income",
@@ -38225,6 +39539,7 @@ module.exports = {
       "date": "2026-11-06",
       "updated": "2026-11-20",
       "related": [
+        "japan-uniform-payment-vs-targeted",
         "us-basic-income-cost",
         "japan-basic-income-cost",
         "japan-special-cash-payment",
@@ -44437,6 +45752,7 @@ module.exports = {
       "id": "japan-special-cash-payment",
       "date": "2026-11-04",
       "related": [
+        "japan-uniform-payment-vs-targeted",
         "cash-transfers-alcohol-gambling",
         "basic-income-inflation",
         "japan-basic-income-cost",

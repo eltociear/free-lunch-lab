@@ -7,7 +7,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "about": "Figures behind the roundup of Japan's national cash benefits and subsidies, /guides/japan-benefits-2026/. Each fact gives its value, the benefit it belongs to (item), the date or period it refers to, its status (running: decided and running; bill: in a bill before the Diet; considering: the government says it is considering it; reported: reported by the press only; none: not decided or not planned; ended), the source URL with its name in Japanese and English, and the day it was checked. Facts shared with the Worker Burden Relief Payment page name the fact in worker-relief-2026.json under 'wrp' and have the same value and source. build.js checks that every language of the page carries the digits listed under 'digits' (any one of the alternatives in each nested list).",
   "page": "guides/japan-benefits-2026/",
-  "retrieved": "2026-11-27",
+  "retrieved": "2026-11-30",
   "facts": [
     {
       "id": "wrpMaxPerWorker",
@@ -234,19 +234,61 @@
       ]
     },
     {
+      "id": "wrpCommitteeResume",
+      "item": "wrp",
+      "value": "2026-12-02",
+      "unit": "date the House of Councillors special committee is due to resume questions on the bill (agreed on 27 Nov by the Diet affairs chiefs of the Liberal Democratic Party and the Constitutional Democratic Party in the House of Councillors)",
+      "status": "reported",
+      "date": "2026-11-27",
+      "note": "NHK, 27 Nov; the opposition had turned down the ruling side's proposal to restart on 30 Nov (Yomiuri Shimbun, 29 Nov)",
+      "source": "https://news.web.nhk/newsweb/na/nd-20261127de82743",
+      "sourceLabel": {
+        "ja": "NHK「参議院 消費税減税法案 来月2日に質疑実施で与野党が合意」（2026年11月27日）",
+        "en": "NHK — Upper house: ruling and opposition agree to hold questions on the consumption tax cut bill on 2 December (27 Nov 2026, in Japanese)"
+      },
+      "asOf": "2026-11-30",
+      "wrp": "committeeResume",
+      "digits": [
+        [
+          "2"
+        ]
+      ]
+    },
+    {
+      "id": "wrpDeliberationHours",
+      "item": "wrp",
+      "value": 12,
+      "unit": "hours of government questioning held in the special committee by 27 Nov (about)",
+      "status": "reported",
+      "date": "2026-11-29",
+      "note": "Jiji Press, 29 Nov: 12 hours of government questioning so far; Yomiuri Shimbun, 29 Nov: about 12 hours over four days up to 27 Nov",
+      "source": "https://www.jiji.com/jc/article?k=2026112800237&g=pol",
+      "sourceLabel": {
+        "ja": "時事通信「与党、消費税審議の挽回図る　国会会期末にらみ攻防激化」（2026年11月29日）",
+        "en": "Jiji Press — Ruling side seeks to make up lost time on the consumption tax bills as the end of the session nears (29 Nov 2026, in Japanese)"
+      },
+      "asOf": "2026-11-30",
+      "wrp": "deliberationHours",
+      "digits": [
+        [
+          "12"
+        ]
+      ]
+    },
+    {
       "id": "wrpSessionEnds",
       "item": "wrp",
       "value": "2026-12-12",
       "unit": "date",
       "status": "none",
-      "date": "2026-11-27",
-      "note": "69-day session to 12 December, no extension decided as of 27 Nov",
+      "date": "2026-11-29",
+      "note": "69-day session to 12 December; no extension decided in the reports of 29 Nov (Jiji Press and Yomiuri Shimbun report that the ruling side is considering one; nothing found on 30 Nov)",
       "source": "https://www.shugiin.go.jp/",
       "sourceLabel": {
         "ja": "衆議院 トップページ（会期：12月12日まで）",
         "en": "House of Representatives — home page (session until 12 December; in Japanese)"
       },
-      "asOf": "2026-11-27",
+      "asOf": "2026-11-30",
       "wrp": "sessionEnds",
       "digits": [
         [

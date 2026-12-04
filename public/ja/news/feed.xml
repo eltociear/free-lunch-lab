@@ -5,8 +5,32 @@
     <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/</link>
     <description>世界のベーシックインカム、保障所得、現金給付のニュースを毎週まとめています。実験、政策、研究、AIと財源の動きを、出典を確かめたうえで自分たちの言葉で要約し、元の記事へのリンクを添えています。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 27 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://neteru-nyukin.eltociear.workers.dev/ja/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>韓国、農漁村基本所得の2027年新規対象郡の発表を12月初めに延期</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/#n-kr-rural-2027-selection-delayed</link>
+      <guid isPermaLink="false">bi-news-kr-rural-2027-selection-delayed</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <category>政策</category>
+      <description>農林畜産食品部は、2027年の農漁村基本所得の新規対象郡の発表を11月19日から12月初めに延期したと大田日報が報じました。対象52郡のうち34郡が応募し27郡が書類審査を通過、18郡前後を選ぶ予定で、国会の2027年度予算次第です。まだ決定ではありません。 出典: Daejeon Ilbo https://www.daejonilbo.com/news/articleView.html?idxno=2317203, Ministry of Agriculture, Food and Rural Affairs https://www.mafra.go.kr/bbs/home/792/579390/artclView.do</description>
+    </item>
+    <item>
+      <title>クール・アース、ペルー・アマゾンで対照群を置く新たな給付試験を計画</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/#n-pe-cool-earth-second-trial</link>
+      <guid isPermaLink="false">bi-news-pe-cool-earth-second-trial</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <category>実験</category>
+      <description>英国の慈善団体クール・アースが、ペルー・アマゾンで新たな無条件現金給付の試験を計画しています。先住民の約400人に月約57ポンドを少なくとも2年、最長4年配る予定です。2023年の試験と違い、対照群の2地域と環境の詳しい観測を加え、森林保護に役立つかを検証します。まだ計画で、結果ではありません。 出典: New Scientist https://www.newscientist.com/article/2600784-new-basic-income-trial-in-peru-aims-to-prove-rainforest-protection-merits/, Basic Income Earth Network https://basicincome.org/news/2026/11/can-giving-indigenous-communities-an-unconditional-income-help-protect-the-amazon-rainforest/</description>
+    </item>
+    <item>
+      <title>米マサチューセッツ州ブルックライン、公営住宅の住民53人への月750ドル・1年間の給付が終了</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/#n-us-brookline-uptogether-ends</link>
+      <guid isPermaLink="false">bi-news-us-brookline-uptogether-ends</guid>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
+      <category>実験</category>
+      <description>ブルックラインの試験事業は、公営住宅などの住民53人に月750ドルを12か月配り、終了を祝う催しを開きました。運営団体アップトゥギャザーの調査では、開始時に家賃が滞っていた人は全員が追いつき、6割が地域活動を増やしました。事業側の調査で、独立した評価ではありません。 出典: Brookline.News https://brookline.news/dozens-of-brookline-public-housing-residents-got-750-a-month-for-a-year-heres-how-they-used-the-money/, Basic Income Earth Network https://basicincome.org/news/2026/11/dozens-of-brookline-public-housing-residents-got-750-a-month-for-a-year-heres-how-they-used-the-money/</description>
+    </item>
     <item>
       <title>シドニー市、地元の芸術家40人に2万5,000豪ドルずつ　作品の納品は求めず</title>
       <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/#n-au-sydney-artist-support-grants</link>

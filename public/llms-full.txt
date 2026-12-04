@@ -836,6 +836,139 @@ Cautions: Whether rewards need Orb verification is unknown, and we have not test
 
 ## Essays
 
+### Why no cash for all this time? Japan’s 3 payments compared
+
+- Page: https://neteru-nyukin.eltociear.workers.dev/essays/japan-uniform-payment-vs-targeted/
+- Published: 2026-12-04
+
+“Is there no cash payment for everyone this time?” Since autumn 2026 many people in Japan have been asking. On this site’s roundup of national benefits (https://neteru-nyukin.eltociear.workers.dev/guides/japan-benefits-2026/), a uniform cash payment to everyone is listed as not decided and not planned. What the Diet is debating instead is the Worker Burden Relief Payment (https://neteru-nyukin.eltociear.workers.dev/guides/worker-relief-payment/), paid every year to people in work according to their income. This essay sets three approaches side by side: the 2020 Special Cash Payment (¥100,000 a person), the 2024 flat tax cut (¥40,000 a person) and the Worker Burden Relief Payment, comparing how each pays, what it costs, how long it takes and who is left out. It makes no recommendation, and every figure has a source.
+
+#### Why the government says it is not paying everyone the same
+
+The basic policy on a refundable tax credit, decided by the Cabinet on 5 August 2026, names two aims: to raise take-home pay, in line with income, for low and middle income working-age workers, whose net burden it says needs improving when compared with other countries; and to ease the way income thresholds hold people back from working more. It asks that the public be told clearly that the new scheme, “unlike payments of a uniform amount in past economic packages”, is an income-linked benefit paid every year. It is individual-based, includes single people, and is to be fully introduced in FY2029.[10]
+
+A uniform payment had already been dropped. The ¥20,000 a person (¥40,000 for children and for adults in households exempt from residence tax) that the ruling parties promised in the 2025 upper house election “will not be carried out”, according to the coalition agreement between the LDP and Nippon Ishin no Kai of 20 October 2025.[11] The interim report of the Social Security National Council in 2026 also records the view that a quick flat payment should be made instead of a temporary cut in the consumption tax on food.[10] As of 4 December 2026 no uniform cash payment to everyone has been decided or proposed by the government.
+
+#### The three side by side
+
+|  | Special Cash Payment (2020) | Flat tax cut (2024) | Worker Burden Relief Payment (from FY2027, bill before the Diet) |
+| --- | --- | --- | --- |
+| Form | Cash, once | Taken off income tax and residence tax, once; what cannot be taken off is paid in cash as an adjustment payment | Cash, once a year (based on the previous year’s income) |
+| Per person | ¥100,000 | ¥40,000 (¥30,000 income tax + ¥10,000 residence tax) for the taxpayer and each dependant | Up to about ¥25,000, plus about ¥5,000 per child under 16 (under consideration) |
+| Who | Everyone in the Basic Resident Register on 27 April 2020, foreign residents included | Resident taxpayers with total income of ¥18.05 million or less, and their dependants | 50% or more of workers, about 30 million people (under consideration) |
+| Cost | ¥12.67 trillion paid (budget ¥12.88 trillion, of which ¥145.9 billion administration)[1][2] | Revenue loss estimated at about ¥3.28 trillion (income tax ¥2.30 trillion)[6] | FY2027-28: within the revenue from 1 point of consumption tax; about ¥600 billion a year in the October reference plan, about ¥2.7 trillion a year in the full scheme (both reported)[19][21] |
+| How it arrives | Head of household applies, municipality pays into a bank account | Employer deducts it from salaries from June and settles it at the year-end adjustment; municipalities pay the adjustment payment | Municipality certifies and pays within 2 months; first payment in autumn 2027 (reported) |
+
+#### 2020: ¥100,000 for everyone
+
+The Special Cash Payment paid ¥100,000 once to everyone recorded in the Basic Resident Register on 27 April 2020, foreign residents included. The right to it lay with the head of household, who applied for the whole family; municipalities paid it into a bank account. The budget was ¥12.88 trillion: ¥12.73 trillion for payments and ¥145.9 billion for administration, all paid by the state.[1] Administration was 1.1% of the budget.
+
+The government first planned ¥300,000 per household for households whose income had fallen sharply, then on 16 April 2020 switched to ¥100,000 for everyone.[3] Payments began in May. By 26 June ¥9.12 trillion (71.6%) had been paid, and ¥12.32 trillion by 31 July. The final total was ¥12.67 trillion, 99.7% of what municipalities had planned to pay.[2] Japanese bank accounts were not linked to resident records, so municipalities had to collect and check account numbers one by one.[3] By 30 June, 85% of applicants in Nerima ward in Tokyo had been paid, against 34.5% in Edogawa ward.[4] How the money was spent is the subject of our essay on the ¥100,000 (https://neteru-nyukin.eltociear.workers.dev/essays/japan-special-cash-payment/).
+
+#### 2024: a flat tax cut of ¥40,000 a person
+
+The flat tax cut took ¥30,000 off 2024 income tax and ¥10,000 off FY2024 residence tax (the income-based part), ¥40,000 a person in all, counted for the taxpayer and for each spouse or dependant living in the same household (residents only). It covered residents of Japan with total income of ¥18.05 million or less (a salary of up to ¥20 million). It could not exceed the tax due.[5] The Ministry of Finance put the revenue loss at ¥2.30 trillion in income tax and about ¥3.28 trillion with residence tax and the rest.[6] That is about 26% of the ¥12.67 trillion paid in 2020.
+
+For employees, the cut was made by the employer. From the first salary paid on or after 1 June 2024 it was taken off the income tax withheld each month, then settled at the year-end adjustment. Payslips had to show the amount deducted.[5][7]
+
+People whose tax was smaller than ¥40,000 times the number of people counted could not get the full cut. Municipalities paid the difference in cash as an adjustment payment, estimated from the tax information available in 2024 and rounded up to the next ¥10,000. In 2025, once 2024 tax was final, a shortfall payment went to people who had received too little, and people who fell outside both the tax cut and the low-income household payments (for example family members working in a sole trader’s business) received ¥40,000 as a rule.[8]
+
+Households that paid little or no tax got separate payments: ¥70,000 per household exempt from residence tax (from December 2023), ¥100,000 per household paying only the flat per-capita part of residence tax or newly exempt in FY2024, and ¥50,000 for each child aged 18 or under in these households. The government announced these together with the tax cut, as one package, in December 2023.[8] On 22 December 2023 the Cabinet released ¥1.13 trillion from the reserve fund for low-income support and the payments supplementing the tax cut. A national total for the adjustment payment alone could not be found.[9]
+
+#### This time: the Worker Burden Relief Payment
+
+The Worker Burden Relief Payment would pay cash once a year, in line with income, to low and middle income people in work, for the two years from April 2027 in which the consumption tax on food is cut from 8% to 1%, within the revenue from 1 point of consumption tax. It is described as a bridge to the full scheme from FY2029.[10][13] Amounts and thresholds will be set by cabinet order after the law passes. Below, each figure is marked as in the bill, under consideration (the government’s answers in the Diet) or reported only.
+
+In the bill: eligibility is individual. A person qualifies if their earned income in the previous year was above a floor, their total income was at or below a ceiling and the taxes and social insurance contributions they paid were above a set level. Pensioners who work and pay as much as working-age people are included. The municipality certifies eligibility and pays within 2 months of certification. People with a registered public-funds receipt account are, as a rule, certified without applying, but only about 50% of people have registered one. The state pays at least two-thirds of the cost.[13][14][22]
+
+Under consideration: on 13 November 2026 Prime Minister Takaichi said the government was considering up to about ¥25,000 a person as the base, about ¥5,000 more per child under 16, and coverage of 50% or more of workers, about 30 million people.[15][16] On 16 November Finance Minister Katayama gave incomes of ¥1 million to ¥4.5 million as a “rough image”, and on 19 November said a floor of about ¥560,000 a year would be considered.[17][18]
+
+Reported only: the “one reference” plan the government showed in October covered about 20 million people, about ¥30,000 a person on average and about ¥600 billion a year in all.[19] The first payment has been reported for autumn 2027.[20] For the full scheme from FY2029, up to ¥270,000 a year for some dual-earner couples with two children, and about ¥2.7 trillion a year in all, are reported to be seen as needed within the government. None of these is in a government document.[21]
+
+Where the bill stands (4 December 2026): it passed the House of Representatives on 6 November and was referred to a special committee of the House of Councillors on 11 November. The upper house’s bill record shows no committee or plenary vote yet.[23] Over the censure motion against the education minister, the committee did not sit from 25 to 27 November, after about 12 hours of debate over four days. Debate resumed on 2 December, and on 4 December the ruling and opposition sides agreed to hold a committee session on 7 December with six hours of questions, three of them with Prime Minister Takaichi. No vote date has been set. The session ends on 12 December, and extending it is reported to be under discussion in the ruling camp.[24][25][26] The actual resumption on 2 December and the agreement of 4 December came after the last check of this site’s guide to the payment (https://neteru-nyukin.eltociear.workers.dev/guides/worker-relief-payment/) on 30 November.
+
+#### Some arithmetic (illustrations)
+
+The figures in this section are illustrations computed from the figures above, not forecasts or proposals. Population is the Statistics Bureau’s final estimate for 1 June 2026, 122,598,000 (122.6 million, on the 2025 census basis).[12]
+
+Spread over everyone living in Japan, the ¥2.7 trillion a year reported for the full scheme comes to ¥22,023 a person a year, or ¥1,835 a month.[12][21] The payment does not go to everyone, so the amount per recipient is larger.
+
+Paying ¥100,000 once to everyone today would cost ¥12.26 trillion in payments alone; as in 2020, administration would come on top. That equals 4.5 years of the ¥2.7 trillion full scheme. The ¥12.67 trillion actually paid in 2020 equals 4.7 years of the full scheme, or 21 years of the October reference plan’s ¥600 billion a year.[2][19][21]
+
+Per person, ¥100,000 is what a worker on the maximum of about ¥25,000 would receive over 4 years. The ¥40,000 tax cut equals 1.6 years of it.
+
+#### Who is left out
+
+The 2020 payment: anyone not recorded in the Basic Resident Register on 27 April 2020, including children born after that date.[1]
+
+The 2024 tax cut: non-residents, and people with total income above ¥18.05 million.[5] People who paid no tax got nothing from the cut itself; they were covered, if at all, by the payments to households exempt from residence tax and, in 2025, by the shortfall payment.[8]
+
+The Worker Burden Relief Payment: people whose earned income in the previous year was below the floor, whose total income was above the ceiling, or whose tax and social insurance burden was below the set level. People not in work, such as the unemployed, people unable to work because of illness or disability, and pensioners who do not work, are not covered. In the full scheme, people whose spouse earns more than a set amount drop out as well. Children count only as an add-on for a working parent. The bill says the government will reach a conclusion within FY2028 on low-income workers and people unable to work because of illness who fall outside the payment, and take measures from FY2029 if needed; for older people and others who are not working, it will reach a conclusion by 2030.[13][14]
+
+#### Speed and targeting
+
+The record shows the following. In 2020 a targeted plan of ¥300,000 per household gave way to ¥100,000 for everyone. Even so, checking bank accounts took time: by 26 June only 71.6% had been paid, and the timing varied widely between wards.[2][3][4]
+
+The 2024 tax cut ran through employers’ payrolls and municipal tax systems. Employees began to see it in their June salaries, but people who could not get the full cut needed the adjustment payment, and those whose estimate fell short needed the shortfall payment in 2025, so payments ran into 2025.[5][8]
+
+The relief payment is designed to pay once a year, based on the previous year’s income, within 2 months of certification. Registered accounts remove the need to apply, but only about 50% of people have one. A sudden fall in income reaches the payment only in a later year. The first payment is reported for autumn 2027, and there are no data yet on how fast it actually arrives.[13][20][22]
+
+#### How this differs from a basic income
+
+The Basic Income Earth Network (BIEN) defines a basic income as “a periodic cash payment unconditionally delivered to all on an individual basis, without means-test or work requirement”, and lists five characteristics.[27] Applied to the three:
+
+| BIEN characteristic | Special Cash Payment (2020) | Flat tax cut (2024) | Worker Burden Relief Payment |
+| --- | --- | --- | --- |
+| Periodic | No: once | No: once | Yes: once a year |
+| Cash | Yes | Partly: a tax cut, with cash only for what could not be taken off | Yes |
+| Individual | No: paid to the head of household | No: the taxpayer receives it for dependants too | Yes (in the full scheme, limited by the spouse’s income) |
+| Universal | Almost: everyone registered as a resident | No: taxpayers and their dependants, income up to ¥18.05 million | No: people in work between an income floor and a ceiling |
+| Unconditional | Yes | No: you must pay tax | No: earned income and a minimum burden required |
+
+How refundable tax credits such as this payment differ from a basic income, with examples from the US and the UK, is covered in our essay on refundable tax credits (https://neteru-nyukin.eltociear.workers.dev/essays/refundable-tax-credit-vs-basic-income/); what paying everyone every month would cost is in What would a basic income cost Japan? (https://neteru-nyukin.eltociear.workers.dev/essays/japan-basic-income-cost/)
+
+#### What the data can’t tell us
+
+The amounts of the relief payment, its income floor and ceiling, and the number of people it will reach are not yet decided. The ¥2.7 trillion a year and the maximum of ¥270,000 for the full scheme are press reports, not in any government document. Whether the bill passes in this session is not known. National totals for what was paid, and to how many people, through the adjustment and shortfall payments could not be found, nor national figures for what the tax cut cost employers and municipalities to administer. The effects of the 2020 payment and the 2024 tax cut on households and the economy were measured by different studies in different ways and cannot be compared on one scale. The per-person figures are averages over everyone, not what any recipient gets. The figures in this essay, with their sources and dates, are in japan-payments-2026.json (https://neteru-nyukin.eltociear.workers.dev/japan-payments-2026.json).
+
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/refundable-tax-credit-vs-basic-income/
+
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/japan-special-cash-payment/
+
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/japan-basic-income-cost/
+
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/basic-income-inflation/
+
+Sources:
+
+1. Ministry of Internal Affairs and Communications — Special Cash Payment: overview (budget ¥12,880,293 million, of which payments ¥12,734,414 million and administration ¥145,879 million; everyone in the Basic Resident Register on 27 Apr 2020; in Japanese): https://www.soumu.go.jp/menu_seisaku/gyoumukanri_sonota/covid-19/kyufukin.html
+2. Ministry of Internal Affairs and Communications — Special Cash Payment: amounts paid to date (¥9.12 trillion, 71.6%, by 26 Jun 2020; final ¥12.67 trillion, 99.7%, 31 Mar 2021; PDF, in Japanese): https://www.soumu.go.jp/main_content/000715720.pdf
+3. Michiru Kaneda, So Kubota and Satoshi Tanaka — “Who spent their COVID-19 stimulus payment? Evidence from personal finance software in Japan”, The Japanese Economic Review 72, 409–437 (2021): the switch from ¥300,000 per household on 16 Apr 2020; accounts not linked to resident records: https://doi.org/10.1007/s42973-021-00080-0
+4. So Kubota, Koichiro Onishi and Yuta Toyama — “Consumption responses to COVID-19 payments: Evidence from a natural experiment and bank account data”, Journal of Economic Behavior & Organization 188 (2021): 85% paid in Nerima and 34.5% in Edogawa by 30 Jun 2020: https://doi.org/10.1016/j.jebo.2021.05.006
+5. National Tax Agency — How to apply the flat cut in 2024 income tax to withholding on salaries (Jan 2024; PDF, in Japanese): ¥30,000 per person, total income of ¥18.05 million or less, residents only, from the first salary paid on or after 1 Jun 2024: https://www.nta.go.jp/publication/pamph/gensen/0023012-317.pdf
+6. Ministry of Finance — FY2024 tax reform outline, reference 1: revenue effects (flat tax cut ¥2,302.0 billion in income tax; about ¥3,284.0 billion with residence tax and others; in Japanese): https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2024/06taikou_08.htm
+7. National Tax Agency — Flat tax cut in 2024 income tax: Q&A (withholding; Feb 2024, revised Dec 2024; PDF, in Japanese), question 10-8: the payslip shows the monthly cut: https://www.nta.go.jp/publication/pamph/gensen/0024001-021.pdf
+8. Cabinet Secretariat and Cabinet Office — Low-income support and payments supplementing the flat tax cut: outline of the adjustment payment (1 Apr 2024) and of the shortfall payment (19 Mar 2025) (PDFs, in Japanese): ¥70,000 and ¥100,000 per household, ¥50,000 per child, rounding up to ¥10,000, ¥40,000 in type II: https://www.chisou.go.jp/tiiki/rinjikoufukin/juutenshien/0401_cyouseikyuhugaiyou.pdf (also https://www.chisou.go.jp/tiiki/rinjikoufukin/juutenshien/fusokugaku.pdf)
+9. Ministry of Finance — FY2023 reserve fund: use by ministry (Cabinet decision of 22 Dec 2023; ¥1,131,060 million for low-income support and payments supplementing the flat tax cut; PDF, in Japanese): https://www.bb.mof.go.jp/server/2023/dlpdf/DL2023e1014.pdf
+10. Cabinet Secretariat — Basic policy on introducing the refundable tax credit (Cabinet decision, 5 Aug 2026), with the Social Security National Council’s interim report attached (PDF, in Japanese): “unlike payments of a uniform amount in past economic packages”: https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20260805/01_siryou1.pdf
+11. LDP and Nippon Ishin no Kai — Coalition agreement (20 Oct 2025; PDF, in Japanese): the uniform cash payment “will not be carried out”: https://storage2.jimin.jp/pdf/news/information/211626.pdf
+12. Statistics Bureau of Japan — Population Estimates, November 2026 report (20 Nov 2026; PDF): final estimate for 1 Jun 2026, 122,598,000 (2025 census basis): https://www.stat.go.jp/data/jinsui/pdf/202611.pdf
+13. Cabinet Secretariat and Ministry of Finance — Outline (yōkō) of the bill on the temporary cut in the consumption tax rate on food and the Worker Burden Relief Payment (9 Oct 2026; PDF, in Japanese): payment within 2 months, review clauses for FY2028 and 2030: https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20261009/siryou2.pdf
+14. Cabinet Secretariat — Outline for the temporary cut in the consumption tax rate on food and the Worker Burden Relief Payment (Cabinet decision, 15 Sep 2026; PDF, in Japanese): working older people with a net burden at working-age level are covered: https://www.cas.go.jp/jp/seisaku/shouhizei_futankeigenshienkin/dai1/sanko2.pdf
+15. Jiji Press — Base amount ¥25,000, flat amount and child add-on ¥5,000, 50% or more of workers (13 Nov 2026, in Japanese): https://www.jiji.com/jc/article?k=2026111300707&g=pol
+16. Kyodo News via Tokyo Shimbun — PM: up to about ¥25,000 as the base, about ¥5,000 extra per child, more than half of workers (13 Nov 2026, in Japanese): https://www.tokyo-np.co.jp/article/527904
+17. Jiji Press via Yahoo! News — Finance Minister: about 30 million people with incomes of ¥1 million to ¥4.5 million (16 Nov 2026, in Japanese): https://news.yahoo.co.jp/articles/d49e9f989b6e9b568c08754073e30c209be89024
+18. Jiji Press via Yahoo! News — Finance Minister Katayama: income floor of about ¥560,000 under consideration (19 Nov 2026, in Japanese): https://news.yahoo.co.jp/articles/51723a0d8b8a8c7f2a4e1ab311e10e18e61be6f8
+19. Kyodo News via Kumamoto Nichinichi Shimbun — Government floats an average of about ¥30,000, about 20 million people, about ¥600 billion a year (17 Oct 2026, in Japanese): https://kumanichi.com/articles/2047683
+20. Nikkei — First payment of the relief payment in autumn 2027 (13 Nov 2026, in Japanese): https://www.nikkei.com/article/DGXZQOUA042J30U6A101C2000000/
+21. Asahi Shimbun via Yahoo! News — Up to ¥270,000 a year under consideration for couples with two children in the relief payment after the tax cut; about ¥2.7 trillion a year (24 Nov 2026, in Japanese): https://news.yahoo.co.jp/articles/a230baefbc16dfb47d2a46bae9ac8b364c997e1c
+22. Social Security National Council — Interim report (29 Jul 2026; PDF, in Japanese): registration of public-funds receipt accounts at about 50%: https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20260729-4/01_siryou1.pdf
+23. House of Councillors — Bill information, Cabinet Bill No. 1, 222nd Diet (checked 4 Dec 2026; in Japanese): https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222001.htm
+24. Kyodo News via Yahoo! News — Upper house special committee on the tax cut bills to resume on 2 December (27 Nov 2026, in Japanese); Yomiuri Shimbun via Yahoo! News — Opposition refuses a session on the 30th; talk of extending the session spreads in the ruling camp (29 Nov 2026, in Japanese): https://news.yahoo.co.jp/articles/589a8c9dfbe489e7c34e6634c65437dc5adeae39 (also https://news.yahoo.co.jp/articles/08a0226c1c070f6a55039334a7498182bfb842f7)
+25. TV Tokyo — No prospect yet of passing the consumption tax cut bills; calls in the ruling party to extend the session (2 Dec 2026, in Japanese): https://txbiz.tv-tokyo.co.jp/hiru/news/post_353740
+26. Kyodo News via Tokyo Shimbun — Upper house consumption tax committee to meet on 7 December with the Prime Minister (4 Dec 2026, in Japanese): https://www.tokyo-np.co.jp/article/532649
+27. Basic Income Earth Network (BIEN) — About basic income: definition and five characteristics: https://basicincome.org/about-basic-income/
+
 ### A basic income by lottery: is Ireland’s arts scheme a basic income?
 
 - Page: https://neteru-nyukin.eltociear.workers.dev/essays/ireland-basic-income-arts-lottery/
@@ -1220,6 +1353,8 @@ Size matters most. A basic income of ¥70,000 a month in Japan would cost ¥103.
 No country has ever paid a permanent, national basic income, funded by taxes, at a level people could live on. Each piece of evidence misses part of that. Kenya’s transfers were large but local, paid once and funded from outside. Alaska’s dividend is permanent but small, and the estimate is too imprecise to settle the question. Japan’s and America’s payments were national but one-off, paid for by borrowing, and mixed up with a pandemic and global supply shocks.
 
 What can be said is this: cash transfers of the sizes tried so far have caused little inflation where there was spare capacity; large borrowed payments into a stretched economy probably added some; and the effect of a full, permanent, tax-funded basic income has not been measured. To check the costs yourself, try the basic income calculator (https://neteru-nyukin.eltociear.workers.dev/calc/) or all 211 countries (https://neteru-nyukin.eltociear.workers.dev/calc/countries/). Every figure in this essay, with its source and date, is in inflation-2026.json (https://neteru-nyukin.eltociear.workers.dev/inflation-2026.json).
+
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/japan-uniform-payment-vs-targeted/
 
 Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/ai-unemployment-basic-income/
 
@@ -1733,6 +1868,8 @@ Offsets. The years differ: child allowance FY2024, public assistance FY2023, pen
 Consumption tax. The yardstick uses the rates in force in FY2025 and the revenue they raised; other rates or a different tax base would change it.
 
 Not a proposal. The amounts are yardsticks. Nothing here says whether Japan should introduce a basic income; the numbers only show the size of the sums.
+
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/japan-uniform-payment-vs-targeted/
 
 Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/traditional-crafts-basic-income/
 
@@ -2940,6 +3077,8 @@ Opinion: What Japan’s payment is building, a way to know each person’s incom
 
 Opinion: But its limits matter too. It does not reach people who cannot work, it arrives a year late, and only once a year. October’s reference average of about ¥30,000 a year, and the maximum of about ¥25,000 per person under consideration in November, are each one twelfth or less of a ¥30,000-a-month basic income (¥360,000 a year). It is more accurate to see a refundable tax credit not as a substitute for basic income but as a tool that fills one gap in the current system. How far that tool grows will become clear as the amounts and lines are set ahead of the full launch in fiscal 2029. We will be watching.
 
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/japan-uniform-payment-vs-targeted/
+
 Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/us-basic-income-cost/
 
 Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/japan-basic-income-cost/
@@ -3482,6 +3621,8 @@ Opinion: The 2020 payment was a big experience: the same amount of cash, with no
 Opinion: But it was not a basic income experiment. It was money paid once, into the household head’s account, in the middle of a pandemic. It does not answer the question of how people’s work and lives change when money is certain to arrive every month. For that we need to keep looking at schemes that pay again and again.
 
 Opinion: We would rather not remember the ¥100,000 as “wasted,” or as “a rehearsal for basic income,” but by its proper name: a one-off emergency payment to everyone. That alone was a big enough event.
+
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/japan-uniform-payment-vs-targeted/
 
 Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/cash-transfers-alcohol-gambling/
 
@@ -4202,7 +4343,7 @@ Sources:
 
 ## Open-source projects
 
-The code behind basic income that anyone can read, run or improve: protocols that issue a UBI, the wallets used to claim it, proof-of-personhood systems and simulators that estimate what a basic income would cost. Stars and last commit dates are fetched from GitHub and GitLab when the site is built, and projects with no commit in over 12 months are marked dormant. Metadata fetched on 2026-11-27. Page: https://neteru-nyukin.eltociear.workers.dev/open-source/
+The code behind basic income that anyone can read, run or improve: protocols that issue a UBI, the wallets used to claim it, proof-of-personhood systems and simulators that estimate what a basic income would cost. Stars and last commit dates are fetched from GitHub and GitLab when the site is built, and projects with no commit in over 12 months are marked dormant. Metadata fetched on 2026-12-04. Page: https://neteru-nyukin.eltociear.workers.dev/open-source/
 
 ### Circles v2 contracts
 
@@ -4272,7 +4413,7 @@ GoodDollar’s first smart contracts (v1), built on DAOstack: the G$ token and t
 - Language: Rust
 - License: AGPL-3.0
 - Stars: 10
-- Last commit: 2026-11-14
+- Last commit: 2026-12-02
 - Service page: https://neteru-nyukin.eltociear.workers.dev/services/g1/
 
 Node software for the Ğ1 libre currency, rebuilt on Substrate: every member of its web of trust creates a universal dividend each day
@@ -4307,7 +4448,7 @@ Early open protocol (2010–2012, built on OpenPGP) for currencies that pay ever
 - Language: TypeScript
 - License: Apache-2.0
 - Stars: 10
-- Last commit: 2026-11-26
+- Last commit: 2026-12-02
 - Service page: https://neteru-nyukin.eltociear.workers.dev/services/gradido/
 
 Server, web wallet and admin tools for Gradido, which creates money for each person as an “active basic income” for contributing to the community
@@ -4364,7 +4505,7 @@ Runtime of Encointer’s common-good parachain on Kusama, the chain where its co
 - Language: JavaScript
 - License: AGPL-3.0
 - Stars: 350
-- Last commit: 2026-11-22
+- Last commit: 2026-12-02
 
 End-to-end encrypted app for a peer-to-peer basic income: friends pledge money each month so that everyone in the group stays above an agreed minimum
 
@@ -4466,7 +4607,7 @@ Web wallet and mobile client for the original Circles (v1) at circles.garden: si
 - Language: Dart
 - License: AGPL-3.0
 - Stars: 8
-- Last commit: 2026-11-26
+- Last commit: 2026-11-28
 - Service page: https://neteru-nyukin.eltociear.workers.dev/services/g1/
 
 Mobile wallet for Ğ1, built with Flutter, for sending and receiving the libre currency on Duniter v2s
@@ -4478,7 +4619,7 @@ Mobile wallet for Ğ1, built with Flutter, for sending and receiving the libre c
 - Language: Dart
 - License: AGPL-3.0
 - Stars: 8
-- Last commit: 2026-11-26
+- Last commit: 2026-12-01
 - Service page: https://neteru-nyukin.eltociear.workers.dev/services/g1/
 
 Simple, lightweight Ğ1 wallet built with Flutter for Android and the browser, running on Duniter v2: pay by QR code, show amounts in Ğ1 or in universal dividends, and manage web-of-trust certifications
@@ -4560,8 +4701,8 @@ Web app for Idena at app.idena.io: take part in validation sessions and manage y
 - Group: Apps & wallets
 - Language: TypeScript
 - License: MIT (LICENSE)
-- Stars: 166
-- Last commit: 2026-11-26
+- Stars: 167
+- Last commit: 2026-12-04
 
 Code of the NGO Social Income, which turns donations into an unconditional basic income paid to mobile phones in the Global South (Sierra Leone); the repository holds the website, admin tools and the recipient app
 
@@ -4584,7 +4725,7 @@ Scripts that ran Steem Basic Income (SBI) on the Steem blockchain: sponsors boug
 - Language: Rust
 - License: MIT
 - Stars: 44
-- Last commit: 2026-11-26
+- Last commit: 2026-12-03
 
 Core protocol and developer docs for World ID, the anonymous proof of personhood from World (formerly Worldcoin)
 
@@ -4638,7 +4779,7 @@ Web app for the original Proof of Humanity (v1): people submitted a profile with
 - Group: Proof of personhood
 - Language: TypeScript
 - License: ISC
-- Stars: 245
+- Stars: 244
 - Last commit: 2025-10-20 (dormant: no commits in over 12 months)
 
 Reference mobile app for BrightID: people connect with others they know, and analysis of that social graph lets apps check that each account is a unique person, with UBI distribution among its intended uses
@@ -4649,8 +4790,8 @@ Reference mobile app for BrightID: people connect with others they know, and ana
 - Group: Simulators & research
 - Language: Python
 - License: AGPL-3.0
-- Stars: 178
-- Last commit: 2026-11-26
+- Stars: 180
+- Last commit: 2026-12-04
 
 Rules engine for the US tax and benefit system, used to model the cost and poverty impact of UBI and other reforms
 
@@ -4661,7 +4802,7 @@ Rules engine for the US tax and benefit system, used to model the cost and pover
 - Language: Python
 - License: AGPL-3.0
 - Stars: 53
-- Last commit: 2026-11-25
+- Last commit: 2026-12-01
 
 Microsimulation model of the UK tax and benefit system, including the UBI Center’s basic income parameters, used to estimate the cost and poverty impact of UBI proposals
 
@@ -4682,7 +4823,7 @@ Code that reproduces UBI Center’s Blank Slate UBI report for the UK: it search
 - Group: Simulators & research
 - Language: Python
 - License: CC0-1.0 (LICENSE)
-- Stars: 324
+- Stars: 325
 - Last commit: 2026-11-22
 
 Microsimulation model of US federal income and payroll taxes, with built-in UBI parameters (such as UBI_u18 for children) for estimating the cost and distributional effects of a basic income
@@ -4705,7 +4846,7 @@ UBI analyses from the Policy Simulation Library, including the code behind an AE
 - Language: Python
 - License: AGPL-3.0
 - Stars: 252
-- Last commit: 2026-11-24
+- Last commit: 2026-11-30
 
 Open engine for writing tax and benefit rules as code; country models built on it are used to simulate basic income schemes
 
@@ -5015,6 +5156,12 @@ What's in it: Five-wave panel survey microdata (household, individual, community
 ## Basic income news
 
 A weekly roundup of basic income, guaranteed income and cash transfer news, checked by hand. Each item is summarised in our own words and links to its source; proposals are labelled as proposals. For changes to this site itself, see the update log on the home page. Page: https://neteru-nyukin.eltociear.workers.dev/news/
+
+### Week of 2026-11-30 (updated 2026-11-30)
+
+- 2026-11-29, South Korea (Policy): South Korea pushes back the naming of new rural basic income counties to early December. The agriculture ministry moved its announcement of the 2027 rural basic income pilot counties from 19 November to early December, Daejeon Ilbo reported. Of 52 eligible counties, 34 applied and 27 passed the first document screening; about 18 are to be chosen, subject to the National Assembly’s 2027 budget. Nothing is decided yet. Source: Daejeon Ilbo, https://www.daejonilbo.com/news/articleView.html?idxno=2317203; Ministry of Agriculture, Food and Rural Affairs, https://www.mafra.go.kr/bbs/home/792/579390/artclView.do
+- 2026-11-25, Peru (Pilot): Cool Earth plans a new Peruvian Amazon trial with control communities. UK charity Cool Earth plans a new unconditional cash trial in the Peruvian Amazon: nearly 400 Indigenous people would get about £57 a month for at least two years, possibly four. Unlike its 2023 pilot, it adds two control communities and closer monitoring to test whether the payments help protect forest. It is a plan, not results. Source: New Scientist, https://www.newscientist.com/article/2600784-new-basic-income-trial-in-peru-aims-to-prove-rainforest-protection-merits/; Basic Income Earth Network, https://basicincome.org/news/2026/11/can-giving-indigenous-communities-an-unconditional-income-help-protect-the-amazon-rainforest/
+- 2026-11-08, United States (Pilot): Brookline, Massachusetts ends a year of $750 monthly payments to 53 public housing residents. A pilot in Brookline paid 53 public and subsidized housing residents $750 a month for 12 months and marked its end at an event. UpTogether’s own survey found every resident who had been behind on rent at the start had caught up, and 60% took part more in their community. It is the program’s survey, not an independent evaluation. Source: Brookline.News, https://brookline.news/dozens-of-brookline-public-housing-residents-got-750-a-month-for-a-year-heres-how-they-used-the-money/; Basic Income Earth Network, https://basicincome.org/news/2026/11/dozens-of-brookline-public-housing-residents-got-750-a-month-for-a-year-heres-how-they-used-the-money/
 
 ### Week of 2026-11-23 (updated 2026-11-27)
 

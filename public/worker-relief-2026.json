@@ -7,7 +7,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "about": "Figures behind the page on Japan's Worker Burden Relief Payment (就業者負担軽減支援金), /guides/worker-relief-payment/. Each fact gives its value, the date it refers to, its status (decided: in the bill or government documents; considering: the government said in the Diet that it is considering it; reported: a plan reported by the press; open: not decided), the source and the day it was checked. build.js checks that every language of the page carries the digits listed under 'digits' (any one of the alternatives in each nested list), and the page's household calculator takes its amounts and rates from 'calc' (fact ids) and 'comparison'.",
   "page": "guides/worker-relief-payment/",
-  "retrieved": "2026-11-27",
+  "retrieved": "2026-11-30",
   "facts": [
     {
       "id": "foodRateNow",
@@ -428,14 +428,44 @@
       ]
     },
     {
+      "id": "committeeResume",
+      "value": "2026-12-02",
+      "unit": "date the House of Councillors special committee is due to resume questions on the bill (agreed on 27 Nov by the Diet affairs chiefs of the Liberal Democratic Party and the Constitutional Democratic Party in the House of Councillors)",
+      "status": "reported",
+      "date": "2026-11-27",
+      "note": "NHK, 27 Nov; the opposition had turned down the ruling side's proposal to restart on 30 Nov (Yomiuri Shimbun, 29 Nov)",
+      "source": "https://news.web.nhk/newsweb/na/nd-20261127de82743",
+      "asOf": "2026-11-30",
+      "digits": [
+        [
+          "2"
+        ]
+      ]
+    },
+    {
+      "id": "deliberationHours",
+      "value": 12,
+      "unit": "hours of government questioning held in the special committee by 27 Nov (about)",
+      "status": "reported",
+      "date": "2026-11-29",
+      "note": "Jiji Press, 29 Nov: 12 hours of government questioning so far; Yomiuri Shimbun, 29 Nov: about 12 hours over four days up to 27 Nov",
+      "source": "https://www.jiji.com/jc/article?k=2026112800237&g=pol",
+      "asOf": "2026-11-30",
+      "digits": [
+        [
+          "12"
+        ]
+      ]
+    },
+    {
       "id": "sessionEnds",
       "value": "2026-12-12",
       "unit": "date",
       "status": "open",
-      "date": "2026-11-27",
-      "note": "69-day session to 12 December, no extension decided as of 27 Nov",
+      "date": "2026-11-29",
+      "note": "69-day session to 12 December; no extension decided in the reports of 29 Nov (Jiji Press and Yomiuri Shimbun report that the ruling side is considering one; nothing found on 30 Nov)",
       "source": "https://www.shugiin.go.jp/",
-      "asOf": "2026-11-27",
+      "asOf": "2026-11-30",
       "digits": [
         [
           "12"

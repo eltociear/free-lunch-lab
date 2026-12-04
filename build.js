@@ -112,6 +112,7 @@ const ESSAY_DATA = {
   'lottery-winners-keep-working': { calc: ['us', 'se', 'nl', 'jp'] },
   'cash-transfers-alcohol-gambling': { calc: ['us', 'ke', 'ca', 'jp'], pilots: true },
   'ireland-basic-income-arts-lottery': { calc: ['ie', 'fi'] },
+  'japan-uniform-payment-vs-targeted': { calc: ['jp'] },
 };
 for (const id of Object.keys(ESSAY_DATA)) if (!ESSAYS.some(x => x.id === id)) throw new Error(`ESSAY_DATA: unknown essay ${id}`);
 const relatedLinks = (lang, list) => list.length ? `<p class="related">${esc(T[lang].essayRelated)}: ${list.map(x => `<a href="${essayPath(lang, x)}">${esc(x.title[lang] || x.title.en)}</a>`).join(' · ')}</p>` : '';
@@ -477,6 +478,23 @@ const biaDrift = dataEssayDrift('ireland-bia-2026.json', F => {
     allApps: [(apps * yr / 1e6).toFixed(1), (apps * yr / 1e8).toFixed(3)], allAppsX: (apps * yr / b27).toFixed(1),
     allPilot: [(elig * yr / 1e6).toFixed(1), (elig * yr / 1e8).toFixed(3)], allPilotX: (elig * yr / b27).toFixed(1) };
 });
+// データエッセイ japan-uniform-payment-vs-targeted: data/japan-payments-2026.json の digits に加えて、報道された本格導入後の年2.7兆円を全員（統計局の2026年6月1日の確定値）で割った
+// 1人あたりの年額・月額、いま全員に10万円を配る費用とそれが年2.7兆円の何年分か、2020年に払った12.67兆円が年2.7兆円・10月の参考案（年6,000億円）の何年分か、
+// 2020年の事務費が予算の何%か、定額減税の減収が2020年の給付の何%か、10万円・4万円が支援金の最大額（2.5万円）の何年分かを計算し直して確かめる。
+// 支援金の数字（wrp のある事実）は data/worker-relief-2026.json と値・出典が同じか、2020年の給付額は inflation-2026.json の jpPayment と同じか確かめる
+const payDrift = (() => {
+  const P = require('./data/japan-payments-2026.json'), W = Object.fromEntries(require('./data/worker-relief-2026.json').facts.map(f => [f.id, f]));
+  const off = P.facts.filter(f => f.wrp && (!W[f.wrp] || JSON.stringify(W[f.wrp].value) !== JSON.stringify(f.value) || W[f.wrp].source !== f.source || W[f.wrp].status !== f.status)).map(f => f.id);
+  if (P.facts.find(f => f.id === 'scpPaid').value !== INF.facts.find(f => f.id === 'jpPayment').value) off.push('scpPaid (inflation-2026.json jpPayment)');
+  const w = dataEssayDrift('japan-payments-2026.json', F => {
+    const pop = F.population.value, full = F.wrpFullCost.value, now = pop * F.scpDesign.value, paid = F.scpPaid.value;
+    return { perYear: Math.round(full / pop), perMonth: Math.round(full / pop / 12), uniformNow: [(now / 1e12).toFixed(2), String(Math.round(now / 1e8) % 1e4)],
+      yearsNow: (now / full).toFixed(1), paidVsFull: (paid / full).toFixed(1), paidVsOct: (paid / F.wrpOctTotal.value).toFixed(0),
+      adminShare: (F.scpDesign.admin / F.scpDesign.budget * 100).toFixed(1), flatVsPaid: (F.flatCutCost.value / paid * 100).toFixed(0),
+      maxYears: F.scpDesign.value / F.wrpMax.value, flatVsMax: (F.flatCut.value / F.wrpMax.value).toFixed(1) };
+  });
+  return [off.length ? `WARNING: data/japan-payments-2026.json: ${off.join(', ')} differ from data/worker-relief-2026.json or inflation-2026.json; update the data file and the essay` : '', w].filter(Boolean).join('\n');
+})();
 const mapRegionName = (lang, id) => { const c = CALC_WORLD.find(x => x.id === id); if (c) return c.name[lang]; try { return new Intl.DisplayNames([LANG_TAG[lang]], { type: 'region' }).of(id.toUpperCase()); } catch { return id.toUpperCase(); } };
 const mapYear = (lang, r) => (r.base ? (r.base.year ? String(r.base.year) : T[lang].mapBudgetYear) : '');
 function mapTip(lang, r, id) {
@@ -3821,6 +3839,7 @@ if (craftsDrift) console.warn(craftsDrift);
 if (lotteryDrift) console.warn(lotteryDrift);
 if (temptationDrift) console.warn(temptationDrift);
 if (biaDrift) console.warn(biaDrift);
+if (payDrift) console.warn(payDrift);
 { const w = wrpDrift(); if (w) console.warn(w); else console.log(`worker relief payment: the page carries every figure of data/worker-relief-2026.json in ${LANGS.length} languages`); }
 { const w = jbDrift(); if (w) console.warn(w); else console.log(`japan benefits: the page carries every figure of data/japan-benefits-2026.json in ${LANGS.length} languages`); }
 if (workDrift) console.warn(workDrift);
@@ -4294,6 +4313,7 @@ const ESSAY_FILES = {
   'lottery-2026.json': { essay: 'lottery-winners-keep-working', license: 'CC BY 4.0 (figures from the papers and surveys named in each entry)' },
   'temptation-2026.json': { essay: 'cash-transfers-alcohol-gambling', license: 'CC BY 4.0 (figures from the papers, reports and surveys named in each entry)' },
   'ireland-bia-2026.json': { essay: 'ireland-basic-income-arts-lottery', license: 'CC BY 4.0 (figures from the Irish government, Dáil and other sources named in each entry)' },
+  'japan-payments-2026.json': { essay: 'japan-uniform-payment-vs-targeted', license: 'CC BY 4.0 (figures from the Japanese government, Diet, research and news sources named in each entry)' },
   'japan-benefits-2026.json': { page: () => jbAbs(DEFAULT_LANG), license: 'CC BY 4.0 (figures from the government, Diet, municipal and news sources named in each entry)' },
   'worker-relief-2026.json': { page: () => wrpAbs(DEFAULT_LANG), license: 'CC BY 4.0 (figures from the bill, the government documents, the Diet record and the news reports named in each entry)' },
 };
@@ -4323,6 +4343,7 @@ const CSV_ROWS = {
   'lottery-2026.csv': PUB['lottery-2026.json'].facts.map(({ digits, value, ...f }) => ({ figure: f.id, value: Array.isArray(value) ? value.join(';') : value, unit: f.unit ?? null, date: f.date ?? null, year: f.year ?? null, period: f.period ?? null, note: f.note ?? null, source: f.source, asOf: f.asOf })),
   'temptation-2026.csv': PUB['temptation-2026.json'].facts.map(({ digits, value, ...f }) => ({ figure: f.id, value: Array.isArray(value) ? value.join(';') : value, unit: f.unit ?? null, date: f.date ?? null, year: f.year ?? null, period: f.period ?? null, note: f.note ?? null, source: f.source, asOf: f.asOf })),
   'ireland-bia-2026.csv': PUB['ireland-bia-2026.json'].facts.map(({ digits, value, ...f }) => ({ figure: f.id, value: Array.isArray(value) ? value.join(';') : value, unit: f.unit ?? null, date: f.date ?? null, year: f.year ?? null, period: f.period ?? null, note: f.note ?? null, source: f.source, asOf: f.asOf })),
+  'japan-payments-2026.csv': PUB['japan-payments-2026.json'].facts.map(({ digits, value, ...f }) => ({ figure: f.id, value: Array.isArray(value) ? value.join(';') : value, unit: f.unit ?? null, status: f.status ?? null, date: f.date ?? null, year: f.year ?? null, period: f.period ?? null, note: f.note ?? null, source: f.source, asOf: f.asOf })),
 };
 const CSV = {};
 for (const [file, rows] of Object.entries(CSV_ROWS)) {
@@ -4334,7 +4355,7 @@ for (const [file, obj] of Object.entries(PUB)) fs.writeFileSync(path.join(OUT, f
 // データセットごとの行・項目（CSV があれば CSV の列、なければ JSON の1行目のキー）
 const DS_ROWS = {
   countries: countriesJson.countries, 'us-pilots': usPilotsJson.pilots, news: biNewsJson.weeks.flatMap(w => w.items), services: servicesJson.services, graveyard: graveJson.graveyard,
-  'open-source': ossJson.projects, 'open-data': dataJson.datasets, 'billionaires-2026': CSV_ROWS['billionaires-2026.csv'], 'ai-profits-2026': CSV_ROWS['ai-profits-2026.csv'], 'japan-2026': CSV_ROWS['japan-2026.csv'], 'germany-2026': CSV_ROWS['germany-2026.csv'], 'us-2026': CSV_ROWS['us-2026.csv'], 'inflation-2026': CSV_ROWS['inflation-2026.csv'], 'crafts-2026': CSV_ROWS['crafts-2026.csv'], 'lottery-2026': CSV_ROWS['lottery-2026.csv'], 'temptation-2026': CSV_ROWS['temptation-2026.csv'], 'ireland-bia-2026': CSV_ROWS['ireland-bia-2026.csv'], 'worker-relief-2026': CSV_ROWS['worker-relief-2026.csv'], 'japan-benefits-2026': CSV_ROWS['japan-benefits-2026.csv'],
+  'open-source': ossJson.projects, 'open-data': dataJson.datasets, 'billionaires-2026': CSV_ROWS['billionaires-2026.csv'], 'ai-profits-2026': CSV_ROWS['ai-profits-2026.csv'], 'japan-2026': CSV_ROWS['japan-2026.csv'], 'germany-2026': CSV_ROWS['germany-2026.csv'], 'us-2026': CSV_ROWS['us-2026.csv'], 'inflation-2026': CSV_ROWS['inflation-2026.csv'], 'crafts-2026': CSV_ROWS['crafts-2026.csv'], 'lottery-2026': CSV_ROWS['lottery-2026.csv'], 'temptation-2026': CSV_ROWS['temptation-2026.csv'], 'ireland-bia-2026': CSV_ROWS['ireland-bia-2026.csv'], 'japan-payments-2026': CSV_ROWS['japan-payments-2026.csv'], 'worker-relief-2026': CSV_ROWS['worker-relief-2026.csv'], 'japan-benefits-2026': CSV_ROWS['japan-benefits-2026.csv'],
 };
 {
   const seen = new Set();
