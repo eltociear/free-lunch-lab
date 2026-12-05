@@ -113,6 +113,7 @@ const ESSAY_DATA = {
   'cash-transfers-alcohol-gambling': { calc: ['us', 'ke', 'ca', 'jp'], pilots: true },
   'ireland-basic-income-arts-lottery': { calc: ['ie', 'fi'] },
   'japan-uniform-payment-vs-targeted': { calc: ['jp'] },
+  'support-payment-100000-yen-vs-basic-income': { calc: ['jp', 'fi'] },
 };
 for (const id of Object.keys(ESSAY_DATA)) if (!ESSAYS.some(x => x.id === id)) throw new Error(`ESSAY_DATA: unknown essay ${id}`);
 const relatedLinks = (lang, list) => list.length ? `<p class="related">${esc(T[lang].essayRelated)}: ${list.map(x => `<a href="${essayPath(lang, x)}">${esc(x.title[lang] || x.title.en)}</a>`).join(' · ')}</p>` : '';
@@ -494,6 +495,26 @@ const payDrift = (() => {
       maxYears: F.scpDesign.value / F.wrpMax.value, flatVsMax: (F.flatCut.value / F.wrpMax.value).toFixed(1) };
   });
   return [off.length ? `WARNING: data/japan-payments-2026.json: ${off.join(', ')} differ from data/worker-relief-2026.json or inflation-2026.json; update the data file and the essay` : '', w].filter(Boolean).join('\n');
+})();
+// データエッセイ support-payment-100000-yen-vs-basic-income: data/support-payment-2026.json の digits に加えて、年10万円の月額、1人10万円と子ども4万円から計算した
+// 共働きの夫婦と子ども2人の最大（報道の28万円と違えば警告）とその月額、本格導入の額が先行実施（2.5万円・5,000円・6万円）の何倍か、年金生活者支援給付金の年額と月8,333円がその何倍か、
+// 3,400万人が人口の何%か、3,400万人が全員最大額を受け取ったときの額、全員に年10万円の費用と年2.7兆円の何年分か、全員に月1万円の費用と月8,333円がその何%か、フィンランドの年額を計算し直して確かめる。
+// 支援金の数字（wrp のある事実）は data/worker-relief-2026.json と値・出典・status が同じか、人口と2020年の給付は japan-payments-2026.json と同じか確かめる
+const spDrift = (() => {
+  const S = require('./data/support-payment-2026.json'), W = Object.fromEntries(require('./data/worker-relief-2026.json').facts.map(f => [f.id, f]));
+  const PF = Object.fromEntries(require('./data/japan-payments-2026.json').facts.map(f => [f.id, f]));
+  const off = S.facts.filter(f => f.wrp && (!W[f.wrp] || JSON.stringify(W[f.wrp].value) !== JSON.stringify(f.value) || W[f.wrp].source !== f.source || W[f.wrp].status !== f.status)).map(f => f.id);
+  const F0 = Object.fromEntries(S.facts.map(f => [f.id, f]));
+  if (F0.population.value !== PF.population.value) off.push('population (japan-payments-2026.json)');
+  if (F0.scp2020.value !== PF.scpDesign.value || F0.scp2020.paid !== PF.scpPaid.value) off.push('scp2020 (japan-payments-2026.json scpDesign/scpPaid)');
+  if (2 * F0.fullMax.value + 2 * F0.fullChild.value !== F0.fullCouple.value) off.push(`fullCouple (2 x fullMax + 2 x fullChild = ${2 * F0.fullMax.value + 2 * F0.fullChild.value})`);
+  const w = dataEssayDrift('support-payment-2026.json', F => {
+    const pop = F.population.value, max = F.fullMax.value, mo = max / 12, couple = 2 * max + 2 * F.fullChild.value, all = pop * max, bi10 = pop * 10000 * 12, ppl = F.fullPeople.value;
+    return { monthly: Math.round(mo), coupleMonthly: Math.round(couple / 12), maxX: max / F.wrpMax.value, childX: F.fullChild.value / F.wrpChild.value, coupleX: (couple / F.wrpCouple.value).toFixed(1),
+      pensionYear: F.pensionSupport.value * 12, pensionX: (mo / F.pensionSupport.value).toFixed(1), peopleShare: (ppl / pop * 100).toFixed(0), peopleMax: (ppl * max / 1e12).toFixed(1),
+      allResidents: (all / 1e12).toFixed(2), allVsFull: (all / F.wrpFullCost.value).toFixed(1), bi10k: (bi10 / 1e12).toFixed(1), biShare: (mo / 10000 * 100).toFixed(0), finlandYear: F.finland.value * 12 };
+  });
+  return [off.length ? `WARNING: data/support-payment-2026.json: ${off.join(', ')} differ from data/worker-relief-2026.json or japan-payments-2026.json; update the data file and the essay` : '', w].filter(Boolean).join('\n');
 })();
 const mapRegionName = (lang, id) => { const c = CALC_WORLD.find(x => x.id === id); if (c) return c.name[lang]; try { return new Intl.DisplayNames([LANG_TAG[lang]], { type: 'region' }).of(id.toUpperCase()); } catch { return id.toUpperCase(); } };
 const mapYear = (lang, r) => (r.base ? (r.base.year ? String(r.base.year) : T[lang].mapBudgetYear) : '');
@@ -3840,6 +3861,7 @@ if (lotteryDrift) console.warn(lotteryDrift);
 if (temptationDrift) console.warn(temptationDrift);
 if (biaDrift) console.warn(biaDrift);
 if (payDrift) console.warn(payDrift);
+if (spDrift) console.warn(spDrift);
 { const w = wrpDrift(); if (w) console.warn(w); else console.log(`worker relief payment: the page carries every figure of data/worker-relief-2026.json in ${LANGS.length} languages`); }
 { const w = jbDrift(); if (w) console.warn(w); else console.log(`japan benefits: the page carries every figure of data/japan-benefits-2026.json in ${LANGS.length} languages`); }
 if (workDrift) console.warn(workDrift);
@@ -4314,6 +4336,7 @@ const ESSAY_FILES = {
   'temptation-2026.json': { essay: 'cash-transfers-alcohol-gambling', license: 'CC BY 4.0 (figures from the papers, reports and surveys named in each entry)' },
   'ireland-bia-2026.json': { essay: 'ireland-basic-income-arts-lottery', license: 'CC BY 4.0 (figures from the Irish government, Dáil and other sources named in each entry)' },
   'japan-payments-2026.json': { essay: 'japan-uniform-payment-vs-targeted', license: 'CC BY 4.0 (figures from the Japanese government, Diet, research and news sources named in each entry)' },
+  'support-payment-2026.json': { essay: 'support-payment-100000-yen-vs-basic-income', license: 'CC BY 4.0 (figures from the Japanese government, Diet, research and news sources named in each entry)' },
   'japan-benefits-2026.json': { page: () => jbAbs(DEFAULT_LANG), license: 'CC BY 4.0 (figures from the government, Diet, municipal and news sources named in each entry)' },
   'worker-relief-2026.json': { page: () => wrpAbs(DEFAULT_LANG), license: 'CC BY 4.0 (figures from the bill, the government documents, the Diet record and the news reports named in each entry)' },
 };
@@ -4344,6 +4367,7 @@ const CSV_ROWS = {
   'temptation-2026.csv': PUB['temptation-2026.json'].facts.map(({ digits, value, ...f }) => ({ figure: f.id, value: Array.isArray(value) ? value.join(';') : value, unit: f.unit ?? null, date: f.date ?? null, year: f.year ?? null, period: f.period ?? null, note: f.note ?? null, source: f.source, asOf: f.asOf })),
   'ireland-bia-2026.csv': PUB['ireland-bia-2026.json'].facts.map(({ digits, value, ...f }) => ({ figure: f.id, value: Array.isArray(value) ? value.join(';') : value, unit: f.unit ?? null, date: f.date ?? null, year: f.year ?? null, period: f.period ?? null, note: f.note ?? null, source: f.source, asOf: f.asOf })),
   'japan-payments-2026.csv': PUB['japan-payments-2026.json'].facts.map(({ digits, value, ...f }) => ({ figure: f.id, value: Array.isArray(value) ? value.join(';') : value, unit: f.unit ?? null, status: f.status ?? null, date: f.date ?? null, year: f.year ?? null, period: f.period ?? null, note: f.note ?? null, source: f.source, asOf: f.asOf })),
+  'support-payment-2026.csv': PUB['support-payment-2026.json'].facts.map(({ digits, value, ...f }) => ({ figure: f.id, value: Array.isArray(value) ? value.join(';') : value, unit: f.unit ?? null, status: f.status ?? null, date: f.date ?? null, year: f.year ?? null, period: f.period ?? null, note: f.note ?? null, source: f.source, asOf: f.asOf })),
 };
 const CSV = {};
 for (const [file, rows] of Object.entries(CSV_ROWS)) {
@@ -4355,7 +4379,7 @@ for (const [file, obj] of Object.entries(PUB)) fs.writeFileSync(path.join(OUT, f
 // データセットごとの行・項目（CSV があれば CSV の列、なければ JSON の1行目のキー）
 const DS_ROWS = {
   countries: countriesJson.countries, 'us-pilots': usPilotsJson.pilots, news: biNewsJson.weeks.flatMap(w => w.items), services: servicesJson.services, graveyard: graveJson.graveyard,
-  'open-source': ossJson.projects, 'open-data': dataJson.datasets, 'billionaires-2026': CSV_ROWS['billionaires-2026.csv'], 'ai-profits-2026': CSV_ROWS['ai-profits-2026.csv'], 'japan-2026': CSV_ROWS['japan-2026.csv'], 'germany-2026': CSV_ROWS['germany-2026.csv'], 'us-2026': CSV_ROWS['us-2026.csv'], 'inflation-2026': CSV_ROWS['inflation-2026.csv'], 'crafts-2026': CSV_ROWS['crafts-2026.csv'], 'lottery-2026': CSV_ROWS['lottery-2026.csv'], 'temptation-2026': CSV_ROWS['temptation-2026.csv'], 'ireland-bia-2026': CSV_ROWS['ireland-bia-2026.csv'], 'japan-payments-2026': CSV_ROWS['japan-payments-2026.csv'], 'worker-relief-2026': CSV_ROWS['worker-relief-2026.csv'], 'japan-benefits-2026': CSV_ROWS['japan-benefits-2026.csv'],
+  'open-source': ossJson.projects, 'open-data': dataJson.datasets, 'billionaires-2026': CSV_ROWS['billionaires-2026.csv'], 'ai-profits-2026': CSV_ROWS['ai-profits-2026.csv'], 'japan-2026': CSV_ROWS['japan-2026.csv'], 'germany-2026': CSV_ROWS['germany-2026.csv'], 'us-2026': CSV_ROWS['us-2026.csv'], 'inflation-2026': CSV_ROWS['inflation-2026.csv'], 'crafts-2026': CSV_ROWS['crafts-2026.csv'], 'lottery-2026': CSV_ROWS['lottery-2026.csv'], 'temptation-2026': CSV_ROWS['temptation-2026.csv'], 'ireland-bia-2026': CSV_ROWS['ireland-bia-2026.csv'], 'japan-payments-2026': CSV_ROWS['japan-payments-2026.csv'], 'support-payment-2026': CSV_ROWS['support-payment-2026.csv'], 'worker-relief-2026': CSV_ROWS['worker-relief-2026.csv'], 'japan-benefits-2026': CSV_ROWS['japan-benefits-2026.csv'],
 };
 {
   const seen = new Set();

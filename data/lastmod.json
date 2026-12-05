@@ -1,19 +1,19 @@
 {
  "/": [
-  "5ae570bf9bbe1ffe",
-  "2026-12-04"
+  "9b9efaf2e370493c",
+  "2026-12-05"
  ],
  "/about/": [
-  "d154b16c37b511f4",
-  "2026-12-04"
+  "437e2312956c2dc0",
+  "2026-12-05"
  ],
  "/ar/": [
-  "91627b6db0255722",
-  "2026-12-04"
+  "5e119d5594561753",
+  "2026-12-05"
  ],
  "/ar/about/": [
-  "dede00c3471cb434",
-  "2026-12-04"
+  "36a699c68abac3ab",
+  "2026-12-05"
  ],
  "/ar/badge/": [
   "a56636d38f2000da",
@@ -260,8 +260,8 @@
   "2026-11-19"
  ],
  "/ar/calc/fi/": [
-  "ff462f3b6fd0cea6",
-  "2026-11-26"
+  "745b344b7c59265f",
+  "2026-12-05"
  ],
  "/ar/calc/fj/": [
   "97cfd39219e126f1",
@@ -408,8 +408,8 @@
   "2026-11-19"
  ],
  "/ar/calc/jp/": [
-  "a686abb7b16ee07a",
-  "2026-12-04"
+  "602ebaf57ddfcc86",
+  "2026-12-05"
  ],
  "/ar/calc/ke/": [
   "1860f02f54424044",
@@ -880,16 +880,16 @@
   "2026-11-19"
  ],
  "/ar/data/": [
-  "73ad3f337265c441",
-  "2026-12-04"
+  "11c572bd4a663cc2",
+  "2026-12-05"
  ],
  "/ar/embed/": [
   "a3e0ea18f81894a8",
   "2026-11-11"
  ],
  "/ar/essays/": [
-  "a23171bb4ee6da1e",
-  "2026-12-04"
+  "a5583de617203cb1",
+  "2026-12-05"
  ],
  "/ar/essays/ai-agent-basic-income/": [
   "f07302ea6dd1a75d",
@@ -960,8 +960,8 @@
   "2026-11-11"
  ],
  "/ar/essays/japan-uniform-payment-vs-targeted/": [
-  "770553666ebe9a5f",
-  "2026-12-04"
+  "cb97f957e7057fdb",
+  "2026-12-05"
  ],
  "/ar/essays/lottery-winners-keep-working/": [
   "07be33ef05039fd4",
@@ -986,6 +986,10 @@
  "/ar/essays/refundable-tax-credit-vs-basic-income/": [
   "397c57f0c541498c",
   "2026-11-20"
+ ],
+ "/ar/essays/support-payment-100000-yen-vs-basic-income/": [
+  "3ddb6da20becc417",
+  "2026-12-05"
  ],
  "/ar/essays/takenaka-70000-yen-basic-income/": [
   "93d62a2c607bd032",
@@ -1020,8 +1024,8 @@
   "2026-11-11"
  ],
  "/ar/guides/japan-benefits-2026/": [
-  "a2014f5af280b952",
-  "2026-11-30"
+  "dee0af73506956fe",
+  "2026-12-05"
  ],
  "/ar/guides/kabuand/": [
   "0c38b8a1416a393a",
@@ -1032,8 +1036,8 @@
   "2026-11-11"
  ],
  "/ar/guides/worker-relief-payment/": [
-  "8e7b82499f6b00fc",
-  "2026-11-30"
+  "2b6a5aef064aeae1",
+  "2026-12-05"
  ],
  "/ar/news/": [
   "e2f34e153d6e05fe",
@@ -1048,8 +1052,8 @@
   "2026-11-11"
  ],
  "/ar/pilots/us/": [
-  "4df995ec7730ad12",
-  "2026-12-04"
+  "35aa0114088bc643",
+  "2026-12-05"
  ],
  "/ar/ranking/": [
   "f817b09ccc1fe3be",
@@ -1520,8 +1524,8 @@
   "2026-11-19"
  ],
  "/calc/fi/": [
-  "55804491b19fa2c4",
-  "2026-11-26"
+  "f1de1a1565b75364",
+  "2026-12-05"
  ],
  "/calc/fj/": [
   "b417d42f74960405",
@@ -1668,8 +1672,8 @@
   "2026-11-19"
  ],
  "/calc/jp/": [
-  "ab6a08c4470332ac",
-  "2026-12-04"
+  "65ea320a9ffb2ed3",
+  "2026-12-05"
  ],
  "/calc/ke/": [
   "9cd09ac580df5f98",
@@ -2140,16 +2144,16 @@
   "2026-11-19"
  ],
  "/data/": [
-  "9f8efb68296c2999",
-  "2026-12-04"
+  "911b133d58cd6b05",
+  "2026-12-05"
  ],
  "/de/": [
-  "023f8251d64ae5c4",
-  "2026-12-04"
+  "068c06f93f6c737f",
+  "2026-12-05"
  ],
  "/de/about/": [
-  "50f7839393f195c9",
-  "2026-12-04"
+  "9991f41f1c491f6e",
+  "2026-12-05"
  ],
  "/de/badge/": [
   "edaffbdc0c0f5845",
@@ -2396,8 +2400,8 @@
   "2026-11-19"
  ],
  "/de/calc/fi/": [
-  "b897bf85e7c76c78",
-  "2026-11-26"
+  "7a1efb9115d66891",
+  "2026-12-05"
  ],
  "/de/calc/fj/": [
   "94860ca8276b4783",
@@ -2544,8 +2548,8 @@
   "2026-11-19"
  ],
  "/de/calc/jp/": [
-  "79a88be9d16c2e69",
-  "2026-12-04"
+  "75b22e25d887e0c9",
+  "2026-12-05"
  ],
  "/de/calc/ke/": [
   "747a6afbf9526567",
@@ -3016,16 +3020,16 @@
   "2026-11-19"
  ],
  "/de/data/": [
-  "db9aa82ae06bd0be",
-  "2026-12-04"
+  "a5d8dae334d97248",
+  "2026-12-05"
  ],
  "/de/embed/": [
   "649bcfd2ed8152ec",
   "2026-11-11"
  ],
  "/de/essays/": [
-  "a1a6948afabf8e4c",
-  "2026-12-04"
+  "0ffbd27bc3faf301",
+  "2026-12-05"
  ],
  "/de/essays/ai-agent-basic-income/": [
   "b33421dbb81ae37d",
@@ -3096,8 +3100,8 @@
   "2026-11-11"
  ],
  "/de/essays/japan-uniform-payment-vs-targeted/": [
-  "2e4ae4fbbd67d80b",
-  "2026-12-04"
+  "7a492a865ec701e0",
+  "2026-12-05"
  ],
  "/de/essays/lottery-winners-keep-working/": [
   "7420caeb9ea325f3",
@@ -3122,6 +3126,10 @@
  "/de/essays/refundable-tax-credit-vs-basic-income/": [
   "49ea78d0414d0772",
   "2026-11-20"
+ ],
+ "/de/essays/support-payment-100000-yen-vs-basic-income/": [
+  "1cb444e840c59032",
+  "2026-12-05"
  ],
  "/de/essays/takenaka-70000-yen-basic-income/": [
   "3faf244c8f70891a",
@@ -3156,8 +3164,8 @@
   "2026-11-11"
  ],
  "/de/guides/japan-benefits-2026/": [
-  "36e864a085c6e573",
-  "2026-11-30"
+  "0fbe4022dd82c117",
+  "2026-12-05"
  ],
  "/de/guides/kabuand/": [
   "6f2855626956a356",
@@ -3168,8 +3176,8 @@
   "2026-11-11"
  ],
  "/de/guides/worker-relief-payment/": [
-  "fcc4fa158699d329",
-  "2026-11-30"
+  "f276bce5ae3cb98e",
+  "2026-12-05"
  ],
  "/de/news/": [
   "1f243eb8cb1691e6",
@@ -3184,8 +3192,8 @@
   "2026-11-11"
  ],
  "/de/pilots/us/": [
-  "5e04a365d55355c9",
-  "2026-12-04"
+  "684be44f9067d0d5",
+  "2026-12-05"
  ],
  "/de/ranking/": [
   "c30b85df3f14de3b",
@@ -3416,12 +3424,12 @@
   "2026-11-11"
  ],
  "/es/": [
-  "5102e657a87eeb11",
-  "2026-12-04"
+  "adf3d0a9867dacb9",
+  "2026-12-05"
  ],
  "/es/about/": [
-  "dff79935a0a987d8",
-  "2026-12-04"
+  "fc63628bcfbb2667",
+  "2026-12-05"
  ],
  "/es/badge/": [
   "bcc6c011b9153512",
@@ -3668,8 +3676,8 @@
   "2026-11-19"
  ],
  "/es/calc/fi/": [
-  "2c001e3223bf37ca",
-  "2026-11-26"
+  "b5c26e6cd86cd00c",
+  "2026-12-05"
  ],
  "/es/calc/fj/": [
   "4cec8cd6a4e3f335",
@@ -3816,8 +3824,8 @@
   "2026-11-19"
  ],
  "/es/calc/jp/": [
-  "aac3353f3960c389",
-  "2026-12-04"
+  "b865610b0f66abdd",
+  "2026-12-05"
  ],
  "/es/calc/ke/": [
   "21446ba3b49e4910",
@@ -4288,16 +4296,16 @@
   "2026-11-19"
  ],
  "/es/data/": [
-  "1525eaa25c88eb2b",
-  "2026-12-04"
+  "b6599f6b328c7407",
+  "2026-12-05"
  ],
  "/es/embed/": [
   "d4e16e370147b37a",
   "2026-11-11"
  ],
  "/es/essays/": [
-  "44b1c2716649765b",
-  "2026-12-04"
+  "cfd42d0e3de7c0bf",
+  "2026-12-05"
  ],
  "/es/essays/ai-agent-basic-income/": [
   "2abb04143608077b",
@@ -4368,8 +4376,8 @@
   "2026-11-11"
  ],
  "/es/essays/japan-uniform-payment-vs-targeted/": [
-  "0a7526507ae4f077",
-  "2026-12-04"
+  "97a7ae475a5757d8",
+  "2026-12-05"
  ],
  "/es/essays/lottery-winners-keep-working/": [
   "6f709a1a3229e329",
@@ -4394,6 +4402,10 @@
  "/es/essays/refundable-tax-credit-vs-basic-income/": [
   "5e850c77c4496fc4",
   "2026-11-20"
+ ],
+ "/es/essays/support-payment-100000-yen-vs-basic-income/": [
+  "85d9cae247e1d8b9",
+  "2026-12-05"
  ],
  "/es/essays/takenaka-70000-yen-basic-income/": [
   "2375d6f533f39e4f",
@@ -4428,8 +4440,8 @@
   "2026-11-11"
  ],
  "/es/guides/japan-benefits-2026/": [
-  "11226a578cb6df72",
-  "2026-11-30"
+  "a8714c38125d594c",
+  "2026-12-05"
  ],
  "/es/guides/kabuand/": [
   "5c0e681592f40182",
@@ -4440,8 +4452,8 @@
   "2026-11-11"
  ],
  "/es/guides/worker-relief-payment/": [
-  "158df52095582d1c",
-  "2026-11-30"
+  "6bcdb1eef8d9a73a",
+  "2026-12-05"
  ],
  "/es/news/": [
   "b88d3126fd240748",
@@ -4456,8 +4468,8 @@
   "2026-11-11"
  ],
  "/es/pilots/us/": [
-  "170f3e5f8ce24e8a",
-  "2026-12-04"
+  "0fba3b0d9c7a7111",
+  "2026-12-05"
  ],
  "/es/ranking/": [
   "50051a4485dbb9fe",
@@ -4684,8 +4696,8 @@
   "2026-11-24"
  ],
  "/essays/": [
-  "9b9513b5df3d4b1d",
-  "2026-12-04"
+  "65ce941287a0f525",
+  "2026-12-05"
  ],
  "/essays/ai-agent-basic-income/": [
   "5425e102339e3088",
@@ -4756,8 +4768,8 @@
   "2026-11-11"
  ],
  "/essays/japan-uniform-payment-vs-targeted/": [
-  "0cb6048d9cf3383c",
-  "2026-12-04"
+  "ad916768966f8e78",
+  "2026-12-05"
  ],
  "/essays/lottery-winners-keep-working/": [
   "7370187c9c909059",
@@ -4782,6 +4794,10 @@
  "/essays/refundable-tax-credit-vs-basic-income/": [
   "15f956fd1ec606e1",
   "2026-11-20"
+ ],
+ "/essays/support-payment-100000-yen-vs-basic-income/": [
+  "d20571b413ade2cb",
+  "2026-12-05"
  ],
  "/essays/takenaka-70000-yen-basic-income/": [
   "a68be0487b0cf62e",
@@ -4816,8 +4832,8 @@
   "2026-11-11"
  ],
  "/guides/japan-benefits-2026/": [
-  "4cb0479b290016bd",
-  "2026-11-30"
+  "1235efdfffe074ba",
+  "2026-12-05"
  ],
  "/guides/kabuand/": [
   "dd3fc6872619604c",
@@ -4828,16 +4844,16 @@
   "2026-11-11"
  ],
  "/guides/worker-relief-payment/": [
-  "4ee28a42230773ac",
-  "2026-11-30"
+  "f13d22da7392c79f",
+  "2026-12-05"
  ],
  "/hi/": [
-  "e9879e44434177b2",
-  "2026-12-04"
+  "7e885a18096dcde3",
+  "2026-12-05"
  ],
  "/hi/about/": [
-  "aa358622ea30560d",
-  "2026-12-04"
+  "eee9f76b9fe9509d",
+  "2026-12-05"
  ],
  "/hi/badge/": [
   "f9fa4d28c49b877f",
@@ -5084,8 +5100,8 @@
   "2026-11-19"
  ],
  "/hi/calc/fi/": [
-  "56f99a44a916c0bb",
-  "2026-11-26"
+  "0deeeb7cfadbde26",
+  "2026-12-05"
  ],
  "/hi/calc/fj/": [
   "8c17332f9d7de051",
@@ -5232,8 +5248,8 @@
   "2026-11-19"
  ],
  "/hi/calc/jp/": [
-  "62c6c99f90ede83a",
-  "2026-12-04"
+  "af504b6f30acb730",
+  "2026-12-05"
  ],
  "/hi/calc/ke/": [
   "f536fd2a7d7ef1c1",
@@ -5704,16 +5720,16 @@
   "2026-11-19"
  ],
  "/hi/data/": [
-  "927b4216c8a7f095",
-  "2026-12-04"
+  "cffb9ef77cdac3f2",
+  "2026-12-05"
  ],
  "/hi/embed/": [
   "54d7ad43be2b079f",
   "2026-11-11"
  ],
  "/hi/essays/": [
-  "3ef2f678f31ce846",
-  "2026-12-04"
+  "c85f7873b1123b6c",
+  "2026-12-05"
  ],
  "/hi/essays/ai-agent-basic-income/": [
   "bf11e7bea1bd9c1f",
@@ -5784,8 +5800,8 @@
   "2026-11-11"
  ],
  "/hi/essays/japan-uniform-payment-vs-targeted/": [
-  "8f1e2da0921aa118",
-  "2026-12-04"
+  "30b1812cb7d4dfa7",
+  "2026-12-05"
  ],
  "/hi/essays/lottery-winners-keep-working/": [
   "7807edf3912be338",
@@ -5810,6 +5826,10 @@
  "/hi/essays/refundable-tax-credit-vs-basic-income/": [
   "f2f0cd9673d8c0e2",
   "2026-11-20"
+ ],
+ "/hi/essays/support-payment-100000-yen-vs-basic-income/": [
+  "36c1aa11fe2c8829",
+  "2026-12-05"
  ],
  "/hi/essays/takenaka-70000-yen-basic-income/": [
   "d9b6b5c78132f1eb",
@@ -5844,8 +5864,8 @@
   "2026-11-11"
  ],
  "/hi/guides/japan-benefits-2026/": [
-  "3a2ed0034c8f0dc8",
-  "2026-11-30"
+  "8ac43ed9dc3314ae",
+  "2026-12-05"
  ],
  "/hi/guides/kabuand/": [
   "9d18f307ead4c971",
@@ -5856,8 +5876,8 @@
   "2026-11-11"
  ],
  "/hi/guides/worker-relief-payment/": [
-  "639244fd8e22a536",
-  "2026-11-30"
+  "23eb6b215fce9449",
+  "2026-12-05"
  ],
  "/hi/news/": [
   "60da3caf1c2ffdc3",
@@ -5872,8 +5892,8 @@
   "2026-11-11"
  ],
  "/hi/pilots/us/": [
-  "fdc22570f09e4a71",
-  "2026-12-04"
+  "4e94ebdf9151db9e",
+  "2026-12-05"
  ],
  "/hi/ranking/": [
   "bb08e2611e002418",
@@ -6100,12 +6120,12 @@
   "2026-11-24"
  ],
  "/ja/": [
-  "16a6608351395f86",
-  "2026-12-04"
+  "e1d5a2a5f08c26aa",
+  "2026-12-05"
  ],
  "/ja/about/": [
-  "eb07c66f6e7ffd7c",
-  "2026-12-04"
+  "9d6986e02c35fcc6",
+  "2026-12-05"
  ],
  "/ja/badge/": [
   "249bae0b73177f1f",
@@ -6352,8 +6372,8 @@
   "2026-11-19"
  ],
  "/ja/calc/fi/": [
-  "a2a3455f920d7034",
-  "2026-11-26"
+  "bd5f5ed7e29798a4",
+  "2026-12-05"
  ],
  "/ja/calc/fj/": [
   "bfd2f16e772ed519",
@@ -6500,8 +6520,8 @@
   "2026-11-19"
  ],
  "/ja/calc/jp/": [
-  "06d180bbb94b1612",
-  "2026-12-04"
+  "10f3605ed055ccd8",
+  "2026-12-05"
  ],
  "/ja/calc/ke/": [
   "e632f14fba95fcaf",
@@ -6972,16 +6992,16 @@
   "2026-11-19"
  ],
  "/ja/data/": [
-  "56eb27fc119cdfb5",
-  "2026-12-04"
+  "8018fd5d738a46ac",
+  "2026-12-05"
  ],
  "/ja/embed/": [
   "1cd58cbc5cb9c68e",
   "2026-11-11"
  ],
  "/ja/essays/": [
-  "8c87c678eb457188",
-  "2026-12-04"
+  "4f627f12b5039cac",
+  "2026-12-05"
  ],
  "/ja/essays/ai-agent-basic-income/": [
   "4c2bdd72f5f7a3e2",
@@ -7052,8 +7072,8 @@
   "2026-11-18"
  ],
  "/ja/essays/japan-uniform-payment-vs-targeted/": [
-  "df8d8105cf8a42f9",
-  "2026-12-04"
+  "b120c04265980ed5",
+  "2026-12-05"
  ],
  "/ja/essays/lottery-winners-keep-working/": [
   "02197dfa6f43c021",
@@ -7078,6 +7098,10 @@
  "/ja/essays/refundable-tax-credit-vs-basic-income/": [
   "682fd0d0f3d5f372",
   "2026-11-20"
+ ],
+ "/ja/essays/support-payment-100000-yen-vs-basic-income/": [
+  "c07350d449a1c939",
+  "2026-12-05"
  ],
  "/ja/essays/takenaka-70000-yen-basic-income/": [
   "1c5c68a8a748ab08",
@@ -7112,8 +7136,8 @@
   "2026-11-11"
  ],
  "/ja/guides/japan-benefits-2026/": [
-  "f07b4fd54a19aa22",
-  "2026-11-30"
+  "b3b731517e7d37bc",
+  "2026-12-05"
  ],
  "/ja/guides/kabuand/": [
   "33960e0ad76b4035",
@@ -7124,8 +7148,8 @@
   "2026-11-11"
  ],
  "/ja/guides/worker-relief-payment/": [
-  "35b8598335863522",
-  "2026-11-30"
+  "b0cf40e8836eacd9",
+  "2026-12-05"
  ],
  "/ja/news/": [
   "e53fea8d50e5f961",
@@ -7140,8 +7164,8 @@
   "2026-11-11"
  ],
  "/ja/pilots/us/": [
-  "05ef9e38899120a6",
-  "2026-12-04"
+  "a36cbf2adbfe546a",
+  "2026-12-05"
  ],
  "/ja/ranking/": [
   "dfe8b67939d1485e",
@@ -7380,8 +7404,8 @@
   "2026-11-11"
  ],
  "/pilots/us/": [
-  "a36ae3c123f0354b",
-  "2026-12-04"
+  "43726aeadbf2b484",
+  "2026-12-05"
  ],
  "/ranking/": [
   "1dc852d0d1d4294e",
@@ -7608,12 +7632,12 @@
   "2026-11-24"
  ],
  "/zh/": [
-  "548dbbe8676e4b4d",
-  "2026-12-04"
+  "7260b61f5c38bfa7",
+  "2026-12-05"
  ],
  "/zh/about/": [
-  "531cafe9d4f2641f",
-  "2026-12-04"
+  "64838c727542045f",
+  "2026-12-05"
  ],
  "/zh/badge/": [
   "8b3d0c67f2a5362a",
@@ -7860,8 +7884,8 @@
   "2026-11-19"
  ],
  "/zh/calc/fi/": [
-  "87a6b0baee581978",
-  "2026-11-26"
+  "c04ef808811ec713",
+  "2026-12-05"
  ],
  "/zh/calc/fj/": [
   "a269e8cebeb86484",
@@ -8008,8 +8032,8 @@
   "2026-11-19"
  ],
  "/zh/calc/jp/": [
-  "5a34f313d631a580",
-  "2026-12-04"
+  "b1752de34b8afaac",
+  "2026-12-05"
  ],
  "/zh/calc/ke/": [
   "80d084533889fee0",
@@ -8480,16 +8504,16 @@
   "2026-11-19"
  ],
  "/zh/data/": [
-  "0929c0bb82d1e76c",
-  "2026-12-04"
+  "6f69e4d471602be0",
+  "2026-12-05"
  ],
  "/zh/embed/": [
   "6d6a1fd41e7a79f9",
   "2026-11-11"
  ],
  "/zh/essays/": [
-  "4c7dfad3f01a175a",
-  "2026-12-04"
+  "1d5f6ee23541bfcc",
+  "2026-12-05"
  ],
  "/zh/essays/ai-agent-basic-income/": [
   "542e79b98bae6c51",
@@ -8560,8 +8584,8 @@
   "2026-11-11"
  ],
  "/zh/essays/japan-uniform-payment-vs-targeted/": [
-  "f3651ed9515cea11",
-  "2026-12-04"
+  "ecda70fce6ee7855",
+  "2026-12-05"
  ],
  "/zh/essays/lottery-winners-keep-working/": [
   "ad7594c0456ef485",
@@ -8586,6 +8610,10 @@
  "/zh/essays/refundable-tax-credit-vs-basic-income/": [
   "5eceaf5706745c23",
   "2026-11-20"
+ ],
+ "/zh/essays/support-payment-100000-yen-vs-basic-income/": [
+  "b436b868b5318eb5",
+  "2026-12-05"
  ],
  "/zh/essays/takenaka-70000-yen-basic-income/": [
   "19ddecb6e4ce26bf",
@@ -8620,8 +8648,8 @@
   "2026-11-11"
  ],
  "/zh/guides/japan-benefits-2026/": [
-  "ae8293661b509213",
-  "2026-11-30"
+  "5cff44de70b863cd",
+  "2026-12-05"
  ],
  "/zh/guides/kabuand/": [
   "abbfb7857c555460",
@@ -8632,8 +8660,8 @@
   "2026-11-11"
  ],
  "/zh/guides/worker-relief-payment/": [
-  "5ccf833899c3685f",
-  "2026-11-30"
+  "afc138f1ae55406b",
+  "2026-12-05"
  ],
  "/zh/news/": [
   "a3b39fdba9330373",
@@ -8648,8 +8676,8 @@
   "2026-11-11"
  ],
  "/zh/pilots/us/": [
-  "7aecae1a54af83a0",
-  "2026-12-04"
+  "9ea9dfafff6d2e13",
+  "2026-12-05"
  ],
  "/zh/ranking/": [
   "17701ccb86809743",

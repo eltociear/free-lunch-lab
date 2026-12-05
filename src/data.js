@@ -2937,6 +2937,16 @@ module.exports = {
   ],
   "NEWS": [
     {
+      "date": "2026-12-05",
+      "en": "Published the data essay “Japan’s ¥100,000 a year payment vs a basic income”, and updated the Worker Burden Relief Payment page and the roundup of national benefits with the reports of 4 December (up to about ¥100,000 a year per person in the full scheme from fiscal 2029) and the committee session with the Prime Minister on 7 December",
+      "ja": "データエッセイ『支援金「最大年10万円」は月いくら？ ベーシックインカムとどこまで近いのか』を公開し、就業者負担軽減支援金のページと国の給付金のまとめに、12月4日の報道（2029年度以降の本格導入で1人あたり年最大10万円程度）と、首相が出席する12月7日の特別委員会を追加",
+      "zh": "发布数据随笔《支援金“每年最多10万日元”每月多少？离基本收入有多近》，并在就业者负担减轻支援金页面和国家给付汇总中加入12月4日的报道（2029财年起正式实施时每人每年最多约10万日元）以及12月7日首相出席的特别委员会",
+      "hi": "डेटा निबंध “जापान का ‘साल में 1,00,000 येन तक’: बेसिक इनकम के कितना क़रीब?” प्रकाशित, और वर्कर बर्डन रिलीफ़ पेमेंट के पेज और राष्ट्रीय भुगतानों की सूची में 4 दिसंबर की ख़बरें (वित्त वर्ष 2029 से पूरी योजना में हर व्यक्ति को साल में अधिकतम लगभग 1,00,000 येन) और 7 दिसंबर को प्रधानमंत्री की मौजूदगी वाली समिति की बैठक जोड़ी",
+      "es": "Publicado el ensayo de datos «Hasta 100.000 ¥ al año en Japón: ¿cerca de una renta básica?» y actualizadas la página del Pago de Alivio para Trabajadores y el resumen de ayudas estatales con las informaciones del 4 de diciembre (hasta unos 100.000 yenes al año por persona en el sistema completo desde el año fiscal 2029) y la sesión de la comisión con la primera ministra el 7 de diciembre",
+      "de": "Datenessay „Bis zu 100.000 ¥ im Jahr: Wie nah am Grundeinkommen?“ veröffentlicht und die Seite zur Entlastungszahlung sowie die Übersicht der staatlichen Leistungen um die Berichte vom 4. Dezember (bis zu etwa 100.000 Yen pro Person und Jahr im vollen System ab dem Fiskaljahr 2029) und die Ausschusssitzung mit der Premierministerin am 7. Dezember ergänzt",
+      "ar": "نشرنا مقال البيانات «100,000 ين سنويًا: كم تقترب من الدخل الأساسي؟»، وحدّثنا صفحة دفعة تخفيف العبء عن العاملين وقائمة الدفعات الحكومية بتقارير 4 ديسمبر (ما يصل إلى نحو 100,000 ين سنويًا للفرد في النظام الكامل ابتداءً من السنة المالية 2029) وبجلسة اللجنة بحضور رئيسة الوزراء في 7 ديسمبر"
+    },
+    {
       "date": "2026-12-04",
       "en": "Published the data essay “Why no cash for all this time? Japan’s 3 payments compared”",
       "ja": "データエッセイ『なぜ今回は「一律給付」じゃないのか？ 10万円給付金・定額減税・支援金を比べる』を公開",
@@ -11918,6 +11928,33 @@ module.exports = {
       }
     },
     {
+      "id": "support-payment-2026",
+      "files": [
+        "support-payment-2026.json",
+        "support-payment-2026.csv"
+      ],
+      "page": "essays/support-payment-100000-yen-vs-basic-income/",
+      "lic": "odLicSrc",
+      "name": {
+        "en": "Japan’s ‘up to ¥100,000 a year’ support payment and a basic income: the figures",
+        "ja": "支援金「最大年10万円」とベーシックインカムの数字",
+        "zh": "日本支援金“每年最多10万日元”与基本收入：相关数字",
+        "hi": "जापान का ‘साल में 1,00,000 येन तक’ सहायता भुगतान और बेसिक इनकम: आंकड़े",
+        "es": "El pago de apoyo de «hasta 100.000 ¥ al año» de Japón y la renta básica: las cifras",
+        "de": "Japans Unterstützungszahlung von „bis zu 100.000 ¥ im Jahr“ und das Grundeinkommen: die Zahlen",
+        "ar": "دفعة الدعم اليابانية «حتى 100,000 ين سنويًا» والدخل الأساسي: الأرقام"
+      },
+      "desc": {
+        "en": "The figures behind the essay on the reported ‘up to about ¥100,000 a year per person’ for Japan’s income-linked support payment from FY2029: the reports of 4 December, the earlier ¥270,000 and ¥2.7 trillion, the first-stage amounts, the pension recipients’ support payment, population, the 2020 payment, Finland and the BIEN definition, each with its source, date and status.",
+        "ja": "2029年度以降の支援金「1人最大年10万円程度」の報道を読んだエッセイの数字。12月4日の報道、それ以前の27万円・2.7兆円、先行実施の金額、年金生活者支援給付金、人口、2020年の給付金、フィンランド、BIENの定義。それぞれ出典と日付、状態つき。",
+        "zh": "解读日本按收入发放的支援金2029财年起“每人每年最多约10万日元”报道一文所用的数字：12月4日的报道、此前的27万日元和2.7万亿日元、先行实施的金额、年金生活者支援给付金、人口、2020年给付金、芬兰和BIEN定义，每项均附来源、日期和状态。",
+        "hi": "वित्त वर्ष 2029 से जापान के आय से जुड़े सहायता भुगतान के ‘हर व्यक्ति को साल में अधिकतम लगभग 1,00,000 येन’ वाली ख़बर पर निबंध के आंकड़े: 4 दिसंबर की ख़बरें, पहले के 2,70,000 येन और 2.7 ट्रिलियन येन, पहले चरण की रकम, पेंशनभोगी सहायता भुगतान, आबादी, 2020 का भुगतान, फ़िनलैंड और बीआईईएन की परिभाषा, हर एक स्रोत, तारीख़ और स्थिति के साथ।",
+        "es": "Las cifras del ensayo sobre los «hasta unos 100.000 yenes al año por persona» del pago de apoyo ligado a los ingresos de Japón desde 2029: las informaciones del 4 de diciembre, los 270.000 yenes y 2,7 billones anteriores, la primera etapa, el pago a pensionistas, población, el pago de 2020, Finlandia y la definición de BIEN, con fuente, fecha y estado.",
+        "de": "Die Zahlen hinter dem Essay zu den gemeldeten „bis zu etwa 100.000 Yen pro Person und Jahr“ der einkommensabhängigen Unterstützungszahlung Japans ab 2029: Berichte vom 4. Dezember, frühere 270.000 Yen und 2,7 Billionen Yen, erste Phase, Rentnerzahlung, Bevölkerung, Zahlung 2020, Finnland und BIEN-Definition, jeweils mit Quelle, Datum und Status.",
+        "ar": "الأرقام التي يقوم عليها مقال ما نُشر عن «نحو 100,000 ين سنويًا للفرد كحد أقصى» في دفعة الدعم اليابانية المرتبطة بالدخل ابتداءً من 2029: تقارير 4 ديسمبر، والأرقام السابقة 270,000 ين و2.7 تريليون ين، ومبالغ المرحلة الأولى، ودفعة دعم أصحاب المعاشات، والسكان، ودفعة 2020، وفنلندا، وتعريف الشبكة العالمية للدخل الأساسي، لكل منها مصدره وتاريخه وحالته."
+      }
+    },
+    {
       "id": "worker-relief-2026",
       "files": [
         "worker-relief-2026.json",
@@ -19986,9 +20023,894 @@ module.exports = {
   ],
   "ESSAYS": [
     {
+      "id": "support-payment-100000-yen-vs-basic-income",
+      "date": "2026-12-05",
+      "related": [
+        "japan-uniform-payment-vs-targeted",
+        "refundable-tax-credit-vs-basic-income",
+        "japan-basic-income-cost",
+        "finland-basic-income-experiment"
+      ],
+      "title": {
+        "ja": "支援金「最大年10万円」は月いくら？ ベーシックインカムとどこまで近いのか",
+        "en": "Japan’s ¥100,000 a year payment vs a basic income",
+        "zh": "支援金“每年最多10万日元”每月多少？离基本收入有多近",
+        "hi": "जापान का ‘साल में 1,00,000 येन तक’: बेसिक इनकम के कितना क़रीब?",
+        "es": "Hasta 100.000 ¥ al año en Japón: ¿cerca de una renta básica?",
+        "de": "Bis zu 100.000 ¥ im Jahr: Wie nah am Grundeinkommen?",
+        "ar": "100,000 ين سنويًا: كم تقترب من الدخل الأساسي؟"
+      },
+      "desc": {
+        "ja": "政府が2029年度以降で調整と報じられた支援金「1人最大年10万円程度」は月8,333円。1人か世帯か、27万円・2万5,000円との違い、年金生活者支援給付金やベーシックインカムとの比較を出典つきで。",
+        "en": "Reported for 2029 on: up to ¥100,000 a year per person, ¥8,333 a month. Per person or household, and how it compares with a basic income.",
+        "zh": "据报道政府正协调2029财年起支援金“每人每年最多约10万日元”，即每月8,333日元。是每人还是每户、与27万日元和25,000日元的区别，以及与基本收入的比较。",
+        "hi": "2029 से हर व्यक्ति को साल में 1,00,000 येन तक (महीने में 8,333 येन) की ख़बर: प्रति व्यक्ति या परिवार, पुरानी ख़बरों से फ़र्क़, और बेसिक इनकम से तुलना।",
+        "es": "Desde 2029, hasta 100.000 ¥ al año por persona según la prensa: 8.333 ¥ al mes. Por persona o por hogar, y cómo se compara con una renta básica.",
+        "de": "Ab 2029 laut Berichten bis zu 100.000 ¥ pro Person und Jahr: 8.333 ¥ im Monat. Pro Person oder Haushalt, und der Vergleich mit einem Grundeinkommen.",
+        "ar": "حتى 100,000 ين سنويًا للفرد من 2029 بحسب التقارير، أي 8,333 ينًا شهريًا، مقارنةً بالدخل الأساسي."
+      },
+      "blocks": {
+        "ja": [
+          [
+            "p",
+            "2026年12月4日、NHKは「“本格導入時 1人最大年10万円程度”で調整 所得に応じた支援金」と報じました。[1] 年10万円は、月にすると8,333円です。このエッセイは、この数字が誰に、いつから、1人あたりか世帯あたりかを報道と公的な資料で確かめ、11月に報じられた数字や今の法案の数字とどう違うか、月額にするとほかの給付やベーシックインカムと比べてどのくらいかを並べます。意見や提言は書かず、数字にはすべて出典をつけます。"
+          ],
+          [
+            "h",
+            "12月4日に報じられたこと"
+          ],
+          [
+            "p",
+            "NHKによると、政府は所得に応じた支援金（法案での名前は{就業者負担軽減支援金|/guides/worker-relief-payment/}）について、食料品の消費税の引き下げが終わって2029年度以降に本格導入する際の支給額を、1人あたり最大で年10万円程度とする方向で調整しています。[1] 日本経済新聞、日本テレビ、TBS、時事通信、FNNも12月4日から5日にかけて同じ内容を伝え、どれも「1人あたり」です。日本テレビは複数の政府関係者の話としています。[2][3][4][5][6] 子ども1人につき年4万円程度を加算し、共働きの夫婦と子ども2人の世帯では最大年28万円程度になると、日本経済新聞と時事通信が伝えています。[2][5]"
+          ],
+          [
+            "p",
+            "対象の年収は、雇用保険料がかかり始める56万円程度から、平均的な年収にあたる480万円程度までとされています。[2][5] 下限は、片山財務相が11月19日に検討すると答弁した56万円程度と同じです。[22] 子どもを扶養している人は上限を引き上げ、子ども2人なら2027・2028年度の先行実施で560万円、本格導入で640万円とする方向です。[4] 対象は働く人の約6割、3,400万人程度で、本格導入後の予算は年2兆円台後半と見込まれていると報じられています。[3][4] 時事通信によると、財源はまだ示されておらず、高市首相は12月7日の参議院の特別委員会でこの方針を説明する見通しです。[5]"
+          ],
+          [
+            "p",
+            "これらはすべて報道で、政府の文書にはまだありません。金額と年収の線は、法律が成立したあとに政令で決まります。[7]"
+          ],
+          [
+            "h",
+            "27万円、2.7兆円、25,000円との違い"
+          ],
+          [
+            "t",
+            "数字 | 何の額か | どの段階か | 状態\n年25,000円程度（16歳未満の子ども1人5,000円程度） | 1人あたりの最大 | 2027・2028年度（先行実施） | 検討中（11月13日の首相答弁）[8][9]\n年6万円 | 夫婦と子ども2人の合計（満額） | 2027・2028年度 | 検討中（11月13日）[10]\n年27万円程度 | 共働きの夫婦と子ども2人の一部の世帯の最大（世帯の合計） | 2029年度以降 | 報道（11月24日、朝日新聞）[11]\n年2.7兆円程度 | 本格導入に必要と政府内で見られている規模 | 2029年度以降 | 報道（11月24日、朝日新聞）[11]\n年10万円程度（子ども1人4万円程度） | 1人あたりの最大 | 2029年度以降 | 報道（12月4日、NHKなど）[1][2][5]\n年28万円程度 | 共働きの夫婦と子ども2人の最大（世帯の合計） | 2029年度以降 | 報道（12月4日、日本経済新聞・時事通信）[2][5]\n年2兆円台後半 | 本格導入後の予算 | 2029年度以降 | 報道（12月4日、日本テレビ・TBS）[3][4]"
+          ],
+          [
+            "p",
+            "11月24日の朝日新聞の「最大年27万円程度」は、共働きの夫婦と子ども2人の一部の世帯の合計で、1人あたりの内訳は書かれていませんでした。[11] 12月4日の数字を同じ世帯に当てはめると、10万円×2人＋4万円×2人＝28万円で、日本経済新聞と時事通信の「最大年28万円程度」と同じになります。[2][5] 11月24日に報じられた年2.7兆円は、12月4日の「年2兆円台後半」の範囲に入ります。[3][11]"
+          ],
+          [
+            "p",
+            "1人あたりの最大で比べると、本格導入の10万円は先行実施の25,000円の4倍、子どもの加算の4万円は5,000円の8倍です。夫婦と子ども2人の世帯の最大は、年6万円から28万円へ、4.7倍になります。"
+          ],
+          [
+            "h",
+            "月にするといくらか"
+          ],
+          [
+            "p",
+            "年10万円を12か月で割ると、月8,333円です。共働きの夫婦と子ども2人の最大28万円なら、世帯で月23,333円です。ただし支援金は毎月ではなく、前の年の所得をもとに市区町村が認定し、年1回、認定から2か月以内に振り込む設計です。[7] ここでの月額は、比べるための換算です。"
+          ],
+          [
+            "p",
+            "毎月の形で払われている国の給付に、年金生活者支援給付金があります。65歳以上で老齢基礎年金を受け取り、同じ世帯の全員が住民税非課税で、前の年の年金などの収入が一定額（1956年4月2日以後に生まれた人は926,500円）以下の人が対象です。2026年度の基準額は月5,620円、年にすると67,440円で、実際の額は保険料を納めた期間などで決まります。年金と同じ日に、偶数月の中旬に前の月までの分が振り込まれ、12月中旬には10月と11月の分が届きます。[12][13] 支援金の最大の月8,333円は、この基準額の1.5倍です。"
+          ],
+          [
+            "p",
+            "2020年の特別定額給付金は、全員に1人10万円を1回払い、総額は12.67兆円でした。[14] 支援金の最大は同じ10万円ですが、1回ではなく毎年で、受け取るのは所得の線の内側にいる働く人です。"
+          ],
+          [
+            "h",
+            "ベーシックインカムと比べると"
+          ],
+          [
+            "p",
+            "月8,333円は、{日本のベーシックインカムの費用のエッセイ|/essays/japan-basic-income-cost/}でいちばん低い月1万円の83%です。ここからは上の数字から計算した例で、予測でも提案でもありません。総務省統計局の2026年6月1日の人口1億2259万8000人で計算すると、全員に月1万円を配れば年14.7兆円、全員に年10万円（月8,333円）なら年12.26兆円です。[15] 年12.26兆円は、11月24日に報じられた年2.7兆円の4.5年分にあたります。[11] どちらも給付だけの額で、事務費は含みません。"
+          ],
+          [
+            "p",
+            "3,400万人は、日本に住む人の28%です。仮に3,400万人の全員が最大の10万円を受け取ると、子どもの加算を除いても年3.4兆円で、報じられた「年2兆円台後半」より大きくなります。[3][4] 報道からは何人がいくら受け取るかはわかりませんが、報じられた予算は、対象の全員が最大額を受け取る計算にはなっていません。"
+          ],
+          [
+            "p",
+            "フィンランドが2017〜2018年に行った実験では、失業手当を受けていた人から無作為に選んだ2,000人に、月560ユーロ（年6,720ユーロ）を2年間、非課税で払い、働いても減らしませんでした。[16] 全員に配る制度ではなく、対象を選んだ実験です。くわしくは{フィンランドの実験のエッセイ|/essays/finland-basic-income-experiment/}で見ています。"
+          ],
+          [
+            "p",
+            "ベーシックインカム世界ネットワーク（BIEN）は、ベーシックインカムを「資力調査や就労要件なしに、すべての人に個人単位で無条件に支払われる定期的な現金給付」と定義し、5つの特徴を挙げています。[17] 報じられた本格導入の支援金と年金生活者支援給付金を当てはめると、次のとおりです。"
+          ],
+          [
+            "t",
+            "BIENの特徴 | 支援金（2029年度以降、報道） | 年金生活者支援給付金 | ベーシックインカム（BIENの定義）\n定期的 | はい：年1回 | はい：2か月ごと | はい\n現金 | はい | はい | はい\n個人単位 | はい（本格導入後は配偶者の所得による制限） | 一部：世帯全員が住民税非課税であることが条件 | はい\n普遍的 | いいえ：年収の下限と上限のあいだの働く人（報道では働く人の約6割） | いいえ：所得の低い65歳以上の年金受給者など | はい：全員\n無条件 | いいえ：勤労所得と一定の負担があること | いいえ：所得の基準 | はい：資力調査も就労要件もない"
+          ],
+          [
+            "p",
+            "支援金のような給付付き税額控除とベーシックインカムの違いは、アメリカやイギリスの例とともに{給付付き税額控除のエッセイ|/essays/refundable-tax-credit-vs-basic-income/}で、2020年の10万円、2024年の定額減税と並べた比較は{一律給付ではない理由のエッセイ|/essays/japan-uniform-payment-vs-targeted/}で見ています。"
+          ],
+          [
+            "h",
+            "誰が受け取れないか"
+          ],
+          [
+            "p",
+            "前の年に働いていない人（失業中の人、病気や障害で働けない人、働いていない年金受給者など）、勤労所得が下限に届かない人、年収が上限を超える人は対象外です。本格導入後は、配偶者の所得が一定額を超える人も外れます。子どもは、働く親への加算として数えられます。法案は、対象にならない低所得の就業者と、病気などで働くことが難しい人への対応を2028年度中に、働いていない高齢者などへの対応を2030年までに検討して結論を出すとしています。[7][21] BIENの定義のベーシックインカムは、これらの条件なしに全員に払われます。[17]"
+          ],
+          [
+            "h",
+            "法案の状況（2026年12月5日時点）"
+          ],
+          [
+            "p",
+            "法案は11月6日に衆議院を通り、参議院の特別委員会で審議されています。委員会は12月2日に再開し、12月4日には、高市首相が出席する委員会を12月7日に開くことで与野党の国会対策委員長が合意しました。採決の日程は決まっていません。会期末は12月12日で、延長は決まっていません。[18][19][20] 最新の状況は{支援金のまとめ|/guides/worker-relief-payment/}と{給付金のまとめ|/guides/japan-benefits-2026/}で更新しています。"
+          ],
+          [
+            "h",
+            "データでわからないこと"
+          ],
+          [
+            "p",
+            "10万円、4万円、28万円、480万円、3,400万人、年2兆円台後半は、どれも政府関係者への取材にもとづく報道で、政府の文書にはありません。金額と年収の線は政令で決まり、賃金や財源の状況で変わりえます。480万円が本人の年収か世帯の年収かは、報道には書かれていません。何人がいくら受け取るかの分布と、財源も示されていません。法案が会期中に成立するかどうかもわかりません。月額は年額を12で割った換算で、支援金は年1回の支払いです。全員に配る費用は人口に掛けた計算で、事務費は含みません。このエッセイの数字は、出典と日付とともに{support-payment-2026.json|/support-payment-2026.json}にまとめています。"
+          ]
+        ],
+        "en": [
+          [
+            "p",
+            "On 4 December 2026 NHK reported that the government is arranging for its income-linked support payment to reach “up to about ¥100,000 a year per person when fully introduced”.[1] ¥100,000 a year is ¥8,333 a month. This essay checks, from the reports and official documents, who that figure is for, from when, and whether it is per person or per household; how it differs from the figures reported in November and from those in the bill now before the Diet; and how the monthly amount compares with other payments and with a basic income. It makes no recommendation, and every figure has a source."
+          ],
+          [
+            "h",
+            "What was reported on 4 December"
+          ],
+          [
+            "p",
+            "According to NHK, the government is arranging to set the income-linked support payment (called the {Worker Burden Relief Payment|/guides/worker-relief-payment/} in the bill) at up to about ¥100,000 a year per person when it is fully introduced from fiscal 2029, after the cut in the consumption tax on food ends.[1] Nikkei, Nippon TV, TBS, Jiji Press and FNN reported the same on 4 and 5 December, all of them per person; Nippon TV cites several government officials.[2][3][4][5][6] About ¥40,000 a year would be added for each child, and a dual-earner couple with two children would get up to about ¥280,000 a year, according to Nikkei and Jiji Press.[2][5]"
+          ],
+          [
+            "p",
+            "The income range is reported as from about ¥560,000, where employment insurance premiums begin, to about ¥4.8 million, about the average annual income.[2][5] The floor is the same as the about ¥560,000 that Finance Minister Katayama said on 19 November would be considered.[22] The ceiling would be raised for people with dependent children: with two children, to ¥5.6 million in the first stage of fiscal 2027 and 2028 and to ¥6.4 million in the full scheme.[4] The reports put the recipients at about 34 million people, about 60% of workers, and the budget of the full scheme in the upper ¥2 trillion range a year.[3][4] Jiji Press adds that no funding has been shown and that Prime Minister Takaichi is expected to explain the plan in the House of Councillors special committee on 7 December.[5]"
+          ],
+          [
+            "p",
+            "All of this is reporting; none of it is yet in a government document. The amounts and income lines will be set by cabinet order after the bill passes.[7]"
+          ],
+          [
+            "h",
+            "How it differs from ¥270,000, ¥2.7 trillion and ¥25,000"
+          ],
+          [
+            "t",
+            "Figure | What it is | Which stage | Status\nAbout ¥25,000 a year (about ¥5,000 per child under 16) | Maximum per person | Fiscal 2027 and 2028 (first stage) | Under consideration (Prime Minister, 13 Nov)[8][9]\n¥60,000 a year | Couple with two children, total at the full amount | Fiscal 2027 and 2028 | Under consideration (13 Nov)[10]\nAbout ¥270,000 a year | Maximum for some dual-earner couples with two children (household total) | From fiscal 2029 | Reported (24 Nov, Asahi Shimbun)[11]\nAbout ¥2.7 trillion a year | Scale seen as needed within the government | From fiscal 2029 | Reported (24 Nov, Asahi Shimbun)[11]\nAbout ¥100,000 a year (about ¥40,000 per child) | Maximum per person | From fiscal 2029 | Reported (4 Dec, NHK and others)[1][2][5]\nAbout ¥280,000 a year | Maximum for a dual-earner couple with two children (household total) | From fiscal 2029 | Reported (4 Dec, Nikkei and Jiji Press)[2][5]\nUpper ¥2 trillion range a year | Budget of the full scheme | From fiscal 2029 | Reported (4 Dec, Nippon TV and TBS)[3][4]"
+          ],
+          [
+            "p",
+            "The Asahi Shimbun’s “up to about ¥270,000 a year” of 24 November was the total for some dual-earner households with two children, with no per-person breakdown.[11] Applying the 4 December figures to the same household gives ¥100,000 × 2 + ¥40,000 × 2 = ¥280,000, the same as the “up to about ¥280,000 a year” in Nikkei and Jiji Press.[2][5] The ¥2.7 trillion a year reported on 24 November lies within the “upper ¥2 trillion range” reported on 4 December.[3][11]"
+          ],
+          [
+            "p",
+            "Per person, the full scheme’s ¥100,000 is 4 times the first stage’s ¥25,000, and the child add-on of ¥40,000 is 8 times ¥5,000. For a couple with two children the maximum goes from ¥60,000 to ¥280,000 a year, 4.7 times as much."
+          ],
+          [
+            "h",
+            "What it comes to a month"
+          ],
+          [
+            "p",
+            "¥100,000 a year divided by 12 is ¥8,333 a month. For a dual-earner couple with two children at the maximum of ¥280,000, it is ¥23,333 a month for the household. The payment is not monthly, though: the municipality certifies eligibility from the previous year’s income and pays once a year, within 2 months of certification.[7] The monthly figures here are only for comparison."
+          ],
+          [
+            "p",
+            "One national payment that does come regularly is the pension recipients’ support payment (nenkin seikatsusha shien kyūfukin). It goes to people aged 65 or over who receive the basic old-age pension, live in a household where everyone is exempt from municipal residence tax, and had pension and other income below a limit in the previous year (¥926,500 for people born on or after 2 April 1956). Its base amount in fiscal 2026 is ¥5,620 a month, or ¥67,440 a year; the actual amount depends on contribution periods and other factors. It is paid on the same day as the pension, in the middle of even-numbered months for the months before, so October and November arrive in mid-December.[12][13] The support payment’s maximum of ¥8,333 a month is 1.5 times that base amount."
+          ],
+          [
+            "p",
+            "The 2020 Special Cash Payment gave ¥100,000 once to everyone, ¥12.67 trillion in all.[14] The support payment’s maximum is the same ¥100,000, but every year rather than once, and only for people in work inside the income lines."
+          ],
+          [
+            "h",
+            "Compared with a basic income"
+          ],
+          [
+            "p",
+            "¥8,333 a month is 83% of ¥10,000 a month, the lowest amount in the {essay on what a basic income would cost Japan|/essays/japan-basic-income-cost/}. What follows are illustrations calculated from the figures above, not forecasts or proposals. With the Statistics Bureau’s population of 122,598,000 on 1 June 2026, ¥10,000 a month for everyone would cost ¥14.7 trillion a year, and ¥100,000 a year (¥8,333 a month) for everyone ¥12.26 trillion a year.[15] ¥12.26 trillion is 4.5 years of the ¥2.7 trillion a year reported on 24 November.[11] Both are payments only, without administrative costs."
+          ],
+          [
+            "p",
+            "34 million people are 28% of Japan’s residents. If all 34 million received the maximum ¥100,000, it would come to ¥3.4 trillion a year even before the child add-ons, more than the reported upper ¥2 trillion range.[3][4] The reports do not say how many people would get how much, but the reported budget does not add up to everyone covered receiving the maximum."
+          ],
+          [
+            "p",
+            "In Finland’s experiment of 2017 and 2018, 2,000 people chosen at random from those on unemployment benefits received €560 a month (€6,720 a year) for two years, tax-free, and it was not reduced if they worked.[16] It was an experiment with a selected group, not a payment to everyone; the {essay on the Finnish experiment|/essays/finland-basic-income-experiment/} looks at it in detail."
+          ],
+          [
+            "p",
+            "The Basic Income Earth Network (BIEN) defines a basic income as “a periodic cash payment unconditionally delivered to all on an individual basis, without means-test or work requirement”, and lists five characteristics.[17] Applied to the reported full-scheme support payment and to the pension recipients’ support payment:"
+          ],
+          [
+            "t",
+            "BIEN characteristic | Support payment (from fiscal 2029, reported) | Pension recipients’ support payment | Basic income (BIEN definition)\nPeriodic | Yes: once a year | Yes: every two months | Yes\nCash | Yes | Yes | Yes\nIndividual | Yes (in the full scheme, limited by the spouse’s income) | Partly: everyone in the household must be exempt from residence tax | Yes\nUniversal | No: people in work between the income floor and ceiling (about 60% of workers, as reported) | No: older pension recipients and others on low incomes | Yes: everyone\nUnconditional | No: earned income and a certain burden are required | No: an income test | Yes: no means test, no work requirement"
+          ],
+          [
+            "p",
+            "How refundable tax credits like this payment differ from a basic income, with examples from the US and the UK, is covered in the {essay on refundable tax credits|/essays/refundable-tax-credit-vs-basic-income/}; a comparison with the 2020 ¥100,000 and the 2024 flat tax cut is in the {essay on why there is no uniform payment|/essays/japan-uniform-payment-vs-targeted/}."
+          ],
+          [
+            "h",
+            "Who would not get it"
+          ],
+          [
+            "p",
+            "People who did not work in the previous year (the unemployed, people who cannot work because of illness or disability, pension recipients who do not work and others), people whose earned income is below the floor and people above the income ceiling are not covered. In the full scheme, people whose spouse earns more than a set amount are also left out. Children count as an add-on for working parents. The bill says the government will reach a conclusion within fiscal 2028 on low-income workers outside the payment and people who find it hard to work because of illness or similar, and by 2030 on older people and others who do not work.[7][21] A basic income as BIEN defines it is paid to everyone without these conditions.[17]"
+          ],
+          [
+            "h",
+            "Where the bill stands (5 December 2026)"
+          ],
+          [
+            "p",
+            "The bill passed the House of Representatives on 6 November and is before a special committee of the House of Councillors. The committee resumed on 2 December, and on 4 December the ruling and opposition Diet affairs chiefs agreed to hold a session with Prime Minister Takaichi on 7 December. No vote date has been set. The session ends on 12 December, and no extension has been decided.[18][19][20] The latest is kept up to date in the {guide to the relief payment|/guides/worker-relief-payment/} and the {roundup of national benefits|/guides/japan-benefits-2026/}."
+          ],
+          [
+            "h",
+            "What the data can’t tell us"
+          ],
+          [
+            "p",
+            "The ¥100,000, ¥40,000, ¥280,000, ¥4.8 million, 34 million people and upper ¥2 trillion range are all press reports based on government sources, not figures in any government document. The amounts and income lines will be set by cabinet order and may change with wages and funding. The reports do not say whether the ¥4.8 million is the person’s own income or the household’s. Neither the distribution of who would get how much nor the funding has been shown. Whether the bill passes in this session is not known. The monthly amounts are the yearly amounts divided by 12; the payment itself comes once a year. The costs of paying everyone are population multiplied by the amount, without administrative costs. The figures in this essay, with their sources and dates, are in {support-payment-2026.json|/support-payment-2026.json}."
+          ]
+        ],
+        "zh": [
+          [
+            "p",
+            "2026年12月4日，NHK报道称，政府正在协调将按收入发放的支援金在“正式实施时定为每人每年最多约10万日元”。[1] 每年10万日元，折合每月8,333日元。本文根据报道和官方资料核实这个数字针对谁、从何时开始、是每人还是每户，比较它与11月报道的数字以及现行法案中的数字有何不同，并看折算成月额后与其他给付和基本收入相比如何。本文不提出意见或建议，所有数字均附出处。"
+          ],
+          [
+            "h",
+            "12月4日报道了什么"
+          ],
+          [
+            "p",
+            "据NHK报道，政府正在协调，在食品消费税减税结束、2029财年起正式实施按收入发放的支援金（法案中的名称为{就业者负担减轻支援金|/guides/worker-relief-payment/}）时，将发放额定为每人每年最多约10万日元。[1] 日本经济新闻、日本电视台、TBS、时事通信和FNN也在12月4日至5日报道了相同内容，都是“每人”；日本电视台援引了多名政府相关人士的话。[2][3][4][5][6] 据日本经济新闻和时事通信报道，每个孩子每年加约4万日元，双职工夫妇加两个孩子的家庭最多每年约28万日元。[2][5]"
+          ],
+          [
+            "p",
+            "报道称，对象的年收入从开始缴纳雇用保险费的约56万日元起，到相当于平均年收入的约480万日元为止。[2][5] 下限与片山财务大臣11月19日答辩称将研究的约56万日元相同。[22] 抚养孩子的人上限提高：有两个孩子的话，2027、2028财年先行实施阶段为560万日元，正式实施为640万日元。[4] 报道称对象约为3,400万人，约占就业者的6成，正式实施后的预算预计为每年2万亿日元区间的偏高一端（日文报道为“2兆円台後半”）。[3][4] 据时事通信报道，财源尚未提出，高市首相预计将在12月7日的参议院特别委员会上说明这一方针。[5]"
+          ],
+          [
+            "p",
+            "以上全部是报道，尚未出现在政府文件中。金额和收入界线将在法律通过后由政令决定。[7]"
+          ],
+          [
+            "h",
+            "与27万日元、2.7万亿日元、25,000日元的区别"
+          ],
+          [
+            "t",
+            "数字 | 是什么金额 | 哪个阶段 | 状态\n每年约25,000日元（未满16岁的孩子每人约5,000日元） | 每人最多 | 2027、2028财年（先行实施） | 研究中（11月13日首相答辩）[8][9]\n每年6万日元 | 夫妇加两个孩子的合计（全额） | 2027、2028财年 | 研究中（11月13日）[10]\n每年约27万日元 | 部分双职工夫妇加两个孩子家庭的最多（家庭合计） | 2029财年起 | 报道（11月24日，朝日新闻）[11]\n每年约2.7万亿日元 | 政府内部认为正式实施所需的规模 | 2029财年起 | 报道（11月24日，朝日新闻）[11]\n每年约10万日元（每个孩子约4万日元） | 每人最多 | 2029财年起 | 报道（12月4日，NHK等）[1][2][5]\n每年约28万日元 | 双职工夫妇加两个孩子的最多（家庭合计） | 2029财年起 | 报道（12月4日，日本经济新闻、时事通信）[2][5]\n每年2万亿日元区间的偏高一端 | 正式实施后的预算 | 2029财年起 | 报道（12月4日，日本电视台、TBS）[3][4]"
+          ],
+          [
+            "p",
+            "朝日新闻11月24日报道的“最多每年约27万日元”，是部分双职工夫妇加两个孩子家庭的合计，没有写出每人的明细。[11] 把12月4日的数字套用到同样的家庭，10万日元×2人＋4万日元×2人＝28万日元，与日本经济新闻和时事通信的“最多每年约28万日元”一致。[2][5] 11月24日报道的每年2.7万亿日元，落在12月4日所说的“2万亿日元区间偏高一端”的范围内。[3][11]"
+          ],
+          [
+            "p",
+            "按每人最多额比较，正式实施的10万日元是先行实施25,000日元的4倍，孩子加算的4万日元是5,000日元的8倍。夫妇加两个孩子家庭的最多额从每年6万日元增至28万日元，为4.7倍。"
+          ],
+          [
+            "h",
+            "折合每月多少"
+          ],
+          [
+            "p",
+            "每年10万日元除以12个月，是每月8,333日元。双职工夫妇加两个孩子最多28万日元的话，家庭每月23,333日元。不过支援金并非按月发放，而是由市区町村根据上一年的收入认定资格，每年一次，在认定后2个月内汇款。[7] 这里的月额只是为了比较而折算的。"
+          ],
+          [
+            "p",
+            "以按月形式发放的国家给付中，有“年金生活者支援给付金”。对象是65岁以上、领取老龄基础年金、同一家庭全员免缴居民税、且上一年年金等收入不超过一定金额（1956年4月2日以后出生者为926,500日元）的人。2026财年的基准额为每月5,620日元，即每年67,440日元，实际金额取决于缴纳保险费的期间等。它与年金同一天发放，在偶数月中旬汇入此前月份的部分，12月中旬汇入10月和11月的部分。[12][13] 支援金最多每月8,333日元，是这一基准额的1.5倍。"
+          ],
+          [
+            "p",
+            "2020年的特别定额给付金向所有人每人一次性发放10万日元，总额12.67万亿日元。[14] 支援金的最多额同样是10万日元，但不是一次而是每年，领取者是收入界线以内的就业者。"
+          ],
+          [
+            "h",
+            "与基本收入相比"
+          ],
+          [
+            "p",
+            "每月8,333日元，是{日本基本收入成本一文|/essays/japan-basic-income-cost/}中最低档每月1万日元的83%。以下是根据上述数字计算的示例，不是预测也不是提案。按总务省统计局2026年6月1日的人口1亿2259万8000人计算，给所有人每月1万日元每年需14.7万亿日元，给所有人每年10万日元（每月8,333日元）每年需12.26万亿日元。[15] 每年12.26万亿日元相当于11月24日报道的每年2.7万亿日元的4.5年。[11] 两者都只是给付额，不含事务费。"
+          ],
+          [
+            "p",
+            "3,400万人占日本居民的28%。假设这3,400万人全部领取最多的10万日元，即使不算孩子加算也要每年3.4万亿日元，超过报道的“2万亿日元区间偏高一端”。[3][4] 报道没有说明多少人领取多少，但报道的预算算不上所有对象都领取最多额。"
+          ],
+          [
+            "p",
+            "芬兰2017至2018年的实验，从领取失业补贴的人中随机选出2,000人，两年间每月免税发放560欧元（每年6,720欧元），工作也不减少。[16] 这是选定对象的实验，不是向所有人发放的制度；详见{芬兰实验一文|/essays/finland-basic-income-experiment/}。"
+          ],
+          [
+            "p",
+            "基本收入地球网络（BIEN）将基本收入定义为“无需经济状况调查或工作要求、以个人为单位无条件发放给所有人的定期现金给付”，并列出五个特征。[17] 套用到报道中正式实施的支援金和年金生活者支援给付金，结果如下。"
+          ],
+          [
+            "t",
+            "BIEN的特征 | 支援金（2029财年起，报道） | 年金生活者支援给付金 | 基本收入（BIEN定义）\n定期 | 是：每年一次 | 是：每两个月 | 是\n现金 | 是 | 是 | 是\n个人单位 | 是（正式实施后受配偶收入限制） | 部分：以家庭全员免缴居民税为条件 | 是\n普遍 | 否：收入下限与上限之间的就业者（报道称约占就业者的6成） | 否：低收入的65岁以上年金领取者等 | 是：所有人\n无条件 | 否：须有劳动收入和一定负担 | 否：收入标准 | 是：无经济状况调查，无工作要求"
+          ],
+          [
+            "p",
+            "像支援金这样的可退还税收抵免与基本收入的区别，结合美国和英国的例子，见{可退还税收抵免一文|/essays/refundable-tax-credit-vs-basic-income/}；与2020年的10万日元和2024年的定额减税的比较，见{为何不“全民发钱”一文|/essays/japan-uniform-payment-vs-targeted/}。"
+          ],
+          [
+            "h",
+            "谁领不到"
+          ],
+          [
+            "p",
+            "上一年没有工作的人（失业者、因病或残障无法工作的人、不工作的年金领取者等）、劳动收入未达下限的人以及年收入超过上限的人不在对象之内。正式实施后，配偶收入超过一定金额的人也被排除。孩子作为对就业父母的加算计入。法案规定，对于不在对象内的低收入就业者和因病等难以工作的人，将在2028财年内研究并得出结论；对于不工作的老年人等，在2030年之前得出结论。[7][21] BIEN定义的基本收入则不设这些条件，发给所有人。[17]"
+          ],
+          [
+            "h",
+            "法案进展（截至2026年12月5日）"
+          ],
+          [
+            "p",
+            "法案于11月6日通过众议院，目前在参议院特别委员会审议。委员会于12月2日恢复审议，12月4日朝野国会对策委员长商定12月7日召开高市首相出席的委员会。表决日程尚未确定。会期到12月12日结束，尚未决定延长。[18][19][20] 最新情况在{支援金指南|/guides/worker-relief-payment/}和{国家给付汇总|/guides/japan-benefits-2026/}中更新。"
+          ],
+          [
+            "h",
+            "数据无法告诉我们的"
+          ],
+          [
+            "p",
+            "10万日元、4万日元、28万日元、480万日元、3,400万人以及“2万亿日元区间偏高一端”，都是基于对政府相关人士采访的报道，不在政府文件中。金额和收入界线将由政令决定，可能随工资和财源情况而变。报道没有写明480万日元是本人的年收入还是家庭的年收入。多少人领取多少，以及财源，也都没有公布。法案能否在本届会期内通过也未可知。月额是年额除以12的折算，支援金每年发放一次。给所有人发放的成本是人口乘以金额的计算，不含事务费。本文的数字及其出处和日期收录在{support-payment-2026.json|/support-payment-2026.json}。"
+          ]
+        ],
+        "hi": [
+          [
+            "p",
+            "4 दिसंबर 2026 को एनएचके ने ख़बर दी कि सरकार आय से जुड़े सहायता भुगतान को “पूरी तरह लागू होने पर हर व्यक्ति को साल में अधिकतम लगभग 1,00,000 येन” रखने की तैयारी कर रही है।[1] साल के 1,00,000 येन यानी महीने के 8,333 येन। यह निबंध ख़बरों और सरकारी दस्तावेज़ों से जाँचता है कि यह रकम किसके लिए है, कब से है, और प्रति व्यक्ति है या प्रति परिवार; नवंबर में आई रकमों और संसद के सामने रखे विधेयक की रकमों से यह कैसे अलग है; और महीने की रकम दूसरे भुगतानों और बेसिक इनकम से कैसे मिलती है। इसमें कोई सिफ़ारिश नहीं है, और हर आंकड़े का स्रोत दिया गया है।"
+          ],
+          [
+            "h",
+            "4 दिसंबर को क्या बताया गया"
+          ],
+          [
+            "p",
+            "एनएचके के अनुसार सरकार आय से जुड़े सहायता भुगतान (विधेयक में इसका नाम {वर्कर बर्डन रिलीफ़ पेमेंट|/guides/worker-relief-payment/} है) को, खाने पर उपभोग कर की कटौती ख़त्म होने के बाद वित्त वर्ष 2029 से पूरी तरह लागू करते समय, हर व्यक्ति को साल में अधिकतम लगभग 1,00,000 येन रखने की तैयारी कर रही है।[1] निक्केई, निप्पॉन टीवी, टीबीएस, जीजी प्रेस और एफ़एनएन ने भी 4 और 5 दिसंबर को यही बताया, और सबने ‘हर व्यक्ति’ कहा; निप्पॉन टीवी ने कई सरकारी अधिकारियों का हवाला दिया।[2][3][4][5][6] निक्केई और जीजी प्रेस के अनुसार हर बच्चे पर साल में लगभग 40,000 येन जुड़ेंगे, और दोनों कमाने वाले दो बच्चों वाले दंपति को साल में अधिकतम लगभग 2,80,000 येन मिलेंगे।[2][5]"
+          ],
+          [
+            "p",
+            "ख़बरों के मुताबिक़ आय का दायरा लगभग 5,60,000 येन से, जहाँ से रोज़गार बीमा प्रीमियम शुरू होता है, लगभग 48,00,000 येन तक होगा, जो औसत सालाना आय के आसपास है।[2][5] निचली सीमा वही है जिस पर वित्त मंत्री कातायामा ने 19 नवंबर को विचार करने की बात कही थी।[22] बच्चों वाले लोगों के लिए ऊपरी सीमा बढ़ेगी: दो बच्चों के साथ वित्त वर्ष 2027 और 2028 के पहले चरण में 56,00,000 येन और पूरी योजना में 64,00,000 येन।[4] ख़बरों में पाने वालों की संख्या लगभग 3,40,00,000 (3.4 करोड़) लोग, यानी कामगारों का लगभग 60%, और पूरी योजना का बजट सालाना 2 ट्रिलियन येन के ऊपरी दायरे में बताया गया है।[3][4] जीजी प्रेस के अनुसार पैसा कहाँ से आएगा, यह अभी नहीं बताया गया है, और प्रधानमंत्री ताकाइची 7 दिसंबर को पार्षद सभा की विशेष समिति में इस योजना को समझा सकती हैं।[5]"
+          ],
+          [
+            "p",
+            "यह सब अख़बारों की रिपोर्ट है; इनमें से कुछ भी अभी किसी सरकारी दस्तावेज़ में नहीं है। रकम और आय की रेखाएँ विधेयक पास होने के बाद मंत्रिमंडल के आदेश से तय होंगी।[7]"
+          ],
+          [
+            "h",
+            "2,70,000 येन, 2.7 ट्रिलियन येन और 25,000 येन से फ़र्क़"
+          ],
+          [
+            "t",
+            "आंकड़ा | यह क्या है | कौन-सा चरण | स्थिति\nसाल में लगभग 25,000 येन (16 साल से कम हर बच्चे पर लगभग 5,000 येन) | हर व्यक्ति के लिए अधिकतम | वित्त वर्ष 2027 और 2028 (पहला चरण) | विचाराधीन (प्रधानमंत्री, 13 नवंबर)[8][9]\nसाल में 60,000 येन | दो बच्चों वाले दंपति का कुल (पूरी रकम) | वित्त वर्ष 2027 और 2028 | विचाराधीन (13 नवंबर)[10]\nसाल में लगभग 2,70,000 येन | दोनों कमाने वाले दो बच्चों वाले कुछ दंपतियों के लिए अधिकतम (परिवार का कुल) | वित्त वर्ष 2029 से | रिपोर्ट (24 नवंबर, असाही शिंबुन)[11]\nसाल में लगभग 2.7 ट्रिलियन येन | सरकार में ज़रूरी माना गया आकार | वित्त वर्ष 2029 से | रिपोर्ट (24 नवंबर, असाही शिंबुन)[11]\nसाल में लगभग 1,00,000 येन (हर बच्चे पर लगभग 40,000 येन) | हर व्यक्ति के लिए अधिकतम | वित्त वर्ष 2029 से | रिपोर्ट (4 दिसंबर, एनएचके और दूसरे)[1][2][5]\nसाल में लगभग 2,80,000 येन | दोनों कमाने वाले दो बच्चों वाले दंपति के लिए अधिकतम (परिवार का कुल) | वित्त वर्ष 2029 से | रिपोर्ट (4 दिसंबर, निक्केई और जीजी प्रेस)[2][5]\nसाल में 2 ट्रिलियन येन का ऊपरी दायरा | पूरी योजना का बजट | वित्त वर्ष 2029 से | रिपोर्ट (4 दिसंबर, निप्पॉन टीवी और टीबीएस)[3][4]"
+          ],
+          [
+            "p",
+            "24 नवंबर को असाही शिंबुन के ‘साल में अधिकतम लगभग 2,70,000 येन’ दोनों कमाने वाले दो बच्चों वाले कुछ परिवारों का कुल था, जिसमें प्रति व्यक्ति का हिसाब नहीं था।[11] 4 दिसंबर के आंकड़े उसी परिवार पर लगाएँ तो 1,00,000 × 2 + 40,000 × 2 = 2,80,000 येन, जो निक्केई और जीजी प्रेस के ‘साल में अधिकतम लगभग 2,80,000 येन’ के बराबर है।[2][5] 24 नवंबर को बताए गए साल के 2.7 ट्रिलियन येन, 4 दिसंबर के ‘2 ट्रिलियन येन के ऊपरी दायरे’ के भीतर आते हैं।[3][11]"
+          ],
+          [
+            "p",
+            "प्रति व्यक्ति देखें तो पूरी योजना के 1,00,000 येन पहले चरण के 25,000 येन के 4 गुना हैं, और बच्चे पर 40,000 येन, 5,000 येन के 8 गुना। दो बच्चों वाले दंपति के लिए अधिकतम साल में 60,000 से 2,80,000 येन हो जाता है, यानी 4.7 गुना।"
+          ],
+          [
+            "h",
+            "महीने में कितना"
+          ],
+          [
+            "p",
+            "साल के 1,00,000 येन को 12 से भाग दें तो महीने के 8,333 येन। दोनों कमाने वाले दो बच्चों वाले दंपति के अधिकतम 2,80,000 येन परिवार के लिए महीने के 23,333 येन हैं। लेकिन यह भुगतान हर महीने नहीं आता: नगरपालिका पिछले साल की आय से पात्रता तय करती है और साल में एक बार, तय होने के 2 महीने के भीतर, पैसा भेजती है।[7] यहाँ महीने की रकमें सिर्फ़ तुलना के लिए हैं।"
+          ],
+          [
+            "p",
+            "नियमित रूप से आने वाला एक राष्ट्रीय भुगतान पेंशनभोगी सहायता भुगतान है। यह 65 या उससे ज़्यादा उम्र के उन लोगों को मिलता है जो बुनियादी वृद्धावस्था पेंशन पाते हैं, जिनके परिवार में सभी नगरपालिका निवास कर से छूट में हैं, और जिनकी पिछले साल की पेंशन और दूसरी आय एक सीमा से कम थी (2 अप्रैल 1956 या उसके बाद जन्मे लोगों के लिए 9,26,500 येन)। वित्त वर्ष 2026 में इसकी मूल रकम महीने के 5,620 येन, यानी साल के 67,440 येन है; असली रकम अंशदान की अवधि जैसी बातों पर निर्भर करती है। यह पेंशन के दिन ही, सम महीनों के बीच में, पिछले महीनों के लिए आता है, इसलिए अक्टूबर और नवंबर का पैसा दिसंबर के बीच में आता है।[12][13] सहायता भुगतान का अधिकतम, महीने के 8,333 येन, इस मूल रकम का 1.5 गुना है।"
+          ],
+          [
+            "p",
+            "2020 के विशेष नकद भुगतान में हर किसी को एक बार 1,00,000 येन दिए गए, कुल 12.67 ट्रिलियन येन।[14] सहायता भुगतान का अधिकतम भी 1,00,000 येन है, पर एक बार नहीं, हर साल, और सिर्फ़ आय की रेखाओं के भीतर काम करने वालों के लिए।"
+          ],
+          [
+            "h",
+            "बेसिक इनकम से तुलना"
+          ],
+          [
+            "p",
+            "महीने के 8,333 येन, {जापान में बेसिक इनकम की लागत वाले निबंध|/essays/japan-basic-income-cost/} की सबसे कम रकम, महीने के 10,000 येन का 83% हैं। आगे के आंकड़े ऊपर की संख्याओं से निकाले गए उदाहरण हैं, न अनुमान, न प्रस्ताव। सांख्यिकी ब्यूरो की 1 जून 2026 की आबादी 12,25,98,000 से, सबको महीने के 10,000 येन देने पर साल का 14.7 ट्रिलियन येन और सबको साल के 1,00,000 येन (महीने के 8,333 येन) देने पर साल का 12.26 ट्रिलियन येन लगेगा।[15] 12.26 ट्रिलियन येन, 24 नवंबर को बताए गए साल के 2.7 ट्रिलियन येन के 4.5 साल के बराबर है।[11] दोनों सिर्फ़ भुगतान हैं, प्रशासनिक ख़र्च के बिना।"
+          ],
+          [
+            "p",
+            "3,40,00,000 लोग जापान के निवासियों का 28% हैं। अगर ये सभी अधिकतम 1,00,000 येन पाएँ, तो बच्चों की अतिरिक्त रकम के बिना भी साल का 3.4 ट्रिलियन येन बनेगा, जो बताए गए 2 ट्रिलियन येन के ऊपरी दायरे से ज़्यादा है।[3][4] ख़बरें यह नहीं बतातीं कि कितने लोगों को कितना मिलेगा, पर बताया गया बजट इतना नहीं है कि दायरे में आने वाले सब लोग अधिकतम रकम पाएँ।"
+          ],
+          [
+            "p",
+            "फ़िनलैंड के 2017 और 2018 के प्रयोग में बेरोज़गारी भत्ता पाने वालों में से लॉटरी से चुने गए 2,000 लोगों को दो साल तक महीने के 560 यूरो (साल के 6,720 यूरो) बिना टैक्स दिए गए, और काम करने पर भी यह कम नहीं हुआ।[16] यह चुने हुए समूह पर प्रयोग था, सबको भुगतान नहीं; {फ़िनलैंड के प्रयोग वाला निबंध|/essays/finland-basic-income-experiment/} इसे विस्तार से देखता है।"
+          ],
+          [
+            "p",
+            "बेसिक इनकम अर्थ नेटवर्क (बीआईईएन) बेसिक इनकम को “बिना आय-जाँच या काम की शर्त के, हर व्यक्ति को अलग-अलग, बिना शर्त दिया जाने वाला नियमित नकद भुगतान” कहता है और पाँच विशेषताएँ गिनाता है।[17] बताए गए पूरी योजना के सहायता भुगतान और पेंशनभोगी सहायता भुगतान पर इन्हें लगाएँ तो:"
+          ],
+          [
+            "t",
+            "बीआईईएन की विशेषता | सहायता भुगतान (वित्त वर्ष 2029 से, रिपोर्ट) | पेंशनभोगी सहायता भुगतान | बेसिक इनकम (बीआईईएन की परिभाषा)\nनियमित | हाँ: साल में एक बार | हाँ: हर दो महीने | हाँ\nनकद | हाँ | हाँ | हाँ\nव्यक्तिगत | हाँ (पूरी योजना में जीवनसाथी की आय से सीमित) | आंशिक: परिवार में सभी का निवास कर से छूट में होना शर्त | हाँ\nसार्वभौमिक | नहीं: आय की निचली और ऊपरी सीमा के बीच काम करने वाले (रिपोर्ट के अनुसार कामगारों का लगभग 60%) | नहीं: कम आय वाले बुज़ुर्ग पेंशनभोगी आदि | हाँ: सब\nबिना शर्त | नहीं: कमाई और एक तय बोझ ज़रूरी | नहीं: आय की जाँच | हाँ: न आय-जाँच, न काम की शर्त"
+          ],
+          [
+            "p",
+            "इस भुगतान जैसे रिफ़ंडेबल टैक्स क्रेडिट बेसिक इनकम से कैसे अलग हैं, यह अमेरिका और ब्रिटेन के उदाहरणों के साथ {रिफ़ंडेबल टैक्स क्रेडिट वाले निबंध|/essays/refundable-tax-credit-vs-basic-income/} में है; 2020 के 1,00,000 येन और 2024 की टैक्स कटौती से तुलना {सबको एक जैसा भुगतान न होने वाले निबंध|/essays/japan-uniform-payment-vs-targeted/} में है।"
+          ],
+          [
+            "h",
+            "किसे नहीं मिलेगा"
+          ],
+          [
+            "p",
+            "जिन्होंने पिछले साल काम नहीं किया (बेरोज़गार, बीमारी या विकलांगता के कारण काम न कर सकने वाले, काम न करने वाले पेंशनभोगी आदि), जिनकी कमाई निचली सीमा से कम है, और जिनकी आय ऊपरी सीमा से ज़्यादा है, वे दायरे में नहीं हैं। पूरी योजना में वे लोग भी बाहर होंगे जिनके जीवनसाथी की आय एक तय रकम से ज़्यादा है। बच्चे काम करने वाले माता-पिता पर अतिरिक्त रकम के रूप में गिने जाते हैं। विधेयक कहता है कि दायरे से बाहर कम आय वाले कामगारों और बीमारी जैसी वजहों से काम न कर पाने वालों पर सरकार वित्त वर्ष 2028 के भीतर, और काम न करने वाले बुज़ुर्गों आदि पर 2030 तक, निष्कर्ष निकालेगी।[7][21] बीआईईएन की परिभाषा वाली बेसिक इनकम इन शर्तों के बिना सबको मिलती है।[17]"
+          ],
+          [
+            "h",
+            "विधेयक कहाँ है (5 दिसंबर 2026)"
+          ],
+          [
+            "p",
+            "विधेयक 6 नवंबर को प्रतिनिधि सभा से पास हुआ और अब पार्षद सभा की एक विशेष समिति के सामने है। समिति ने 2 दिसंबर को बहस फिर शुरू की, और 4 दिसंबर को सत्ता और विपक्ष के संसदीय मामलों के प्रमुखों ने 7 दिसंबर को प्रधानमंत्री ताकाइची की मौजूदगी में बैठक पर सहमति दी। मतदान की तारीख़ तय नहीं हुई है। सत्र 12 दिसंबर को ख़त्म होता है, और इसे बढ़ाने का फ़ैसला नहीं हुआ है।[18][19][20] ताज़ा स्थिति {राहत भुगतान की गाइड|/guides/worker-relief-payment/} और {राष्ट्रीय भुगतानों की सूची|/guides/japan-benefits-2026/} में अपडेट होती है।"
+          ],
+          [
+            "h",
+            "आंकड़े क्या नहीं बता सकते"
+          ],
+          [
+            "p",
+            "1,00,000 येन, 40,000 येन, 2,80,000 येन, 48,00,000 येन, 3,40,00,000 लोग और 2 ट्रिलियन येन का ऊपरी दायरा, सब सरकारी सूत्रों पर आधारित अख़बारों की रिपोर्टें हैं, किसी सरकारी दस्तावेज़ के आंकड़े नहीं। रकम और आय की रेखाएँ मंत्रिमंडल के आदेश से तय होंगी और वेतन और पैसे के इंतज़ाम के साथ बदल सकती हैं। रिपोर्टें यह नहीं बतातीं कि 48,00,000 येन व्यक्ति की अपनी आय है या परिवार की। कितने लोगों को कितना मिलेगा, और पैसा कहाँ से आएगा, यह भी नहीं बताया गया है। विधेयक इस सत्र में पास होगा या नहीं, यह पता नहीं। महीने की रकमें साल की रकम को 12 से भाग देकर निकाली गई हैं; भुगतान साल में एक बार आता है। सबको देने की लागत आबादी को रकम से गुणा करके निकाली गई है, प्रशासनिक ख़र्च के बिना। इस निबंध के आंकड़े, स्रोत और तारीख़ के साथ, {support-payment-2026.json|/support-payment-2026.json} में हैं।"
+          ]
+        ],
+        "es": [
+          [
+            "p",
+            "El 4 de diciembre de 2026, NHK informó de que el Gobierno de Japón prepara que su pago de apoyo ligado a los ingresos llegue a «unos 100.000 yenes al año por persona como máximo cuando se implante del todo».[1] 100.000 yenes al año son 8.333 yenes al mes. Este ensayo comprueba, con la prensa y documentos oficiales, para quién es esa cifra, desde cuándo y si es por persona o por hogar; en qué se diferencia de las cifras publicadas en noviembre y de las del proyecto de ley que está en la Dieta; y cómo se compara la cuantía mensual con otros pagos y con una renta básica. No hace recomendaciones, y cada cifra tiene su fuente."
+          ],
+          [
+            "h",
+            "Qué se informó el 4 de diciembre"
+          ],
+          [
+            "p",
+            "Según NHK, el Gobierno prepara fijar el pago de apoyo ligado a los ingresos (en el proyecto, {Pago de Alivio de Cargas para Trabajadores|/guides/worker-relief-payment/}) en hasta unos 100.000 yenes al año por persona cuando se implante del todo a partir del año fiscal 2029, una vez terminada la rebaja del impuesto al consumo sobre los alimentos.[1] Nikkei, Nippon TV, TBS, Jiji Press y FNN informaron de lo mismo el 4 y el 5 de diciembre, siempre por persona; Nippon TV cita a varios funcionarios del Gobierno.[2][3][4][5][6] Se añadirían unos 40.000 yenes al año por hijo, y una pareja con dos hijos en la que trabajan los dos cobraría hasta unos 280.000 yenes al año, según Nikkei y Jiji Press.[2][5]"
+          ],
+          [
+            "p",
+            "El tramo de ingresos iría desde unos 560.000 yenes, donde empiezan las cotizaciones al seguro de empleo, hasta unos 4,8 millones de yenes, en torno al ingreso anual medio.[2][5] El mínimo coincide con los unos 560.000 yenes que el ministro de Finanzas Katayama dijo el 19 de noviembre que se estudiarían.[22] El tope sería más alto para quien tiene hijos a cargo: con dos hijos, 5,6 millones en la primera etapa de los años fiscales 2027 y 2028 y 6,4 millones en el sistema completo.[4] La prensa cifra a los perceptores en unos 34 millones de personas, alrededor del 60% de quienes trabajan, y el presupuesto del sistema completo en la parte alta de los 2 billones de yenes al año.[3][4] Jiji Press añade que no se ha presentado la financiación y que se espera que la primera ministra Takaichi explique el plan en la comisión especial de la Cámara de Consejeros el 7 de diciembre.[5]"
+          ],
+          [
+            "p",
+            "Todo esto son informaciones de prensa; nada figura aún en un documento del Gobierno. Las cuantías y los umbrales de ingresos se fijarán por decreto una vez aprobada la ley.[7]"
+          ],
+          [
+            "h",
+            "En qué se diferencia de 270.000 ¥, 2,7 billones de ¥ y 25.000 ¥"
+          ],
+          [
+            "t",
+            "Cifra | Qué es | Qué etapa | Estado\nUnos 25.000 ¥ al año (unos 5.000 ¥ por hijo menor de 16 años) | Máximo por persona | Años fiscales 2027 y 2028 (primera etapa) | En estudio (primera ministra, 13 nov.)[8][9]\n60.000 ¥ al año | Pareja con dos hijos, total con la cuantía completa | Años fiscales 2027 y 2028 | En estudio (13 nov.)[10]\nUnos 270.000 ¥ al año | Máximo para algunas parejas con dos hijos en las que trabajan los dos (total del hogar) | Desde el año fiscal 2029 | Información de prensa (24 nov., Asahi Shimbun)[11]\nUnos 2,7 billones de ¥ al año | Escala que se considera necesaria en el Gobierno | Desde el año fiscal 2029 | Información de prensa (24 nov., Asahi Shimbun)[11]\nUnos 100.000 ¥ al año (unos 40.000 ¥ por hijo) | Máximo por persona | Desde el año fiscal 2029 | Información de prensa (4 dic., NHK y otros)[1][2][5]\nUnos 280.000 ¥ al año | Máximo para una pareja con dos hijos en la que trabajan los dos (total del hogar) | Desde el año fiscal 2029 | Información de prensa (4 dic., Nikkei y Jiji Press)[2][5]\nParte alta de los 2 billones de ¥ al año | Presupuesto del sistema completo | Desde el año fiscal 2029 | Información de prensa (4 dic., Nippon TV y TBS)[3][4]"
+          ],
+          [
+            "p",
+            "Los «hasta unos 270.000 yenes al año» del Asahi Shimbun del 24 de noviembre eran el total de algunos hogares con dos hijos en los que trabajan los dos, sin desglose por persona.[11] Si se aplican las cifras del 4 de diciembre a ese mismo hogar, 100.000 × 2 + 40.000 × 2 = 280.000 yenes, lo mismo que los «hasta unos 280.000 yenes al año» de Nikkei y Jiji Press.[2][5] Los 2,7 billones de yenes al año publicados el 24 de noviembre caen dentro de la «parte alta de los 2 billones» del 4 de diciembre.[3][11]"
+          ],
+          [
+            "p",
+            "Por persona, los 100.000 yenes del sistema completo son 4 veces los 25.000 de la primera etapa, y el suplemento de 40.000 yenes por hijo, 8 veces los 5.000. Para una pareja con dos hijos, el máximo pasa de 60.000 a 280.000 yenes al año, 4,7 veces más."
+          ],
+          [
+            "h",
+            "Cuánto es al mes"
+          ],
+          [
+            "p",
+            "100.000 yenes al año entre 12 son 8.333 yenes al mes. Para una pareja con dos hijos en la que trabajan los dos, con el máximo de 280.000 yenes, son 23.333 yenes al mes por hogar. Pero el pago no es mensual: el municipio reconoce el derecho según los ingresos del año anterior y paga una vez al año, en los 2 meses siguientes al reconocimiento.[7] Las cuantías mensuales sirven solo para comparar."
+          ],
+          [
+            "p",
+            "Un pago estatal que sí llega con regularidad es el pago de apoyo a los pensionistas (nenkin seikatsusha shien kyūfukin). Lo cobran las personas de 65 años o más que reciben la pensión básica de vejez, viven en un hogar en el que nadie paga el impuesto municipal de residencia y tuvieron el año anterior unos ingresos por pensión y otros por debajo de un límite (926.500 yenes para quienes nacieron el 2 de abril de 1956 o después). Su cuantía base en el año fiscal 2026 es de 5.620 yenes al mes, 67.440 yenes al año; la cantidad real depende de los periodos cotizados, entre otras cosas. Se paga el mismo día que la pensión, a mediados de los meses pares por los meses anteriores, así que octubre y noviembre llegan a mediados de diciembre.[12][13] El máximo del pago de apoyo, 8.333 yenes al mes, es 1,5 veces esa cuantía base."
+          ],
+          [
+            "p",
+            "El Pago Especial en Efectivo de 2020 dio 100.000 yenes una sola vez a todo el mundo, 12,67 billones de yenes en total.[14] El máximo del pago de apoyo es la misma cifra, 100.000 yenes, pero cada año y no una vez, y solo para quienes trabajan dentro de los umbrales de ingresos."
+          ],
+          [
+            "h",
+            "Comparado con una renta básica"
+          ],
+          [
+            "p",
+            "8.333 yenes al mes son el 83% de 10.000 yenes al mes, la cuantía más baja del {ensayo sobre lo que costaría una renta básica en Japón|/essays/japan-basic-income-cost/}. Lo que sigue son ejemplos calculados con las cifras anteriores, no previsiones ni propuestas. Con la población de 122.598.000 personas a 1 de junio de 2026 según la Oficina de Estadística, 10.000 yenes al mes para todos costarían 14,7 billones de yenes al año, y 100.000 yenes al año (8.333 al mes) para todos, 12,26 billones al año.[15] 12,26 billones son 4,5 años de los 2,7 billones al año publicados el 24 de noviembre.[11] Ambas cifras son solo pagos, sin costes de gestión."
+          ],
+          [
+            "p",
+            "34 millones de personas son el 28% de los residentes de Japón. Si los 34 millones cobraran el máximo de 100.000 yenes, serían 3,4 billones de yenes al año aun sin los suplementos por hijo, más que la parte alta de los 2 billones publicada.[3][4] La prensa no dice cuántas personas cobrarían cuánto, pero el presupuesto publicado no alcanza para que todos los cubiertos cobren el máximo."
+          ],
+          [
+            "p",
+            "En el experimento de Finlandia de 2017 y 2018, 2.000 personas elegidas al azar entre quienes cobraban prestaciones por desempleo recibieron 560 euros al mes (6.720 euros al año) durante dos años, libres de impuestos, sin que se redujeran si trabajaban.[16] Fue un experimento con un grupo seleccionado, no un pago para todos; el {ensayo sobre el experimento finlandés|/essays/finland-basic-income-experiment/} lo analiza en detalle."
+          ],
+          [
+            "p",
+            "La Red Mundial de Renta Básica (BIEN) define la renta básica como «un pago periódico en efectivo entregado incondicionalmente a todos de forma individual, sin comprobación de recursos ni requisito de trabajo», y enumera cinco características.[17] Aplicadas al pago de apoyo del sistema completo según la prensa y al pago de apoyo a los pensionistas:"
+          ],
+          [
+            "t",
+            "Característica según BIEN | Pago de apoyo (desde el año fiscal 2029, según la prensa) | Pago de apoyo a los pensionistas | Renta básica (definición de BIEN)\nPeriódico | Sí: una vez al año | Sí: cada dos meses | Sí\nEn efectivo | Sí | Sí | Sí\nIndividual | Sí (en el sistema completo, limitado por los ingresos del cónyuge) | En parte: todo el hogar debe estar exento del impuesto de residencia | Sí\nUniversal | No: quienes trabajan entre el mínimo y el tope de ingresos (en torno al 60% de quienes trabajan, según la prensa) | No: pensionistas mayores con ingresos bajos, entre otros | Sí: todos\nIncondicional | No: hacen falta ingresos del trabajo y cierta carga | No: un límite de ingresos | Sí: sin comprobación de recursos ni requisito de trabajo"
+          ],
+          [
+            "p",
+            "En qué se diferencian de una renta básica los créditos fiscales reembolsables como este pago, con ejemplos de Estados Unidos y el Reino Unido, se explica en el {ensayo sobre los créditos fiscales reembolsables|/essays/refundable-tax-credit-vs-basic-income/}; la comparación con los 100.000 yenes de 2020 y la rebaja fiscal de 2024 está en el {ensayo sobre por qué no hay un pago igual para todos|/essays/japan-uniform-payment-vs-targeted/}."
+          ],
+          [
+            "h",
+            "Quién no lo cobraría"
+          ],
+          [
+            "p",
+            "Quedan fuera quienes no trabajaron el año anterior (personas en paro, quienes no pueden trabajar por enfermedad o discapacidad, pensionistas que no trabajan y otros), quienes tienen ingresos del trabajo por debajo del mínimo y quienes superan el tope de ingresos. En el sistema completo también quedan fuera las personas cuyo cónyuge gana más de cierta cantidad. Los hijos cuentan como suplemento para los padres que trabajan. El proyecto dice que el Gobierno llegará a una conclusión dentro del año fiscal 2028 sobre los trabajadores de bajos ingresos que quedan fuera y las personas a las que la enfermedad u otras causas dificultan trabajar, y para 2030 sobre las personas mayores y otras que no trabajan.[7][21] Una renta básica como la define BIEN se paga a todos sin estas condiciones.[17]"
+          ],
+          [
+            "h",
+            "Dónde está el proyecto de ley (5 de diciembre de 2026)"
+          ],
+          [
+            "p",
+            "El proyecto se aprobó en la Cámara de Representantes el 6 de noviembre y está en una comisión especial de la Cámara de Consejeros. La comisión retomó los debates el 2 de diciembre, y el 4 de diciembre los responsables de asuntos parlamentarios del oficialismo y la oposición acordaron una sesión con la primera ministra Takaichi el 7 de diciembre. No hay fecha para la votación. El periodo de sesiones termina el 12 de diciembre y no se ha decidido ninguna prórroga.[18][19][20] Lo más reciente se actualiza en la {guía del pago de alivio|/guides/worker-relief-payment/} y en el {resumen de las ayudas estatales|/guides/japan-benefits-2026/}."
+          ],
+          [
+            "h",
+            "Lo que los datos no dicen"
+          ],
+          [
+            "p",
+            "Los 100.000 yenes, los 40.000, los 280.000, los 4,8 millones, los 34 millones de personas y la parte alta de los 2 billones son informaciones de prensa basadas en fuentes del Gobierno, no cifras de un documento oficial. Las cuantías y los umbrales se fijarán por decreto y pueden cambiar según los salarios y la financiación. La prensa no aclara si los 4,8 millones son los ingresos de la persona o del hogar. Tampoco se ha mostrado cuántas personas cobrarían cuánto ni de dónde saldría el dinero. No se sabe si la ley se aprobará en este periodo de sesiones. Las cuantías mensuales son las anuales divididas entre 12; el pago llega una vez al año. Los costes de pagar a todos son la población multiplicada por la cuantía, sin costes de gestión. Las cifras de este ensayo, con sus fuentes y fechas, están en {support-payment-2026.json|/support-payment-2026.json}."
+          ]
+        ],
+        "de": [
+          [
+            "p",
+            "Am 4. Dezember 2026 meldete NHK, die japanische Regierung bereite vor, ihre einkommensabhängige Unterstützungszahlung „bei voller Einführung auf höchstens etwa 100.000 Yen pro Person und Jahr“ festzulegen.[1] 100.000 Yen im Jahr sind 8.333 Yen im Monat. Dieser Essay prüft anhand der Berichte und amtlicher Unterlagen, für wen diese Zahl gilt, ab wann und ob sie pro Person oder pro Haushalt gemeint ist; wie sie sich von den im November gemeldeten Zahlen und von denen des Gesetzentwurfs im Parlament unterscheidet; und wie der Monatsbetrag im Vergleich zu anderen Zahlungen und zu einem Grundeinkommen dasteht. Er gibt keine Empfehlung, und jede Zahl hat eine Quelle."
+          ],
+          [
+            "h",
+            "Was am 4. Dezember gemeldet wurde"
+          ],
+          [
+            "p",
+            "Laut NHK bereitet die Regierung vor, die einkommensabhängige Unterstützungszahlung (im Gesetzentwurf {Entlastungszahlung für Erwerbstätige|/guides/worker-relief-payment/} genannt) bei der vollen Einführung ab dem Fiskaljahr 2029, nach dem Ende der Steuersenkung auf Lebensmittel, auf höchstens etwa 100.000 Yen pro Person und Jahr festzulegen.[1] Nikkei, Nippon TV, TBS, Jiji Press und FNN meldeten am 4. und 5. Dezember dasselbe, durchweg pro Person; Nippon TV beruft sich auf mehrere Regierungsvertreter.[2][3][4][5][6] Pro Kind kämen etwa 40.000 Yen im Jahr hinzu, und ein Doppelverdiener-Paar mit zwei Kindern bekäme bis zu etwa 280.000 Yen im Jahr, so Nikkei und Jiji Press.[2][5]"
+          ],
+          [
+            "p",
+            "Der Einkommensbereich soll von etwa 560.000 Yen, wo die Beiträge zur Arbeitslosenversicherung beginnen, bis etwa 4,8 Millionen Yen reichen, etwa dem durchschnittlichen Jahreseinkommen.[2][5] Die Untergrenze entspricht den etwa 560.000 Yen, die Finanzminister Katayama am 19. November zu prüfen ankündigte.[22] Für Menschen mit unterhaltsberechtigten Kindern läge die Obergrenze höher: mit zwei Kindern bei 5,6 Millionen in der ersten Phase der Fiskaljahre 2027 und 2028 und bei 6,4 Millionen im vollen System.[4] Die Berichte nennen etwa 34 Millionen Empfänger, rund 60 % der Erwerbstätigen, und ein Budget des vollen Systems im oberen Bereich von 2 Billionen Yen im Jahr.[3][4] Jiji Press ergänzt, eine Finanzierung sei nicht genannt, und Premierministerin Takaichi solle den Plan am 7. Dezember im Sonderausschuss des Oberhauses erläutern.[5]"
+          ],
+          [
+            "p",
+            "All das sind Presseberichte; nichts davon steht bisher in einer Regierungsunterlage. Beträge und Einkommensgrenzen werden nach Verabschiedung des Gesetzes per Kabinettsverordnung festgelegt.[7]"
+          ],
+          [
+            "h",
+            "Der Unterschied zu 270.000 ¥, 2,7 Billionen ¥ und 25.000 ¥"
+          ],
+          [
+            "t",
+            "Zahl | Was sie ist | Welche Phase | Status\nEtwa 25.000 ¥ im Jahr (etwa 5.000 ¥ pro Kind unter 16) | Höchstbetrag pro Person | Fiskaljahre 2027 und 2028 (erste Phase) | Wird geprüft (Premierministerin, 13. Nov.)[8][9]\n60.000 ¥ im Jahr | Paar mit zwei Kindern, Summe beim vollen Betrag | Fiskaljahre 2027 und 2028 | Wird geprüft (13. Nov.)[10]\nEtwa 270.000 ¥ im Jahr | Höchstbetrag für manche Doppelverdiener-Paare mit zwei Kindern (Haushaltssumme) | Ab Fiskaljahr 2029 | Pressebericht (24. Nov., Asahi Shimbun)[11]\nEtwa 2,7 Billionen ¥ im Jahr | In der Regierung für nötig gehaltener Umfang | Ab Fiskaljahr 2029 | Pressebericht (24. Nov., Asahi Shimbun)[11]\nEtwa 100.000 ¥ im Jahr (etwa 40.000 ¥ pro Kind) | Höchstbetrag pro Person | Ab Fiskaljahr 2029 | Pressebericht (4. Dez., NHK und andere)[1][2][5]\nEtwa 280.000 ¥ im Jahr | Höchstbetrag für ein Doppelverdiener-Paar mit zwei Kindern (Haushaltssumme) | Ab Fiskaljahr 2029 | Pressebericht (4. Dez., Nikkei und Jiji Press)[2][5]\nOberer Bereich von 2 Billionen ¥ im Jahr | Budget des vollen Systems | Ab Fiskaljahr 2029 | Pressebericht (4. Dez., Nippon TV und TBS)[3][4]"
+          ],
+          [
+            "p",
+            "Die „bis zu etwa 270.000 Yen im Jahr“ der Asahi Shimbun vom 24. November waren die Summe für manche Doppelverdiener-Haushalte mit zwei Kindern, ohne Aufteilung pro Person.[11] Wendet man die Zahlen vom 4. Dezember auf denselben Haushalt an, ergibt sich 100.000 × 2 + 40.000 × 2 = 280.000 Yen, genau die „bis zu etwa 280.000 Yen im Jahr“ von Nikkei und Jiji Press.[2][5] Die am 24. November gemeldeten 2,7 Billionen Yen im Jahr liegen im „oberen Bereich von 2 Billionen“ vom 4. Dezember.[3][11]"
+          ],
+          [
+            "p",
+            "Pro Person sind die 100.000 Yen des vollen Systems das 4-Fache der 25.000 Yen der ersten Phase, der Kinderzuschlag von 40.000 Yen das 8-Fache von 5.000 Yen. Für ein Paar mit zwei Kindern steigt der Höchstbetrag von 60.000 auf 280.000 Yen im Jahr, auf das 4,7-Fache."
+          ],
+          [
+            "h",
+            "Was das im Monat ist"
+          ],
+          [
+            "p",
+            "100.000 Yen im Jahr geteilt durch 12 sind 8.333 Yen im Monat. Für ein Doppelverdiener-Paar mit zwei Kindern beim Höchstbetrag von 280.000 Yen sind es 23.333 Yen im Monat für den Haushalt. Gezahlt wird aber nicht monatlich: Die Gemeinde stellt den Anspruch anhand des Vorjahreseinkommens fest und zahlt einmal im Jahr, innerhalb von 2 Monaten nach der Feststellung.[7] Die Monatsbeträge dienen hier nur dem Vergleich."
+          ],
+          [
+            "p",
+            "Eine staatliche Zahlung, die regelmäßig kommt, ist die Unterstützungszahlung für Rentner (nenkin seikatsusha shien kyūfukin). Sie erhalten Menschen ab 65, die die Grundaltersrente beziehen, in einem Haushalt leben, in dem niemand Einwohnersteuer zahlt, und deren Renten- und sonstiges Einkommen im Vorjahr unter einer Grenze lag (926.500 Yen für ab dem 2. April 1956 Geborene). Ihr Grundbetrag im Fiskaljahr 2026 ist 5.620 Yen im Monat, 67.440 Yen im Jahr; der tatsächliche Betrag hängt unter anderem von den Beitragszeiten ab. Sie wird am selben Tag wie die Rente ausgezahlt, Mitte der geraden Monate für die Monate davor, Oktober und November also Mitte Dezember.[12][13] Der Höchstbetrag der Unterstützungszahlung, 8.333 Yen im Monat, ist das 1,5-Fache dieses Grundbetrags."
+          ],
+          [
+            "p",
+            "Die Sonderzahlung von 2020 gab allen einmal 100.000 Yen, insgesamt 12,67 Billionen Yen.[14] Der Höchstbetrag der Unterstützungszahlung ist mit 100.000 Yen gleich hoch, kommt aber jedes Jahr statt einmal und nur für Erwerbstätige innerhalb der Einkommensgrenzen."
+          ],
+          [
+            "h",
+            "Im Vergleich mit einem Grundeinkommen"
+          ],
+          [
+            "p",
+            "8.333 Yen im Monat sind 83 % von 10.000 Yen im Monat, dem niedrigsten Betrag im {Essay über die Kosten eines Grundeinkommens in Japan|/essays/japan-basic-income-cost/}. Was folgt, sind aus den obigen Zahlen berechnete Beispiele, keine Prognosen oder Vorschläge. Mit der Bevölkerung von 122.598.000 Menschen am 1. Juni 2026 laut Statistikamt kosteten 10.000 Yen im Monat für alle 14,7 Billionen Yen im Jahr und 100.000 Yen im Jahr (8.333 Yen im Monat) für alle 12,26 Billionen Yen im Jahr.[15] 12,26 Billionen Yen sind 4,5 Jahre der am 24. November gemeldeten 2,7 Billionen Yen im Jahr.[11] Beides sind reine Zahlungen ohne Verwaltungskosten."
+          ],
+          [
+            "p",
+            "34 Millionen Menschen sind 28 % der Einwohner Japans. Bekämen alle 34 Millionen den Höchstbetrag von 100.000 Yen, wären das schon ohne Kinderzuschläge 3,4 Billionen Yen im Jahr, mehr als der gemeldete obere Bereich von 2 Billionen.[3][4] Die Berichte sagen nicht, wie viele Menschen wie viel bekämen, doch das gemeldete Budget reicht nicht dafür, dass alle Erfassten den Höchstbetrag erhalten."
+          ],
+          [
+            "p",
+            "Im finnischen Experiment von 2017 und 2018 erhielten 2.000 zufällig unter Arbeitslosengeld-Beziehern ausgewählte Menschen zwei Jahre lang 560 Euro im Monat (6.720 Euro im Jahr), steuerfrei und ohne Kürzung bei Erwerbsarbeit.[16] Es war ein Experiment mit einer ausgewählten Gruppe, keine Zahlung an alle; der {Essay über das finnische Experiment|/essays/finland-basic-income-experiment/} geht darauf ein."
+          ],
+          [
+            "p",
+            "Das Basic Income Earth Network (BIEN) definiert ein Grundeinkommen als „eine regelmäßige Geldzahlung, die bedingungslos an alle auf individueller Basis geleistet wird, ohne Bedürftigkeitsprüfung oder Arbeitsverpflichtung“, und nennt fünf Merkmale.[17] Angewandt auf die gemeldete Unterstützungszahlung im vollen System und auf die Unterstützungszahlung für Rentner:"
+          ],
+          [
+            "t",
+            "Merkmal laut BIEN | Unterstützungszahlung (ab Fiskaljahr 2029, gemeldet) | Unterstützungszahlung für Rentner | Grundeinkommen (BIEN-Definition)\nRegelmäßig | Ja: einmal im Jahr | Ja: alle zwei Monate | Ja\nGeld | Ja | Ja | Ja\nIndividuell | Ja (im vollen System durch das Einkommen des Ehepartners begrenzt) | Teilweise: der ganze Haushalt muss von der Einwohnersteuer befreit sein | Ja\nUniversell | Nein: Erwerbstätige zwischen Einkommensunter- und -obergrenze (laut Berichten rund 60 % der Erwerbstätigen) | Nein: ältere Rentner mit niedrigem Einkommen und andere | Ja: alle\nBedingungslos | Nein: Erwerbseinkommen und eine gewisse Belastung nötig | Nein: Einkommensprüfung | Ja: keine Bedürftigkeitsprüfung, keine Arbeitspflicht"
+          ],
+          [
+            "p",
+            "Wie sich erstattungsfähige Steuergutschriften wie diese Zahlung von einem Grundeinkommen unterscheiden, mit Beispielen aus den USA und Großbritannien, zeigt der {Essay über erstattungsfähige Steuergutschriften|/essays/refundable-tax-credit-vs-basic-income/}; der Vergleich mit den 100.000 Yen von 2020 und der Steuersenkung von 2024 steht im {Essay darüber, warum es keine Zahlung für alle gibt|/essays/japan-uniform-payment-vs-targeted/}."
+          ],
+          [
+            "h",
+            "Wer sie nicht bekäme"
+          ],
+          [
+            "p",
+            "Nicht erfasst sind, wer im Vorjahr nicht gearbeitet hat (Arbeitslose, wer wegen Krankheit oder Behinderung nicht arbeiten kann, nicht erwerbstätige Rentner und andere), wer mit dem Erwerbseinkommen unter der Untergrenze liegt und wer über der Einkommensobergrenze liegt. Im vollen System fallen auch Menschen heraus, deren Ehepartner mehr als einen bestimmten Betrag verdient. Kinder zählen als Zuschlag für erwerbstätige Eltern. Laut Gesetzentwurf will die Regierung bis Ende des Fiskaljahres 2028 zu Geringverdienern außerhalb der Zahlung und zu Menschen, denen Krankheit oder Ähnliches das Arbeiten erschwert, und bis 2030 zu älteren und anderen nicht erwerbstätigen Menschen zu einem Ergebnis kommen.[7][21] Ein Grundeinkommen nach BIEN wird ohne diese Bedingungen an alle gezahlt.[17]"
+          ],
+          [
+            "h",
+            "Wo der Gesetzentwurf steht (5. Dezember 2026)"
+          ],
+          [
+            "p",
+            "Der Entwurf passierte am 6. November das Unterhaus und liegt einem Sonderausschuss des Oberhauses vor. Der Ausschuss trat am 2. Dezember wieder zusammen, und am 4. Dezember vereinbarten die parlamentarischen Geschäftsführer von Regierung und Opposition für den 7. Dezember eine Sitzung mit Premierministerin Takaichi. Ein Abstimmungstermin steht nicht fest. Die Sitzungsperiode endet am 12. Dezember, eine Verlängerung ist nicht beschlossen.[18][19][20] Der neueste Stand steht im {Leitfaden zur Entlastungszahlung|/guides/worker-relief-payment/} und in der {Übersicht der staatlichen Leistungen|/guides/japan-benefits-2026/}."
+          ],
+          [
+            "h",
+            "Was die Daten nicht sagen"
+          ],
+          [
+            "p",
+            "Die 100.000 Yen, 40.000 Yen, 280.000 Yen, 4,8 Millionen Yen, 34 Millionen Menschen und der obere Bereich von 2 Billionen Yen sind Presseberichte auf Grundlage von Regierungsquellen, keine Zahlen aus einer Regierungsunterlage. Beträge und Einkommensgrenzen werden per Kabinettsverordnung festgelegt und können sich mit Löhnen und Finanzierung ändern. Die Berichte sagen nicht, ob die 4,8 Millionen Yen das eigene Einkommen oder das des Haushalts meinen. Wie viele Menschen wie viel bekämen und woher das Geld kommt, ist ebenfalls nicht bekannt. Ob das Gesetz in dieser Sitzungsperiode verabschiedet wird, ist offen. Die Monatsbeträge sind Jahresbeträge geteilt durch 12; gezahlt wird einmal im Jahr. Die Kosten einer Zahlung an alle sind Bevölkerung mal Betrag, ohne Verwaltungskosten. Die Zahlen dieses Essays stehen mit Quellen und Daten in {support-payment-2026.json|/support-payment-2026.json}."
+          ]
+        ],
+        "ar": [
+          [
+            "p",
+            "في 4 ديسمبر 2026 أفادت هيئة الإذاعة اليابانية (إن إتش كيه) بأن الحكومة تعدّ لأن تبلغ دفعة الدعم المرتبطة بالدخل «نحو 100,000 ين سنويًا للفرد كحد أقصى عند التطبيق الكامل».[1] و100,000 ين سنويًا تعني 8,333 ينًا شهريًا. يتحقق هذا المقال، من التقارير والوثائق الرسمية، لمن هذا الرقم ومتى يبدأ وهل هو للفرد أم للأسرة؛ وكيف يختلف عن الأرقام المنشورة في نوفمبر وعن أرقام مشروع القانون المعروض على البرلمان؛ وكيف يُقارن المبلغ الشهري بدفعات أخرى وبالدخل الأساسي. لا يقدّم المقال توصيات، ولكل رقم مصدره."
+          ],
+          [
+            "h",
+            "ما الذي نُشر في 4 ديسمبر"
+          ],
+          [
+            "p",
+            "بحسب هيئة الإذاعة اليابانية، تعدّ الحكومة لتحديد دفعة الدعم المرتبطة بالدخل (اسمها في مشروع القانون {دفعة تخفيف العبء عن العاملين|/guides/worker-relief-payment/}) بما يصل إلى نحو 100,000 ين سنويًا للفرد عند تطبيقها الكامل ابتداءً من السنة المالية 2029، بعد انتهاء خفض ضريبة الاستهلاك على الغذاء.[1] ونقلت صحيفة نيكاي وقناتا نيبون تي في وتي بي إس ووكالة جيجي وقناة إف إن إن الأمر نفسه في 4 و5 ديسمبر، وكلها تتحدث عن مبلغ للفرد؛ واستندت نيبون تي في إلى عدد من المسؤولين الحكوميين.[2][3][4][5][6] ويُضاف نحو 40,000 ين سنويًا لكل طفل، فيحصل زوجان عاملان كلاهما ولديهما طفلان على ما يصل إلى نحو 280,000 ين سنويًا، بحسب نيكاي وجيجي.[2][5]"
+          ],
+          [
+            "p",
+            "وتفيد التقارير بأن نطاق الدخل يمتد من نحو 560,000 ين، حيث تبدأ اشتراكات تأمين التوظيف، إلى نحو 4.8 مليون ين، وهو قريب من متوسط الدخل السنوي.[2][5] والحد الأدنى هو نفسه نحو 560,000 ين الذي قال وزير المالية كاتاياما في 19 نوفمبر إنه سيُدرس.[22] ويرتفع الحد الأعلى لمن يعولون أطفالًا: مع طفلين إلى 5.6 مليون في المرحلة الأولى للسنتين الماليتين 2027 و2028، وإلى 6.4 مليون في النظام الكامل.[4] وتقدّر التقارير المستفيدين بنحو 34 مليون شخص، أي نحو 60% من العاملين، وميزانية النظام الكامل في النطاق الأعلى من 2 تريليون ين سنويًا.[3][4] وتضيف وكالة جيجي أن مصدر التمويل لم يُعلن، وأن من المتوقع أن تشرح رئيسة الوزراء تاكايتشي الخطة في اللجنة الخاصة بمجلس المستشارين في 7 ديسمبر.[5]"
+          ],
+          [
+            "p",
+            "كل ذلك تقارير صحفية؛ ولا يرد شيء منه بعد في أي وثيقة حكومية. وستُحدَّد المبالغ وحدود الدخل بمرسوم حكومي بعد إقرار القانون.[7]"
+          ],
+          [
+            "h",
+            "الفرق عن 270,000 ين و2.7 تريليون ين و25,000 ين"
+          ],
+          [
+            "t",
+            "الرقم | ما هو | أي مرحلة | الحالة\nنحو 25,000 ين سنويًا (نحو 5,000 ين لكل طفل دون 16 عامًا) | الحد الأقصى للفرد | السنتان الماليتان 2027 و2028 (المرحلة الأولى) | قيد الدراسة (رئيسة الوزراء، 13 نوفمبر)[8][9]\n60,000 ين سنويًا | زوجان مع طفلين، المجموع بالمبلغ الكامل | السنتان الماليتان 2027 و2028 | قيد الدراسة (13 نوفمبر)[10]\nنحو 270,000 ين سنويًا | الحد الأقصى لبعض الأزواج العاملين كليهما ولديهم طفلان (مجموع الأسرة) | من السنة المالية 2029 | تقرير صحفي (24 نوفمبر، أساهي)[11]\nنحو 2.7 تريليون ين سنويًا | الحجم الذي يُرى داخل الحكومة أنه لازم | من السنة المالية 2029 | تقرير صحفي (24 نوفمبر، أساهي)[11]\nنحو 100,000 ين سنويًا (نحو 40,000 ين لكل طفل) | الحد الأقصى للفرد | من السنة المالية 2029 | تقرير صحفي (4 ديسمبر، إن إتش كيه وغيرها)[1][2][5]\nنحو 280,000 ين سنويًا | الحد الأقصى لزوجين عاملين كليهما ولديهما طفلان (مجموع الأسرة) | من السنة المالية 2029 | تقرير صحفي (4 ديسمبر، نيكاي وجيجي)[2][5]\nالنطاق الأعلى من 2 تريليون ين سنويًا | ميزانية النظام الكامل | من السنة المالية 2029 | تقرير صحفي (4 ديسمبر، نيبون تي في وتي بي إس)[3][4]"
+          ],
+          [
+            "p",
+            "كانت عبارة «ما يصل إلى نحو 270,000 ين سنويًا» في صحيفة أساهي بتاريخ 24 نوفمبر مجموعًا لبعض الأسر العاملة كلا الزوجين فيها ولديها طفلان، بلا تفصيل للفرد.[11] وإذا طُبّقت أرقام 4 ديسمبر على الأسرة نفسها كان الناتج 100,000 × 2 + 40,000 × 2 = 280,000 ين، وهو ما ذكرته نيكاي وجيجي: «ما يصل إلى نحو 280,000 ين سنويًا».[2][5] ويقع مبلغ 2.7 تريليون ين سنويًا المنشور في 24 نوفمبر ضمن «النطاق الأعلى من 2 تريليون» المنشور في 4 ديسمبر.[3][11]"
+          ],
+          [
+            "p",
+            "وللفرد، فإن 100,000 ين في النظام الكامل تساوي 4 أضعاف 25,000 ين في المرحلة الأولى، وإضافة الطفل البالغة 40,000 ين تساوي 8 أضعاف 5,000 ين. وللزوجين مع طفلين يرتفع الحد الأقصى من 60,000 إلى 280,000 ين سنويًا، أي 4.7 أضعاف."
+          ],
+          [
+            "h",
+            "كم تساوي شهريًا"
+          ],
+          [
+            "p",
+            "100,000 ين سنويًا مقسومة على 12 تساوي 8,333 ينًا شهريًا. ولزوجين عاملين كليهما ولديهما طفلان، بالحد الأقصى البالغ 280,000 ين، تساوي 23,333 ينًا شهريًا للأسرة. لكن الدفعة ليست شهرية: تعتمد البلدية الأهلية من دخل السنة السابقة وتدفع مرة في السنة، خلال شهرين من الاعتماد.[7] والمبالغ الشهرية هنا للمقارنة فقط."
+          ],
+          [
+            "p",
+            "ومن الدفعات الحكومية التي تصل بانتظام دفعة دعم أصحاب المعاشات. وهي لمن بلغوا 65 عامًا فأكثر ويتلقون المعاش الأساسي للشيخوخة، ويعيشون في أسرة كل أفرادها معفون من ضريبة السكن البلدية، وكان دخلهم من المعاش وغيره في السنة السابقة دون حد معيّن (926,500 ين لمن وُلدوا في 2 أبريل 1956 أو بعده). ومبلغها الأساسي في السنة المالية 2026 هو 5,620 ينًا شهريًا، أي 67,440 ينًا سنويًا، ويتوقف المبلغ الفعلي على فترات الاشتراك وغيرها. وتُصرف في يوم صرف المعاش نفسه، في منتصف الأشهر الزوجية عن الأشهر السابقة، فيصل أكتوبر ونوفمبر في منتصف ديسمبر.[12][13] والحد الأقصى لدفعة الدعم، 8,333 ينًا شهريًا، يساوي 1.5 ضعف هذا المبلغ الأساسي."
+          ],
+          [
+            "p",
+            "وقد منحت الدفعة النقدية الخاصة لعام 2020 كل شخص 100,000 ين مرة واحدة، بمجموع 12.67 تريليون ين.[14] والحد الأقصى لدفعة الدعم هو المبلغ نفسه، 100,000 ين، لكنه كل سنة لا مرة واحدة، ولمن يعملون ضمن حدود الدخل فقط."
+          ],
+          [
+            "h",
+            "مقارنةً بالدخل الأساسي"
+          ],
+          [
+            "p",
+            "8,333 ينًا شهريًا تساوي 83% من 10,000 ين شهريًا، وهو أدنى مبلغ في {مقال كلفة الدخل الأساسي في اليابان|/essays/japan-basic-income-cost/}. وما يلي أمثلة محسوبة من الأرقام أعلاه، لا توقعات ولا مقترحات. وبعدد السكان البالغ 122,598,000 نسمة في 1 يونيو 2026 بحسب مكتب الإحصاء، تكلّف 10,000 ين شهريًا للجميع 14.7 تريليون ين سنويًا، و100,000 ين سنويًا (8,333 ينًا شهريًا) للجميع 12.26 تريليون ين سنويًا.[15] و12.26 تريليون ين تساوي 4.5 سنوات من مبلغ 2.7 تريليون ين سنويًا المنشور في 24 نوفمبر.[11] والرقمان مدفوعات فقط، بلا تكاليف إدارية."
+          ],
+          [
+            "p",
+            "34 مليون شخص يمثلون 28% من سكان اليابان. ولو حصل الـ34 مليونًا جميعًا على الحد الأقصى البالغ 100,000 ين لبلغ المجموع 3.4 تريليون ين سنويًا حتى قبل إضافات الأطفال، وهو أكثر من النطاق الأعلى من 2 تريليون المنشور.[3][4] ولا تذكر التقارير كم شخصًا سيحصل على كم، لكن الميزانية المنشورة لا تكفي لأن يحصل كل المشمولين على الحد الأقصى."
+          ],
+          [
+            "p",
+            "وفي تجربة فنلندا في 2017 و2018 تلقى 2,000 شخص اختيروا عشوائيًا من بين متلقي إعانات البطالة 560 يورو شهريًا (6,720 يورو سنويًا) لمدة عامين، معفاة من الضريبة، ولم تُخفَّض إن عملوا.[16] وكانت تجربة على مجموعة مختارة، لا دفعة للجميع؛ ويتناولها {مقال التجربة الفنلندية|/essays/finland-basic-income-experiment/} بالتفصيل."
+          ],
+          [
+            "p",
+            "تعرّف الشبكة العالمية للدخل الأساسي الدخل الأساسي بأنه «دفعة نقدية دورية تُمنح دون شروط للجميع على أساس فردي، بلا اختبار للموارد ولا شرط للعمل»، وتذكر له خمس سمات.[17] وعند تطبيقها على دفعة الدعم في النظام الكامل كما نُشرت وعلى دفعة دعم أصحاب المعاشات:"
+          ],
+          [
+            "t",
+            "السمة بحسب الشبكة | دفعة الدعم (من السنة المالية 2029، تقارير) | دفعة دعم أصحاب المعاشات | الدخل الأساسي (تعريف الشبكة)\nدورية | نعم: مرة في السنة | نعم: كل شهرين | نعم\nنقدية | نعم | نعم | نعم\nفردية | نعم (في النظام الكامل مقيّدة بدخل الزوج) | جزئيًا: يُشترط إعفاء كل أفراد الأسرة من ضريبة السكن | نعم\nشاملة | لا: العاملون بين الحدين الأدنى والأعلى للدخل (نحو 60% من العاملين بحسب التقارير) | لا: كبار السن من أصحاب المعاشات ذوي الدخل المنخفض وغيرهم | نعم: الجميع\nغير مشروطة | لا: يلزم دخل من العمل وعبء معيّن | لا: اختبار للدخل | نعم: بلا اختبار للموارد ولا شرط للعمل"
+          ],
+          [
+            "p",
+            "ويشرح {مقال الإعفاءات الضريبية القابلة للاسترداد|/essays/refundable-tax-credit-vs-basic-income/} كيف تختلف هذه الإعفاءات، مثل هذه الدفعة، عن الدخل الأساسي، بأمثلة من الولايات المتحدة والمملكة المتحدة؛ والمقارنة مع 100,000 ين في 2020 والخفض الضريبي في 2024 في {مقال أسباب غياب دفعة موحّدة للجميع|/essays/japan-uniform-payment-vs-targeted/}."
+          ],
+          [
+            "h",
+            "من لن يحصل عليها"
+          ],
+          [
+            "p",
+            "لا يشمل النظام من لم يعملوا في السنة السابقة (العاطلين، ومن لا يستطيعون العمل بسبب المرض أو الإعاقة، وأصحاب المعاشات الذين لا يعملون، وغيرهم)، ولا من يقلّ دخلهم من العمل عن الحد الأدنى، ولا من يتجاوزون الحد الأعلى للدخل. وفي النظام الكامل يُستبعد أيضًا من يتجاوز دخل أزواجهم مبلغًا معيّنًا. ويُحسب الأطفال إضافةً للوالدين العاملين. وينص مشروع القانون على أن تخلص الحكومة خلال السنة المالية 2028 إلى نتيجة بشأن العاملين ذوي الدخل المنخفض خارج الدفعة ومن يصعب عليهم العمل بسبب المرض ونحوه، وبحلول 2030 بشأن كبار السن وغيرهم ممن لا يعملون.[7][21] أما الدخل الأساسي بحسب تعريف الشبكة فيُدفع للجميع بلا هذه الشروط.[17]"
+          ],
+          [
+            "h",
+            "أين وصل مشروع القانون (5 ديسمبر 2026)"
+          ],
+          [
+            "p",
+            "أقرّ مجلس النواب المشروع في 6 نوفمبر، وهو أمام لجنة خاصة في مجلس المستشارين. واستأنفت اللجنة عملها في 2 ديسمبر، وفي 4 ديسمبر اتفق مسؤولو الشؤون البرلمانية في الأغلبية والمعارضة على جلسة بحضور رئيسة الوزراء تاكايتشي في 7 ديسمبر. ولم يُحدَّد موعد للتصويت. وتنتهي الدورة في 12 ديسمبر، ولم يُقرَّر تمديدها.[18][19][20] ونحدّث آخر المستجدات في {دليل دفعة تخفيف العبء|/guides/worker-relief-payment/} و{قائمة الدفعات الحكومية|/guides/japan-benefits-2026/}."
+          ],
+          [
+            "h",
+            "ما لا تخبرنا به البيانات"
+          ],
+          [
+            "p",
+            "مبالغ 100,000 ين و40,000 ين و280,000 ين و4.8 مليون ين، و34 مليون شخص، والنطاق الأعلى من 2 تريليون ين، كلها تقارير صحفية تستند إلى مصادر حكومية، لا أرقام في وثيقة حكومية. وستُحدَّد المبالغ وحدود الدخل بمرسوم حكومي، وقد تتغير مع الأجور والتمويل. ولا تذكر التقارير هل الـ4.8 مليون ين دخل الشخص نفسه أم دخل الأسرة. ولم يُعلن كم شخصًا سيحصل على كم، ولا من أين يأتي المال. ولا يُعرف هل سيُقرّ القانون في هذه الدورة. والمبالغ الشهرية هي المبالغ السنوية مقسومة على 12، والدفعة نفسها تأتي مرة في السنة. وكلفة الدفع للجميع هي عدد السكان مضروبًا في المبلغ، بلا تكاليف إدارية. والأرقام الواردة في هذا المقال، مع مصادرها وتواريخها، في {⁦support-payment-2026.json⁩|/support-payment-2026.json}."
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "n": 1,
+          "label": "NHK — Government arranging up to about ¥100,000 a year per person for the full introduction of the income-linked support payment (4 Dec 2026, 16:18, updated 19:29; in Japanese)",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261204de86338"
+        },
+        {
+          "n": 2,
+          "label": "Nikkei — Support payment from FY2029 up to about ¥100,000 a year per person, about ¥40,000 per child, up to about ¥280,000 for a dual-earner couple with two children, from about ¥560,000 to about ¥4.8 million (4 Dec 2026, in Japanese)",
+          "url": "https://www.nikkei.com/article/DGXZQOUA0489K0U6A201C2000000/"
+        },
+        {
+          "n": 3,
+          "label": "Nippon TV (NNN) via Yahoo! News — Up to about ¥100,000 a year per person from FY2029, income ceiling about ¥4.8 million, about 34 million people (about 60% of workers), budget in the upper ¥2 trillion range; several government officials (4 Dec 2026, in Japanese)",
+          "url": "https://news.yahoo.co.jp/articles/eda6231213c161fbe2504883cdd0da574f04ea15"
+        },
+        {
+          "n": 4,
+          "label": "TBS NEWS DIG via Yahoo! News — Up to about ¥100,000 per person, ceiling about ¥4.8 million, ¥5.6 million / ¥6.4 million with two children, about ¥40,000 per child, about 34 million people, upper ¥2 trillion range (4 Dec 2026, exclusive; in Japanese)",
+          "url": "https://news.yahoo.co.jp/articles/7128fcb9510d4d0e3717cce79529bf60f0c6fa65"
+        },
+        {
+          "n": 5,
+          "label": "Jiji Press — Up to ¥100,000 under arrangement for the support payment from FY2029, ¥40,000 per child; about ¥280,000 for a dual-earner couple with two children; funding not shown; PM to explain on 7 Dec (5 Dec 2026, in Japanese)",
+          "url": "https://www.jiji.com/jc/article?k=2026120404304&g=eco"
+        },
+        {
+          "n": 6,
+          "label": "FNN Prime Online via Yahoo! News — Support payment up to ¥100,000 per person, ¥40,000 per child under arrangement (5 Dec 2026, in Japanese)",
+          "url": "https://news.yahoo.co.jp/articles/d1920afa4199b9719618d794edb31e413b006be2"
+        },
+        {
+          "n": 7,
+          "label": "Cabinet Secretariat and Ministry of Finance — Outline (yōkō) of the bill on the temporary cut in the consumption tax rate on food and the Worker Burden Relief Payment (9 Oct 2026; PDF, in Japanese): amounts by cabinet order, payment within 2 months, review clauses for FY2028 and 2030",
+          "url": "https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20261009/siryou2.pdf"
+        },
+        {
+          "n": 8,
+          "label": "Jiji Press — Base amount ¥25,000, flat amount and child add-on ¥5,000, 50% or more of workers (13 Nov 2026, in Japanese)",
+          "url": "https://www.jiji.com/jc/article?k=2026111300707&g=pol"
+        },
+        {
+          "n": 9,
+          "label": "Kyodo News via Tokyo Shimbun — PM: up to about ¥25,000 as the base, about ¥5,000 extra per child (13 Nov 2026, in Japanese)",
+          "url": "https://www.tokyo-np.co.jp/article/527904"
+        },
+        {
+          "n": 10,
+          "label": "Tokyo Shimbun — ¥60,000 in total for a couple with two children (13 Nov 2026, in Japanese)",
+          "url": "https://www.tokyo-np.co.jp/article/527998"
+        },
+        {
+          "n": 11,
+          "label": "Asahi Shimbun via Yahoo! News — Up to ¥270,000 a year under consideration for couples with two children in the relief payment after the tax cut; about ¥2.7 trillion a year (24 Nov 2026, in Japanese)",
+          "url": "https://news.yahoo.co.jp/articles/a230baefbc16dfb47d2a46bae9ac8b364c997e1c"
+        },
+        {
+          "n": 12,
+          "label": "Ministry of Health, Labour and Welfare — Pension recipients’ support payment: the system (amounts as of October 2026: ¥5,620 a month base; eligibility; in Japanese)",
+          "url": "https://www.mhlw.go.jp/nenkinkyuufukin/system.html"
+        },
+        {
+          "n": 13,
+          "label": "Ministry of Health, Labour and Welfare — Pension recipients’ support payment: FAQ (paid with the pension in the middle of even-numbered months; in Japanese)",
+          "url": "https://www.mhlw.go.jp/nenkinkyuufukin/faq.html"
+        },
+        {
+          "n": 14,
+          "label": "Ministry of Internal Affairs and Communications — Special Cash Payment: amounts paid (final ¥12.67 trillion, 31 Mar 2021; PDF, in Japanese)",
+          "url": "https://www.soumu.go.jp/main_content/000715720.pdf"
+        },
+        {
+          "n": 15,
+          "label": "Statistics Bureau of Japan — Population Estimates, November 2026 report (20 Nov 2026; PDF): final estimate for 1 Jun 2026, 122,598,000 (2025 census basis)",
+          "url": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf"
+        },
+        {
+          "n": 16,
+          "label": "Kela — Finland’s Basic Income Experiment 2017–2018: results (2020; PDF): €560 a month, 2,000 unemployed people",
+          "url": "https://toolbox.finland.fi/wp-content/uploads/sites/2/2018/04/basic_income_experiment_2017-2018_results_2020.pdf"
+        },
+        {
+          "n": 17,
+          "label": "Basic Income Earth Network (BIEN) — About basic income: definition and five characteristics",
+          "url": "https://basicincome.org/about-basic-income/"
+        },
+        {
+          "n": 18,
+          "label": "TV Tokyo — No prospect yet of passing the consumption tax cut bills; calls in the ruling party to extend the session (2 Dec 2026, in Japanese)",
+          "url": "https://txbiz.tv-tokyo.co.jp/hiru/news/post_353740"
+        },
+        {
+          "n": 19,
+          "label": "Kyodo News via Tokyo Shimbun — Upper house consumption tax committee to meet on 7 December with the Prime Minister (4 Dec 2026, in Japanese)",
+          "url": "https://www.tokyo-np.co.jp/article/532649"
+        },
+        {
+          "n": 20,
+          "label": "Sankei Shimbun via Yahoo! News — Upper house special committee on the consumption tax cut bill to meet on 7 December with the Prime Minister; session ends on 12 December (4 Dec 2026, in Japanese)",
+          "url": "https://news.yahoo.co.jp/articles/ad07ab8e9a460f3201b55804fd6653a4e904445a"
+        },
+        {
+          "n": 21,
+          "label": "Cabinet Secretariat — Outline for the temporary cut in the consumption tax rate on food and the Worker Burden Relief Payment (Cabinet decision, 15 Sep 2026; PDF, in Japanese)",
+          "url": "https://www.cas.go.jp/jp/seisaku/shouhizei_futankeigenshienkin/dai1/sanko2.pdf"
+        },
+        {
+          "n": 22,
+          "label": "Jiji Press via Yahoo! News — Finance Minister Katayama: income floor of about ¥560,000 under consideration (19 Nov 2026, in Japanese)",
+          "url": "https://news.yahoo.co.jp/articles/51723a0d8b8a8c7f2a4e1ab311e10e18e61be6f8"
+        }
+      ]
+    },
+    {
       "id": "japan-uniform-payment-vs-targeted",
       "date": "2026-12-04",
       "related": [
+        "support-payment-100000-yen-vs-basic-income",
         "refundable-tax-credit-vs-basic-income",
         "japan-special-cash-payment",
         "japan-basic-income-cost",
@@ -20089,6 +21011,10 @@ module.exports = {
           [
             "p",
             "報道だけのこと。10月に政府が「一つの参考」として示した案は、対象約2,000万人、1人平均で年3万円程度、総額で年約6,000億円でした。[19] 初回の支給は2027年秋と報じられています。[20] 2029年度からの本格導入では、共働きで子ども2人の一部の世帯に最大で年27万円、規模は年2.7兆円程度が政府内で必要と見られていると報じられています。いずれも政府の文書にはありません。[21]"
+          ],
+          [
+            "p",
+            "（2026年12月5日追記）12月4日には、より新しい報道として、本格導入では1人あたり年最大10万円程度、子ども1人につき4万円程度、共働きの夫婦と子ども2人で最大年28万円程度、予算は年2兆円台後半とする方向で政府が調整していると伝えられました。上の27万円は世帯の合計でした。[28] くわしくは{支援金「最大年10万円」のエッセイ|/essays/support-payment-100000-yen-vs-basic-income/}で見ています。"
           ],
           [
             "p",
@@ -20250,6 +21176,10 @@ module.exports = {
           ],
           [
             "p",
+            "(Note added on 5 December 2026) Newer reports of 4 December say the government is arranging up to about ¥100,000 a year per person in the full scheme, about ¥40,000 per child, up to about ¥280,000 for a dual-earner couple with two children and a budget in the upper ¥2 trillion range a year; the ¥270,000 above was a household total.[28] See the {essay on the ‘up to ¥100,000 a year’ payment|/essays/support-payment-100000-yen-vs-basic-income/}."
+          ],
+          [
+            "p",
             "Where the bill stands (4 December 2026): it passed the House of Representatives on 6 November and was referred to a special committee of the House of Councillors on 11 November. The upper house’s bill record shows no committee or plenary vote yet.[23] Over the censure motion against the education minister, the committee did not sit from 25 to 27 November, after about 12 hours of debate over four days. Debate resumed on 2 December, and on 4 December the ruling and opposition sides agreed to hold a committee session on 7 December with six hours of questions, three of them with Prime Minister Takaichi. No vote date has been set. The session ends on 12 December, and extending it is reported to be under discussion in the ruling camp.[24][25][26] The actual resumption on 2 December and the agreement of 4 December came after the last check of this site’s {guide to the payment|/guides/worker-relief-payment/} on 30 November."
           ],
           [
@@ -20405,6 +21335,10 @@ module.exports = {
           [
             "p",
             "只见于报道的：政府10月作为“一个参考”提出的方案，对象约2,000万人，平均每人每年约3万日元，总额每年约6,000亿日元。[19] 据报道，首次发放在2027年秋。[20] 另据报道，2029财年全面实施后，部分双职工、两个孩子的家庭每年最多可领27万日元，政府内部认为规模需要每年约2.7万亿日元。这些都不在政府文件中。[21]"
+          ],
+          [
+            "p",
+            "（2026年12月5日补记）12月4日更新的报道称，政府正在协调正式实施时每人每年最多约10万日元、每个孩子约4万日元，双职工夫妇加两个孩子最多每年约28万日元，预算为每年2万亿日元区间的偏高一端；上文的27万日元是家庭合计。[28] 详见{支援金“每年最多10万日元”一文|/essays/support-payment-100000-yen-vs-basic-income/}。"
           ],
           [
             "p",
@@ -20566,6 +21500,10 @@ module.exports = {
           ],
           [
             "p",
+            "(5 दिसंबर 2026 को जोड़ा गया) 4 दिसंबर की नई ख़बरों के मुताबिक़ सरकार पूरी योजना में हर व्यक्ति को साल में अधिकतम लगभग 1,00,000 येन, हर बच्चे पर लगभग 40,000 येन, दोनों कमाने वाले दो बच्चों वाले दंपति को अधिकतम लगभग 2,80,000 येन और सालाना 2 ट्रिलियन येन के ऊपरी दायरे वाले बजट की तैयारी कर रही है; ऊपर के 2,70,000 येन परिवार का कुल थे।[28] देखें {‘साल में 1,00,000 येन तक’ वाला निबंध|/essays/support-payment-100000-yen-vs-basic-income/}।"
+          ],
+          [
+            "p",
             "विधेयक कहाँ है (4 दिसंबर 2026): 6 नवंबर को प्रतिनिधि सभा से पास हुआ और 11 नवंबर को पार्षद सभा की विशेष समिति को भेजा गया। पार्षद सभा के विधेयक रिकॉर्ड में अभी कोई समिति या पूर्ण सदन का मतदान नहीं है।[23] शिक्षा मंत्री के ख़िलाफ़ निंदा प्रस्ताव के विवाद के कारण समिति 25 से 27 नवंबर तक नहीं बैठी; उससे पहले चार दिनों में लगभग 12 घंटे बहस हुई थी। बहस 2 दिसंबर को फिर शुरू हुई, और 4 दिसंबर को सत्ता और विपक्ष ने 7 दिसंबर को समिति की बैठक पर सहमति दी, जिसमें 6 घंटे सवाल होंगे, उनमें 3 घंटे प्रधानमंत्री ताकाइची मौजूद रहेंगी। मतदान की तारीख़ तय नहीं है। सत्र 12 दिसंबर को ख़त्म होता है, और रिपोर्ट के अनुसार सत्तारूढ़ खेमे में सत्र बढ़ाने पर चर्चा है।[24][25][26] 2 दिसंबर को बहस का असल में फिर शुरू होना और 4 दिसंबर का समझौता इस साइट की {भुगतान वाली गाइड|/guides/worker-relief-payment/} की 30 नवंबर की आख़िरी जाँच के बाद हुए।"
           ],
           [
@@ -20721,6 +21659,10 @@ module.exports = {
           [
             "p",
             "Solo según la prensa: el plan «de referencia» que el Gobierno mostró en octubre abarcaba unos 20 millones de personas, unos 30.000 ¥ de media por persona y unos 600.000 millones de ¥ al año en total.[19] El primer pago se ha situado en el otoño de 2027.[20] Para el sistema completo desde el año fiscal 2029 se informa de que dentro del Gobierno se ven necesarios hasta 270.000 ¥ al año para algunas parejas con dos ingresos y dos hijos, y unos 2,7 billones de ¥ al año en total. Nada de esto figura en un documento oficial.[21]"
+          ],
+          [
+            "p",
+            "(Nota añadida el 5 de diciembre de 2026) Informaciones más recientes del 4 de diciembre dicen que el Gobierno prepara para el sistema completo hasta unos 100.000 yenes al año por persona, unos 40.000 por hijo, hasta unos 280.000 para una pareja con dos hijos en la que trabajan los dos y un presupuesto en la parte alta de los 2 billones de yenes al año; los 270.000 de arriba eran un total por hogar.[28] Véase el {ensayo sobre los «hasta 100.000 yenes al año»|/essays/support-payment-100000-yen-vs-basic-income/}."
           ],
           [
             "p",
@@ -20882,6 +21824,10 @@ module.exports = {
           ],
           [
             "p",
+            "(Nachtrag vom 5. Dezember 2026) Neuere Berichte vom 4. Dezember besagen, die Regierung bereite für das volle System bis zu etwa 100.000 Yen pro Person und Jahr vor, etwa 40.000 Yen pro Kind, bis zu etwa 280.000 Yen für ein Doppelverdiener-Paar mit zwei Kindern und ein Budget im oberen Bereich von 2 Billionen Yen im Jahr; die 270.000 Yen oben waren eine Haushaltssumme.[28] Mehr im {Essay über die „bis zu 100.000 Yen im Jahr“|/essays/support-payment-100000-yen-vs-basic-income/}."
+          ],
+          [
+            "p",
             "Wo der Entwurf steht (4. Dezember 2026): Das Unterhaus verabschiedete ihn am 6. November, am 11. November ging er an einen Sonderausschuss des Oberhauses, dessen Aufzeichnung noch keine Abstimmung im Ausschuss oder im Plenum zeigt.[23] Wegen des Misstrauensantrags gegen den Bildungsminister tagte der Ausschuss vom 25. bis 27. November nicht, nach etwa 12 Stunden Beratung an vier Tagen. Die Beratung wurde am 2. Dezember fortgesetzt, und am 4. Dezember einigten sich Regierung und Opposition auf eine Ausschusssitzung am 7. Dezember mit 6 Stunden Fragen, 3 davon mit Premierministerin Takaichi. Ein Abstimmungstermin steht nicht fest. Die Sitzungsperiode endet am 12. Dezember; im Regierungslager wird Berichten zufolge eine Verlängerung erwogen.[24][25][26] Die tatsächliche Wiederaufnahme am 2. Dezember und die Einigung vom 4. Dezember liegen nach der letzten Prüfung des {Leitfadens zur Zahlung|/guides/worker-relief-payment/} dieser Website am 30. November."
           ],
           [
@@ -21037,6 +21983,10 @@ module.exports = {
           [
             "p",
             "منشور في الصحافة فقط: شملت الخطة «المرجعية» التي عرضتها الحكومة في أكتوبر نحو 20 مليون شخص، بمتوسط نحو 30,000 ين للفرد، ونحو 600 مليار ين سنويًا في المجموع.[19] وأفادت التقارير بأن أول دفعة في خريف 2027.[20] وللنظام الكامل من السنة المالية 2029 تفيد التقارير بأن داخل الحكومة يُرى أن ما يصل إلى 270,000 ين سنويًا لبعض الأزواج العاملين معًا ولديهم طفلان، ونحو 2.7 تريليون ين سنويًا في المجموع، أمر لازم. ولا شيء من ذلك في وثيقة حكومية.[21]"
+          ],
+          [
+            "p",
+            "(ملاحظة أُضيفت في 5 ديسمبر 2026) تفيد تقارير أحدث بتاريخ 4 ديسمبر بأن الحكومة تعدّ للنظام الكامل ما يصل إلى نحو 100,000 ين سنويًا للفرد، ونحو 40,000 ين لكل طفل، وما يصل إلى نحو 280,000 ين لزوجين عاملين كليهما ولديهما طفلان، وميزانية في النطاق الأعلى من 2 تريليون ين سنويًا؛ وكانت الـ270,000 ين أعلاه مجموعًا للأسرة.[28] انظر {مقال «حتى 100,000 ين سنويًا»|/essays/support-payment-100000-yen-vs-basic-income/}."
           ],
           [
             "p",
@@ -21257,6 +22207,11 @@ module.exports = {
           "n": 27,
           "label": "Basic Income Earth Network (BIEN) — About basic income: definition and five characteristics",
           "url": "https://basicincome.org/about-basic-income/"
+        },
+        {
+          "n": 28,
+          "label": "NHK — Government arranging up to about ¥100,000 a year per person for the full introduction of the income-linked support payment (4 Dec 2026; in Japanese); also Nikkei and Jiji Press: about ¥40,000 per child, about ¥280,000 for a dual-earner couple with two children",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261204de86338"
         }
       ]
     },
@@ -28567,6 +29522,7 @@ module.exports = {
       "id": "japan-basic-income-cost",
       "date": "2026-11-17",
       "related": [
+        "support-payment-100000-yen-vs-basic-income",
         "japan-uniform-payment-vs-targeted",
         "traditional-crafts-basic-income",
         "basic-income-inflation",
@@ -39539,6 +40495,7 @@ module.exports = {
       "date": "2026-11-06",
       "updated": "2026-11-20",
       "related": [
+        "support-payment-100000-yen-vs-basic-income",
         "japan-uniform-payment-vs-targeted",
         "us-basic-income-cost",
         "japan-basic-income-cost",
@@ -41163,6 +42120,7 @@ module.exports = {
       "id": "finland-basic-income-experiment",
       "date": "2026-11-06",
       "related": [
+        "support-payment-100000-yen-vs-basic-income",
         "ireland-basic-income-arts-lottery",
         "lottery-winners-keep-working",
         "does-cash-make-people-stop-working",
@@ -58539,8 +59497,10 @@ module.exports = {
   "WRP": {
     "id": "worker-relief-payment",
     "published": "2026-11-20",
-    "updated": "2026-11-30",
+    "updated": "2026-12-05",
     "essays": [
+      "support-payment-100000-yen-vs-basic-income",
+      "japan-uniform-payment-vs-targeted",
       "refundable-tax-credit-vs-basic-income",
       "generative-ai-jobs-basic-income"
     ],
@@ -58551,6 +59511,16 @@ module.exports = {
       "f": 60000
     },
     "log": [
+      {
+        "date": "2026-12-05",
+        "ja": "12月4日の報道（2029年度以降の本格導入で1人あたり年最大10万円程度、子ども1人4万円程度、共働きの夫婦と子ども2人で最大年28万円程度、年収の上限480万円程度、対象約3,400万人、予算は年2兆円台後半）を、11月24日の報道（世帯で最大27万円程度、年2.7兆円）より新しい情報として追加し、「最大10万円は1人か世帯か」の質問を追加。特別委員会が12月2日に再開したことと、首相が出席する12月7日の委員会（12月4日に合意）を追加",
+        "en": "Added the reports of 4 December (full scheme from fiscal 2029: up to about ¥100,000 a year per person, about ¥40,000 per child, up to about ¥280,000 for a dual-earner couple with two children, an income ceiling of about ¥4.8 million, about 34 million people, a budget in the upper ¥2 trillion range a year) as newer than the report of 24 November (up to about ¥270,000 per household, ¥2.7 trillion a year), and a question on whether ¥100,000 is per person or per household; added the special committee’s resumption on 2 December and the session with the Prime Minister on 7 December (agreed on 4 December)",
+        "zh": "加入12月4日的报道（2029财年起正式实施：每人每年最多约10万日元，每个孩子约4万日元，双职工夫妇加两个孩子最多每年约28万日元，收入上限约480万日元，对象约3,400万人，预算为每年2万亿日元区间的偏高一端），作为比11月24日的报道（每户最多约27万日元、每年2.7万亿日元）更新的信息，并加入“最多10万日元是每人还是每户”的问题；加入特别委员会12月2日恢复审议，以及12月4日商定的12月7日首相出席的委员会",
+        "hi": "4 दिसंबर की ख़बरें (वित्त वर्ष 2029 से पूरी योजना: हर व्यक्ति को साल में अधिकतम लगभग 100,000 येन, हर बच्चे पर लगभग 40,000 येन, दोनों कमाने वाले दो बच्चों वाले दंपति को अधिकतम लगभग 280,000 येन, आय की ऊपरी सीमा लगभग 4,800,000 येन, लगभग 34,000,000 लोग, सालाना 2 ट्रिलियन येन के ऊपरी दायरे का बजट) 24 नवंबर की ख़बर (परिवार को अधिकतम लगभग 270,000 येन, साल का 2.7 ट्रिलियन येन) से नई जानकारी के रूप में जोड़ीं, और यह सवाल जोड़ा कि 100,000 येन प्रति व्यक्ति है या प्रति परिवार; विशेष समिति का 2 दिसंबर को फिर शुरू होना और 7 दिसंबर को प्रधानमंत्री के साथ बैठक (4 दिसंबर को सहमति) जोड़ी",
+        "es": "Añadidas las informaciones del 4 de diciembre (sistema completo desde el año fiscal 2029: hasta unos 100.000 yenes al año por persona, unos 40.000 por hijo, hasta unos 280.000 para una pareja con dos hijos en la que trabajan los dos, un tope de ingresos de unos 4,8 millones, unos 34 millones de personas y un presupuesto en la parte alta de los 2 billones al año) como más recientes que la del 24 de noviembre (hasta unos 270.000 yenes por hogar, 2,7 billones al año), y una pregunta sobre si los 100.000 yenes son por persona o por hogar; añadidas la reanudación de la comisión especial el 2 de diciembre y la sesión con la primera ministra el 7 de diciembre (acordada el 4 de diciembre)",
+        "de": "Die Berichte vom 4. Dezember ergänzt (volles System ab dem Fiskaljahr 2029: bis zu etwa 100.000 Yen pro Person und Jahr, etwa 40.000 Yen pro Kind, bis zu etwa 280.000 Yen für ein Doppelverdiener-Paar mit zwei Kindern, Einkommensobergrenze etwa 4,8 Millionen Yen, etwa 34 Millionen Menschen, Budget im oberen Bereich von 2 Billionen Yen im Jahr), als neuer als der Bericht vom 24. November (bis zu etwa 270.000 Yen pro Haushalt, 2,7 Billionen Yen im Jahr), dazu eine Frage, ob die 100.000 Yen pro Person oder pro Haushalt gelten; ergänzt, dass der Sonderausschuss am 2. Dezember wieder zusammentrat und am 7. Dezember mit der Premierministerin tagt (am 4. Dezember vereinbart)",
+        "ar": "أضفنا تقارير 4 ديسمبر (النظام الكامل ابتداءً من السنة المالية 2029: ما يصل إلى نحو 100,000 ين سنويًا للفرد، ونحو 40,000 ين لكل طفل، وما يصل إلى نحو 280,000 ين لزوجين عاملين كليهما ولديهما طفلان، وحد أعلى للدخل نحو 4.8 مليون ين، ونحو 34 مليون شخص، وميزانية في النطاق الأعلى من 2 تريليون ين سنويًا) بوصفها أحدث من تقرير 24 نوفمبر (ما يصل إلى نحو 270,000 ين للأسرة، و2.7 تريليون ين سنويًا)، وسؤالًا عما إذا كانت الـ100,000 ين للفرد أم للأسرة؛ وأضفنا استئناف اللجنة الخاصة في 2 ديسمبر وجلستها بحضور رئيسة الوزراء في 7 ديسمبر (اتُّفق عليها في 4 ديسمبر)"
+      },
       {
         "date": "2026-11-30",
         "ja": "11月27日に参議院の自民党と立憲民主党の国会対策委員長が特別委員会を12月2日に再開することで合意したこと、これまでの質疑が約12時間であること、野党が11月30日の再開案を断ったこと、与党が会期延長を検討していると報じられていること（延長は未決定）を追加",
@@ -58826,6 +59796,70 @@ module.exports = {
           "en": "Yomiuri Shimbun via Yahoo! News — Opposition refuses to resume upper house deliberations on 30 November; calls for extending the session spread in the ruling party (29 Nov 2026, in Japanese)"
         },
         "url": "https://news.yahoo.co.jp/articles/08a0226c1c070f6a55039334a7498182bfb842f7"
+      },
+      {
+        "n": 29,
+        "label": {
+          "ja": "NHK「“本格導入時 1人最大年10万円程度”で調整 所得に応じた支援金」（2026年12月4日）",
+          "en": "NHK — Government arranging up to about ¥100,000 a year per person for the full introduction of the income-linked support payment (4 Dec 2026, in Japanese)"
+        },
+        "url": "https://news.web.nhk/newsweb/na/nd-20261204de86338"
+      },
+      {
+        "n": 30,
+        "label": {
+          "ja": "日本経済新聞「29年度からの支援金、1人あたり最大年10万円程度　政府検討」（2026年12月4日）",
+          "en": "Nikkei — Support payment from FY2029 up to about ¥100,000 a year per person; about ¥280,000 for a dual-earner couple with two children (4 Dec 2026, in Japanese)"
+        },
+        "url": "https://www.nikkei.com/article/DGXZQOUA0489K0U6A201C2000000/"
+      },
+      {
+        "n": 31,
+        "label": {
+          "ja": "TBS NEWS DIG（Yahoo!ニュース）「1人あたり最大10万円程度で調整…所得上限480万円程度　子ども1人4万円加算」（2026年12月4日）",
+          "en": "TBS NEWS DIG via Yahoo! News — Up to about ¥100,000 per person, income ceiling about ¥4.8 million, ¥40,000 per child (4 Dec 2026, in Japanese)"
+        },
+        "url": "https://news.yahoo.co.jp/articles/7128fcb9510d4d0e3717cce79529bf60f0c6fa65"
+      },
+      {
+        "n": 32,
+        "label": {
+          "ja": "日テレNEWS NNN（Yahoo!ニュース）「「支援金」29年度以降の支給額、1人あたり年間最大10万円程度とする方向で調整　所得上限は480万円程度」（2026年12月4日）",
+          "en": "Nippon TV (NNN) via Yahoo! News — Up to about ¥100,000 a year per person from FY2029, income ceiling about ¥4.8 million, about 34 million people (4 Dec 2026, in Japanese)"
+        },
+        "url": "https://news.yahoo.co.jp/articles/eda6231213c161fbe2504883cdd0da574f04ea15"
+      },
+      {
+        "n": 33,
+        "label": {
+          "ja": "時事通信「最大10万円給付で調整　29年度以降の支援金、子4万円加算　政府」（2026年12月5日）",
+          "en": "Jiji Press — Up to ¥100,000 under arrangement for the support payment from FY2029, ¥40,000 per child (5 Dec 2026, in Japanese)"
+        },
+        "url": "https://www.jiji.com/jc/article?k=2026120404304&g=eco"
+      },
+      {
+        "n": 34,
+        "label": {
+          "ja": "テレビ東京「消費税減税法案　成立のめど立たず　与党内に会期延長論」（2026年12月2日）",
+          "en": "TV Tokyo — No prospect yet of passing the consumption tax cut bills; calls in the ruling party to extend the session (2 Dec 2026, in Japanese)"
+        },
+        "url": "https://txbiz.tv-tokyo.co.jp/hiru/news/post_353740"
+      },
+      {
+        "n": 35,
+        "label": {
+          "ja": "共同通信（東京新聞）「消費税特別委、7日開催で合意　首相出席」（2026年12月4日）",
+          "en": "Kyodo News via Tokyo Shimbun — Upper house consumption tax committee to meet on 7 December with the Prime Minister (4 Dec 2026, in Japanese)"
+        },
+        "url": "https://www.tokyo-np.co.jp/article/532649"
+      },
+      {
+        "n": 36,
+        "label": {
+          "ja": "産経新聞（Yahoo!ニュース）「消費減税法案の参院特別委、首相出席で7日開催」（2026年12月4日）",
+          "en": "Sankei Shimbun via Yahoo! News — Upper house special committee on the consumption tax cut bill to meet on 7 December with the Prime Minister (4 Dec 2026, in Japanese)"
+        },
+        "url": "https://news.yahoo.co.jp/articles/ad07ab8e9a460f3201b55804fd6653a4e904445a"
       }
     ],
     "ja": {
@@ -58833,7 +59867,7 @@ module.exports = {
       "short": "就業者負担軽減支援金",
       "eb": "制度のまとめ",
       "desc": "就業者負担軽減支援金はいつから・いくら・誰が対象？法案は参議院で審議中で、金額は未定です。1人最大約2万5,000円・子ども1人約5,000円の検討案、年収100万〜450万円の目安、受け取り方を出典つきで整理。金額の計算機つき。",
-      "asOf": "2026年11月時点の情報です（最終確認：2026年11月30日）。法案はまだ成立していません。",
+      "asOf": "2026年12月時点の情報です（最終確認：2026年12月5日）。法案はまだ成立していません。",
       "lead": [
         "就業者負担軽減支援金は、働く中低所得の人に国が現金を配る新しい制度です。食料品の消費税を2年間8%から1%に下げる法案の中でつくられ、政府は「給付付き税額控除」の第一歩と位置づけています。[2][4]",
         "法案は2026年11月6日に衆議院を通過し、いまは参議院で審議されています。金額と年収の線は法律ではなく政令で決めることになっていて、まだ決まっていません。このページでは、法案や政府の資料に書いてあること、政府が検討中と答弁したこと、報道された案を分けて、数字ごとに出典と日付を示します。新しい情報が出たら更新します。[3][5][6]"
@@ -58847,7 +59881,7 @@ module.exports = {
         ],
         [
           "いくら",
-          "1人あたり年最大2万5,000円程度を基本に、16歳未満の子ども1人につき年5,000円程度を上乗せする方向で検討中です（11月13日の首相答弁）。夫婦と子ども2人で満額なら年6万円です。[8][9][10]",
+          "1人あたり年最大2万5,000円程度を基本に、16歳未満の子ども1人につき年5,000円程度を上乗せする方向で検討中です（11月13日の首相答弁）。夫婦と子ども2人で満額なら年6万円です。[8][9][10]2029年度以降の本格導入では、1人あたり年最大10万円程度、子ども1人につき年4万円程度とする方向で政府が調整していると、12月4日にNHKなどが報じました（政府の資料にはまだありません）。[29][33]",
           "considering"
         ],
         [
@@ -58865,7 +59899,7 @@ module.exports = {
       "open": [
         "年収の上限と下限。政令で決めます。下限は、片山財務相が11月19日に56万円程度とする方向で検討すると答弁しています。[3][18]",
         "最終的な金額。上の金額は検討中の数字で、政令で決まります。[3][8]",
-        "法案が成立するかどうか。参議院で審議中です。11月24日から野党が審議に当面応じない方針でしたが、27日に参議院本会議が文部科学相の問責決議案を賛成120、反対124で否決し、与党は審議の早期再開を求める方針です。採決の日程は報じられていません。会期末は12月12日で、延長は決まっていません。12月2日に特別委員会が再開される予定です。11月27日に参議院の自民党と立憲民主党の国会対策委員長が合意しました（野党は、与党が求めた11月30日の再開は断りました）。これまでの質疑は約12時間で、与党が会期延長を検討していると報じられていますが、延長は決まっていません。[6][21][23][25][16][26][27][28]",
+        "法案が成立するかどうか。参議院で審議中です。11月24日から野党が審議に当面応じない方針でしたが、27日に参議院本会議が文部科学相の問責決議案を賛成120、反対124で否決し、与党は審議の早期再開を求める方針です。採決の日程は報じられていません。会期末は12月12日で、延長は決まっていません。特別委員会は12月2日に再開しました（11月27日に参議院の自民党と立憲民主党の国会対策委員長が合意。野党は、与党が求めた11月30日の再開は断りました）。12月4日には、高市首相が出席して6時間（うち首相は3時間）の質疑を行う委員会を12月7日に開くことで合意しました。12月5日の時点で採決の日程は決まっていません。これまでの質疑は約12時間で、与党が会期延長を検討していると報じられていますが、延長は決まっていません。[6][21][23][25][16][26][27][28][34][35][36]",
         "最初に振り込まれる時期と、公金受取口座を登録していない人の手続き。[13]"
       ],
       "legend": "：このページの札の意味です。",
@@ -58885,7 +59919,8 @@ module.exports = {
             "時事通信によると、所得が低い人に定額で配る「定額支援額」が年5,000円、最大の「支援基本額」が年2万5,000円です。大綱では、勤労所得が住民税のかからない水準までは定額で、そこから所得とともに増え、頭打ちになったあと、所得がさらに高くなると減ってゼロになる形とされています。夫婦と子ども2人で満額を受け取れる世帯なら、合計で年6万円です。[2][9][10]",
             "10月に政府が与野党に「一つの参考」として示した案では、約2,000万人に1人平均で年3万円程度、総額は年約6,000億円でした。6,000億円は食料品の消費税1%分の税収にあたると報じられており、法案でも、2027・2028年度の支援金の総額はこの1%分の税収見込みの範囲内とされています。[3][7]",
             "「年収の壁」に当たる人には、壁がなくなるまでの時限的な加算（就業促進特例加算）もあります。金額はすべて政令で決まり、まだ確定していません。[2][3]",
-            "本格導入する2029年度以降については、朝日新聞が11月24日、共働きの夫婦と子ども2人の一部の世帯に最大で年27万円程度を給付する案を政府が検討していると、複数の政府関係者の話として報じました。政府内には年2.7兆円程度の規模が必要との見方があり、額は賃金などの経済情勢や恒久財源の確保の状況を踏まえて最終的に決めるとされています。この案は政府の資料にはまだありません。[24]"
+            "本格導入する2029年度以降については、朝日新聞が11月24日、共働きの夫婦と子ども2人の一部の世帯に最大で年27万円程度を給付する案を政府が検討していると、複数の政府関係者の話として報じました。政府内には年2.7兆円程度の規模が必要との見方があり、額は賃金などの経済情勢や恒久財源の確保の状況を踏まえて最終的に決めるとされています。この案は政府の資料にはまだありません。[24]",
+            "より新しい報道です。NHKは12月4日、政府が本格導入時の支給額を1人あたり最大で年10万円程度とする方向で調整していると報じました。日本経済新聞、日本テレビ、TBS、時事通信、FNNも「1人あたり」と伝えています。子ども1人につき年4万円程度を加算し、共働きの夫婦と子ども2人の世帯では最大年28万円程度（10万円×2人＋4万円×2人）になります。11月24日の朝日新聞の「最大年27万円程度」は世帯の合計で、1人あたりの内訳は書かれていませんでした。年収の上限は480万円程度（子ども2人なら本格導入で640万円）、下限は56万円程度、対象は働く人の約6割の3,400万人程度、予算は年2兆円台後半と報じられています。財源はまだ示されていません。高市首相は12月7日の参議院の特別委員会でこの方針を説明する見通しです。いずれも政府の資料にはなく、金額は政令で決まります。[29][30][31][32][33]"
           ]
         ],
         [
@@ -58898,7 +59933,8 @@ module.exports = {
               "10月：「一つの参考」として、個人年収300万円台が上限になる可能性があると報じられました。[7]",
               "11月13日：首相が、働く人の5割以上が対象になるよう所得の上限を設けることを検討すると答弁しました。中所得の人にも届くようにするためで、具体的な金額は示していません。それまでは「3割以上」とされていました。対象は約3,000万人で、共同通信は「3,000万人超」と報じています。[8][9]",
               "11月16日：片山財務相が、年収100万〜450万円の3,000万人程度を「大づかみのイメージ」と答弁しました。[11]",
-              "11月19日：片山財務相が、支給が始まる年収（下限）を56万円程度とする方向で検討すると、参議院の特別委員会で答弁しました。2026年度の最低賃金で計算し直した数字で、それまでは約53万円、74万円、約106万円の3案でした。20日にはNHKも同じ方向と報じています。[18][12]"
+              "11月19日：片山財務相が、支給が始まる年収（下限）を56万円程度とする方向で検討すると、参議院の特別委員会で答弁しました。2026年度の最低賃金で計算し直した数字で、それまでは約53万円、74万円、約106万円の3案でした。20日にはNHKも同じ方向と報じています。[18][12]",
+              "12月4日：本格導入（2029年度以降）では、年収の上限を480万円程度とし、子どもを扶養している人は引き上げる（子ども2人なら先行実施で560万円、本格導入で640万円）方向と報じられました。対象は働く人の約6割、3,400万人程度とされています。[31][32]"
             ],
             "前の年に働いていない人は、この支援金の対象ではありません。病気や障害、介護などで働けない人への対応は、2028年度中に検討して結論を出すとされています。生活保護を受けている人の場合、支援金は収入として認定されます。[2][3]"
           ]
@@ -58939,7 +59975,7 @@ module.exports = {
             "参議院では11月11日に「消費税・支援金法案に関する特別委員会」に付託されました。特別委員会は11月20日に青森県で地方公聴会を、24日に中央公聴会を開き、中央公聴会では4人の公述人が意見を述べました。[6][20][19]",
             "同じ11月24日、参議院の野党6党の国会対策委員長は、関芳弘文部科学相が特別委員会で政治資金パーティーについて事実と異なる答弁をしたとして、この法案の審議に当面応じない方針で一致し、関氏への問責決議案を提出することも決めました。関氏は19日の特別委員会で、官僚を呼んだパーティーは2024年の2件だけと説明し、20日に、ほかにも3件あったと明らかにしていました。高市首相は、関氏は説明責任を果たしていると述べています。[21][22]",
             "時事通信によると、野党は参議院での日程の協議に応じていません。立憲民主党の国会対策委員長は25日、問責決議案を26日に提出し、27日の本会議で採決される見通しを示しました。木原官房長官は25日、「関氏にしっかり説明を行ってもらう」と述べ、続投させる考えを示しています。[23]",
-            "26日に野党8会派が関氏の問責決議案を参議院に提出し、27日の本会議で賛成120、反対124で否決されました。時事通信によると、与党は食料品の消費税減税関連法案の審議を早期に再開するよう野党に求める方針です。[25]11月27日の時点で、この法案の採決の日程は報じられていません。参議院では与党が過半数に届いていません。会期は12月12日までで、延長は決まっていません。12月2日に特別委員会が再開される予定です。11月27日に参議院の自民党と立憲民主党の国会対策委員長が合意しました（野党は、与党が求めた11月30日の再開は断りました）。これまでの質疑は約12時間で、与党が会期延長を検討していると報じられていますが、延長は決まっていません。[6][16][17][26][27][28]"
+            "26日に野党8会派が関氏の問責決議案を参議院に提出し、27日の本会議で賛成120、反対124で否決されました。時事通信によると、与党は食料品の消費税減税関連法案の審議を早期に再開するよう野党に求める方針です。[25]11月27日の時点で、この法案の採決の日程は報じられていません。参議院では与党が過半数に届いていません。会期は12月12日までで、延長は決まっていません。特別委員会は12月2日に再開しました（11月27日に参議院の自民党と立憲民主党の国会対策委員長が合意。野党は、与党が求めた11月30日の再開は断りました）。12月4日には、高市首相が出席して6時間（うち首相は3時間）の質疑を行う委員会を12月7日に開くことで合意しました。12月5日の時点で採決の日程は決まっていません。これまでの質疑は約12時間で、与党が会期延長を検討していると報じられていますが、延長は決まっていません。[6][16][17][26][27][28][34][35][36]"
           ]
         ]
       ],
@@ -59044,7 +60080,19 @@ module.exports = {
         [
           "2026-12-02",
           "2026年12月2日",
-          "参議院の特別委員会が12月2日に質疑を再開する予定。11月27日に参議院の自民党と立憲民主党の国会対策委員長が合意。これまでの質疑は約12時間。[26][27]",
+          "参議院の特別委員会が質疑を再開。11月27日に参議院の自民党と立憲民主党の国会対策委員長が合意していた。11月27日までの質疑は約12時間。[26][27][34]",
+          "reported"
+        ],
+        [
+          "2026-12-04",
+          "2026年12月4日",
+          "NHKなどが、2029年度以降の本格導入で1人あたり最大年10万円程度、子ども1人4万円程度の加算とする方向で政府が調整していると報じる。共働きの夫婦と子ども2人なら最大年28万円程度。[29][30][33]",
+          "reported"
+        ],
+        [
+          "2026-12-07",
+          "2026年12月7日",
+          "高市首相が出席する参議院の特別委員会（12月4日に与野党が合意。質疑6時間、うち首相は3時間）。首相がこの場で支援金の方針を説明する見通しと報じられている。[35][33]",
           "reported"
         ],
         [
@@ -59076,7 +60124,11 @@ module.exports = {
       "faq": [
         [
           "就業者負担軽減支援金はいくらもらえますか？",
-          "まだ決まっていません。2027・2028年度について政府が検討しているのは、1人あたり年最大2万5,000円程度と、16歳未満の子ども1人につき年5,000円程度の上乗せです。夫婦と子ども2人で満額なら年6万円です。金額は政令で決まります。[8][9][10]"
+          "まだ決まっていません。2027・2028年度について政府が検討しているのは、1人あたり年最大2万5,000円程度と、16歳未満の子ども1人につき年5,000円程度の上乗せです。夫婦と子ども2人で満額なら年6万円です。金額は政令で決まります。[8][9][10]2029年度以降の本格導入では、1人あたり年最大10万円程度、子ども1人につき年4万円程度とする方向で政府が調整していると、12月4日にNHKなどが報じました（政府の資料にはまだありません）。[29][33]"
+        ],
+        [
+          "「最大10万円」は1人あたり？世帯あたり？",
+          "報道では1人あたりです。2029年度以降の本格導入について、政府が1人あたり最大で年10万円程度とする方向で調整していると、12月4日にNHKなどが報じました。子どもは1人につき年4万円程度の加算で、共働きの夫婦と子ども2人なら最大年28万円程度です。11月24日に報じられた「最大年27万円程度」は世帯の合計でした。2027・2028年度は1人最大2万5,000円程度で検討されています。どれも政令で決まり、まだ確定していません。[29][30][33][24][8]"
         ],
         [
           "年収いくらまでが対象ですか？",
@@ -59088,7 +60140,7 @@ module.exports = {
         ],
         [
           "法案はいつ成立しますか？",
-          "まだわかりません。参議院の特別委員会で審議中です。11月24日から野党が審議に当面応じない方針でしたが、27日に参議院本会議が文部科学相の問責決議案を賛成120、反対124で否決し、与党は審議の早期再開を求める方針です。11月27日の時点で採決の日程は報じられていません。会期末は12月12日で、延長は決まっていません。12月2日に特別委員会が再開される予定です。11月27日に参議院の自民党と立憲民主党の国会対策委員長が合意しました（野党は、与党が求めた11月30日の再開は断りました）。これまでの質疑は約12時間で、与党が会期延長を検討していると報じられていますが、延長は決まっていません。[21][23][25][16][26][27][28]"
+          "まだわかりません。参議院の特別委員会で審議中です。11月24日から野党が審議に当面応じない方針でしたが、27日に参議院本会議が文部科学相の問責決議案を賛成120、反対124で否決し、与党は審議の早期再開を求める方針です。11月27日の時点で採決の日程は報じられていません。会期末は12月12日で、延長は決まっていません。特別委員会は12月2日に再開しました（11月27日に参議院の自民党と立憲民主党の国会対策委員長が合意。野党は、与党が求めた11月30日の再開は断りました）。12月4日には、高市首相が出席して6時間（うち首相は3時間）の質疑を行う委員会を12月7日に開くことで合意しました。12月5日の時点で採決の日程は決まっていません。これまでの質疑は約12時間で、与党が会期延長を検討していると報じられていますが、延長は決まっていません。[21][23][25][16][26][27][28][34][35][36]"
         ],
         [
           "申請は必要ですか？",
@@ -59170,7 +60222,7 @@ module.exports = {
       "short": "Worker Burden Relief Payment",
       "eb": "Policy explainer",
       "desc": "When is Japan’s Worker Burden Relief Payment paid, how much, who gets it? Still a bill; up to about ¥25,000 a worker is being considered. With a calculator.",
-      "asOf": "Information as of November 2026 (last checked 30 November 2026). The bill has not yet become law.",
+      "asOf": "Information as of December 2026 (last checked 5 December 2026). The bill has not yet become law.",
       "lead": [
         "The Worker Burden Relief Payment (shūgyōsha futan keigen shienkin) is a new cash payment from the Japanese state to low- and middle-income people who work. It is created by the same bill that cuts the consumption tax on food from 8% to 1% for two years, and the government calls it the first step toward a refundable tax credit.[2][4]",
         "The bill passed the House of Representatives on 6 November 2026 and is now before the House of Councillors. The amounts and the income lines will be set by cabinet order, not in the law, and have not been decided. This page keeps apart what the bill and government documents say, what the government has said it is considering, and what has been reported, and gives a source and date for every figure. We update it as new facts come in.[3][5][6]"
@@ -59184,7 +60236,7 @@ module.exports = {
         ],
         [
           "How much",
-          "Under consideration: up to about ¥25,000 a year per person as the base, plus about ¥5,000 a year for each child under 16 (the Prime Minister in the Diet, 13 November). A couple with two children receiving the full amount would get ¥60,000 a year.[8][9][10]",
+          "Under consideration: up to about ¥25,000 a year per person as the base, plus about ¥5,000 a year for each child under 16 (the Prime Minister in the Diet, 13 November). A couple with two children receiving the full amount would get ¥60,000 a year.[8][9][10] For the full scheme from fiscal 2029, NHK and others reported on 4 December that the government is arranging up to about ¥100,000 a year per person and about ¥40,000 a year per child (not yet in any government document).[29][33]",
           "considering"
         ],
         [
@@ -59202,7 +60254,7 @@ module.exports = {
       "open": [
         "The income floor and ceiling, to be set by cabinet order. On 19 November the Finance Minister said a floor of about ¥560,000 is being considered.[3][18]",
         "The final amounts. The figures above are under consideration and will be set by cabinet order.[3][8]",
-        "Whether the bill passes. It is before the House of Councillors. Since 24 November the opposition has refused to take part in deliberations for the time being, but on 27 November the plenary rejected the censure motion against the education minister by 124 votes to 120, and the ruling side plans to ask for deliberations to resume soon. No vote date has been reported. The session ends on 12 December, and no extension has been decided. The special committee is due to resume on 2 December, as the Diet affairs chiefs of the Liberal Democratic Party and the Constitutional Democratic Party in the House of Councillors agreed on 27 November; the opposition turned down the ruling side’s proposal to restart on 30 November. About 12 hours of questioning had been held, and the ruling side is reported to be considering extending the session, which has not been decided.[6][21][23][25][16][26][27][28]",
+        "Whether the bill passes. It is before the House of Councillors. Since 24 November the opposition has refused to take part in deliberations for the time being, but on 27 November the plenary rejected the censure motion against the education minister by 124 votes to 120, and the ruling side plans to ask for deliberations to resume soon. No vote date has been reported. The session ends on 12 December, and no extension has been decided. The special committee resumed on 2 December, as the Diet affairs chiefs of the Liberal Democratic Party and the Constitutional Democratic Party in the House of Councillors had agreed on 27 November (the opposition turned down the ruling side’s proposal to restart on 30 November). On 4 December they agreed to hold a session with Prime Minister Takaichi on 7 December: 6 hours of questions, 3 of them with the Prime Minister. As of 5 December no vote date has been set. About 12 hours of questioning had been held, and the ruling side is reported to be considering extending the session, which has not been decided.[6][21][23][25][16][26][27][28][34][35][36]",
         "When the first payment arrives, and how people without a registered account will claim.[13]"
       ],
       "legend": ": what the labels on this page mean.",
@@ -59222,7 +60274,8 @@ module.exports = {
             "According to Jiji Press, the flat amount paid to people on low incomes would be ¥5,000 a year and the maximum “base amount” ¥25,000 a year. The cabinet outline describes the shape: a flat amount up to the earnings at which local income tax starts, then rising with earnings, levelling off, and finally falling to zero as total income rises further. A couple with two children who both qualify for the full amount would receive ¥60,000 a year.[2][9][10]",
             "As “one reference”, the government told the parties in October that about 20 million people could get about ¥30,000 a year each on average, about ¥600 billion a year in total. That ¥600 billion is reported to be the revenue from 1 point of the consumption tax on food, and the bill caps total payments in fiscal 2027 and 2028 at the projected revenue from that 1% rate.[3][7]",
             "People who hit an “income wall” also get a temporary add-on until the wall is removed. All amounts will be set by cabinet order and are not final.[2][3]",
-            "For the full scheme from fiscal 2029, the Asahi Shimbun reported on 24 November, citing several government officials, that the government is considering paying up to about ¥270,000 a year to some dual-earner couples with two children. Some in the government see a scale of about ¥2.7 trillion a year as needed, and the amounts would be decided in the end in light of wages and other economic conditions and of securing permanent funding. This plan is not yet in any government document.[24]"
+            "For the full scheme from fiscal 2029, the Asahi Shimbun reported on 24 November, citing several government officials, that the government is considering paying up to about ¥270,000 a year to some dual-earner couples with two children. Some in the government see a scale of about ¥2.7 trillion a year as needed, and the amounts would be decided in the end in light of wages and other economic conditions and of securing permanent funding. This plan is not yet in any government document.[24]",
+            "A newer report: on 4 December NHK reported that the government is arranging to set the full scheme at up to about ¥100,000 a year per person. Nikkei, Nippon TV, TBS, Jiji Press and FNN also say per person. About ¥40,000 a year would be added for each child, so a dual-earner couple with two children would get up to about ¥280,000 a year (2 × ¥100,000 + 2 × ¥40,000). The Asahi Shimbun’s “about ¥270,000” of 24 November was a household total and gave no per-person breakdown. The reports put the income ceiling at about ¥4.8 million (¥6.4 million with two children in the full scheme), the floor at about ¥560,000, the recipients at about 34 million people, about 60% of workers, and the budget in the upper ¥2 trillion range a year. No funding has been shown. Prime Minister Takaichi is expected to explain the plan in the upper house special committee on 7 December. None of this is in a government document yet, and the amounts will be set by cabinet order.[29][30][31][32][33]"
           ]
         ],
         [
@@ -59235,7 +60288,8 @@ module.exports = {
               "October: as “one reference”, a ceiling somewhere in the ¥3 million range of individual annual income was reported as possible.[7]",
               "13 November: the Prime Minister said the government will consider a ceiling that makes 50% or more of workers eligible, so that more middle-income workers benefit. She gave no figure. Earlier the aim had been “30% or more”. That is about 30 million people; Kyodo reported “over 30 million”.[8][9]",
               "16 November: Finance Minister Katayama said that about 30 million people with annual incomes of ¥1 million to ¥4.5 million is the “rough image”.[11]",
-              "19 November: in the upper house special committee, Finance Minister Katayama said the government will consider setting the annual income at which payments start (the floor) at about ¥560,000, a figure recalculated with the fiscal 2026 minimum wage; the earlier options were about ¥530,000, ¥740,000 and about ¥1.06 million. NHK reported the same direction on 20 November.[18][12]"
+              "19 November: in the upper house special committee, Finance Minister Katayama said the government will consider setting the annual income at which payments start (the floor) at about ¥560,000, a figure recalculated with the fiscal 2026 minimum wage; the earlier options were about ¥530,000, ¥740,000 and about ¥1.06 million. NHK reported the same direction on 20 November.[18][12]",
+              "4 December: for the full scheme from fiscal 2029, an income ceiling of about ¥4.8 million was reported, raised for people with dependent children (with two children ¥5.6 million in the first stage and ¥6.4 million in the full scheme), reaching about 34 million people, about 60% of workers.[31][32]"
             ],
             "People who did not work in the previous year are not covered. A response for people who cannot work because of illness, disability or care duties is to be considered and decided during fiscal 2028. For people on public assistance, the payment counts as income.[2][3]"
           ]
@@ -59276,7 +60330,7 @@ module.exports = {
             "In the House of Councillors it was referred on 11 November to the Special Committee on the consumption tax and relief payment bill. The committee held a regional public hearing in Aomori Prefecture on 20 November and a central public hearing on 24 November, where 4 witnesses gave their views.[6][20][19]",
             "On the same day, 24 November, the Diet affairs chiefs of 6 opposition parties in the House of Councillors agreed not to take part in deliberations on the bill for the time being, saying that Education Minister Yoshihiro Seki had given a false answer in the special committee about his political fundraising parties, and decided to submit a censure motion against him. On 19 November Seki had told the committee that officials attended only 2 such parties, in 2024; on 20 November he disclosed 3 more. Prime Minister Takaichi has said Seki is fulfilling his duty to explain.[21][22]",
             "According to Jiji Press, the opposition is not taking part in talks on the House of Councillors’ schedule. On 25 November the Constitutional Democratic Party’s Diet affairs chief said the censure motion would be submitted on 26 November and was expected to be put to a vote in the plenary on 27 November. Chief Cabinet Secretary Minoru Kihara said on 25 November that Seki would “explain properly”, indicating that he stays in office.[23]",
-            "On 26 November 8 opposition groups submitted a censure motion against Seki in the House of Councillors, and on 27 November the plenary rejected it by 124 votes to 120. According to Jiji Press, the ruling side plans to ask the opposition to resume deliberations on the bill soon.[25] As of 27 November no vote on the bill has been reported. The ruling parties lack a majority in the House of Councillors. The session runs until 12 December, and no extension has been decided. The special committee is due to resume on 2 December, as the Diet affairs chiefs of the Liberal Democratic Party and the Constitutional Democratic Party in the House of Councillors agreed on 27 November; the opposition turned down the ruling side’s proposal to restart on 30 November. About 12 hours of questioning had been held, and the ruling side is reported to be considering extending the session, which has not been decided.[6][16][17][26][27][28]"
+            "On 26 November 8 opposition groups submitted a censure motion against Seki in the House of Councillors, and on 27 November the plenary rejected it by 124 votes to 120. According to Jiji Press, the ruling side plans to ask the opposition to resume deliberations on the bill soon.[25] As of 27 November no vote on the bill has been reported. The ruling parties lack a majority in the House of Councillors. The session runs until 12 December, and no extension has been decided. The special committee resumed on 2 December, as the Diet affairs chiefs of the Liberal Democratic Party and the Constitutional Democratic Party in the House of Councillors had agreed on 27 November (the opposition turned down the ruling side’s proposal to restart on 30 November). On 4 December they agreed to hold a session with Prime Minister Takaichi on 7 December: 6 hours of questions, 3 of them with the Prime Minister. As of 5 December no vote date has been set. About 12 hours of questioning had been held, and the ruling side is reported to be considering extending the session, which has not been decided.[6][16][17][26][27][28][34][35][36]"
           ]
         ]
       ],
@@ -59381,7 +60435,19 @@ module.exports = {
         [
           "2026-12-02",
           "2 December 2026",
-          "The House of Councillors special committee is due to resume questions on 2 December, as the Diet affairs chiefs of the Liberal Democratic Party and the Constitutional Democratic Party agreed on 27 November; about 12 hours had been held so far.[26][27]",
+          "The House of Councillors special committee resumes questions, as the Diet affairs chiefs of the Liberal Democratic Party and the Constitutional Democratic Party had agreed on 27 November; about 12 hours had been held up to 27 November.[26][27][34]",
+          "reported"
+        ],
+        [
+          "2026-12-04",
+          "4 December 2026",
+          "NHK and others report that the government is arranging up to about ¥100,000 a year per person, plus about ¥40,000 per child, for the full scheme from fiscal 2029; up to about ¥280,000 a year for a dual-earner couple with two children.[29][30][33]",
+          "reported"
+        ],
+        [
+          "2026-12-07",
+          "7 December 2026",
+          "Upper house special committee session with Prime Minister Takaichi (agreed on 4 December: 6 hours of questions, 3 with the Prime Minister); she is expected to explain the support payment plan there, according to Jiji Press.[35][33]",
           "reported"
         ],
         [
@@ -59413,7 +60479,11 @@ module.exports = {
       "faq": [
         [
           "How much is the Worker Burden Relief Payment?",
-          "It has not been decided. For fiscal 2027 and 2028 the government is considering up to about ¥25,000 a year per person, plus about ¥5,000 a year for each child under 16. A couple with two children receiving the full amount would get ¥60,000 a year. The amounts will be set by cabinet order.[8][9][10]"
+          "It has not been decided. For fiscal 2027 and 2028 the government is considering up to about ¥25,000 a year per person, plus about ¥5,000 a year for each child under 16. A couple with two children receiving the full amount would get ¥60,000 a year. The amounts will be set by cabinet order.[8][9][10] For the full scheme from fiscal 2029, NHK and others reported on 4 December that the government is arranging up to about ¥100,000 a year per person and about ¥40,000 a year per child (not yet in any government document).[29][33]"
+        ],
+        [
+          "Is the ‘up to ¥100,000’ per person or per household?",
+          "Per person, according to the reports. For the full scheme from fiscal 2029, NHK and others reported on 4 December that the government is arranging up to about ¥100,000 a year per person. Children add about ¥40,000 a year each, so a dual-earner couple with two children would get up to about ¥280,000 a year. The “up to about ¥270,000” reported on 24 November was a household total. For fiscal 2027 and 2028 the figure under consideration is up to about ¥25,000 per person. All of these will be set by cabinet order and are not final.[29][30][33][24][8]"
         ],
         [
           "Up to what income does it apply?",
@@ -59425,7 +60495,7 @@ module.exports = {
         ],
         [
           "When will the bill pass?",
-          "That is not known. It is before a special committee of the House of Councillors. Since 24 November the opposition has refused to take part in deliberations for the time being, but on 27 November the plenary rejected the censure motion against the education minister by 124 votes to 120, and the ruling side plans to ask for deliberations to resume soon. As of 27 November no vote date has been reported. The session ends on 12 December, and no extension has been decided. The special committee is due to resume on 2 December, as the Diet affairs chiefs of the Liberal Democratic Party and the Constitutional Democratic Party in the House of Councillors agreed on 27 November; the opposition turned down the ruling side’s proposal to restart on 30 November. About 12 hours of questioning had been held, and the ruling side is reported to be considering extending the session, which has not been decided.[21][23][25][16][26][27][28]"
+          "That is not known. It is before a special committee of the House of Councillors. Since 24 November the opposition has refused to take part in deliberations for the time being, but on 27 November the plenary rejected the censure motion against the education minister by 124 votes to 120, and the ruling side plans to ask for deliberations to resume soon. As of 27 November no vote date has been reported. The session ends on 12 December, and no extension has been decided. The special committee resumed on 2 December, as the Diet affairs chiefs of the Liberal Democratic Party and the Constitutional Democratic Party in the House of Councillors had agreed on 27 November (the opposition turned down the ruling side’s proposal to restart on 30 November). On 4 December they agreed to hold a session with Prime Minister Takaichi on 7 December: 6 hours of questions, 3 of them with the Prime Minister. As of 5 December no vote date has been set. About 12 hours of questioning had been held, and the ruling side is reported to be considering extending the session, which has not been decided.[21][23][25][16][26][27][28][34][35][36]"
         ],
         [
           "Do I need to apply?",
@@ -59507,7 +60577,7 @@ module.exports = {
       "short": "就业者负担减轻支援金",
       "eb": "制度解读",
       "desc": "日本“就业者负担减轻支援金”何时开始、发多少、谁能领？正在研究每人最多约2万5,000日元、每个孩子约5,000日元，年收入100万至450万日元的大致目标，以及尚未确定的事项，均附出处和日期。还可以计算我家的金额。",
-      "asOf": "信息截至2026年11月（最后核对：2026年11月30日）。法案尚未成立。",
+      "asOf": "信息截至2026年12月（最后核对：2026年12月5日）。法案尚未成立。",
       "lead": [
         "就业者负担减轻支援金（日语：就業者負担軽減支援金）是日本国家向有工作的中低收入者发放现金的新制度。它由把食品消费税在两年内从8%降到1%的同一部法案设立，政府将其定位为“可退还税收抵免”（日语：給付付き税額控除）的第一步。[2][4]",
         "法案于2026年11月6日通过众议院，目前正在参议院审议。金额和收入界线不写在法律里，而是由政令决定，目前还没有确定。本页把法案和政府文件中写明的内容、政府答辩表示正在研究的内容，以及媒体报道的方案分开整理，每个数字都附出处和日期。有新信息时会随时更新。[3][5][6]"
@@ -59521,7 +60591,7 @@ module.exports = {
         ],
         [
           "多少",
-          "正在研究的方向是：以每人每年最多约2万5,000日元为基础，每名未满16岁的孩子每年再加约5,000日元（首相11月13日答辩）。夫妻加两个孩子全额领取的话，每年6万日元。[8][9][10]",
+          "正在研究的方向是：以每人每年最多约2万5,000日元为基础，每名未满16岁的孩子每年再加约5,000日元（首相11月13日答辩）。夫妻加两个孩子全额领取的话，每年6万日元。[8][9][10]关于2029财年起的正式实施，NHK等于12月4日报道，政府正在协调每人每年最多约10万日元、每个孩子每年约4万日元的方向（尚未出现在政府文件中）。[29][33]",
           "considering"
         ],
         [
@@ -59539,7 +60609,7 @@ module.exports = {
       "open": [
         "年收入的上限和下限，将由政令决定。片山财务大臣11月19日答辩称，正在研究把下限定为约56万日元。[3][18]",
         "最终金额。上面的金额是正在研究的数字，将由政令决定。[3][8]",
-        "法案能否成立。目前在参议院审议。自11月24日起在野党表示暂不参加审议，但27日参议院全体会议以赞成120票、反对124票否决了针对文部科学大臣的问责决议案，执政党打算请在野党尽早恢复审议。表决日程尚未见报道。会期于12月12日结束，尚未决定延长。特别委员会预定12月2日恢复审议，参议院自民党和立宪民主党的国会对策委员长已于11月27日达成一致；在野党拒绝了执政党提出的11月30日恢复的方案。目前已质询约12小时，据报道执政党正在考虑延长会期，但尚未决定。[6][21][23][25][16][26][27][28]",
+        "法案能否成立。目前在参议院审议。自11月24日起在野党表示暂不参加审议，但27日参议院全体会议以赞成120票、反对124票否决了针对文部科学大臣的问责决议案，执政党打算请在野党尽早恢复审议。表决日程尚未见报道。会期于12月12日结束，尚未决定延长。特别委员会已于12月2日恢复审议（参议院自民党和立宪民主党的国会对策委员长于11月27日达成一致；在野党拒绝了执政党提出的11月30日恢复的方案）。12月4日双方又商定于12月7日召开由高市首相出席的委员会，质询6小时，其中首相答辩3小时。截至12月5日，表决日程尚未确定。目前已质询约12小时，据报道执政党正在考虑延长会期，但尚未决定。[6][21][23][25][16][26][27][28][34][35][36]",
         "首次到账的时间，以及没有登记公款领取账户的人如何办理手续。[13]"
       ],
       "legend": "：本页标签的含义。",
@@ -59559,7 +60629,8 @@ module.exports = {
             "据时事通信社报道，向低收入者定额发放的“定额支援额”为每年5,000日元，最高的“支援基本额”为每年2万5,000日元。根据大纲，劳动所得在不需缴纳居民税的水平以内时为定额，之后随所得增加而增加，达到上限后持平，所得进一步提高后再逐步减少直至为零。夫妻加两个孩子、都能全额领取的家庭，合计每年6万日元。[2][9][10]",
             "10月，政府作为“一个参考”向朝野各党出示的方案是：约2,000万人，人均每年约3万日元，总额每年约6,000亿日元。据报道，这6,000亿日元相当于食品消费税1个百分点的税收；法案也规定，2027、2028财年支援金总额不超过这1%税率的预计税收。[3][7]",
             "遇到“年收入之墙”的人，在这道墙消除之前还可以领取临时加算（就业促进特例加算）。所有金额都将由政令决定，尚未最终确定。[2][3]",
-            "关于2029财年起的正式实施，朝日新闻11月24日援引多名政府相关人士的话报道，政府正在研究向部分双职工夫妇加两个孩子的家庭每年最多发放约27万日元的方案。政府内部有看法认为需要每年约2.7万亿日元的规模，金额最终将根据工资等经济形势和永久财源的落实情况决定。这一方案尚未出现在政府文件中。[24]"
+            "关于2029财年起的正式实施，朝日新闻11月24日援引多名政府相关人士的话报道，政府正在研究向部分双职工夫妇加两个孩子的家庭每年最多发放约27万日元的方案。政府内部有看法认为需要每年约2.7万亿日元的规模，金额最终将根据工资等经济形势和永久财源的落实情况决定。这一方案尚未出现在政府文件中。[24]",
+            "更新的报道：NHK于12月4日报道，政府正在协调将正式实施时的发放额定为每人每年最多约10万日元。日本经济新闻、日本电视台、TBS、时事通信和FNN也都说是“每人”。每个孩子每年加约4万日元，双职工夫妇加两个孩子的家庭最多每年约28万日元（10万日元×2人＋4万日元×2人）。朝日新闻11月24日的“最多每年约27万日元”是家庭合计，没有写出每人的明细。报道称收入上限约480万日元（两个孩子的家庭在正式实施时为640万日元），下限约56万日元，对象约3,400万人，约占就业者的6成，预算为每年2万亿日元区间的偏高一端。财源尚未提出。高市首相预计将在12月7日的参议院特别委员会上说明这一方针。这些都还不在政府文件中，金额将由政令决定。[29][30][31][32][33]"
           ]
         ],
         [
@@ -59572,7 +60643,8 @@ module.exports = {
               "10月：据报道，作为“一个参考”，上限可能定在个人年收入300多万日元。[7]",
               "11月13日：首相答辩称，将研究设定所得上限，使劳动者的50%以上成为对象，以便让中等收入者也能受益，但没有给出具体金额。此前的说法是“30%以上”。对象约3,000万人，共同社报道为“超过3,000万人”。[8][9]",
               "11月16日：片山财务大臣答辩称，年收入100万至450万日元的约3,000万人是“大致的印象”。[11]",
-              "11月19日：片山财务大臣在参议院特别委员会答辩称，将研究把开始发放的年收入（下限）定为约56万日元。这是按2026财年最低工资重新计算的数字，此前的三个方案是约53万、74万和约106万日元。NHK在20日也报道了同样的方向。[18][12]"
+              "11月19日：片山财务大臣在参议院特别委员会答辩称，将研究把开始发放的年收入（下限）定为约56万日元。这是按2026财年最低工资重新计算的数字，此前的三个方案是约53万、74万和约106万日元。NHK在20日也报道了同样的方向。[18][12]",
+              "12月4日：据报道，2029财年起正式实施时，收入上限约为480万日元，抚养孩子的人上限提高（两个孩子的话，先行实施阶段560万日元，正式实施640万日元），对象约3,400万人，约占就业者的6成。[31][32]"
             ],
             "上一年没有工作的人不属于这项支援金的对象。对于因疾病、残疾或照护等原因无法工作的人，将在2028财年内研究并得出结论。领取生活保护（最低生活保障）的人，支援金会被认定为收入。[2][3]"
           ]
@@ -59613,7 +60685,7 @@ module.exports = {
             "在参议院，法案于11月11日交付“消费税与支援金法案特别委员会”。该委员会于11月20日在青森县举行地方公听会，11月24日举行中央公听会，中央公听会上有4名公述人陈述了意见。[6][20][19]",
             "同在11月24日，参议院6个在野党的国会对策委员长以文部科学大臣关芳弘在特别委员会上就政治资金募款会作了与事实不符的答辩为由，一致决定暂不参加该法案的审议，并决定提出针对关芳弘的问责决议案。关芳弘曾在19日的特别委员会上说明，邀请官员出席的募款会只有2024年的2场，20日又公开另有3场。高市首相表示，关芳弘正在履行说明责任。[21][22]",
             "据时事通信报道，在野党没有参加参议院的日程协商。立宪民主党国会对策委员长25日表示，将于26日提出问责决议案，预计27日在全体会议上表决。官房长官木原稔25日表示“将请关芳弘好好说明”，显示出让其留任的意向。[23]",
-            "26日，8个在野党会派在参议院提出了针对关芳弘的问责决议案，27日全体会议以124票对120票否决。据时事通信报道，执政党打算请在野党尽早恢复该法案的审议。[25]截至11月27日，尚未有该法案表决的报道。执政党在参议院未过半数。会期到12月12日为止，尚未决定延长。特别委员会预定12月2日恢复审议，参议院自民党和立宪民主党的国会对策委员长已于11月27日达成一致；在野党拒绝了执政党提出的11月30日恢复的方案。目前已质询约12小时，据报道执政党正在考虑延长会期，但尚未决定。[6][16][17][26][27][28]"
+            "26日，8个在野党会派在参议院提出了针对关芳弘的问责决议案，27日全体会议以124票对120票否决。据时事通信报道，执政党打算请在野党尽早恢复该法案的审议。[25]截至11月27日，尚未有该法案表决的报道。执政党在参议院未过半数。会期到12月12日为止，尚未决定延长。特别委员会已于12月2日恢复审议（参议院自民党和立宪民主党的国会对策委员长于11月27日达成一致；在野党拒绝了执政党提出的11月30日恢复的方案）。12月4日双方又商定于12月7日召开由高市首相出席的委员会，质询6小时，其中首相答辩3小时。截至12月5日，表决日程尚未确定。目前已质询约12小时，据报道执政党正在考虑延长会期，但尚未决定。[6][16][17][26][27][28][34][35][36]"
           ]
         ]
       ],
@@ -59718,7 +60790,19 @@ module.exports = {
         [
           "2026-12-02",
           "2026年12月2日",
-          "参议院特别委员会预定12月2日恢复质询，参议院自民党和立宪民主党的国会对策委员长于11月27日达成一致；目前已质询约12小时。[26][27]",
+          "参议院特别委员会恢复质询（参议院自民党和立宪民主党的国会对策委员长于11月27日达成一致）；截至11月27日已质询约12小时。[26][27][34]",
+          "reported"
+        ],
+        [
+          "2026-12-04",
+          "2026年12月4日",
+          "NHK等报道，政府正在协调2029财年起正式实施时每人每年最多约10万日元，每个孩子加约4万日元；双职工夫妇加两个孩子最多每年约28万日元。[29][30][33]",
+          "reported"
+        ],
+        [
+          "2026-12-07",
+          "2026年12月7日",
+          "高市首相出席的参议院特别委员会（12月4日朝野商定：质询6小时，其中首相3小时）；据时事通信报道，首相预计将在会上说明支援金的方针。[35][33]",
           "reported"
         ],
         [
@@ -59750,7 +60834,11 @@ module.exports = {
       "faq": [
         [
           "就业者负担减轻支援金能领多少？",
-          "尚未确定。政府正在研究的是，2027、2028财年每人每年最多约2万5,000日元，每名未满16岁的孩子每年再加约5,000日元。夫妻加两个孩子全额领取的话，每年6万日元。金额将由政令决定。[8][9][10]"
+          "尚未确定。政府正在研究的是，2027、2028财年每人每年最多约2万5,000日元，每名未满16岁的孩子每年再加约5,000日元。夫妻加两个孩子全额领取的话，每年6万日元。金额将由政令决定。[8][9][10]关于2029财年起的正式实施，NHK等于12月4日报道，政府正在协调每人每年最多约10万日元、每个孩子每年约4万日元的方向（尚未出现在政府文件中）。[29][33]"
+        ],
+        [
+          "“最多10万日元”是每人还是每户？",
+          "据报道是每人。关于2029财年起的正式实施，NHK等于12月4日报道，政府正在协调每人每年最多约10万日元。每个孩子每年加约4万日元，双职工夫妇加两个孩子最多每年约28万日元。11月24日报道的“最多每年约27万日元”是家庭合计。2027、2028财年研究的是每人最多约2万5,000日元。这些都将由政令决定，尚未确定。[29][30][33][24][8]"
         ],
         [
           "年收入多少以内可以领？",
@@ -59762,7 +60850,7 @@ module.exports = {
         ],
         [
           "法案什么时候成立？",
-          "目前还不知道。法案正在参议院特别委员会审议。自11月24日起在野党表示暂不参加审议，但27日参议院全体会议以赞成120票、反对124票否决了针对文部科学大臣的问责决议案，执政党打算请在野党尽早恢复审议。截至11月27日，尚未有表决日程的报道。会期于12月12日结束，尚未决定延长。特别委员会预定12月2日恢复审议，参议院自民党和立宪民主党的国会对策委员长已于11月27日达成一致；在野党拒绝了执政党提出的11月30日恢复的方案。目前已质询约12小时，据报道执政党正在考虑延长会期，但尚未决定。[21][23][25][16][26][27][28]"
+          "目前还不知道。法案正在参议院特别委员会审议。自11月24日起在野党表示暂不参加审议，但27日参议院全体会议以赞成120票、反对124票否决了针对文部科学大臣的问责决议案，执政党打算请在野党尽早恢复审议。截至11月27日，尚未有表决日程的报道。会期于12月12日结束，尚未决定延长。特别委员会已于12月2日恢复审议（参议院自民党和立宪民主党的国会对策委员长于11月27日达成一致；在野党拒绝了执政党提出的11月30日恢复的方案）。12月4日双方又商定于12月7日召开由高市首相出席的委员会，质询6小时，其中首相答辩3小时。截至12月5日，表决日程尚未确定。目前已质询约12小时，据报道执政党正在考虑延长会期，但尚未决定。[21][23][25][16][26][27][28][34][35][36]"
         ],
         [
           "需要申请吗？",
@@ -59844,7 +60932,7 @@ module.exports = {
       "short": "वर्कर बर्डन रिलीफ़ पेमेंट",
       "eb": "नीति की व्याख्या",
       "desc": "जापान का वर्कर बर्डन रिलीफ़ पेमेंट: कब, कितना और किसे। हर कामगार को लगभग 25,000 येन तक और हर बच्चे पर 5,000 येन पर विचार, मोटे तौर पर 1 मिलियन से 4.5 मिलियन येन की आय, और क्या अभी तय नहीं। कैलकुलेटर के साथ।",
-      "asOf": "नवंबर 2026 तक की जानकारी (आख़िरी जाँच 30 नवंबर 2026)। विधेयक अभी क़ानून नहीं बना है।",
+      "asOf": "दिसंबर 2026 तक की जानकारी (आख़िरी जाँच 5 दिसंबर 2026)। विधेयक अभी क़ानून नहीं बना है।",
       "lead": [
         "वर्कर बर्डन रिलीफ़ पेमेंट (shūgyōsha futan keigen shienkin) जापान सरकार का एक नया नकद भुगतान है, जो काम करने वाले कम और मध्यम आय के लोगों को मिलेगा। यह उसी विधेयक से बनता है जो खाने-पीने की चीज़ों पर उपभोग कर दो साल के लिए 8% से घटाकर 1% करता है, और सरकार इसे रिफ़ंडेबल टैक्स क्रेडिट की ओर पहला क़दम कहती है।[2][4]",
         "विधेयक 6 नवंबर 2026 को प्रतिनिधि सभा (निचले सदन) से पास हुआ और अब पार्षद सभा (उच्च सदन) के सामने है। राशियाँ और आय की सीमाएँ क़ानून में नहीं, मंत्रिमंडल के आदेश से तय होंगी, और अभी तय नहीं हुई हैं। यह पेज अलग-अलग रखता है कि विधेयक और सरकारी दस्तावेज़ क्या कहते हैं, सरकार ने किस पर विचार करने की बात कही है, और क्या ख़बरों में आया है, और हर आँकड़े का स्रोत और तारीख़ देता है। नए तथ्य आने पर हम इसे अपडेट करते हैं।[3][5][6]"
@@ -59858,7 +60946,7 @@ module.exports = {
         ],
         [
           "कितना",
-          "विचार यह है: आधार के रूप में हर व्यक्ति को सालाना लगभग 25,000 येन तक, और 16 साल से कम उम्र के हर बच्चे पर सालाना लगभग 5,000 येन अतिरिक्त (प्रधानमंत्री, संसद में, 13 नवंबर)। पूरी राशि पाने वाले दो बच्चों वाले दंपती को सालाना 60,000 येन मिलेंगे।[8][9][10]",
+          "विचार यह है: आधार के रूप में हर व्यक्ति को सालाना लगभग 25,000 येन तक, और 16 साल से कम उम्र के हर बच्चे पर सालाना लगभग 5,000 येन अतिरिक्त (प्रधानमंत्री, संसद में, 13 नवंबर)। पूरी राशि पाने वाले दो बच्चों वाले दंपती को सालाना 60,000 येन मिलेंगे।[8][9][10] वित्त वर्ष 2029 से पूरी योजना के लिए एनएचके और दूसरे मीडिया ने 4 दिसंबर को बताया कि सरकार हर व्यक्ति को सालाना अधिकतम लगभग 100,000 येन और हर बच्चे पर सालाना लगभग 40,000 येन की तैयारी कर रही है (अभी किसी सरकारी दस्तावेज़ में नहीं)।[29][33]",
           "considering"
         ],
         [
@@ -59876,7 +60964,7 @@ module.exports = {
       "open": [
         "आय की निचली और ऊपरी सीमा, जो मंत्रिमंडल के आदेश से तय होगी। 19 नवंबर को वित्त मंत्री ने कहा कि लगभग 560,000 येन की निचली सीमा पर विचार हो रहा है।[3][18]",
         "अंतिम राशियाँ। ऊपर दिए आँकड़े विचाराधीन हैं और मंत्रिमंडल के आदेश से तय होंगे।[3][8]",
-        "विधेयक पास होगा या नहीं। यह पार्षद सभा के सामने है। 24 नवंबर से विपक्ष ने फ़िलहाल बहस में हिस्सा न लेने का फ़ैसला किया था, पर 27 नवंबर को पूर्ण सदन ने शिक्षा मंत्री के ख़िलाफ़ निंदा प्रस्ताव पक्ष में 120 और विरोध में 124 मतों से ख़ारिज कर दिया, और सत्ता पक्ष विपक्ष से जल्द बहस फिर शुरू करने को कहने की योजना बना रहा है। मतदान की किसी तारीख़ की ख़बर नहीं है। सत्र 12 दिसंबर को ख़त्म होता है, और इसे बढ़ाने का कोई फ़ैसला नहीं हुआ है। विशेष समिति 2 दिसंबर को बहस फिर शुरू करने वाली है; 27 नवंबर को पार्षद सभा में लिबरल डेमोक्रेटिक पार्टी और कॉन्स्टिट्यूशनल डेमोक्रेटिक पार्टी के संसदीय मामलों के प्रमुखों ने इस पर सहमति दी, और विपक्ष ने सत्ता पक्ष के 30 नवंबर से शुरू करने के प्रस्ताव को ठुकरा दिया। अब तक लगभग 12 घंटे सवाल-जवाब हुए हैं, और ख़बरों के मुताबिक़ सत्ता पक्ष सत्र बढ़ाने पर विचार कर रहा है, पर इसका फ़ैसला नहीं हुआ है।[6][21][23][25][16][26][27][28]",
+        "विधेयक पास होगा या नहीं। यह पार्षद सभा के सामने है। 24 नवंबर से विपक्ष ने फ़िलहाल बहस में हिस्सा न लेने का फ़ैसला किया था, पर 27 नवंबर को पूर्ण सदन ने शिक्षा मंत्री के ख़िलाफ़ निंदा प्रस्ताव पक्ष में 120 और विरोध में 124 मतों से ख़ारिज कर दिया, और सत्ता पक्ष विपक्ष से जल्द बहस फिर शुरू करने को कहने की योजना बना रहा है। मतदान की किसी तारीख़ की ख़बर नहीं है। सत्र 12 दिसंबर को ख़त्म होता है, और इसे बढ़ाने का कोई फ़ैसला नहीं हुआ है। विशेष समिति ने 2 दिसंबर को बहस फिर शुरू की; 27 नवंबर को पार्षद सभा में लिबरल डेमोक्रेटिक पार्टी और कॉन्स्टिट्यूशनल डेमोक्रेटिक पार्टी के संसदीय मामलों के प्रमुखों ने इस पर सहमति दी थी, और विपक्ष ने सत्ता पक्ष के 30 नवंबर से शुरू करने के प्रस्ताव को ठुकरा दिया था। 4 दिसंबर को उन्होंने 7 दिसंबर को प्रधानमंत्री ताकाइची की मौजूदगी में समिति की बैठक पर सहमति दी: 6 घंटे के सवाल-जवाब, जिनमें 3 घंटे प्रधानमंत्री के साथ। 5 दिसंबर तक मतदान की कोई तारीख़ तय नहीं हुई है। अब तक लगभग 12 घंटे सवाल-जवाब हुए हैं, और ख़बरों के मुताबिक़ सत्ता पक्ष सत्र बढ़ाने पर विचार कर रहा है, पर इसका फ़ैसला नहीं हुआ है।[6][21][23][25][16][26][27][28][34][35][36]",
         "पहला भुगतान कब आएगा, और बिना पंजीकृत खाते वाले लोग कैसे दावा करेंगे।[13]"
       ],
       "legend": ": इस पेज पर लगे लेबलों का मतलब।",
@@ -59896,7 +60984,8 @@ module.exports = {
             "जिजी प्रेस के अनुसार कम आय वाले लोगों को मिलने वाली तय राशि सालाना 5,000 येन होगी और अधिकतम “आधार राशि” सालाना 25,000 येन। मंत्रिमंडल की रूपरेखा इसका आकार बताती है: जिस कमाई पर स्थानीय आयकर शुरू होता है वहाँ तक एक तय राशि, फिर कमाई के साथ बढ़ती राशि, फिर एक स्तर पर स्थिर, और कुल आय और बढ़ने पर घटकर शून्य। जिस दो बच्चों वाले दंपती में सब पूरी राशि के हक़दार हों, उसे सालाना 60,000 येन मिलेंगे।[2][9][10]",
             "अक्टूबर में सरकार ने दलों को “एक संदर्भ” के रूप में बताया कि लगभग 20 मिलियन लोगों को औसतन हर एक को सालाना लगभग 30,000 येन मिल सकते हैं, कुल लगभग 600 अरब येन सालाना। ख़बरों के अनुसार यह 600 अरब येन खाने-पीने की चीज़ों पर उपभोग कर के 1 प्रतिशत अंक से मिलने वाला राजस्व है, और विधेयक वित्त वर्ष 2027 और 2028 में कुल भुगतान को उस 1% दर से अनुमानित राजस्व तक सीमित करता है।[3][7]",
             "जो लोग “आय की दीवार” से टकराते हैं, उन्हें दीवार हटने तक एक अस्थायी अतिरिक्त राशि भी मिलती है। सभी राशियाँ मंत्रिमंडल के आदेश से तय होंगी और अंतिम नहीं हैं।[2][3]",
-            "वित्त वर्ष 2029 से पूरी योजना के लिए, असाही शिंबुन ने 24 नवंबर को कई सरकारी अधिकारियों के हवाले से बताया कि सरकार दो बच्चों वाले कुछ ऐसे दंपतियों को, जिनमें दोनों कमाते हैं, सालाना अधिकतम लगभग 270,000 येन देने पर विचार कर रही है। सरकार में कुछ लोग मानते हैं कि इसके लिए सालाना लगभग 2.7 ट्रिलियन येन चाहिए, और रकम आख़िर में वेतन जैसी आर्थिक स्थिति और स्थायी धन के इंतज़ाम को देखकर तय होगी। यह योजना अभी किसी सरकारी दस्तावेज़ में नहीं है।[24]"
+            "वित्त वर्ष 2029 से पूरी योजना के लिए, असाही शिंबुन ने 24 नवंबर को कई सरकारी अधिकारियों के हवाले से बताया कि सरकार दो बच्चों वाले कुछ ऐसे दंपतियों को, जिनमें दोनों कमाते हैं, सालाना अधिकतम लगभग 270,000 येन देने पर विचार कर रही है। सरकार में कुछ लोग मानते हैं कि इसके लिए सालाना लगभग 2.7 ट्रिलियन येन चाहिए, और रकम आख़िर में वेतन जैसी आर्थिक स्थिति और स्थायी धन के इंतज़ाम को देखकर तय होगी। यह योजना अभी किसी सरकारी दस्तावेज़ में नहीं है।[24]",
+            "नई ख़बर: एनएचके ने 4 दिसंबर को बताया कि सरकार पूरी योजना में हर व्यक्ति को सालाना अधिकतम लगभग 100,000 येन देने की तैयारी कर रही है। निक्केई, निप्पॉन टीवी, टीबीएस, जीजी प्रेस और एफ़एनएन भी ‘हर व्यक्ति’ ही कहते हैं। हर बच्चे पर सालाना लगभग 40,000 येन जुड़ेंगे, इसलिए दोनों कमाने वाले दो बच्चों वाले दंपति को सालाना अधिकतम लगभग 280,000 येन मिलेंगे (2 × 100,000 + 2 × 40,000)। 24 नवंबर को असाही शिंबुन का ‘लगभग 270,000 येन’ पूरे परिवार का जोड़ था, और उसमें प्रति व्यक्ति का हिसाब नहीं था। ख़बरों के मुताबिक़ आय की ऊपरी सीमा लगभग 4,800,000 येन (पूरी योजना में दो बच्चों के साथ 6,400,000 येन), निचली सीमा लगभग 560,000 येन, पाने वाले लगभग 34,000,000 लोग, यानी कामगारों का लगभग 60%, और बजट सालाना 2 ट्रिलियन येन के ऊपरी दायरे में होगा। पैसा कहाँ से आएगा, यह अभी नहीं बताया गया है। प्रधानमंत्री ताकाइची 7 दिसंबर को पार्षद सभा की विशेष समिति में इस योजना को समझा सकती हैं। इनमें से कुछ भी अभी किसी सरकारी दस्तावेज़ में नहीं है, और रकम मंत्रिमंडल के आदेश से तय होगी।[29][30][31][32][33]"
           ]
         ],
         [
@@ -59909,7 +60998,8 @@ module.exports = {
               "अक्टूबर: “एक संदर्भ” के रूप में ख़बर आई कि ऊपरी सीमा व्यक्तिगत सालाना आय के 3 मिलियन येन वाले दायरे में कहीं हो सकती है।[7]",
               "13 नवंबर: प्रधानमंत्री ने कहा कि सरकार ऐसी ऊपरी सीमा पर विचार करेगी जिससे 50% या उससे ज़्यादा कामगार हक़दार हों, ताकि ज़्यादा मध्यम आय वाले कामगारों को फ़ायदा हो। उन्होंने कोई आँकड़ा नहीं दिया। पहले लक्ष्य “30% या उससे ज़्यादा” था। यह लगभग 30 मिलियन लोग हैं; क्योदो ने “30 मिलियन से ज़्यादा” बताया।[8][9]",
               "16 नवंबर: वित्त मंत्री कातायामा ने कहा कि 1 मिलियन से 4.5 मिलियन येन सालाना आय वाले लगभग 30 मिलियन लोग “मोटी तस्वीर” है।[11]",
-              "19 नवंबर: उच्च सदन की विशेष समिति में वित्त मंत्री कातायामा ने कहा कि सरकार भुगतान शुरू होने वाली सालाना आय (निचली सीमा) को लगभग 560,000 येन रखने पर विचार करेगी; यह आँकड़ा वित्त वर्ष 2026 के न्यूनतम वेतन से दोबारा निकाला गया है, और पहले के विकल्प लगभग 530,000 येन, 740,000 येन और लगभग 1.06 मिलियन येन थे। 20 नवंबर को एनएचके ने भी यही दिशा बताई।[18][12]"
+              "19 नवंबर: उच्च सदन की विशेष समिति में वित्त मंत्री कातायामा ने कहा कि सरकार भुगतान शुरू होने वाली सालाना आय (निचली सीमा) को लगभग 560,000 येन रखने पर विचार करेगी; यह आँकड़ा वित्त वर्ष 2026 के न्यूनतम वेतन से दोबारा निकाला गया है, और पहले के विकल्प लगभग 530,000 येन, 740,000 येन और लगभग 1.06 मिलियन येन थे। 20 नवंबर को एनएचके ने भी यही दिशा बताई।[18][12]",
+              "4 दिसंबर: ख़बर आई कि वित्त वर्ष 2029 से पूरी योजना में आय की ऊपरी सीमा लगभग 4,800,000 येन होगी, और बच्चों वाले लोगों के लिए बढ़ेगी (दो बच्चों के साथ पहले चरण में 5,600,000 और पूरी योजना में 6,400,000 येन); लगभग 34,000,000 लोग, यानी कामगारों का लगभग 60%, इसके दायरे में होंगे।[31][32]"
             ],
             "जिन्होंने पिछले साल काम नहीं किया, वे इसमें शामिल नहीं हैं। बीमारी, विकलांगता या देखभाल की ज़िम्मेदारियों के कारण काम न कर सकने वाले लोगों के लिए क्या किया जाए, इस पर वित्त वर्ष 2028 के दौरान विचार करके फ़ैसला होगा। सार्वजनिक सहायता पाने वालों के लिए यह भुगतान आय माना जाता है।[2][3]"
           ]
@@ -59950,7 +61040,7 @@ module.exports = {
             "पार्षद सभा में इसे 11 नवंबर को उपभोग कर और रिलीफ़ पेमेंट विधेयक पर विशेष समिति को भेजा गया। समिति ने 20 नवंबर को आओमोरी प्रान्त में क्षेत्रीय जन सुनवाई और 24 नवंबर को केंद्रीय जन सुनवाई की, जिसमें 4 विशेषज्ञों ने अपनी राय रखी।[6][20][19]",
             "उसी दिन, 24 नवंबर को, पार्षद सभा में 6 विपक्षी दलों के संसदीय मामलों के प्रमुखों ने तय किया कि वे फ़िलहाल इस विधेयक पर बहस में हिस्सा नहीं लेंगे। उनका कहना है कि शिक्षा मंत्री योशिहिरो सेकी ने विशेष समिति में अपनी राजनीतिक चंदा पार्टियों के बारे में ग़लत जवाब दिया। उन्होंने सेकी के ख़िलाफ़ निंदा प्रस्ताव लाने का भी फ़ैसला किया। 19 नवंबर को सेकी ने समिति को बताया था कि अधिकारी ऐसी सिर्फ़ 2 पार्टियों में आए थे, 2024 में; 20 नवंबर को उन्होंने 3 और पार्टियों की जानकारी दी। प्रधानमंत्री ताकाइची ने कहा है कि सेकी सफ़ाई देने की अपनी ज़िम्मेदारी निभा रहे हैं।[21][22]",
             "जीजी प्रेस के अनुसार विपक्ष पार्षद सभा के कार्यक्रम पर बातचीत में हिस्सा नहीं ले रहा है। 25 नवंबर को कॉन्स्टिट्यूशनल डेमोक्रेटिक पार्टी के संसदीय मामलों के प्रमुख ने कहा कि निंदा प्रस्ताव 26 नवंबर को पेश होगा और 27 नवंबर को पूर्ण सदन में उस पर मतदान होने की उम्मीद है। मुख्य कैबिनेट सचिव मिनोरु किहारा ने 25 नवंबर को कहा कि सेकी “ठीक से सफ़ाई देंगे”, यानी वे पद पर बने रहेंगे।[23]",
-            "26 नवंबर को 8 विपक्षी समूहों ने पार्षद सभा में सेकी के ख़िलाफ़ निंदा प्रस्ताव पेश किया, और 27 नवंबर को पूर्ण सदन ने उसे पक्ष में 120 और विरोध में 124 मतों से ख़ारिज कर दिया। जीजी प्रेस के अनुसार सत्ता पक्ष विपक्ष से विधेयक पर बहस जल्द फिर शुरू करने को कहने की योजना बना रहा है।[25] 27 नवंबर तक विधेयक पर मतदान की कोई ख़बर नहीं है। पार्षद सभा में सत्ताधारी दलों के पास बहुमत नहीं है। सत्र 12 दिसंबर तक चलेगा, और इसे बढ़ाने का कोई फ़ैसला नहीं हुआ है। विशेष समिति 2 दिसंबर को बहस फिर शुरू करने वाली है; 27 नवंबर को पार्षद सभा में लिबरल डेमोक्रेटिक पार्टी और कॉन्स्टिट्यूशनल डेमोक्रेटिक पार्टी के संसदीय मामलों के प्रमुखों ने इस पर सहमति दी, और विपक्ष ने सत्ता पक्ष के 30 नवंबर से शुरू करने के प्रस्ताव को ठुकरा दिया। अब तक लगभग 12 घंटे सवाल-जवाब हुए हैं, और ख़बरों के मुताबिक़ सत्ता पक्ष सत्र बढ़ाने पर विचार कर रहा है, पर इसका फ़ैसला नहीं हुआ है।[6][16][17][26][27][28]"
+            "26 नवंबर को 8 विपक्षी समूहों ने पार्षद सभा में सेकी के ख़िलाफ़ निंदा प्रस्ताव पेश किया, और 27 नवंबर को पूर्ण सदन ने उसे पक्ष में 120 और विरोध में 124 मतों से ख़ारिज कर दिया। जीजी प्रेस के अनुसार सत्ता पक्ष विपक्ष से विधेयक पर बहस जल्द फिर शुरू करने को कहने की योजना बना रहा है।[25] 27 नवंबर तक विधेयक पर मतदान की कोई ख़बर नहीं है। पार्षद सभा में सत्ताधारी दलों के पास बहुमत नहीं है। सत्र 12 दिसंबर तक चलेगा, और इसे बढ़ाने का कोई फ़ैसला नहीं हुआ है। विशेष समिति ने 2 दिसंबर को बहस फिर शुरू की; 27 नवंबर को पार्षद सभा में लिबरल डेमोक्रेटिक पार्टी और कॉन्स्टिट्यूशनल डेमोक्रेटिक पार्टी के संसदीय मामलों के प्रमुखों ने इस पर सहमति दी थी, और विपक्ष ने सत्ता पक्ष के 30 नवंबर से शुरू करने के प्रस्ताव को ठुकरा दिया था। 4 दिसंबर को उन्होंने 7 दिसंबर को प्रधानमंत्री ताकाइची की मौजूदगी में समिति की बैठक पर सहमति दी: 6 घंटे के सवाल-जवाब, जिनमें 3 घंटे प्रधानमंत्री के साथ। 5 दिसंबर तक मतदान की कोई तारीख़ तय नहीं हुई है। अब तक लगभग 12 घंटे सवाल-जवाब हुए हैं, और ख़बरों के मुताबिक़ सत्ता पक्ष सत्र बढ़ाने पर विचार कर रहा है, पर इसका फ़ैसला नहीं हुआ है।[6][16][17][26][27][28][34][35][36]"
           ]
         ]
       ],
@@ -60055,7 +61145,19 @@ module.exports = {
         [
           "2026-12-02",
           "2 दिसंबर 2026",
-          "पार्षद सभा की विशेष समिति 2 दिसंबर को सवाल-जवाब फिर शुरू करने वाली है; 27 नवंबर को लिबरल डेमोक्रेटिक पार्टी और कॉन्स्टिट्यूशनल डेमोक्रेटिक पार्टी के संसदीय मामलों के प्रमुखों ने सहमति दी; अब तक लगभग 12 घंटे हो चुके हैं।[26][27]",
+          "पार्षद सभा की विशेष समिति ने सवाल-जवाब फिर शुरू किए; 27 नवंबर को लिबरल डेमोक्रेटिक पार्टी और कॉन्स्टिट्यूशनल डेमोक्रेटिक पार्टी के संसदीय मामलों के प्रमुखों ने सहमति दी थी; 27 नवंबर तक लगभग 12 घंटे हो चुके थे।[26][27][34]",
+          "reported"
+        ],
+        [
+          "2026-12-04",
+          "4 दिसंबर 2026",
+          "एनएचके और दूसरे मीडिया की ख़बर: सरकार वित्त वर्ष 2029 से पूरी योजना में हर व्यक्ति को सालाना अधिकतम लगभग 100,000 येन और हर बच्चे पर लगभग 40,000 येन अतिरिक्त की तैयारी कर रही है; दोनों कमाने वाले दो बच्चों वाले दंपति को सालाना अधिकतम लगभग 280,000 येन।[29][30][33]",
+          "reported"
+        ],
+        [
+          "2026-12-07",
+          "7 दिसंबर 2026",
+          "प्रधानमंत्री ताकाइची की मौजूदगी में पार्षद सभा की विशेष समिति की बैठक (4 दिसंबर को सहमति: 6 घंटे के सवाल-जवाब, जिनमें 3 घंटे प्रधानमंत्री के साथ); जीजी प्रेस के अनुसार वे वहाँ सहायता भुगतान की योजना समझा सकती हैं।[35][33]",
           "reported"
         ],
         [
@@ -60087,7 +61189,11 @@ module.exports = {
       "faq": [
         [
           "वर्कर बर्डन रिलीफ़ पेमेंट कितना है?",
-          "यह तय नहीं हुआ है। वित्त वर्ष 2027 और 2028 के लिए सरकार हर व्यक्ति को सालाना लगभग 25,000 येन तक, और 16 साल से कम उम्र के हर बच्चे पर सालाना लगभग 5,000 येन अतिरिक्त पर विचार कर रही है। पूरी राशि पाने वाले दो बच्चों वाले दंपती को सालाना 60,000 येन मिलेंगे। राशियाँ मंत्रिमंडल के आदेश से तय होंगी।[8][9][10]"
+          "यह तय नहीं हुआ है। वित्त वर्ष 2027 और 2028 के लिए सरकार हर व्यक्ति को सालाना लगभग 25,000 येन तक, और 16 साल से कम उम्र के हर बच्चे पर सालाना लगभग 5,000 येन अतिरिक्त पर विचार कर रही है। पूरी राशि पाने वाले दो बच्चों वाले दंपती को सालाना 60,000 येन मिलेंगे। राशियाँ मंत्रिमंडल के आदेश से तय होंगी।[8][9][10] वित्त वर्ष 2029 से पूरी योजना के लिए एनएचके और दूसरे मीडिया ने 4 दिसंबर को बताया कि सरकार हर व्यक्ति को सालाना अधिकतम लगभग 100,000 येन और हर बच्चे पर सालाना लगभग 40,000 येन की तैयारी कर रही है (अभी किसी सरकारी दस्तावेज़ में नहीं)।[29][33]"
+        ],
+        [
+          "‘अधिकतम 100,000 येन’ प्रति व्यक्ति है या प्रति परिवार?",
+          "ख़बरों के अनुसार प्रति व्यक्ति। वित्त वर्ष 2029 से पूरी योजना के लिए एनएचके और दूसरे मीडिया ने 4 दिसंबर को बताया कि सरकार हर व्यक्ति को सालाना अधिकतम लगभग 100,000 येन की तैयारी कर रही है। हर बच्चे पर सालाना लगभग 40,000 येन जुड़ते हैं, इसलिए दोनों कमाने वाले दो बच्चों वाले दंपति को सालाना अधिकतम लगभग 280,000 येन मिलेंगे। 24 नवंबर को बताए गए ‘अधिकतम लगभग 270,000 येन’ पूरे परिवार का जोड़ था। वित्त वर्ष 2027 और 2028 के लिए विचाराधीन रकम प्रति व्यक्ति अधिकतम लगभग 25,000 येन है। ये सब मंत्रिमंडल के आदेश से तय होंगी और अभी अंतिम नहीं हैं।[29][30][33][24][8]"
         ],
         [
           "यह किस आय तक लागू होता है?",
@@ -60099,7 +61205,7 @@ module.exports = {
         ],
         [
           "विधेयक कब पास होगा?",
-          "अभी पता नहीं। यह पार्षद सभा की एक विशेष समिति के सामने है। 24 नवंबर से विपक्ष ने फ़िलहाल बहस में हिस्सा न लेने का फ़ैसला किया था, पर 27 नवंबर को पूर्ण सदन ने शिक्षा मंत्री के ख़िलाफ़ निंदा प्रस्ताव पक्ष में 120 और विरोध में 124 मतों से ख़ारिज कर दिया, और सत्ता पक्ष बहस जल्द फिर शुरू कराने को कहने की योजना बना रहा है। 27 नवंबर तक मतदान की किसी तारीख़ की ख़बर नहीं है। सत्र 12 दिसंबर को ख़त्म होता है, और इसे बढ़ाने का कोई फ़ैसला नहीं हुआ है। विशेष समिति 2 दिसंबर को बहस फिर शुरू करने वाली है; 27 नवंबर को पार्षद सभा में लिबरल डेमोक्रेटिक पार्टी और कॉन्स्टिट्यूशनल डेमोक्रेटिक पार्टी के संसदीय मामलों के प्रमुखों ने इस पर सहमति दी, और विपक्ष ने सत्ता पक्ष के 30 नवंबर से शुरू करने के प्रस्ताव को ठुकरा दिया। अब तक लगभग 12 घंटे सवाल-जवाब हुए हैं, और ख़बरों के मुताबिक़ सत्ता पक्ष सत्र बढ़ाने पर विचार कर रहा है, पर इसका फ़ैसला नहीं हुआ है।[21][23][25][16][26][27][28]"
+          "अभी पता नहीं। यह पार्षद सभा की एक विशेष समिति के सामने है। 24 नवंबर से विपक्ष ने फ़िलहाल बहस में हिस्सा न लेने का फ़ैसला किया था, पर 27 नवंबर को पूर्ण सदन ने शिक्षा मंत्री के ख़िलाफ़ निंदा प्रस्ताव पक्ष में 120 और विरोध में 124 मतों से ख़ारिज कर दिया, और सत्ता पक्ष बहस जल्द फिर शुरू कराने को कहने की योजना बना रहा है। 27 नवंबर तक मतदान की किसी तारीख़ की ख़बर नहीं है। सत्र 12 दिसंबर को ख़त्म होता है, और इसे बढ़ाने का कोई फ़ैसला नहीं हुआ है। विशेष समिति ने 2 दिसंबर को बहस फिर शुरू की; 27 नवंबर को पार्षद सभा में लिबरल डेमोक्रेटिक पार्टी और कॉन्स्टिट्यूशनल डेमोक्रेटिक पार्टी के संसदीय मामलों के प्रमुखों ने इस पर सहमति दी थी, और विपक्ष ने सत्ता पक्ष के 30 नवंबर से शुरू करने के प्रस्ताव को ठुकरा दिया था। 4 दिसंबर को उन्होंने 7 दिसंबर को प्रधानमंत्री ताकाइची की मौजूदगी में समिति की बैठक पर सहमति दी: 6 घंटे के सवाल-जवाब, जिनमें 3 घंटे प्रधानमंत्री के साथ। 5 दिसंबर तक मतदान की कोई तारीख़ तय नहीं हुई है। अब तक लगभग 12 घंटे सवाल-जवाब हुए हैं, और ख़बरों के मुताबिक़ सत्ता पक्ष सत्र बढ़ाने पर विचार कर रहा है, पर इसका फ़ैसला नहीं हुआ है।[21][23][25][16][26][27][28][34][35][36]"
         ],
         [
           "क्या मुझे आवेदन करना होगा?",
@@ -60181,7 +61287,7 @@ module.exports = {
       "short": "Pago de alivio de cargas para trabajadores",
       "eb": "Explicación de una política",
       "desc": "El pago de alivio de cargas para trabajadores de Japón: cuándo, cuánto y quién lo recibe. Se estudian hasta unos 25.000 yenes por trabajador y 5.000 yenes por hijo, ingresos de 1 a 4,5 millones de yenes como orientación, y lo que sigue abierto. Con calculadora.",
-      "asOf": "Información a noviembre de 2026 (última comprobación: 30 de noviembre de 2026). El proyecto de ley aún no es ley.",
+      "asOf": "Información a diciembre de 2026 (última comprobación: 5 de diciembre de 2026). El proyecto de ley aún no es ley.",
       "lead": [
         "El pago de alivio de cargas para trabajadores (shūgyōsha futan keigen shienkin) es un nuevo pago en efectivo del Estado japonés a las personas que trabajan con ingresos bajos y medios. Lo crea el mismo proyecto de ley que baja el impuesto sobre el consumo de los alimentos del 8% al 1% durante dos años, y el Gobierno lo presenta como el primer paso hacia un crédito fiscal reembolsable.[2][4]",
         "El proyecto pasó la Cámara de Representantes el 6 de noviembre de 2026 y está ahora en la Cámara de Consejeros. Las cuantías y los límites de ingresos se fijarán por decreto del Gobierno, no en la ley, y no están decididos. Esta página separa lo que dicen el proyecto y los documentos del Gobierno, lo que el Gobierno ha dicho que estudia y lo que se ha publicado en la prensa, y da una fuente y una fecha para cada cifra. La actualizamos a medida que hay datos nuevos.[3][5][6]"
@@ -60195,7 +61301,7 @@ module.exports = {
         ],
         [
           "Cuánto",
-          "En estudio: hasta unos 25.000 yenes al año por persona como base, más unos 5.000 yenes al año por cada hijo menor de 16 años (la primera ministra en la Dieta, 13 de noviembre). Una pareja con dos hijos que cobre la cuantía completa recibiría 60.000 yenes al año.[8][9][10]",
+          "En estudio: hasta unos 25.000 yenes al año por persona como base, más unos 5.000 yenes al año por cada hijo menor de 16 años (la primera ministra en la Dieta, 13 de noviembre). Una pareja con dos hijos que cobre la cuantía completa recibiría 60.000 yenes al año.[8][9][10] Para el sistema completo desde el año fiscal 2029, NHK y otros medios informaron el 4 de diciembre de que el Gobierno prepara hasta unos 100.000 yenes al año por persona y unos 40.000 yenes al año por hijo (aún no figura en ningún documento del Gobierno).[29][33]",
           "considering"
         ],
         [
@@ -60213,7 +61319,7 @@ module.exports = {
       "open": [
         "El mínimo y el máximo de ingresos, que se fijarán por decreto. El 19 de noviembre la ministra de Finanzas dijo que se estudia un mínimo de unos 560.000 yenes.[3][18]",
         "Las cuantías finales. Las cifras de arriba están en estudio y se fijarán por decreto.[3][8]",
-        "Si el proyecto se aprueba. Está en la Cámara de Consejeros. Desde el 24 de noviembre la oposición se niega por ahora a participar en los debates, pero el 27 de noviembre el pleno rechazó la moción de censura contra el ministro de Educación por 124 votos contra 120, y el oficialismo prevé pedir a la oposición que reanude pronto los debates. No se ha informado de fecha para la votación. El periodo de sesiones termina el 12 de diciembre y no se ha decidido ninguna prórroga. La comisión especial retomará los debates el 2 de diciembre, según acordaron el 27 de noviembre los responsables de asuntos parlamentarios del Partido Liberal Democrático y del Partido Democrático Constitucional en la Cámara de Consejeros; la oposición rechazó la propuesta del oficialismo de reanudar el 30 de noviembre. Se habían celebrado unas 12 horas de preguntas, y según la prensa el oficialismo estudia prorrogar el periodo de sesiones, lo que no se ha decidido.[6][21][23][25][16][26][27][28]",
+        "Si el proyecto se aprueba. Está en la Cámara de Consejeros. Desde el 24 de noviembre la oposición se niega por ahora a participar en los debates, pero el 27 de noviembre el pleno rechazó la moción de censura contra el ministro de Educación por 124 votos contra 120, y el oficialismo prevé pedir a la oposición que reanude pronto los debates. No se ha informado de fecha para la votación. El periodo de sesiones termina el 12 de diciembre y no se ha decidido ninguna prórroga. La comisión especial retomó los debates el 2 de diciembre, según habían acordado el 27 de noviembre los responsables de asuntos parlamentarios del Partido Liberal Democrático y del Partido Democrático Constitucional en la Cámara de Consejeros (la oposición rechazó la propuesta del oficialismo de reanudar el 30 de noviembre). El 4 de diciembre acordaron celebrar el 7 de diciembre una sesión con la primera ministra Takaichi: 6 horas de preguntas, 3 de ellas con la primera ministra. A 5 de diciembre no hay fecha para la votación. Se habían celebrado unas 12 horas de preguntas, y según la prensa el oficialismo estudia prorrogar el periodo de sesiones, lo que no se ha decidido.[6][21][23][25][16][26][27][28][34][35][36]",
         "Cuándo llega el primer pago y cómo lo pedirán quienes no tengan una cuenta registrada.[13]"
       ],
       "legend": ": qué significan las etiquetas de esta página.",
@@ -60233,7 +61339,8 @@ module.exports = {
             "Según la agencia Jiji, la cantidad fija para las personas con ingresos bajos sería de 5.000 yenes al año, y la «cuantía base» máxima, de 25.000 yenes al año. El esquema del Gobierno describe la forma: una cantidad fija hasta los ingresos del trabajo a partir de los cuales se paga el impuesto local sobre la renta, después una subida con los ingresos, un tramo plano y, por último, una bajada hasta cero a medida que crece la renta total. Una pareja con dos hijos en la que ambos cobren la cuantía completa recibiría 60.000 yenes al año.[2][9][10]",
             "Como «una referencia», el Gobierno dijo a los partidos en octubre que unos 20 millones de personas podrían recibir de media unos 30.000 yenes al año cada una, unos 600.000 millones de yenes al año en total. Según la prensa, esos 600.000 millones equivalen a la recaudación de 1 punto del impuesto sobre el consumo de los alimentos, y el proyecto limita el total de los pagos de los años fiscales 2027 y 2028 a la recaudación prevista con ese tipo del 1%.[3][7]",
             "Quienes chocan con un «muro de ingresos» reciben además un suplemento temporal hasta que ese muro desaparezca. Todas las cuantías se fijarán por decreto y no son definitivas.[2][3]",
-            "Para el sistema completo desde el año fiscal 2029, el Asahi Shimbun informó el 24 de noviembre, citando a varios funcionarios, de que el Gobierno estudia pagar hasta unos 270.000 yenes al año a algunas parejas en las que trabajan los dos y tienen dos hijos. En el Gobierno hay quien estima necesaria una escala de unos 2,7 billones de yenes al año, y las cuantías se decidirían al final según los salarios y la situación económica y según se asegure una financiación permanente. Este plan aún no figura en ningún documento del Gobierno.[24]"
+            "Para el sistema completo desde el año fiscal 2029, el Asahi Shimbun informó el 24 de noviembre, citando a varios funcionarios, de que el Gobierno estudia pagar hasta unos 270.000 yenes al año a algunas parejas en las que trabajan los dos y tienen dos hijos. En el Gobierno hay quien estima necesaria una escala de unos 2,7 billones de yenes al año, y las cuantías se decidirían al final según los salarios y la situación económica y según se asegure una financiación permanente. Este plan aún no figura en ningún documento del Gobierno.[24]",
+            "Una información más reciente: el 4 de diciembre NHK informó de que el Gobierno prepara fijar el sistema completo en hasta unos 100.000 yenes al año por persona. Nikkei, Nippon TV, TBS, Jiji Press y FNN también hablan de una cuantía por persona. Se añadirían unos 40.000 yenes al año por hijo, de modo que una pareja con dos hijos en la que trabajan los dos cobraría hasta unos 280.000 yenes al año (2 × 100.000 + 2 × 40.000). Los «unos 270.000 yenes» del Asahi Shimbun del 24 de noviembre eran un total por hogar, sin desglose por persona. Según la prensa, el tope de ingresos sería de unos 4,8 millones de yenes (6,4 millones con dos hijos en el sistema completo), el mínimo de unos 560.000 yenes, los perceptores unos 34 millones de personas, alrededor del 60% de quienes trabajan, y el presupuesto, la parte alta de los 2 billones de yenes al año. No se ha presentado la financiación. Se espera que la primera ministra Takaichi explique el plan en la comisión especial de la Cámara de Consejeros el 7 de diciembre. Nada de esto figura aún en un documento del Gobierno, y las cuantías se fijarán por decreto.[29][30][31][32][33]"
           ]
         ],
         [
@@ -60246,7 +61353,8 @@ module.exports = {
               "Octubre: como «una referencia», la prensa informó de que el máximo podría situarse en la franja de los 3 millones de yenes de renta individual anual.[7]",
               "13 de noviembre: la primera ministra dijo que el Gobierno estudiará un máximo que haga beneficiarios al 50% o más de los trabajadores, para que lleguen más trabajadores de ingresos medios. No dio ninguna cifra. Antes el objetivo era «el 30% o más». Son unos 30 millones de personas; la agencia Kyodo habló de «más de 30 millones».[8][9]",
               "16 de noviembre: la ministra de Finanzas, Katayama, dijo que la «imagen aproximada» son unos 30 millones de personas con ingresos anuales de 1 a 4,5 millones de yenes.[11]",
-              "19 de noviembre: en la comisión especial de la cámara alta, la ministra de Finanzas, Katayama, dijo que el Gobierno estudiará fijar en unos 560.000 yenes los ingresos anuales a partir de los cuales se cobra (el mínimo), una cifra recalculada con el salario mínimo del año fiscal 2026; las opciones anteriores eran unos 530.000, 740.000 y unos 1,06 millones de yenes. La NHK informó en el mismo sentido el 20 de noviembre.[18][12]"
+              "19 de noviembre: en la comisión especial de la cámara alta, la ministra de Finanzas, Katayama, dijo que el Gobierno estudiará fijar en unos 560.000 yenes los ingresos anuales a partir de los cuales se cobra (el mínimo), una cifra recalculada con el salario mínimo del año fiscal 2026; las opciones anteriores eran unos 530.000, 740.000 y unos 1,06 millones de yenes. La NHK informó en el mismo sentido el 20 de noviembre.[18][12]",
+              "4 de diciembre: para el sistema completo desde el año fiscal 2029 se informó de un tope de ingresos de unos 4,8 millones de yenes, más alto para quien tiene hijos a cargo (con dos hijos, 5,6 millones en la primera etapa y 6,4 millones en el sistema completo), y de unos 34 millones de perceptores, alrededor del 60% de quienes trabajan.[31][32]"
             ],
             "Quien no trabajó el año anterior no está incluido. La respuesta para quienes no pueden trabajar por enfermedad, discapacidad o cuidados se estudiará y decidirá durante el año fiscal 2028. Para quienes reciben la asistencia pública, el pago cuenta como ingreso.[2][3]"
           ]
@@ -60287,7 +61395,7 @@ module.exports = {
             "En la Cámara de Consejeros se remitió el 11 de noviembre a la Comisión Especial sobre el proyecto del impuesto sobre el consumo y del pago de alivio. La comisión celebró una audiencia pública regional en la prefectura de Aomori el 20 de noviembre y una audiencia pública central el 24 de noviembre, en la que 4 comparecientes dieron su opinión.[6][20][19]",
             "Ese mismo 24 de noviembre, los responsables de asuntos parlamentarios de 6 partidos de la oposición en la Cámara de Consejeros acordaron no participar por ahora en los debates del proyecto, alegando que el ministro de Educación, Yoshihiro Seki, había dado en la comisión especial una respuesta falsa sobre sus fiestas de recaudación política, y decidieron presentar una moción de censura contra él. El 19 de noviembre Seki había dicho a la comisión que solo hubo 2 de esas fiestas con funcionarios, en 2024; el 20 de noviembre reveló otras 3. La primera ministra Takaichi ha dicho que Seki está cumpliendo con su deber de dar explicaciones.[21][22]",
             "Según Jiji Press, la oposición no participa en las conversaciones sobre el calendario de la Cámara de Consejeros. El 25 de noviembre, el responsable de asuntos parlamentarios del Partido Democrático Constitucional dijo que la moción de censura se presentaría el 26 de noviembre y que se espera votarla en el pleno el 27 de noviembre. El secretario jefe del Gabinete, Minoru Kihara, dijo el 25 de noviembre que Seki «dará explicaciones como es debido», en señal de que sigue en el cargo.[23]",
-            "El 26 de noviembre 8 grupos de la oposición presentaron en la Cámara de Consejeros una moción de censura contra Seki, y el 27 de noviembre el pleno la rechazó por 124 votos contra 120. Según Jiji Press, el oficialismo prevé pedir a la oposición que reanude pronto los debates del proyecto.[25] A 27 de noviembre no se ha informado de ninguna votación del proyecto. Los partidos del Gobierno no tienen mayoría en la Cámara de Consejeros. El periodo de sesiones dura hasta el 12 de diciembre, y no se ha decidido ninguna prórroga. La comisión especial retomará los debates el 2 de diciembre, según acordaron el 27 de noviembre los responsables de asuntos parlamentarios del Partido Liberal Democrático y del Partido Democrático Constitucional en la Cámara de Consejeros; la oposición rechazó la propuesta del oficialismo de reanudar el 30 de noviembre. Se habían celebrado unas 12 horas de preguntas, y según la prensa el oficialismo estudia prorrogar el periodo de sesiones, lo que no se ha decidido.[6][16][17][26][27][28]"
+            "El 26 de noviembre 8 grupos de la oposición presentaron en la Cámara de Consejeros una moción de censura contra Seki, y el 27 de noviembre el pleno la rechazó por 124 votos contra 120. Según Jiji Press, el oficialismo prevé pedir a la oposición que reanude pronto los debates del proyecto.[25] A 27 de noviembre no se ha informado de ninguna votación del proyecto. Los partidos del Gobierno no tienen mayoría en la Cámara de Consejeros. El periodo de sesiones dura hasta el 12 de diciembre, y no se ha decidido ninguna prórroga. La comisión especial retomó los debates el 2 de diciembre, según habían acordado el 27 de noviembre los responsables de asuntos parlamentarios del Partido Liberal Democrático y del Partido Democrático Constitucional en la Cámara de Consejeros (la oposición rechazó la propuesta del oficialismo de reanudar el 30 de noviembre). El 4 de diciembre acordaron celebrar el 7 de diciembre una sesión con la primera ministra Takaichi: 6 horas de preguntas, 3 de ellas con la primera ministra. A 5 de diciembre no hay fecha para la votación. Se habían celebrado unas 12 horas de preguntas, y según la prensa el oficialismo estudia prorrogar el periodo de sesiones, lo que no se ha decidido.[6][16][17][26][27][28][34][35][36]"
           ]
         ]
       ],
@@ -60392,7 +61500,19 @@ module.exports = {
         [
           "2026-12-02",
           "2 de diciembre de 2026",
-          "La comisión especial de la Cámara de Consejeros retomará las preguntas el 2 de diciembre, según acordaron el 27 de noviembre los responsables de asuntos parlamentarios del Partido Liberal Democrático y del Partido Democrático Constitucional; hasta ahora se han celebrado unas 12 horas.[26][27]",
+          "La comisión especial de la Cámara de Consejeros retoma las preguntas, según habían acordado el 27 de noviembre los responsables de asuntos parlamentarios del Partido Liberal Democrático y del Partido Democrático Constitucional; hasta el 27 de noviembre se habían celebrado unas 12 horas.[26][27][34]",
+          "reported"
+        ],
+        [
+          "2026-12-04",
+          "4 de diciembre de 2026",
+          "NHK y otros medios informan de que el Gobierno prepara hasta unos 100.000 yenes al año por persona, más unos 40.000 por hijo, para el sistema completo desde el año fiscal 2029; hasta unos 280.000 yenes al año para una pareja con dos hijos en la que trabajan los dos.[29][30][33]",
+          "reported"
+        ],
+        [
+          "2026-12-07",
+          "7 de diciembre de 2026",
+          "Sesión de la comisión especial de la Cámara de Consejeros con la primera ministra Takaichi (acordada el 4 de diciembre: 6 horas de preguntas, 3 con la primera ministra); según Jiji Press, se espera que explique allí el plan del pago.[35][33]",
           "reported"
         ],
         [
@@ -60424,7 +61544,11 @@ module.exports = {
       "faq": [
         [
           "¿Cuánto es el pago de alivio de cargas para trabajadores?",
-          "No está decidido. Para los años fiscales 2027 y 2028 el Gobierno estudia hasta unos 25.000 yenes al año por persona, más unos 5.000 yenes al año por cada hijo menor de 16 años. Una pareja con dos hijos que cobre la cuantía completa recibiría 60.000 yenes al año. Las cuantías se fijarán por decreto.[8][9][10]"
+          "No está decidido. Para los años fiscales 2027 y 2028 el Gobierno estudia hasta unos 25.000 yenes al año por persona, más unos 5.000 yenes al año por cada hijo menor de 16 años. Una pareja con dos hijos que cobre la cuantía completa recibiría 60.000 yenes al año. Las cuantías se fijarán por decreto.[8][9][10] Para el sistema completo desde el año fiscal 2029, NHK y otros medios informaron el 4 de diciembre de que el Gobierno prepara hasta unos 100.000 yenes al año por persona y unos 40.000 yenes al año por hijo (aún no figura en ningún documento del Gobierno).[29][33]"
+        ],
+        [
+          "¿Los «hasta 100.000 yenes» son por persona o por hogar?",
+          "Por persona, según la prensa. Para el sistema completo desde el año fiscal 2029, NHK y otros medios informaron el 4 de diciembre de que el Gobierno prepara hasta unos 100.000 yenes al año por persona. Cada hijo añade unos 40.000 yenes al año, así que una pareja con dos hijos en la que trabajan los dos cobraría hasta unos 280.000 yenes al año. Los «hasta unos 270.000 yenes» publicados el 24 de noviembre eran un total por hogar. Para los años fiscales 2027 y 2028 se estudian hasta unos 25.000 yenes por persona. Todo se fijará por decreto y no es definitivo.[29][30][33][24][8]"
         ],
         [
           "¿Hasta qué ingresos se aplica?",
@@ -60436,7 +61560,7 @@ module.exports = {
         ],
         [
           "¿Cuándo se aprobará el proyecto?",
-          "No se sabe. Está en una comisión especial de la Cámara de Consejeros. Desde el 24 de noviembre la oposición se niega por ahora a participar en los debates, pero el 27 de noviembre el pleno rechazó la moción de censura contra el ministro de Educación por 124 votos contra 120, y el oficialismo prevé pedir que los debates se reanuden pronto. A 27 de noviembre no se ha informado de fecha para la votación. El periodo de sesiones termina el 12 de diciembre y no se ha decidido ninguna prórroga. La comisión especial retomará los debates el 2 de diciembre, según acordaron el 27 de noviembre los responsables de asuntos parlamentarios del Partido Liberal Democrático y del Partido Democrático Constitucional en la Cámara de Consejeros; la oposición rechazó la propuesta del oficialismo de reanudar el 30 de noviembre. Se habían celebrado unas 12 horas de preguntas, y según la prensa el oficialismo estudia prorrogar el periodo de sesiones, lo que no se ha decidido.[21][23][25][16][26][27][28]"
+          "No se sabe. Está en una comisión especial de la Cámara de Consejeros. Desde el 24 de noviembre la oposición se niega por ahora a participar en los debates, pero el 27 de noviembre el pleno rechazó la moción de censura contra el ministro de Educación por 124 votos contra 120, y el oficialismo prevé pedir que los debates se reanuden pronto. A 27 de noviembre no se ha informado de fecha para la votación. El periodo de sesiones termina el 12 de diciembre y no se ha decidido ninguna prórroga. La comisión especial retomó los debates el 2 de diciembre, según habían acordado el 27 de noviembre los responsables de asuntos parlamentarios del Partido Liberal Democrático y del Partido Democrático Constitucional en la Cámara de Consejeros (la oposición rechazó la propuesta del oficialismo de reanudar el 30 de noviembre). El 4 de diciembre acordaron celebrar el 7 de diciembre una sesión con la primera ministra Takaichi: 6 horas de preguntas, 3 de ellas con la primera ministra. A 5 de diciembre no hay fecha para la votación. Se habían celebrado unas 12 horas de preguntas, y según la prensa el oficialismo estudia prorrogar el periodo de sesiones, lo que no se ha decidido.[21][23][25][16][26][27][28][34][35][36]"
         ],
         [
           "¿Tengo que solicitarlo?",
@@ -60518,7 +61642,7 @@ module.exports = {
       "short": "Entlastungszahlung für Erwerbstätige",
       "eb": "Erklärt",
       "desc": "Japans Entlastungszahlung für Erwerbstätige: wann, wie viel, wer sie bekommt. Geprüft werden bis zu etwa 25.000 Yen pro Person plus 5.000 Yen pro Kind, Einkommen von 1 bis 4,5 Millionen Yen als Richtwert, und was noch offen ist. Mit Rechner.",
-      "asOf": "Stand: November 2026 (zuletzt geprüft am 30. November 2026). Der Gesetzentwurf ist noch nicht verabschiedet.",
+      "asOf": "Stand: Dezember 2026 (zuletzt geprüft am 5. Dezember 2026). Der Gesetzentwurf ist noch nicht verabschiedet.",
       "lead": [
         "Die Entlastungszahlung für Erwerbstätige (shūgyōsha futan keigen shienkin) ist eine neue Geldleistung des japanischen Staates an Menschen mit niedrigem und mittlerem Einkommen, die arbeiten. Sie wird mit demselben Gesetzentwurf eingeführt, der die Verbrauchsteuer auf Lebensmittel für zwei Jahre von 8 % auf 1 % senkt, und die Regierung nennt sie den ersten Schritt zu einer erstattungsfähigen Steuergutschrift.[2][4]",
         "Der Entwurf passierte am 6. November 2026 das Unterhaus und liegt jetzt dem Oberhaus vor. Die Beträge und die Einkommensgrenzen werden nicht im Gesetz, sondern per Kabinettsverordnung festgelegt und sind noch nicht entschieden. Diese Seite trennt, was im Gesetzentwurf und in Regierungsunterlagen steht, was die Regierung nach eigenen Worten prüft und was berichtet wurde, und nennt zu jeder Zahl Quelle und Datum. Wir aktualisieren sie, sobald es Neues gibt.[3][5][6]"
@@ -60532,7 +61656,7 @@ module.exports = {
         ],
         [
           "Wie viel",
-          "Geprüft wird: als Grundbetrag bis zu etwa 25.000 Yen pro Person und Jahr, dazu etwa 5.000 Yen pro Jahr für jedes Kind unter 16 (die Premierministerin im Parlament, 13. November). Ein Paar mit zwei Kindern bekäme beim vollen Betrag 60.000 Yen im Jahr.[8][9][10]",
+          "Geprüft wird: als Grundbetrag bis zu etwa 25.000 Yen pro Person und Jahr, dazu etwa 5.000 Yen pro Jahr für jedes Kind unter 16 (die Premierministerin im Parlament, 13. November). Ein Paar mit zwei Kindern bekäme beim vollen Betrag 60.000 Yen im Jahr.[8][9][10] Für das volle System ab dem Fiskaljahr 2029 berichteten NHK und andere am 4. Dezember, die Regierung bereite bis zu etwa 100.000 Yen pro Person und Jahr und etwa 40.000 Yen pro Kind und Jahr vor (noch in keiner Regierungsunterlage).[29][33]",
           "considering"
         ],
         [
@@ -60550,7 +61674,7 @@ module.exports = {
       "open": [
         "Unter- und Obergrenze des Einkommens, die per Kabinettsverordnung festgelegt werden. Am 19. November sagte die Finanzministerin, eine Untergrenze von etwa 560.000 Yen werde geprüft.[3][18]",
         "Die endgültigen Beträge. Die Zahlen oben werden geprüft und per Kabinettsverordnung festgelegt.[3][8]",
-        "Ob der Entwurf verabschiedet wird. Er liegt dem Oberhaus vor. Seit dem 24. November beteiligt sich die Opposition vorerst nicht an den Beratungen, doch am 27. November lehnte das Plenum den Tadelsantrag gegen den Bildungsminister mit 124 zu 120 Stimmen ab, und die Regierungsseite will die Opposition bitten, die Beratungen bald wieder aufzunehmen. Ein Abstimmungstermin ist nicht gemeldet. Die Sitzungsperiode endet am 12. Dezember, eine Verlängerung ist nicht beschlossen. Der Sonderausschuss soll am 2. Dezember wieder zusammentreten, wie die parlamentarischen Geschäftsführer der Liberaldemokratischen Partei und der Konstitutionell-Demokratischen Partei im Oberhaus am 27. November vereinbarten; die Opposition lehnte den Vorschlag der Regierungsseite ab, schon am 30. November weiterzumachen. Bisher gab es etwa 12 Stunden Befragung, und die Regierungsseite erwägt laut Berichten eine Verlängerung der Sitzungsperiode, die nicht beschlossen ist.[6][21][23][25][16][26][27][28]",
+        "Ob der Entwurf verabschiedet wird. Er liegt dem Oberhaus vor. Seit dem 24. November beteiligt sich die Opposition vorerst nicht an den Beratungen, doch am 27. November lehnte das Plenum den Tadelsantrag gegen den Bildungsminister mit 124 zu 120 Stimmen ab, und die Regierungsseite will die Opposition bitten, die Beratungen bald wieder aufzunehmen. Ein Abstimmungstermin ist nicht gemeldet. Die Sitzungsperiode endet am 12. Dezember, eine Verlängerung ist nicht beschlossen. Der Sonderausschuss trat am 2. Dezember wieder zusammen, wie die parlamentarischen Geschäftsführer der Liberaldemokratischen Partei und der Konstitutionell-Demokratischen Partei im Oberhaus am 27. November vereinbart hatten (die Opposition lehnte den Vorschlag der Regierungsseite ab, schon am 30. November weiterzumachen). Am 4. Dezember vereinbarten sie für den 7. Dezember eine Sitzung mit Premierministerin Takaichi: 6 Stunden Befragung, 3 davon mit der Premierministerin. Stand 5. Dezember gibt es keinen Abstimmungstermin. Bisher gab es etwa 12 Stunden Befragung, und die Regierungsseite erwägt laut Berichten eine Verlängerung der Sitzungsperiode, die nicht beschlossen ist.[6][21][23][25][16][26][27][28][34][35][36]",
         "Wann die erste Zahlung kommt und wie Menschen ohne registriertes Konto sie beantragen.[13]"
       ],
       "legend": ": Das bedeuten die Kennzeichnungen auf dieser Seite.",
@@ -60570,7 +61694,8 @@ module.exports = {
             "Laut der Nachrichtenagentur Jiji läge der Pauschalbetrag für Menschen mit niedrigem Einkommen bei 5.000 Yen im Jahr und der höchste „Grundbetrag“ bei 25.000 Yen im Jahr. Die Eckpunkte des Kabinetts beschreiben den Verlauf: ein Pauschalbetrag bis zu dem Erwerbseinkommen, ab dem die lokale Einkommensteuer anfällt, dann ein Anstieg mit dem Einkommen, ein Plateau und schließlich ein Rückgang auf null, wenn das Gesamteinkommen weiter steigt. Ein Paar mit zwei Kindern, bei dem beide den vollen Betrag erhalten, bekäme 60.000 Yen im Jahr.[2][9][10]",
             "Als „eine Orientierung“ nannte die Regierung den Parteien im Oktober etwa 20 Millionen Menschen mit durchschnittlich etwa 30.000 Yen pro Jahr, zusammen etwa 600 Milliarden Yen jährlich. Diese 600 Milliarden Yen entsprechen Berichten zufolge den Einnahmen aus 1 Prozentpunkt der Verbrauchsteuer auf Lebensmittel, und der Entwurf begrenzt die Zahlungen in den Fiskaljahren 2027 und 2028 insgesamt auf die erwarteten Einnahmen aus diesem Satz von 1 %.[3][7]",
             "Wer an eine „Einkommensmauer“ stößt, erhält außerdem einen befristeten Zuschlag, bis die Mauer beseitigt ist. Alle Beträge werden per Kabinettsverordnung festgelegt und sind nicht endgültig.[2][3]",
-            "Für das volle System ab dem Fiskaljahr 2029 berichtete die Asahi Shimbun am 24. November unter Berufung auf mehrere Regierungsvertreter, die Regierung prüfe, manchen Doppelverdiener-Paaren mit zwei Kindern bis zu etwa 270.000 Yen im Jahr zu zahlen. In der Regierung wird ein Umfang von etwa 2,7 Billionen Yen im Jahr für nötig gehalten; die Beträge sollen am Ende je nach Löhnen und Wirtschaftslage und nach der Sicherung einer dauerhaften Finanzierung festgelegt werden. In Regierungsunterlagen steht dieser Plan noch nicht.[24]"
+            "Für das volle System ab dem Fiskaljahr 2029 berichtete die Asahi Shimbun am 24. November unter Berufung auf mehrere Regierungsvertreter, die Regierung prüfe, manchen Doppelverdiener-Paaren mit zwei Kindern bis zu etwa 270.000 Yen im Jahr zu zahlen. In der Regierung wird ein Umfang von etwa 2,7 Billionen Yen im Jahr für nötig gehalten; die Beträge sollen am Ende je nach Löhnen und Wirtschaftslage und nach der Sicherung einer dauerhaften Finanzierung festgelegt werden. In Regierungsunterlagen steht dieser Plan noch nicht.[24]",
+            "Ein neuerer Bericht: Am 4. Dezember meldete NHK, die Regierung bereite vor, das volle System auf bis zu etwa 100.000 Yen pro Person und Jahr festzulegen. Nikkei, Nippon TV, TBS, Jiji Press und FNN sprechen ebenfalls von einem Betrag pro Person. Pro Kind kämen etwa 40.000 Yen im Jahr hinzu, ein Doppelverdiener-Paar mit zwei Kindern bekäme also bis zu etwa 280.000 Yen im Jahr (2 × 100.000 + 2 × 40.000). Die „etwa 270.000 Yen“ der Asahi Shimbun vom 24. November waren eine Haushaltssumme ohne Aufteilung pro Person. Laut den Berichten läge die Einkommensobergrenze bei etwa 4,8 Millionen Yen (mit zwei Kindern im vollen System 6,4 Millionen Yen), die Untergrenze bei etwa 560.000 Yen; erreicht würden etwa 34 Millionen Menschen, rund 60 % der Erwerbstätigen, und das Budget läge im oberen Bereich von 2 Billionen Yen im Jahr. Eine Finanzierung ist nicht genannt. Premierministerin Takaichi soll den Plan am 7. Dezember im Sonderausschuss des Oberhauses erläutern. Nichts davon steht bisher in einer Regierungsunterlage; die Beträge werden per Kabinettsverordnung festgelegt.[29][30][31][32][33]"
           ]
         ],
         [
@@ -60583,7 +61708,8 @@ module.exports = {
               "Oktober: Als „eine Orientierung“ wurde eine mögliche Obergrenze bei einem individuellen Jahreseinkommen im Bereich von 3 Millionen Yen berichtet.[7]",
               "13. November: Die Premierministerin sagte, die Regierung prüfe eine Obergrenze, mit der 50 % oder mehr der Erwerbstätigen berechtigt wären, damit mehr Erwerbstätige mit mittlerem Einkommen profitieren. Eine Zahl nannte sie nicht. Zuvor hatte das Ziel „30 % oder mehr“ gelautet. Das sind etwa 30 Millionen Menschen; Kyodo berichtete von „über 30 Millionen“.[8][9]",
               "16. November: Finanzministerin Katayama sagte, etwa 30 Millionen Menschen mit Jahreseinkommen von 1 Million bis 4,5 Millionen Yen seien das „grobe Bild“.[11]",
-              "19. November: Im Sonderausschuss des Oberhauses sagte Finanzministerin Katayama, die Regierung werde prüfen, das Jahreseinkommen, ab dem gezahlt wird (die Untergrenze), auf etwa 560.000 Yen festzulegen, neu berechnet mit dem Mindestlohn des Fiskaljahres 2026; zuvor standen etwa 530.000, 740.000 und etwa 1,06 Millionen Yen zur Wahl. NHK berichtete am 20. November in dieselbe Richtung.[18][12]"
+              "19. November: Im Sonderausschuss des Oberhauses sagte Finanzministerin Katayama, die Regierung werde prüfen, das Jahreseinkommen, ab dem gezahlt wird (die Untergrenze), auf etwa 560.000 Yen festzulegen, neu berechnet mit dem Mindestlohn des Fiskaljahres 2026; zuvor standen etwa 530.000, 740.000 und etwa 1,06 Millionen Yen zur Wahl. NHK berichtete am 20. November in dieselbe Richtung.[18][12]",
+              "4. Dezember: Für das volle System ab dem Fiskaljahr 2029 wurde eine Einkommensobergrenze von etwa 4,8 Millionen Yen gemeldet, höher für Menschen mit unterhaltsberechtigten Kindern (mit zwei Kindern 5,6 Millionen in der ersten Phase und 6,4 Millionen im vollen System), und etwa 34 Millionen Empfänger, rund 60 % der Erwerbstätigen.[31][32]"
             ],
             "Wer im Vorjahr nicht gearbeitet hat, ist nicht erfasst. Eine Lösung für Menschen, die wegen Krankheit, Behinderung oder Pflegeaufgaben nicht arbeiten können, soll im Fiskaljahr 2028 geprüft und entschieden werden. Bei Bezug von Sozialhilfe wird die Zahlung als Einkommen angerechnet.[2][3]"
           ]
@@ -60624,7 +61750,7 @@ module.exports = {
             "Im Oberhaus wurde er am 11. November an den Sonderausschuss zum Gesetzentwurf über Verbrauchsteuer und Entlastungszahlung überwiesen. Der Ausschuss hielt am 20. November eine regionale öffentliche Anhörung in der Präfektur Aomori und am 24. November eine zentrale öffentliche Anhörung ab, bei der 4 Sachverständige Stellung nahmen.[6][20][19]",
             "Am selben Tag, dem 24. November, einigten sich die parlamentarischen Geschäftsführer von 6 Oppositionsparteien im Oberhaus darauf, sich vorerst nicht an den Beratungen über den Entwurf zu beteiligen. Sie werfen Bildungsminister Yoshihiro Seki vor, im Sonderausschuss falsch über seine politischen Spendenpartys ausgesagt zu haben, und beschlossen, einen Tadelsantrag gegen ihn einzubringen. Seki hatte dem Ausschuss am 19. November gesagt, Beamte seien nur bei 2 solchen Partys im Jahr 2024 gewesen; am 20. November nannte er 3 weitere. Premierministerin Takaichi sagt, Seki komme seiner Pflicht zur Erklärung nach.[21][22]",
             "Laut Jiji Press beteiligt sich die Opposition nicht an den Gesprächen über den Zeitplan des Oberhauses. Der parlamentarische Geschäftsführer der Konstitutionell-Demokratischen Partei sagte am 25. November, der Tadelsantrag werde am 26. November eingebracht; die Abstimmung im Plenum werde für den 27. November erwartet. Kabinettschef Minoru Kihara sagte am 25. November, Seki werde „ordentlich erklären“, und deutete damit an, dass er im Amt bleibt.[23]",
-            "Am 26. November brachten 8 Oppositionsgruppen im Oberhaus einen Tadelsantrag gegen Seki ein, den das Plenum am 27. November mit 124 zu 120 Stimmen ablehnte. Laut Jiji Press will die Regierungsseite die Opposition bitten, die Beratungen über den Entwurf bald wieder aufzunehmen.[25] Stand 27. November ist keine Abstimmung über den Entwurf gemeldet. Die Regierungsparteien haben im Oberhaus keine Mehrheit. Die Sitzungsperiode läuft bis zum 12. Dezember, eine Verlängerung ist nicht beschlossen. Der Sonderausschuss soll am 2. Dezember wieder zusammentreten, wie die parlamentarischen Geschäftsführer der Liberaldemokratischen Partei und der Konstitutionell-Demokratischen Partei im Oberhaus am 27. November vereinbarten; die Opposition lehnte den Vorschlag der Regierungsseite ab, schon am 30. November weiterzumachen. Bisher gab es etwa 12 Stunden Befragung, und die Regierungsseite erwägt laut Berichten eine Verlängerung der Sitzungsperiode, die nicht beschlossen ist.[6][16][17][26][27][28]"
+            "Am 26. November brachten 8 Oppositionsgruppen im Oberhaus einen Tadelsantrag gegen Seki ein, den das Plenum am 27. November mit 124 zu 120 Stimmen ablehnte. Laut Jiji Press will die Regierungsseite die Opposition bitten, die Beratungen über den Entwurf bald wieder aufzunehmen.[25] Stand 27. November ist keine Abstimmung über den Entwurf gemeldet. Die Regierungsparteien haben im Oberhaus keine Mehrheit. Die Sitzungsperiode läuft bis zum 12. Dezember, eine Verlängerung ist nicht beschlossen. Der Sonderausschuss trat am 2. Dezember wieder zusammen, wie die parlamentarischen Geschäftsführer der Liberaldemokratischen Partei und der Konstitutionell-Demokratischen Partei im Oberhaus am 27. November vereinbart hatten (die Opposition lehnte den Vorschlag der Regierungsseite ab, schon am 30. November weiterzumachen). Am 4. Dezember vereinbarten sie für den 7. Dezember eine Sitzung mit Premierministerin Takaichi: 6 Stunden Befragung, 3 davon mit der Premierministerin. Stand 5. Dezember gibt es keinen Abstimmungstermin. Bisher gab es etwa 12 Stunden Befragung, und die Regierungsseite erwägt laut Berichten eine Verlängerung der Sitzungsperiode, die nicht beschlossen ist.[6][16][17][26][27][28][34][35][36]"
           ]
         ]
       ],
@@ -60729,7 +61855,19 @@ module.exports = {
         [
           "2026-12-02",
           "2. Dezember 2026",
-          "Der Sonderausschuss des Oberhauses soll am 2. Dezember die Befragung wieder aufnehmen, wie die parlamentarischen Geschäftsführer der Liberaldemokratischen Partei und der Konstitutionell-Demokratischen Partei am 27. November vereinbarten; bisher gab es etwa 12 Stunden.[26][27]",
+          "Der Sonderausschuss des Oberhauses nimmt die Befragung wieder auf, wie die parlamentarischen Geschäftsführer der Liberaldemokratischen Partei und der Konstitutionell-Demokratischen Partei am 27. November vereinbart hatten; bis zum 27. November gab es etwa 12 Stunden.[26][27][34]",
+          "reported"
+        ],
+        [
+          "2026-12-04",
+          "4. Dezember 2026",
+          "NHK und andere berichten, die Regierung bereite für das volle System ab dem Fiskaljahr 2029 bis zu etwa 100.000 Yen pro Person und Jahr vor, dazu etwa 40.000 Yen pro Kind; für ein Doppelverdiener-Paar mit zwei Kindern bis zu etwa 280.000 Yen im Jahr.[29][30][33]",
+          "reported"
+        ],
+        [
+          "2026-12-07",
+          "7. Dezember 2026",
+          "Sitzung des Sonderausschusses im Oberhaus mit Premierministerin Takaichi (am 4. Dezember vereinbart: 6 Stunden Befragung, 3 mit der Premierministerin); laut Jiji Press soll sie dort den Plan für die Zahlung erläutern.[35][33]",
           "reported"
         ],
         [
@@ -60761,7 +61899,11 @@ module.exports = {
       "faq": [
         [
           "Wie hoch ist die Entlastungszahlung für Erwerbstätige?",
-          "Das ist noch nicht entschieden. Für die Fiskaljahre 2027 und 2028 prüft die Regierung bis zu etwa 25.000 Yen pro Person und Jahr, dazu etwa 5.000 Yen pro Jahr für jedes Kind unter 16. Ein Paar mit zwei Kindern bekäme beim vollen Betrag 60.000 Yen im Jahr. Die Beträge werden per Kabinettsverordnung festgelegt.[8][9][10]"
+          "Das ist noch nicht entschieden. Für die Fiskaljahre 2027 und 2028 prüft die Regierung bis zu etwa 25.000 Yen pro Person und Jahr, dazu etwa 5.000 Yen pro Jahr für jedes Kind unter 16. Ein Paar mit zwei Kindern bekäme beim vollen Betrag 60.000 Yen im Jahr. Die Beträge werden per Kabinettsverordnung festgelegt.[8][9][10] Für das volle System ab dem Fiskaljahr 2029 berichteten NHK und andere am 4. Dezember, die Regierung bereite bis zu etwa 100.000 Yen pro Person und Jahr und etwa 40.000 Yen pro Kind und Jahr vor (noch in keiner Regierungsunterlage).[29][33]"
+        ],
+        [
+          "Sind die „bis zu 100.000 Yen“ pro Person oder pro Haushalt?",
+          "Pro Person, laut den Berichten. Für das volle System ab dem Fiskaljahr 2029 meldeten NHK und andere am 4. Dezember, die Regierung bereite bis zu etwa 100.000 Yen pro Person und Jahr vor. Jedes Kind bringt etwa 40.000 Yen im Jahr dazu, ein Doppelverdiener-Paar mit zwei Kindern bekäme also bis zu etwa 280.000 Yen im Jahr. Die am 24. November gemeldeten „bis zu etwa 270.000 Yen“ waren eine Haushaltssumme. Für die Fiskaljahre 2027 und 2028 werden bis zu etwa 25.000 Yen pro Person geprüft. Alles wird per Kabinettsverordnung festgelegt und ist nicht endgültig.[29][30][33][24][8]"
         ],
         [
           "Bis zu welchem Einkommen gilt sie?",
@@ -60773,7 +61915,7 @@ module.exports = {
         ],
         [
           "Wann wird der Gesetzentwurf verabschiedet?",
-          "Das ist offen. Er liegt einem Sonderausschuss des Oberhauses vor. Seit dem 24. November beteiligt sich die Opposition vorerst nicht an den Beratungen, doch am 27. November lehnte das Plenum den Tadelsantrag gegen den Bildungsminister mit 124 zu 120 Stimmen ab, und die Regierungsseite will darum bitten, die Beratungen bald wieder aufzunehmen. Stand 27. November ist kein Abstimmungstermin gemeldet. Die Sitzungsperiode endet am 12. Dezember, eine Verlängerung ist nicht beschlossen. Der Sonderausschuss soll am 2. Dezember wieder zusammentreten, wie die parlamentarischen Geschäftsführer der Liberaldemokratischen Partei und der Konstitutionell-Demokratischen Partei im Oberhaus am 27. November vereinbarten; die Opposition lehnte den Vorschlag der Regierungsseite ab, schon am 30. November weiterzumachen. Bisher gab es etwa 12 Stunden Befragung, und die Regierungsseite erwägt laut Berichten eine Verlängerung der Sitzungsperiode, die nicht beschlossen ist.[21][23][25][16][26][27][28]"
+          "Das ist offen. Er liegt einem Sonderausschuss des Oberhauses vor. Seit dem 24. November beteiligt sich die Opposition vorerst nicht an den Beratungen, doch am 27. November lehnte das Plenum den Tadelsantrag gegen den Bildungsminister mit 124 zu 120 Stimmen ab, und die Regierungsseite will darum bitten, die Beratungen bald wieder aufzunehmen. Stand 27. November ist kein Abstimmungstermin gemeldet. Die Sitzungsperiode endet am 12. Dezember, eine Verlängerung ist nicht beschlossen. Der Sonderausschuss trat am 2. Dezember wieder zusammen, wie die parlamentarischen Geschäftsführer der Liberaldemokratischen Partei und der Konstitutionell-Demokratischen Partei im Oberhaus am 27. November vereinbart hatten (die Opposition lehnte den Vorschlag der Regierungsseite ab, schon am 30. November weiterzumachen). Am 4. Dezember vereinbarten sie für den 7. Dezember eine Sitzung mit Premierministerin Takaichi: 6 Stunden Befragung, 3 davon mit der Premierministerin. Stand 5. Dezember gibt es keinen Abstimmungstermin. Bisher gab es etwa 12 Stunden Befragung, und die Regierungsseite erwägt laut Berichten eine Verlängerung der Sitzungsperiode, die nicht beschlossen ist.[21][23][25][16][26][27][28][34][35][36]"
         ],
         [
           "Muss ich einen Antrag stellen?",
@@ -60855,7 +61997,7 @@ module.exports = {
       "short": "دفعة تخفيف العبء عن العاملين",
       "eb": "شرح سياسة",
       "desc": "دفعة تخفيف العبء عن العاملين في اليابان: متى، وكم، ومن يستحقها. قيد الدراسة حتى نحو 25,000 ين للعامل و5,000 ين لكل طفل، ودخل من مليون إلى 4.5 ملايين ين كتصور تقريبي، وما لم يُحسم بعد. مع حاسبة.",
-      "asOf": "المعلومات حتى نوفمبر 2026 (آخر مراجعة في 30 نوفمبر 2026). لم يصبح مشروع القانون قانونًا بعد.",
+      "asOf": "المعلومات حتى ديسمبر 2026 (آخر مراجعة في 5 ديسمبر 2026). لم يصبح مشروع القانون قانونًا بعد.",
       "lead": [
         "دفعة تخفيف العبء عن العاملين (باليابانية: شوغيوشا فوتان كيغين شيينكين) دفعة نقدية جديدة من الدولة اليابانية لذوي الدخل المنخفض والمتوسط الذين يعملون. ينشئها مشروع القانون نفسه الذي يخفّض ضريبة الاستهلاك على الغذاء من 8% إلى 1% لمدة عامين، وتصفها الحكومة بأنها الخطوة الأولى نحو ائتمان ضريبي قابل للاسترداد.[2][4]",
         "أقرّ مجلس النواب مشروع القانون في 6 نوفمبر 2026، وهو الآن أمام مجلس المستشارين. ستُحدَّد المبالغ وحدود الدخل بمرسوم حكومي لا في القانون نفسه، ولم تُحسم بعد. تفصل هذه الصفحة بين ما يقوله مشروع القانون ووثائق الحكومة، وما قالت الحكومة إنها تدرسه، وما ورد في التقارير الصحفية، وتذكر مصدرًا وتاريخًا لكل رقم. ونحدّثها كلما ظهرت معلومات جديدة.[3][5][6]"
@@ -60869,7 +62011,7 @@ module.exports = {
         ],
         [
           "كم",
-          "قيد الدراسة: حتى نحو 25,000 ين سنويًا للفرد كمبلغ أساسي، مع نحو 5,000 ين سنويًا لكل طفل دون 16 عامًا (رئيسة الوزراء في البرلمان، 13 نوفمبر). زوجان مع طفلين يحصلان على المبلغ الكامل سيتلقيان 60,000 ين سنويًا.[8][9][10]",
+          "قيد الدراسة: حتى نحو 25,000 ين سنويًا للفرد كمبلغ أساسي، مع نحو 5,000 ين سنويًا لكل طفل دون 16 عامًا (رئيسة الوزراء في البرلمان، 13 نوفمبر). زوجان مع طفلين يحصلان على المبلغ الكامل سيتلقيان 60,000 ين سنويًا.[8][9][10] وبالنسبة إلى النظام الكامل ابتداءً من السنة المالية 2029، أفادت هيئة الإذاعة اليابانية ووسائل أخرى في 4 ديسمبر بأن الحكومة تعدّ ما يصل إلى نحو 100,000 ين سنويًا للفرد ونحو 40,000 ين سنويًا لكل طفل (ولا يرد ذلك بعد في أي وثيقة حكومية).[29][33]",
           "considering"
         ],
         [
@@ -60887,7 +62029,7 @@ module.exports = {
       "open": [
         "الحدان الأدنى والأعلى للدخل، وسيُحدَّدان بمرسوم حكومي. وفي 19 نوفمبر قال وزير المالية إن حدًا أدنى بنحو 560,000 ين قيد الدراسة.[3][18]",
         "المبالغ النهائية. الأرقام أعلاه قيد الدراسة وستُحدَّد بمرسوم حكومي.[3][8]",
-        "هل سيُقرّ مشروع القانون. فهو أمام مجلس المستشارين. وكانت المعارضة قررت منذ 24 نوفمبر عدم المشاركة في المداولات في الوقت الحالي، لكن الجلسة العامة رفضت في 27 نوفمبر مشروع قرار اللوم ضد وزير التعليم بأغلبية 124 صوتًا مقابل 120، وتعتزم الأغلبية الحاكمة مطالبة المعارضة باستئناف المداولات سريعًا. ولم يُعلن موعد للتصويت. وتنتهي الدورة في 12 ديسمبر، ولم يُقرَّر تمديدها. ومن المقرر أن تستأنف اللجنة الخاصة عملها في 2 ديسمبر، بعد أن اتفق مسؤولا الشؤون البرلمانية في الحزب الليبرالي الديمقراطي والحزب الدستوري الديمقراطي في مجلس المستشارين على ذلك في 27 نوفمبر؛ ورفضت المعارضة اقتراح الأغلبية الحاكمة الاستئناف في 30 نوفمبر. وقد عُقدت نحو 12 ساعة من الأسئلة حتى الآن، وتفيد التقارير بأن الأغلبية الحاكمة تدرس تمديد الدورة، ولم يُقرَّر ذلك.[6][21][23][25][16][26][27][28]",
+        "هل سيُقرّ مشروع القانون. فهو أمام مجلس المستشارين. وكانت المعارضة قررت منذ 24 نوفمبر عدم المشاركة في المداولات في الوقت الحالي، لكن الجلسة العامة رفضت في 27 نوفمبر مشروع قرار اللوم ضد وزير التعليم بأغلبية 124 صوتًا مقابل 120، وتعتزم الأغلبية الحاكمة مطالبة المعارضة باستئناف المداولات سريعًا. ولم يُعلن موعد للتصويت. وتنتهي الدورة في 12 ديسمبر، ولم يُقرَّر تمديدها. واستأنفت اللجنة الخاصة عملها في 2 ديسمبر، بعد أن اتفق مسؤولا الشؤون البرلمانية في الحزب الليبرالي الديمقراطي والحزب الدستوري الديمقراطي في مجلس المستشارين على ذلك في 27 نوفمبر (ورفضت المعارضة اقتراح الأغلبية الحاكمة الاستئناف في 30 نوفمبر). وفي 4 ديسمبر اتفقا على عقد جلسة بحضور رئيسة الوزراء تاكايتشي في 7 ديسمبر: 6 ساعات من الأسئلة، منها 3 ساعات مع رئيسة الوزراء. وحتى 5 ديسمبر لم يُحدَّد موعد للتصويت. وقد عُقدت نحو 12 ساعة من الأسئلة حتى الآن، وتفيد التقارير بأن الأغلبية الحاكمة تدرس تمديد الدورة، ولم يُقرَّر ذلك.[6][21][23][25][16][26][27][28][34][35][36]",
         "موعد وصول الدفعة الأولى، وكيف سيتقدم من لم يسجّلوا حسابًا.[13]"
       ],
       "legend": ": معنى التسميات في هذه الصفحة.",
@@ -60907,7 +62049,8 @@ module.exports = {
             "وبحسب وكالة جيجي للأنباء، سيكون المبلغ الثابت المدفوع لذوي الدخل المنخفض 5,000 ين سنويًا، والحد الأقصى «للمبلغ الأساسي» 25,000 ين سنويًا. ويصف المخطط الحكومي الشكل كالتالي: مبلغ ثابت حتى مستوى دخل العمل الذي تبدأ عنده ضريبة الدخل المحلية، ثم يرتفع مع الدخل، ثم يستقر، ثم ينخفض أخيرًا إلى الصفر مع ارتفاع الدخل الإجمالي أكثر. زوجان مع طفلين يستحق كلاهما المبلغ الكامل سيتلقيان 60,000 ين سنويًا.[2][9][10]",
             "وبوصفها «مرجعًا واحدًا»، أبلغت الحكومة الأحزاب في أكتوبر أن نحو 20 مليون شخص قد يحصل كل منهم على نحو 30,000 ين سنويًا في المتوسط، أي نحو 600 مليار ين سنويًا في المجموع. وتفيد التقارير بأن هذه الـ600 مليار ين تعادل حصيلة نقطة مئوية واحدة من ضريبة الاستهلاك على الغذاء، ويحدّد مشروع القانون سقفًا لإجمالي المدفوعات في السنتين الماليتين 2027 و2028 بالحصيلة المتوقعة من نسبة الـ1% هذه.[3][7]",
             "ويحصل من يصطدمون بـ«جدار الدخل» أيضًا على إضافة مؤقتة إلى أن يُزال هذا الجدار. وستُحدَّد كل المبالغ بمرسوم حكومي، وهي ليست نهائية.[2][3]",
-            "وبالنسبة إلى النظام الكامل ابتداءً من السنة المالية 2029، أفادت صحيفة أساهي في 24 نوفمبر، نقلًا عن عدد من المسؤولين الحكوميين، بأن الحكومة تدرس دفع ما يصل إلى نحو 270,000 ين سنويًا لبعض الأزواج العاملين كليهما ولديهم طفلان. ويرى بعضهم داخل الحكومة أن الأمر يحتاج إلى نحو 2.7 تريليون ين سنويًا، وستُحسم المبالغ في النهاية وفق الأجور والأوضاع الاقتصادية وتأمين تمويل دائم. ولا ترد هذه الخطة بعد في أي وثيقة حكومية.[24]"
+            "وبالنسبة إلى النظام الكامل ابتداءً من السنة المالية 2029، أفادت صحيفة أساهي في 24 نوفمبر، نقلًا عن عدد من المسؤولين الحكوميين، بأن الحكومة تدرس دفع ما يصل إلى نحو 270,000 ين سنويًا لبعض الأزواج العاملين كليهما ولديهم طفلان. ويرى بعضهم داخل الحكومة أن الأمر يحتاج إلى نحو 2.7 تريليون ين سنويًا، وستُحسم المبالغ في النهاية وفق الأجور والأوضاع الاقتصادية وتأمين تمويل دائم. ولا ترد هذه الخطة بعد في أي وثيقة حكومية.[24]",
+            "تقرير أحدث: أفادت هيئة الإذاعة اليابانية في 4 ديسمبر بأن الحكومة تعدّ لتحديد النظام الكامل بما يصل إلى نحو 100,000 ين سنويًا للفرد. وتتحدث نيكاي ونيبون تي في وتي بي إس ووكالة جيجي وإف إن إن أيضًا عن مبلغ للفرد. ويُضاف نحو 40,000 ين سنويًا لكل طفل، فيحصل زوجان عاملان كلاهما ولديهما طفلان على ما يصل إلى نحو 280,000 ين سنويًا (2 × 100,000 + 2 × 40,000). أما «نحو 270,000 ين» التي ذكرتها أساهي في 24 نوفمبر فكانت مجموعًا للأسرة، بلا تفصيل للفرد. وبحسب التقارير يكون الحد الأعلى للدخل نحو 4.8 مليون ين (6.4 مليون ين مع طفلين في النظام الكامل)، والحد الأدنى نحو 560,000 ين، والمستفيدون نحو 34 مليون شخص، أي نحو 60% من العاملين، والميزانية في النطاق الأعلى من 2 تريليون ين سنويًا. ولم يُعلن مصدر التمويل. ويُتوقع أن تشرح رئيسة الوزراء تاكايتشي الخطة في اللجنة الخاصة بمجلس المستشارين في 7 ديسمبر. ولا يرد شيء من ذلك بعد في أي وثيقة حكومية، وستُحدَّد المبالغ بمرسوم حكومي.[29][30][31][32][33]"
           ]
         ],
         [
@@ -60920,7 +62063,8 @@ module.exports = {
               "أكتوبر: بوصفه «مرجعًا واحدًا»، أفادت التقارير بإمكان أن يقع الحد الأعلى عند دخل فردي سنوي في حدود 3 ملايين ين وما فوقها بقليل.[7]",
               "13 نوفمبر: قالت رئيسة الوزراء إن الحكومة ستدرس حدًا أعلى يجعل 50% أو أكثر من العاملين مستحقين، حتى يستفيد عدد أكبر من العاملين ذوي الدخل المتوسط. ولم تذكر رقمًا. وكان الهدف من قبل «30% أو أكثر». وهذا نحو 30 مليون شخص، وذكرت وكالة كيودو «أكثر من 30 مليونًا».[8][9]",
               "16 نوفمبر: قال وزير المالية كاتاياما إن نحو 30 مليون شخص بدخل سنوي من مليون إلى 4.5 ملايين ين هو «التصور التقريبي».[11]",
-              "19 نوفمبر: قال وزير المالية كاتاياما في اللجنة الخاصة بمجلس المستشارين إن الحكومة ستدرس تحديد الدخل السنوي الذي يبدأ عنده الصرف (الحد الأدنى) بنحو 560,000 ين، وهو رقم أُعيد حسابه بالحد الأدنى للأجور في السنة المالية 2026، بعد أن كانت الخيارات السابقة نحو 530,000 ين و740,000 ين ونحو 1.06 مليون ين. ونقلت هيئة الإذاعة اليابانية الاتجاه نفسه في 20 نوفمبر.[18][12]"
+              "19 نوفمبر: قال وزير المالية كاتاياما في اللجنة الخاصة بمجلس المستشارين إن الحكومة ستدرس تحديد الدخل السنوي الذي يبدأ عنده الصرف (الحد الأدنى) بنحو 560,000 ين، وهو رقم أُعيد حسابه بالحد الأدنى للأجور في السنة المالية 2026، بعد أن كانت الخيارات السابقة نحو 530,000 ين و740,000 ين ونحو 1.06 مليون ين. ونقلت هيئة الإذاعة اليابانية الاتجاه نفسه في 20 نوفمبر.[18][12]",
+              "4 ديسمبر: أفادت التقارير بأن الحد الأعلى للدخل في النظام الكامل ابتداءً من السنة المالية 2029 سيكون نحو 4.8 مليون ين، ويرتفع لمن يعولون أطفالًا (مع طفلين 5.6 مليون في المرحلة الأولى و6.4 مليون في النظام الكامل)، وأن المستفيدين نحو 34 مليون شخص، أي نحو 60% من العاملين.[31][32]"
             ],
             "لا تشمل الدفعة من لم يعملوا في العام السابق. وستُدرس استجابة لمن لا يستطيعون العمل بسبب المرض أو الإعاقة أو واجبات الرعاية، ويُبتّ فيها خلال السنة المالية 2028. ولمن يتلقون المساعدة العامة، تُحتسب الدفعة دخلًا.[2][3]"
           ]
@@ -60961,7 +62105,7 @@ module.exports = {
             "وفي مجلس المستشارين أُحيل في 11 نوفمبر إلى اللجنة الخاصة بمشروع قانون ضريبة الاستهلاك ودفعة تخفيف العبء. وعقدت اللجنة جلسة استماع عامة إقليمية في محافظة أوموري في 20 نوفمبر، وجلسة استماع عامة مركزية في 24 نوفمبر أدلى فيها 4 من الخبراء بآرائهم.[6][20][19]",
             "وفي اليوم نفسه، 24 نوفمبر، اتفق مسؤولو الشؤون البرلمانية في 6 أحزاب معارضة بمجلس المستشارين على عدم المشاركة في مداولات مشروع القانون في الوقت الحالي، قائلين إن وزير التعليم يوشيهيرو سيكي قدّم في اللجنة الخاصة جوابًا كاذبًا عن حفلات جمع التبرعات السياسية التي أقامها، وقرروا تقديم مشروع قرار لوم ضده. وكان سيكي قد قال للجنة في 19 نوفمبر إن موظفين حكوميين حضروا 2 فقط من هذه الحفلات في 2024، ثم كشف في 20 نوفمبر عن 3 حفلات أخرى. وقالت رئيسة الوزراء تاكايتشي إن سيكي يفي بمسؤوليته في التوضيح.[21][22]",
             "وبحسب وكالة جيجي للأنباء، لا تشارك المعارضة في مشاورات جدول أعمال مجلس المستشارين. وقال مسؤول الشؤون البرلمانية في الحزب الدستوري الديمقراطي في 25 نوفمبر إن مشروع قرار اللوم سيُقدَّم في 26 نوفمبر، ويُتوقع التصويت عليه في الجلسة العامة في 27 نوفمبر. وقال كبير أمناء مجلس الوزراء مينورو كيهارا في 25 نوفمبر إن سيكي «سيقدّم توضيحًا وافيًا»، في إشارة إلى بقائه في منصبه.[23]",
-            "وفي 26 نوفمبر قدّمت 8 كتل معارضة في مجلس المستشارين مشروع قرار لوم ضد سيكي، ورفضته الجلسة العامة في 27 نوفمبر بأغلبية 124 صوتًا مقابل 120. وبحسب وكالة جيجي للأنباء، تعتزم الأغلبية الحاكمة مطالبة المعارضة باستئناف مداولات المشروع سريعًا.[25] وحتى 27 نوفمبر لم يُعلن عن أي تصويت على المشروع. ولا تملك أحزاب الحكم أغلبية في مجلس المستشارين. وتستمر الدورة حتى 12 ديسمبر، ولم يُقرَّر تمديدها. ومن المقرر أن تستأنف اللجنة الخاصة عملها في 2 ديسمبر، بعد أن اتفق مسؤولا الشؤون البرلمانية في الحزب الليبرالي الديمقراطي والحزب الدستوري الديمقراطي في مجلس المستشارين على ذلك في 27 نوفمبر؛ ورفضت المعارضة اقتراح الأغلبية الحاكمة الاستئناف في 30 نوفمبر. وقد عُقدت نحو 12 ساعة من الأسئلة حتى الآن، وتفيد التقارير بأن الأغلبية الحاكمة تدرس تمديد الدورة، ولم يُقرَّر ذلك.[6][16][17][26][27][28]"
+            "وفي 26 نوفمبر قدّمت 8 كتل معارضة في مجلس المستشارين مشروع قرار لوم ضد سيكي، ورفضته الجلسة العامة في 27 نوفمبر بأغلبية 124 صوتًا مقابل 120. وبحسب وكالة جيجي للأنباء، تعتزم الأغلبية الحاكمة مطالبة المعارضة باستئناف مداولات المشروع سريعًا.[25] وحتى 27 نوفمبر لم يُعلن عن أي تصويت على المشروع. ولا تملك أحزاب الحكم أغلبية في مجلس المستشارين. وتستمر الدورة حتى 12 ديسمبر، ولم يُقرَّر تمديدها. واستأنفت اللجنة الخاصة عملها في 2 ديسمبر، بعد أن اتفق مسؤولا الشؤون البرلمانية في الحزب الليبرالي الديمقراطي والحزب الدستوري الديمقراطي في مجلس المستشارين على ذلك في 27 نوفمبر (ورفضت المعارضة اقتراح الأغلبية الحاكمة الاستئناف في 30 نوفمبر). وفي 4 ديسمبر اتفقا على عقد جلسة بحضور رئيسة الوزراء تاكايتشي في 7 ديسمبر: 6 ساعات من الأسئلة، منها 3 ساعات مع رئيسة الوزراء. وحتى 5 ديسمبر لم يُحدَّد موعد للتصويت. وقد عُقدت نحو 12 ساعة من الأسئلة حتى الآن، وتفيد التقارير بأن الأغلبية الحاكمة تدرس تمديد الدورة، ولم يُقرَّر ذلك.[6][16][17][26][27][28][34][35][36]"
           ]
         ]
       ],
@@ -61066,7 +62210,19 @@ module.exports = {
         [
           "2026-12-02",
           "2 ديسمبر 2026",
-          "من المقرر أن تستأنف اللجنة الخاصة في مجلس المستشارين الأسئلة في 2 ديسمبر، بعد أن اتفق مسؤولا الشؤون البرلمانية في الحزب الليبرالي الديمقراطي والحزب الدستوري الديمقراطي في 27 نوفمبر؛ وقد عُقدت نحو 12 ساعة حتى الآن.[26][27]",
+          "تستأنف اللجنة الخاصة في مجلس المستشارين الأسئلة، بعد أن اتفق مسؤولا الشؤون البرلمانية في الحزب الليبرالي الديمقراطي والحزب الدستوري الديمقراطي في 27 نوفمبر؛ وقد عُقدت نحو 12 ساعة حتى 27 نوفمبر.[26][27][34]",
+          "reported"
+        ],
+        [
+          "2026-12-04",
+          "4 ديسمبر 2026",
+          "تفيد هيئة الإذاعة اليابانية ووسائل أخرى بأن الحكومة تعدّ للنظام الكامل ابتداءً من السنة المالية 2029 ما يصل إلى نحو 100,000 ين سنويًا للفرد، مع نحو 40,000 ين لكل طفل؛ أي ما يصل إلى نحو 280,000 ين سنويًا لزوجين عاملين كليهما ولديهما طفلان.[29][30][33]",
+          "reported"
+        ],
+        [
+          "2026-12-07",
+          "7 ديسمبر 2026",
+          "جلسة للجنة الخاصة في مجلس المستشارين بحضور رئيسة الوزراء تاكايتشي (اتُّفق عليها في 4 ديسمبر: 6 ساعات من الأسئلة، منها 3 مع رئيسة الوزراء)؛ وبحسب وكالة جيجي يُتوقع أن تشرح خطة الدفعة فيها.[35][33]",
           "reported"
         ],
         [
@@ -61098,7 +62254,11 @@ module.exports = {
       "faq": [
         [
           "كم تبلغ دفعة تخفيف العبء عن العاملين؟",
-          "لم يُحسم ذلك. للسنتين الماليتين 2027 و2028 تدرس الحكومة حتى نحو 25,000 ين سنويًا للفرد، مع نحو 5,000 ين سنويًا لكل طفل دون 16 عامًا. زوجان مع طفلين يحصلان على المبلغ الكامل سيتلقيان 60,000 ين سنويًا. وستُحدَّد المبالغ بمرسوم حكومي.[8][9][10]"
+          "لم يُحسم ذلك. للسنتين الماليتين 2027 و2028 تدرس الحكومة حتى نحو 25,000 ين سنويًا للفرد، مع نحو 5,000 ين سنويًا لكل طفل دون 16 عامًا. زوجان مع طفلين يحصلان على المبلغ الكامل سيتلقيان 60,000 ين سنويًا. وستُحدَّد المبالغ بمرسوم حكومي.[8][9][10] وبالنسبة إلى النظام الكامل ابتداءً من السنة المالية 2029، أفادت هيئة الإذاعة اليابانية ووسائل أخرى في 4 ديسمبر بأن الحكومة تعدّ ما يصل إلى نحو 100,000 ين سنويًا للفرد ونحو 40,000 ين سنويًا لكل طفل (ولا يرد ذلك بعد في أي وثيقة حكومية).[29][33]"
+        ],
+        [
+          "هل «حتى 100,000 ين» للفرد أم للأسرة؟",
+          "للفرد، بحسب التقارير. فبالنسبة إلى النظام الكامل ابتداءً من السنة المالية 2029، أفادت هيئة الإذاعة اليابانية ووسائل أخرى في 4 ديسمبر بأن الحكومة تعدّ ما يصل إلى نحو 100,000 ين سنويًا للفرد. ويضيف كل طفل نحو 40,000 ين سنويًا، فيحصل زوجان عاملان كلاهما ولديهما طفلان على ما يصل إلى نحو 280,000 ين سنويًا. أما «ما يصل إلى نحو 270,000 ين» التي نُشرت في 24 نوفمبر فكانت مجموعًا للأسرة. وللسنتين الماليتين 2027 و2028 يُدرس ما يصل إلى نحو 25,000 ين للفرد. وكل ذلك سيُحدَّد بمرسوم حكومي، وليس نهائيًا.[29][30][33][24][8]"
         ],
         [
           "حتى أي دخل تُطبَّق؟",
@@ -61110,7 +62270,7 @@ module.exports = {
         ],
         [
           "متى يُقرّ مشروع القانون؟",
-          "لا يُعرف بعد. فهو أمام لجنة خاصة في مجلس المستشارين. وكانت المعارضة قررت منذ 24 نوفمبر عدم المشاركة في المداولات في الوقت الحالي، لكن الجلسة العامة رفضت في 27 نوفمبر مشروع قرار اللوم ضد وزير التعليم بأغلبية 124 صوتًا مقابل 120، وتعتزم الأغلبية الحاكمة مطالبة المعارضة باستئناف المداولات سريعًا. وحتى 27 نوفمبر لم يُعلن موعد للتصويت. وتنتهي الدورة في 12 ديسمبر، ولم يُقرَّر تمديدها. ومن المقرر أن تستأنف اللجنة الخاصة عملها في 2 ديسمبر، بعد أن اتفق مسؤولا الشؤون البرلمانية في الحزب الليبرالي الديمقراطي والحزب الدستوري الديمقراطي في مجلس المستشارين على ذلك في 27 نوفمبر؛ ورفضت المعارضة اقتراح الأغلبية الحاكمة الاستئناف في 30 نوفمبر. وقد عُقدت نحو 12 ساعة من الأسئلة حتى الآن، وتفيد التقارير بأن الأغلبية الحاكمة تدرس تمديد الدورة، ولم يُقرَّر ذلك.[21][23][25][16][26][27][28]"
+          "لا يُعرف بعد. فهو أمام لجنة خاصة في مجلس المستشارين. وكانت المعارضة قررت منذ 24 نوفمبر عدم المشاركة في المداولات في الوقت الحالي، لكن الجلسة العامة رفضت في 27 نوفمبر مشروع قرار اللوم ضد وزير التعليم بأغلبية 124 صوتًا مقابل 120، وتعتزم الأغلبية الحاكمة مطالبة المعارضة باستئناف المداولات سريعًا. وحتى 27 نوفمبر لم يُعلن موعد للتصويت. وتنتهي الدورة في 12 ديسمبر، ولم يُقرَّر تمديدها. واستأنفت اللجنة الخاصة عملها في 2 ديسمبر، بعد أن اتفق مسؤولا الشؤون البرلمانية في الحزب الليبرالي الديمقراطي والحزب الدستوري الديمقراطي في مجلس المستشارين على ذلك في 27 نوفمبر (ورفضت المعارضة اقتراح الأغلبية الحاكمة الاستئناف في 30 نوفمبر). وفي 4 ديسمبر اتفقا على عقد جلسة بحضور رئيسة الوزراء تاكايتشي في 7 ديسمبر: 6 ساعات من الأسئلة، منها 3 ساعات مع رئيسة الوزراء. وحتى 5 ديسمبر لم يُحدَّد موعد للتصويت. وقد عُقدت نحو 12 ساعة من الأسئلة حتى الآن، وتفيد التقارير بأن الأغلبية الحاكمة تدرس تمديد الدورة، ولم يُقرَّر ذلك.[21][23][25][16][26][27][28][34][35][36]"
         ],
         [
           "هل أحتاج إلى تقديم طلب؟",
@@ -61191,12 +62351,12 @@ module.exports = {
   "JB": {
     "id": "japan-benefits-2026",
     "published": "2026-11-23",
-    "updated": "2026-11-30",
+    "updated": "2026-12-05",
     "items": [
       {
         "id": "wrp",
         "status": "bill",
-        "checked": "2026-11-30",
+        "checked": "2026-12-05",
         "link": "/guides/worker-relief-payment/"
       },
       {
@@ -61248,6 +62408,16 @@ module.exports = {
       }
     ],
     "log": [
+      {
+        "date": "2026-12-05",
+        "ja": "就業者負担軽減支援金に、12月4日の報道（2029年度以降の本格導入で1人あたり年最大10万円程度、子ども1人4万円程度、共働きの夫婦と子ども2人で最大年28万円程度）を、11月24日の報道（世帯で最大27万円程度）より新しい情報として追加し、特別委員会の12月2日の再開と、首相が出席する12月7日の委員会（12月4日に合意）を追加",
+        "en": "Added, for the Worker Burden Relief Payment, the reports of 4 December (full scheme from fiscal 2029: up to about ¥100,000 a year per person, about ¥40,000 per child, up to about ¥280,000 for a dual-earner couple with two children) as newer than the report of 24 November (up to about ¥270,000 per household), the special committee’s resumption on 2 December and the session with the Prime Minister on 7 December (agreed on 4 December)",
+        "zh": "为就业者负担减轻支援金加入12月4日的报道（2029财年起正式实施：每人每年最多约10万日元，每个孩子约4万日元，双职工夫妇加两个孩子最多每年约28万日元），作为比11月24日的报道（每户最多约27万日元）更新的信息；加入特别委员会12月2日恢复审议，以及12月4日商定的12月7日首相出席的委员会",
+        "hi": "वर्कर बर्डन रिलीफ़ पेमेंट के लिए 4 दिसंबर की ख़बरें (वित्त वर्ष 2029 से पूरी योजना: हर व्यक्ति को साल में अधिकतम लगभग 100,000 येन, हर बच्चे पर लगभग 40,000 येन, दोनों कमाने वाले दो बच्चों वाले दंपति को अधिकतम लगभग 280,000 येन) 24 नवंबर की ख़बर (परिवार को अधिकतम लगभग 270,000 येन) से नई जानकारी के रूप में जोड़ीं; विशेष समिति का 2 दिसंबर को फिर शुरू होना और 7 दिसंबर को प्रधानमंत्री के साथ बैठक (4 दिसंबर को सहमति) जोड़ी",
+        "es": "Añadidas, para el Pago de Alivio para Trabajadores, las informaciones del 4 de diciembre (sistema completo desde el año fiscal 2029: hasta unos 100.000 yenes al año por persona, unos 40.000 por hijo, hasta unos 280.000 para una pareja con dos hijos en la que trabajan los dos) como más recientes que la del 24 de noviembre (hasta unos 270.000 yenes por hogar), la reanudación de la comisión especial el 2 de diciembre y la sesión con la primera ministra el 7 de diciembre (acordada el 4 de diciembre)",
+        "de": "Für die Entlastungszahlung die Berichte vom 4. Dezember ergänzt (volles System ab dem Fiskaljahr 2029: bis zu etwa 100.000 Yen pro Person und Jahr, etwa 40.000 Yen pro Kind, bis zu etwa 280.000 Yen für ein Doppelverdiener-Paar mit zwei Kindern), als neuer als der Bericht vom 24. November (bis zu etwa 270.000 Yen pro Haushalt), dazu die Wiederaufnahme des Sonderausschusses am 2. Dezember und die Sitzung mit der Premierministerin am 7. Dezember (am 4. Dezember vereinbart)",
+        "ar": "أضفنا لدفعة تخفيف العبء عن العاملين تقارير 4 ديسمبر (النظام الكامل ابتداءً من السنة المالية 2029: ما يصل إلى نحو 100,000 ين سنويًا للفرد، ونحو 40,000 ين لكل طفل، وما يصل إلى نحو 280,000 ين لزوجين عاملين كليهما ولديهما طفلان) بوصفها أحدث من تقرير 24 نوفمبر (ما يصل إلى نحو 270,000 ين للأسرة)، واستئناف اللجنة الخاصة في 2 ديسمبر، وجلستها بحضور رئيسة الوزراء في 7 ديسمبر (اتُّفق عليها في 4 ديسمبر)"
+      },
       {
         "date": "2026-11-30",
         "ja": "就業者負担軽減支援金に、特別委員会の12月2日再開（11月27日に与野党の国会対策委員長が合意）、これまでの質疑約12時間、与党が会期延長を検討していると報じられていること（未決定）を追加し、ガソリンなどの補助の支給単価（11月26日以降の27.3円）を11月30日に確認",
@@ -61561,6 +62731,46 @@ module.exports = {
           "en": "Yomiuri Shimbun via Yahoo! News — Opposition refuses to resume upper house deliberations on 30 November; calls for extending the session spread in the ruling party (29 Nov 2026, in Japanese)"
         },
         "url": "https://news.yahoo.co.jp/articles/08a0226c1c070f6a55039334a7498182bfb842f7"
+      },
+      {
+        "n": 35,
+        "label": {
+          "ja": "NHK「“本格導入時 1人最大年10万円程度”で調整 所得に応じた支援金」（2026年12月4日）",
+          "en": "NHK — Government arranging up to about ¥100,000 a year per person for the full introduction of the income-linked support payment (4 Dec 2026, in Japanese)"
+        },
+        "url": "https://news.web.nhk/newsweb/na/nd-20261204de86338"
+      },
+      {
+        "n": 36,
+        "label": {
+          "ja": "時事通信「最大10万円給付で調整　29年度以降の支援金、子4万円加算　政府」（2026年12月5日）",
+          "en": "Jiji Press — Up to ¥100,000 under arrangement for the support payment from FY2029, ¥40,000 per child (5 Dec 2026, in Japanese)"
+        },
+        "url": "https://www.jiji.com/jc/article?k=2026120404304&g=eco"
+      },
+      {
+        "n": 37,
+        "label": {
+          "ja": "日本経済新聞「29年度からの支援金、1人あたり最大年10万円程度　政府検討」（2026年12月4日）",
+          "en": "Nikkei — Support payment from FY2029 up to about ¥100,000 a year per person; about ¥280,000 for a dual-earner couple with two children (4 Dec 2026, in Japanese)"
+        },
+        "url": "https://www.nikkei.com/article/DGXZQOUA0489K0U6A201C2000000/"
+      },
+      {
+        "n": 38,
+        "label": {
+          "ja": "テレビ東京「消費税減税法案　成立のめど立たず　与党内に会期延長論」（2026年12月2日）",
+          "en": "TV Tokyo — No prospect yet of passing the consumption tax cut bills; calls in the ruling party to extend the session (2 Dec 2026, in Japanese)"
+        },
+        "url": "https://txbiz.tv-tokyo.co.jp/hiru/news/post_353740"
+      },
+      {
+        "n": 39,
+        "label": {
+          "ja": "共同通信（東京新聞）「消費税特別委、7日開催で合意　首相出席」（2026年12月4日）",
+          "en": "Kyodo News via Tokyo Shimbun — Upper house consumption tax committee to meet on 7 December with the Prime Minister (4 Dec 2026, in Japanese)"
+        },
+        "url": "https://www.tokyo-np.co.jp/article/532649"
       }
     ],
     "ja": {
@@ -61568,7 +62778,7 @@ module.exports = {
       "short": "国の給付金の一覧（2026年）",
       "eb": "給付金のまとめ",
       "desc": "2026年の給付金はいつ・いくら？国民一律の現金給付は決まっていません。就業者負担軽減支援金（法案審議中）、ガソリン補助、電気・ガス代の値引き、所得税の減税など、国の給付金・補助金を金額・対象・時期・出典つきで一覧にしました。",
-      "asOf": "2026年11月30日時点の情報です（就業者負担軽減支援金とガソリンの補助は11月30日に、食料品の消費税と電気・ガス代は11月26日に、ほかの項目は11月23日に確認）。新しい情報が出たら更新します。",
+      "asOf": "2026年12月5日時点の情報です（就業者負担軽減支援金は12月5日に、ガソリンの補助は11月30日に、食料品の消費税と電気・ガス代は11月26日に、ほかの項目は11月23日に確認）。新しい情報が出たら更新します。",
       "lead": [
         "「給付金はいつ？」「一律給付はある？」に答えるため、国の給付金・支援金・補助金を、すでに決まって実施中のもの、法案を国会で審議中のもの、政府が検討中のもの、決まっていないもの、終わったものに分けて一覧にしました。項目ごとに金額、対象、時期、受け取り方、出典と確認日を示します。",
         "結論から言うと、2026年11月の時点で、国民全員に一律に配る現金給付は決まっていません。いま実施中なのは電気・都市ガス代の値引き、ガソリンなどの補助、年末調整での所得税の減税で、現金を配るものは市区町村ごとの給付が中心です。国の新しい現金給付である就業者負担軽減支援金は、法案が参議院で審議されています。[17][1][7]"
@@ -61587,7 +62797,7 @@ module.exports = {
         ],
         [
           "次の国の給付は？",
-          "就業者負担軽減支援金です。法案は参議院で審議中で、成立すれば2027年4月に制度が始まり、2027・2028年度は年1回の支給です。政府は1人あたり年最大2万5,000円程度を基本に検討しています。11月24日から野党が審議に当面応じない方針でしたが、27日に参議院本会議が文部科学相の問責決議案を賛成120、反対124で否決しました。採決の日程は報じられていません。12月2日に特別委員会が再開される予定です（11月27日に与野党の国会対策委員長が合意）。[1][3][7][26][31][32]",
+          "就業者負担軽減支援金です。法案は参議院で審議中で、成立すれば2027年4月に制度が始まり、2027・2028年度は年1回の支給です。政府は1人あたり年最大2万5,000円程度を基本に検討しています。11月24日から野党が審議に当面応じない方針でしたが、27日に参議院本会議が文部科学相の問責決議案を賛成120、反対124で否決しました。採決の日程は報じられていません。特別委員会は12月2日に再開し、12月4日には首相が出席する委員会を12月7日に開くことで与野党が合意しました。採決の日程は決まっていません。[1][3][7][26][31][32][38][39]",
           "bill"
         ],
         [
@@ -61607,7 +62817,7 @@ module.exports = {
       },
       "openH": "まだ決まっていないこと",
       "open": [
-        "就業者負担軽減支援金の法案が成立するか、最終的な金額と年収の線（政令で決めます）。11月24日から野党が審議に当面応じない方針でしたが、27日に参議院本会議が文部科学相の問責決議案を賛成120、反対124で否決し、与党は審議の早期再開を求める方針です。採決の日程は報じられていません。国会の会期末は12月12日で、延長は決まっていません。12月2日に特別委員会が再開される予定です。11月27日に参議院の自民党と立憲民主党の国会対策委員長が合意しました（野党は、与党が求めた11月30日の再開は断りました）。これまでの質疑は約12時間で、与党が会期延長を検討していると報じられていますが、延長は決まっていません。[7][26][28][31][9][32][33][34]",
+        "就業者負担軽減支援金の法案が成立するか、最終的な金額と年収の線（政令で決めます）。11月24日から野党が審議に当面応じない方針でしたが、27日に参議院本会議が文部科学相の問責決議案を賛成120、反対124で否決し、与党は審議の早期再開を求める方針です。採決の日程は報じられていません。国会の会期末は12月12日で、延長は決まっていません。特別委員会は12月2日に再開しました（11月27日に参議院の自民党と立憲民主党の国会対策委員長が合意。野党は、与党が求めた11月30日の再開は断りました）。12月4日には、高市首相が出席して6時間（うち首相は3時間）の質疑を行う委員会を12月7日に開くことで合意しました。12月5日の時点で採決の日程は決まっていません。これまでの質疑は約12時間で、与党が会期延長を検討していると報じられていますが、延長は決まっていません。[7][26][28][31][9][32][33][34][38][39]",
         "2027年3月使用分の電気・ガス代の支援。首相は「様々な状況を見極めた上で、対応を検討」と述べています。[12]",
         "ガソリンなどの補助がいつ終わるか。12月は基準価格を3日に172円、10日に174円、17日に175円へ引き上げます（いまは170円）が、終わりの時期は示されていません。[12][13][30]",
         "給付付き税額控除の具体的な制度。2029年度の導入を目指して検討が続いています。[18]"
@@ -61627,9 +62837,9 @@ module.exports = {
           "id": "wrp",
           "name": "就業者負担軽減支援金",
           "gist": "働く中低所得の人に年1回の現金。法案を参議院で審議中で、1人年最大2万5,000円程度で検討中。",
-          "amount": "1人あたり年最大2万5,000円程度を基本に、16歳未満の子ども1人につき年5,000円程度を上乗せする方向で検討中です（11月13日の首相答弁）。夫婦と子ども2人で満額なら年6万円です。金額は政令で決まります。本格導入の2029年度以降については、共働きの夫婦と子ども2人の一部の世帯に最大年27万円程度を給付する案を政府が検討していると朝日新聞が報じています（政府の資料にはまだありません）。[3][2][4][29]",
+          "amount": "1人あたり年最大2万5,000円程度を基本に、16歳未満の子ども1人につき年5,000円程度を上乗せする方向で検討中です（11月13日の首相答弁）。夫婦と子ども2人で満額なら年6万円です。金額は政令で決まります。本格導入の2029年度以降については、共働きの夫婦と子ども2人の一部の世帯に最大年27万円程度を給付する案を政府が検討していると朝日新聞が報じています（政府の資料にはまだありません）。[3][2][4][29]12月4日には、より新しい報道として、本格導入では1人あたり年最大10万円程度、子ども1人につき年4万円程度（共働きの夫婦と子ども2人で最大年28万円程度）とする方向で政府が調整しているとNHKなどが伝えています（27万円は世帯の合計でした）。[35][36][37]",
           "who": "前の年に働いて収入があった人（個人単位）。財務相は年収100万〜450万円の3,000万人程度を「大づかみのイメージ」とし、11月19日には、支給が始まる年収（下限）を56万円程度とする方向で検討すると答弁しました。[5][6]",
-          "when": "法案が成立すれば2027年4月から。2027・2028年度は年度ごとに原則年1回です。最初の支給の時期は決まっていません。法案は11月6日に衆議院を通過し、参議院では11月24日に中央公聴会が開かれました。同じ日に野党6党が、文部科学相の答弁を理由に審議に当面応じない方針で一致しました。27日には参議院本会議が文部科学相の問責決議案を賛成120、反対124で否決し、11月27日の時点で採決の日程は報じられていません。会期末は12月12日です。12月2日に特別委員会が再開される予定です（11月27日に与野党の国会対策委員長が合意）。[1][7][8][26][27][31][9][32]",
+          "when": "法案が成立すれば2027年4月から。2027・2028年度は年度ごとに原則年1回です。最初の支給の時期は決まっていません。法案は11月6日に衆議院を通過し、参議院では11月24日に中央公聴会が開かれました。同じ日に野党6党が、文部科学相の答弁を理由に審議に当面応じない方針で一致しました。27日には参議院本会議が文部科学相の問責決議案を賛成120、反対124で否決し、11月27日の時点で採決の日程は報じられていません。会期末は12月12日です。特別委員会は12月2日に再開し、12月4日には首相が出席する委員会を12月7日に開くことで与野党が合意しました。採決の日程は決まっていません。[1][7][8][26][27][31][9][32][38][39]",
           "how": "住んでいる市区町村が受給資格を認定して振り込みます。公金受取口座を登録していれば、原則として申請は要りません。[1]"
         },
         {
@@ -61812,7 +63022,7 @@ module.exports = {
         [
           "2026-12-02",
           "2026年12月2日",
-          "参議院の特別委員会が12月2日に質疑を再開する予定。11月27日に参議院の自民党と立憲民主党の国会対策委員長が合意。これまでの質疑は約12時間。[32][33]",
+          "参議院の特別委員会が質疑を再開。11月27日に参議院の自民党と立憲民主党の国会対策委員長が合意していた。11月27日までの質疑は約12時間。[32][33][38]",
           "reported"
         ],
         [
@@ -61820,6 +63030,18 @@ module.exports = {
           "2026年12月3日",
           "ガソリン補助の基準価格を172円に引き上げ（10日に174円、17日に175円）。[30]",
           "running"
+        ],
+        [
+          "2026-12-04",
+          "2026年12月4日",
+          "NHKなどが、2029年度以降の本格導入で1人あたり最大年10万円程度、子ども1人4万円程度の加算とする方向で政府が調整していると報じる。共働きの夫婦と子ども2人なら最大年28万円程度。[35][36][37]",
+          "reported"
+        ],
+        [
+          "2026-12-07",
+          "2026年12月7日",
+          "高市首相が出席する参議院の特別委員会（12月4日に与野党が合意。質疑6時間、うち首相は3時間）。首相がこの場で支援金の方針を説明する見通しと報じられている。[39][36]",
+          "reported"
         ],
         [
           "2026-12-12",
@@ -61862,7 +63084,7 @@ module.exports = {
         ],
         [
           "就業者負担軽減支援金の法案はいつ成立しますか？",
-          "まだわかりません。参議院の特別委員会で審議中です。11月24日から野党が審議に当面応じない方針でしたが、27日に参議院本会議が文部科学相の問責決議案を賛成120、反対124で否決し、与党は審議の早期再開を求める方針です。11月27日の時点で採決の日程は報じられていません。会期末は12月12日で、延長は決まっていません。12月2日に特別委員会が再開される予定です。11月27日に参議院の自民党と立憲民主党の国会対策委員長が合意しました（野党は、与党が求めた11月30日の再開は断りました）。これまでの質疑は約12時間で、与党が会期延長を検討していると報じられていますが、延長は決まっていません。[26][28][31][9][32][33][34]"
+          "まだわかりません。参議院の特別委員会で審議中です。11月24日から野党が審議に当面応じない方針でしたが、27日に参議院本会議が文部科学相の問責決議案を賛成120、反対124で否決し、与党は審議の早期再開を求める方針です。11月27日の時点で採決の日程は報じられていません。会期末は12月12日で、延長は決まっていません。特別委員会は12月2日に再開しました（11月27日に参議院の自民党と立憲民主党の国会対策委員長が合意。野党は、与党が求めた11月30日の再開は断りました）。12月4日には、高市首相が出席して6時間（うち首相は3時間）の質疑を行う委員会を12月7日に開くことで合意しました。12月5日の時点で採決の日程は決まっていません。これまでの質疑は約12時間で、与党が会期延長を検討していると報じられていますが、延長は決まっていません。[26][28][31][9][32][33][34][38][39]"
         ],
         [
           "住民税非課税世帯への給付はありますか？",
@@ -61915,7 +63137,7 @@ module.exports = {
       "short": "Japan’s benefits in 2026",
       "eb": "Benefits roundup",
       "desc": "When are Japan’s 2026 cash benefits paid and how much? No payment for everyone is decided. Worker relief payment (a bill), fuel subsidy, power and gas aid.",
-      "asOf": "Information as of 30 November 2026 (the relief payment and the fuel subsidy checked on 30 November, the food tax and power and gas support on 26 November, the other items on 23 November). We update this page when new facts come in.",
+      "asOf": "Information as of 5 December 2026 (the relief payment checked on 5 December, the fuel subsidy on 30 November, the food tax and power and gas support on 26 November, the other items on 23 November). We update this page when new facts come in.",
       "lead": [
         "To answer “when is the next payment?” and “is there a payment for everyone?”, this page lists Japan’s national cash benefits, support payments and subsidies, split into those decided and running, those in a bill before the Diet, those the government is considering, those not decided and those that have ended. Each item gives the amount, who gets it, when, how to receive it, its sources and the day it was checked.",
         "In short: as of November 2026 no uniform cash payment to everyone has been decided. What is running now is a discount on electricity and city gas bills, a subsidy on petrol and other fuels, and an income tax cut settled in the year-end adjustment; cash payments come mainly from individual municipalities. The government’s new cash payment, the Worker Burden Relief Payment, is in a bill now before the House of Councillors.[17][1][7]"
@@ -61934,7 +63156,7 @@ module.exports = {
         ],
         [
           "The next national payment?",
-          "The Worker Burden Relief Payment. The bill is before the House of Councillors; if it passes, the scheme starts in April 2027 and pays once a year in fiscal 2027 and 2028. The government is considering up to about ¥25,000 a year per person as the base. Since 24 November the opposition has refused to take part in deliberations for the time being, but on 27 November the plenary rejected the censure motion against the education minister by 124 votes to 120. No vote date has been reported. The special committee is due to resume on 2 December, as agreed by the ruling and opposition Diet affairs chiefs on 27 November.[1][3][7][26][31][32]",
+          "The Worker Burden Relief Payment. The bill is before the House of Councillors; if it passes, the scheme starts in April 2027 and pays once a year in fiscal 2027 and 2028. The government is considering up to about ¥25,000 a year per person as the base. Since 24 November the opposition has refused to take part in deliberations for the time being, but on 27 November the plenary rejected the censure motion against the education minister by 124 votes to 120. No vote date has been reported. The special committee resumed on 2 December, and on 4 December the ruling and opposition sides agreed to hold a session with the Prime Minister on 7 December. No vote date has been set.[1][3][7][26][31][32][38][39]",
           "bill"
         ],
         [
@@ -61954,7 +63176,7 @@ module.exports = {
       },
       "openH": "Not decided yet",
       "open": [
-        "Whether the Worker Burden Relief Payment bill passes, and the final amounts and income lines (set by cabinet order). Since 24 November the opposition has refused to take part in deliberations for the time being, but on 27 November the plenary rejected the censure motion against the education minister by 124 votes to 120, and the ruling side plans to ask for deliberations to resume soon. No vote date has been reported. The Diet session ends on 12 December, and no extension has been decided. The special committee is due to resume on 2 December, as the Diet affairs chiefs of the Liberal Democratic Party and the Constitutional Democratic Party in the House of Councillors agreed on 27 November; the opposition turned down the ruling side’s proposal to restart on 30 November. About 12 hours of questioning had been held, and the ruling side is reported to be considering extending the session, which has not been decided.[7][26][28][31][9][32][33][34]",
+        "Whether the Worker Burden Relief Payment bill passes, and the final amounts and income lines (set by cabinet order). Since 24 November the opposition has refused to take part in deliberations for the time being, but on 27 November the plenary rejected the censure motion against the education minister by 124 votes to 120, and the ruling side plans to ask for deliberations to resume soon. No vote date has been reported. The Diet session ends on 12 December, and no extension has been decided. The special committee resumed on 2 December, as the Diet affairs chiefs of the Liberal Democratic Party and the Constitutional Democratic Party in the House of Councillors had agreed on 27 November (the opposition turned down the ruling side’s proposal to restart on 30 November). On 4 December they agreed to hold a session with Prime Minister Takaichi on 7 December: 6 hours of questions, 3 of them with the Prime Minister. As of 5 December no vote date has been set. About 12 hours of questioning had been held, and the ruling side is reported to be considering extending the session, which has not been decided.[7][26][28][31][9][32][33][34][38][39]",
         "Support for March 2027 power and gas use. The Prime Minister said the government will “consider a response after looking carefully at the situation”.[12]",
         "When the fuel subsidy ends. In December the base price rises to ¥172 on the 3rd, ¥174 on the 10th and ¥175 on the 17th (it is ¥170 now), but no end date has been given.[12][13][30]",
         "The design of a refundable tax credit, which the government aims to introduce in fiscal 2029.[18]"
@@ -61974,9 +63196,9 @@ module.exports = {
           "id": "wrp",
           "name": "Worker Burden Relief Payment",
           "gist": "Cash once a year for low- and middle-income workers. The bill is in the House of Councillors; up to about ¥25,000 a year per person is under consideration.",
-          "amount": "The government is considering up to about ¥25,000 a year per person as the base, plus about ¥5,000 a year for each child under 16 (the Prime Minister’s answer of 13 November). A couple with two children receiving the full amount would get ¥60,000 a year. The amounts will be set by cabinet order. For the full scheme from fiscal 2029, the Asahi Shimbun reports that the government is considering up to about ¥270,000 a year for some dual-earner couples with two children (not yet in any government document).[3][2][4][29]",
+          "amount": "The government is considering up to about ¥25,000 a year per person as the base, plus about ¥5,000 a year for each child under 16 (the Prime Minister’s answer of 13 November). A couple with two children receiving the full amount would get ¥60,000 a year. The amounts will be set by cabinet order. For the full scheme from fiscal 2029, the Asahi Shimbun reports that the government is considering up to about ¥270,000 a year for some dual-earner couples with two children (not yet in any government document).[3][2][4][29] Newer reports of 4 December (NHK and others) say the government is arranging up to about ¥100,000 a year per person in the full scheme, plus about ¥40,000 a year per child (up to about ¥280,000 a year for a dual-earner couple with two children); the ¥270,000 was a household total.[35][36][37]",
           "who": "People who worked and earned in the previous year (each person counts separately). The Finance Minister gave about 30 million people with incomes of ¥1 million to ¥4.5 million as the “rough image”, and on 19 November said a floor of about ¥560,000 of annual income is being considered.[5][6]",
-          "when": "From April 2027 if the bill passes, paid in principle once in each of fiscal 2027 and 2028. The date of the first payment has not been set. The bill passed the House of Representatives on 6 November; the House of Councillors held a central public hearing on 24 November. The same day 6 opposition parties agreed not to take part in deliberations for the time being, citing the education minister’s answers. On 27 November the plenary rejected the censure motion against the education minister by 124 votes to 120, and as of 27 November no vote date has been reported. The session ends on 12 December. The special committee is due to resume on 2 December, as agreed by the ruling and opposition Diet affairs chiefs on 27 November.[1][7][8][26][27][31][9][32]",
+          "when": "From April 2027 if the bill passes, paid in principle once in each of fiscal 2027 and 2028. The date of the first payment has not been set. The bill passed the House of Representatives on 6 November; the House of Councillors held a central public hearing on 24 November. The same day 6 opposition parties agreed not to take part in deliberations for the time being, citing the education minister’s answers. On 27 November the plenary rejected the censure motion against the education minister by 124 votes to 120, and as of 27 November no vote date has been reported. The session ends on 12 December. The special committee resumed on 2 December, and on 4 December the ruling and opposition sides agreed to hold a session with the Prime Minister on 7 December. No vote date has been set.[1][7][8][26][27][31][9][32][38][39]",
           "how": "The municipality you live in certifies you and pays into your account. If you have registered a public-funds receipt account, no application is needed in principle.[1]"
         },
         {
@@ -62159,7 +63381,7 @@ module.exports = {
         [
           "2026-12-02",
           "2 December 2026",
-          "The House of Councillors special committee is due to resume questions on 2 December, as the Diet affairs chiefs of the Liberal Democratic Party and the Constitutional Democratic Party agreed on 27 November; about 12 hours had been held so far.[32][33]",
+          "The House of Councillors special committee resumes questions, as the Diet affairs chiefs of the Liberal Democratic Party and the Constitutional Democratic Party had agreed on 27 November; about 12 hours had been held up to 27 November.[32][33][38]",
           "reported"
         ],
         [
@@ -62167,6 +63389,18 @@ module.exports = {
           "3 December 2026",
           "The fuel subsidy’s base price rises to ¥172 (¥174 on 10 December, ¥175 on 17 December).[30]",
           "running"
+        ],
+        [
+          "2026-12-04",
+          "4 December 2026",
+          "NHK and others report that the government is arranging up to about ¥100,000 a year per person, plus about ¥40,000 per child, for the full scheme from fiscal 2029; up to about ¥280,000 a year for a dual-earner couple with two children.[35][36][37]",
+          "reported"
+        ],
+        [
+          "2026-12-07",
+          "7 December 2026",
+          "Upper house special committee session with Prime Minister Takaichi (agreed on 4 December: 6 hours of questions, 3 with the Prime Minister); she is expected to explain the support payment plan there, according to Jiji Press.[39][36]",
+          "reported"
         ],
         [
           "2026-12-12",
@@ -62209,7 +63443,7 @@ module.exports = {
         ],
         [
           "When will the Worker Burden Relief Payment bill pass?",
-          "That is not known. It is before a special committee of the House of Councillors. Since 24 November the opposition has refused to take part in deliberations for the time being, but on 27 November the plenary rejected the censure motion against the education minister by 124 votes to 120, and the ruling side plans to ask for deliberations to resume soon. As of 27 November no vote date has been reported. The session ends on 12 December, and no extension has been decided. The special committee is due to resume on 2 December, as the Diet affairs chiefs of the Liberal Democratic Party and the Constitutional Democratic Party in the House of Councillors agreed on 27 November; the opposition turned down the ruling side’s proposal to restart on 30 November. About 12 hours of questioning had been held, and the ruling side is reported to be considering extending the session, which has not been decided.[26][28][31][9][32][33][34]"
+          "That is not known. It is before a special committee of the House of Councillors. Since 24 November the opposition has refused to take part in deliberations for the time being, but on 27 November the plenary rejected the censure motion against the education minister by 124 votes to 120, and the ruling side plans to ask for deliberations to resume soon. As of 27 November no vote date has been reported. The session ends on 12 December, and no extension has been decided. The special committee resumed on 2 December, as the Diet affairs chiefs of the Liberal Democratic Party and the Constitutional Democratic Party in the House of Councillors had agreed on 27 November (the opposition turned down the ruling side’s proposal to restart on 30 November). On 4 December they agreed to hold a session with Prime Minister Takaichi on 7 December: 6 hours of questions, 3 of them with the Prime Minister. As of 5 December no vote date has been set. About 12 hours of questioning had been held, and the ruling side is reported to be considering extending the session, which has not been decided.[26][28][31][9][32][33][34][38][39]"
         ],
         [
           "Is there a payment for residence-tax-exempt households?",
@@ -62262,7 +63496,7 @@ module.exports = {
       "short": "日本国家给付金一览（2026年）",
       "eb": "给付金汇总",
       "desc": "日本的给付金何时发、发多少？2026年11月最新的国家给付金、支援金和补贴一览。全民统一给付尚未决定；就业者负担减轻支援金法案在审议中；另有电费燃气费减免、所得税减税等，附状态、金额、时间和出处。",
-      "asOf": "信息截至2026年11月30日（就业者负担减轻支援金和燃料补贴于11月30日核对，食品消费税和电费燃气费支援于11月26日核对，其他项目于11月23日核对）。有新信息时我们会更新。",
+      "asOf": "信息截至2026年12月5日（就业者负担减轻支援金于12月5日核对，燃料补贴于11月30日核对，食品消费税和电费燃气费支援于11月26日核对，其他项目于11月23日核对）。有新信息时我们会更新。",
       "lead": [
         "为了回答“给付金什么时候发？”“有没有全民统一给付？”，本页把日本国家层面的给付金、支援金和补贴分成已定并实施中、法案在国会审议中、政府研究中、未定、已结束几类列出。每一项都写明金额、对象、时间、领取方式、出处和核对日期。",
         "先说结论：截至2026年11月，向全体国民统一发放的现金给付并未决定。目前实施中的是电费和城市燃气费减免、汽油等燃料补贴，以及在年末调整中结算的所得税减税；发放现金的主要是各市区町村自己的给付。政府新的现金给付“就业者负担减轻支援金”的法案正在参议院审议。[17][1][7]"
@@ -62281,7 +63515,7 @@ module.exports = {
         ],
         [
           "下一项国家给付是什么？",
-          "就业者负担减轻支援金。法案正在参议院审议，若通过，制度于2027年4月开始，2027、2028财年每年发放一次。政府正以每人每年最多约2万5,000日元为基础进行研究。自11月24日起在野党表示暂不参加审议，但27日参议院全体会议以赞成120票、反对124票否决了针对文部科学大臣的问责决议案。表决日程尚未见报道。特别委员会预定12月2日恢复审议（11月27日朝野国会对策委员长达成一致）。[1][3][7][26][31][32]",
+          "就业者负担减轻支援金。法案正在参议院审议，若通过，制度于2027年4月开始，2027、2028财年每年发放一次。政府正以每人每年最多约2万5,000日元为基础进行研究。自11月24日起在野党表示暂不参加审议，但27日参议院全体会议以赞成120票、反对124票否决了针对文部科学大臣的问责决议案。表决日程尚未见报道。特别委员会已于12月2日恢复审议，朝野双方又于12月4日商定12月7日召开首相出席的委员会。表决日程尚未确定。[1][3][7][26][31][32][38][39]",
           "bill"
         ],
         [
@@ -62301,7 +63535,7 @@ module.exports = {
       },
       "openH": "尚未确定的事项",
       "open": [
-        "就业者负担减轻支援金的法案能否成立，以及最终金额和收入界线（由政令决定）。自11月24日起在野党表示暂不参加审议，但27日参议院全体会议以赞成120票、反对124票否决了针对文部科学大臣的问责决议案，执政党打算请在野党尽早恢复审议。表决日程尚未见报道。国会会期到12月12日结束，尚未决定延长。特别委员会预定12月2日恢复审议，参议院自民党和立宪民主党的国会对策委员长已于11月27日达成一致；在野党拒绝了执政党提出的11月30日恢复的方案。目前已质询约12小时，据报道执政党正在考虑延长会期，但尚未决定。[7][26][28][31][9][32][33][34]",
+        "就业者负担减轻支援金的法案能否成立，以及最终金额和收入界线（由政令决定）。自11月24日起在野党表示暂不参加审议，但27日参议院全体会议以赞成120票、反对124票否决了针对文部科学大臣的问责决议案，执政党打算请在野党尽早恢复审议。表决日程尚未见报道。国会会期到12月12日结束，尚未决定延长。特别委员会已于12月2日恢复审议（参议院自民党和立宪民主党的国会对策委员长于11月27日达成一致；在野党拒绝了执政党提出的11月30日恢复的方案）。12月4日双方又商定于12月7日召开由高市首相出席的委员会，质询6小时，其中首相答辩3小时。截至12月5日，表决日程尚未确定。目前已质询约12小时，据报道执政党正在考虑延长会期，但尚未决定。[7][26][28][31][9][32][33][34][38][39]",
         "2027年3月用量的电费燃气费支援。首相表示将“在看清各种情况后研究对策”。[12]",
         "燃料补贴何时结束。12月基准价格将于3日提高到172日元、10日174日元、17日175日元（目前为170日元），但没有给出结束时间。[12][13][30]",
         "可退还税收抵免（给付付税额控除）的具体制度。目标是2029财年导入，仍在研究中。[18]"
@@ -62321,9 +63555,9 @@ module.exports = {
           "id": "wrp",
           "name": "就业者负担减轻支援金",
           "gist": "向中低收入劳动者每年发一次现金。法案在参议院审议中，正在研究每人每年最多约2万5,000日元。",
-          "amount": "政府正在研究以每人每年最多约2万5,000日元为基础，并为每名未满16岁的孩子每年加约5,000日元（11月13日首相答辩）。夫妇加两个孩子全额领取的话，每年共6万日元。金额由政令决定。关于2029财年起的正式实施，朝日新闻报道政府正在研究向部分双职工夫妇加两个孩子的家庭每年最多发放约27万日元的方案（尚未出现在政府文件中）。[3][2][4][29]",
+          "amount": "政府正在研究以每人每年最多约2万5,000日元为基础，并为每名未满16岁的孩子每年加约5,000日元（11月13日首相答辩）。夫妇加两个孩子全额领取的话，每年共6万日元。金额由政令决定。关于2029财年起的正式实施，朝日新闻报道政府正在研究向部分双职工夫妇加两个孩子的家庭每年最多发放约27万日元的方案（尚未出现在政府文件中）。[3][2][4][29]12月4日NHK等更新的报道称，政府正在协调正式实施时每人每年最多约10万日元，每个孩子每年加约4万日元（双职工夫妇加两个孩子最多每年约28万日元）；27万日元是家庭合计。[35][36][37]",
           "who": "上一年工作并有收入的人（以个人为单位）。财务大臣把年收入100万至450万日元的约3,000万人称为“大致的印象”，并在11月19日答辩称，正在研究把开始发放的年收入（下限）定为约56万日元。[5][6]",
-          "when": "法案通过的话从2027年4月开始，2027、2028财年原则上每年一次。首次发放时间尚未确定。法案已于11月6日通过众议院，参议院于11月24日举行了中央公听会。同日6个在野党以文部科学大臣的答辩为由，一致决定暂不参加审议。27日参议院全体会议以赞成120票、反对124票否决了针对文部科学大臣的问责决议案，截至11月27日尚未有表决日程的报道。会期到12月12日。特别委员会预定12月2日恢复审议（11月27日朝野国会对策委员长达成一致）。[1][7][8][26][27][31][9][32]",
+          "when": "法案通过的话从2027年4月开始，2027、2028财年原则上每年一次。首次发放时间尚未确定。法案已于11月6日通过众议院，参议院于11月24日举行了中央公听会。同日6个在野党以文部科学大臣的答辩为由，一致决定暂不参加审议。27日参议院全体会议以赞成120票、反对124票否决了针对文部科学大臣的问责决议案，截至11月27日尚未有表决日程的报道。会期到12月12日。特别委员会已于12月2日恢复审议，朝野双方又于12月4日商定12月7日召开首相出席的委员会。表决日程尚未确定。[1][7][8][26][27][31][9][32][38][39]",
           "how": "由居住地的市区町村认定资格并汇款。已登记公款领取账户的，原则上无需申请。[1]"
         },
         {
@@ -62506,7 +63740,7 @@ module.exports = {
         [
           "2026-12-02",
           "2026年12月2日",
-          "参议院特别委员会预定12月2日恢复质询，参议院自民党和立宪民主党的国会对策委员长于11月27日达成一致；目前已质询约12小时。[32][33]",
+          "参议院特别委员会恢复质询（参议院自民党和立宪民主党的国会对策委员长于11月27日达成一致）；截至11月27日已质询约12小时。[32][33][38]",
           "reported"
         ],
         [
@@ -62514,6 +63748,18 @@ module.exports = {
           "2026年12月3日",
           "燃料补贴的基准价格提高到172日元（10日174日元，17日175日元）。[30]",
           "running"
+        ],
+        [
+          "2026-12-04",
+          "2026年12月4日",
+          "NHK等报道，政府正在协调2029财年起正式实施时每人每年最多约10万日元，每个孩子加约4万日元；双职工夫妇加两个孩子最多每年约28万日元。[35][36][37]",
+          "reported"
+        ],
+        [
+          "2026-12-07",
+          "2026年12月7日",
+          "高市首相出席的参议院特别委员会（12月4日朝野商定：质询6小时，其中首相3小时）；据时事通信报道，首相预计将在会上说明支援金的方针。[39][36]",
+          "reported"
         ],
         [
           "2026-12-12",
@@ -62556,7 +63802,7 @@ module.exports = {
         ],
         [
           "就业者负担减轻支援金的法案什么时候成立？",
-          "目前还不知道。法案正在参议院特别委员会审议。自11月24日起在野党表示暂不参加审议，但27日参议院全体会议以赞成120票、反对124票否决了针对文部科学大臣的问责决议案，执政党打算请在野党尽早恢复审议。截至11月27日，尚未有表决日程的报道。会期于12月12日结束，尚未决定延长。特别委员会预定12月2日恢复审议，参议院自民党和立宪民主党的国会对策委员长已于11月27日达成一致；在野党拒绝了执政党提出的11月30日恢复的方案。目前已质询约12小时，据报道执政党正在考虑延长会期，但尚未决定。[26][28][31][9][32][33][34]"
+          "目前还不知道。法案正在参议院特别委员会审议。自11月24日起在野党表示暂不参加审议，但27日参议院全体会议以赞成120票、反对124票否决了针对文部科学大臣的问责决议案，执政党打算请在野党尽早恢复审议。截至11月27日，尚未有表决日程的报道。会期于12月12日结束，尚未决定延长。特别委员会已于12月2日恢复审议（参议院自民党和立宪民主党的国会对策委员长于11月27日达成一致；在野党拒绝了执政党提出的11月30日恢复的方案）。12月4日双方又商定于12月7日召开由高市首相出席的委员会，质询6小时，其中首相答辩3小时。截至12月5日，表决日程尚未确定。目前已质询约12小时，据报道执政党正在考虑延长会期，但尚未决定。[26][28][31][9][32][33][34][38][39]"
         ],
         [
           "有面向免征居民税家庭的给付吗？",
@@ -62609,7 +63855,7 @@ module.exports = {
       "short": "जापान के भुगतान 2026",
       "eb": "भुगतानों का सार",
       "desc": "जापान में नकद भुगतान कब और कितना? सबको एक जैसा भुगतान तय नहीं। कामगारों का रिलीफ़ पेमेंट, बिजली-गैस छूट, आयकर कटौती और बाक़ी, स्थिति और स्रोत के साथ।",
-      "asOf": "30 नवंबर 2026 तक की जानकारी (रिलीफ़ पेमेंट और ईंधन सब्सिडी 30 नवंबर को, खाने पर कर और बिजली-गैस मदद 26 नवंबर को, बाक़ी मदें 23 नवंबर को जाँची गईं)। नई जानकारी आने पर हम यह पेज अपडेट करते हैं।",
+      "asOf": "5 दिसंबर 2026 तक की जानकारी (रिलीफ़ पेमेंट 5 दिसंबर को, ईंधन सब्सिडी 30 नवंबर को, खाने पर कर और बिजली-गैस मदद 26 नवंबर को, बाक़ी मदें 23 नवंबर को जाँची गईं)। नई जानकारी आने पर हम यह पेज अपडेट करते हैं।",
       "lead": [
         "“अगला भुगतान कब?” और “क्या सबको भुगतान मिलेगा?” का जवाब देने के लिए यह पेज जापान के राष्ट्रीय नकद भुगतान, सहायता भुगतान और सब्सिडी को इन हिस्सों में बाँटता है: तय और लागू, संसद में विधेयक के रूप में, सरकार के विचाराधीन, तय नहीं, और समाप्त। हर मद में रकम, किसे मिलता है, कब, कैसे मिलता है, स्रोत और जाँच की तारीख़ दी गई है।",
         "संक्षेप में: नवंबर 2026 तक सबको एक जैसा नकद भुगतान देने का कोई फ़ैसला नहीं हुआ है। अभी लागू हैं बिजली और शहरी गैस के बिलों पर छूट, पेट्रोल और दूसरे ईंधनों पर सब्सिडी, और साल के अंत के समायोजन में मिलने वाली आयकर कटौती; नकद भुगतान मुख्य रूप से अलग-अलग नगरपालिकाएँ देती हैं। सरकार का नया नकद भुगतान, वर्कर बर्डन रिलीफ़ पेमेंट, एक विधेयक में है जिस पर अभी पार्षद सभा में बहस हो रही है।[17][1][7]"
@@ -62628,7 +63874,7 @@ module.exports = {
         ],
         [
           "अगला राष्ट्रीय भुगतान?",
-          "वर्कर बर्डन रिलीफ़ पेमेंट। विधेयक पार्षद सभा में है; पास होने पर योजना अप्रैल 2027 में शुरू होगी और वित्त वर्ष 2027 और 2028 में साल में एक बार भुगतान होगा। सरकार आधार के रूप में हर व्यक्ति को सालाना अधिकतम लगभग 25,000 येन पर विचार कर रही है। 24 नवंबर से विपक्ष ने फ़िलहाल बहस में हिस्सा न लेने का फ़ैसला किया था, पर 27 नवंबर को पूर्ण सदन ने शिक्षा मंत्री के ख़िलाफ़ निंदा प्रस्ताव पक्ष में 120 और विरोध में 124 मतों से ख़ारिज कर दिया। मतदान की किसी तारीख़ की ख़बर नहीं है। विशेष समिति 2 दिसंबर को बहस फिर शुरू करने वाली है (27 नवंबर को सत्ता और विपक्ष के संसदीय मामलों के प्रमुखों की सहमति)।[1][3][7][26][31][32]",
+          "वर्कर बर्डन रिलीफ़ पेमेंट। विधेयक पार्षद सभा में है; पास होने पर योजना अप्रैल 2027 में शुरू होगी और वित्त वर्ष 2027 और 2028 में साल में एक बार भुगतान होगा। सरकार आधार के रूप में हर व्यक्ति को सालाना अधिकतम लगभग 25,000 येन पर विचार कर रही है। 24 नवंबर से विपक्ष ने फ़िलहाल बहस में हिस्सा न लेने का फ़ैसला किया था, पर 27 नवंबर को पूर्ण सदन ने शिक्षा मंत्री के ख़िलाफ़ निंदा प्रस्ताव पक्ष में 120 और विरोध में 124 मतों से ख़ारिज कर दिया। मतदान की किसी तारीख़ की ख़बर नहीं है। विशेष समिति ने 2 दिसंबर को बहस फिर शुरू की, और 4 दिसंबर को सत्ता और विपक्ष ने 7 दिसंबर को प्रधानमंत्री की मौजूदगी में बैठक पर सहमति दी। मतदान की तारीख़ तय नहीं हुई है।[1][3][7][26][31][32][38][39]",
           "bill"
         ],
         [
@@ -62648,7 +63894,7 @@ module.exports = {
       },
       "openH": "अभी तय नहीं",
       "open": [
-        "वर्कर बर्डन रिलीफ़ पेमेंट का विधेयक पास होगा या नहीं, और अंतिम रकम और आय की सीमाएँ (मंत्रिमंडल के आदेश से तय होंगी)। 24 नवंबर से विपक्ष ने फ़िलहाल बहस में हिस्सा न लेने का फ़ैसला किया था, पर 27 नवंबर को पूर्ण सदन ने शिक्षा मंत्री के ख़िलाफ़ निंदा प्रस्ताव पक्ष में 120 और विरोध में 124 मतों से ख़ारिज कर दिया, और सत्ता पक्ष विपक्ष से जल्द बहस फिर शुरू करने को कहने की योजना बना रहा है। मतदान की किसी तारीख़ की ख़बर नहीं है। संसद का सत्र 12 दिसंबर को ख़त्म होता है, और इसे बढ़ाने का कोई फ़ैसला नहीं हुआ है। विशेष समिति 2 दिसंबर को बहस फिर शुरू करने वाली है; 27 नवंबर को पार्षद सभा में लिबरल डेमोक्रेटिक पार्टी और कॉन्स्टिट्यूशनल डेमोक्रेटिक पार्टी के संसदीय मामलों के प्रमुखों ने इस पर सहमति दी, और विपक्ष ने सत्ता पक्ष के 30 नवंबर से शुरू करने के प्रस्ताव को ठुकरा दिया। अब तक लगभग 12 घंटे सवाल-जवाब हुए हैं, और ख़बरों के मुताबिक़ सत्ता पक्ष सत्र बढ़ाने पर विचार कर रहा है, पर इसका फ़ैसला नहीं हुआ है।[7][26][28][31][9][32][33][34]",
+        "वर्कर बर्डन रिलीफ़ पेमेंट का विधेयक पास होगा या नहीं, और अंतिम रकम और आय की सीमाएँ (मंत्रिमंडल के आदेश से तय होंगी)। 24 नवंबर से विपक्ष ने फ़िलहाल बहस में हिस्सा न लेने का फ़ैसला किया था, पर 27 नवंबर को पूर्ण सदन ने शिक्षा मंत्री के ख़िलाफ़ निंदा प्रस्ताव पक्ष में 120 और विरोध में 124 मतों से ख़ारिज कर दिया, और सत्ता पक्ष विपक्ष से जल्द बहस फिर शुरू करने को कहने की योजना बना रहा है। मतदान की किसी तारीख़ की ख़बर नहीं है। संसद का सत्र 12 दिसंबर को ख़त्म होता है, और इसे बढ़ाने का कोई फ़ैसला नहीं हुआ है। विशेष समिति ने 2 दिसंबर को बहस फिर शुरू की; 27 नवंबर को पार्षद सभा में लिबरल डेमोक्रेटिक पार्टी और कॉन्स्टिट्यूशनल डेमोक्रेटिक पार्टी के संसदीय मामलों के प्रमुखों ने इस पर सहमति दी थी, और विपक्ष ने सत्ता पक्ष के 30 नवंबर से शुरू करने के प्रस्ताव को ठुकरा दिया था। 4 दिसंबर को उन्होंने 7 दिसंबर को प्रधानमंत्री ताकाइची की मौजूदगी में समिति की बैठक पर सहमति दी: 6 घंटे के सवाल-जवाब, जिनमें 3 घंटे प्रधानमंत्री के साथ। 5 दिसंबर तक मतदान की कोई तारीख़ तय नहीं हुई है। अब तक लगभग 12 घंटे सवाल-जवाब हुए हैं, और ख़बरों के मुताबिक़ सत्ता पक्ष सत्र बढ़ाने पर विचार कर रहा है, पर इसका फ़ैसला नहीं हुआ है।[7][26][28][31][9][32][33][34][38][39]",
         "मार्च 2027 की बिजली और गैस खपत के लिए मदद। प्रधानमंत्री ने कहा कि सरकार “हालात को ध्यान से देखकर क़दम पर विचार करेगी”।[12]",
         "ईंधन सब्सिडी कब ख़त्म होगी। दिसंबर में आधार मूल्य 3 तारीख़ को 172 येन, 10 तारीख़ को 174 येन और 17 तारीख़ को 175 येन होगा (अभी 170 येन), पर ख़त्म होने की कोई तारीख़ नहीं बताई गई।[12][13][30]",
         "रिफ़ंडेबल टैक्स क्रेडिट का ढाँचा, जिसे सरकार वित्त वर्ष 2029 में लाना चाहती है।[18]"
@@ -62668,9 +63914,9 @@ module.exports = {
           "id": "wrp",
           "name": "वर्कर बर्डन रिलीफ़ पेमेंट",
           "gist": "कम और मध्यम आय वाले कामगारों को साल में एक बार नकद। विधेयक पार्षद सभा में है; हर व्यक्ति को सालाना अधिकतम लगभग 25,000 येन विचाराधीन।",
-          "amount": "सरकार आधार के रूप में हर व्यक्ति को सालाना अधिकतम लगभग 25,000 येन और 16 साल से कम उम्र के हर बच्चे पर सालाना लगभग 5,000 येन अतिरिक्त पर विचार कर रही है (13 नवंबर का प्रधानमंत्री का जवाब)। पूरी रकम पाने वाले दो बच्चों वाले दंपति को सालाना 60,000 येन मिलेंगे। रकम मंत्रिमंडल के आदेश से तय होगी। वित्त वर्ष 2029 से पूरी योजना के लिए असाही शिंबुन की ख़बर है कि सरकार दोनों कमाने वाले दो बच्चों वाले कुछ दंपतियों को सालाना अधिकतम लगभग 270,000 येन देने पर विचार कर रही है (अभी किसी सरकारी दस्तावेज़ में नहीं)।[3][2][4][29]",
+          "amount": "सरकार आधार के रूप में हर व्यक्ति को सालाना अधिकतम लगभग 25,000 येन और 16 साल से कम उम्र के हर बच्चे पर सालाना लगभग 5,000 येन अतिरिक्त पर विचार कर रही है (13 नवंबर का प्रधानमंत्री का जवाब)। पूरी रकम पाने वाले दो बच्चों वाले दंपति को सालाना 60,000 येन मिलेंगे। रकम मंत्रिमंडल के आदेश से तय होगी। वित्त वर्ष 2029 से पूरी योजना के लिए असाही शिंबुन की ख़बर है कि सरकार दोनों कमाने वाले दो बच्चों वाले कुछ दंपतियों को सालाना अधिकतम लगभग 270,000 येन देने पर विचार कर रही है (अभी किसी सरकारी दस्तावेज़ में नहीं)।[3][2][4][29] 4 दिसंबर की नई ख़बरों (एनएचके और दूसरे) के अनुसार सरकार पूरी योजना में हर व्यक्ति को सालाना अधिकतम लगभग 100,000 येन और हर बच्चे पर सालाना लगभग 40,000 येन की तैयारी कर रही है (दोनों कमाने वाले दो बच्चों वाले दंपति को सालाना अधिकतम लगभग 280,000 येन); 270,000 येन परिवार का कुल था।[35][36][37]",
           "who": "वे लोग जिन्होंने पिछले साल काम करके कमाई की (हर व्यक्ति अलग गिना जाता है)। वित्त मंत्री ने 1 मिलियन से 4.5 मिलियन येन आय वाले लगभग 30 मिलियन लोगों को “मोटी तस्वीर” बताया, और 19 नवंबर को कहा कि लगभग 560,000 येन सालाना आय की निचली सीमा पर विचार हो रहा है।[5][6]",
-          "when": "विधेयक पास हुआ तो अप्रैल 2027 से, सिद्धांत रूप में वित्त वर्ष 2027 और 2028 में एक-एक बार। पहले भुगतान की तारीख़ तय नहीं है। विधेयक 6 नवंबर को प्रतिनिधि सभा से पास हुआ; पार्षद सभा ने 24 नवंबर को केंद्रीय जन सुनवाई की। उसी दिन 6 विपक्षी दलों ने शिक्षा मंत्री के जवाबों का हवाला देकर फ़िलहाल बहस में हिस्सा न लेने का फ़ैसला किया। 27 नवंबर को पूर्ण सदन ने शिक्षा मंत्री के ख़िलाफ़ निंदा प्रस्ताव पक्ष में 120 और विरोध में 124 मतों से ख़ारिज कर दिया, और 27 नवंबर तक मतदान की किसी तारीख़ की ख़बर नहीं है। सत्र 12 दिसंबर को ख़त्म होता है। विशेष समिति 2 दिसंबर को बहस फिर शुरू करने वाली है (27 नवंबर को सत्ता और विपक्ष के संसदीय मामलों के प्रमुखों की सहमति)।[1][7][8][26][27][31][9][32]",
+          "when": "विधेयक पास हुआ तो अप्रैल 2027 से, सिद्धांत रूप में वित्त वर्ष 2027 और 2028 में एक-एक बार। पहले भुगतान की तारीख़ तय नहीं है। विधेयक 6 नवंबर को प्रतिनिधि सभा से पास हुआ; पार्षद सभा ने 24 नवंबर को केंद्रीय जन सुनवाई की। उसी दिन 6 विपक्षी दलों ने शिक्षा मंत्री के जवाबों का हवाला देकर फ़िलहाल बहस में हिस्सा न लेने का फ़ैसला किया। 27 नवंबर को पूर्ण सदन ने शिक्षा मंत्री के ख़िलाफ़ निंदा प्रस्ताव पक्ष में 120 और विरोध में 124 मतों से ख़ारिज कर दिया, और 27 नवंबर तक मतदान की किसी तारीख़ की ख़बर नहीं है। सत्र 12 दिसंबर को ख़त्म होता है। विशेष समिति ने 2 दिसंबर को बहस फिर शुरू की, और 4 दिसंबर को सत्ता और विपक्ष ने 7 दिसंबर को प्रधानमंत्री की मौजूदगी में बैठक पर सहमति दी। मतदान की तारीख़ तय नहीं हुई है।[1][7][8][26][27][31][9][32][38][39]",
           "how": "आपकी नगरपालिका पात्रता प्रमाणित करके खाते में पैसा भेजती है। सार्वजनिक भुगतान प्राप्ति खाता पंजीकृत हो तो सिद्धांत रूप में आवेदन नहीं करना पड़ता।[1]"
         },
         {
@@ -62853,7 +64099,7 @@ module.exports = {
         [
           "2026-12-02",
           "2 दिसंबर 2026",
-          "पार्षद सभा की विशेष समिति 2 दिसंबर को सवाल-जवाब फिर शुरू करने वाली है; 27 नवंबर को लिबरल डेमोक्रेटिक पार्टी और कॉन्स्टिट्यूशनल डेमोक्रेटिक पार्टी के संसदीय मामलों के प्रमुखों ने सहमति दी; अब तक लगभग 12 घंटे हो चुके हैं।[32][33]",
+          "पार्षद सभा की विशेष समिति ने सवाल-जवाब फिर शुरू किए; 27 नवंबर को लिबरल डेमोक्रेटिक पार्टी और कॉन्स्टिट्यूशनल डेमोक्रेटिक पार्टी के संसदीय मामलों के प्रमुखों ने सहमति दी थी; 27 नवंबर तक लगभग 12 घंटे हो चुके थे।[32][33][38]",
           "reported"
         ],
         [
@@ -62861,6 +64107,18 @@ module.exports = {
           "3 दिसंबर 2026",
           "ईंधन सब्सिडी का आधार मूल्य 172 येन (10 दिसंबर को 174 येन, 17 दिसंबर को 175 येन)।[30]",
           "running"
+        ],
+        [
+          "2026-12-04",
+          "4 दिसंबर 2026",
+          "एनएचके और दूसरे मीडिया की ख़बर: सरकार वित्त वर्ष 2029 से पूरी योजना में हर व्यक्ति को सालाना अधिकतम लगभग 100,000 येन और हर बच्चे पर लगभग 40,000 येन अतिरिक्त की तैयारी कर रही है; दोनों कमाने वाले दो बच्चों वाले दंपति को सालाना अधिकतम लगभग 280,000 येन।[35][36][37]",
+          "reported"
+        ],
+        [
+          "2026-12-07",
+          "7 दिसंबर 2026",
+          "प्रधानमंत्री ताकाइची की मौजूदगी में पार्षद सभा की विशेष समिति की बैठक (4 दिसंबर को सहमति: 6 घंटे के सवाल-जवाब, जिनमें 3 घंटे प्रधानमंत्री के साथ); जीजी प्रेस के अनुसार वे वहाँ सहायता भुगतान की योजना समझा सकती हैं।[39][36]",
+          "reported"
         ],
         [
           "2026-12-12",
@@ -62903,7 +64161,7 @@ module.exports = {
         ],
         [
           "वर्कर बर्डन रिलीफ़ पेमेंट का विधेयक कब पास होगा?",
-          "अभी पता नहीं। यह पार्षद सभा की एक विशेष समिति के सामने है। 24 नवंबर से विपक्ष ने फ़िलहाल बहस में हिस्सा न लेने का फ़ैसला किया था, पर 27 नवंबर को पूर्ण सदन ने शिक्षा मंत्री के ख़िलाफ़ निंदा प्रस्ताव पक्ष में 120 और विरोध में 124 मतों से ख़ारिज कर दिया, और सत्ता पक्ष बहस जल्द फिर शुरू कराने को कहने की योजना बना रहा है। 27 नवंबर तक मतदान की किसी तारीख़ की ख़बर नहीं है। सत्र 12 दिसंबर को ख़त्म होता है, और इसे बढ़ाने का कोई फ़ैसला नहीं हुआ है। विशेष समिति 2 दिसंबर को बहस फिर शुरू करने वाली है; 27 नवंबर को पार्षद सभा में लिबरल डेमोक्रेटिक पार्टी और कॉन्स्टिट्यूशनल डेमोक्रेटिक पार्टी के संसदीय मामलों के प्रमुखों ने इस पर सहमति दी, और विपक्ष ने सत्ता पक्ष के 30 नवंबर से शुरू करने के प्रस्ताव को ठुकरा दिया। अब तक लगभग 12 घंटे सवाल-जवाब हुए हैं, और ख़बरों के मुताबिक़ सत्ता पक्ष सत्र बढ़ाने पर विचार कर रहा है, पर इसका फ़ैसला नहीं हुआ है।[26][28][31][9][32][33][34]"
+          "अभी पता नहीं। यह पार्षद सभा की एक विशेष समिति के सामने है। 24 नवंबर से विपक्ष ने फ़िलहाल बहस में हिस्सा न लेने का फ़ैसला किया था, पर 27 नवंबर को पूर्ण सदन ने शिक्षा मंत्री के ख़िलाफ़ निंदा प्रस्ताव पक्ष में 120 और विरोध में 124 मतों से ख़ारिज कर दिया, और सत्ता पक्ष बहस जल्द फिर शुरू कराने को कहने की योजना बना रहा है। 27 नवंबर तक मतदान की किसी तारीख़ की ख़बर नहीं है। सत्र 12 दिसंबर को ख़त्म होता है, और इसे बढ़ाने का कोई फ़ैसला नहीं हुआ है। विशेष समिति ने 2 दिसंबर को बहस फिर शुरू की; 27 नवंबर को पार्षद सभा में लिबरल डेमोक्रेटिक पार्टी और कॉन्स्टिट्यूशनल डेमोक्रेटिक पार्टी के संसदीय मामलों के प्रमुखों ने इस पर सहमति दी थी, और विपक्ष ने सत्ता पक्ष के 30 नवंबर से शुरू करने के प्रस्ताव को ठुकरा दिया था। 4 दिसंबर को उन्होंने 7 दिसंबर को प्रधानमंत्री ताकाइची की मौजूदगी में समिति की बैठक पर सहमति दी: 6 घंटे के सवाल-जवाब, जिनमें 3 घंटे प्रधानमंत्री के साथ। 5 दिसंबर तक मतदान की कोई तारीख़ तय नहीं हुई है। अब तक लगभग 12 घंटे सवाल-जवाब हुए हैं, और ख़बरों के मुताबिक़ सत्ता पक्ष सत्र बढ़ाने पर विचार कर रहा है, पर इसका फ़ैसला नहीं हुआ है।[26][28][31][9][32][33][34][38][39]"
         ],
         [
           "क्या निवासी कर से छूट वाले परिवारों के लिए भुगतान है?",
@@ -62956,7 +64214,7 @@ module.exports = {
       "short": "Ayudas de Japón en 2026",
       "eb": "Resumen de ayudas",
       "desc": "¿Cuándo y cuánto pagan las ayudas en Japón? No hay pago para todos decidido. El pago de alivio para trabajadores, descuentos de luz y gas y más, con fuentes.",
-      "asOf": "Información a 30 de noviembre de 2026 (el pago de alivio y el subsidio a los combustibles comprobados el 30 de noviembre; el impuesto en alimentos y la ayuda de luz y gas, el 26 de noviembre; los demás puntos, el 23 de noviembre). Actualizamos la página cuando hay datos nuevos.",
+      "asOf": "Información a 5 de diciembre de 2026 (el pago de alivio comprobado el 5 de diciembre; el subsidio a los combustibles, el 30 de noviembre; el impuesto en alimentos y la ayuda de luz y gas, el 26 de noviembre; los demás puntos, el 23 de noviembre). Actualizamos la página cuando hay datos nuevos.",
       "lead": [
         "Para responder a «¿cuándo es el próximo pago?» y «¿hay un pago para todos?», esta página reúne los pagos en efectivo, ayudas y subsidios del Estado japonés, separados en decididos y en vigor, en un proyecto de ley ante el Parlamento, en estudio por el Gobierno, sin decidir y terminados. Cada punto da la cuantía, quién lo recibe, cuándo, cómo cobrarlo, sus fuentes y el día en que se comprobó.",
         "En resumen: a noviembre de 2026 no se ha decidido ningún pago en efectivo igual para todos. Lo que está en vigor es un descuento en las facturas de electricidad y gas ciudad, un subsidio a la gasolina y otros combustibles y una rebaja del impuesto sobre la renta que se liquida en el ajuste de fin de año; los pagos en efectivo vienen sobre todo de cada municipio. El nuevo pago del Gobierno, el pago de alivio de cargas para trabajadores, está en un proyecto de ley que debate ahora la Cámara de Consejeros.[17][1][7]"
@@ -62975,7 +64233,7 @@ module.exports = {
         ],
         [
           "¿El próximo pago estatal?",
-          "El pago de alivio de cargas para trabajadores. El proyecto está en la Cámara de Consejeros; si se aprueba, empieza en abril de 2027 y paga una vez al año en los años fiscales 2027 y 2028. El Gobierno estudia una base de hasta unos 25.000 yenes al año por persona. Desde el 24 de noviembre la oposición se niega por ahora a participar en los debates, pero el 27 de noviembre el pleno rechazó la moción de censura contra el ministro de Educación por 124 votos contra 120. No se ha informado de fecha para la votación. La comisión especial retomará los debates el 2 de diciembre, según acordaron el 27 de noviembre los responsables parlamentarios del oficialismo y de la oposición.[1][3][7][26][31][32]",
+          "El pago de alivio de cargas para trabajadores. El proyecto está en la Cámara de Consejeros; si se aprueba, empieza en abril de 2027 y paga una vez al año en los años fiscales 2027 y 2028. El Gobierno estudia una base de hasta unos 25.000 yenes al año por persona. Desde el 24 de noviembre la oposición se niega por ahora a participar en los debates, pero el 27 de noviembre el pleno rechazó la moción de censura contra el ministro de Educación por 124 votos contra 120. No se ha informado de fecha para la votación. La comisión especial retomó los debates el 2 de diciembre, y el 4 de diciembre el oficialismo y la oposición acordaron una sesión con la primera ministra el 7 de diciembre. No hay fecha para la votación.[1][3][7][26][31][32][38][39]",
           "bill"
         ],
         [
@@ -62995,7 +64253,7 @@ module.exports = {
       },
       "openH": "Lo que aún no está decidido",
       "open": [
-        "Si se aprueba el proyecto del pago de alivio para trabajadores, y las cuantías y límites de ingresos definitivos (por decreto). Desde el 24 de noviembre la oposición se niega por ahora a participar en los debates, pero el 27 de noviembre el pleno rechazó la moción de censura contra el ministro de Educación por 124 votos contra 120, y el oficialismo prevé pedir que los debates se reanuden pronto. No se ha informado de fecha para la votación. El periodo de sesiones termina el 12 de diciembre y no se ha decidido ninguna prórroga. La comisión especial retomará los debates el 2 de diciembre, según acordaron el 27 de noviembre los responsables de asuntos parlamentarios del Partido Liberal Democrático y del Partido Democrático Constitucional en la Cámara de Consejeros; la oposición rechazó la propuesta del oficialismo de reanudar el 30 de noviembre. Se habían celebrado unas 12 horas de preguntas, y según la prensa el oficialismo estudia prorrogar el periodo de sesiones, lo que no se ha decidido.[7][26][28][31][9][32][33][34]",
+        "Si se aprueba el proyecto del pago de alivio para trabajadores, y las cuantías y límites de ingresos definitivos (por decreto). Desde el 24 de noviembre la oposición se niega por ahora a participar en los debates, pero el 27 de noviembre el pleno rechazó la moción de censura contra el ministro de Educación por 124 votos contra 120, y el oficialismo prevé pedir que los debates se reanuden pronto. No se ha informado de fecha para la votación. El periodo de sesiones termina el 12 de diciembre y no se ha decidido ninguna prórroga. La comisión especial retomó los debates el 2 de diciembre, según habían acordado el 27 de noviembre los responsables de asuntos parlamentarios del Partido Liberal Democrático y del Partido Democrático Constitucional en la Cámara de Consejeros (la oposición rechazó la propuesta del oficialismo de reanudar el 30 de noviembre). El 4 de diciembre acordaron celebrar el 7 de diciembre una sesión con la primera ministra Takaichi: 6 horas de preguntas, 3 de ellas con la primera ministra. A 5 de diciembre no hay fecha para la votación. Se habían celebrado unas 12 horas de preguntas, y según la prensa el oficialismo estudia prorrogar el periodo de sesiones, lo que no se ha decidido.[7][26][28][31][9][32][33][34][38][39]",
         "La ayuda para el consumo de luz y gas de marzo de 2027. La primera ministra dijo que el Gobierno «estudiará una respuesta tras observar bien la situación».[12]",
         "Cuándo termina el subsidio a los combustibles. En diciembre el precio de referencia sube a 172 yenes el día 3, a 174 el 10 y a 175 el 17 (ahora es de 170), pero no hay fecha de fin.[12][13][30]",
         "El diseño de un crédito fiscal reembolsable, que el Gobierno quiere introducir en el año fiscal 2029.[18]"
@@ -63015,9 +64273,9 @@ module.exports = {
           "id": "wrp",
           "name": "Pago de alivio de cargas para trabajadores",
           "gist": "Dinero una vez al año para trabajadores con ingresos bajos y medios. El proyecto está en la Cámara de Consejeros; se estudian hasta unos 25.000 yenes al año por persona.",
-          "amount": "El Gobierno estudia una base de hasta unos 25.000 yenes al año por persona, más unos 5.000 yenes al año por cada hijo menor de 16 años (respuesta de la primera ministra del 13 de noviembre). Una pareja con dos hijos que cobre el máximo recibiría 60.000 yenes al año. Las cuantías se fijarán por decreto. Para el sistema completo desde el año fiscal 2029, el Asahi Shimbun informa de que el Gobierno estudia hasta unos 270.000 yenes al año para algunas parejas con dos hijos en las que trabajan los dos (aún no figura en ningún documento del Gobierno).[3][2][4][29]",
+          "amount": "El Gobierno estudia una base de hasta unos 25.000 yenes al año por persona, más unos 5.000 yenes al año por cada hijo menor de 16 años (respuesta de la primera ministra del 13 de noviembre). Una pareja con dos hijos que cobre el máximo recibiría 60.000 yenes al año. Las cuantías se fijarán por decreto. Para el sistema completo desde el año fiscal 2029, el Asahi Shimbun informa de que el Gobierno estudia hasta unos 270.000 yenes al año para algunas parejas con dos hijos en las que trabajan los dos (aún no figura en ningún documento del Gobierno).[3][2][4][29] Informaciones más recientes del 4 de diciembre (NHK y otros) dicen que el Gobierno prepara hasta unos 100.000 yenes al año por persona en el sistema completo, más unos 40.000 yenes al año por hijo (hasta unos 280.000 yenes al año para una pareja con dos hijos en la que trabajan los dos); los 270.000 eran un total por hogar.[35][36][37]",
           "who": "Quienes trabajaron y tuvieron ingresos el año anterior (cada persona cuenta por separado). La ministra de Finanzas dio como «imagen aproximada» unos 30 millones de personas con ingresos de 1 a 4,5 millones de yenes, y el 19 de noviembre dijo que se estudia un mínimo de unos 560.000 yenes de ingresos anuales.[5][6]",
-          "when": "Desde abril de 2027 si se aprueba el proyecto, en principio un pago en cada uno de los años fiscales 2027 y 2028. No hay fecha para el primer pago. El proyecto pasó la Cámara de Representantes el 6 de noviembre; la Cámara de Consejeros celebró una audiencia pública central el 24 de noviembre. Ese mismo día 6 partidos de la oposición acordaron no participar por ahora en los debates, por las respuestas del ministro de Educación. El 27 de noviembre el pleno rechazó la moción de censura contra el ministro de Educación por 124 votos contra 120, y a 27 de noviembre no se ha informado de fecha para la votación. El periodo de sesiones termina el 12 de diciembre. La comisión especial retomará los debates el 2 de diciembre, según acordaron el 27 de noviembre los responsables parlamentarios del oficialismo y de la oposición.[1][7][8][26][27][31][9][32]",
+          "when": "Desde abril de 2027 si se aprueba el proyecto, en principio un pago en cada uno de los años fiscales 2027 y 2028. No hay fecha para el primer pago. El proyecto pasó la Cámara de Representantes el 6 de noviembre; la Cámara de Consejeros celebró una audiencia pública central el 24 de noviembre. Ese mismo día 6 partidos de la oposición acordaron no participar por ahora en los debates, por las respuestas del ministro de Educación. El 27 de noviembre el pleno rechazó la moción de censura contra el ministro de Educación por 124 votos contra 120, y a 27 de noviembre no se ha informado de fecha para la votación. El periodo de sesiones termina el 12 de diciembre. La comisión especial retomó los debates el 2 de diciembre, y el 4 de diciembre el oficialismo y la oposición acordaron una sesión con la primera ministra el 7 de diciembre. No hay fecha para la votación.[1][7][8][26][27][31][9][32][38][39]",
           "how": "Tu municipio te reconoce el derecho y te lo ingresa. Si tienes registrada una cuenta para cobros públicos, en principio no hace falta solicitarlo.[1]"
         },
         {
@@ -63200,7 +64458,7 @@ module.exports = {
         [
           "2026-12-02",
           "2 de diciembre de 2026",
-          "La comisión especial de la Cámara de Consejeros retomará las preguntas el 2 de diciembre, según acordaron el 27 de noviembre los responsables de asuntos parlamentarios del Partido Liberal Democrático y del Partido Democrático Constitucional; hasta ahora se han celebrado unas 12 horas.[32][33]",
+          "La comisión especial de la Cámara de Consejeros retoma las preguntas, según habían acordado el 27 de noviembre los responsables de asuntos parlamentarios del Partido Liberal Democrático y del Partido Democrático Constitucional; hasta el 27 de noviembre se habían celebrado unas 12 horas.[32][33][38]",
           "reported"
         ],
         [
@@ -63208,6 +64466,18 @@ module.exports = {
           "3 de diciembre de 2026",
           "El precio de referencia del subsidio a los combustibles sube a 172 yenes (174 el 10 de diciembre y 175 el 17).[30]",
           "running"
+        ],
+        [
+          "2026-12-04",
+          "4 de diciembre de 2026",
+          "NHK y otros medios informan de que el Gobierno prepara hasta unos 100.000 yenes al año por persona, más unos 40.000 por hijo, para el sistema completo desde el año fiscal 2029; hasta unos 280.000 yenes al año para una pareja con dos hijos en la que trabajan los dos.[35][36][37]",
+          "reported"
+        ],
+        [
+          "2026-12-07",
+          "7 de diciembre de 2026",
+          "Sesión de la comisión especial de la Cámara de Consejeros con la primera ministra Takaichi (acordada el 4 de diciembre: 6 horas de preguntas, 3 con la primera ministra); según Jiji Press, se espera que explique allí el plan del pago.[39][36]",
+          "reported"
         ],
         [
           "2026-12-12",
@@ -63250,7 +64520,7 @@ module.exports = {
         ],
         [
           "¿Cuándo se aprobará el proyecto del pago de alivio para trabajadores?",
-          "No se sabe. Está en una comisión especial de la Cámara de Consejeros. Desde el 24 de noviembre la oposición se niega por ahora a participar en los debates, pero el 27 de noviembre el pleno rechazó la moción de censura contra el ministro de Educación por 124 votos contra 120, y el oficialismo prevé pedir que los debates se reanuden pronto. A 27 de noviembre no se ha informado de fecha para la votación. El periodo de sesiones termina el 12 de diciembre y no se ha decidido ninguna prórroga. La comisión especial retomará los debates el 2 de diciembre, según acordaron el 27 de noviembre los responsables de asuntos parlamentarios del Partido Liberal Democrático y del Partido Democrático Constitucional en la Cámara de Consejeros; la oposición rechazó la propuesta del oficialismo de reanudar el 30 de noviembre. Se habían celebrado unas 12 horas de preguntas, y según la prensa el oficialismo estudia prorrogar el periodo de sesiones, lo que no se ha decidido.[26][28][31][9][32][33][34]"
+          "No se sabe. Está en una comisión especial de la Cámara de Consejeros. Desde el 24 de noviembre la oposición se niega por ahora a participar en los debates, pero el 27 de noviembre el pleno rechazó la moción de censura contra el ministro de Educación por 124 votos contra 120, y el oficialismo prevé pedir que los debates se reanuden pronto. A 27 de noviembre no se ha informado de fecha para la votación. El periodo de sesiones termina el 12 de diciembre y no se ha decidido ninguna prórroga. La comisión especial retomó los debates el 2 de diciembre, según habían acordado el 27 de noviembre los responsables de asuntos parlamentarios del Partido Liberal Democrático y del Partido Democrático Constitucional en la Cámara de Consejeros (la oposición rechazó la propuesta del oficialismo de reanudar el 30 de noviembre). El 4 de diciembre acordaron celebrar el 7 de diciembre una sesión con la primera ministra Takaichi: 6 horas de preguntas, 3 de ellas con la primera ministra. A 5 de diciembre no hay fecha para la votación. Se habían celebrado unas 12 horas de preguntas, y según la prensa el oficialismo estudia prorrogar el periodo de sesiones, lo que no se ha decidido.[26][28][31][9][32][33][34][38][39]"
         ],
         [
           "¿Hay un pago para los hogares exentos del impuesto de residentes?",
@@ -63303,7 +64573,7 @@ module.exports = {
       "short": "Japans Leistungen 2026",
       "eb": "Leistungen im Überblick",
       "desc": "Wann und wie viel zahlt Japans Staat? Keine Zahlung für alle beschlossen. Entlastungszahlung für Erwerbstätige, Strom- und Gasrabatt und mehr, mit Quellen.",
-      "asOf": "Stand: 30. November 2026 (Entlastungszahlung und Kraftstoffzuschuss am 30. November geprüft, Lebensmittelsteuer sowie Strom- und Gashilfe am 26. November, die übrigen Punkte am 23. November). Wir aktualisieren die Seite, sobald es Neues gibt.",
+      "asOf": "Stand: 5. Dezember 2026 (Entlastungszahlung am 5. Dezember geprüft, Kraftstoffzuschuss am 30. November, Lebensmittelsteuer sowie Strom- und Gashilfe am 26. November, die übrigen Punkte am 23. November). Wir aktualisieren die Seite, sobald es Neues gibt.",
       "lead": [
         "Um die Fragen „Wann kommt die nächste Zahlung?“ und „Gibt es eine Zahlung für alle?“ zu beantworten, listet diese Seite Japans staatliche Geldleistungen, Hilfszahlungen und Zuschüsse auf, getrennt nach beschlossen und laufend, als Gesetzentwurf im Parlament, von der Regierung geprüft, offen und beendet. Zu jedem Punkt stehen Betrag, Berechtigte, Zeitpunkt, Weg der Auszahlung, Quellen und Prüfdatum.",
         "Kurz gesagt: Stand November 2026 ist keine einheitliche Geldzahlung an alle beschlossen. Laufend sind ein Rabatt auf Strom- und Stadtgasrechnungen, ein Zuschuss auf Benzin und andere Kraftstoffe und eine Senkung der Einkommensteuer, die im Lohnsteuer-Jahresausgleich verrechnet wird; Geld zahlen vor allem einzelne Gemeinden aus. Die neue Geldleistung der Regierung, die Entlastungszahlung für Erwerbstätige, steckt in einem Gesetzentwurf, den das Oberhaus gerade berät.[17][1][7]"
@@ -63322,7 +64592,7 @@ module.exports = {
         ],
         [
           "Die nächste staatliche Zahlung?",
-          "Die Entlastungszahlung für Erwerbstätige. Der Gesetzentwurf liegt im Oberhaus; wird er verabschiedet, startet sie im April 2027 und zahlt in den Fiskaljahren 2027 und 2028 je einmal. Die Regierung prüft als Grundbetrag bis zu etwa 25.000 Yen pro Person und Jahr. Seit dem 24. November beteiligt sich die Opposition vorerst nicht an den Beratungen, doch am 27. November lehnte das Plenum den Tadelsantrag gegen den Bildungsminister mit 124 zu 120 Stimmen ab. Ein Abstimmungstermin ist nicht gemeldet. Der Sonderausschuss soll am 2. Dezember wieder zusammentreten, wie die parlamentarischen Geschäftsführer von Regierung und Opposition am 27. November vereinbarten.[1][3][7][26][31][32]",
+          "Die Entlastungszahlung für Erwerbstätige. Der Gesetzentwurf liegt im Oberhaus; wird er verabschiedet, startet sie im April 2027 und zahlt in den Fiskaljahren 2027 und 2028 je einmal. Die Regierung prüft als Grundbetrag bis zu etwa 25.000 Yen pro Person und Jahr. Seit dem 24. November beteiligt sich die Opposition vorerst nicht an den Beratungen, doch am 27. November lehnte das Plenum den Tadelsantrag gegen den Bildungsminister mit 124 zu 120 Stimmen ab. Ein Abstimmungstermin ist nicht gemeldet. Der Sonderausschuss trat am 2. Dezember wieder zusammen, und am 4. Dezember vereinbarten Regierung und Opposition für den 7. Dezember eine Sitzung mit der Premierministerin. Ein Abstimmungstermin steht nicht fest.[1][3][7][26][31][32][38][39]",
           "bill"
         ],
         [
@@ -63342,7 +64612,7 @@ module.exports = {
       },
       "openH": "Noch nicht entschieden",
       "open": [
-        "Ob der Gesetzentwurf zur Entlastungszahlung verabschiedet wird, und die endgültigen Beträge und Einkommensgrenzen (per Kabinettsverordnung). Seit dem 24. November beteiligt sich die Opposition vorerst nicht an den Beratungen, doch am 27. November lehnte das Plenum den Tadelsantrag gegen den Bildungsminister mit 124 zu 120 Stimmen ab, und die Regierungsseite will darum bitten, die Beratungen bald wieder aufzunehmen. Ein Abstimmungstermin ist nicht gemeldet. Die Sitzungsperiode endet am 12. Dezember, eine Verlängerung ist nicht beschlossen. Der Sonderausschuss soll am 2. Dezember wieder zusammentreten, wie die parlamentarischen Geschäftsführer der Liberaldemokratischen Partei und der Konstitutionell-Demokratischen Partei im Oberhaus am 27. November vereinbarten; die Opposition lehnte den Vorschlag der Regierungsseite ab, schon am 30. November weiterzumachen. Bisher gab es etwa 12 Stunden Befragung, und die Regierungsseite erwägt laut Berichten eine Verlängerung der Sitzungsperiode, die nicht beschlossen ist.[7][26][28][31][9][32][33][34]",
+        "Ob der Gesetzentwurf zur Entlastungszahlung verabschiedet wird, und die endgültigen Beträge und Einkommensgrenzen (per Kabinettsverordnung). Seit dem 24. November beteiligt sich die Opposition vorerst nicht an den Beratungen, doch am 27. November lehnte das Plenum den Tadelsantrag gegen den Bildungsminister mit 124 zu 120 Stimmen ab, und die Regierungsseite will darum bitten, die Beratungen bald wieder aufzunehmen. Ein Abstimmungstermin ist nicht gemeldet. Die Sitzungsperiode endet am 12. Dezember, eine Verlängerung ist nicht beschlossen. Der Sonderausschuss trat am 2. Dezember wieder zusammen, wie die parlamentarischen Geschäftsführer der Liberaldemokratischen Partei und der Konstitutionell-Demokratischen Partei im Oberhaus am 27. November vereinbart hatten (die Opposition lehnte den Vorschlag der Regierungsseite ab, schon am 30. November weiterzumachen). Am 4. Dezember vereinbarten sie für den 7. Dezember eine Sitzung mit Premierministerin Takaichi: 6 Stunden Befragung, 3 davon mit der Premierministerin. Stand 5. Dezember gibt es keinen Abstimmungstermin. Bisher gab es etwa 12 Stunden Befragung, und die Regierungsseite erwägt laut Berichten eine Verlängerung der Sitzungsperiode, die nicht beschlossen ist.[7][26][28][31][9][32][33][34][38][39]",
         "Hilfe für den Strom- und Gasverbrauch im März 2027. Die Premierministerin sagte, man werde „nach genauer Betrachtung der Lage über eine Antwort beraten“.[12]",
         "Wann der Kraftstoffzuschuss endet. Im Dezember steigt der Referenzpreis am 3. auf 172 Yen, am 10. auf 174 Yen und am 17. auf 175 Yen (jetzt 170 Yen), ein Enddatum gibt es nicht.[12][13][30]",
         "Die Ausgestaltung einer erstattungsfähigen Steuergutschrift, die die Regierung im Fiskaljahr 2029 einführen will.[18]"
@@ -63362,9 +64632,9 @@ module.exports = {
           "id": "wrp",
           "name": "Entlastungszahlung für Erwerbstätige",
           "gist": "Einmal im Jahr Geld für Erwerbstätige mit niedrigem und mittlerem Einkommen. Der Entwurf liegt im Oberhaus; geprüft werden bis zu etwa 25.000 Yen pro Person und Jahr.",
-          "amount": "Die Regierung prüft einen Grundbetrag von höchstens etwa 25.000 Yen pro Person und Jahr, dazu etwa 5.000 Yen im Jahr für jedes Kind unter 16 (Antwort der Premierministerin vom 13. November). Ein Paar mit zwei Kindern, das den vollen Betrag erhält, bekäme 60.000 Yen im Jahr. Die Beträge werden per Kabinettsverordnung festgelegt. Für das volle System ab dem Fiskaljahr 2029 berichtet die Asahi Shimbun, die Regierung prüfe bis zu etwa 270.000 Yen im Jahr für manche Doppelverdiener-Paare mit zwei Kindern (noch in keiner Regierungsunterlage).[3][2][4][29]",
+          "amount": "Die Regierung prüft einen Grundbetrag von höchstens etwa 25.000 Yen pro Person und Jahr, dazu etwa 5.000 Yen im Jahr für jedes Kind unter 16 (Antwort der Premierministerin vom 13. November). Ein Paar mit zwei Kindern, das den vollen Betrag erhält, bekäme 60.000 Yen im Jahr. Die Beträge werden per Kabinettsverordnung festgelegt. Für das volle System ab dem Fiskaljahr 2029 berichtet die Asahi Shimbun, die Regierung prüfe bis zu etwa 270.000 Yen im Jahr für manche Doppelverdiener-Paare mit zwei Kindern (noch in keiner Regierungsunterlage).[3][2][4][29] Neuere Berichte vom 4. Dezember (NHK und andere) besagen, die Regierung bereite im vollen System bis zu etwa 100.000 Yen pro Person und Jahr vor, dazu etwa 40.000 Yen pro Kind und Jahr (bis zu etwa 280.000 Yen im Jahr für ein Doppelverdiener-Paar mit zwei Kindern); die 270.000 Yen waren eine Haushaltssumme.[35][36][37]",
           "who": "Wer im Vorjahr gearbeitet und Einkommen erzielt hat (jede Person für sich). Die Finanzministerin nannte etwa 30 Millionen Menschen mit Einkommen von 1 Million bis 4,5 Millionen Yen als „grobes Bild“ und sagte am 19. November, eine Untergrenze von etwa 560.000 Yen Jahreseinkommen werde geprüft.[5][6]",
-          "when": "Ab April 2027, wenn der Entwurf verabschiedet wird, grundsätzlich je eine Zahlung in den Fiskaljahren 2027 und 2028. Ein Termin für die erste Zahlung steht nicht fest. Das Unterhaus stimmte am 6. November zu; das Oberhaus hielt am 24. November eine zentrale öffentliche Anhörung ab. Am selben Tag beschlossen 6 Oppositionsparteien wegen der Antworten des Bildungsministers, sich vorerst nicht an den Beratungen zu beteiligen. Am 27. November lehnte das Plenum den Tadelsantrag gegen den Bildungsminister mit 124 zu 120 Stimmen ab; Stand 27. November ist kein Abstimmungstermin gemeldet. Die Sitzungsperiode endet am 12. Dezember. Der Sonderausschuss soll am 2. Dezember wieder zusammentreten, wie die parlamentarischen Geschäftsführer von Regierung und Opposition am 27. November vereinbarten.[1][7][8][26][27][31][9][32]",
+          "when": "Ab April 2027, wenn der Entwurf verabschiedet wird, grundsätzlich je eine Zahlung in den Fiskaljahren 2027 und 2028. Ein Termin für die erste Zahlung steht nicht fest. Das Unterhaus stimmte am 6. November zu; das Oberhaus hielt am 24. November eine zentrale öffentliche Anhörung ab. Am selben Tag beschlossen 6 Oppositionsparteien wegen der Antworten des Bildungsministers, sich vorerst nicht an den Beratungen zu beteiligen. Am 27. November lehnte das Plenum den Tadelsantrag gegen den Bildungsminister mit 124 zu 120 Stimmen ab; Stand 27. November ist kein Abstimmungstermin gemeldet. Die Sitzungsperiode endet am 12. Dezember. Der Sonderausschuss trat am 2. Dezember wieder zusammen, und am 4. Dezember vereinbarten Regierung und Opposition für den 7. Dezember eine Sitzung mit der Premierministerin. Ein Abstimmungstermin steht nicht fest.[1][7][8][26][27][31][9][32][38][39]",
           "how": "Die Wohngemeinde stellt die Berechtigung fest und überweist. Wer ein Konto für öffentliche Zahlungen registriert hat, muss grundsätzlich keinen Antrag stellen.[1]"
         },
         {
@@ -63547,7 +64817,7 @@ module.exports = {
         [
           "2026-12-02",
           "2. Dezember 2026",
-          "Der Sonderausschuss des Oberhauses soll am 2. Dezember die Befragung wieder aufnehmen, wie die parlamentarischen Geschäftsführer der Liberaldemokratischen Partei und der Konstitutionell-Demokratischen Partei am 27. November vereinbarten; bisher gab es etwa 12 Stunden.[32][33]",
+          "Der Sonderausschuss des Oberhauses nimmt die Befragung wieder auf, wie die parlamentarischen Geschäftsführer der Liberaldemokratischen Partei und der Konstitutionell-Demokratischen Partei am 27. November vereinbart hatten; bis zum 27. November gab es etwa 12 Stunden.[32][33][38]",
           "reported"
         ],
         [
@@ -63555,6 +64825,18 @@ module.exports = {
           "3. Dezember 2026",
           "Der Referenzpreis des Kraftstoffzuschusses steigt auf 172 Yen (am 10. Dezember 174 Yen, am 17. Dezember 175 Yen).[30]",
           "running"
+        ],
+        [
+          "2026-12-04",
+          "4. Dezember 2026",
+          "NHK und andere berichten, die Regierung bereite für das volle System ab dem Fiskaljahr 2029 bis zu etwa 100.000 Yen pro Person und Jahr vor, dazu etwa 40.000 Yen pro Kind; für ein Doppelverdiener-Paar mit zwei Kindern bis zu etwa 280.000 Yen im Jahr.[35][36][37]",
+          "reported"
+        ],
+        [
+          "2026-12-07",
+          "7. Dezember 2026",
+          "Sitzung des Sonderausschusses im Oberhaus mit Premierministerin Takaichi (am 4. Dezember vereinbart: 6 Stunden Befragung, 3 mit der Premierministerin); laut Jiji Press soll sie dort den Plan für die Zahlung erläutern.[39][36]",
+          "reported"
         ],
         [
           "2026-12-12",
@@ -63597,7 +64879,7 @@ module.exports = {
         ],
         [
           "Wann wird der Gesetzentwurf zur Entlastungszahlung verabschiedet?",
-          "Das ist offen. Er liegt einem Sonderausschuss des Oberhauses vor. Seit dem 24. November beteiligt sich die Opposition vorerst nicht an den Beratungen, doch am 27. November lehnte das Plenum den Tadelsantrag gegen den Bildungsminister mit 124 zu 120 Stimmen ab, und die Regierungsseite will darum bitten, die Beratungen bald wieder aufzunehmen. Stand 27. November ist kein Abstimmungstermin gemeldet. Die Sitzungsperiode endet am 12. Dezember, eine Verlängerung ist nicht beschlossen. Der Sonderausschuss soll am 2. Dezember wieder zusammentreten, wie die parlamentarischen Geschäftsführer der Liberaldemokratischen Partei und der Konstitutionell-Demokratischen Partei im Oberhaus am 27. November vereinbarten; die Opposition lehnte den Vorschlag der Regierungsseite ab, schon am 30. November weiterzumachen. Bisher gab es etwa 12 Stunden Befragung, und die Regierungsseite erwägt laut Berichten eine Verlängerung der Sitzungsperiode, die nicht beschlossen ist.[26][28][31][9][32][33][34]"
+          "Das ist offen. Er liegt einem Sonderausschuss des Oberhauses vor. Seit dem 24. November beteiligt sich die Opposition vorerst nicht an den Beratungen, doch am 27. November lehnte das Plenum den Tadelsantrag gegen den Bildungsminister mit 124 zu 120 Stimmen ab, und die Regierungsseite will darum bitten, die Beratungen bald wieder aufzunehmen. Stand 27. November ist kein Abstimmungstermin gemeldet. Die Sitzungsperiode endet am 12. Dezember, eine Verlängerung ist nicht beschlossen. Der Sonderausschuss trat am 2. Dezember wieder zusammen, wie die parlamentarischen Geschäftsführer der Liberaldemokratischen Partei und der Konstitutionell-Demokratischen Partei im Oberhaus am 27. November vereinbart hatten (die Opposition lehnte den Vorschlag der Regierungsseite ab, schon am 30. November weiterzumachen). Am 4. Dezember vereinbarten sie für den 7. Dezember eine Sitzung mit Premierministerin Takaichi: 6 Stunden Befragung, 3 davon mit der Premierministerin. Stand 5. Dezember gibt es keinen Abstimmungstermin. Bisher gab es etwa 12 Stunden Befragung, und die Regierungsseite erwägt laut Berichten eine Verlängerung der Sitzungsperiode, die nicht beschlossen ist.[26][28][31][9][32][33][34][38][39]"
         ],
         [
           "Gibt es eine Zahlung für von der Einwohnersteuer befreite Haushalte?",
@@ -63650,7 +64932,7 @@ module.exports = {
       "short": "إعانات اليابان في 2026",
       "eb": "ملخص الإعانات",
       "desc": "متى تُصرف الإعانات النقدية في اليابان وكم تبلغ؟ لا دفعة للجميع حتى الآن. دفعة تخفيف العبء عن العاملين وخصم الكهرباء والغاز وغيرها، مع الحالة والمصادر.",
-      "asOf": "المعلومات حتى 30 نوفمبر 2026 (رُوجعت دفعة تخفيف العبء ودعم الوقود في 30 نوفمبر، وضريبة الغذاء ودعم الكهرباء والغاز في 26 نوفمبر، وبقية البنود في 23 نوفمبر). نحدّث الصفحة كلما ظهرت وقائع جديدة.",
+      "asOf": "المعلومات حتى 5 ديسمبر 2026 (رُوجعت دفعة تخفيف العبء في 5 ديسمبر، ودعم الوقود في 30 نوفمبر، وضريبة الغذاء ودعم الكهرباء والغاز في 26 نوفمبر، وبقية البنود في 23 نوفمبر). نحدّث الصفحة كلما ظهرت وقائع جديدة.",
       "lead": [
         "للإجابة عن سؤالَي «متى الدفعة القادمة؟» و«هل هناك دفعة للجميع؟» تجمع هذه الصفحة المدفوعات النقدية والإعانات والدعم الذي تقدمه الحكومة اليابانية، مقسّمة إلى: ما حُسم ويُطبَّق، وما في مشروع قانون أمام البرلمان، وما تدرسه الحكومة، وما لم يُحسم، وما انتهى. ولكل بند المبلغ ومن يستحقه ومتى وكيف يُصرف ومصادره ويوم مراجعته.",
         "باختصار: حتى نوفمبر 2026 لم يُتخذ قرار بأي دفعة نقدية موحدة للجميع. المطبَّق الآن هو خصم على فواتير الكهرباء وغاز المدن، ودعم للبنزين وأنواع الوقود الأخرى، وخفض لضريبة الدخل يُسوّى في التسوية الضريبية آخر العام؛ أما المدفوعات النقدية فتأتي أساسًا من البلديات كلٌّ على حدة. والدفعة النقدية الجديدة للحكومة، أي دفعة تخفيف العبء عن العاملين، واردة في مشروع قانون يناقشه مجلس المستشارين الآن.[17][1][7]"
@@ -63669,7 +64951,7 @@ module.exports = {
         ],
         [
           "الدفعة الحكومية القادمة؟",
-          "دفعة تخفيف العبء عن العاملين. مشروع القانون أمام مجلس المستشارين؛ وإذا أُقرّ يبدأ النظام في أبريل 2027 ويُصرف مرة في السنة في السنتين الماليتين 2027 و2028. وتدرس الحكومة مبلغًا أساسيًا يصل إلى نحو 25,000 ين سنويًا للفرد. وكانت المعارضة قررت منذ 24 نوفمبر عدم المشاركة في المداولات في الوقت الحالي، لكن الجلسة العامة رفضت في 27 نوفمبر مشروع قرار اللوم ضد وزير التعليم بأغلبية 124 صوتًا مقابل 120. ولم يُعلن موعد للتصويت. ومن المقرر أن تستأنف اللجنة الخاصة عملها في 2 ديسمبر، بعد اتفاق مسؤولي الشؤون البرلمانية في الأغلبية والمعارضة في 27 نوفمبر.[1][3][7][26][31][32]",
+          "دفعة تخفيف العبء عن العاملين. مشروع القانون أمام مجلس المستشارين؛ وإذا أُقرّ يبدأ النظام في أبريل 2027 ويُصرف مرة في السنة في السنتين الماليتين 2027 و2028. وتدرس الحكومة مبلغًا أساسيًا يصل إلى نحو 25,000 ين سنويًا للفرد. وكانت المعارضة قررت منذ 24 نوفمبر عدم المشاركة في المداولات في الوقت الحالي، لكن الجلسة العامة رفضت في 27 نوفمبر مشروع قرار اللوم ضد وزير التعليم بأغلبية 124 صوتًا مقابل 120. ولم يُعلن موعد للتصويت. واستأنفت اللجنة الخاصة عملها في 2 ديسمبر، وفي 4 ديسمبر اتفقت الأغلبية والمعارضة على جلسة بحضور رئيسة الوزراء في 7 ديسمبر. ولم يُحدَّد موعد للتصويت.[1][3][7][26][31][32][38][39]",
           "bill"
         ],
         [
@@ -63689,7 +64971,7 @@ module.exports = {
       },
       "openH": "ما لم يُحسم بعد",
       "open": [
-        "هل يُقرّ مشروع قانون دفعة تخفيف العبء عن العاملين، والمبالغ وحدود الدخل النهائية (بمرسوم حكومي). وكانت المعارضة قررت منذ 24 نوفمبر عدم المشاركة في المداولات في الوقت الحالي، لكن الجلسة العامة رفضت في 27 نوفمبر مشروع قرار اللوم ضد وزير التعليم بأغلبية 124 صوتًا مقابل 120، وتعتزم الأغلبية الحاكمة مطالبة المعارضة باستئناف المداولات سريعًا. ولم يُعلن موعد للتصويت. وتنتهي الدورة البرلمانية في 12 ديسمبر، ولم يُقرَّر تمديدها. ومن المقرر أن تستأنف اللجنة الخاصة عملها في 2 ديسمبر، بعد أن اتفق مسؤولا الشؤون البرلمانية في الحزب الليبرالي الديمقراطي والحزب الدستوري الديمقراطي في مجلس المستشارين على ذلك في 27 نوفمبر؛ ورفضت المعارضة اقتراح الأغلبية الحاكمة الاستئناف في 30 نوفمبر. وقد عُقدت نحو 12 ساعة من الأسئلة حتى الآن، وتفيد التقارير بأن الأغلبية الحاكمة تدرس تمديد الدورة، ولم يُقرَّر ذلك.[7][26][28][31][9][32][33][34]",
+        "هل يُقرّ مشروع قانون دفعة تخفيف العبء عن العاملين، والمبالغ وحدود الدخل النهائية (بمرسوم حكومي). وكانت المعارضة قررت منذ 24 نوفمبر عدم المشاركة في المداولات في الوقت الحالي، لكن الجلسة العامة رفضت في 27 نوفمبر مشروع قرار اللوم ضد وزير التعليم بأغلبية 124 صوتًا مقابل 120، وتعتزم الأغلبية الحاكمة مطالبة المعارضة باستئناف المداولات سريعًا. ولم يُعلن موعد للتصويت. وتنتهي الدورة البرلمانية في 12 ديسمبر، ولم يُقرَّر تمديدها. واستأنفت اللجنة الخاصة عملها في 2 ديسمبر، بعد أن اتفق مسؤولا الشؤون البرلمانية في الحزب الليبرالي الديمقراطي والحزب الدستوري الديمقراطي في مجلس المستشارين على ذلك في 27 نوفمبر (ورفضت المعارضة اقتراح الأغلبية الحاكمة الاستئناف في 30 نوفمبر). وفي 4 ديسمبر اتفقا على عقد جلسة بحضور رئيسة الوزراء تاكايتشي في 7 ديسمبر: 6 ساعات من الأسئلة، منها 3 ساعات مع رئيسة الوزراء. وحتى 5 ديسمبر لم يُحدَّد موعد للتصويت. وقد عُقدت نحو 12 ساعة من الأسئلة حتى الآن، وتفيد التقارير بأن الأغلبية الحاكمة تدرس تمديد الدورة، ولم يُقرَّر ذلك.[7][26][28][31][9][32][33][34][38][39]",
         "الدعم لاستهلاك الكهرباء والغاز في مارس 2027. وقالت رئيسة الوزراء إن الحكومة «ستدرس الاستجابة بعد تقدير الأوضاع بعناية».[12]",
         "متى ينتهي دعم الوقود. في ديسمبر يرتفع السعر المرجعي إلى 172 ين في اليوم 3، و174 ين في اليوم 10، و175 ين في اليوم 17 (وهو الآن 170 ين)، لكن لم يُعلن موعد للانتهاء.[12][13][30]",
         "تصميم الائتمان الضريبي القابل للاسترداد، الذي تريد الحكومة تطبيقه في السنة المالية 2029.[18]"
@@ -63709,9 +64991,9 @@ module.exports = {
           "id": "wrp",
           "name": "دفعة تخفيف العبء عن العاملين",
           "gist": "مبلغ نقدي مرة في السنة للعاملين من ذوي الدخل المنخفض والمتوسط. المشروع أمام مجلس المستشارين، ويُدرس ما يصل إلى نحو 25,000 ين سنويًا للفرد.",
-          "amount": "تدرس الحكومة مبلغًا أساسيًا يصل إلى نحو 25,000 ين سنويًا للفرد، مع نحو 5,000 ين سنويًا إضافية لكل طفل دون 16 عامًا (جواب رئيسة الوزراء في 13 نوفمبر). والزوجان مع طفلين، إذا حصلا على المبلغ كاملًا، ينالان 60,000 ين سنويًا. وستُحدَّد المبالغ بمرسوم حكومي. وبالنسبة إلى النظام الكامل ابتداءً من السنة المالية 2029، تفيد صحيفة أساهي بأن الحكومة تدرس ما يصل إلى نحو 270,000 ين سنويًا لبعض الأزواج العاملين كليهما ولديهم طفلان (ولا يرد ذلك بعد في أي وثيقة حكومية).[3][2][4][29]",
+          "amount": "تدرس الحكومة مبلغًا أساسيًا يصل إلى نحو 25,000 ين سنويًا للفرد، مع نحو 5,000 ين سنويًا إضافية لكل طفل دون 16 عامًا (جواب رئيسة الوزراء في 13 نوفمبر). والزوجان مع طفلين، إذا حصلا على المبلغ كاملًا، ينالان 60,000 ين سنويًا. وستُحدَّد المبالغ بمرسوم حكومي. وبالنسبة إلى النظام الكامل ابتداءً من السنة المالية 2029، تفيد صحيفة أساهي بأن الحكومة تدرس ما يصل إلى نحو 270,000 ين سنويًا لبعض الأزواج العاملين كليهما ولديهم طفلان (ولا يرد ذلك بعد في أي وثيقة حكومية).[3][2][4][29] وتفيد تقارير أحدث بتاريخ 4 ديسمبر (هيئة الإذاعة اليابانية وغيرها) بأن الحكومة تعدّ في النظام الكامل ما يصل إلى نحو 100,000 ين سنويًا للفرد، مع نحو 40,000 ين سنويًا لكل طفل (ما يصل إلى نحو 280,000 ين سنويًا لزوجين عاملين كليهما ولديهما طفلان)؛ وكانت الـ270,000 ين مجموعًا للأسرة.[35][36][37]",
           "who": "من عمل وكسب دخلًا في السنة السابقة (كل فرد على حدة). وقدّم وزير المالية نحو 30 مليون شخص بدخل من مليون إلى 4.5 ملايين ين بوصفه «التصور التقريبي»، وقال في 19 نوفمبر إن حدًا أدنى بنحو 560,000 ين من الدخل السنوي قيد الدراسة.[5][6]",
-          "when": "من أبريل 2027 إذا أُقرّ المشروع، ومن حيث المبدأ دفعة واحدة في كل من السنتين الماليتين 2027 و2028. ولم يُحدَّد موعد الدفعة الأولى. وقد أقرّ مجلس النواب المشروع في 6 نوفمبر، وعقد مجلس المستشارين جلسة استماع عامة مركزية في 24 نوفمبر. وفي اليوم نفسه اتفقت 6 أحزاب معارضة على عدم المشاركة في المداولات في الوقت الحالي بسبب أجوبة وزير التعليم. ورفضت الجلسة العامة في 27 نوفمبر مشروع قرار اللوم ضد وزير التعليم بأغلبية 124 صوتًا مقابل 120، وحتى 27 نوفمبر لم يُعلن موعد للتصويت. وتنتهي الدورة في 12 ديسمبر. ومن المقرر أن تستأنف اللجنة الخاصة عملها في 2 ديسمبر، بعد اتفاق مسؤولي الشؤون البرلمانية في الأغلبية والمعارضة في 27 نوفمبر.[1][7][8][26][27][31][9][32]",
+          "when": "من أبريل 2027 إذا أُقرّ المشروع، ومن حيث المبدأ دفعة واحدة في كل من السنتين الماليتين 2027 و2028. ولم يُحدَّد موعد الدفعة الأولى. وقد أقرّ مجلس النواب المشروع في 6 نوفمبر، وعقد مجلس المستشارين جلسة استماع عامة مركزية في 24 نوفمبر. وفي اليوم نفسه اتفقت 6 أحزاب معارضة على عدم المشاركة في المداولات في الوقت الحالي بسبب أجوبة وزير التعليم. ورفضت الجلسة العامة في 27 نوفمبر مشروع قرار اللوم ضد وزير التعليم بأغلبية 124 صوتًا مقابل 120، وحتى 27 نوفمبر لم يُعلن موعد للتصويت. وتنتهي الدورة في 12 ديسمبر. واستأنفت اللجنة الخاصة عملها في 2 ديسمبر، وفي 4 ديسمبر اتفقت الأغلبية والمعارضة على جلسة بحضور رئيسة الوزراء في 7 ديسمبر. ولم يُحدَّد موعد للتصويت.[1][7][8][26][27][31][9][32][38][39]",
           "how": "تتحقق البلدية التي تسكن فيها من استحقاقك وتحوّل المبلغ. وإذا سجّلت حسابًا لاستلام الأموال العامة فلا حاجة من حيث المبدأ إلى تقديم طلب.[1]"
         },
         {
@@ -63894,7 +65176,7 @@ module.exports = {
         [
           "2026-12-02",
           "2 ديسمبر 2026",
-          "من المقرر أن تستأنف اللجنة الخاصة في مجلس المستشارين الأسئلة في 2 ديسمبر، بعد أن اتفق مسؤولا الشؤون البرلمانية في الحزب الليبرالي الديمقراطي والحزب الدستوري الديمقراطي في 27 نوفمبر؛ وقد عُقدت نحو 12 ساعة حتى الآن.[32][33]",
+          "تستأنف اللجنة الخاصة في مجلس المستشارين الأسئلة، بعد أن اتفق مسؤولا الشؤون البرلمانية في الحزب الليبرالي الديمقراطي والحزب الدستوري الديمقراطي في 27 نوفمبر؛ وقد عُقدت نحو 12 ساعة حتى 27 نوفمبر.[32][33][38]",
           "reported"
         ],
         [
@@ -63902,6 +65184,18 @@ module.exports = {
           "3 ديسمبر 2026",
           "يرتفع السعر المرجعي لدعم الوقود إلى 172 ين (174 ين في 10 ديسمبر، و175 ين في 17 ديسمبر).[30]",
           "running"
+        ],
+        [
+          "2026-12-04",
+          "4 ديسمبر 2026",
+          "تفيد هيئة الإذاعة اليابانية ووسائل أخرى بأن الحكومة تعدّ للنظام الكامل ابتداءً من السنة المالية 2029 ما يصل إلى نحو 100,000 ين سنويًا للفرد، مع نحو 40,000 ين لكل طفل؛ أي ما يصل إلى نحو 280,000 ين سنويًا لزوجين عاملين كليهما ولديهما طفلان.[35][36][37]",
+          "reported"
+        ],
+        [
+          "2026-12-07",
+          "7 ديسمبر 2026",
+          "جلسة للجنة الخاصة في مجلس المستشارين بحضور رئيسة الوزراء تاكايتشي (اتُّفق عليها في 4 ديسمبر: 6 ساعات من الأسئلة، منها 3 مع رئيسة الوزراء)؛ وبحسب وكالة جيجي يُتوقع أن تشرح خطة الدفعة فيها.[39][36]",
+          "reported"
         ],
         [
           "2026-12-12",
@@ -63944,7 +65238,7 @@ module.exports = {
         ],
         [
           "متى يُقرّ مشروع قانون دفعة تخفيف العبء عن العاملين؟",
-          "لا يُعرف بعد. فهو أمام لجنة خاصة في مجلس المستشارين. وكانت المعارضة قررت منذ 24 نوفمبر عدم المشاركة في المداولات في الوقت الحالي، لكن الجلسة العامة رفضت في 27 نوفمبر مشروع قرار اللوم ضد وزير التعليم بأغلبية 124 صوتًا مقابل 120، وتعتزم الأغلبية الحاكمة مطالبة المعارضة باستئناف المداولات سريعًا. وحتى 27 نوفمبر لم يُعلن موعد للتصويت. وتنتهي الدورة في 12 ديسمبر، ولم يُقرَّر تمديدها. ومن المقرر أن تستأنف اللجنة الخاصة عملها في 2 ديسمبر، بعد أن اتفق مسؤولا الشؤون البرلمانية في الحزب الليبرالي الديمقراطي والحزب الدستوري الديمقراطي في مجلس المستشارين على ذلك في 27 نوفمبر؛ ورفضت المعارضة اقتراح الأغلبية الحاكمة الاستئناف في 30 نوفمبر. وقد عُقدت نحو 12 ساعة من الأسئلة حتى الآن، وتفيد التقارير بأن الأغلبية الحاكمة تدرس تمديد الدورة، ولم يُقرَّر ذلك.[26][28][31][9][32][33][34]"
+          "لا يُعرف بعد. فهو أمام لجنة خاصة في مجلس المستشارين. وكانت المعارضة قررت منذ 24 نوفمبر عدم المشاركة في المداولات في الوقت الحالي، لكن الجلسة العامة رفضت في 27 نوفمبر مشروع قرار اللوم ضد وزير التعليم بأغلبية 124 صوتًا مقابل 120، وتعتزم الأغلبية الحاكمة مطالبة المعارضة باستئناف المداولات سريعًا. وحتى 27 نوفمبر لم يُعلن موعد للتصويت. وتنتهي الدورة في 12 ديسمبر، ولم يُقرَّر تمديدها. واستأنفت اللجنة الخاصة عملها في 2 ديسمبر، بعد أن اتفق مسؤولا الشؤون البرلمانية في الحزب الليبرالي الديمقراطي والحزب الدستوري الديمقراطي في مجلس المستشارين على ذلك في 27 نوفمبر (ورفضت المعارضة اقتراح الأغلبية الحاكمة الاستئناف في 30 نوفمبر). وفي 4 ديسمبر اتفقا على عقد جلسة بحضور رئيسة الوزراء تاكايتشي في 7 ديسمبر: 6 ساعات من الأسئلة، منها 3 ساعات مع رئيسة الوزراء. وحتى 5 ديسمبر لم يُحدَّد موعد للتصويت. وقد عُقدت نحو 12 ساعة من الأسئلة حتى الآن، وتفيد التقارير بأن الأغلبية الحاكمة تدرس تمديد الدورة، ولم يُقرَّر ذلك.[26][28][31][9][32][33][34][38][39]"
         ],
         [
           "هل هناك دفعة للأسر المعفاة من ضريبة السكان؟",

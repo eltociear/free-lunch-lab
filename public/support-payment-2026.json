@@ -1,0 +1,305 @@
+{
+  "name": "Free Lunch Lab: Japan’s ‘up to ¥100,000 a year’ support payment and a basic income: the figures",
+  "description": "The figures behind the essay on the reported ‘up to about ¥100,000 a year per person’ for Japan’s income-linked support payment from FY2029: the reports of 4 December, the earlier ¥270,000 and ¥2.7 trillion, the first-stage amounts, the pension recipients’ support payment, population, the 2020 payment, Finland and the BIEN definition, each with its source, date and status.",
+  "source": "https://neteru-nyukin.eltociear.workers.dev/essays/support-payment-100000-yen-vs-basic-income/",
+  "repository": "https://github.com/eltociear/free-lunch-lab",
+  "license": "CC BY 4.0 (figures from the Japanese government, Diet, research and news sources named in each entry)",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "about": "Figures behind the data essay support-payment-100000-yen-vs-basic-income (the reported 'up to about ¥100,000 a year per person' for the full Worker Burden Relief Payment from FY2029: what it means a month, how it relates to the earlier reports, and how close it comes to a basic income). Each fact gives its value, the date or period it refers to, the source and the day it was checked; facts about the Worker Burden Relief Payment carry the status used in worker-relief-2026.json (decided: in the bill or government documents; considering: the government said in the Diet that it is considering it; reported: reported by the press; open: not decided) and name the fact there under 'wrp', and build.js checks that value, source and status are the same. build.js checks that every language of the essay carries the digits listed under 'digits' (any one of the alternatives in a nested list), and recomputes the monthly amount of ¥100,000 a year, the reported couple-with-two-children maximum from the per-person and per-child amounts (and warns if they differ), its monthly amount, how many times the first-stage amounts the full-scheme amounts are, the pension support payment a year and the full-scheme maximum against it, the share of residents the reported 34 million people are, what 34 million people at the maximum would cost, the cost of ¥100,000 a year for every resident and how many years of the earlier ¥2.7 trillion that equals, a ¥10,000-a-month basic income for every resident and the monthly full-scheme maximum as a share of it, and the Finnish experiment's payment a year.",
+  "essay": "support-payment-100000-yen-vs-basic-income",
+  "retrieved": "2026-12-05",
+  "facts": [
+    {
+      "id": "fullMax",
+      "wrp": "fullSchemeMaxPerPerson",
+      "status": "reported",
+      "value": 100000,
+      "unit": "yen per person per year, maximum (about), in the full scheme from FY2029, when the food consumption tax returns to 8%",
+      "date": "2026-12-04",
+      "note": "NHK, 4 Dec 2026 16:18 (updated 19:29): the government is arranging to set the payment at 'up to about ¥100,000 a year per person' when the scheme is fully introduced from FY2029; the same per-person figure in Nikkei (4 Dec, 17:57), Nippon TV (4 Dec, citing several government officials), TBS (4 Dec, exclusive), Jiji Press (5 Dec) and FNN (5 Dec); every report says per person (1人あたり), none gives a per-household figure except the couple-with-two-children example; not in any government document; amounts are set by Cabinet order after the bill passes",
+      "source": "https://news.web.nhk/newsweb/na/nd-20261204de86338",
+      "asOf": "2026-12-05",
+      "digits": [
+        [
+          "100000",
+          "10"
+        ],
+        "2029"
+      ]
+    },
+    {
+      "id": "fullChild",
+      "wrp": "fullSchemePerChild",
+      "status": "reported",
+      "value": 40000,
+      "unit": "yen per child per year added (about), full scheme from FY2029 (children under 19 in the full scheme per the bill)",
+      "date": "2026-12-04",
+      "note": "Jiji Press (5 Dec 2026, 08:02), Nikkei, TBS and FNN: about ¥40,000 per child; Jiji also says the government expects about 30-odd million recipients and a budget in the upper ¥2 trillion range, that the funding has not been shown, and that the Prime Minister is expected to explain the plan in the upper house special committee on 7 December",
+      "source": "https://www.jiji.com/jc/article?k=2026120404304&g=eco",
+      "asOf": "2026-12-05",
+      "digits": [
+        [
+          "40000",
+          "4"
+        ]
+      ]
+    },
+    {
+      "id": "fullCouple",
+      "wrp": "fullSchemeCoupleTwoKids",
+      "status": "reported",
+      "value": 280000,
+      "unit": "yen per year, maximum (about) for a dual-earner couple with two children in the full scheme",
+      "date": "2026-12-04",
+      "note": "Nikkei, 4 Dec 2026: 'up to about ¥280,000 a year for a dual-earner couple with two children' (Jiji Press, 5 Dec: the same); equal to 2 x ¥100,000 + 2 x ¥40,000; the Asahi Shimbun had reported about ¥270,000 for some such households on 24 Nov (wrpFullMax)",
+      "source": "https://www.nikkei.com/article/DGXZQOUA0489K0U6A201C2000000/",
+      "asOf": "2026-12-05",
+      "digits": [
+        [
+          "280000",
+          "28"
+        ]
+      ]
+    },
+    {
+      "id": "fullCeiling",
+      "wrp": "fullSchemeCeiling",
+      "status": "reported",
+      "value": 4800000,
+      "twoKids": [
+        5600000,
+        6400000
+      ],
+      "unit": "yen annual income, upper limit (about) in the full scheme; raised for people with dependent children: for two children ¥5.6 million in the first stage and ¥6.4 million in the full scheme",
+      "date": "2026-12-04",
+      "note": "TBS (4 Dec 2026, 11:38, updated 16:46, exclusive); Nikkei and Jiji Press: payments start at an annual income of about ¥560,000 (where employment insurance premiums begin) and end at about ¥4.8 million, about the average annual income; the reports do not say whether the limit is tested on the individual's or the household's income",
+      "source": "https://news.yahoo.co.jp/articles/7128fcb9510d4d0e3717cce79529bf60f0c6fa65",
+      "asOf": "2026-12-05",
+      "digits": [
+        [
+          "4800000",
+          "480",
+          "48"
+        ],
+        [
+          "6400000",
+          "640",
+          "64"
+        ]
+      ]
+    },
+    {
+      "id": "fullPeople",
+      "wrp": "fullSchemePeople",
+      "status": "reported",
+      "value": 34000000,
+      "share": 60,
+      "unit": "people (about) receiving the full scheme, about 60% of people in work; budget in the upper ¥2 trillion range a year (2兆円台後半)",
+      "date": "2026-12-04",
+      "note": "Nippon TV (4 Dec 2026, 19:09), citing several government officials: about 34 million people, about 60% of workers, budget in the upper ¥2 trillion range a year; TBS the same; Jiji Press: 'thirty-odd million' and the upper ¥2 trillion range; no exact cost given",
+      "source": "https://news.yahoo.co.jp/articles/eda6231213c161fbe2504883cdd0da574f04ea15",
+      "asOf": "2026-12-05",
+      "digits": [
+        [
+          "34000000",
+          "3400",
+          "34"
+        ],
+        [
+          "60",
+          "6"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFullMax",
+      "wrp": "fullSchemeMax",
+      "status": "reported",
+      "value": 270000,
+      "unit": "yen per year, maximum for some dual-earner couples with two children in the full scheme from FY2029 (plan under consideration in the government)",
+      "date": "2026-11-24",
+      "note": "the earlier report (Asahi Shimbun, 24 Nov 2026), a household total; it gave no per-person breakdown",
+      "source": "https://news.yahoo.co.jp/articles/a230baefbc16dfb47d2a46bae9ac8b364c997e1c",
+      "asOf": "2026-12-05",
+      "digits": [
+        [
+          "270000",
+          "27"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFullCost",
+      "wrp": "fullSchemeCost",
+      "status": "reported",
+      "value": 2700000000000,
+      "unit": "yen a year, scale of the full scheme seen as needed within the government (about)",
+      "date": "2026-11-24",
+      "note": "the earlier report (Asahi Shimbun, 24 Nov 2026); it lies within the upper ¥2 trillion range reported on 4 December",
+      "source": "https://news.yahoo.co.jp/articles/a230baefbc16dfb47d2a46bae9ac8b364c997e1c",
+      "asOf": "2026-12-05",
+      "digits": [
+        [
+          "2700000000000",
+          "27"
+        ]
+      ]
+    },
+    {
+      "id": "wrpMax",
+      "wrp": "maxPerWorker",
+      "status": "considering",
+      "value": 25000,
+      "unit": "yen per person per year, maximum ('support base amount'), FY2027-28",
+      "date": "2026-11-13",
+      "source": "https://www.jiji.com/jc/article?k=2026111300707&g=pol",
+      "asOf": "2026-12-05",
+      "digits": [
+        [
+          "25000"
+        ]
+      ]
+    },
+    {
+      "id": "wrpChild",
+      "wrp": "perChild",
+      "status": "considering",
+      "value": 5000,
+      "unit": "yen per child under 16 per year, FY2027-28",
+      "date": "2026-11-13",
+      "source": "https://www.tokyo-np.co.jp/article/527904",
+      "asOf": "2026-12-05",
+      "digits": [
+        [
+          "5000"
+        ],
+        "16"
+      ]
+    },
+    {
+      "id": "wrpCouple",
+      "wrp": "coupleTwoKids",
+      "status": "considering",
+      "value": 60000,
+      "unit": "yen per year, maximum for a couple with two children",
+      "date": "2026-11-13",
+      "source": "https://www.tokyo-np.co.jp/article/527998",
+      "asOf": "2026-12-05",
+      "digits": [
+        [
+          "60000",
+          "6"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFloor",
+      "wrp": "incomeFloorStated",
+      "status": "considering",
+      "value": 560000,
+      "unit": "yen annual income at which payments start (floor under consideration)",
+      "date": "2026-11-19",
+      "source": "https://news.yahoo.co.jp/articles/51723a0d8b8a8c7f2a4e1ab311e10e18e61be6f8",
+      "asOf": "2026-12-05",
+      "digits": [
+        [
+          "560000",
+          "56"
+        ]
+      ]
+    },
+    {
+      "id": "pensionSupport",
+      "value": 5620,
+      "unit": "yen a month, base amount of the pension recipients' support payment (年金生活者支援給付金) in FY2026, for basic old-age pension recipients aged 65 or over in households where everyone is exempt from municipal residence tax and whose pension and other income in the previous year is at most ¥926,500 (born on or after 2 April 1956); the actual amount depends on contribution months; paid with the pension, in the middle of even-numbered months for the months before, on the same day and into the same account but separately (October and November in mid-December)",
+      "date": "2026-10",
+      "note": "Ministry of Health, Labour and Welfare, pension support payment pages (amounts as of October 2026; revised each fiscal year for price changes); disability grade 2 and survivors ¥5,620, disability grade 1 ¥7,025",
+      "source": "https://www.mhlw.go.jp/nenkinkyuufukin/system.html",
+      "source2": "https://www.mhlw.go.jp/nenkinkyuufukin/faq.html",
+      "asOf": "2026-12-05",
+      "digits": [
+        [
+          "5620"
+        ],
+        [
+          "926500",
+          "9265"
+        ],
+        "65"
+      ]
+    },
+    {
+      "id": "population",
+      "value": 122598000,
+      "unit": "people, total population of Japan (final estimate, 2025 census basis)",
+      "date": "2026-06-01",
+      "note": "Statistics Bureau, Population Estimates, November 2026 report (20 November 2026); same figure as population in japan-payments-2026.json",
+      "source": "https://www.stat.go.jp/data/jinsui/pdf/202611.pdf",
+      "asOf": "2026-12-05",
+      "digits": [
+        [
+          "122598000",
+          "1226",
+          "2259",
+          "12259"
+        ]
+      ]
+    },
+    {
+      "id": "scp2020",
+      "value": 100000,
+      "paid": 12670000000000,
+      "unit": "yen per person, once, the 2020 Special Cash Payment to everyone in the Basic Resident Register on 27 April 2020; ¥12.67 trillion paid in all",
+      "date": "2020-04-27",
+      "note": "same as scpDesign and scpPaid in japan-payments-2026.json",
+      "source": "https://www.soumu.go.jp/main_content/000715720.pdf",
+      "asOf": "2026-12-05",
+      "digits": [
+        "2020",
+        [
+          "1267"
+        ]
+      ]
+    },
+    {
+      "id": "finland",
+      "value": 560,
+      "unit": "EUR a month, tax-free, to 2,000 unemployed people aged 25 to 58 chosen at random; not reduced by work or other income",
+      "period": "2017-01/2018-12",
+      "note": "Kela, Finland's Basic Income Experiment 2017-2018: results (2020); same as finland in ireland-bia-2026.json",
+      "source": "https://toolbox.finland.fi/wp-content/uploads/sites/2/2018/04/basic_income_experiment_2017-2018_results_2020.pdf",
+      "asOf": "2026-12-05",
+      "digits": [
+        "560",
+        "2000"
+      ]
+    },
+    {
+      "id": "billDec7",
+      "status": "reported",
+      "value": "2026-12-07",
+      "unit": "date of the next upper house special committee session on the bill, with Prime Minister Takaichi, agreed on 4 December by the LDP and CDP upper house Diet affairs chiefs; no vote date and no extension of the session (which ends on 12 December) decided as of 5 December",
+      "date": "2026-12-04",
+      "note": "NHK, 4 Dec 2026; Kyodo via Tokyo Shimbun, 4 Dec: six hours of questions, three with the Prime Minister; Jiji Press, 5 Dec: the Prime Minister is expected to explain the ¥100,000 plan there",
+      "source": "https://news.web.nhk/newsweb/na/nd-20261204de86201",
+      "asOf": "2026-12-05",
+      "digits": [
+        [
+          "7"
+        ],
+        [
+          "12"
+        ]
+      ]
+    },
+    {
+      "id": "bien",
+      "value": "periodic; cash payment; individual; universal; unconditional",
+      "unit": "the five characteristics in BIEN's definition: 'A Basic Income is a periodic cash payment unconditionally delivered to all on an individual basis, without means-test or work requirement'",
+      "note": "Basic Income Earth Network, About basic income",
+      "source": "https://basicincome.org/about-basic-income/",
+      "asOf": "2026-12-05",
+      "digits": []
+    }
+  ]
+}

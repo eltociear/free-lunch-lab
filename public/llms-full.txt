@@ -836,6 +836,110 @@ Cautions: Whether rewards need Orb verification is unknown, and we have not test
 
 ## Essays
 
+### Japan’s ¥100,000 a year payment vs a basic income
+
+- Page: https://neteru-nyukin.eltociear.workers.dev/essays/support-payment-100000-yen-vs-basic-income/
+- Published: 2026-12-05
+
+On 4 December 2026 NHK reported that the government is arranging for its income-linked support payment to reach “up to about ¥100,000 a year per person when fully introduced”.[1] ¥100,000 a year is ¥8,333 a month. This essay checks, from the reports and official documents, who that figure is for, from when, and whether it is per person or per household; how it differs from the figures reported in November and from those in the bill now before the Diet; and how the monthly amount compares with other payments and with a basic income. It makes no recommendation, and every figure has a source.
+
+#### What was reported on 4 December
+
+According to NHK, the government is arranging to set the income-linked support payment (called the Worker Burden Relief Payment (https://neteru-nyukin.eltociear.workers.dev/guides/worker-relief-payment/) in the bill) at up to about ¥100,000 a year per person when it is fully introduced from fiscal 2029, after the cut in the consumption tax on food ends.[1] Nikkei, Nippon TV, TBS, Jiji Press and FNN reported the same on 4 and 5 December, all of them per person; Nippon TV cites several government officials.[2][3][4][5][6] About ¥40,000 a year would be added for each child, and a dual-earner couple with two children would get up to about ¥280,000 a year, according to Nikkei and Jiji Press.[2][5]
+
+The income range is reported as from about ¥560,000, where employment insurance premiums begin, to about ¥4.8 million, about the average annual income.[2][5] The floor is the same as the about ¥560,000 that Finance Minister Katayama said on 19 November would be considered.[22] The ceiling would be raised for people with dependent children: with two children, to ¥5.6 million in the first stage of fiscal 2027 and 2028 and to ¥6.4 million in the full scheme.[4] The reports put the recipients at about 34 million people, about 60% of workers, and the budget of the full scheme in the upper ¥2 trillion range a year.[3][4] Jiji Press adds that no funding has been shown and that Prime Minister Takaichi is expected to explain the plan in the House of Councillors special committee on 7 December.[5]
+
+All of this is reporting; none of it is yet in a government document. The amounts and income lines will be set by cabinet order after the bill passes.[7]
+
+#### How it differs from ¥270,000, ¥2.7 trillion and ¥25,000
+
+| Figure | What it is | Which stage | Status |
+| --- | --- | --- | --- |
+| About ¥25,000 a year (about ¥5,000 per child under 16) | Maximum per person | Fiscal 2027 and 2028 (first stage) | Under consideration (Prime Minister, 13 Nov)[8][9] |
+| ¥60,000 a year | Couple with two children, total at the full amount | Fiscal 2027 and 2028 | Under consideration (13 Nov)[10] |
+| About ¥270,000 a year | Maximum for some dual-earner couples with two children (household total) | From fiscal 2029 | Reported (24 Nov, Asahi Shimbun)[11] |
+| About ¥2.7 trillion a year | Scale seen as needed within the government | From fiscal 2029 | Reported (24 Nov, Asahi Shimbun)[11] |
+| About ¥100,000 a year (about ¥40,000 per child) | Maximum per person | From fiscal 2029 | Reported (4 Dec, NHK and others)[1][2][5] |
+| About ¥280,000 a year | Maximum for a dual-earner couple with two children (household total) | From fiscal 2029 | Reported (4 Dec, Nikkei and Jiji Press)[2][5] |
+| Upper ¥2 trillion range a year | Budget of the full scheme | From fiscal 2029 | Reported (4 Dec, Nippon TV and TBS)[3][4] |
+
+The Asahi Shimbun’s “up to about ¥270,000 a year” of 24 November was the total for some dual-earner households with two children, with no per-person breakdown.[11] Applying the 4 December figures to the same household gives ¥100,000 × 2 + ¥40,000 × 2 = ¥280,000, the same as the “up to about ¥280,000 a year” in Nikkei and Jiji Press.[2][5] The ¥2.7 trillion a year reported on 24 November lies within the “upper ¥2 trillion range” reported on 4 December.[3][11]
+
+Per person, the full scheme’s ¥100,000 is 4 times the first stage’s ¥25,000, and the child add-on of ¥40,000 is 8 times ¥5,000. For a couple with two children the maximum goes from ¥60,000 to ¥280,000 a year, 4.7 times as much.
+
+#### What it comes to a month
+
+¥100,000 a year divided by 12 is ¥8,333 a month. For a dual-earner couple with two children at the maximum of ¥280,000, it is ¥23,333 a month for the household. The payment is not monthly, though: the municipality certifies eligibility from the previous year’s income and pays once a year, within 2 months of certification.[7] The monthly figures here are only for comparison.
+
+One national payment that does come regularly is the pension recipients’ support payment (nenkin seikatsusha shien kyūfukin). It goes to people aged 65 or over who receive the basic old-age pension, live in a household where everyone is exempt from municipal residence tax, and had pension and other income below a limit in the previous year (¥926,500 for people born on or after 2 April 1956). Its base amount in fiscal 2026 is ¥5,620 a month, or ¥67,440 a year; the actual amount depends on contribution periods and other factors. It is paid on the same day as the pension, in the middle of even-numbered months for the months before, so October and November arrive in mid-December.[12][13] The support payment’s maximum of ¥8,333 a month is 1.5 times that base amount.
+
+The 2020 Special Cash Payment gave ¥100,000 once to everyone, ¥12.67 trillion in all.[14] The support payment’s maximum is the same ¥100,000, but every year rather than once, and only for people in work inside the income lines.
+
+#### Compared with a basic income
+
+¥8,333 a month is 83% of ¥10,000 a month, the lowest amount in the essay on what a basic income would cost Japan (https://neteru-nyukin.eltociear.workers.dev/essays/japan-basic-income-cost/). What follows are illustrations calculated from the figures above, not forecasts or proposals. With the Statistics Bureau’s population of 122,598,000 on 1 June 2026, ¥10,000 a month for everyone would cost ¥14.7 trillion a year, and ¥100,000 a year (¥8,333 a month) for everyone ¥12.26 trillion a year.[15] ¥12.26 trillion is 4.5 years of the ¥2.7 trillion a year reported on 24 November.[11] Both are payments only, without administrative costs.
+
+34 million people are 28% of Japan’s residents. If all 34 million received the maximum ¥100,000, it would come to ¥3.4 trillion a year even before the child add-ons, more than the reported upper ¥2 trillion range.[3][4] The reports do not say how many people would get how much, but the reported budget does not add up to everyone covered receiving the maximum.
+
+In Finland’s experiment of 2017 and 2018, 2,000 people chosen at random from those on unemployment benefits received €560 a month (€6,720 a year) for two years, tax-free, and it was not reduced if they worked.[16] It was an experiment with a selected group, not a payment to everyone; the essay on the Finnish experiment (https://neteru-nyukin.eltociear.workers.dev/essays/finland-basic-income-experiment/) looks at it in detail.
+
+The Basic Income Earth Network (BIEN) defines a basic income as “a periodic cash payment unconditionally delivered to all on an individual basis, without means-test or work requirement”, and lists five characteristics.[17] Applied to the reported full-scheme support payment and to the pension recipients’ support payment:
+
+| BIEN characteristic | Support payment (from fiscal 2029, reported) | Pension recipients’ support payment | Basic income (BIEN definition) |
+| --- | --- | --- | --- |
+| Periodic | Yes: once a year | Yes: every two months | Yes |
+| Cash | Yes | Yes | Yes |
+| Individual | Yes (in the full scheme, limited by the spouse’s income) | Partly: everyone in the household must be exempt from residence tax | Yes |
+| Universal | No: people in work between the income floor and ceiling (about 60% of workers, as reported) | No: older pension recipients and others on low incomes | Yes: everyone |
+| Unconditional | No: earned income and a certain burden are required | No: an income test | Yes: no means test, no work requirement |
+
+How refundable tax credits like this payment differ from a basic income, with examples from the US and the UK, is covered in the essay on refundable tax credits (https://neteru-nyukin.eltociear.workers.dev/essays/refundable-tax-credit-vs-basic-income/); a comparison with the 2020 ¥100,000 and the 2024 flat tax cut is in the essay on why there is no uniform payment (https://neteru-nyukin.eltociear.workers.dev/essays/japan-uniform-payment-vs-targeted/).
+
+#### Who would not get it
+
+People who did not work in the previous year (the unemployed, people who cannot work because of illness or disability, pension recipients who do not work and others), people whose earned income is below the floor and people above the income ceiling are not covered. In the full scheme, people whose spouse earns more than a set amount are also left out. Children count as an add-on for working parents. The bill says the government will reach a conclusion within fiscal 2028 on low-income workers outside the payment and people who find it hard to work because of illness or similar, and by 2030 on older people and others who do not work.[7][21] A basic income as BIEN defines it is paid to everyone without these conditions.[17]
+
+#### Where the bill stands (5 December 2026)
+
+The bill passed the House of Representatives on 6 November and is before a special committee of the House of Councillors. The committee resumed on 2 December, and on 4 December the ruling and opposition Diet affairs chiefs agreed to hold a session with Prime Minister Takaichi on 7 December. No vote date has been set. The session ends on 12 December, and no extension has been decided.[18][19][20] The latest is kept up to date in the guide to the relief payment (https://neteru-nyukin.eltociear.workers.dev/guides/worker-relief-payment/) and the roundup of national benefits (https://neteru-nyukin.eltociear.workers.dev/guides/japan-benefits-2026/).
+
+#### What the data can’t tell us
+
+The ¥100,000, ¥40,000, ¥280,000, ¥4.8 million, 34 million people and upper ¥2 trillion range are all press reports based on government sources, not figures in any government document. The amounts and income lines will be set by cabinet order and may change with wages and funding. The reports do not say whether the ¥4.8 million is the person’s own income or the household’s. Neither the distribution of who would get how much nor the funding has been shown. Whether the bill passes in this session is not known. The monthly amounts are the yearly amounts divided by 12; the payment itself comes once a year. The costs of paying everyone are population multiplied by the amount, without administrative costs. The figures in this essay, with their sources and dates, are in support-payment-2026.json (https://neteru-nyukin.eltociear.workers.dev/support-payment-2026.json).
+
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/japan-uniform-payment-vs-targeted/
+
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/refundable-tax-credit-vs-basic-income/
+
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/japan-basic-income-cost/
+
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/finland-basic-income-experiment/
+
+Sources:
+
+1. NHK — Government arranging up to about ¥100,000 a year per person for the full introduction of the income-linked support payment (4 Dec 2026, 16:18, updated 19:29; in Japanese): https://news.web.nhk/newsweb/na/nd-20261204de86338
+2. Nikkei — Support payment from FY2029 up to about ¥100,000 a year per person, about ¥40,000 per child, up to about ¥280,000 for a dual-earner couple with two children, from about ¥560,000 to about ¥4.8 million (4 Dec 2026, in Japanese): https://www.nikkei.com/article/DGXZQOUA0489K0U6A201C2000000/
+3. Nippon TV (NNN) via Yahoo! News — Up to about ¥100,000 a year per person from FY2029, income ceiling about ¥4.8 million, about 34 million people (about 60% of workers), budget in the upper ¥2 trillion range; several government officials (4 Dec 2026, in Japanese): https://news.yahoo.co.jp/articles/eda6231213c161fbe2504883cdd0da574f04ea15
+4. TBS NEWS DIG via Yahoo! News — Up to about ¥100,000 per person, ceiling about ¥4.8 million, ¥5.6 million / ¥6.4 million with two children, about ¥40,000 per child, about 34 million people, upper ¥2 trillion range (4 Dec 2026, exclusive; in Japanese): https://news.yahoo.co.jp/articles/7128fcb9510d4d0e3717cce79529bf60f0c6fa65
+5. Jiji Press — Up to ¥100,000 under arrangement for the support payment from FY2029, ¥40,000 per child; about ¥280,000 for a dual-earner couple with two children; funding not shown; PM to explain on 7 Dec (5 Dec 2026, in Japanese): https://www.jiji.com/jc/article?k=2026120404304&g=eco
+6. FNN Prime Online via Yahoo! News — Support payment up to ¥100,000 per person, ¥40,000 per child under arrangement (5 Dec 2026, in Japanese): https://news.yahoo.co.jp/articles/d1920afa4199b9719618d794edb31e413b006be2
+7. Cabinet Secretariat and Ministry of Finance — Outline (yōkō) of the bill on the temporary cut in the consumption tax rate on food and the Worker Burden Relief Payment (9 Oct 2026; PDF, in Japanese): amounts by cabinet order, payment within 2 months, review clauses for FY2028 and 2030: https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20261009/siryou2.pdf
+8. Jiji Press — Base amount ¥25,000, flat amount and child add-on ¥5,000, 50% or more of workers (13 Nov 2026, in Japanese): https://www.jiji.com/jc/article?k=2026111300707&g=pol
+9. Kyodo News via Tokyo Shimbun — PM: up to about ¥25,000 as the base, about ¥5,000 extra per child (13 Nov 2026, in Japanese): https://www.tokyo-np.co.jp/article/527904
+10. Tokyo Shimbun — ¥60,000 in total for a couple with two children (13 Nov 2026, in Japanese): https://www.tokyo-np.co.jp/article/527998
+11. Asahi Shimbun via Yahoo! News — Up to ¥270,000 a year under consideration for couples with two children in the relief payment after the tax cut; about ¥2.7 trillion a year (24 Nov 2026, in Japanese): https://news.yahoo.co.jp/articles/a230baefbc16dfb47d2a46bae9ac8b364c997e1c
+12. Ministry of Health, Labour and Welfare — Pension recipients’ support payment: the system (amounts as of October 2026: ¥5,620 a month base; eligibility; in Japanese): https://www.mhlw.go.jp/nenkinkyuufukin/system.html
+13. Ministry of Health, Labour and Welfare — Pension recipients’ support payment: FAQ (paid with the pension in the middle of even-numbered months; in Japanese): https://www.mhlw.go.jp/nenkinkyuufukin/faq.html
+14. Ministry of Internal Affairs and Communications — Special Cash Payment: amounts paid (final ¥12.67 trillion, 31 Mar 2021; PDF, in Japanese): https://www.soumu.go.jp/main_content/000715720.pdf
+15. Statistics Bureau of Japan — Population Estimates, November 2026 report (20 Nov 2026; PDF): final estimate for 1 Jun 2026, 122,598,000 (2025 census basis): https://www.stat.go.jp/data/jinsui/pdf/202611.pdf
+16. Kela — Finland’s Basic Income Experiment 2017–2018: results (2020; PDF): €560 a month, 2,000 unemployed people: https://toolbox.finland.fi/wp-content/uploads/sites/2/2018/04/basic_income_experiment_2017-2018_results_2020.pdf
+17. Basic Income Earth Network (BIEN) — About basic income: definition and five characteristics: https://basicincome.org/about-basic-income/
+18. TV Tokyo — No prospect yet of passing the consumption tax cut bills; calls in the ruling party to extend the session (2 Dec 2026, in Japanese): https://txbiz.tv-tokyo.co.jp/hiru/news/post_353740
+19. Kyodo News via Tokyo Shimbun — Upper house consumption tax committee to meet on 7 December with the Prime Minister (4 Dec 2026, in Japanese): https://www.tokyo-np.co.jp/article/532649
+20. Sankei Shimbun via Yahoo! News — Upper house special committee on the consumption tax cut bill to meet on 7 December with the Prime Minister; session ends on 12 December (4 Dec 2026, in Japanese): https://news.yahoo.co.jp/articles/ad07ab8e9a460f3201b55804fd6653a4e904445a
+21. Cabinet Secretariat — Outline for the temporary cut in the consumption tax rate on food and the Worker Burden Relief Payment (Cabinet decision, 15 Sep 2026; PDF, in Japanese): https://www.cas.go.jp/jp/seisaku/shouhizei_futankeigenshienkin/dai1/sanko2.pdf
+22. Jiji Press via Yahoo! News — Finance Minister Katayama: income floor of about ¥560,000 under consideration (19 Nov 2026, in Japanese): https://news.yahoo.co.jp/articles/51723a0d8b8a8c7f2a4e1ab311e10e18e61be6f8
+
 ### Why no cash for all this time? Japan’s 3 payments compared
 
 - Page: https://neteru-nyukin.eltociear.workers.dev/essays/japan-uniform-payment-vs-targeted/
@@ -885,6 +989,8 @@ Under consideration: on 13 November 2026 Prime Minister Takaichi said the govern
 
 Reported only: the “one reference” plan the government showed in October covered about 20 million people, about ¥30,000 a person on average and about ¥600 billion a year in all.[19] The first payment has been reported for autumn 2027.[20] For the full scheme from FY2029, up to ¥270,000 a year for some dual-earner couples with two children, and about ¥2.7 trillion a year in all, are reported to be seen as needed within the government. None of these is in a government document.[21]
 
+(Note added on 5 December 2026) Newer reports of 4 December say the government is arranging up to about ¥100,000 a year per person in the full scheme, about ¥40,000 per child, up to about ¥280,000 for a dual-earner couple with two children and a budget in the upper ¥2 trillion range a year; the ¥270,000 above was a household total.[28] See the essay on the ‘up to ¥100,000 a year’ payment (https://neteru-nyukin.eltociear.workers.dev/essays/support-payment-100000-yen-vs-basic-income/).
+
 Where the bill stands (4 December 2026): it passed the House of Representatives on 6 November and was referred to a special committee of the House of Councillors on 11 November. The upper house’s bill record shows no committee or plenary vote yet.[23] Over the censure motion against the education minister, the committee did not sit from 25 to 27 November, after about 12 hours of debate over four days. Debate resumed on 2 December, and on 4 December the ruling and opposition sides agreed to hold a committee session on 7 December with six hours of questions, three of them with Prime Minister Takaichi. No vote date has been set. The session ends on 12 December, and extending it is reported to be under discussion in the ruling camp.[24][25][26] The actual resumption on 2 December and the agreement of 4 December came after the last check of this site’s guide to the payment (https://neteru-nyukin.eltociear.workers.dev/guides/worker-relief-payment/) on 30 November.
 
 #### Some arithmetic (illustrations)
@@ -931,6 +1037,8 @@ How refundable tax credits such as this payment differ from a basic income, with
 
 The amounts of the relief payment, its income floor and ceiling, and the number of people it will reach are not yet decided. The ¥2.7 trillion a year and the maximum of ¥270,000 for the full scheme are press reports, not in any government document. Whether the bill passes in this session is not known. National totals for what was paid, and to how many people, through the adjustment and shortfall payments could not be found, nor national figures for what the tax cut cost employers and municipalities to administer. The effects of the 2020 payment and the 2024 tax cut on households and the economy were measured by different studies in different ways and cannot be compared on one scale. The per-person figures are averages over everyone, not what any recipient gets. The figures in this essay, with their sources and dates, are in japan-payments-2026.json (https://neteru-nyukin.eltociear.workers.dev/japan-payments-2026.json).
 
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/support-payment-100000-yen-vs-basic-income/
+
 Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/refundable-tax-credit-vs-basic-income/
 
 Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/japan-special-cash-payment/
@@ -968,6 +1076,7 @@ Sources:
 25. TV Tokyo — No prospect yet of passing the consumption tax cut bills; calls in the ruling party to extend the session (2 Dec 2026, in Japanese): https://txbiz.tv-tokyo.co.jp/hiru/news/post_353740
 26. Kyodo News via Tokyo Shimbun — Upper house consumption tax committee to meet on 7 December with the Prime Minister (4 Dec 2026, in Japanese): https://www.tokyo-np.co.jp/article/532649
 27. Basic Income Earth Network (BIEN) — About basic income: definition and five characteristics: https://basicincome.org/about-basic-income/
+28. NHK — Government arranging up to about ¥100,000 a year per person for the full introduction of the income-linked support payment (4 Dec 2026; in Japanese); also Nikkei and Jiji Press: about ¥40,000 per child, about ¥280,000 for a dual-earner couple with two children: https://news.web.nhk/newsweb/na/nd-20261204de86338
 
 ### A basic income by lottery: is Ireland’s arts scheme a basic income?
 
@@ -1868,6 +1977,8 @@ Offsets. The years differ: child allowance FY2024, public assistance FY2023, pen
 Consumption tax. The yardstick uses the rates in force in FY2025 and the revenue they raised; other rates or a different tax base would change it.
 
 Not a proposal. The amounts are yardsticks. Nothing here says whether Japan should introduce a basic income; the numbers only show the size of the sums.
+
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/support-payment-100000-yen-vs-basic-income/
 
 Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/japan-uniform-payment-vs-targeted/
 
@@ -3077,6 +3188,8 @@ Opinion: What Japan’s payment is building, a way to know each person’s incom
 
 Opinion: But its limits matter too. It does not reach people who cannot work, it arrives a year late, and only once a year. October’s reference average of about ¥30,000 a year, and the maximum of about ¥25,000 per person under consideration in November, are each one twelfth or less of a ¥30,000-a-month basic income (¥360,000 a year). It is more accurate to see a refundable tax credit not as a substitute for basic income but as a tool that fills one gap in the current system. How far that tool grows will become clear as the amounts and lines are set ahead of the full launch in fiscal 2029. We will be watching.
 
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/support-payment-100000-yen-vs-basic-income/
+
 Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/japan-uniform-payment-vs-targeted/
 
 Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/us-basic-income-cost/
@@ -3226,6 +3339,8 @@ Only unemployed people took part, it lasted two years, and the funding side was 
 Opinion: So you cannot say “basic income failed”, and you cannot say “basic income succeeded”. What you can say is: the money did not make people stop working, it did not make them work much more, and it made their lives feel more secure.
 
 Opinion: Next time someone tells you “Finland already tried it and it failed”, try asking: what exactly failed? The answer is more interesting than they think.
+
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/support-payment-100000-yen-vs-basic-income/
 
 Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/ireland-basic-income-arts-lottery/
 
@@ -4343,7 +4458,7 @@ Sources:
 
 ## Open-source projects
 
-The code behind basic income that anyone can read, run or improve: protocols that issue a UBI, the wallets used to claim it, proof-of-personhood systems and simulators that estimate what a basic income would cost. Stars and last commit dates are fetched from GitHub and GitLab when the site is built, and projects with no commit in over 12 months are marked dormant. Metadata fetched on 2026-12-04. Page: https://neteru-nyukin.eltociear.workers.dev/open-source/
+The code behind basic income that anyone can read, run or improve: protocols that issue a UBI, the wallets used to claim it, proof-of-personhood systems and simulators that estimate what a basic income would cost. Stars and last commit dates are fetched from GitHub and GitLab when the site is built, and projects with no commit in over 12 months are marked dormant. Metadata fetched on 2026-12-05. Page: https://neteru-nyukin.eltociear.workers.dev/open-source/
 
 ### Circles v2 contracts
 
@@ -4448,7 +4563,7 @@ Early open protocol (2010–2012, built on OpenPGP) for currencies that pay ever
 - Language: TypeScript
 - License: Apache-2.0
 - Stars: 10
-- Last commit: 2026-12-02
+- Last commit: 2026-12-04
 - Service page: https://neteru-nyukin.eltociear.workers.dev/services/gradido/
 
 Server, web wallet and admin tools for Gradido, which creates money for each person as an “active basic income” for contributing to the community
@@ -4505,7 +4620,7 @@ Runtime of Encointer’s common-good parachain on Kusama, the chain where its co
 - Language: JavaScript
 - License: AGPL-3.0
 - Stars: 350
-- Last commit: 2026-12-02
+- Last commit: 2026-12-04
 
 End-to-end encrypted app for a peer-to-peer basic income: friends pledge money each month so that everyone in the group stays above an agreed minimum
 
@@ -4702,7 +4817,7 @@ Web app for Idena at app.idena.io: take part in validation sessions and manage y
 - Language: TypeScript
 - License: MIT (LICENSE)
 - Stars: 167
-- Last commit: 2026-12-04
+- Last commit: 2026-12-05
 
 Code of the NGO Social Income, which turns donations into an unconditional basic income paid to mobile phones in the Global South (Sierra Leone); the repository holds the website, admin tools and the recipient app
 
@@ -4725,7 +4840,7 @@ Scripts that ran Steem Basic Income (SBI) on the Steem blockchain: sponsors boug
 - Language: Rust
 - License: MIT
 - Stars: 44
-- Last commit: 2026-12-03
+- Last commit: 2026-12-04
 
 Core protocol and developer docs for World ID, the anonymous proof of personhood from World (formerly Worldcoin)
 
@@ -4790,7 +4905,7 @@ Reference mobile app for BrightID: people connect with others they know, and ana
 - Group: Simulators & research
 - Language: Python
 - License: AGPL-3.0
-- Stars: 180
+- Stars: 181
 - Last commit: 2026-12-04
 
 Rules engine for the US tax and benefit system, used to model the cost and poverty impact of UBI and other reforms
@@ -4823,7 +4938,7 @@ Code that reproduces UBI Center’s Blank Slate UBI report for the UK: it search
 - Group: Simulators & research
 - Language: Python
 - License: CC0-1.0 (LICENSE)
-- Stars: 325
+- Stars: 326
 - Last commit: 2026-11-22
 
 Microsimulation model of US federal income and payroll taxes, with built-in UBI parameters (such as UBI_u18 for children) for estimating the cost and distributional effects of a basic income
@@ -4845,7 +4960,7 @@ UBI analyses from the Policy Simulation Library, including the code behind an AE
 - Group: Simulators & research
 - Language: Python
 - License: AGPL-3.0
-- Stars: 252
+- Stars: 253
 - Last commit: 2026-11-30
 
 Open engine for writing tax and benefit rules as code; country models built on it are used to simulate basic income schemes

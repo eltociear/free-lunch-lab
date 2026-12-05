@@ -7,7 +7,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "about": "Figures behind the roundup of Japan's national cash benefits and subsidies, /guides/japan-benefits-2026/. Each fact gives its value, the benefit it belongs to (item), the date or period it refers to, its status (running: decided and running; bill: in a bill before the Diet; considering: the government says it is considering it; reported: reported by the press only; none: not decided or not planned; ended), the source URL with its name in Japanese and English, and the day it was checked. Facts shared with the Worker Burden Relief Payment page name the fact in worker-relief-2026.json under 'wrp' and have the same value and source. build.js checks that every language of the page carries the digits listed under 'digits' (any one of the alternatives in each nested list).",
   "page": "guides/japan-benefits-2026/",
-  "retrieved": "2026-11-30",
+  "retrieved": "2026-12-05",
   "facts": [
     {
       "id": "wrpMaxPerWorker",
@@ -293,6 +293,120 @@
       "digits": [
         [
           "12"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFullSchemeMaxPerPerson",
+      "item": "wrp",
+      "value": 100000,
+      "unit": "yen per person per year, maximum (about), full scheme from FY2029 (newer than fullSchemeMax and fullSchemeCost)",
+      "status": "reported",
+      "date": "2026-12-04",
+      "note": "NHK, 4 Dec 2026: the government is arranging to set the payment at up to about ¥100,000 a year per person when the scheme is fully introduced from FY2029; the same in Nikkei, Nippon TV, TBS (4 Dec), Jiji Press and FNN (5 Dec); per person, not per household; not in any government document; amounts set by Cabinet order",
+      "source": "https://news.web.nhk/newsweb/na/nd-20261204de86338",
+      "sourceLabel": {
+        "ja": "NHK「“本格導入時 1人最大年10万円程度”で調整 所得に応じた支援金」（2026年12月4日）",
+        "en": "NHK — Government arranging up to about ¥100,000 a year per person for the full introduction of the income-linked support payment (4 Dec 2026, in Japanese)"
+      },
+      "asOf": "2026-12-05",
+      "wrp": "fullSchemeMaxPerPerson",
+      "digits": [
+        [
+          "100000",
+          "10"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFullSchemePerChild",
+      "item": "wrp",
+      "value": 40000,
+      "unit": "yen per child per year added (about), full scheme from FY2029",
+      "status": "reported",
+      "date": "2026-12-04",
+      "note": "Jiji Press, 5 Dec 2026 (also Nikkei, TBS and FNN); Jiji: funding not yet shown; the Prime Minister is expected to explain the plan in the special committee on 7 Dec",
+      "source": "https://www.jiji.com/jc/article?k=2026120404304&g=eco",
+      "sourceLabel": {
+        "ja": "時事通信「最大10万円給付で調整　29年度以降の支援金、子4万円加算　政府」（2026年12月5日）",
+        "en": "Jiji Press — Up to ¥100,000 under arrangement for the support payment from FY2029, ¥40,000 per child (5 Dec 2026, in Japanese)"
+      },
+      "asOf": "2026-12-05",
+      "wrp": "fullSchemePerChild",
+      "digits": [
+        [
+          "40000",
+          "4"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFullSchemeCoupleTwoKids",
+      "item": "wrp",
+      "value": 280000,
+      "unit": "yen per year, maximum (about) for a dual-earner couple with two children, full scheme (2 x ¥100,000 + 2 x ¥40,000)",
+      "status": "reported",
+      "date": "2026-12-04",
+      "note": "Nikkei, 4 Dec 2026, and Jiji Press, 5 Dec; the Asahi Shimbun had reported about ¥270,000 on 24 Nov (fullSchemeMax)",
+      "source": "https://www.nikkei.com/article/DGXZQOUA0489K0U6A201C2000000/",
+      "sourceLabel": {
+        "ja": "日本経済新聞「29年度からの支援金、1人あたり最大年10万円程度　政府検討」（2026年12月4日）",
+        "en": "Nikkei — Support payment from FY2029 up to about ¥100,000 a year per person; about ¥280,000 for a dual-earner couple with two children (4 Dec 2026, in Japanese)"
+      },
+      "asOf": "2026-12-05",
+      "wrp": "fullSchemeCoupleTwoKids",
+      "digits": [
+        [
+          "280000",
+          "28"
+        ]
+      ]
+    },
+    {
+      "id": "wrpCommitteeResumed",
+      "item": "wrp",
+      "value": "2026-12-02",
+      "unit": "date the House of Councillors special committee resumed questions on the bill",
+      "status": "reported",
+      "date": "2026-12-02",
+      "note": "TV Tokyo, 2 Dec 2026: no prospect yet of passing the bills, calls in the ruling party to extend the session; the committee also met on 4 Dec (Sankei Shimbun, 4 Dec)",
+      "source": "https://txbiz.tv-tokyo.co.jp/hiru/news/post_353740",
+      "sourceLabel": {
+        "ja": "テレビ東京「消費税減税法案　成立のめど立たず　与党内に会期延長論」（2026年12月2日）",
+        "en": "TV Tokyo — No prospect yet of passing the consumption tax cut bills; calls in the ruling party to extend the session (2 Dec 2026, in Japanese)"
+      },
+      "asOf": "2026-12-05",
+      "wrp": "committeeResumed",
+      "digits": [
+        [
+          "2"
+        ]
+      ]
+    },
+    {
+      "id": "wrpCommitteeDec7",
+      "item": "wrp",
+      "value": "2026-12-07",
+      "unit": "date of the special committee session with Prime Minister Takaichi, agreed on 4 Dec by the LDP and CDP upper house Diet affairs chiefs (six hours of questions, three of them with the Prime Minister)",
+      "status": "reported",
+      "date": "2026-12-04",
+      "note": "Kyodo via Tokyo Shimbun, 4 Dec 2026; Sankei Shimbun, 4 Dec: the ruling side wants the bill and the lower house electoral reform bill passed by 12 Dec, and some in the ruling camp see an extension as unavoidable; no vote date as of 5 Dec",
+      "source": "https://www.tokyo-np.co.jp/article/532649",
+      "sourceLabel": {
+        "ja": "共同通信（東京新聞）「消費税特別委、7日開催で合意　首相出席」（2026年12月4日）",
+        "en": "Kyodo News via Tokyo Shimbun — Upper house consumption tax committee to meet on 7 December with the Prime Minister (4 Dec 2026, in Japanese)"
+      },
+      "asOf": "2026-12-05",
+      "wrp": "committeeDec7",
+      "digits": [
+        [
+          "7"
+        ],
+        [
+          "6"
+        ],
+        [
+          "3"
         ]
       ]
     },

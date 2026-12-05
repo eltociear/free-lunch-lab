@@ -7,7 +7,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "about": "Figures behind the page on Japan's Worker Burden Relief Payment (就業者負担軽減支援金), /guides/worker-relief-payment/. Each fact gives its value, the date it refers to, its status (decided: in the bill or government documents; considering: the government said in the Diet that it is considering it; reported: a plan reported by the press; open: not decided), the source and the day it was checked. build.js checks that every language of the page carries the digits listed under 'digits' (any one of the alternatives in each nested list), and the page's household calculator takes its amounts and rates from 'calc' (fact ids) and 'comparison'.",
   "page": "guides/worker-relief-payment/",
-  "retrieved": "2026-11-30",
+  "retrieved": "2026-12-05",
   "facts": [
     {
       "id": "foodRateNow",
@@ -463,9 +463,9 @@
       "unit": "date",
       "status": "open",
       "date": "2026-11-29",
-      "note": "69-day session to 12 December; no extension decided in the reports of 29 Nov (Jiji Press and Yomiuri Shimbun report that the ruling side is considering one; nothing found on 30 Nov)",
+      "note": "69-day session to 12 December; no extension decided as of 5 Dec (Jiji Press and Yomiuri Shimbun, 29 Nov: the ruling side is considering one; Sankei Shimbun, 4 Dec: some in the ruling camp see it as unavoidable)",
       "source": "https://www.shugiin.go.jp/",
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-05",
       "digits": [
         [
           "12"
@@ -493,7 +493,7 @@
       "unit": "yen per year, maximum for some dual-earner couples with two children in the full scheme from FY2029 (plan under consideration in the government)",
       "status": "reported",
       "date": "2026-11-24",
-      "note": "Asahi Shimbun, citing several government officials; the government puts the net burden of a model couple with two children up to ¥270,000 above the US, Germany and France; amounts to be decided in light of wages and the economy and of permanent funding; not in any government document",
+      "note": "superseded by fullSchemeMaxPerPerson and fullSchemeCoupleTwoKids (4 Dec 2026, about ¥280,000 for a dual-earner couple with two children); Asahi Shimbun, citing several government officials; the government puts the net burden of a model couple with two children up to ¥270,000 above the US, Germany and France; amounts to be decided in light of wages and the economy and of permanent funding; not in any government document",
       "source": "https://news.yahoo.co.jp/articles/a230baefbc16dfb47d2a46bae9ac8b364c997e1c",
       "asOf": "2026-11-26",
       "digits": [
@@ -509,12 +509,140 @@
       "unit": "yen a year, scale of the full scheme seen as needed within the government (about)",
       "status": "reported",
       "date": "2026-11-24",
+      "note": "older report; on 4 Dec 2026 Nippon TV, TBS and Jiji Press reported a budget in the upper ¥2 trillion range a year (fullSchemePeople)",
       "source": "https://news.yahoo.co.jp/articles/a230baefbc16dfb47d2a46bae9ac8b364c997e1c",
       "asOf": "2026-11-26",
       "digits": [
         [
           "2700000000000",
           "27"
+        ]
+      ]
+    },
+    {
+      "id": "fullSchemeMaxPerPerson",
+      "value": 100000,
+      "unit": "yen per person per year, maximum (about), full scheme from FY2029 (newer than fullSchemeMax and fullSchemeCost)",
+      "status": "reported",
+      "date": "2026-12-04",
+      "note": "NHK, 4 Dec 2026: the government is arranging to set the payment at up to about ¥100,000 a year per person when the scheme is fully introduced from FY2029; the same in Nikkei, Nippon TV, TBS (4 Dec), Jiji Press and FNN (5 Dec); per person, not per household; not in any government document; amounts set by Cabinet order",
+      "source": "https://news.web.nhk/newsweb/na/nd-20261204de86338",
+      "asOf": "2026-12-05",
+      "digits": [
+        [
+          "100000",
+          "10"
+        ]
+      ]
+    },
+    {
+      "id": "fullSchemePerChild",
+      "value": 40000,
+      "unit": "yen per child per year added (about), full scheme from FY2029",
+      "status": "reported",
+      "date": "2026-12-04",
+      "note": "Jiji Press, 5 Dec 2026 (also Nikkei, TBS and FNN); Jiji: funding not yet shown; the Prime Minister is expected to explain the plan in the special committee on 7 Dec",
+      "source": "https://www.jiji.com/jc/article?k=2026120404304&g=eco",
+      "asOf": "2026-12-05",
+      "digits": [
+        [
+          "40000",
+          "4"
+        ]
+      ]
+    },
+    {
+      "id": "fullSchemeCoupleTwoKids",
+      "value": 280000,
+      "unit": "yen per year, maximum (about) for a dual-earner couple with two children, full scheme (2 x ¥100,000 + 2 x ¥40,000)",
+      "status": "reported",
+      "date": "2026-12-04",
+      "note": "Nikkei, 4 Dec 2026, and Jiji Press, 5 Dec; the Asahi Shimbun had reported about ¥270,000 on 24 Nov (fullSchemeMax)",
+      "source": "https://www.nikkei.com/article/DGXZQOUA0489K0U6A201C2000000/",
+      "asOf": "2026-12-05",
+      "digits": [
+        [
+          "280000",
+          "28"
+        ]
+      ]
+    },
+    {
+      "id": "fullSchemeCeiling",
+      "value": 4800000,
+      "unit": "yen annual income, upper limit (about), full scheme; for two children ¥5.6 million in the first stage and ¥6.4 million in the full scheme",
+      "status": "reported",
+      "date": "2026-12-04",
+      "note": "TBS, 4 Dec 2026 (exclusive); Nikkei and Jiji Press: from about ¥560,000 to about ¥4.8 million",
+      "source": "https://news.yahoo.co.jp/articles/7128fcb9510d4d0e3717cce79529bf60f0c6fa65",
+      "asOf": "2026-12-05",
+      "digits": [
+        [
+          "4800000",
+          "480",
+          "48"
+        ],
+        [
+          "6400000",
+          "640",
+          "64"
+        ]
+      ]
+    },
+    {
+      "id": "fullSchemePeople",
+      "value": 34000000,
+      "unit": "people (about), about 60% of workers, full scheme; budget in the upper ¥2 trillion range a year",
+      "status": "reported",
+      "date": "2026-12-04",
+      "note": "Nippon TV, 4 Dec 2026, citing several government officials (TBS the same; Jiji Press: thirty-odd million)",
+      "source": "https://news.yahoo.co.jp/articles/eda6231213c161fbe2504883cdd0da574f04ea15",
+      "asOf": "2026-12-05",
+      "digits": [
+        [
+          "34000000",
+          "3400",
+          "34"
+        ],
+        [
+          "60",
+          "6"
+        ]
+      ]
+    },
+    {
+      "id": "committeeResumed",
+      "value": "2026-12-02",
+      "unit": "date the House of Councillors special committee resumed questions on the bill",
+      "status": "reported",
+      "date": "2026-12-02",
+      "note": "TV Tokyo, 2 Dec 2026: no prospect yet of passing the bills, calls in the ruling party to extend the session; the committee also met on 4 Dec (Sankei Shimbun, 4 Dec)",
+      "source": "https://txbiz.tv-tokyo.co.jp/hiru/news/post_353740",
+      "asOf": "2026-12-05",
+      "digits": [
+        [
+          "2"
+        ]
+      ]
+    },
+    {
+      "id": "committeeDec7",
+      "value": "2026-12-07",
+      "unit": "date of the special committee session with Prime Minister Takaichi, agreed on 4 Dec by the LDP and CDP upper house Diet affairs chiefs (six hours of questions, three of them with the Prime Minister)",
+      "status": "reported",
+      "date": "2026-12-04",
+      "note": "Kyodo via Tokyo Shimbun, 4 Dec 2026; Sankei Shimbun, 4 Dec: the ruling side wants the bill and the lower house electoral reform bill passed by 12 Dec, and some in the ruling camp see an extension as unavoidable; no vote date as of 5 Dec",
+      "source": "https://www.tokyo-np.co.jp/article/532649",
+      "asOf": "2026-12-05",
+      "digits": [
+        [
+          "7"
+        ],
+        [
+          "6"
+        ],
+        [
+          "3"
         ]
       ]
     }
