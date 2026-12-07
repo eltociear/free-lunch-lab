@@ -4193,6 +4193,114 @@ module.exports = {
   },
   "BI_NEWS": [
     {
+      "updated": "2026-12-07",
+      "items": [
+        {
+          "id": "ie-bia-appeals-backlog",
+          "date": "2026-12-04",
+          "region": "ie",
+          "tag": "policy",
+          "timeline": [
+            "ireland-arts"
+          ],
+          "sources": [
+            {
+              "name": "Basic Income Earth Network (citing the Irish Times)",
+              "url": "https://basicincome.org/news/2026/12/update-on-irelands-basic-income-for-the-arts/"
+            }
+          ],
+          "title": {
+            "en": "Ireland's permanent arts basic income has picked 1,247 recipients so far, with appeals still pending",
+            "ja": "アイルランドの恒久的な芸術家ベーシックインカム、これまでの選定は1,247人、異議申し立ての審査が続く",
+            "zh": "爱尔兰常设艺术家基本收入目前已选出1,247人，申诉仍在处理",
+            "hi": "आयरलैंड की स्थायी कलाकार बेसिक इनकम में अब तक 1,247 प्राप्तकर्ता चुने गए, अपीलें लंबित",
+            "es": "La renta básica permanente para las artes de Irlanda ha elegido hasta ahora a 1.247 beneficiarios, con apelaciones pendientes",
+            "de": "Irlands dauerhaftes Grundeinkommen für Kunstschaffende hat bisher 1.247 Empfänger ausgewählt, Einsprüche laufen noch",
+            "ar": "برنامج الدخل الأساسي الدائم للفنانين في أيرلندا اختار حتى الآن 1,247 مستفيدًا والطعون لا تزال قيد النظر"
+          },
+          "summary": {
+            "en": "BIEN, citing the Irish Times of 28 November, says over 10,000 applied to Ireland's new arts basic income (€325 a week) and 1,247 are selected; of 166 appeals by applicants ruled ineligible, 150 were refused and 16 pend. BIEN sees it as stricter than the pilot.",
+            "ja": "BIENは11月28日付アイリッシュ・タイムズを引き、アイルランドの新芸術家ベーシックインカム（週325ユーロ）に1万人超が応募し1,247人が選定済み、対象外とされた166人の異議のうち150件は却下、16件は審査中と伝えています。試行より厳しいとの見方です。",
+            "zh": "BIEN的文章引用11月28日《爱尔兰时报》称，爱尔兰新的艺术家基本收入（每周325欧元）已有超过1万人申请，已选出1,247人；166名被认定不合格者提出申诉，其中150人被驳回、16人待定，其余名额将在之后选出。BIEN认为该计划比试点更严格。",
+            "hi": "BIEN की एक रिपोर्ट, आइरिश टाइम्स (28 नवंबर) के हवाले से, बताती है कि आयरलैंड की नई कलाकार बेसिक इनकम (€325 प्रति सप्ताह) के लिए 10,000 से अधिक आवेदन आए और 1,247 चुने गए हैं; अपात्र ठहराए गए 166 लोगों ने अपील की, 150 ख़ारिज हुईं और 16 लंबित हैं, बाक़ी चयन उसके बाद होगा। BIEN के अनुसार यह योजना पायलट से अधिक सख़्त है।",
+            "es": "Una nota de BIEN, que cita al Irish Times del 28 de noviembre, indica que más de 10.000 personas solicitaron la nueva renta básica para las artes de Irlanda (325 € a la semana) y se han elegido 1.247; 166 solicitantes declarados no elegibles apelaron, 150 fueron rechazadas y 16 siguen pendientes, y el resto se elegirá después. BIEN considera que el programa es más restrictivo que el piloto.",
+            "de": "Ein BIEN-Beitrag unter Berufung auf die Irish Times vom 28. November berichtet, dass sich über 10.000 Menschen für Irlands neues Grundeinkommen für Kunstschaffende (325 € pro Woche) beworben haben und 1.247 ausgewählt wurden; 166 als nicht berechtigt eingestufte Bewerber legten Einspruch ein, 150 wurden abgelehnt, 16 sind offen, die übrigen werden danach ausgewählt. BIEN hält das Programm für restriktiver als den Pilot.",
+            "ar": "أفاد مقال لـ⁦BIEN⁩ نقلًا عن ⁦Irish Times⁩ بتاريخ 28 نوفمبر بأن أكثر من 10,000 شخص تقدموا إلى برنامج الدخل الأساسي الجديد للفنانين في أيرلندا (⁦€325⁩ أسبوعيًا) وأن 1,247 اختيروا حتى الآن؛ طعن 166 متقدمًا اعتُبروا غير مؤهلين، رُفض 150 طعنًا ولا يزال 16 قيد النظر، وسيُختار الباقون بعد ذلك. ويرى ⁦BIEN⁩ أن البرنامج أكثر تقييدًا من التجربة."
+          }
+        },
+        {
+          "id": "kr-rural-2027-19-counties-selected",
+          "date": "2026-12-03",
+          "region": "kr",
+          "tag": "pilot",
+          "timeline": [
+            "korea-rural"
+          ],
+          "sources": [
+            {
+              "name": "Yonhap News (via Korean Center)",
+              "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1449126"
+            },
+            {
+              "name": "MTN",
+              "url": "https://news.mtn.co.kr/article/2026120409583030099"
+            }
+          ],
+          "title": {
+            "en": "South Korea picks 19 more counties for the 2027 rural basic income pilot, 36 in all",
+            "ja": "韓国、農漁村基本所得の2027年新規対象に19郡を選定、計36郡に",
+            "zh": "韩国为2027年农渔村基本收入新选19个郡，试点共36个郡",
+            "hi": "दक्षिण कोरिया ने 2027 के ग्रामीण बेसिक इनकम पायलट के लिए 19 और काउंटियाँ चुनीं, कुल 36",
+            "es": "Corea del Sur elige 19 condados más para el piloto de renta básica rural de 2027, 36 en total",
+            "de": "Südkorea wählt 19 weitere Landkreise für den Pilot zum ländlichen Grundeinkommen 2027, insgesamt 36",
+            "ar": "كوريا الجنوبية تختار 19 مقاطعة إضافية لتجربة الدخل الأساسي الريفي لعام 2027، بإجمالي 36"
+          },
+          "summary": {
+            "en": "On 3 December the agriculture ministry named 19 new counties for the 2027 rural basic income pilot, bringing the total from 17 to 36, Yonhap reported. Of 34 applicants, 19 were chosen in ranking order within the 2027 budget; residents are to get 150,000 won a month in local vouchers, with applications from January.",
+            "ja": "農林畜産食品部は12月3日、2027年の農漁村基本所得の新規対象として19郡を選び、対象は17郡から計36郡に増えたと聯合ニュースが報じました。応募34郡のうち、2027年度予算の範囲で評価順に選定。住民には月15万ウォンが地域商品券で支給され、申請は1月から始まる予定です。",
+            "zh": "据韩联社报道，韩国农林畜产食品部12月3日为2027年农渔村基本收入试点新选出19个郡，试点郡由17个增至36个。34个申请郡中，按评审排名在2027年预算范围内入选；居民每月可获15万韩元地区商品券，计划1月起受理申请。",
+            "hi": "योनहाप के अनुसार, कृषि मंत्रालय ने 3 दिसंबर को 2027 के ग्रामीण बेसिक इनकम पायलट के लिए 19 नई काउंटियाँ चुनीं, जिससे कुल संख्या 17 से बढ़कर 36 हो गई। 34 आवेदकों में से 2027 के बजट के भीतर रैंकिंग के क्रम में 19 चुनी गईं; निवासियों को हर महीने 1,50,000 वॉन स्थानीय वाउचर में मिलेंगे और आवेदन जनवरी से शुरू होंगे।",
+            "es": "Según Yonhap, el 3 de diciembre el ministerio de agricultura eligió 19 condados nuevos para el piloto de renta básica rural de 2027, con lo que el total pasa de 17 a 36. De 34 solicitantes se escogieron 19 por orden de puntuación dentro del presupuesto de 2027; los residentes recibirán 150.000 wones al mes en vales locales y las solicitudes empezarán en enero.",
+            "de": "Laut Yonhap hat das Landwirtschaftsministerium am 3. Dezember 19 neue Landkreise für den Pilot zum ländlichen Grundeinkommen 2027 benannt; damit steigt die Zahl von 17 auf 36. Von 34 Bewerbern wurden 19 nach Rangfolge im Rahmen des Haushalts 2027 ausgewählt; Einwohner sollen 150.000 Won im Monat als lokale Gutscheine erhalten, Anträge ab Januar.",
+            "ar": "أفادت وكالة ⁦Yonhap⁩ بأن وزارة الزراعة سمّت في 3 ديسمبر 19 مقاطعة جديدة لتجربة الدخل الأساسي الريفي لعام 2027، فارتفع العدد من 17 إلى 36. اختيرت 19 من أصل 34 متقدمة بحسب الترتيب ضمن موازنة 2027؛ ويُنتظر أن يحصل السكان على ⁦150,000⁩ وون شهريًا بقسائم محلية، وتبدأ الطلبات في يناير."
+          }
+        },
+        {
+          "id": "kr-krei-rural-basic-society-report",
+          "date": "2026-12-01",
+          "region": "kr",
+          "tag": "research",
+          "timeline": [
+            "korea-rural"
+          ],
+          "sources": [
+            {
+              "name": "The Herald Business",
+              "url": "https://mbiz.heraldcorp.com/article/10954579"
+            }
+          ],
+          "title": {
+            "en": "Korean research institute proposes nationwide rural basic income after 2028, once pilot results are checked",
+            "ja": "韓国農村経済研究院、パイロットの検証後に2028年以降の全国展開を提案",
+            "zh": "韩国农村经济研究院建议验证试点成果后于2028年后推广至全国",
+            "hi": "कोरियाई शोध संस्थान का सुझाव: पायलट के नतीजे जाँचकर 2028 के बाद ग्रामीण बेसिक इनकम पूरे देश में",
+            "es": "Instituto coreano propone extender la renta básica rural a todo el país después de 2028, tras evaluar el piloto",
+            "de": "Koreanisches Forschungsinstitut empfiehlt nach 2028 landesweites ländliches Grundeinkommen, nach Prüfung des Pilots",
+            "ar": "معهد بحثي كوري يقترح تعميم الدخل الأساسي الريفي بعد 2028 بعد تقييم نتائج التجربة"
+          },
+          "summary": {
+            "en": "A Korea Rural Economic Institute report, covered by the Herald Business on 1 December, recommends first verifying the pilot's effects on quality of life and population, then expanding nationwide after 2028 with legislation and stable funding. It also floats extra pay for community work. These are research recommendations, not government policy.",
+            "ja": "韓国農村経済研究院の報告書をヘラルド経済が12月1日に報じました。まずパイロットが生活の質や人口に与えた効果を検証し、その後2028年以降に法整備と安定財源を整えて全国に広げるよう提言しています。地域活動への上乗せ支給案も含みます。研究上の提言で、政府の方針ではありません。",
+            "zh": "韩国农村经济研究院的一份报告经《Herald Business》12月1日报道，建议先验证试点对生活质量和人口的影响，再于2028年后配合立法与稳定财源推向全国，并提出为社区服务另加补贴。这是研究建议，并非政府政策。",
+            "hi": "कोरिया ग्रामीण आर्थिक संस्थान की एक रिपोर्ट, जिसे हेराल्ड बिज़नेस ने 1 दिसंबर को छापा, सुझाव देती है कि पहले पायलट के जीवन-स्तर और जनसंख्या पर असर की जाँच हो, फिर 2028 के बाद क़ानून और स्थिर वित्त के साथ इसे देश भर में फैलाया जाए। समुदाय-सेवा पर अतिरिक्त भुगतान का भी सुझाव है। ये शोध-सिफ़ारिशें हैं, सरकारी नीति नहीं।",
+            "es": "Un informe del Instituto de Economía Rural de Corea, recogido por Herald Business el 1 de diciembre, recomienda verificar primero los efectos del piloto en calidad de vida y población y extenderlo después de 2028 a todo el país, con ley y financiación estable. También sugiere un pago extra por trabajo comunitario. Son recomendaciones de investigación, no política del gobierno.",
+            "de": "Ein Bericht des Korea Rural Economic Institute, den Herald Business am 1. Dezember aufgriff, empfiehlt, zuerst die Wirkung des Pilots auf Lebensqualität und Bevölkerung zu prüfen und ihn nach 2028 mit Gesetz und stabiler Finanzierung landesweit auszuweiten. Zusätzlich wird ein Aufschlag für Gemeinschaftsarbeit angeregt. Das sind Forschungsempfehlungen, keine Regierungspolitik.",
+            "ar": "أوصى تقرير لـ⁦Korea Rural Economic Institute⁩ نقلته ⁦Herald Business⁩ في 1 ديسمبر بالتحقق أولًا من أثر التجربة على جودة الحياة والسكان، ثم تعميمها بعد 2028 بتشريع وتمويل مستقر، مع اقتراح مبلغ إضافي لمن يخدمون مجتمعهم. هذه توصيات بحثية وليست سياسة حكومية."
+          }
+        }
+      ]
+    },
+    {
       "updated": "2026-11-30",
       "items": [
         {
