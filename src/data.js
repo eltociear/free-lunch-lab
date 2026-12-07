@@ -2937,6 +2937,16 @@ module.exports = {
   ],
   "NEWS": [
     {
+      "date": "2026-12-07",
+      "ja": "就業者負担軽減支援金のページと国の給付金の一覧を更新（与党は12月11日の参議院本会議での成立を目指す・12月7日の質疑を終えると対政府質疑は計26時間・会期延長は未決定と報じられている、ガソリンなどの補助は12月3日以降1リットルあたり24.2円）",
+      "en": "Updated the Worker Burden Relief Payment page and the roundup of national benefits: the ruling side is reported to aim to pass the bill in the House of Councillors plenary session on 11 December, 26 hours of questioning of the government once the 7 December session is over, no session extension decided, and the fuel subsidy at ¥24.2 a litre from 3 December",
+      "zh": "更新就业者负担减轻支援金页面和国家给付金一览：据报道执政党力争12月11日在参议院全体会议上通过法案、12月7日质询结束后对政府的质询累计26小时、尚未决定延长会期，燃料补贴自12月3日起为每升24.2日元",
+      "hi": "वर्कर बर्डन रिलीफ़ पेमेंट पेज और राष्ट्रीय भुगतानों की सूची अपडेट की: ख़बरों के मुताबिक़ सत्ता पक्ष 11 दिसंबर को पार्षद सभा के पूर्ण सदन में विधेयक पारित कराना चाहता है, 7 दिसंबर के बाद सरकार से कुल 26 घंटे के सवाल-जवाब, सत्र-विस्तार तय नहीं, और ईंधन सब्सिडी 3 दिसंबर से 24.2 येन प्रति लीटर",
+      "es": "Actualizadas la página del pago de alivio de cargas para trabajadores y la lista de ayudas nacionales: según la prensa, el oficialismo aspira a aprobar el proyecto en el pleno de la Cámara de Consejeros el 11 de diciembre, 26 horas de preguntas al Gobierno tras la sesión del 7 de diciembre, sin prórroga decidida, y el subsidio a los combustibles en 24,2 yenes por litro desde el 3 de diciembre",
+      "de": "Seite zur Entlastungszahlung für Erwerbstätige und Übersicht der staatlichen Leistungen aktualisiert: Laut Berichten will die Regierungsseite das Gesetz am 11. Dezember im Plenum des Oberhauses verabschieden, 26 Stunden Befragung der Regierung nach der Sitzung vom 7. Dezember, keine Verlängerung beschlossen, und der Kraftstoffzuschuss beträgt seit dem 3. Dezember 24,2 Yen pro Liter",
+      "ar": "حدّثنا صفحة دفعة تخفيف العبء عن العاملين وقائمة المدفوعات الوطنية: تفيد التقارير بأن الأغلبية الحاكمة تستهدف إقرار مشروع القانون في الجلسة العامة لمجلس المستشارين في 11 ديسمبر، و26 ساعة من الأسئلة الموجهة إلى الحكومة بعد جلسة 7 ديسمبر، ولم يُقرَّر تمديد الدورة، ويبلغ دعم الوقود 24.2 ين للتر منذ 3 ديسمبر"
+    },
+    {
       "date": "2026-12-05",
       "en": "Published the data essay “Japan’s ¥100,000 a year payment vs a basic income”, and updated the Worker Burden Relief Payment page and the roundup of national benefits with the reports of 4 December (up to about ¥100,000 a year per person in the full scheme from fiscal 2029) and the committee session with the Prime Minister on 7 December",
       "ja": "データエッセイ『支援金「最大年10万円」は月いくら？ ベーシックインカムとどこまで近いのか』を公開し、就業者負担軽減支援金のページと国の給付金のまとめに、12月4日の報道（2029年度以降の本格導入で1人あたり年最大10万円程度）と、首相が出席する12月7日の特別委員会を追加",
@@ -59497,7 +59507,7 @@ module.exports = {
   "WRP": {
     "id": "worker-relief-payment",
     "published": "2026-11-20",
-    "updated": "2026-12-05",
+    "updated": "2026-12-07",
     "essays": [
       "support-payment-100000-yen-vs-basic-income",
       "japan-uniform-payment-vs-targeted",
@@ -59511,6 +59521,16 @@ module.exports = {
       "f": 60000
     },
     "log": [
+      {
+        "date": "2026-12-07",
+        "ja": "時事通信（12月6日）の報道として、与党が12月11日の参議院本会議での成立を目指していること、12月7日の質疑（6時間）を終えると対政府質疑が計26時間になること、与党が1週間程度の会期延長も視野に入れていること（延長は未決定）を追加。12月7日の質疑の内容は確認できていません",
+        "en": "Added the report of Jiji Press of 6 December: the ruling side aims to pass the bill in the House of Councillors plenary session on 11 December, questioning of the government will total 26 hours once the 7 December session (6 hours) is over, and the ruling side is considering an extension of about one week (not decided). The content of the 7 December session could not be confirmed",
+        "zh": "加入时事通信12月6日的报道：执政党力争12月11日在参议院全体会议上通过法案，12月7日的质询（6小时）结束后对政府的质询累计26小时，执政党还在考虑延长约1周会期（尚未决定）。12月7日质询的内容无法确认",
+        "hi": "जिजी प्रेस की 6 दिसंबर की ख़बर जोड़ी: सत्ता पक्ष 11 दिसंबर को पार्षद सभा के पूर्ण सदन में विधेयक पारित कराना चाहता है, 7 दिसंबर के सवाल-जवाब (6 घंटे) के बाद सरकार से कुल 26 घंटे के सवाल-जवाब हो जाएँगे, और सत्ता पक्ष लगभग एक हफ़्ते का सत्र-विस्तार भी सोच रहा है (तय नहीं)। 7 दिसंबर की बैठक की बातों की पुष्टि नहीं हो सकी",
+        "es": "Añadida la información de Jiji Press del 6 de diciembre: el oficialismo aspira a aprobar el proyecto en el pleno de la Cámara de Consejeros el 11 de diciembre, las preguntas al Gobierno sumarán 26 horas al terminar la sesión del 7 de diciembre (6 horas) y se estudia una prórroga de una semana aproximadamente (sin decidir). No se pudo confirmar lo ocurrido en la sesión del 7 de diciembre",
+        "de": "Bericht von Jiji Press vom 6. Dezember ergänzt: Die Regierungsseite will das Gesetz am 11. Dezember im Plenum des Oberhauses verabschieden, die Befragung der Regierung summiert sich nach der Sitzung vom 7. Dezember (6 Stunden) auf 26 Stunden, und eine Verlängerung um etwa eine Woche wird erwogen (nicht beschlossen). Der Inhalt der Sitzung vom 7. Dezember ließ sich nicht bestätigen",
+        "ar": "أضفنا تقرير جيجي برس في 6 ديسمبر: الأغلبية الحاكمة تستهدف إقرار مشروع القانون في الجلسة العامة لمجلس المستشارين في 11 ديسمبر، وستبلغ الأسئلة الموجهة إلى الحكومة 26 ساعة بعد انتهاء جلسة 7 ديسمبر (6 ساعات)، وتدرس الأغلبية تمديد الدورة نحو أسبوع (لم يُقرَّر). لم يتسنَّ التأكد مما جرى في جلسة 7 ديسمبر"
+      },
       {
         "date": "2026-12-05",
         "ja": "12月4日の報道（2029年度以降の本格導入で1人あたり年最大10万円程度、子ども1人4万円程度、共働きの夫婦と子ども2人で最大年28万円程度、年収の上限480万円程度、対象約3,400万人、予算は年2兆円台後半）を、11月24日の報道（世帯で最大27万円程度、年2.7兆円）より新しい情報として追加し、「最大10万円は1人か世帯か」の質問を追加。特別委員会が12月2日に再開したことと、首相が出席する12月7日の委員会（12月4日に合意）を追加",
@@ -59860,6 +59880,14 @@ module.exports = {
           "en": "Sankei Shimbun via Yahoo! News — Upper house special committee on the consumption tax cut bill to meet on 7 December with the Prime Minister (4 Dec 2026, in Japanese)"
         },
         "url": "https://news.yahoo.co.jp/articles/ad07ab8e9a460f3201b55804fd6653a4e904445a"
+      },
+      {
+        "n": 37,
+        "label": {
+          "ja": "時事通信（Yahoo!ニュース）「消費減税採決へ大詰めの攻防　国会最終盤、会期延長が焦点」（2026年12月6日）",
+          "en": "Jiji Press via Yahoo! News — Final push toward a vote on the consumption tax cut; a session extension is the focus (6 Dec 2026, in Japanese)"
+        },
+        "url": "https://news.yahoo.co.jp/articles/334a8f365edae0b9f577d7de7aa90d77333d4647"
       }
     ],
     "ja": {
@@ -59867,7 +59895,7 @@ module.exports = {
       "short": "就業者負担軽減支援金",
       "eb": "制度のまとめ",
       "desc": "就業者負担軽減支援金はいつから・いくら・誰が対象？法案は参議院で審議中で、金額は未定です。1人最大約2万5,000円・子ども1人約5,000円の検討案、年収100万〜450万円の目安、受け取り方を出典つきで整理。金額の計算機つき。",
-      "asOf": "2026年12月時点の情報です（最終確認：2026年12月5日）。法案はまだ成立していません。",
+      "asOf": "2026年12月時点の情報です（最終確認：2026年12月7日）。法案はまだ成立していません。",
       "lead": [
         "就業者負担軽減支援金は、働く中低所得の人に国が現金を配る新しい制度です。食料品の消費税を2年間8%から1%に下げる法案の中でつくられ、政府は「給付付き税額控除」の第一歩と位置づけています。[2][4]",
         "法案は2026年11月6日に衆議院を通過し、いまは参議院で審議されています。金額と年収の線は法律ではなく政令で決めることになっていて、まだ決まっていません。このページでは、法案や政府の資料に書いてあること、政府が検討中と答弁したこと、報道された案を分けて、数字ごとに出典と日付を示します。新しい情報が出たら更新します。[3][5][6]"
@@ -59899,7 +59927,7 @@ module.exports = {
       "open": [
         "年収の上限と下限。政令で決めます。下限は、片山財務相が11月19日に56万円程度とする方向で検討すると答弁しています。[3][18]",
         "最終的な金額。上の金額は検討中の数字で、政令で決まります。[3][8]",
-        "法案が成立するかどうか。参議院で審議中です。11月24日から野党が審議に当面応じない方針でしたが、27日に参議院本会議が文部科学相の問責決議案を賛成120、反対124で否決し、与党は審議の早期再開を求める方針です。採決の日程は報じられていません。会期末は12月12日で、延長は決まっていません。特別委員会は12月2日に再開しました（11月27日に参議院の自民党と立憲民主党の国会対策委員長が合意。野党は、与党が求めた11月30日の再開は断りました）。12月4日には、高市首相が出席して6時間（うち首相は3時間）の質疑を行う委員会を12月7日に開くことで合意しました。12月5日の時点で採決の日程は決まっていません。これまでの質疑は約12時間で、与党が会期延長を検討していると報じられていますが、延長は決まっていません。[6][21][23][25][16][26][27][28][34][35][36]",
+        "法案が成立するかどうか。参議院で審議中です。11月24日から野党が審議に当面応じない方針でしたが、27日に参議院本会議が文部科学相の問責決議案を賛成120、反対124で否決し、与党は審議の早期再開を求める方針です。採決の日程は報じられていません。会期末は12月12日で、延長は決まっていません。特別委員会は12月2日に再開しました（11月27日に参議院の自民党と立憲民主党の国会対策委員長が合意。野党は、与党が求めた11月30日の再開は断りました）。12月4日には、高市首相が出席して6時間（うち首相は3時間）の質疑を行う委員会を12月7日に開くことで合意しました。12月5日の時点で採決の日程は決まっていませんでした。時事通信は12月6日、与党が審議時間を積み上げて12月11日の参議院本会議での成立を目指していること、12月7日の質疑（6時間）を終えると対政府質疑は計26時間になること（11月27日までは約12時間）、与党は参議院で過半数に4議席足りないことを報じました。[37]与党は1週間程度の会期延長も視野に入れていると報じられていますが（参議院の自民党の国会対策委員長は延長の必要を否定）、延長は決まっていません。12月7日の質疑の内容は、この更新の時点では確認できていません。[6][21][23][25][16][26][27][28][34][35][36]",
         "最初に振り込まれる時期と、公金受取口座を登録していない人の手続き。[13]"
       ],
       "legend": "：このページの札の意味です。",
@@ -59975,7 +60003,7 @@ module.exports = {
             "参議院では11月11日に「消費税・支援金法案に関する特別委員会」に付託されました。特別委員会は11月20日に青森県で地方公聴会を、24日に中央公聴会を開き、中央公聴会では4人の公述人が意見を述べました。[6][20][19]",
             "同じ11月24日、参議院の野党6党の国会対策委員長は、関芳弘文部科学相が特別委員会で政治資金パーティーについて事実と異なる答弁をしたとして、この法案の審議に当面応じない方針で一致し、関氏への問責決議案を提出することも決めました。関氏は19日の特別委員会で、官僚を呼んだパーティーは2024年の2件だけと説明し、20日に、ほかにも3件あったと明らかにしていました。高市首相は、関氏は説明責任を果たしていると述べています。[21][22]",
             "時事通信によると、野党は参議院での日程の協議に応じていません。立憲民主党の国会対策委員長は25日、問責決議案を26日に提出し、27日の本会議で採決される見通しを示しました。木原官房長官は25日、「関氏にしっかり説明を行ってもらう」と述べ、続投させる考えを示しています。[23]",
-            "26日に野党8会派が関氏の問責決議案を参議院に提出し、27日の本会議で賛成120、反対124で否決されました。時事通信によると、与党は食料品の消費税減税関連法案の審議を早期に再開するよう野党に求める方針です。[25]11月27日の時点で、この法案の採決の日程は報じられていません。参議院では与党が過半数に届いていません。会期は12月12日までで、延長は決まっていません。特別委員会は12月2日に再開しました（11月27日に参議院の自民党と立憲民主党の国会対策委員長が合意。野党は、与党が求めた11月30日の再開は断りました）。12月4日には、高市首相が出席して6時間（うち首相は3時間）の質疑を行う委員会を12月7日に開くことで合意しました。12月5日の時点で採決の日程は決まっていません。これまでの質疑は約12時間で、与党が会期延長を検討していると報じられていますが、延長は決まっていません。[6][16][17][26][27][28][34][35][36]"
+            "26日に野党8会派が関氏の問責決議案を参議院に提出し、27日の本会議で賛成120、反対124で否決されました。時事通信によると、与党は食料品の消費税減税関連法案の審議を早期に再開するよう野党に求める方針です。[25]11月27日の時点で、この法案の採決の日程は報じられていません。参議院では与党が過半数に届いていません。会期は12月12日までで、延長は決まっていません。特別委員会は12月2日に再開しました（11月27日に参議院の自民党と立憲民主党の国会対策委員長が合意。野党は、与党が求めた11月30日の再開は断りました）。12月4日には、高市首相が出席して6時間（うち首相は3時間）の質疑を行う委員会を12月7日に開くことで合意しました。12月5日の時点で採決の日程は決まっていませんでした。時事通信は12月6日、与党が審議時間を積み上げて12月11日の参議院本会議での成立を目指していること、12月7日の質疑（6時間）を終えると対政府質疑は計26時間になること（11月27日までは約12時間）、与党は参議院で過半数に4議席足りないことを報じました。[37]与党は1週間程度の会期延長も視野に入れていると報じられていますが（参議院の自民党の国会対策委員長は延長の必要を否定）、延長は決まっていません。12月7日の質疑の内容は、この更新の時点では確認できていません。[6][16][17][26][27][28][34][35][36]"
           ]
         ]
       ],
@@ -60090,6 +60118,12 @@ module.exports = {
           "reported"
         ],
         [
+          "2026-12-06",
+          "2026年12月6日",
+          "時事通信が、与党は12月11日の参議院本会議での成立を目指す、12月7日の質疑を終えると対政府質疑は計26時間になる、与党は1週間程度の会期延長も視野に入れている（参議院の自民党の国会対策委員長は延長の必要を否定）と報じる。[37]",
+          "reported"
+        ],
+        [
           "2026-12-07",
           "2026年12月7日",
           "高市首相が出席する参議院の特別委員会（12月4日に与野党が合意。質疑6時間、うち首相は3時間）。首相がこの場で支援金の方針を説明する見通しと報じられている。[35][33]",
@@ -60140,7 +60174,7 @@ module.exports = {
         ],
         [
           "法案はいつ成立しますか？",
-          "まだわかりません。参議院の特別委員会で審議中です。11月24日から野党が審議に当面応じない方針でしたが、27日に参議院本会議が文部科学相の問責決議案を賛成120、反対124で否決し、与党は審議の早期再開を求める方針です。11月27日の時点で採決の日程は報じられていません。会期末は12月12日で、延長は決まっていません。特別委員会は12月2日に再開しました（11月27日に参議院の自民党と立憲民主党の国会対策委員長が合意。野党は、与党が求めた11月30日の再開は断りました）。12月4日には、高市首相が出席して6時間（うち首相は3時間）の質疑を行う委員会を12月7日に開くことで合意しました。12月5日の時点で採決の日程は決まっていません。これまでの質疑は約12時間で、与党が会期延長を検討していると報じられていますが、延長は決まっていません。[21][23][25][16][26][27][28][34][35][36]"
+          "まだわかりません。参議院の特別委員会で審議中です。11月24日から野党が審議に当面応じない方針でしたが、27日に参議院本会議が文部科学相の問責決議案を賛成120、反対124で否決し、与党は審議の早期再開を求める方針です。11月27日の時点で採決の日程は報じられていません。会期末は12月12日で、延長は決まっていません。特別委員会は12月2日に再開しました（11月27日に参議院の自民党と立憲民主党の国会対策委員長が合意。野党は、与党が求めた11月30日の再開は断りました）。12月4日には、高市首相が出席して6時間（うち首相は3時間）の質疑を行う委員会を12月7日に開くことで合意しました。12月5日の時点で採決の日程は決まっていませんでした。時事通信は12月6日、与党が審議時間を積み上げて12月11日の参議院本会議での成立を目指していること、12月7日の質疑（6時間）を終えると対政府質疑は計26時間になること（11月27日までは約12時間）、与党は参議院で過半数に4議席足りないことを報じました。[37]与党は1週間程度の会期延長も視野に入れていると報じられていますが（参議院の自民党の国会対策委員長は延長の必要を否定）、延長は決まっていません。12月7日の質疑の内容は、この更新の時点では確認できていません。[21][23][25][16][26][27][28][34][35][36]"
         ],
         [
           "申請は必要ですか？",
@@ -60222,7 +60256,7 @@ module.exports = {
       "short": "Worker Burden Relief Payment",
       "eb": "Policy explainer",
       "desc": "When is Japan’s Worker Burden Relief Payment paid, how much, who gets it? Still a bill; up to about ¥25,000 a worker is being considered. With a calculator.",
-      "asOf": "Information as of December 2026 (last checked 5 December 2026). The bill has not yet become law.",
+      "asOf": "Information as of December 2026 (last checked 7 December 2026). The bill has not yet become law.",
       "lead": [
         "The Worker Burden Relief Payment (shūgyōsha futan keigen shienkin) is a new cash payment from the Japanese state to low- and middle-income people who work. It is created by the same bill that cuts the consumption tax on food from 8% to 1% for two years, and the government calls it the first step toward a refundable tax credit.[2][4]",
         "The bill passed the House of Representatives on 6 November 2026 and is now before the House of Councillors. The amounts and the income lines will be set by cabinet order, not in the law, and have not been decided. This page keeps apart what the bill and government documents say, what the government has said it is considering, and what has been reported, and gives a source and date for every figure. We update it as new facts come in.[3][5][6]"
@@ -60254,7 +60288,7 @@ module.exports = {
       "open": [
         "The income floor and ceiling, to be set by cabinet order. On 19 November the Finance Minister said a floor of about ¥560,000 is being considered.[3][18]",
         "The final amounts. The figures above are under consideration and will be set by cabinet order.[3][8]",
-        "Whether the bill passes. It is before the House of Councillors. Since 24 November the opposition has refused to take part in deliberations for the time being, but on 27 November the plenary rejected the censure motion against the education minister by 124 votes to 120, and the ruling side plans to ask for deliberations to resume soon. No vote date has been reported. The session ends on 12 December, and no extension has been decided. The special committee resumed on 2 December, as the Diet affairs chiefs of the Liberal Democratic Party and the Constitutional Democratic Party in the House of Councillors had agreed on 27 November (the opposition turned down the ruling side’s proposal to restart on 30 November). On 4 December they agreed to hold a session with Prime Minister Takaichi on 7 December: 6 hours of questions, 3 of them with the Prime Minister. As of 5 December no vote date has been set. About 12 hours of questioning had been held, and the ruling side is reported to be considering extending the session, which has not been decided.[6][21][23][25][16][26][27][28][34][35][36]",
+        "Whether the bill passes. It is before the House of Councillors. Since 24 November the opposition has refused to take part in deliberations for the time being, but on 27 November the plenary rejected the censure motion against the education minister by 124 votes to 120, and the ruling side plans to ask for deliberations to resume soon. No vote date has been reported. The session ends on 12 December, and no extension has been decided. The special committee resumed on 2 December, as the Diet affairs chiefs of the Liberal Democratic Party and the Constitutional Democratic Party in the House of Councillors had agreed on 27 November (the opposition turned down the ruling side’s proposal to restart on 30 November). On 4 December they agreed to hold a session with Prime Minister Takaichi on 7 December: 6 hours of questions, 3 of them with the Prime Minister. As of 5 December no vote date had been set. Jiji Press reported on 6 December that the ruling side aims to pass the bill in the House of Councillors plenary session on 11 December, that questioning of the government would total 26 hours once the 7 December session (6 hours) is over (about 12 hours up to 27 November), and that the ruling side is four seats short of a majority in the House of Councillors.[37] The ruling side is reported to be considering an extension of about one week, although the Liberal Democratic Party’s Diet affairs chief in the House of Councillors said none was needed; no extension has been decided. What was said in the 7 December session could not be confirmed at the time of this update.[6][21][23][25][16][26][27][28][34][35][36]",
         "When the first payment arrives, and how people without a registered account will claim.[13]"
       ],
       "legend": ": what the labels on this page mean.",
@@ -60330,7 +60364,7 @@ module.exports = {
             "In the House of Councillors it was referred on 11 November to the Special Committee on the consumption tax and relief payment bill. The committee held a regional public hearing in Aomori Prefecture on 20 November and a central public hearing on 24 November, where 4 witnesses gave their views.[6][20][19]",
             "On the same day, 24 November, the Diet affairs chiefs of 6 opposition parties in the House of Councillors agreed not to take part in deliberations on the bill for the time being, saying that Education Minister Yoshihiro Seki had given a false answer in the special committee about his political fundraising parties, and decided to submit a censure motion against him. On 19 November Seki had told the committee that officials attended only 2 such parties, in 2024; on 20 November he disclosed 3 more. Prime Minister Takaichi has said Seki is fulfilling his duty to explain.[21][22]",
             "According to Jiji Press, the opposition is not taking part in talks on the House of Councillors’ schedule. On 25 November the Constitutional Democratic Party’s Diet affairs chief said the censure motion would be submitted on 26 November and was expected to be put to a vote in the plenary on 27 November. Chief Cabinet Secretary Minoru Kihara said on 25 November that Seki would “explain properly”, indicating that he stays in office.[23]",
-            "On 26 November 8 opposition groups submitted a censure motion against Seki in the House of Councillors, and on 27 November the plenary rejected it by 124 votes to 120. According to Jiji Press, the ruling side plans to ask the opposition to resume deliberations on the bill soon.[25] As of 27 November no vote on the bill has been reported. The ruling parties lack a majority in the House of Councillors. The session runs until 12 December, and no extension has been decided. The special committee resumed on 2 December, as the Diet affairs chiefs of the Liberal Democratic Party and the Constitutional Democratic Party in the House of Councillors had agreed on 27 November (the opposition turned down the ruling side’s proposal to restart on 30 November). On 4 December they agreed to hold a session with Prime Minister Takaichi on 7 December: 6 hours of questions, 3 of them with the Prime Minister. As of 5 December no vote date has been set. About 12 hours of questioning had been held, and the ruling side is reported to be considering extending the session, which has not been decided.[6][16][17][26][27][28][34][35][36]"
+            "On 26 November 8 opposition groups submitted a censure motion against Seki in the House of Councillors, and on 27 November the plenary rejected it by 124 votes to 120. According to Jiji Press, the ruling side plans to ask the opposition to resume deliberations on the bill soon.[25] As of 27 November no vote on the bill has been reported. The ruling parties lack a majority in the House of Councillors. The session runs until 12 December, and no extension has been decided. The special committee resumed on 2 December, as the Diet affairs chiefs of the Liberal Democratic Party and the Constitutional Democratic Party in the House of Councillors had agreed on 27 November (the opposition turned down the ruling side’s proposal to restart on 30 November). On 4 December they agreed to hold a session with Prime Minister Takaichi on 7 December: 6 hours of questions, 3 of them with the Prime Minister. As of 5 December no vote date had been set. Jiji Press reported on 6 December that the ruling side aims to pass the bill in the House of Councillors plenary session on 11 December, that questioning of the government would total 26 hours once the 7 December session (6 hours) is over (about 12 hours up to 27 November), and that the ruling side is four seats short of a majority in the House of Councillors.[37] The ruling side is reported to be considering an extension of about one week, although the Liberal Democratic Party’s Diet affairs chief in the House of Councillors said none was needed; no extension has been decided. What was said in the 7 December session could not be confirmed at the time of this update.[6][16][17][26][27][28][34][35][36]"
           ]
         ]
       ],
@@ -60445,6 +60479,12 @@ module.exports = {
           "reported"
         ],
         [
+          "2026-12-06",
+          "6 December 2026",
+          "Jiji Press reports that the ruling side aims to pass the bill in the House of Councillors plenary session on 11 December, that questioning of the government will total 26 hours after the 7 December session, and that it is considering an extension of about one week (the LDP’s Diet affairs chief in the House of Councillors says none is needed).[37]",
+          "reported"
+        ],
+        [
           "2026-12-07",
           "7 December 2026",
           "Upper house special committee session with Prime Minister Takaichi (agreed on 4 December: 6 hours of questions, 3 with the Prime Minister); she is expected to explain the support payment plan there, according to Jiji Press.[35][33]",
@@ -60495,7 +60535,7 @@ module.exports = {
         ],
         [
           "When will the bill pass?",
-          "That is not known. It is before a special committee of the House of Councillors. Since 24 November the opposition has refused to take part in deliberations for the time being, but on 27 November the plenary rejected the censure motion against the education minister by 124 votes to 120, and the ruling side plans to ask for deliberations to resume soon. As of 27 November no vote date has been reported. The session ends on 12 December, and no extension has been decided. The special committee resumed on 2 December, as the Diet affairs chiefs of the Liberal Democratic Party and the Constitutional Democratic Party in the House of Councillors had agreed on 27 November (the opposition turned down the ruling side’s proposal to restart on 30 November). On 4 December they agreed to hold a session with Prime Minister Takaichi on 7 December: 6 hours of questions, 3 of them with the Prime Minister. As of 5 December no vote date has been set. About 12 hours of questioning had been held, and the ruling side is reported to be considering extending the session, which has not been decided.[21][23][25][16][26][27][28][34][35][36]"
+          "That is not known. It is before a special committee of the House of Councillors. Since 24 November the opposition has refused to take part in deliberations for the time being, but on 27 November the plenary rejected the censure motion against the education minister by 124 votes to 120, and the ruling side plans to ask for deliberations to resume soon. As of 27 November no vote date has been reported. The session ends on 12 December, and no extension has been decided. The special committee resumed on 2 December, as the Diet affairs chiefs of the Liberal Democratic Party and the Constitutional Democratic Party in the House of Councillors had agreed on 27 November (the opposition turned down the ruling side’s proposal to restart on 30 November). On 4 December they agreed to hold a session with Prime Minister Takaichi on 7 December: 6 hours of questions, 3 of them with the Prime Minister. As of 5 December no vote date had been set. Jiji Press reported on 6 December that the ruling side aims to pass the bill in the House of Councillors plenary session on 11 December, that questioning of the government would total 26 hours once the 7 December session (6 hours) is over (about 12 hours up to 27 November), and that the ruling side is four seats short of a majority in the House of Councillors.[37] The ruling side is reported to be considering an extension of about one week, although the Liberal Democratic Party’s Diet affairs chief in the House of Councillors said none was needed; no extension has been decided. What was said in the 7 December session could not be confirmed at the time of this update.[21][23][25][16][26][27][28][34][35][36]"
         ],
         [
           "Do I need to apply?",
@@ -60577,7 +60617,7 @@ module.exports = {
       "short": "就业者负担减轻支援金",
       "eb": "制度解读",
       "desc": "日本“就业者负担减轻支援金”何时开始、发多少、谁能领？正在研究每人最多约2万5,000日元、每个孩子约5,000日元，年收入100万至450万日元的大致目标，以及尚未确定的事项，均附出处和日期。还可以计算我家的金额。",
-      "asOf": "信息截至2026年12月（最后核对：2026年12月5日）。法案尚未成立。",
+      "asOf": "信息截至2026年12月（最后核对：2026年12月7日）。法案尚未成立。",
       "lead": [
         "就业者负担减轻支援金（日语：就業者負担軽減支援金）是日本国家向有工作的中低收入者发放现金的新制度。它由把食品消费税在两年内从8%降到1%的同一部法案设立，政府将其定位为“可退还税收抵免”（日语：給付付き税額控除）的第一步。[2][4]",
         "法案于2026年11月6日通过众议院，目前正在参议院审议。金额和收入界线不写在法律里，而是由政令决定，目前还没有确定。本页把法案和政府文件中写明的内容、政府答辩表示正在研究的内容，以及媒体报道的方案分开整理，每个数字都附出处和日期。有新信息时会随时更新。[3][5][6]"
@@ -60609,7 +60649,7 @@ module.exports = {
       "open": [
         "年收入的上限和下限，将由政令决定。片山财务大臣11月19日答辩称，正在研究把下限定为约56万日元。[3][18]",
         "最终金额。上面的金额是正在研究的数字，将由政令决定。[3][8]",
-        "法案能否成立。目前在参议院审议。自11月24日起在野党表示暂不参加审议，但27日参议院全体会议以赞成120票、反对124票否决了针对文部科学大臣的问责决议案，执政党打算请在野党尽早恢复审议。表决日程尚未见报道。会期于12月12日结束，尚未决定延长。特别委员会已于12月2日恢复审议（参议院自民党和立宪民主党的国会对策委员长于11月27日达成一致；在野党拒绝了执政党提出的11月30日恢复的方案）。12月4日双方又商定于12月7日召开由高市首相出席的委员会，质询6小时，其中首相答辩3小时。截至12月5日，表决日程尚未确定。目前已质询约12小时，据报道执政党正在考虑延长会期，但尚未决定。[6][21][23][25][16][26][27][28][34][35][36]",
+        "法案能否成立。目前在参议院审议。自11月24日起在野党表示暂不参加审议，但27日参议院全体会议以赞成120票、反对124票否决了针对文部科学大臣的问责决议案，执政党打算请在野党尽早恢复审议。表决日程尚未见报道。会期于12月12日结束，尚未决定延长。特别委员会已于12月2日恢复审议（参议院自民党和立宪民主党的国会对策委员长于11月27日达成一致；在野党拒绝了执政党提出的11月30日恢复的方案）。12月4日双方又商定于12月7日召开由高市首相出席的委员会，质询6小时，其中首相答辩3小时。截至12月5日，表决日程尚未确定。时事通信12月6日报道，执政党打算增加审议时间，力争12月11日在参议院全体会议上通过法案；12月7日的质询（6小时）结束后，对政府的质询将累计26小时（11月27日前约12小时）；执政党在参议院差4个席位才过半数。[37]据报道执政党还在考虑延长约1周会期（参议院自民党的国会对策委员长否认有此必要），但尚未决定延长。12月7日质询的内容在本次更新时尚无法确认。[6][21][23][25][16][26][27][28][34][35][36]",
         "首次到账的时间，以及没有登记公款领取账户的人如何办理手续。[13]"
       ],
       "legend": "：本页标签的含义。",
@@ -60685,7 +60725,7 @@ module.exports = {
             "在参议院，法案于11月11日交付“消费税与支援金法案特别委员会”。该委员会于11月20日在青森县举行地方公听会，11月24日举行中央公听会，中央公听会上有4名公述人陈述了意见。[6][20][19]",
             "同在11月24日，参议院6个在野党的国会对策委员长以文部科学大臣关芳弘在特别委员会上就政治资金募款会作了与事实不符的答辩为由，一致决定暂不参加该法案的审议，并决定提出针对关芳弘的问责决议案。关芳弘曾在19日的特别委员会上说明，邀请官员出席的募款会只有2024年的2场，20日又公开另有3场。高市首相表示，关芳弘正在履行说明责任。[21][22]",
             "据时事通信报道，在野党没有参加参议院的日程协商。立宪民主党国会对策委员长25日表示，将于26日提出问责决议案，预计27日在全体会议上表决。官房长官木原稔25日表示“将请关芳弘好好说明”，显示出让其留任的意向。[23]",
-            "26日，8个在野党会派在参议院提出了针对关芳弘的问责决议案，27日全体会议以124票对120票否决。据时事通信报道，执政党打算请在野党尽早恢复该法案的审议。[25]截至11月27日，尚未有该法案表决的报道。执政党在参议院未过半数。会期到12月12日为止，尚未决定延长。特别委员会已于12月2日恢复审议（参议院自民党和立宪民主党的国会对策委员长于11月27日达成一致；在野党拒绝了执政党提出的11月30日恢复的方案）。12月4日双方又商定于12月7日召开由高市首相出席的委员会，质询6小时，其中首相答辩3小时。截至12月5日，表决日程尚未确定。目前已质询约12小时，据报道执政党正在考虑延长会期，但尚未决定。[6][16][17][26][27][28][34][35][36]"
+            "26日，8个在野党会派在参议院提出了针对关芳弘的问责决议案，27日全体会议以124票对120票否决。据时事通信报道，执政党打算请在野党尽早恢复该法案的审议。[25]截至11月27日，尚未有该法案表决的报道。执政党在参议院未过半数。会期到12月12日为止，尚未决定延长。特别委员会已于12月2日恢复审议（参议院自民党和立宪民主党的国会对策委员长于11月27日达成一致；在野党拒绝了执政党提出的11月30日恢复的方案）。12月4日双方又商定于12月7日召开由高市首相出席的委员会，质询6小时，其中首相答辩3小时。截至12月5日，表决日程尚未确定。时事通信12月6日报道，执政党打算增加审议时间，力争12月11日在参议院全体会议上通过法案；12月7日的质询（6小时）结束后，对政府的质询将累计26小时（11月27日前约12小时）；执政党在参议院差4个席位才过半数。[37]据报道执政党还在考虑延长约1周会期（参议院自民党的国会对策委员长否认有此必要），但尚未决定延长。12月7日质询的内容在本次更新时尚无法确认。[6][16][17][26][27][28][34][35][36]"
           ]
         ]
       ],
@@ -60800,6 +60840,12 @@ module.exports = {
           "reported"
         ],
         [
+          "2026-12-06",
+          "2026年12月6日",
+          "时事通信报道：执政党力争12月11日在参议院全体会议上通过法案，12月7日质询结束后对政府的质询累计26小时，执政党还在考虑延长约1周会期（参议院自民党的国会对策委员长否认有此必要）。[37]",
+          "reported"
+        ],
+        [
           "2026-12-07",
           "2026年12月7日",
           "高市首相出席的参议院特别委员会（12月4日朝野商定：质询6小时，其中首相3小时）；据时事通信报道，首相预计将在会上说明支援金的方针。[35][33]",
@@ -60850,7 +60896,7 @@ module.exports = {
         ],
         [
           "法案什么时候成立？",
-          "目前还不知道。法案正在参议院特别委员会审议。自11月24日起在野党表示暂不参加审议，但27日参议院全体会议以赞成120票、反对124票否决了针对文部科学大臣的问责决议案，执政党打算请在野党尽早恢复审议。截至11月27日，尚未有表决日程的报道。会期于12月12日结束，尚未决定延长。特别委员会已于12月2日恢复审议（参议院自民党和立宪民主党的国会对策委员长于11月27日达成一致；在野党拒绝了执政党提出的11月30日恢复的方案）。12月4日双方又商定于12月7日召开由高市首相出席的委员会，质询6小时，其中首相答辩3小时。截至12月5日，表决日程尚未确定。目前已质询约12小时，据报道执政党正在考虑延长会期，但尚未决定。[21][23][25][16][26][27][28][34][35][36]"
+          "目前还不知道。法案正在参议院特别委员会审议。自11月24日起在野党表示暂不参加审议，但27日参议院全体会议以赞成120票、反对124票否决了针对文部科学大臣的问责决议案，执政党打算请在野党尽早恢复审议。截至11月27日，尚未有表决日程的报道。会期于12月12日结束，尚未决定延长。特别委员会已于12月2日恢复审议（参议院自民党和立宪民主党的国会对策委员长于11月27日达成一致；在野党拒绝了执政党提出的11月30日恢复的方案）。12月4日双方又商定于12月7日召开由高市首相出席的委员会，质询6小时，其中首相答辩3小时。截至12月5日，表决日程尚未确定。时事通信12月6日报道，执政党打算增加审议时间，力争12月11日在参议院全体会议上通过法案；12月7日的质询（6小时）结束后，对政府的质询将累计26小时（11月27日前约12小时）；执政党在参议院差4个席位才过半数。[37]据报道执政党还在考虑延长约1周会期（参议院自民党的国会对策委员长否认有此必要），但尚未决定延长。12月7日质询的内容在本次更新时尚无法确认。[21][23][25][16][26][27][28][34][35][36]"
         ],
         [
           "需要申请吗？",
@@ -60932,7 +60978,7 @@ module.exports = {
       "short": "वर्कर बर्डन रिलीफ़ पेमेंट",
       "eb": "नीति की व्याख्या",
       "desc": "जापान का वर्कर बर्डन रिलीफ़ पेमेंट: कब, कितना और किसे। हर कामगार को लगभग 25,000 येन तक और हर बच्चे पर 5,000 येन पर विचार, मोटे तौर पर 1 मिलियन से 4.5 मिलियन येन की आय, और क्या अभी तय नहीं। कैलकुलेटर के साथ।",
-      "asOf": "दिसंबर 2026 तक की जानकारी (आख़िरी जाँच 5 दिसंबर 2026)। विधेयक अभी क़ानून नहीं बना है।",
+      "asOf": "दिसंबर 2026 तक की जानकारी (आख़िरी जाँच 7 दिसंबर 2026)। विधेयक अभी क़ानून नहीं बना है।",
       "lead": [
         "वर्कर बर्डन रिलीफ़ पेमेंट (shūgyōsha futan keigen shienkin) जापान सरकार का एक नया नकद भुगतान है, जो काम करने वाले कम और मध्यम आय के लोगों को मिलेगा। यह उसी विधेयक से बनता है जो खाने-पीने की चीज़ों पर उपभोग कर दो साल के लिए 8% से घटाकर 1% करता है, और सरकार इसे रिफ़ंडेबल टैक्स क्रेडिट की ओर पहला क़दम कहती है।[2][4]",
         "विधेयक 6 नवंबर 2026 को प्रतिनिधि सभा (निचले सदन) से पास हुआ और अब पार्षद सभा (उच्च सदन) के सामने है। राशियाँ और आय की सीमाएँ क़ानून में नहीं, मंत्रिमंडल के आदेश से तय होंगी, और अभी तय नहीं हुई हैं। यह पेज अलग-अलग रखता है कि विधेयक और सरकारी दस्तावेज़ क्या कहते हैं, सरकार ने किस पर विचार करने की बात कही है, और क्या ख़बरों में आया है, और हर आँकड़े का स्रोत और तारीख़ देता है। नए तथ्य आने पर हम इसे अपडेट करते हैं।[3][5][6]"
@@ -60964,7 +61010,7 @@ module.exports = {
       "open": [
         "आय की निचली और ऊपरी सीमा, जो मंत्रिमंडल के आदेश से तय होगी। 19 नवंबर को वित्त मंत्री ने कहा कि लगभग 560,000 येन की निचली सीमा पर विचार हो रहा है।[3][18]",
         "अंतिम राशियाँ। ऊपर दिए आँकड़े विचाराधीन हैं और मंत्रिमंडल के आदेश से तय होंगे।[3][8]",
-        "विधेयक पास होगा या नहीं। यह पार्षद सभा के सामने है। 24 नवंबर से विपक्ष ने फ़िलहाल बहस में हिस्सा न लेने का फ़ैसला किया था, पर 27 नवंबर को पूर्ण सदन ने शिक्षा मंत्री के ख़िलाफ़ निंदा प्रस्ताव पक्ष में 120 और विरोध में 124 मतों से ख़ारिज कर दिया, और सत्ता पक्ष विपक्ष से जल्द बहस फिर शुरू करने को कहने की योजना बना रहा है। मतदान की किसी तारीख़ की ख़बर नहीं है। सत्र 12 दिसंबर को ख़त्म होता है, और इसे बढ़ाने का कोई फ़ैसला नहीं हुआ है। विशेष समिति ने 2 दिसंबर को बहस फिर शुरू की; 27 नवंबर को पार्षद सभा में लिबरल डेमोक्रेटिक पार्टी और कॉन्स्टिट्यूशनल डेमोक्रेटिक पार्टी के संसदीय मामलों के प्रमुखों ने इस पर सहमति दी थी, और विपक्ष ने सत्ता पक्ष के 30 नवंबर से शुरू करने के प्रस्ताव को ठुकरा दिया था। 4 दिसंबर को उन्होंने 7 दिसंबर को प्रधानमंत्री ताकाइची की मौजूदगी में समिति की बैठक पर सहमति दी: 6 घंटे के सवाल-जवाब, जिनमें 3 घंटे प्रधानमंत्री के साथ। 5 दिसंबर तक मतदान की कोई तारीख़ तय नहीं हुई है। अब तक लगभग 12 घंटे सवाल-जवाब हुए हैं, और ख़बरों के मुताबिक़ सत्ता पक्ष सत्र बढ़ाने पर विचार कर रहा है, पर इसका फ़ैसला नहीं हुआ है।[6][21][23][25][16][26][27][28][34][35][36]",
+        "विधेयक पास होगा या नहीं। यह पार्षद सभा के सामने है। 24 नवंबर से विपक्ष ने फ़िलहाल बहस में हिस्सा न लेने का फ़ैसला किया था, पर 27 नवंबर को पूर्ण सदन ने शिक्षा मंत्री के ख़िलाफ़ निंदा प्रस्ताव पक्ष में 120 और विरोध में 124 मतों से ख़ारिज कर दिया, और सत्ता पक्ष विपक्ष से जल्द बहस फिर शुरू करने को कहने की योजना बना रहा है। मतदान की किसी तारीख़ की ख़बर नहीं है। सत्र 12 दिसंबर को ख़त्म होता है, और इसे बढ़ाने का कोई फ़ैसला नहीं हुआ है। विशेष समिति ने 2 दिसंबर को बहस फिर शुरू की; 27 नवंबर को पार्षद सभा में लिबरल डेमोक्रेटिक पार्टी और कॉन्स्टिट्यूशनल डेमोक्रेटिक पार्टी के संसदीय मामलों के प्रमुखों ने इस पर सहमति दी थी, और विपक्ष ने सत्ता पक्ष के 30 नवंबर से शुरू करने के प्रस्ताव को ठुकरा दिया था। 4 दिसंबर को उन्होंने 7 दिसंबर को प्रधानमंत्री ताकाइची की मौजूदगी में समिति की बैठक पर सहमति दी: 6 घंटे के सवाल-जवाब, जिनमें 3 घंटे प्रधानमंत्री के साथ। 5 दिसंबर तक मतदान की कोई तारीख़ तय नहीं हुई थी। जिजी प्रेस ने 6 दिसंबर को बताया कि सत्ता पक्ष 11 दिसंबर को पार्षद सभा के पूर्ण सदन में विधेयक पारित कराना चाहता है, 7 दिसंबर के 6 घंटे के सवाल-जवाब के बाद सरकार से कुल 26 घंटे के सवाल-जवाब हो जाएँगे (27 नवंबर तक लगभग 12 घंटे थे), और पार्षद सभा में सत्ता पक्ष के पास बहुमत से 4 सीटें कम हैं।[37] ख़बरों के मुताबिक़ सत्ता पक्ष लगभग एक हफ़्ते का सत्र-विस्तार भी सोच रहा है (पार्षद सभा में एलडीपी के संसदीय मामलों के प्रमुख ने इसकी ज़रूरत से इनकार किया), पर विस्तार तय नहीं हुआ है। 7 दिसंबर की बैठक में क्या कहा गया, यह इस अपडेट के समय पुष्टि नहीं हो सका।[6][21][23][25][16][26][27][28][34][35][36]",
         "पहला भुगतान कब आएगा, और बिना पंजीकृत खाते वाले लोग कैसे दावा करेंगे।[13]"
       ],
       "legend": ": इस पेज पर लगे लेबलों का मतलब।",
@@ -61040,7 +61086,7 @@ module.exports = {
             "पार्षद सभा में इसे 11 नवंबर को उपभोग कर और रिलीफ़ पेमेंट विधेयक पर विशेष समिति को भेजा गया। समिति ने 20 नवंबर को आओमोरी प्रान्त में क्षेत्रीय जन सुनवाई और 24 नवंबर को केंद्रीय जन सुनवाई की, जिसमें 4 विशेषज्ञों ने अपनी राय रखी।[6][20][19]",
             "उसी दिन, 24 नवंबर को, पार्षद सभा में 6 विपक्षी दलों के संसदीय मामलों के प्रमुखों ने तय किया कि वे फ़िलहाल इस विधेयक पर बहस में हिस्सा नहीं लेंगे। उनका कहना है कि शिक्षा मंत्री योशिहिरो सेकी ने विशेष समिति में अपनी राजनीतिक चंदा पार्टियों के बारे में ग़लत जवाब दिया। उन्होंने सेकी के ख़िलाफ़ निंदा प्रस्ताव लाने का भी फ़ैसला किया। 19 नवंबर को सेकी ने समिति को बताया था कि अधिकारी ऐसी सिर्फ़ 2 पार्टियों में आए थे, 2024 में; 20 नवंबर को उन्होंने 3 और पार्टियों की जानकारी दी। प्रधानमंत्री ताकाइची ने कहा है कि सेकी सफ़ाई देने की अपनी ज़िम्मेदारी निभा रहे हैं।[21][22]",
             "जीजी प्रेस के अनुसार विपक्ष पार्षद सभा के कार्यक्रम पर बातचीत में हिस्सा नहीं ले रहा है। 25 नवंबर को कॉन्स्टिट्यूशनल डेमोक्रेटिक पार्टी के संसदीय मामलों के प्रमुख ने कहा कि निंदा प्रस्ताव 26 नवंबर को पेश होगा और 27 नवंबर को पूर्ण सदन में उस पर मतदान होने की उम्मीद है। मुख्य कैबिनेट सचिव मिनोरु किहारा ने 25 नवंबर को कहा कि सेकी “ठीक से सफ़ाई देंगे”, यानी वे पद पर बने रहेंगे।[23]",
-            "26 नवंबर को 8 विपक्षी समूहों ने पार्षद सभा में सेकी के ख़िलाफ़ निंदा प्रस्ताव पेश किया, और 27 नवंबर को पूर्ण सदन ने उसे पक्ष में 120 और विरोध में 124 मतों से ख़ारिज कर दिया। जीजी प्रेस के अनुसार सत्ता पक्ष विपक्ष से विधेयक पर बहस जल्द फिर शुरू करने को कहने की योजना बना रहा है।[25] 27 नवंबर तक विधेयक पर मतदान की कोई ख़बर नहीं है। पार्षद सभा में सत्ताधारी दलों के पास बहुमत नहीं है। सत्र 12 दिसंबर तक चलेगा, और इसे बढ़ाने का कोई फ़ैसला नहीं हुआ है। विशेष समिति ने 2 दिसंबर को बहस फिर शुरू की; 27 नवंबर को पार्षद सभा में लिबरल डेमोक्रेटिक पार्टी और कॉन्स्टिट्यूशनल डेमोक्रेटिक पार्टी के संसदीय मामलों के प्रमुखों ने इस पर सहमति दी थी, और विपक्ष ने सत्ता पक्ष के 30 नवंबर से शुरू करने के प्रस्ताव को ठुकरा दिया था। 4 दिसंबर को उन्होंने 7 दिसंबर को प्रधानमंत्री ताकाइची की मौजूदगी में समिति की बैठक पर सहमति दी: 6 घंटे के सवाल-जवाब, जिनमें 3 घंटे प्रधानमंत्री के साथ। 5 दिसंबर तक मतदान की कोई तारीख़ तय नहीं हुई है। अब तक लगभग 12 घंटे सवाल-जवाब हुए हैं, और ख़बरों के मुताबिक़ सत्ता पक्ष सत्र बढ़ाने पर विचार कर रहा है, पर इसका फ़ैसला नहीं हुआ है।[6][16][17][26][27][28][34][35][36]"
+            "26 नवंबर को 8 विपक्षी समूहों ने पार्षद सभा में सेकी के ख़िलाफ़ निंदा प्रस्ताव पेश किया, और 27 नवंबर को पूर्ण सदन ने उसे पक्ष में 120 और विरोध में 124 मतों से ख़ारिज कर दिया। जीजी प्रेस के अनुसार सत्ता पक्ष विपक्ष से विधेयक पर बहस जल्द फिर शुरू करने को कहने की योजना बना रहा है।[25] 27 नवंबर तक विधेयक पर मतदान की कोई ख़बर नहीं है। पार्षद सभा में सत्ताधारी दलों के पास बहुमत नहीं है। सत्र 12 दिसंबर तक चलेगा, और इसे बढ़ाने का कोई फ़ैसला नहीं हुआ है। विशेष समिति ने 2 दिसंबर को बहस फिर शुरू की; 27 नवंबर को पार्षद सभा में लिबरल डेमोक्रेटिक पार्टी और कॉन्स्टिट्यूशनल डेमोक्रेटिक पार्टी के संसदीय मामलों के प्रमुखों ने इस पर सहमति दी थी, और विपक्ष ने सत्ता पक्ष के 30 नवंबर से शुरू करने के प्रस्ताव को ठुकरा दिया था। 4 दिसंबर को उन्होंने 7 दिसंबर को प्रधानमंत्री ताकाइची की मौजूदगी में समिति की बैठक पर सहमति दी: 6 घंटे के सवाल-जवाब, जिनमें 3 घंटे प्रधानमंत्री के साथ। 5 दिसंबर तक मतदान की कोई तारीख़ तय नहीं हुई थी। जिजी प्रेस ने 6 दिसंबर को बताया कि सत्ता पक्ष 11 दिसंबर को पार्षद सभा के पूर्ण सदन में विधेयक पारित कराना चाहता है, 7 दिसंबर के 6 घंटे के सवाल-जवाब के बाद सरकार से कुल 26 घंटे के सवाल-जवाब हो जाएँगे (27 नवंबर तक लगभग 12 घंटे थे), और पार्षद सभा में सत्ता पक्ष के पास बहुमत से 4 सीटें कम हैं।[37] ख़बरों के मुताबिक़ सत्ता पक्ष लगभग एक हफ़्ते का सत्र-विस्तार भी सोच रहा है (पार्षद सभा में एलडीपी के संसदीय मामलों के प्रमुख ने इसकी ज़रूरत से इनकार किया), पर विस्तार तय नहीं हुआ है। 7 दिसंबर की बैठक में क्या कहा गया, यह इस अपडेट के समय पुष्टि नहीं हो सका।[6][16][17][26][27][28][34][35][36]"
           ]
         ]
       ],
@@ -61155,6 +61201,12 @@ module.exports = {
           "reported"
         ],
         [
+          "2026-12-06",
+          "6 दिसंबर 2026",
+          "जिजी प्रेस की ख़बर: सत्ता पक्ष 11 दिसंबर को पार्षद सभा के पूर्ण सदन में विधेयक पारित कराना चाहता है, 7 दिसंबर के बाद सरकार से कुल 26 घंटे के सवाल-जवाब हो जाएँगे, और वह लगभग एक हफ़्ते का सत्र-विस्तार भी सोच रहा है (पार्षद सभा में एलडीपी के संसदीय मामलों के प्रमुख इसकी ज़रूरत से इनकार करते हैं)।[37]",
+          "reported"
+        ],
+        [
           "2026-12-07",
           "7 दिसंबर 2026",
           "प्रधानमंत्री ताकाइची की मौजूदगी में पार्षद सभा की विशेष समिति की बैठक (4 दिसंबर को सहमति: 6 घंटे के सवाल-जवाब, जिनमें 3 घंटे प्रधानमंत्री के साथ); जीजी प्रेस के अनुसार वे वहाँ सहायता भुगतान की योजना समझा सकती हैं।[35][33]",
@@ -61205,7 +61257,7 @@ module.exports = {
         ],
         [
           "विधेयक कब पास होगा?",
-          "अभी पता नहीं। यह पार्षद सभा की एक विशेष समिति के सामने है। 24 नवंबर से विपक्ष ने फ़िलहाल बहस में हिस्सा न लेने का फ़ैसला किया था, पर 27 नवंबर को पूर्ण सदन ने शिक्षा मंत्री के ख़िलाफ़ निंदा प्रस्ताव पक्ष में 120 और विरोध में 124 मतों से ख़ारिज कर दिया, और सत्ता पक्ष बहस जल्द फिर शुरू कराने को कहने की योजना बना रहा है। 27 नवंबर तक मतदान की किसी तारीख़ की ख़बर नहीं है। सत्र 12 दिसंबर को ख़त्म होता है, और इसे बढ़ाने का कोई फ़ैसला नहीं हुआ है। विशेष समिति ने 2 दिसंबर को बहस फिर शुरू की; 27 नवंबर को पार्षद सभा में लिबरल डेमोक्रेटिक पार्टी और कॉन्स्टिट्यूशनल डेमोक्रेटिक पार्टी के संसदीय मामलों के प्रमुखों ने इस पर सहमति दी थी, और विपक्ष ने सत्ता पक्ष के 30 नवंबर से शुरू करने के प्रस्ताव को ठुकरा दिया था। 4 दिसंबर को उन्होंने 7 दिसंबर को प्रधानमंत्री ताकाइची की मौजूदगी में समिति की बैठक पर सहमति दी: 6 घंटे के सवाल-जवाब, जिनमें 3 घंटे प्रधानमंत्री के साथ। 5 दिसंबर तक मतदान की कोई तारीख़ तय नहीं हुई है। अब तक लगभग 12 घंटे सवाल-जवाब हुए हैं, और ख़बरों के मुताबिक़ सत्ता पक्ष सत्र बढ़ाने पर विचार कर रहा है, पर इसका फ़ैसला नहीं हुआ है।[21][23][25][16][26][27][28][34][35][36]"
+          "अभी पता नहीं। यह पार्षद सभा की एक विशेष समिति के सामने है। 24 नवंबर से विपक्ष ने फ़िलहाल बहस में हिस्सा न लेने का फ़ैसला किया था, पर 27 नवंबर को पूर्ण सदन ने शिक्षा मंत्री के ख़िलाफ़ निंदा प्रस्ताव पक्ष में 120 और विरोध में 124 मतों से ख़ारिज कर दिया, और सत्ता पक्ष बहस जल्द फिर शुरू कराने को कहने की योजना बना रहा है। 27 नवंबर तक मतदान की किसी तारीख़ की ख़बर नहीं है। सत्र 12 दिसंबर को ख़त्म होता है, और इसे बढ़ाने का कोई फ़ैसला नहीं हुआ है। विशेष समिति ने 2 दिसंबर को बहस फिर शुरू की; 27 नवंबर को पार्षद सभा में लिबरल डेमोक्रेटिक पार्टी और कॉन्स्टिट्यूशनल डेमोक्रेटिक पार्टी के संसदीय मामलों के प्रमुखों ने इस पर सहमति दी थी, और विपक्ष ने सत्ता पक्ष के 30 नवंबर से शुरू करने के प्रस्ताव को ठुकरा दिया था। 4 दिसंबर को उन्होंने 7 दिसंबर को प्रधानमंत्री ताकाइची की मौजूदगी में समिति की बैठक पर सहमति दी: 6 घंटे के सवाल-जवाब, जिनमें 3 घंटे प्रधानमंत्री के साथ। 5 दिसंबर तक मतदान की कोई तारीख़ तय नहीं हुई थी। जिजी प्रेस ने 6 दिसंबर को बताया कि सत्ता पक्ष 11 दिसंबर को पार्षद सभा के पूर्ण सदन में विधेयक पारित कराना चाहता है, 7 दिसंबर के 6 घंटे के सवाल-जवाब के बाद सरकार से कुल 26 घंटे के सवाल-जवाब हो जाएँगे (27 नवंबर तक लगभग 12 घंटे थे), और पार्षद सभा में सत्ता पक्ष के पास बहुमत से 4 सीटें कम हैं।[37] ख़बरों के मुताबिक़ सत्ता पक्ष लगभग एक हफ़्ते का सत्र-विस्तार भी सोच रहा है (पार्षद सभा में एलडीपी के संसदीय मामलों के प्रमुख ने इसकी ज़रूरत से इनकार किया), पर विस्तार तय नहीं हुआ है। 7 दिसंबर की बैठक में क्या कहा गया, यह इस अपडेट के समय पुष्टि नहीं हो सका।[21][23][25][16][26][27][28][34][35][36]"
         ],
         [
           "क्या मुझे आवेदन करना होगा?",
@@ -61287,7 +61339,7 @@ module.exports = {
       "short": "Pago de alivio de cargas para trabajadores",
       "eb": "Explicación de una política",
       "desc": "El pago de alivio de cargas para trabajadores de Japón: cuándo, cuánto y quién lo recibe. Se estudian hasta unos 25.000 yenes por trabajador y 5.000 yenes por hijo, ingresos de 1 a 4,5 millones de yenes como orientación, y lo que sigue abierto. Con calculadora.",
-      "asOf": "Información a diciembre de 2026 (última comprobación: 5 de diciembre de 2026). El proyecto de ley aún no es ley.",
+      "asOf": "Información a diciembre de 2026 (última comprobación: 7 de diciembre de 2026). El proyecto de ley aún no es ley.",
       "lead": [
         "El pago de alivio de cargas para trabajadores (shūgyōsha futan keigen shienkin) es un nuevo pago en efectivo del Estado japonés a las personas que trabajan con ingresos bajos y medios. Lo crea el mismo proyecto de ley que baja el impuesto sobre el consumo de los alimentos del 8% al 1% durante dos años, y el Gobierno lo presenta como el primer paso hacia un crédito fiscal reembolsable.[2][4]",
         "El proyecto pasó la Cámara de Representantes el 6 de noviembre de 2026 y está ahora en la Cámara de Consejeros. Las cuantías y los límites de ingresos se fijarán por decreto del Gobierno, no en la ley, y no están decididos. Esta página separa lo que dicen el proyecto y los documentos del Gobierno, lo que el Gobierno ha dicho que estudia y lo que se ha publicado en la prensa, y da una fuente y una fecha para cada cifra. La actualizamos a medida que hay datos nuevos.[3][5][6]"
@@ -61319,7 +61371,7 @@ module.exports = {
       "open": [
         "El mínimo y el máximo de ingresos, que se fijarán por decreto. El 19 de noviembre la ministra de Finanzas dijo que se estudia un mínimo de unos 560.000 yenes.[3][18]",
         "Las cuantías finales. Las cifras de arriba están en estudio y se fijarán por decreto.[3][8]",
-        "Si el proyecto se aprueba. Está en la Cámara de Consejeros. Desde el 24 de noviembre la oposición se niega por ahora a participar en los debates, pero el 27 de noviembre el pleno rechazó la moción de censura contra el ministro de Educación por 124 votos contra 120, y el oficialismo prevé pedir a la oposición que reanude pronto los debates. No se ha informado de fecha para la votación. El periodo de sesiones termina el 12 de diciembre y no se ha decidido ninguna prórroga. La comisión especial retomó los debates el 2 de diciembre, según habían acordado el 27 de noviembre los responsables de asuntos parlamentarios del Partido Liberal Democrático y del Partido Democrático Constitucional en la Cámara de Consejeros (la oposición rechazó la propuesta del oficialismo de reanudar el 30 de noviembre). El 4 de diciembre acordaron celebrar el 7 de diciembre una sesión con la primera ministra Takaichi: 6 horas de preguntas, 3 de ellas con la primera ministra. A 5 de diciembre no hay fecha para la votación. Se habían celebrado unas 12 horas de preguntas, y según la prensa el oficialismo estudia prorrogar el periodo de sesiones, lo que no se ha decidido.[6][21][23][25][16][26][27][28][34][35][36]",
+        "Si el proyecto se aprueba. Está en la Cámara de Consejeros. Desde el 24 de noviembre la oposición se niega por ahora a participar en los debates, pero el 27 de noviembre el pleno rechazó la moción de censura contra el ministro de Educación por 124 votos contra 120, y el oficialismo prevé pedir a la oposición que reanude pronto los debates. No se ha informado de fecha para la votación. El periodo de sesiones termina el 12 de diciembre y no se ha decidido ninguna prórroga. La comisión especial retomó los debates el 2 de diciembre, según habían acordado el 27 de noviembre los responsables de asuntos parlamentarios del Partido Liberal Democrático y del Partido Democrático Constitucional en la Cámara de Consejeros (la oposición rechazó la propuesta del oficialismo de reanudar el 30 de noviembre). El 4 de diciembre acordaron celebrar el 7 de diciembre una sesión con la primera ministra Takaichi: 6 horas de preguntas, 3 de ellas con la primera ministra. A 5 de diciembre no había fecha para la votación. Jiji Press informó el 6 de diciembre de que el oficialismo aspira a aprobar el proyecto en el pleno de la Cámara de Consejeros el 11 de diciembre, de que las preguntas al Gobierno sumarán 26 horas cuando termine la sesión del 7 de diciembre (6 horas; hasta el 27 de noviembre eran unas 12) y de que al oficialismo le faltan 4 escaños para la mayoría en esa cámara.[37] Según la prensa, estudia además una prórroga de una semana aproximadamente, aunque el responsable parlamentario del PLD en la Cámara de Consejeros negó que hiciera falta; no se ha decidido ninguna prórroga. Lo dicho en la sesión del 7 de diciembre no pudo confirmarse en el momento de esta actualización.[6][21][23][25][16][26][27][28][34][35][36]",
         "Cuándo llega el primer pago y cómo lo pedirán quienes no tengan una cuenta registrada.[13]"
       ],
       "legend": ": qué significan las etiquetas de esta página.",
@@ -61395,7 +61447,7 @@ module.exports = {
             "En la Cámara de Consejeros se remitió el 11 de noviembre a la Comisión Especial sobre el proyecto del impuesto sobre el consumo y del pago de alivio. La comisión celebró una audiencia pública regional en la prefectura de Aomori el 20 de noviembre y una audiencia pública central el 24 de noviembre, en la que 4 comparecientes dieron su opinión.[6][20][19]",
             "Ese mismo 24 de noviembre, los responsables de asuntos parlamentarios de 6 partidos de la oposición en la Cámara de Consejeros acordaron no participar por ahora en los debates del proyecto, alegando que el ministro de Educación, Yoshihiro Seki, había dado en la comisión especial una respuesta falsa sobre sus fiestas de recaudación política, y decidieron presentar una moción de censura contra él. El 19 de noviembre Seki había dicho a la comisión que solo hubo 2 de esas fiestas con funcionarios, en 2024; el 20 de noviembre reveló otras 3. La primera ministra Takaichi ha dicho que Seki está cumpliendo con su deber de dar explicaciones.[21][22]",
             "Según Jiji Press, la oposición no participa en las conversaciones sobre el calendario de la Cámara de Consejeros. El 25 de noviembre, el responsable de asuntos parlamentarios del Partido Democrático Constitucional dijo que la moción de censura se presentaría el 26 de noviembre y que se espera votarla en el pleno el 27 de noviembre. El secretario jefe del Gabinete, Minoru Kihara, dijo el 25 de noviembre que Seki «dará explicaciones como es debido», en señal de que sigue en el cargo.[23]",
-            "El 26 de noviembre 8 grupos de la oposición presentaron en la Cámara de Consejeros una moción de censura contra Seki, y el 27 de noviembre el pleno la rechazó por 124 votos contra 120. Según Jiji Press, el oficialismo prevé pedir a la oposición que reanude pronto los debates del proyecto.[25] A 27 de noviembre no se ha informado de ninguna votación del proyecto. Los partidos del Gobierno no tienen mayoría en la Cámara de Consejeros. El periodo de sesiones dura hasta el 12 de diciembre, y no se ha decidido ninguna prórroga. La comisión especial retomó los debates el 2 de diciembre, según habían acordado el 27 de noviembre los responsables de asuntos parlamentarios del Partido Liberal Democrático y del Partido Democrático Constitucional en la Cámara de Consejeros (la oposición rechazó la propuesta del oficialismo de reanudar el 30 de noviembre). El 4 de diciembre acordaron celebrar el 7 de diciembre una sesión con la primera ministra Takaichi: 6 horas de preguntas, 3 de ellas con la primera ministra. A 5 de diciembre no hay fecha para la votación. Se habían celebrado unas 12 horas de preguntas, y según la prensa el oficialismo estudia prorrogar el periodo de sesiones, lo que no se ha decidido.[6][16][17][26][27][28][34][35][36]"
+            "El 26 de noviembre 8 grupos de la oposición presentaron en la Cámara de Consejeros una moción de censura contra Seki, y el 27 de noviembre el pleno la rechazó por 124 votos contra 120. Según Jiji Press, el oficialismo prevé pedir a la oposición que reanude pronto los debates del proyecto.[25] A 27 de noviembre no se ha informado de ninguna votación del proyecto. Los partidos del Gobierno no tienen mayoría en la Cámara de Consejeros. El periodo de sesiones dura hasta el 12 de diciembre, y no se ha decidido ninguna prórroga. La comisión especial retomó los debates el 2 de diciembre, según habían acordado el 27 de noviembre los responsables de asuntos parlamentarios del Partido Liberal Democrático y del Partido Democrático Constitucional en la Cámara de Consejeros (la oposición rechazó la propuesta del oficialismo de reanudar el 30 de noviembre). El 4 de diciembre acordaron celebrar el 7 de diciembre una sesión con la primera ministra Takaichi: 6 horas de preguntas, 3 de ellas con la primera ministra. A 5 de diciembre no había fecha para la votación. Jiji Press informó el 6 de diciembre de que el oficialismo aspira a aprobar el proyecto en el pleno de la Cámara de Consejeros el 11 de diciembre, de que las preguntas al Gobierno sumarán 26 horas cuando termine la sesión del 7 de diciembre (6 horas; hasta el 27 de noviembre eran unas 12) y de que al oficialismo le faltan 4 escaños para la mayoría en esa cámara.[37] Según la prensa, estudia además una prórroga de una semana aproximadamente, aunque el responsable parlamentario del PLD en la Cámara de Consejeros negó que hiciera falta; no se ha decidido ninguna prórroga. Lo dicho en la sesión del 7 de diciembre no pudo confirmarse en el momento de esta actualización.[6][16][17][26][27][28][34][35][36]"
           ]
         ]
       ],
@@ -61510,6 +61562,12 @@ module.exports = {
           "reported"
         ],
         [
+          "2026-12-06",
+          "6 de diciembre de 2026",
+          "Jiji Press informa de que el oficialismo aspira a aprobar el proyecto en el pleno de la Cámara de Consejeros el 11 de diciembre, de que las preguntas al Gobierno sumarán 26 horas tras la sesión del 7 de diciembre y de que estudia una prórroga de una semana aproximadamente (el responsable parlamentario del PLD en la Cámara de Consejeros niega que haga falta).[37]",
+          "reported"
+        ],
+        [
           "2026-12-07",
           "7 de diciembre de 2026",
           "Sesión de la comisión especial de la Cámara de Consejeros con la primera ministra Takaichi (acordada el 4 de diciembre: 6 horas de preguntas, 3 con la primera ministra); según Jiji Press, se espera que explique allí el plan del pago.[35][33]",
@@ -61560,7 +61618,7 @@ module.exports = {
         ],
         [
           "¿Cuándo se aprobará el proyecto?",
-          "No se sabe. Está en una comisión especial de la Cámara de Consejeros. Desde el 24 de noviembre la oposición se niega por ahora a participar en los debates, pero el 27 de noviembre el pleno rechazó la moción de censura contra el ministro de Educación por 124 votos contra 120, y el oficialismo prevé pedir que los debates se reanuden pronto. A 27 de noviembre no se ha informado de fecha para la votación. El periodo de sesiones termina el 12 de diciembre y no se ha decidido ninguna prórroga. La comisión especial retomó los debates el 2 de diciembre, según habían acordado el 27 de noviembre los responsables de asuntos parlamentarios del Partido Liberal Democrático y del Partido Democrático Constitucional en la Cámara de Consejeros (la oposición rechazó la propuesta del oficialismo de reanudar el 30 de noviembre). El 4 de diciembre acordaron celebrar el 7 de diciembre una sesión con la primera ministra Takaichi: 6 horas de preguntas, 3 de ellas con la primera ministra. A 5 de diciembre no hay fecha para la votación. Se habían celebrado unas 12 horas de preguntas, y según la prensa el oficialismo estudia prorrogar el periodo de sesiones, lo que no se ha decidido.[21][23][25][16][26][27][28][34][35][36]"
+          "No se sabe. Está en una comisión especial de la Cámara de Consejeros. Desde el 24 de noviembre la oposición se niega por ahora a participar en los debates, pero el 27 de noviembre el pleno rechazó la moción de censura contra el ministro de Educación por 124 votos contra 120, y el oficialismo prevé pedir que los debates se reanuden pronto. A 27 de noviembre no se ha informado de fecha para la votación. El periodo de sesiones termina el 12 de diciembre y no se ha decidido ninguna prórroga. La comisión especial retomó los debates el 2 de diciembre, según habían acordado el 27 de noviembre los responsables de asuntos parlamentarios del Partido Liberal Democrático y del Partido Democrático Constitucional en la Cámara de Consejeros (la oposición rechazó la propuesta del oficialismo de reanudar el 30 de noviembre). El 4 de diciembre acordaron celebrar el 7 de diciembre una sesión con la primera ministra Takaichi: 6 horas de preguntas, 3 de ellas con la primera ministra. A 5 de diciembre no había fecha para la votación. Jiji Press informó el 6 de diciembre de que el oficialismo aspira a aprobar el proyecto en el pleno de la Cámara de Consejeros el 11 de diciembre, de que las preguntas al Gobierno sumarán 26 horas cuando termine la sesión del 7 de diciembre (6 horas; hasta el 27 de noviembre eran unas 12) y de que al oficialismo le faltan 4 escaños para la mayoría en esa cámara.[37] Según la prensa, estudia además una prórroga de una semana aproximadamente, aunque el responsable parlamentario del PLD en la Cámara de Consejeros negó que hiciera falta; no se ha decidido ninguna prórroga. Lo dicho en la sesión del 7 de diciembre no pudo confirmarse en el momento de esta actualización.[21][23][25][16][26][27][28][34][35][36]"
         ],
         [
           "¿Tengo que solicitarlo?",
@@ -61642,7 +61700,7 @@ module.exports = {
       "short": "Entlastungszahlung für Erwerbstätige",
       "eb": "Erklärt",
       "desc": "Japans Entlastungszahlung für Erwerbstätige: wann, wie viel, wer sie bekommt. Geprüft werden bis zu etwa 25.000 Yen pro Person plus 5.000 Yen pro Kind, Einkommen von 1 bis 4,5 Millionen Yen als Richtwert, und was noch offen ist. Mit Rechner.",
-      "asOf": "Stand: Dezember 2026 (zuletzt geprüft am 5. Dezember 2026). Der Gesetzentwurf ist noch nicht verabschiedet.",
+      "asOf": "Stand: Dezember 2026 (zuletzt geprüft am 7. Dezember 2026). Der Gesetzentwurf ist noch nicht verabschiedet.",
       "lead": [
         "Die Entlastungszahlung für Erwerbstätige (shūgyōsha futan keigen shienkin) ist eine neue Geldleistung des japanischen Staates an Menschen mit niedrigem und mittlerem Einkommen, die arbeiten. Sie wird mit demselben Gesetzentwurf eingeführt, der die Verbrauchsteuer auf Lebensmittel für zwei Jahre von 8 % auf 1 % senkt, und die Regierung nennt sie den ersten Schritt zu einer erstattungsfähigen Steuergutschrift.[2][4]",
         "Der Entwurf passierte am 6. November 2026 das Unterhaus und liegt jetzt dem Oberhaus vor. Die Beträge und die Einkommensgrenzen werden nicht im Gesetz, sondern per Kabinettsverordnung festgelegt und sind noch nicht entschieden. Diese Seite trennt, was im Gesetzentwurf und in Regierungsunterlagen steht, was die Regierung nach eigenen Worten prüft und was berichtet wurde, und nennt zu jeder Zahl Quelle und Datum. Wir aktualisieren sie, sobald es Neues gibt.[3][5][6]"
@@ -61674,7 +61732,7 @@ module.exports = {
       "open": [
         "Unter- und Obergrenze des Einkommens, die per Kabinettsverordnung festgelegt werden. Am 19. November sagte die Finanzministerin, eine Untergrenze von etwa 560.000 Yen werde geprüft.[3][18]",
         "Die endgültigen Beträge. Die Zahlen oben werden geprüft und per Kabinettsverordnung festgelegt.[3][8]",
-        "Ob der Entwurf verabschiedet wird. Er liegt dem Oberhaus vor. Seit dem 24. November beteiligt sich die Opposition vorerst nicht an den Beratungen, doch am 27. November lehnte das Plenum den Tadelsantrag gegen den Bildungsminister mit 124 zu 120 Stimmen ab, und die Regierungsseite will die Opposition bitten, die Beratungen bald wieder aufzunehmen. Ein Abstimmungstermin ist nicht gemeldet. Die Sitzungsperiode endet am 12. Dezember, eine Verlängerung ist nicht beschlossen. Der Sonderausschuss trat am 2. Dezember wieder zusammen, wie die parlamentarischen Geschäftsführer der Liberaldemokratischen Partei und der Konstitutionell-Demokratischen Partei im Oberhaus am 27. November vereinbart hatten (die Opposition lehnte den Vorschlag der Regierungsseite ab, schon am 30. November weiterzumachen). Am 4. Dezember vereinbarten sie für den 7. Dezember eine Sitzung mit Premierministerin Takaichi: 6 Stunden Befragung, 3 davon mit der Premierministerin. Stand 5. Dezember gibt es keinen Abstimmungstermin. Bisher gab es etwa 12 Stunden Befragung, und die Regierungsseite erwägt laut Berichten eine Verlängerung der Sitzungsperiode, die nicht beschlossen ist.[6][21][23][25][16][26][27][28][34][35][36]",
+        "Ob der Entwurf verabschiedet wird. Er liegt dem Oberhaus vor. Seit dem 24. November beteiligt sich die Opposition vorerst nicht an den Beratungen, doch am 27. November lehnte das Plenum den Tadelsantrag gegen den Bildungsminister mit 124 zu 120 Stimmen ab, und die Regierungsseite will die Opposition bitten, die Beratungen bald wieder aufzunehmen. Ein Abstimmungstermin ist nicht gemeldet. Die Sitzungsperiode endet am 12. Dezember, eine Verlängerung ist nicht beschlossen. Der Sonderausschuss trat am 2. Dezember wieder zusammen, wie die parlamentarischen Geschäftsführer der Liberaldemokratischen Partei und der Konstitutionell-Demokratischen Partei im Oberhaus am 27. November vereinbart hatten (die Opposition lehnte den Vorschlag der Regierungsseite ab, schon am 30. November weiterzumachen). Am 4. Dezember vereinbarten sie für den 7. Dezember eine Sitzung mit Premierministerin Takaichi: 6 Stunden Befragung, 3 davon mit der Premierministerin. Stand 5. Dezember gab es keinen Abstimmungstermin. Jiji Press berichtete am 6. Dezember, die Regierungsseite wolle das Gesetz am 11. Dezember im Plenum des Oberhauses verabschieden, die Befragung der Regierung summiere sich nach der Sitzung vom 7. Dezember (6 Stunden) auf 26 Stunden (bis zum 27. November waren es etwa 12), und der Regierungsseite fehlten im Oberhaus 4 Sitze zur Mehrheit.[37] Laut Berichten erwägt sie zudem eine Verlängerung um etwa eine Woche, obwohl der Parlamentsgeschäftsführer der LDP im Oberhaus sie für unnötig erklärte; eine Verlängerung ist nicht beschlossen. Was in der Sitzung vom 7. Dezember gesagt wurde, ließ sich zum Zeitpunkt dieser Aktualisierung nicht bestätigen.[6][21][23][25][16][26][27][28][34][35][36]",
         "Wann die erste Zahlung kommt und wie Menschen ohne registriertes Konto sie beantragen.[13]"
       ],
       "legend": ": Das bedeuten die Kennzeichnungen auf dieser Seite.",
@@ -61750,7 +61808,7 @@ module.exports = {
             "Im Oberhaus wurde er am 11. November an den Sonderausschuss zum Gesetzentwurf über Verbrauchsteuer und Entlastungszahlung überwiesen. Der Ausschuss hielt am 20. November eine regionale öffentliche Anhörung in der Präfektur Aomori und am 24. November eine zentrale öffentliche Anhörung ab, bei der 4 Sachverständige Stellung nahmen.[6][20][19]",
             "Am selben Tag, dem 24. November, einigten sich die parlamentarischen Geschäftsführer von 6 Oppositionsparteien im Oberhaus darauf, sich vorerst nicht an den Beratungen über den Entwurf zu beteiligen. Sie werfen Bildungsminister Yoshihiro Seki vor, im Sonderausschuss falsch über seine politischen Spendenpartys ausgesagt zu haben, und beschlossen, einen Tadelsantrag gegen ihn einzubringen. Seki hatte dem Ausschuss am 19. November gesagt, Beamte seien nur bei 2 solchen Partys im Jahr 2024 gewesen; am 20. November nannte er 3 weitere. Premierministerin Takaichi sagt, Seki komme seiner Pflicht zur Erklärung nach.[21][22]",
             "Laut Jiji Press beteiligt sich die Opposition nicht an den Gesprächen über den Zeitplan des Oberhauses. Der parlamentarische Geschäftsführer der Konstitutionell-Demokratischen Partei sagte am 25. November, der Tadelsantrag werde am 26. November eingebracht; die Abstimmung im Plenum werde für den 27. November erwartet. Kabinettschef Minoru Kihara sagte am 25. November, Seki werde „ordentlich erklären“, und deutete damit an, dass er im Amt bleibt.[23]",
-            "Am 26. November brachten 8 Oppositionsgruppen im Oberhaus einen Tadelsantrag gegen Seki ein, den das Plenum am 27. November mit 124 zu 120 Stimmen ablehnte. Laut Jiji Press will die Regierungsseite die Opposition bitten, die Beratungen über den Entwurf bald wieder aufzunehmen.[25] Stand 27. November ist keine Abstimmung über den Entwurf gemeldet. Die Regierungsparteien haben im Oberhaus keine Mehrheit. Die Sitzungsperiode läuft bis zum 12. Dezember, eine Verlängerung ist nicht beschlossen. Der Sonderausschuss trat am 2. Dezember wieder zusammen, wie die parlamentarischen Geschäftsführer der Liberaldemokratischen Partei und der Konstitutionell-Demokratischen Partei im Oberhaus am 27. November vereinbart hatten (die Opposition lehnte den Vorschlag der Regierungsseite ab, schon am 30. November weiterzumachen). Am 4. Dezember vereinbarten sie für den 7. Dezember eine Sitzung mit Premierministerin Takaichi: 6 Stunden Befragung, 3 davon mit der Premierministerin. Stand 5. Dezember gibt es keinen Abstimmungstermin. Bisher gab es etwa 12 Stunden Befragung, und die Regierungsseite erwägt laut Berichten eine Verlängerung der Sitzungsperiode, die nicht beschlossen ist.[6][16][17][26][27][28][34][35][36]"
+            "Am 26. November brachten 8 Oppositionsgruppen im Oberhaus einen Tadelsantrag gegen Seki ein, den das Plenum am 27. November mit 124 zu 120 Stimmen ablehnte. Laut Jiji Press will die Regierungsseite die Opposition bitten, die Beratungen über den Entwurf bald wieder aufzunehmen.[25] Stand 27. November ist keine Abstimmung über den Entwurf gemeldet. Die Regierungsparteien haben im Oberhaus keine Mehrheit. Die Sitzungsperiode läuft bis zum 12. Dezember, eine Verlängerung ist nicht beschlossen. Der Sonderausschuss trat am 2. Dezember wieder zusammen, wie die parlamentarischen Geschäftsführer der Liberaldemokratischen Partei und der Konstitutionell-Demokratischen Partei im Oberhaus am 27. November vereinbart hatten (die Opposition lehnte den Vorschlag der Regierungsseite ab, schon am 30. November weiterzumachen). Am 4. Dezember vereinbarten sie für den 7. Dezember eine Sitzung mit Premierministerin Takaichi: 6 Stunden Befragung, 3 davon mit der Premierministerin. Stand 5. Dezember gab es keinen Abstimmungstermin. Jiji Press berichtete am 6. Dezember, die Regierungsseite wolle das Gesetz am 11. Dezember im Plenum des Oberhauses verabschieden, die Befragung der Regierung summiere sich nach der Sitzung vom 7. Dezember (6 Stunden) auf 26 Stunden (bis zum 27. November waren es etwa 12), und der Regierungsseite fehlten im Oberhaus 4 Sitze zur Mehrheit.[37] Laut Berichten erwägt sie zudem eine Verlängerung um etwa eine Woche, obwohl der Parlamentsgeschäftsführer der LDP im Oberhaus sie für unnötig erklärte; eine Verlängerung ist nicht beschlossen. Was in der Sitzung vom 7. Dezember gesagt wurde, ließ sich zum Zeitpunkt dieser Aktualisierung nicht bestätigen.[6][16][17][26][27][28][34][35][36]"
           ]
         ]
       ],
@@ -61865,6 +61923,12 @@ module.exports = {
           "reported"
         ],
         [
+          "2026-12-06",
+          "6. Dezember 2026",
+          "Jiji Press berichtet, die Regierungsseite wolle das Gesetz am 11. Dezember im Plenum des Oberhauses verabschieden, die Befragung der Regierung summiere sich nach der Sitzung vom 7. Dezember auf 26 Stunden, und sie erwäge eine Verlängerung um etwa eine Woche (der Parlamentsgeschäftsführer der LDP im Oberhaus hält sie für unnötig).[37]",
+          "reported"
+        ],
+        [
           "2026-12-07",
           "7. Dezember 2026",
           "Sitzung des Sonderausschusses im Oberhaus mit Premierministerin Takaichi (am 4. Dezember vereinbart: 6 Stunden Befragung, 3 mit der Premierministerin); laut Jiji Press soll sie dort den Plan für die Zahlung erläutern.[35][33]",
@@ -61915,7 +61979,7 @@ module.exports = {
         ],
         [
           "Wann wird der Gesetzentwurf verabschiedet?",
-          "Das ist offen. Er liegt einem Sonderausschuss des Oberhauses vor. Seit dem 24. November beteiligt sich die Opposition vorerst nicht an den Beratungen, doch am 27. November lehnte das Plenum den Tadelsantrag gegen den Bildungsminister mit 124 zu 120 Stimmen ab, und die Regierungsseite will darum bitten, die Beratungen bald wieder aufzunehmen. Stand 27. November ist kein Abstimmungstermin gemeldet. Die Sitzungsperiode endet am 12. Dezember, eine Verlängerung ist nicht beschlossen. Der Sonderausschuss trat am 2. Dezember wieder zusammen, wie die parlamentarischen Geschäftsführer der Liberaldemokratischen Partei und der Konstitutionell-Demokratischen Partei im Oberhaus am 27. November vereinbart hatten (die Opposition lehnte den Vorschlag der Regierungsseite ab, schon am 30. November weiterzumachen). Am 4. Dezember vereinbarten sie für den 7. Dezember eine Sitzung mit Premierministerin Takaichi: 6 Stunden Befragung, 3 davon mit der Premierministerin. Stand 5. Dezember gibt es keinen Abstimmungstermin. Bisher gab es etwa 12 Stunden Befragung, und die Regierungsseite erwägt laut Berichten eine Verlängerung der Sitzungsperiode, die nicht beschlossen ist.[21][23][25][16][26][27][28][34][35][36]"
+          "Das ist offen. Er liegt einem Sonderausschuss des Oberhauses vor. Seit dem 24. November beteiligt sich die Opposition vorerst nicht an den Beratungen, doch am 27. November lehnte das Plenum den Tadelsantrag gegen den Bildungsminister mit 124 zu 120 Stimmen ab, und die Regierungsseite will darum bitten, die Beratungen bald wieder aufzunehmen. Stand 27. November ist kein Abstimmungstermin gemeldet. Die Sitzungsperiode endet am 12. Dezember, eine Verlängerung ist nicht beschlossen. Der Sonderausschuss trat am 2. Dezember wieder zusammen, wie die parlamentarischen Geschäftsführer der Liberaldemokratischen Partei und der Konstitutionell-Demokratischen Partei im Oberhaus am 27. November vereinbart hatten (die Opposition lehnte den Vorschlag der Regierungsseite ab, schon am 30. November weiterzumachen). Am 4. Dezember vereinbarten sie für den 7. Dezember eine Sitzung mit Premierministerin Takaichi: 6 Stunden Befragung, 3 davon mit der Premierministerin. Stand 5. Dezember gab es keinen Abstimmungstermin. Jiji Press berichtete am 6. Dezember, die Regierungsseite wolle das Gesetz am 11. Dezember im Plenum des Oberhauses verabschieden, die Befragung der Regierung summiere sich nach der Sitzung vom 7. Dezember (6 Stunden) auf 26 Stunden (bis zum 27. November waren es etwa 12), und der Regierungsseite fehlten im Oberhaus 4 Sitze zur Mehrheit.[37] Laut Berichten erwägt sie zudem eine Verlängerung um etwa eine Woche, obwohl der Parlamentsgeschäftsführer der LDP im Oberhaus sie für unnötig erklärte; eine Verlängerung ist nicht beschlossen. Was in der Sitzung vom 7. Dezember gesagt wurde, ließ sich zum Zeitpunkt dieser Aktualisierung nicht bestätigen.[21][23][25][16][26][27][28][34][35][36]"
         ],
         [
           "Muss ich einen Antrag stellen?",
@@ -61997,7 +62061,7 @@ module.exports = {
       "short": "دفعة تخفيف العبء عن العاملين",
       "eb": "شرح سياسة",
       "desc": "دفعة تخفيف العبء عن العاملين في اليابان: متى، وكم، ومن يستحقها. قيد الدراسة حتى نحو 25,000 ين للعامل و5,000 ين لكل طفل، ودخل من مليون إلى 4.5 ملايين ين كتصور تقريبي، وما لم يُحسم بعد. مع حاسبة.",
-      "asOf": "المعلومات حتى ديسمبر 2026 (آخر مراجعة في 5 ديسمبر 2026). لم يصبح مشروع القانون قانونًا بعد.",
+      "asOf": "المعلومات حتى ديسمبر 2026 (آخر مراجعة في 7 ديسمبر 2026). لم يصبح مشروع القانون قانونًا بعد.",
       "lead": [
         "دفعة تخفيف العبء عن العاملين (باليابانية: شوغيوشا فوتان كيغين شيينكين) دفعة نقدية جديدة من الدولة اليابانية لذوي الدخل المنخفض والمتوسط الذين يعملون. ينشئها مشروع القانون نفسه الذي يخفّض ضريبة الاستهلاك على الغذاء من 8% إلى 1% لمدة عامين، وتصفها الحكومة بأنها الخطوة الأولى نحو ائتمان ضريبي قابل للاسترداد.[2][4]",
         "أقرّ مجلس النواب مشروع القانون في 6 نوفمبر 2026، وهو الآن أمام مجلس المستشارين. ستُحدَّد المبالغ وحدود الدخل بمرسوم حكومي لا في القانون نفسه، ولم تُحسم بعد. تفصل هذه الصفحة بين ما يقوله مشروع القانون ووثائق الحكومة، وما قالت الحكومة إنها تدرسه، وما ورد في التقارير الصحفية، وتذكر مصدرًا وتاريخًا لكل رقم. ونحدّثها كلما ظهرت معلومات جديدة.[3][5][6]"
@@ -62029,7 +62093,7 @@ module.exports = {
       "open": [
         "الحدان الأدنى والأعلى للدخل، وسيُحدَّدان بمرسوم حكومي. وفي 19 نوفمبر قال وزير المالية إن حدًا أدنى بنحو 560,000 ين قيد الدراسة.[3][18]",
         "المبالغ النهائية. الأرقام أعلاه قيد الدراسة وستُحدَّد بمرسوم حكومي.[3][8]",
-        "هل سيُقرّ مشروع القانون. فهو أمام مجلس المستشارين. وكانت المعارضة قررت منذ 24 نوفمبر عدم المشاركة في المداولات في الوقت الحالي، لكن الجلسة العامة رفضت في 27 نوفمبر مشروع قرار اللوم ضد وزير التعليم بأغلبية 124 صوتًا مقابل 120، وتعتزم الأغلبية الحاكمة مطالبة المعارضة باستئناف المداولات سريعًا. ولم يُعلن موعد للتصويت. وتنتهي الدورة في 12 ديسمبر، ولم يُقرَّر تمديدها. واستأنفت اللجنة الخاصة عملها في 2 ديسمبر، بعد أن اتفق مسؤولا الشؤون البرلمانية في الحزب الليبرالي الديمقراطي والحزب الدستوري الديمقراطي في مجلس المستشارين على ذلك في 27 نوفمبر (ورفضت المعارضة اقتراح الأغلبية الحاكمة الاستئناف في 30 نوفمبر). وفي 4 ديسمبر اتفقا على عقد جلسة بحضور رئيسة الوزراء تاكايتشي في 7 ديسمبر: 6 ساعات من الأسئلة، منها 3 ساعات مع رئيسة الوزراء. وحتى 5 ديسمبر لم يُحدَّد موعد للتصويت. وقد عُقدت نحو 12 ساعة من الأسئلة حتى الآن، وتفيد التقارير بأن الأغلبية الحاكمة تدرس تمديد الدورة، ولم يُقرَّر ذلك.[6][21][23][25][16][26][27][28][34][35][36]",
+        "هل سيُقرّ مشروع القانون. فهو أمام مجلس المستشارين. وكانت المعارضة قررت منذ 24 نوفمبر عدم المشاركة في المداولات في الوقت الحالي، لكن الجلسة العامة رفضت في 27 نوفمبر مشروع قرار اللوم ضد وزير التعليم بأغلبية 124 صوتًا مقابل 120، وتعتزم الأغلبية الحاكمة مطالبة المعارضة باستئناف المداولات سريعًا. ولم يُعلن موعد للتصويت. وتنتهي الدورة في 12 ديسمبر، ولم يُقرَّر تمديدها. واستأنفت اللجنة الخاصة عملها في 2 ديسمبر، بعد أن اتفق مسؤولا الشؤون البرلمانية في الحزب الليبرالي الديمقراطي والحزب الدستوري الديمقراطي في مجلس المستشارين على ذلك في 27 نوفمبر (ورفضت المعارضة اقتراح الأغلبية الحاكمة الاستئناف في 30 نوفمبر). وفي 4 ديسمبر اتفقا على عقد جلسة بحضور رئيسة الوزراء تاكايتشي في 7 ديسمبر: 6 ساعات من الأسئلة، منها 3 ساعات مع رئيسة الوزراء. وحتى 5 ديسمبر لم يكن قد حُدِّد موعد للتصويت. وأفادت وكالة جيجي برس في 6 ديسمبر بأن الأغلبية الحاكمة تستهدف إقرار مشروع القانون في الجلسة العامة لمجلس المستشارين في 11 ديسمبر، وبأن الأسئلة الموجهة إلى الحكومة ستبلغ 26 ساعة بعد انتهاء جلسة 7 ديسمبر (6 ساعات؛ وكانت نحو 12 ساعة حتى 27 نوفمبر)، وبأن الأغلبية الحاكمة تنقصها 4 مقاعد للوصول إلى الأغلبية في مجلس المستشارين.[37] وتفيد التقارير بأنها تدرس أيضًا تمديد الدورة نحو أسبوع، بينما نفى مسؤول الشؤون البرلمانية في الحزب الليبرالي الديمقراطي في مجلس المستشارين الحاجة إلى ذلك، ولم يُقرَّر أي تمديد. أما ما قيل في جلسة 7 ديسمبر فلم يتسنَّ التأكد منه وقت هذا التحديث.[6][21][23][25][16][26][27][28][34][35][36]",
         "موعد وصول الدفعة الأولى، وكيف سيتقدم من لم يسجّلوا حسابًا.[13]"
       ],
       "legend": ": معنى التسميات في هذه الصفحة.",
@@ -62105,7 +62169,7 @@ module.exports = {
             "وفي مجلس المستشارين أُحيل في 11 نوفمبر إلى اللجنة الخاصة بمشروع قانون ضريبة الاستهلاك ودفعة تخفيف العبء. وعقدت اللجنة جلسة استماع عامة إقليمية في محافظة أوموري في 20 نوفمبر، وجلسة استماع عامة مركزية في 24 نوفمبر أدلى فيها 4 من الخبراء بآرائهم.[6][20][19]",
             "وفي اليوم نفسه، 24 نوفمبر، اتفق مسؤولو الشؤون البرلمانية في 6 أحزاب معارضة بمجلس المستشارين على عدم المشاركة في مداولات مشروع القانون في الوقت الحالي، قائلين إن وزير التعليم يوشيهيرو سيكي قدّم في اللجنة الخاصة جوابًا كاذبًا عن حفلات جمع التبرعات السياسية التي أقامها، وقرروا تقديم مشروع قرار لوم ضده. وكان سيكي قد قال للجنة في 19 نوفمبر إن موظفين حكوميين حضروا 2 فقط من هذه الحفلات في 2024، ثم كشف في 20 نوفمبر عن 3 حفلات أخرى. وقالت رئيسة الوزراء تاكايتشي إن سيكي يفي بمسؤوليته في التوضيح.[21][22]",
             "وبحسب وكالة جيجي للأنباء، لا تشارك المعارضة في مشاورات جدول أعمال مجلس المستشارين. وقال مسؤول الشؤون البرلمانية في الحزب الدستوري الديمقراطي في 25 نوفمبر إن مشروع قرار اللوم سيُقدَّم في 26 نوفمبر، ويُتوقع التصويت عليه في الجلسة العامة في 27 نوفمبر. وقال كبير أمناء مجلس الوزراء مينورو كيهارا في 25 نوفمبر إن سيكي «سيقدّم توضيحًا وافيًا»، في إشارة إلى بقائه في منصبه.[23]",
-            "وفي 26 نوفمبر قدّمت 8 كتل معارضة في مجلس المستشارين مشروع قرار لوم ضد سيكي، ورفضته الجلسة العامة في 27 نوفمبر بأغلبية 124 صوتًا مقابل 120. وبحسب وكالة جيجي للأنباء، تعتزم الأغلبية الحاكمة مطالبة المعارضة باستئناف مداولات المشروع سريعًا.[25] وحتى 27 نوفمبر لم يُعلن عن أي تصويت على المشروع. ولا تملك أحزاب الحكم أغلبية في مجلس المستشارين. وتستمر الدورة حتى 12 ديسمبر، ولم يُقرَّر تمديدها. واستأنفت اللجنة الخاصة عملها في 2 ديسمبر، بعد أن اتفق مسؤولا الشؤون البرلمانية في الحزب الليبرالي الديمقراطي والحزب الدستوري الديمقراطي في مجلس المستشارين على ذلك في 27 نوفمبر (ورفضت المعارضة اقتراح الأغلبية الحاكمة الاستئناف في 30 نوفمبر). وفي 4 ديسمبر اتفقا على عقد جلسة بحضور رئيسة الوزراء تاكايتشي في 7 ديسمبر: 6 ساعات من الأسئلة، منها 3 ساعات مع رئيسة الوزراء. وحتى 5 ديسمبر لم يُحدَّد موعد للتصويت. وقد عُقدت نحو 12 ساعة من الأسئلة حتى الآن، وتفيد التقارير بأن الأغلبية الحاكمة تدرس تمديد الدورة، ولم يُقرَّر ذلك.[6][16][17][26][27][28][34][35][36]"
+            "وفي 26 نوفمبر قدّمت 8 كتل معارضة في مجلس المستشارين مشروع قرار لوم ضد سيكي، ورفضته الجلسة العامة في 27 نوفمبر بأغلبية 124 صوتًا مقابل 120. وبحسب وكالة جيجي للأنباء، تعتزم الأغلبية الحاكمة مطالبة المعارضة باستئناف مداولات المشروع سريعًا.[25] وحتى 27 نوفمبر لم يُعلن عن أي تصويت على المشروع. ولا تملك أحزاب الحكم أغلبية في مجلس المستشارين. وتستمر الدورة حتى 12 ديسمبر، ولم يُقرَّر تمديدها. واستأنفت اللجنة الخاصة عملها في 2 ديسمبر، بعد أن اتفق مسؤولا الشؤون البرلمانية في الحزب الليبرالي الديمقراطي والحزب الدستوري الديمقراطي في مجلس المستشارين على ذلك في 27 نوفمبر (ورفضت المعارضة اقتراح الأغلبية الحاكمة الاستئناف في 30 نوفمبر). وفي 4 ديسمبر اتفقا على عقد جلسة بحضور رئيسة الوزراء تاكايتشي في 7 ديسمبر: 6 ساعات من الأسئلة، منها 3 ساعات مع رئيسة الوزراء. وحتى 5 ديسمبر لم يكن قد حُدِّد موعد للتصويت. وأفادت وكالة جيجي برس في 6 ديسمبر بأن الأغلبية الحاكمة تستهدف إقرار مشروع القانون في الجلسة العامة لمجلس المستشارين في 11 ديسمبر، وبأن الأسئلة الموجهة إلى الحكومة ستبلغ 26 ساعة بعد انتهاء جلسة 7 ديسمبر (6 ساعات؛ وكانت نحو 12 ساعة حتى 27 نوفمبر)، وبأن الأغلبية الحاكمة تنقصها 4 مقاعد للوصول إلى الأغلبية في مجلس المستشارين.[37] وتفيد التقارير بأنها تدرس أيضًا تمديد الدورة نحو أسبوع، بينما نفى مسؤول الشؤون البرلمانية في الحزب الليبرالي الديمقراطي في مجلس المستشارين الحاجة إلى ذلك، ولم يُقرَّر أي تمديد. أما ما قيل في جلسة 7 ديسمبر فلم يتسنَّ التأكد منه وقت هذا التحديث.[6][16][17][26][27][28][34][35][36]"
           ]
         ]
       ],
@@ -62220,6 +62284,12 @@ module.exports = {
           "reported"
         ],
         [
+          "2026-12-06",
+          "6 ديسمبر 2026",
+          "أفادت وكالة جيجي برس بأن الأغلبية الحاكمة تستهدف إقرار مشروع القانون في الجلسة العامة لمجلس المستشارين في 11 ديسمبر، وبأن الأسئلة الموجهة إلى الحكومة ستبلغ 26 ساعة بعد جلسة 7 ديسمبر، وبأنها تدرس تمديد الدورة نحو أسبوع (ونفى مسؤول الشؤون البرلمانية في الحزب الليبرالي الديمقراطي في مجلس المستشارين الحاجة إلى ذلك).[37]",
+          "reported"
+        ],
+        [
           "2026-12-07",
           "7 ديسمبر 2026",
           "جلسة للجنة الخاصة في مجلس المستشارين بحضور رئيسة الوزراء تاكايتشي (اتُّفق عليها في 4 ديسمبر: 6 ساعات من الأسئلة، منها 3 مع رئيسة الوزراء)؛ وبحسب وكالة جيجي يُتوقع أن تشرح خطة الدفعة فيها.[35][33]",
@@ -62270,7 +62340,7 @@ module.exports = {
         ],
         [
           "متى يُقرّ مشروع القانون؟",
-          "لا يُعرف بعد. فهو أمام لجنة خاصة في مجلس المستشارين. وكانت المعارضة قررت منذ 24 نوفمبر عدم المشاركة في المداولات في الوقت الحالي، لكن الجلسة العامة رفضت في 27 نوفمبر مشروع قرار اللوم ضد وزير التعليم بأغلبية 124 صوتًا مقابل 120، وتعتزم الأغلبية الحاكمة مطالبة المعارضة باستئناف المداولات سريعًا. وحتى 27 نوفمبر لم يُعلن موعد للتصويت. وتنتهي الدورة في 12 ديسمبر، ولم يُقرَّر تمديدها. واستأنفت اللجنة الخاصة عملها في 2 ديسمبر، بعد أن اتفق مسؤولا الشؤون البرلمانية في الحزب الليبرالي الديمقراطي والحزب الدستوري الديمقراطي في مجلس المستشارين على ذلك في 27 نوفمبر (ورفضت المعارضة اقتراح الأغلبية الحاكمة الاستئناف في 30 نوفمبر). وفي 4 ديسمبر اتفقا على عقد جلسة بحضور رئيسة الوزراء تاكايتشي في 7 ديسمبر: 6 ساعات من الأسئلة، منها 3 ساعات مع رئيسة الوزراء. وحتى 5 ديسمبر لم يُحدَّد موعد للتصويت. وقد عُقدت نحو 12 ساعة من الأسئلة حتى الآن، وتفيد التقارير بأن الأغلبية الحاكمة تدرس تمديد الدورة، ولم يُقرَّر ذلك.[21][23][25][16][26][27][28][34][35][36]"
+          "لا يُعرف بعد. فهو أمام لجنة خاصة في مجلس المستشارين. وكانت المعارضة قررت منذ 24 نوفمبر عدم المشاركة في المداولات في الوقت الحالي، لكن الجلسة العامة رفضت في 27 نوفمبر مشروع قرار اللوم ضد وزير التعليم بأغلبية 124 صوتًا مقابل 120، وتعتزم الأغلبية الحاكمة مطالبة المعارضة باستئناف المداولات سريعًا. وحتى 27 نوفمبر لم يُعلن موعد للتصويت. وتنتهي الدورة في 12 ديسمبر، ولم يُقرَّر تمديدها. واستأنفت اللجنة الخاصة عملها في 2 ديسمبر، بعد أن اتفق مسؤولا الشؤون البرلمانية في الحزب الليبرالي الديمقراطي والحزب الدستوري الديمقراطي في مجلس المستشارين على ذلك في 27 نوفمبر (ورفضت المعارضة اقتراح الأغلبية الحاكمة الاستئناف في 30 نوفمبر). وفي 4 ديسمبر اتفقا على عقد جلسة بحضور رئيسة الوزراء تاكايتشي في 7 ديسمبر: 6 ساعات من الأسئلة، منها 3 ساعات مع رئيسة الوزراء. وحتى 5 ديسمبر لم يكن قد حُدِّد موعد للتصويت. وأفادت وكالة جيجي برس في 6 ديسمبر بأن الأغلبية الحاكمة تستهدف إقرار مشروع القانون في الجلسة العامة لمجلس المستشارين في 11 ديسمبر، وبأن الأسئلة الموجهة إلى الحكومة ستبلغ 26 ساعة بعد انتهاء جلسة 7 ديسمبر (6 ساعات؛ وكانت نحو 12 ساعة حتى 27 نوفمبر)، وبأن الأغلبية الحاكمة تنقصها 4 مقاعد للوصول إلى الأغلبية في مجلس المستشارين.[37] وتفيد التقارير بأنها تدرس أيضًا تمديد الدورة نحو أسبوع، بينما نفى مسؤول الشؤون البرلمانية في الحزب الليبرالي الديمقراطي في مجلس المستشارين الحاجة إلى ذلك، ولم يُقرَّر أي تمديد. أما ما قيل في جلسة 7 ديسمبر فلم يتسنَّ التأكد منه وقت هذا التحديث.[21][23][25][16][26][27][28][34][35][36]"
         ],
         [
           "هل أحتاج إلى تقديم طلب؟",
@@ -62351,12 +62421,12 @@ module.exports = {
   "JB": {
     "id": "japan-benefits-2026",
     "published": "2026-11-23",
-    "updated": "2026-12-05",
+    "updated": "2026-12-07",
     "items": [
       {
         "id": "wrp",
         "status": "bill",
-        "checked": "2026-12-05",
+        "checked": "2026-12-07",
         "link": "/guides/worker-relief-payment/"
       },
       {
@@ -62373,7 +62443,7 @@ module.exports = {
       {
         "id": "fuel",
         "status": "running",
-        "checked": "2026-11-30"
+        "checked": "2026-12-07"
       },
       {
         "id": "incometax",
@@ -62408,6 +62478,16 @@ module.exports = {
       }
     ],
     "log": [
+      {
+        "date": "2026-12-07",
+        "ja": "就業者負担軽減支援金に、時事通信（12月6日）の報道（与党が12月11日の参議院本会議での成立を目指す、12月7日の質疑を終えると対政府質疑は計26時間、1週間程度の会期延長を視野、延長は未決定）を追加。ガソリンなどの補助を、資源エネルギー庁の12月3日以降の支給単価（1リットルあたり24.2円、航空機燃料19.3円）に更新",
+        "en": "Added, for the Worker Burden Relief Payment, the report of Jiji Press of 6 December (the ruling side aims to pass the bill in the House of Councillors plenary session on 11 December, 26 hours of questioning of the government after the 7 December session, an extension of about one week under consideration but not decided). Updated the fuel subsidy to the rates from 3 December on the Agency for Natural Resources and Energy’s site (¥24.2 a litre, ¥19.3 for jet fuel)",
+        "zh": "为就业者负担减轻支援金加入时事通信12月6日的报道（执政党力争12月11日在参议院全体会议上通过法案，12月7日质询结束后对政府的质询累计26小时，正在考虑延长约1周会期但尚未决定）。将燃料补贴更新为资源能源厅网站上12月3日起的补贴单价（每升24.2日元，航空燃料19.3日元）",
+        "hi": "वर्कर बर्डन रिलीफ़ पेमेंट के लिए जिजी प्रेस की 6 दिसंबर की ख़बर जोड़ी (सत्ता पक्ष 11 दिसंबर को पार्षद सभा के पूर्ण सदन में विधेयक पारित कराना चाहता है, 7 दिसंबर के बाद सरकार से कुल 26 घंटे के सवाल-जवाब, लगभग एक हफ़्ते का सत्र-विस्तार विचाराधीन पर तय नहीं)। ईंधन सब्सिडी को प्राकृतिक संसाधन और ऊर्जा एजेंसी की साइट पर 3 दिसंबर से लागू दरों (24.2 येन प्रति लीटर, विमान ईंधन 19.3 येन) पर अपडेट किया",
+        "es": "Añadida, para el Pago de Alivio para Trabajadores, la información de Jiji Press del 6 de diciembre (el oficialismo aspira a aprobar el proyecto en el pleno de la Cámara de Consejeros el 11 de diciembre, 26 horas de preguntas al Gobierno tras la sesión del 7 de diciembre, prórroga de una semana aproximadamente en estudio pero sin decidir). Actualizado el subsidio a los combustibles con las tarifas desde el 3 de diciembre de la web de la Agencia de Recursos Naturales y Energía (24,2 yenes por litro; 19,3 para el combustible de aviación)",
+        "de": "Für die Entlastungszahlung den Bericht von Jiji Press vom 6. Dezember ergänzt (die Regierungsseite will das Gesetz am 11. Dezember im Plenum des Oberhauses verabschieden, 26 Stunden Befragung der Regierung nach der Sitzung vom 7. Dezember, eine Verlängerung um etwa eine Woche wird erwogen, ist aber nicht beschlossen). Den Kraftstoffzuschuss auf die Sätze ab dem 3. Dezember von der Website der Behörde für natürliche Ressourcen und Energie aktualisiert (24,2 Yen pro Liter, 19,3 Yen für Flugtreibstoff)",
+        "ar": "أضفنا لدفعة تخفيف العبء عن العاملين تقرير جيجي برس في 6 ديسمبر (الأغلبية الحاكمة تستهدف إقرار مشروع القانون في الجلسة العامة لمجلس المستشارين في 11 ديسمبر، و26 ساعة من الأسئلة الموجهة إلى الحكومة بعد جلسة 7 ديسمبر، وتمديد الدورة نحو أسبوع قيد الدراسة ولم يُقرَّر). وحدّثنا دعم الوقود بحسب الأسعار المطبّقة منذ 3 ديسمبر على موقع وكالة الموارد الطبيعية والطاقة (24.2 ين للتر، و19.3 ين لوقود الطائرات)"
+      },
       {
         "date": "2026-12-05",
         "ja": "就業者負担軽減支援金に、12月4日の報道（2029年度以降の本格導入で1人あたり年最大10万円程度、子ども1人4万円程度、共働きの夫婦と子ども2人で最大年28万円程度）を、11月24日の報道（世帯で最大27万円程度）より新しい情報として追加し、特別委員会の12月2日の再開と、首相が出席する12月7日の委員会（12月4日に合意）を追加",
@@ -62771,6 +62851,14 @@ module.exports = {
           "en": "Kyodo News via Tokyo Shimbun — Upper house consumption tax committee to meet on 7 December with the Prime Minister (4 Dec 2026, in Japanese)"
         },
         "url": "https://www.tokyo-np.co.jp/article/532649"
+      },
+      {
+        "n": 40,
+        "label": {
+          "ja": "時事通信（Yahoo!ニュース）「消費減税採決へ大詰めの攻防　国会最終盤、会期延長が焦点」（2026年12月6日）",
+          "en": "Jiji Press via Yahoo! News — Final push toward a vote on the consumption tax cut; a session extension is the focus (6 Dec 2026, in Japanese)"
+        },
+        "url": "https://news.yahoo.co.jp/articles/334a8f365edae0b9f577d7de7aa90d77333d4647"
       }
     ],
     "ja": {
@@ -62778,7 +62866,7 @@ module.exports = {
       "short": "国の給付金の一覧（2026年）",
       "eb": "給付金のまとめ",
       "desc": "2026年の給付金はいつ・いくら？国民一律の現金給付は決まっていません。就業者負担軽減支援金（法案審議中）、ガソリン補助、電気・ガス代の値引き、所得税の減税など、国の給付金・補助金を金額・対象・時期・出典つきで一覧にしました。",
-      "asOf": "2026年12月5日時点の情報です（就業者負担軽減支援金は12月5日に、ガソリンの補助は11月30日に、食料品の消費税と電気・ガス代は11月26日に、ほかの項目は11月23日に確認）。新しい情報が出たら更新します。",
+      "asOf": "2026年12月7日時点の情報です（就業者負担軽減支援金とガソリンの補助は12月7日に、食料品の消費税と電気・ガス代は11月26日に、ほかの項目は11月23日に確認）。新しい情報が出たら更新します。",
       "lead": [
         "「給付金はいつ？」「一律給付はある？」に答えるため、国の給付金・支援金・補助金を、すでに決まって実施中のもの、法案を国会で審議中のもの、政府が検討中のもの、決まっていないもの、終わったものに分けて一覧にしました。項目ごとに金額、対象、時期、受け取り方、出典と確認日を示します。",
         "結論から言うと、2026年11月の時点で、国民全員に一律に配る現金給付は決まっていません。いま実施中なのは電気・都市ガス代の値引き、ガソリンなどの補助、年末調整での所得税の減税で、現金を配るものは市区町村ごとの給付が中心です。国の新しい現金給付である就業者負担軽減支援金は、法案が参議院で審議されています。[17][1][7]"
@@ -62817,7 +62905,7 @@ module.exports = {
       },
       "openH": "まだ決まっていないこと",
       "open": [
-        "就業者負担軽減支援金の法案が成立するか、最終的な金額と年収の線（政令で決めます）。11月24日から野党が審議に当面応じない方針でしたが、27日に参議院本会議が文部科学相の問責決議案を賛成120、反対124で否決し、与党は審議の早期再開を求める方針です。採決の日程は報じられていません。国会の会期末は12月12日で、延長は決まっていません。特別委員会は12月2日に再開しました（11月27日に参議院の自民党と立憲民主党の国会対策委員長が合意。野党は、与党が求めた11月30日の再開は断りました）。12月4日には、高市首相が出席して6時間（うち首相は3時間）の質疑を行う委員会を12月7日に開くことで合意しました。12月5日の時点で採決の日程は決まっていません。これまでの質疑は約12時間で、与党が会期延長を検討していると報じられていますが、延長は決まっていません。[7][26][28][31][9][32][33][34][38][39]",
+        "就業者負担軽減支援金の法案が成立するか、最終的な金額と年収の線（政令で決めます）。11月24日から野党が審議に当面応じない方針でしたが、27日に参議院本会議が文部科学相の問責決議案を賛成120、反対124で否決し、与党は審議の早期再開を求める方針です。採決の日程は報じられていません。国会の会期末は12月12日で、延長は決まっていません。特別委員会は12月2日に再開しました（11月27日に参議院の自民党と立憲民主党の国会対策委員長が合意。野党は、与党が求めた11月30日の再開は断りました）。12月4日には、高市首相が出席して6時間（うち首相は3時間）の質疑を行う委員会を12月7日に開くことで合意しました。12月5日の時点で採決の日程は決まっていませんでした。時事通信は12月6日、与党が審議時間を積み上げて12月11日の参議院本会議での成立を目指していること、12月7日の質疑（6時間）を終えると対政府質疑は計26時間になること（11月27日までは約12時間）、与党は参議院で過半数に4議席足りないことを報じました。[40]与党は1週間程度の会期延長も視野に入れていると報じられていますが（参議院の自民党の国会対策委員長は延長の必要を否定）、延長は決まっていません。12月7日の質疑の内容は、この更新の時点では確認できていません。[7][26][28][31][9][32][33][34][38][39]",
         "2027年3月使用分の電気・ガス代の支援。首相は「様々な状況を見極めた上で、対応を検討」と述べています。[12]",
         "ガソリンなどの補助がいつ終わるか。12月は基準価格を3日に172円、10日に174円、17日に175円へ引き上げます（いまは170円）が、終わりの時期は示されていません。[12][13][30]",
         "給付付き税額控除の具体的な制度。2029年度の導入を目指して検討が続いています。[18]"
@@ -62863,8 +62951,8 @@ module.exports = {
         {
           "id": "fuel",
           "name": "ガソリン・軽油などの補助",
-          "gist": "ガソリンの暫定税率は2025年末に廃止。いまは1リットルあたり27.3円の補助で、12月から段階的に縮小。",
-          "amount": "11月26日以降の補助は、ガソリン・軽油・灯油・重油が1リットルあたり27.3円、航空機燃料が21.8円です（11月19日以降は29.6円と23.6円でした）。これとは別に、ガソリンの暫定税率（1リットルあたり25.1円）は2025年12月31日に廃止されています。[13][14]",
+          "gist": "ガソリンの暫定税率は2025年末に廃止。いまは1リットルあたり24.2円の補助で、12月から段階的に縮小。",
+          "amount": "12月3日以降の補助は、ガソリン・軽油・灯油・重油が1リットルあたり24.2円、航空機燃料が19.3円です（11月26日以降は27.3円と21.8円、11月19日以降は29.6円と23.6円でした）。これとは別に、ガソリンの暫定税率（1リットルあたり25.1円）は2025年12月31日に廃止されています。[13][14]",
           "who": "燃料を買うすべての人。現金の給付ではなく、石油元売りなどに補助金を出して店頭の価格を抑える仕組みです。[13]",
           "when": "今回の措置は2026年3月19日から。12月以降は、春先に向けて基準価格を毎月5円ずつ引き上げることを基本に、補助を縮めていきます。12月は、いま170円の基準価格を3日に172円、10日に174円、17日に175円へ引き上げます。終わりの時期は示されていません。[12][13][30]",
           "how": "手続きは要りません。"
@@ -63038,6 +63126,12 @@ module.exports = {
           "reported"
         ],
         [
+          "2026-12-06",
+          "2026年12月6日",
+          "時事通信が、与党は12月11日の参議院本会議での成立を目指す、12月7日の質疑を終えると対政府質疑は計26時間になる、与党は1週間程度の会期延長も視野に入れている（参議院の自民党の国会対策委員長は延長の必要を否定）と報じる。[40]",
+          "reported"
+        ],
+        [
           "2026-12-07",
           "2026年12月7日",
           "高市首相が出席する参議院の特別委員会（12月4日に与野党が合意。質疑6時間、うち首相は3時間）。首相がこの場で支援金の方針を説明する見通しと報じられている。[39][36]",
@@ -63084,7 +63178,7 @@ module.exports = {
         ],
         [
           "就業者負担軽減支援金の法案はいつ成立しますか？",
-          "まだわかりません。参議院の特別委員会で審議中です。11月24日から野党が審議に当面応じない方針でしたが、27日に参議院本会議が文部科学相の問責決議案を賛成120、反対124で否決し、与党は審議の早期再開を求める方針です。11月27日の時点で採決の日程は報じられていません。会期末は12月12日で、延長は決まっていません。特別委員会は12月2日に再開しました（11月27日に参議院の自民党と立憲民主党の国会対策委員長が合意。野党は、与党が求めた11月30日の再開は断りました）。12月4日には、高市首相が出席して6時間（うち首相は3時間）の質疑を行う委員会を12月7日に開くことで合意しました。12月5日の時点で採決の日程は決まっていません。これまでの質疑は約12時間で、与党が会期延長を検討していると報じられていますが、延長は決まっていません。[26][28][31][9][32][33][34][38][39]"
+          "まだわかりません。参議院の特別委員会で審議中です。11月24日から野党が審議に当面応じない方針でしたが、27日に参議院本会議が文部科学相の問責決議案を賛成120、反対124で否決し、与党は審議の早期再開を求める方針です。11月27日の時点で採決の日程は報じられていません。会期末は12月12日で、延長は決まっていません。特別委員会は12月2日に再開しました（11月27日に参議院の自民党と立憲民主党の国会対策委員長が合意。野党は、与党が求めた11月30日の再開は断りました）。12月4日には、高市首相が出席して6時間（うち首相は3時間）の質疑を行う委員会を12月7日に開くことで合意しました。12月5日の時点で採決の日程は決まっていませんでした。時事通信は12月6日、与党が審議時間を積み上げて12月11日の参議院本会議での成立を目指していること、12月7日の質疑（6時間）を終えると対政府質疑は計26時間になること（11月27日までは約12時間）、与党は参議院で過半数に4議席足りないことを報じました。[40]与党は1週間程度の会期延長も視野に入れていると報じられていますが（参議院の自民党の国会対策委員長は延長の必要を否定）、延長は決まっていません。12月7日の質疑の内容は、この更新の時点では確認できていません。[26][28][31][9][32][33][34][38][39]"
         ],
         [
           "住民税非課税世帯への給付はありますか？",
@@ -63137,7 +63231,7 @@ module.exports = {
       "short": "Japan’s benefits in 2026",
       "eb": "Benefits roundup",
       "desc": "When are Japan’s 2026 cash benefits paid and how much? No payment for everyone is decided. Worker relief payment (a bill), fuel subsidy, power and gas aid.",
-      "asOf": "Information as of 5 December 2026 (the relief payment checked on 5 December, the fuel subsidy on 30 November, the food tax and power and gas support on 26 November, the other items on 23 November). We update this page when new facts come in.",
+      "asOf": "Information as of 7 December 2026 (the relief payment and the fuel subsidy checked on 7 December, the food tax and power and gas support on 26 November, the other items on 23 November). We update this page when new facts come in.",
       "lead": [
         "To answer “when is the next payment?” and “is there a payment for everyone?”, this page lists Japan’s national cash benefits, support payments and subsidies, split into those decided and running, those in a bill before the Diet, those the government is considering, those not decided and those that have ended. Each item gives the amount, who gets it, when, how to receive it, its sources and the day it was checked.",
         "In short: as of November 2026 no uniform cash payment to everyone has been decided. What is running now is a discount on electricity and city gas bills, a subsidy on petrol and other fuels, and an income tax cut settled in the year-end adjustment; cash payments come mainly from individual municipalities. The government’s new cash payment, the Worker Burden Relief Payment, is in a bill now before the House of Councillors.[17][1][7]"
@@ -63176,7 +63270,7 @@ module.exports = {
       },
       "openH": "Not decided yet",
       "open": [
-        "Whether the Worker Burden Relief Payment bill passes, and the final amounts and income lines (set by cabinet order). Since 24 November the opposition has refused to take part in deliberations for the time being, but on 27 November the plenary rejected the censure motion against the education minister by 124 votes to 120, and the ruling side plans to ask for deliberations to resume soon. No vote date has been reported. The Diet session ends on 12 December, and no extension has been decided. The special committee resumed on 2 December, as the Diet affairs chiefs of the Liberal Democratic Party and the Constitutional Democratic Party in the House of Councillors had agreed on 27 November (the opposition turned down the ruling side’s proposal to restart on 30 November). On 4 December they agreed to hold a session with Prime Minister Takaichi on 7 December: 6 hours of questions, 3 of them with the Prime Minister. As of 5 December no vote date has been set. About 12 hours of questioning had been held, and the ruling side is reported to be considering extending the session, which has not been decided.[7][26][28][31][9][32][33][34][38][39]",
+        "Whether the Worker Burden Relief Payment bill passes, and the final amounts and income lines (set by cabinet order). Since 24 November the opposition has refused to take part in deliberations for the time being, but on 27 November the plenary rejected the censure motion against the education minister by 124 votes to 120, and the ruling side plans to ask for deliberations to resume soon. No vote date has been reported. The Diet session ends on 12 December, and no extension has been decided. The special committee resumed on 2 December, as the Diet affairs chiefs of the Liberal Democratic Party and the Constitutional Democratic Party in the House of Councillors had agreed on 27 November (the opposition turned down the ruling side’s proposal to restart on 30 November). On 4 December they agreed to hold a session with Prime Minister Takaichi on 7 December: 6 hours of questions, 3 of them with the Prime Minister. As of 5 December no vote date had been set. Jiji Press reported on 6 December that the ruling side aims to pass the bill in the House of Councillors plenary session on 11 December, that questioning of the government would total 26 hours once the 7 December session (6 hours) is over (about 12 hours up to 27 November), and that the ruling side is four seats short of a majority in the House of Councillors.[40] The ruling side is reported to be considering an extension of about one week, although the Liberal Democratic Party’s Diet affairs chief in the House of Councillors said none was needed; no extension has been decided. What was said in the 7 December session could not be confirmed at the time of this update.[7][26][28][31][9][32][33][34][38][39]",
         "Support for March 2027 power and gas use. The Prime Minister said the government will “consider a response after looking carefully at the situation”.[12]",
         "When the fuel subsidy ends. In December the base price rises to ¥172 on the 3rd, ¥174 on the 10th and ¥175 on the 17th (it is ¥170 now), but no end date has been given.[12][13][30]",
         "The design of a refundable tax credit, which the government aims to introduce in fiscal 2029.[18]"
@@ -63222,8 +63316,8 @@ module.exports = {
         {
           "id": "fuel",
           "name": "Petrol and diesel subsidy",
-          "gist": "The provisional petrol tax was abolished at the end of 2025. A subsidy of ¥27.3 a litre now, to be scaled back step by step from December.",
-          "amount": "From 26 November the subsidy is ¥27.3 a litre for petrol, diesel, kerosene and heavy oil, and ¥21.8 for jet fuel (from 19 November it was ¥29.6 and ¥23.6). Separately, the provisional petrol tax rate (¥25.1 a litre) was abolished on 31 December 2025.[13][14]",
+          "gist": "The provisional petrol tax was abolished at the end of 2025. A subsidy of ¥24.2 a litre now, to be scaled back step by step from December.",
+          "amount": "From 3 December the subsidy is ¥24.2 a litre for petrol, diesel, kerosene and heavy oil, and ¥19.3 for jet fuel (from 26 November it was ¥27.3 and ¥21.8, and from 19 November ¥29.6 and ¥23.6). Separately, the provisional petrol tax rate (¥25.1 a litre) was abolished on 31 December 2025.[13][14]",
           "who": "Everyone who buys fuel. It is not a cash payment: the subsidy goes to oil wholesalers to hold down pump prices.[13]",
           "when": "The current measure began on 19 March 2026. From December the subsidy will shrink, with the base price raised by ¥5 a month towards spring as the basic plan. In December the base price, now ¥170, rises to ¥172 on the 3rd, ¥174 on the 10th and ¥175 on the 17th. No end date has been given.[12][13][30]",
           "how": "Nothing to do."
@@ -63397,6 +63491,12 @@ module.exports = {
           "reported"
         ],
         [
+          "2026-12-06",
+          "6 December 2026",
+          "Jiji Press reports that the ruling side aims to pass the bill in the House of Councillors plenary session on 11 December, that questioning of the government will total 26 hours after the 7 December session, and that it is considering an extension of about one week (the LDP’s Diet affairs chief in the House of Councillors says none is needed).[40]",
+          "reported"
+        ],
+        [
           "2026-12-07",
           "7 December 2026",
           "Upper house special committee session with Prime Minister Takaichi (agreed on 4 December: 6 hours of questions, 3 with the Prime Minister); she is expected to explain the support payment plan there, according to Jiji Press.[39][36]",
@@ -63443,7 +63543,7 @@ module.exports = {
         ],
         [
           "When will the Worker Burden Relief Payment bill pass?",
-          "That is not known. It is before a special committee of the House of Councillors. Since 24 November the opposition has refused to take part in deliberations for the time being, but on 27 November the plenary rejected the censure motion against the education minister by 124 votes to 120, and the ruling side plans to ask for deliberations to resume soon. As of 27 November no vote date has been reported. The session ends on 12 December, and no extension has been decided. The special committee resumed on 2 December, as the Diet affairs chiefs of the Liberal Democratic Party and the Constitutional Democratic Party in the House of Councillors had agreed on 27 November (the opposition turned down the ruling side’s proposal to restart on 30 November). On 4 December they agreed to hold a session with Prime Minister Takaichi on 7 December: 6 hours of questions, 3 of them with the Prime Minister. As of 5 December no vote date has been set. About 12 hours of questioning had been held, and the ruling side is reported to be considering extending the session, which has not been decided.[26][28][31][9][32][33][34][38][39]"
+          "That is not known. It is before a special committee of the House of Councillors. Since 24 November the opposition has refused to take part in deliberations for the time being, but on 27 November the plenary rejected the censure motion against the education minister by 124 votes to 120, and the ruling side plans to ask for deliberations to resume soon. As of 27 November no vote date has been reported. The session ends on 12 December, and no extension has been decided. The special committee resumed on 2 December, as the Diet affairs chiefs of the Liberal Democratic Party and the Constitutional Democratic Party in the House of Councillors had agreed on 27 November (the opposition turned down the ruling side’s proposal to restart on 30 November). On 4 December they agreed to hold a session with Prime Minister Takaichi on 7 December: 6 hours of questions, 3 of them with the Prime Minister. As of 5 December no vote date had been set. Jiji Press reported on 6 December that the ruling side aims to pass the bill in the House of Councillors plenary session on 11 December, that questioning of the government would total 26 hours once the 7 December session (6 hours) is over (about 12 hours up to 27 November), and that the ruling side is four seats short of a majority in the House of Councillors.[40] The ruling side is reported to be considering an extension of about one week, although the Liberal Democratic Party’s Diet affairs chief in the House of Councillors said none was needed; no extension has been decided. What was said in the 7 December session could not be confirmed at the time of this update.[26][28][31][9][32][33][34][38][39]"
         ],
         [
           "Is there a payment for residence-tax-exempt households?",
@@ -63496,7 +63596,7 @@ module.exports = {
       "short": "日本国家给付金一览（2026年）",
       "eb": "给付金汇总",
       "desc": "日本的给付金何时发、发多少？2026年11月最新的国家给付金、支援金和补贴一览。全民统一给付尚未决定；就业者负担减轻支援金法案在审议中；另有电费燃气费减免、所得税减税等，附状态、金额、时间和出处。",
-      "asOf": "信息截至2026年12月5日（就业者负担减轻支援金于12月5日核对，燃料补贴于11月30日核对，食品消费税和电费燃气费支援于11月26日核对，其他项目于11月23日核对）。有新信息时我们会更新。",
+      "asOf": "信息截至2026年12月7日（就业者负担减轻支援金和燃料补贴于12月7日核对，食品消费税和电费燃气费支援于11月26日核对，其他项目于11月23日核对）。有新信息时我们会更新。",
       "lead": [
         "为了回答“给付金什么时候发？”“有没有全民统一给付？”，本页把日本国家层面的给付金、支援金和补贴分成已定并实施中、法案在国会审议中、政府研究中、未定、已结束几类列出。每一项都写明金额、对象、时间、领取方式、出处和核对日期。",
         "先说结论：截至2026年11月，向全体国民统一发放的现金给付并未决定。目前实施中的是电费和城市燃气费减免、汽油等燃料补贴，以及在年末调整中结算的所得税减税；发放现金的主要是各市区町村自己的给付。政府新的现金给付“就业者负担减轻支援金”的法案正在参议院审议。[17][1][7]"
@@ -63535,7 +63635,7 @@ module.exports = {
       },
       "openH": "尚未确定的事项",
       "open": [
-        "就业者负担减轻支援金的法案能否成立，以及最终金额和收入界线（由政令决定）。自11月24日起在野党表示暂不参加审议，但27日参议院全体会议以赞成120票、反对124票否决了针对文部科学大臣的问责决议案，执政党打算请在野党尽早恢复审议。表决日程尚未见报道。国会会期到12月12日结束，尚未决定延长。特别委员会已于12月2日恢复审议（参议院自民党和立宪民主党的国会对策委员长于11月27日达成一致；在野党拒绝了执政党提出的11月30日恢复的方案）。12月4日双方又商定于12月7日召开由高市首相出席的委员会，质询6小时，其中首相答辩3小时。截至12月5日，表决日程尚未确定。目前已质询约12小时，据报道执政党正在考虑延长会期，但尚未决定。[7][26][28][31][9][32][33][34][38][39]",
+        "就业者负担减轻支援金的法案能否成立，以及最终金额和收入界线（由政令决定）。自11月24日起在野党表示暂不参加审议，但27日参议院全体会议以赞成120票、反对124票否决了针对文部科学大臣的问责决议案，执政党打算请在野党尽早恢复审议。表决日程尚未见报道。国会会期到12月12日结束，尚未决定延长。特别委员会已于12月2日恢复审议（参议院自民党和立宪民主党的国会对策委员长于11月27日达成一致；在野党拒绝了执政党提出的11月30日恢复的方案）。12月4日双方又商定于12月7日召开由高市首相出席的委员会，质询6小时，其中首相答辩3小时。截至12月5日，表决日程尚未确定。时事通信12月6日报道，执政党打算增加审议时间，力争12月11日在参议院全体会议上通过法案；12月7日的质询（6小时）结束后，对政府的质询将累计26小时（11月27日前约12小时）；执政党在参议院差4个席位才过半数。[40]据报道执政党还在考虑延长约1周会期（参议院自民党的国会对策委员长否认有此必要），但尚未决定延长。12月7日质询的内容在本次更新时尚无法确认。[7][26][28][31][9][32][33][34][38][39]",
         "2027年3月用量的电费燃气费支援。首相表示将“在看清各种情况后研究对策”。[12]",
         "燃料补贴何时结束。12月基准价格将于3日提高到172日元、10日174日元、17日175日元（目前为170日元），但没有给出结束时间。[12][13][30]",
         "可退还税收抵免（给付付税额控除）的具体制度。目标是2029财年导入，仍在研究中。[18]"
@@ -63581,8 +63681,8 @@ module.exports = {
         {
           "id": "fuel",
           "name": "汽油和柴油等燃料补贴",
-          "gist": "汽油暂定税率已于2025年底废除。目前每升补贴27.3日元，12月起分阶段缩小。",
-          "amount": "11月26日起，汽油、柴油、灯油、重油每升补贴27.3日元，航空燃料为21.8日元（11月19日起为29.6日元和23.6日元）。另外，汽油暂定税率（每升25.1日元）已于2025年12月31日废除。[13][14]",
+          "gist": "汽油暂定税率已于2025年底废除。目前每升补贴24.2日元，12月起分阶段缩小。",
+          "amount": "12月3日起，汽油、柴油、灯油、重油每升补贴24.2日元，航空燃料为19.3日元（11月26日起为27.3日元和21.8日元，11月19日起为29.6日元和23.6日元）。另外，汽油暂定税率（每升25.1日元）已于2025年12月31日废除。[13][14]",
           "who": "所有购买燃料的人。这不是现金给付，而是向石油批发商等发补贴，压低零售价格。[13]",
           "when": "本轮措施自2026年3月19日开始。12月起，以朝着春季每月把基准价格提高5日元为基本方针，逐步缩小补贴。12月，目前为170日元的基准价格将于3日提高到172日元、10日174日元、17日175日元。没有给出结束时间。[12][13][30]",
           "how": "无需任何手续。"
@@ -63756,6 +63856,12 @@ module.exports = {
           "reported"
         ],
         [
+          "2026-12-06",
+          "2026年12月6日",
+          "时事通信报道：执政党力争12月11日在参议院全体会议上通过法案，12月7日质询结束后对政府的质询累计26小时，执政党还在考虑延长约1周会期（参议院自民党的国会对策委员长否认有此必要）。[40]",
+          "reported"
+        ],
+        [
           "2026-12-07",
           "2026年12月7日",
           "高市首相出席的参议院特别委员会（12月4日朝野商定：质询6小时，其中首相3小时）；据时事通信报道，首相预计将在会上说明支援金的方针。[39][36]",
@@ -63802,7 +63908,7 @@ module.exports = {
         ],
         [
           "就业者负担减轻支援金的法案什么时候成立？",
-          "目前还不知道。法案正在参议院特别委员会审议。自11月24日起在野党表示暂不参加审议，但27日参议院全体会议以赞成120票、反对124票否决了针对文部科学大臣的问责决议案，执政党打算请在野党尽早恢复审议。截至11月27日，尚未有表决日程的报道。会期于12月12日结束，尚未决定延长。特别委员会已于12月2日恢复审议（参议院自民党和立宪民主党的国会对策委员长于11月27日达成一致；在野党拒绝了执政党提出的11月30日恢复的方案）。12月4日双方又商定于12月7日召开由高市首相出席的委员会，质询6小时，其中首相答辩3小时。截至12月5日，表决日程尚未确定。目前已质询约12小时，据报道执政党正在考虑延长会期，但尚未决定。[26][28][31][9][32][33][34][38][39]"
+          "目前还不知道。法案正在参议院特别委员会审议。自11月24日起在野党表示暂不参加审议，但27日参议院全体会议以赞成120票、反对124票否决了针对文部科学大臣的问责决议案，执政党打算请在野党尽早恢复审议。截至11月27日，尚未有表决日程的报道。会期于12月12日结束，尚未决定延长。特别委员会已于12月2日恢复审议（参议院自民党和立宪民主党的国会对策委员长于11月27日达成一致；在野党拒绝了执政党提出的11月30日恢复的方案）。12月4日双方又商定于12月7日召开由高市首相出席的委员会，质询6小时，其中首相答辩3小时。截至12月5日，表决日程尚未确定。时事通信12月6日报道，执政党打算增加审议时间，力争12月11日在参议院全体会议上通过法案；12月7日的质询（6小时）结束后，对政府的质询将累计26小时（11月27日前约12小时）；执政党在参议院差4个席位才过半数。[40]据报道执政党还在考虑延长约1周会期（参议院自民党的国会对策委员长否认有此必要），但尚未决定延长。12月7日质询的内容在本次更新时尚无法确认。[26][28][31][9][32][33][34][38][39]"
         ],
         [
           "有面向免征居民税家庭的给付吗？",
@@ -63855,7 +63961,7 @@ module.exports = {
       "short": "जापान के भुगतान 2026",
       "eb": "भुगतानों का सार",
       "desc": "जापान में नकद भुगतान कब और कितना? सबको एक जैसा भुगतान तय नहीं। कामगारों का रिलीफ़ पेमेंट, बिजली-गैस छूट, आयकर कटौती और बाक़ी, स्थिति और स्रोत के साथ।",
-      "asOf": "5 दिसंबर 2026 तक की जानकारी (रिलीफ़ पेमेंट 5 दिसंबर को, ईंधन सब्सिडी 30 नवंबर को, खाने पर कर और बिजली-गैस मदद 26 नवंबर को, बाक़ी मदें 23 नवंबर को जाँची गईं)। नई जानकारी आने पर हम यह पेज अपडेट करते हैं।",
+      "asOf": "7 दिसंबर 2026 तक की जानकारी (रिलीफ़ पेमेंट और ईंधन सब्सिडी 7 दिसंबर को, खाने पर कर और बिजली-गैस मदद 26 नवंबर को, बाक़ी मदें 23 नवंबर को जाँची गईं)। नई जानकारी आने पर हम यह पेज अपडेट करते हैं।",
       "lead": [
         "“अगला भुगतान कब?” और “क्या सबको भुगतान मिलेगा?” का जवाब देने के लिए यह पेज जापान के राष्ट्रीय नकद भुगतान, सहायता भुगतान और सब्सिडी को इन हिस्सों में बाँटता है: तय और लागू, संसद में विधेयक के रूप में, सरकार के विचाराधीन, तय नहीं, और समाप्त। हर मद में रकम, किसे मिलता है, कब, कैसे मिलता है, स्रोत और जाँच की तारीख़ दी गई है।",
         "संक्षेप में: नवंबर 2026 तक सबको एक जैसा नकद भुगतान देने का कोई फ़ैसला नहीं हुआ है। अभी लागू हैं बिजली और शहरी गैस के बिलों पर छूट, पेट्रोल और दूसरे ईंधनों पर सब्सिडी, और साल के अंत के समायोजन में मिलने वाली आयकर कटौती; नकद भुगतान मुख्य रूप से अलग-अलग नगरपालिकाएँ देती हैं। सरकार का नया नकद भुगतान, वर्कर बर्डन रिलीफ़ पेमेंट, एक विधेयक में है जिस पर अभी पार्षद सभा में बहस हो रही है।[17][1][7]"
@@ -63894,7 +64000,7 @@ module.exports = {
       },
       "openH": "अभी तय नहीं",
       "open": [
-        "वर्कर बर्डन रिलीफ़ पेमेंट का विधेयक पास होगा या नहीं, और अंतिम रकम और आय की सीमाएँ (मंत्रिमंडल के आदेश से तय होंगी)। 24 नवंबर से विपक्ष ने फ़िलहाल बहस में हिस्सा न लेने का फ़ैसला किया था, पर 27 नवंबर को पूर्ण सदन ने शिक्षा मंत्री के ख़िलाफ़ निंदा प्रस्ताव पक्ष में 120 और विरोध में 124 मतों से ख़ारिज कर दिया, और सत्ता पक्ष विपक्ष से जल्द बहस फिर शुरू करने को कहने की योजना बना रहा है। मतदान की किसी तारीख़ की ख़बर नहीं है। संसद का सत्र 12 दिसंबर को ख़त्म होता है, और इसे बढ़ाने का कोई फ़ैसला नहीं हुआ है। विशेष समिति ने 2 दिसंबर को बहस फिर शुरू की; 27 नवंबर को पार्षद सभा में लिबरल डेमोक्रेटिक पार्टी और कॉन्स्टिट्यूशनल डेमोक्रेटिक पार्टी के संसदीय मामलों के प्रमुखों ने इस पर सहमति दी थी, और विपक्ष ने सत्ता पक्ष के 30 नवंबर से शुरू करने के प्रस्ताव को ठुकरा दिया था। 4 दिसंबर को उन्होंने 7 दिसंबर को प्रधानमंत्री ताकाइची की मौजूदगी में समिति की बैठक पर सहमति दी: 6 घंटे के सवाल-जवाब, जिनमें 3 घंटे प्रधानमंत्री के साथ। 5 दिसंबर तक मतदान की कोई तारीख़ तय नहीं हुई है। अब तक लगभग 12 घंटे सवाल-जवाब हुए हैं, और ख़बरों के मुताबिक़ सत्ता पक्ष सत्र बढ़ाने पर विचार कर रहा है, पर इसका फ़ैसला नहीं हुआ है।[7][26][28][31][9][32][33][34][38][39]",
+        "वर्कर बर्डन रिलीफ़ पेमेंट का विधेयक पास होगा या नहीं, और अंतिम रकम और आय की सीमाएँ (मंत्रिमंडल के आदेश से तय होंगी)। 24 नवंबर से विपक्ष ने फ़िलहाल बहस में हिस्सा न लेने का फ़ैसला किया था, पर 27 नवंबर को पूर्ण सदन ने शिक्षा मंत्री के ख़िलाफ़ निंदा प्रस्ताव पक्ष में 120 और विरोध में 124 मतों से ख़ारिज कर दिया, और सत्ता पक्ष विपक्ष से जल्द बहस फिर शुरू करने को कहने की योजना बना रहा है। मतदान की किसी तारीख़ की ख़बर नहीं है। संसद का सत्र 12 दिसंबर को ख़त्म होता है, और इसे बढ़ाने का कोई फ़ैसला नहीं हुआ है। विशेष समिति ने 2 दिसंबर को बहस फिर शुरू की; 27 नवंबर को पार्षद सभा में लिबरल डेमोक्रेटिक पार्टी और कॉन्स्टिट्यूशनल डेमोक्रेटिक पार्टी के संसदीय मामलों के प्रमुखों ने इस पर सहमति दी थी, और विपक्ष ने सत्ता पक्ष के 30 नवंबर से शुरू करने के प्रस्ताव को ठुकरा दिया था। 4 दिसंबर को उन्होंने 7 दिसंबर को प्रधानमंत्री ताकाइची की मौजूदगी में समिति की बैठक पर सहमति दी: 6 घंटे के सवाल-जवाब, जिनमें 3 घंटे प्रधानमंत्री के साथ। 5 दिसंबर तक मतदान की कोई तारीख़ तय नहीं हुई थी। जिजी प्रेस ने 6 दिसंबर को बताया कि सत्ता पक्ष 11 दिसंबर को पार्षद सभा के पूर्ण सदन में विधेयक पारित कराना चाहता है, 7 दिसंबर के 6 घंटे के सवाल-जवाब के बाद सरकार से कुल 26 घंटे के सवाल-जवाब हो जाएँगे (27 नवंबर तक लगभग 12 घंटे थे), और पार्षद सभा में सत्ता पक्ष के पास बहुमत से 4 सीटें कम हैं।[40] ख़बरों के मुताबिक़ सत्ता पक्ष लगभग एक हफ़्ते का सत्र-विस्तार भी सोच रहा है (पार्षद सभा में एलडीपी के संसदीय मामलों के प्रमुख ने इसकी ज़रूरत से इनकार किया), पर विस्तार तय नहीं हुआ है। 7 दिसंबर की बैठक में क्या कहा गया, यह इस अपडेट के समय पुष्टि नहीं हो सका।[7][26][28][31][9][32][33][34][38][39]",
         "मार्च 2027 की बिजली और गैस खपत के लिए मदद। प्रधानमंत्री ने कहा कि सरकार “हालात को ध्यान से देखकर क़दम पर विचार करेगी”।[12]",
         "ईंधन सब्सिडी कब ख़त्म होगी। दिसंबर में आधार मूल्य 3 तारीख़ को 172 येन, 10 तारीख़ को 174 येन और 17 तारीख़ को 175 येन होगा (अभी 170 येन), पर ख़त्म होने की कोई तारीख़ नहीं बताई गई।[12][13][30]",
         "रिफ़ंडेबल टैक्स क्रेडिट का ढाँचा, जिसे सरकार वित्त वर्ष 2029 में लाना चाहती है।[18]"
@@ -63940,8 +64046,8 @@ module.exports = {
         {
           "id": "fuel",
           "name": "पेट्रोल और डीज़ल सब्सिडी",
-          "gist": "पेट्रोल पर अस्थायी कर दर 2025 के अंत में ख़त्म। अभी 27.3 येन प्रति लीटर सब्सिडी, जो दिसंबर से धीरे-धीरे घटेगी।",
-          "amount": "26 नवंबर से पेट्रोल, डीज़ल, केरोसिन और भारी तेल पर 27.3 येन प्रति लीटर और विमान ईंधन पर 21.8 येन सब्सिडी है (19 नवंबर से यह 29.6 और 23.6 येन थी)। इससे अलग, पेट्रोल पर अस्थायी कर दर (25.1 येन प्रति लीटर) 31 दिसंबर 2025 को ख़त्म कर दी गई।[13][14]",
+          "gist": "पेट्रोल पर अस्थायी कर दर 2025 के अंत में ख़त्म। अभी 24.2 येन प्रति लीटर सब्सिडी, जो दिसंबर से धीरे-धीरे घटेगी।",
+          "amount": "3 दिसंबर से पेट्रोल, डीज़ल, केरोसिन और भारी तेल पर 24.2 येन प्रति लीटर और विमान ईंधन पर 19.3 येन सब्सिडी है (26 नवंबर से यह 27.3 और 21.8 येन थी, और 19 नवंबर से 29.6 और 23.6 येन)। इससे अलग, पेट्रोल पर अस्थायी कर दर (25.1 येन प्रति लीटर) 31 दिसंबर 2025 को ख़त्म कर दी गई।[13][14]",
           "who": "ईंधन ख़रीदने वाले सभी लोग। यह नकद भुगतान नहीं है: सब्सिडी तेल थोक विक्रेताओं को जाती है ताकि पंप पर दाम कम रहें।[13]",
           "when": "मौजूदा क़दम 19 मार्च 2026 को शुरू हुआ। दिसंबर से सब्सिडी घटेगी, मूल योजना यह है कि वसंत तक आधार मूल्य हर महीने 5 येन बढ़ाया जाए। दिसंबर में आधार मूल्य, जो अभी 170 येन है, 3 तारीख़ को 172 येन, 10 तारीख़ को 174 येन और 17 तारीख़ को 175 येन होगा। ख़त्म होने की तारीख़ नहीं बताई गई।[12][13][30]",
           "how": "कुछ करने की ज़रूरत नहीं।"
@@ -64115,6 +64221,12 @@ module.exports = {
           "reported"
         ],
         [
+          "2026-12-06",
+          "6 दिसंबर 2026",
+          "जिजी प्रेस की ख़बर: सत्ता पक्ष 11 दिसंबर को पार्षद सभा के पूर्ण सदन में विधेयक पारित कराना चाहता है, 7 दिसंबर के बाद सरकार से कुल 26 घंटे के सवाल-जवाब हो जाएँगे, और वह लगभग एक हफ़्ते का सत्र-विस्तार भी सोच रहा है (पार्षद सभा में एलडीपी के संसदीय मामलों के प्रमुख इसकी ज़रूरत से इनकार करते हैं)।[40]",
+          "reported"
+        ],
+        [
           "2026-12-07",
           "7 दिसंबर 2026",
           "प्रधानमंत्री ताकाइची की मौजूदगी में पार्षद सभा की विशेष समिति की बैठक (4 दिसंबर को सहमति: 6 घंटे के सवाल-जवाब, जिनमें 3 घंटे प्रधानमंत्री के साथ); जीजी प्रेस के अनुसार वे वहाँ सहायता भुगतान की योजना समझा सकती हैं।[39][36]",
@@ -64161,7 +64273,7 @@ module.exports = {
         ],
         [
           "वर्कर बर्डन रिलीफ़ पेमेंट का विधेयक कब पास होगा?",
-          "अभी पता नहीं। यह पार्षद सभा की एक विशेष समिति के सामने है। 24 नवंबर से विपक्ष ने फ़िलहाल बहस में हिस्सा न लेने का फ़ैसला किया था, पर 27 नवंबर को पूर्ण सदन ने शिक्षा मंत्री के ख़िलाफ़ निंदा प्रस्ताव पक्ष में 120 और विरोध में 124 मतों से ख़ारिज कर दिया, और सत्ता पक्ष बहस जल्द फिर शुरू कराने को कहने की योजना बना रहा है। 27 नवंबर तक मतदान की किसी तारीख़ की ख़बर नहीं है। सत्र 12 दिसंबर को ख़त्म होता है, और इसे बढ़ाने का कोई फ़ैसला नहीं हुआ है। विशेष समिति ने 2 दिसंबर को बहस फिर शुरू की; 27 नवंबर को पार्षद सभा में लिबरल डेमोक्रेटिक पार्टी और कॉन्स्टिट्यूशनल डेमोक्रेटिक पार्टी के संसदीय मामलों के प्रमुखों ने इस पर सहमति दी थी, और विपक्ष ने सत्ता पक्ष के 30 नवंबर से शुरू करने के प्रस्ताव को ठुकरा दिया था। 4 दिसंबर को उन्होंने 7 दिसंबर को प्रधानमंत्री ताकाइची की मौजूदगी में समिति की बैठक पर सहमति दी: 6 घंटे के सवाल-जवाब, जिनमें 3 घंटे प्रधानमंत्री के साथ। 5 दिसंबर तक मतदान की कोई तारीख़ तय नहीं हुई है। अब तक लगभग 12 घंटे सवाल-जवाब हुए हैं, और ख़बरों के मुताबिक़ सत्ता पक्ष सत्र बढ़ाने पर विचार कर रहा है, पर इसका फ़ैसला नहीं हुआ है।[26][28][31][9][32][33][34][38][39]"
+          "अभी पता नहीं। यह पार्षद सभा की एक विशेष समिति के सामने है। 24 नवंबर से विपक्ष ने फ़िलहाल बहस में हिस्सा न लेने का फ़ैसला किया था, पर 27 नवंबर को पूर्ण सदन ने शिक्षा मंत्री के ख़िलाफ़ निंदा प्रस्ताव पक्ष में 120 और विरोध में 124 मतों से ख़ारिज कर दिया, और सत्ता पक्ष बहस जल्द फिर शुरू कराने को कहने की योजना बना रहा है। 27 नवंबर तक मतदान की किसी तारीख़ की ख़बर नहीं है। सत्र 12 दिसंबर को ख़त्म होता है, और इसे बढ़ाने का कोई फ़ैसला नहीं हुआ है। विशेष समिति ने 2 दिसंबर को बहस फिर शुरू की; 27 नवंबर को पार्षद सभा में लिबरल डेमोक्रेटिक पार्टी और कॉन्स्टिट्यूशनल डेमोक्रेटिक पार्टी के संसदीय मामलों के प्रमुखों ने इस पर सहमति दी थी, और विपक्ष ने सत्ता पक्ष के 30 नवंबर से शुरू करने के प्रस्ताव को ठुकरा दिया था। 4 दिसंबर को उन्होंने 7 दिसंबर को प्रधानमंत्री ताकाइची की मौजूदगी में समिति की बैठक पर सहमति दी: 6 घंटे के सवाल-जवाब, जिनमें 3 घंटे प्रधानमंत्री के साथ। 5 दिसंबर तक मतदान की कोई तारीख़ तय नहीं हुई थी। जिजी प्रेस ने 6 दिसंबर को बताया कि सत्ता पक्ष 11 दिसंबर को पार्षद सभा के पूर्ण सदन में विधेयक पारित कराना चाहता है, 7 दिसंबर के 6 घंटे के सवाल-जवाब के बाद सरकार से कुल 26 घंटे के सवाल-जवाब हो जाएँगे (27 नवंबर तक लगभग 12 घंटे थे), और पार्षद सभा में सत्ता पक्ष के पास बहुमत से 4 सीटें कम हैं।[40] ख़बरों के मुताबिक़ सत्ता पक्ष लगभग एक हफ़्ते का सत्र-विस्तार भी सोच रहा है (पार्षद सभा में एलडीपी के संसदीय मामलों के प्रमुख ने इसकी ज़रूरत से इनकार किया), पर विस्तार तय नहीं हुआ है। 7 दिसंबर की बैठक में क्या कहा गया, यह इस अपडेट के समय पुष्टि नहीं हो सका।[26][28][31][9][32][33][34][38][39]"
         ],
         [
           "क्या निवासी कर से छूट वाले परिवारों के लिए भुगतान है?",
@@ -64214,7 +64326,7 @@ module.exports = {
       "short": "Ayudas de Japón en 2026",
       "eb": "Resumen de ayudas",
       "desc": "¿Cuándo y cuánto pagan las ayudas en Japón? No hay pago para todos decidido. El pago de alivio para trabajadores, descuentos de luz y gas y más, con fuentes.",
-      "asOf": "Información a 5 de diciembre de 2026 (el pago de alivio comprobado el 5 de diciembre; el subsidio a los combustibles, el 30 de noviembre; el impuesto en alimentos y la ayuda de luz y gas, el 26 de noviembre; los demás puntos, el 23 de noviembre). Actualizamos la página cuando hay datos nuevos.",
+      "asOf": "Información a 7 de diciembre de 2026 (el pago de alivio y el subsidio a los combustibles comprobados el 7 de diciembre; el impuesto en alimentos y la ayuda de luz y gas, el 26 de noviembre; los demás puntos, el 23 de noviembre). Actualizamos la página cuando hay datos nuevos.",
       "lead": [
         "Para responder a «¿cuándo es el próximo pago?» y «¿hay un pago para todos?», esta página reúne los pagos en efectivo, ayudas y subsidios del Estado japonés, separados en decididos y en vigor, en un proyecto de ley ante el Parlamento, en estudio por el Gobierno, sin decidir y terminados. Cada punto da la cuantía, quién lo recibe, cuándo, cómo cobrarlo, sus fuentes y el día en que se comprobó.",
         "En resumen: a noviembre de 2026 no se ha decidido ningún pago en efectivo igual para todos. Lo que está en vigor es un descuento en las facturas de electricidad y gas ciudad, un subsidio a la gasolina y otros combustibles y una rebaja del impuesto sobre la renta que se liquida en el ajuste de fin de año; los pagos en efectivo vienen sobre todo de cada municipio. El nuevo pago del Gobierno, el pago de alivio de cargas para trabajadores, está en un proyecto de ley que debate ahora la Cámara de Consejeros.[17][1][7]"
@@ -64253,7 +64365,7 @@ module.exports = {
       },
       "openH": "Lo que aún no está decidido",
       "open": [
-        "Si se aprueba el proyecto del pago de alivio para trabajadores, y las cuantías y límites de ingresos definitivos (por decreto). Desde el 24 de noviembre la oposición se niega por ahora a participar en los debates, pero el 27 de noviembre el pleno rechazó la moción de censura contra el ministro de Educación por 124 votos contra 120, y el oficialismo prevé pedir que los debates se reanuden pronto. No se ha informado de fecha para la votación. El periodo de sesiones termina el 12 de diciembre y no se ha decidido ninguna prórroga. La comisión especial retomó los debates el 2 de diciembre, según habían acordado el 27 de noviembre los responsables de asuntos parlamentarios del Partido Liberal Democrático y del Partido Democrático Constitucional en la Cámara de Consejeros (la oposición rechazó la propuesta del oficialismo de reanudar el 30 de noviembre). El 4 de diciembre acordaron celebrar el 7 de diciembre una sesión con la primera ministra Takaichi: 6 horas de preguntas, 3 de ellas con la primera ministra. A 5 de diciembre no hay fecha para la votación. Se habían celebrado unas 12 horas de preguntas, y según la prensa el oficialismo estudia prorrogar el periodo de sesiones, lo que no se ha decidido.[7][26][28][31][9][32][33][34][38][39]",
+        "Si se aprueba el proyecto del pago de alivio para trabajadores, y las cuantías y límites de ingresos definitivos (por decreto). Desde el 24 de noviembre la oposición se niega por ahora a participar en los debates, pero el 27 de noviembre el pleno rechazó la moción de censura contra el ministro de Educación por 124 votos contra 120, y el oficialismo prevé pedir que los debates se reanuden pronto. No se ha informado de fecha para la votación. El periodo de sesiones termina el 12 de diciembre y no se ha decidido ninguna prórroga. La comisión especial retomó los debates el 2 de diciembre, según habían acordado el 27 de noviembre los responsables de asuntos parlamentarios del Partido Liberal Democrático y del Partido Democrático Constitucional en la Cámara de Consejeros (la oposición rechazó la propuesta del oficialismo de reanudar el 30 de noviembre). El 4 de diciembre acordaron celebrar el 7 de diciembre una sesión con la primera ministra Takaichi: 6 horas de preguntas, 3 de ellas con la primera ministra. A 5 de diciembre no había fecha para la votación. Jiji Press informó el 6 de diciembre de que el oficialismo aspira a aprobar el proyecto en el pleno de la Cámara de Consejeros el 11 de diciembre, de que las preguntas al Gobierno sumarán 26 horas cuando termine la sesión del 7 de diciembre (6 horas; hasta el 27 de noviembre eran unas 12) y de que al oficialismo le faltan 4 escaños para la mayoría en esa cámara.[40] Según la prensa, estudia además una prórroga de una semana aproximadamente, aunque el responsable parlamentario del PLD en la Cámara de Consejeros negó que hiciera falta; no se ha decidido ninguna prórroga. Lo dicho en la sesión del 7 de diciembre no pudo confirmarse en el momento de esta actualización.[7][26][28][31][9][32][33][34][38][39]",
         "La ayuda para el consumo de luz y gas de marzo de 2027. La primera ministra dijo que el Gobierno «estudiará una respuesta tras observar bien la situación».[12]",
         "Cuándo termina el subsidio a los combustibles. En diciembre el precio de referencia sube a 172 yenes el día 3, a 174 el 10 y a 175 el 17 (ahora es de 170), pero no hay fecha de fin.[12][13][30]",
         "El diseño de un crédito fiscal reembolsable, que el Gobierno quiere introducir en el año fiscal 2029.[18]"
@@ -64299,8 +64411,8 @@ module.exports = {
         {
           "id": "fuel",
           "name": "Subsidio a la gasolina y el gasóleo",
-          "gist": "El tipo provisional del impuesto sobre la gasolina se suprimió a finales de 2025. Ahora hay un subsidio de 27,3 yenes por litro, que se reduce por tramos desde diciembre.",
-          "amount": "Desde el 26 de noviembre el subsidio es de 27,3 yenes por litro para la gasolina, el gasóleo, el queroseno y el fuelóleo, y de 21,8 yenes para el combustible de aviación (desde el 19 de noviembre era de 29,6 y 23,6 yenes). Aparte, el tipo provisional del impuesto sobre la gasolina (25,1 yenes por litro) se suprimió el 31 de diciembre de 2025.[13][14]",
+          "gist": "El tipo provisional del impuesto sobre la gasolina se suprimió a finales de 2025. Ahora hay un subsidio de 24,2 yenes por litro, que se reduce por tramos desde diciembre.",
+          "amount": "Desde el 3 de diciembre el subsidio es de 24,2 yenes por litro para la gasolina, el gasóleo, el queroseno y el fuelóleo, y de 19,3 yenes para el combustible de aviación (desde el 26 de noviembre era de 27,3 y 21,8 yenes, y desde el 19 de noviembre de 29,6 y 23,6 yenes). Aparte, el tipo provisional del impuesto sobre la gasolina (25,1 yenes por litro) se suprimió el 31 de diciembre de 2025.[13][14]",
           "who": "Todo el que compra combustible. No es un pago en efectivo: el subsidio va a los mayoristas de petróleo para contener los precios en el surtidor.[13]",
           "when": "La medida actual empezó el 19 de marzo de 2026. Desde diciembre el subsidio se reducirá, con el plan básico de subir el precio de referencia 5 yenes al mes hasta la primavera. En diciembre, el precio de referencia, ahora de 170 yenes, sube a 172 el día 3, a 174 el 10 y a 175 el 17. No hay fecha de fin.[12][13][30]",
           "how": "No hay que hacer nada."
@@ -64474,6 +64586,12 @@ module.exports = {
           "reported"
         ],
         [
+          "2026-12-06",
+          "6 de diciembre de 2026",
+          "Jiji Press informa de que el oficialismo aspira a aprobar el proyecto en el pleno de la Cámara de Consejeros el 11 de diciembre, de que las preguntas al Gobierno sumarán 26 horas tras la sesión del 7 de diciembre y de que estudia una prórroga de una semana aproximadamente (el responsable parlamentario del PLD en la Cámara de Consejeros niega que haga falta).[40]",
+          "reported"
+        ],
+        [
           "2026-12-07",
           "7 de diciembre de 2026",
           "Sesión de la comisión especial de la Cámara de Consejeros con la primera ministra Takaichi (acordada el 4 de diciembre: 6 horas de preguntas, 3 con la primera ministra); según Jiji Press, se espera que explique allí el plan del pago.[39][36]",
@@ -64520,7 +64638,7 @@ module.exports = {
         ],
         [
           "¿Cuándo se aprobará el proyecto del pago de alivio para trabajadores?",
-          "No se sabe. Está en una comisión especial de la Cámara de Consejeros. Desde el 24 de noviembre la oposición se niega por ahora a participar en los debates, pero el 27 de noviembre el pleno rechazó la moción de censura contra el ministro de Educación por 124 votos contra 120, y el oficialismo prevé pedir que los debates se reanuden pronto. A 27 de noviembre no se ha informado de fecha para la votación. El periodo de sesiones termina el 12 de diciembre y no se ha decidido ninguna prórroga. La comisión especial retomó los debates el 2 de diciembre, según habían acordado el 27 de noviembre los responsables de asuntos parlamentarios del Partido Liberal Democrático y del Partido Democrático Constitucional en la Cámara de Consejeros (la oposición rechazó la propuesta del oficialismo de reanudar el 30 de noviembre). El 4 de diciembre acordaron celebrar el 7 de diciembre una sesión con la primera ministra Takaichi: 6 horas de preguntas, 3 de ellas con la primera ministra. A 5 de diciembre no hay fecha para la votación. Se habían celebrado unas 12 horas de preguntas, y según la prensa el oficialismo estudia prorrogar el periodo de sesiones, lo que no se ha decidido.[26][28][31][9][32][33][34][38][39]"
+          "No se sabe. Está en una comisión especial de la Cámara de Consejeros. Desde el 24 de noviembre la oposición se niega por ahora a participar en los debates, pero el 27 de noviembre el pleno rechazó la moción de censura contra el ministro de Educación por 124 votos contra 120, y el oficialismo prevé pedir que los debates se reanuden pronto. A 27 de noviembre no se ha informado de fecha para la votación. El periodo de sesiones termina el 12 de diciembre y no se ha decidido ninguna prórroga. La comisión especial retomó los debates el 2 de diciembre, según habían acordado el 27 de noviembre los responsables de asuntos parlamentarios del Partido Liberal Democrático y del Partido Democrático Constitucional en la Cámara de Consejeros (la oposición rechazó la propuesta del oficialismo de reanudar el 30 de noviembre). El 4 de diciembre acordaron celebrar el 7 de diciembre una sesión con la primera ministra Takaichi: 6 horas de preguntas, 3 de ellas con la primera ministra. A 5 de diciembre no había fecha para la votación. Jiji Press informó el 6 de diciembre de que el oficialismo aspira a aprobar el proyecto en el pleno de la Cámara de Consejeros el 11 de diciembre, de que las preguntas al Gobierno sumarán 26 horas cuando termine la sesión del 7 de diciembre (6 horas; hasta el 27 de noviembre eran unas 12) y de que al oficialismo le faltan 4 escaños para la mayoría en esa cámara.[40] Según la prensa, estudia además una prórroga de una semana aproximadamente, aunque el responsable parlamentario del PLD en la Cámara de Consejeros negó que hiciera falta; no se ha decidido ninguna prórroga. Lo dicho en la sesión del 7 de diciembre no pudo confirmarse en el momento de esta actualización.[26][28][31][9][32][33][34][38][39]"
         ],
         [
           "¿Hay un pago para los hogares exentos del impuesto de residentes?",
@@ -64573,7 +64691,7 @@ module.exports = {
       "short": "Japans Leistungen 2026",
       "eb": "Leistungen im Überblick",
       "desc": "Wann und wie viel zahlt Japans Staat? Keine Zahlung für alle beschlossen. Entlastungszahlung für Erwerbstätige, Strom- und Gasrabatt und mehr, mit Quellen.",
-      "asOf": "Stand: 5. Dezember 2026 (Entlastungszahlung am 5. Dezember geprüft, Kraftstoffzuschuss am 30. November, Lebensmittelsteuer sowie Strom- und Gashilfe am 26. November, die übrigen Punkte am 23. November). Wir aktualisieren die Seite, sobald es Neues gibt.",
+      "asOf": "Stand: 7. Dezember 2026 (Entlastungszahlung und Kraftstoffzuschuss am 7. Dezember geprüft, Lebensmittelsteuer sowie Strom- und Gashilfe am 26. November, die übrigen Punkte am 23. November). Wir aktualisieren die Seite, sobald es Neues gibt.",
       "lead": [
         "Um die Fragen „Wann kommt die nächste Zahlung?“ und „Gibt es eine Zahlung für alle?“ zu beantworten, listet diese Seite Japans staatliche Geldleistungen, Hilfszahlungen und Zuschüsse auf, getrennt nach beschlossen und laufend, als Gesetzentwurf im Parlament, von der Regierung geprüft, offen und beendet. Zu jedem Punkt stehen Betrag, Berechtigte, Zeitpunkt, Weg der Auszahlung, Quellen und Prüfdatum.",
         "Kurz gesagt: Stand November 2026 ist keine einheitliche Geldzahlung an alle beschlossen. Laufend sind ein Rabatt auf Strom- und Stadtgasrechnungen, ein Zuschuss auf Benzin und andere Kraftstoffe und eine Senkung der Einkommensteuer, die im Lohnsteuer-Jahresausgleich verrechnet wird; Geld zahlen vor allem einzelne Gemeinden aus. Die neue Geldleistung der Regierung, die Entlastungszahlung für Erwerbstätige, steckt in einem Gesetzentwurf, den das Oberhaus gerade berät.[17][1][7]"
@@ -64612,7 +64730,7 @@ module.exports = {
       },
       "openH": "Noch nicht entschieden",
       "open": [
-        "Ob der Gesetzentwurf zur Entlastungszahlung verabschiedet wird, und die endgültigen Beträge und Einkommensgrenzen (per Kabinettsverordnung). Seit dem 24. November beteiligt sich die Opposition vorerst nicht an den Beratungen, doch am 27. November lehnte das Plenum den Tadelsantrag gegen den Bildungsminister mit 124 zu 120 Stimmen ab, und die Regierungsseite will darum bitten, die Beratungen bald wieder aufzunehmen. Ein Abstimmungstermin ist nicht gemeldet. Die Sitzungsperiode endet am 12. Dezember, eine Verlängerung ist nicht beschlossen. Der Sonderausschuss trat am 2. Dezember wieder zusammen, wie die parlamentarischen Geschäftsführer der Liberaldemokratischen Partei und der Konstitutionell-Demokratischen Partei im Oberhaus am 27. November vereinbart hatten (die Opposition lehnte den Vorschlag der Regierungsseite ab, schon am 30. November weiterzumachen). Am 4. Dezember vereinbarten sie für den 7. Dezember eine Sitzung mit Premierministerin Takaichi: 6 Stunden Befragung, 3 davon mit der Premierministerin. Stand 5. Dezember gibt es keinen Abstimmungstermin. Bisher gab es etwa 12 Stunden Befragung, und die Regierungsseite erwägt laut Berichten eine Verlängerung der Sitzungsperiode, die nicht beschlossen ist.[7][26][28][31][9][32][33][34][38][39]",
+        "Ob der Gesetzentwurf zur Entlastungszahlung verabschiedet wird, und die endgültigen Beträge und Einkommensgrenzen (per Kabinettsverordnung). Seit dem 24. November beteiligt sich die Opposition vorerst nicht an den Beratungen, doch am 27. November lehnte das Plenum den Tadelsantrag gegen den Bildungsminister mit 124 zu 120 Stimmen ab, und die Regierungsseite will darum bitten, die Beratungen bald wieder aufzunehmen. Ein Abstimmungstermin ist nicht gemeldet. Die Sitzungsperiode endet am 12. Dezember, eine Verlängerung ist nicht beschlossen. Der Sonderausschuss trat am 2. Dezember wieder zusammen, wie die parlamentarischen Geschäftsführer der Liberaldemokratischen Partei und der Konstitutionell-Demokratischen Partei im Oberhaus am 27. November vereinbart hatten (die Opposition lehnte den Vorschlag der Regierungsseite ab, schon am 30. November weiterzumachen). Am 4. Dezember vereinbarten sie für den 7. Dezember eine Sitzung mit Premierministerin Takaichi: 6 Stunden Befragung, 3 davon mit der Premierministerin. Stand 5. Dezember gab es keinen Abstimmungstermin. Jiji Press berichtete am 6. Dezember, die Regierungsseite wolle das Gesetz am 11. Dezember im Plenum des Oberhauses verabschieden, die Befragung der Regierung summiere sich nach der Sitzung vom 7. Dezember (6 Stunden) auf 26 Stunden (bis zum 27. November waren es etwa 12), und der Regierungsseite fehlten im Oberhaus 4 Sitze zur Mehrheit.[40] Laut Berichten erwägt sie zudem eine Verlängerung um etwa eine Woche, obwohl der Parlamentsgeschäftsführer der LDP im Oberhaus sie für unnötig erklärte; eine Verlängerung ist nicht beschlossen. Was in der Sitzung vom 7. Dezember gesagt wurde, ließ sich zum Zeitpunkt dieser Aktualisierung nicht bestätigen.[7][26][28][31][9][32][33][34][38][39]",
         "Hilfe für den Strom- und Gasverbrauch im März 2027. Die Premierministerin sagte, man werde „nach genauer Betrachtung der Lage über eine Antwort beraten“.[12]",
         "Wann der Kraftstoffzuschuss endet. Im Dezember steigt der Referenzpreis am 3. auf 172 Yen, am 10. auf 174 Yen und am 17. auf 175 Yen (jetzt 170 Yen), ein Enddatum gibt es nicht.[12][13][30]",
         "Die Ausgestaltung einer erstattungsfähigen Steuergutschrift, die die Regierung im Fiskaljahr 2029 einführen will.[18]"
@@ -64658,8 +64776,8 @@ module.exports = {
         {
           "id": "fuel",
           "name": "Zuschuss auf Benzin und Diesel",
-          "gist": "Der vorläufige Benzinsteuersatz wurde Ende 2025 abgeschafft. Jetzt gibt es 27,3 Yen Zuschuss pro Liter, ab Dezember schrittweise weniger.",
-          "amount": "Seit dem 26. November beträgt der Zuschuss 27,3 Yen pro Liter für Benzin, Diesel, Kerosin und Schweröl und 21,8 Yen für Flugtreibstoff (seit dem 19. November waren es 29,6 und 23,6 Yen). Unabhängig davon wurde der vorläufige Benzinsteuersatz (25,1 Yen pro Liter) am 31. Dezember 2025 abgeschafft.[13][14]",
+          "gist": "Der vorläufige Benzinsteuersatz wurde Ende 2025 abgeschafft. Jetzt gibt es 24,2 Yen Zuschuss pro Liter, ab Dezember schrittweise weniger.",
+          "amount": "Seit dem 3. Dezember beträgt der Zuschuss 24,2 Yen pro Liter für Benzin, Diesel, Kerosin und Schweröl und 19,3 Yen für Flugtreibstoff (seit dem 26. November waren es 27,3 und 21,8 Yen, seit dem 19. November 29,6 und 23,6 Yen). Unabhängig davon wurde der vorläufige Benzinsteuersatz (25,1 Yen pro Liter) am 31. Dezember 2025 abgeschafft.[13][14]",
           "who": "Alle, die Kraftstoff kaufen. Es ist keine Geldzahlung: Der Zuschuss geht an Ölgroßhändler, um die Preise an der Zapfsäule zu dämpfen.[13]",
           "when": "Die jetzige Maßnahme begann am 19. März 2026. Ab Dezember sinkt der Zuschuss; der Grundplan ist, den Referenzpreis bis zum Frühjahr um 5 Yen pro Monat anzuheben. Im Dezember steigt der Referenzpreis von jetzt 170 Yen am 3. auf 172 Yen, am 10. auf 174 Yen und am 17. auf 175 Yen. Ein Enddatum gibt es nicht.[12][13][30]",
           "how": "Nichts zu tun."
@@ -64833,6 +64951,12 @@ module.exports = {
           "reported"
         ],
         [
+          "2026-12-06",
+          "6. Dezember 2026",
+          "Jiji Press berichtet, die Regierungsseite wolle das Gesetz am 11. Dezember im Plenum des Oberhauses verabschieden, die Befragung der Regierung summiere sich nach der Sitzung vom 7. Dezember auf 26 Stunden, und sie erwäge eine Verlängerung um etwa eine Woche (der Parlamentsgeschäftsführer der LDP im Oberhaus hält sie für unnötig).[40]",
+          "reported"
+        ],
+        [
           "2026-12-07",
           "7. Dezember 2026",
           "Sitzung des Sonderausschusses im Oberhaus mit Premierministerin Takaichi (am 4. Dezember vereinbart: 6 Stunden Befragung, 3 mit der Premierministerin); laut Jiji Press soll sie dort den Plan für die Zahlung erläutern.[39][36]",
@@ -64879,7 +65003,7 @@ module.exports = {
         ],
         [
           "Wann wird der Gesetzentwurf zur Entlastungszahlung verabschiedet?",
-          "Das ist offen. Er liegt einem Sonderausschuss des Oberhauses vor. Seit dem 24. November beteiligt sich die Opposition vorerst nicht an den Beratungen, doch am 27. November lehnte das Plenum den Tadelsantrag gegen den Bildungsminister mit 124 zu 120 Stimmen ab, und die Regierungsseite will darum bitten, die Beratungen bald wieder aufzunehmen. Stand 27. November ist kein Abstimmungstermin gemeldet. Die Sitzungsperiode endet am 12. Dezember, eine Verlängerung ist nicht beschlossen. Der Sonderausschuss trat am 2. Dezember wieder zusammen, wie die parlamentarischen Geschäftsführer der Liberaldemokratischen Partei und der Konstitutionell-Demokratischen Partei im Oberhaus am 27. November vereinbart hatten (die Opposition lehnte den Vorschlag der Regierungsseite ab, schon am 30. November weiterzumachen). Am 4. Dezember vereinbarten sie für den 7. Dezember eine Sitzung mit Premierministerin Takaichi: 6 Stunden Befragung, 3 davon mit der Premierministerin. Stand 5. Dezember gibt es keinen Abstimmungstermin. Bisher gab es etwa 12 Stunden Befragung, und die Regierungsseite erwägt laut Berichten eine Verlängerung der Sitzungsperiode, die nicht beschlossen ist.[26][28][31][9][32][33][34][38][39]"
+          "Das ist offen. Er liegt einem Sonderausschuss des Oberhauses vor. Seit dem 24. November beteiligt sich die Opposition vorerst nicht an den Beratungen, doch am 27. November lehnte das Plenum den Tadelsantrag gegen den Bildungsminister mit 124 zu 120 Stimmen ab, und die Regierungsseite will darum bitten, die Beratungen bald wieder aufzunehmen. Stand 27. November ist kein Abstimmungstermin gemeldet. Die Sitzungsperiode endet am 12. Dezember, eine Verlängerung ist nicht beschlossen. Der Sonderausschuss trat am 2. Dezember wieder zusammen, wie die parlamentarischen Geschäftsführer der Liberaldemokratischen Partei und der Konstitutionell-Demokratischen Partei im Oberhaus am 27. November vereinbart hatten (die Opposition lehnte den Vorschlag der Regierungsseite ab, schon am 30. November weiterzumachen). Am 4. Dezember vereinbarten sie für den 7. Dezember eine Sitzung mit Premierministerin Takaichi: 6 Stunden Befragung, 3 davon mit der Premierministerin. Stand 5. Dezember gab es keinen Abstimmungstermin. Jiji Press berichtete am 6. Dezember, die Regierungsseite wolle das Gesetz am 11. Dezember im Plenum des Oberhauses verabschieden, die Befragung der Regierung summiere sich nach der Sitzung vom 7. Dezember (6 Stunden) auf 26 Stunden (bis zum 27. November waren es etwa 12), und der Regierungsseite fehlten im Oberhaus 4 Sitze zur Mehrheit.[40] Laut Berichten erwägt sie zudem eine Verlängerung um etwa eine Woche, obwohl der Parlamentsgeschäftsführer der LDP im Oberhaus sie für unnötig erklärte; eine Verlängerung ist nicht beschlossen. Was in der Sitzung vom 7. Dezember gesagt wurde, ließ sich zum Zeitpunkt dieser Aktualisierung nicht bestätigen.[26][28][31][9][32][33][34][38][39]"
         ],
         [
           "Gibt es eine Zahlung für von der Einwohnersteuer befreite Haushalte?",
@@ -64932,7 +65056,7 @@ module.exports = {
       "short": "إعانات اليابان في 2026",
       "eb": "ملخص الإعانات",
       "desc": "متى تُصرف الإعانات النقدية في اليابان وكم تبلغ؟ لا دفعة للجميع حتى الآن. دفعة تخفيف العبء عن العاملين وخصم الكهرباء والغاز وغيرها، مع الحالة والمصادر.",
-      "asOf": "المعلومات حتى 5 ديسمبر 2026 (رُوجعت دفعة تخفيف العبء في 5 ديسمبر، ودعم الوقود في 30 نوفمبر، وضريبة الغذاء ودعم الكهرباء والغاز في 26 نوفمبر، وبقية البنود في 23 نوفمبر). نحدّث الصفحة كلما ظهرت وقائع جديدة.",
+      "asOf": "المعلومات حتى 7 ديسمبر 2026 (رُوجعت دفعة تخفيف العبء ودعم الوقود في 7 ديسمبر، وضريبة الغذاء ودعم الكهرباء والغاز في 26 نوفمبر، وبقية البنود في 23 نوفمبر). نحدّث الصفحة كلما ظهرت وقائع جديدة.",
       "lead": [
         "للإجابة عن سؤالَي «متى الدفعة القادمة؟» و«هل هناك دفعة للجميع؟» تجمع هذه الصفحة المدفوعات النقدية والإعانات والدعم الذي تقدمه الحكومة اليابانية، مقسّمة إلى: ما حُسم ويُطبَّق، وما في مشروع قانون أمام البرلمان، وما تدرسه الحكومة، وما لم يُحسم، وما انتهى. ولكل بند المبلغ ومن يستحقه ومتى وكيف يُصرف ومصادره ويوم مراجعته.",
         "باختصار: حتى نوفمبر 2026 لم يُتخذ قرار بأي دفعة نقدية موحدة للجميع. المطبَّق الآن هو خصم على فواتير الكهرباء وغاز المدن، ودعم للبنزين وأنواع الوقود الأخرى، وخفض لضريبة الدخل يُسوّى في التسوية الضريبية آخر العام؛ أما المدفوعات النقدية فتأتي أساسًا من البلديات كلٌّ على حدة. والدفعة النقدية الجديدة للحكومة، أي دفعة تخفيف العبء عن العاملين، واردة في مشروع قانون يناقشه مجلس المستشارين الآن.[17][1][7]"
@@ -64971,7 +65095,7 @@ module.exports = {
       },
       "openH": "ما لم يُحسم بعد",
       "open": [
-        "هل يُقرّ مشروع قانون دفعة تخفيف العبء عن العاملين، والمبالغ وحدود الدخل النهائية (بمرسوم حكومي). وكانت المعارضة قررت منذ 24 نوفمبر عدم المشاركة في المداولات في الوقت الحالي، لكن الجلسة العامة رفضت في 27 نوفمبر مشروع قرار اللوم ضد وزير التعليم بأغلبية 124 صوتًا مقابل 120، وتعتزم الأغلبية الحاكمة مطالبة المعارضة باستئناف المداولات سريعًا. ولم يُعلن موعد للتصويت. وتنتهي الدورة البرلمانية في 12 ديسمبر، ولم يُقرَّر تمديدها. واستأنفت اللجنة الخاصة عملها في 2 ديسمبر، بعد أن اتفق مسؤولا الشؤون البرلمانية في الحزب الليبرالي الديمقراطي والحزب الدستوري الديمقراطي في مجلس المستشارين على ذلك في 27 نوفمبر (ورفضت المعارضة اقتراح الأغلبية الحاكمة الاستئناف في 30 نوفمبر). وفي 4 ديسمبر اتفقا على عقد جلسة بحضور رئيسة الوزراء تاكايتشي في 7 ديسمبر: 6 ساعات من الأسئلة، منها 3 ساعات مع رئيسة الوزراء. وحتى 5 ديسمبر لم يُحدَّد موعد للتصويت. وقد عُقدت نحو 12 ساعة من الأسئلة حتى الآن، وتفيد التقارير بأن الأغلبية الحاكمة تدرس تمديد الدورة، ولم يُقرَّر ذلك.[7][26][28][31][9][32][33][34][38][39]",
+        "هل يُقرّ مشروع قانون دفعة تخفيف العبء عن العاملين، والمبالغ وحدود الدخل النهائية (بمرسوم حكومي). وكانت المعارضة قررت منذ 24 نوفمبر عدم المشاركة في المداولات في الوقت الحالي، لكن الجلسة العامة رفضت في 27 نوفمبر مشروع قرار اللوم ضد وزير التعليم بأغلبية 124 صوتًا مقابل 120، وتعتزم الأغلبية الحاكمة مطالبة المعارضة باستئناف المداولات سريعًا. ولم يُعلن موعد للتصويت. وتنتهي الدورة البرلمانية في 12 ديسمبر، ولم يُقرَّر تمديدها. واستأنفت اللجنة الخاصة عملها في 2 ديسمبر، بعد أن اتفق مسؤولا الشؤون البرلمانية في الحزب الليبرالي الديمقراطي والحزب الدستوري الديمقراطي في مجلس المستشارين على ذلك في 27 نوفمبر (ورفضت المعارضة اقتراح الأغلبية الحاكمة الاستئناف في 30 نوفمبر). وفي 4 ديسمبر اتفقا على عقد جلسة بحضور رئيسة الوزراء تاكايتشي في 7 ديسمبر: 6 ساعات من الأسئلة، منها 3 ساعات مع رئيسة الوزراء. وحتى 5 ديسمبر لم يكن قد حُدِّد موعد للتصويت. وأفادت وكالة جيجي برس في 6 ديسمبر بأن الأغلبية الحاكمة تستهدف إقرار مشروع القانون في الجلسة العامة لمجلس المستشارين في 11 ديسمبر، وبأن الأسئلة الموجهة إلى الحكومة ستبلغ 26 ساعة بعد انتهاء جلسة 7 ديسمبر (6 ساعات؛ وكانت نحو 12 ساعة حتى 27 نوفمبر)، وبأن الأغلبية الحاكمة تنقصها 4 مقاعد للوصول إلى الأغلبية في مجلس المستشارين.[40] وتفيد التقارير بأنها تدرس أيضًا تمديد الدورة نحو أسبوع، بينما نفى مسؤول الشؤون البرلمانية في الحزب الليبرالي الديمقراطي في مجلس المستشارين الحاجة إلى ذلك، ولم يُقرَّر أي تمديد. أما ما قيل في جلسة 7 ديسمبر فلم يتسنَّ التأكد منه وقت هذا التحديث.[7][26][28][31][9][32][33][34][38][39]",
         "الدعم لاستهلاك الكهرباء والغاز في مارس 2027. وقالت رئيسة الوزراء إن الحكومة «ستدرس الاستجابة بعد تقدير الأوضاع بعناية».[12]",
         "متى ينتهي دعم الوقود. في ديسمبر يرتفع السعر المرجعي إلى 172 ين في اليوم 3، و174 ين في اليوم 10، و175 ين في اليوم 17 (وهو الآن 170 ين)، لكن لم يُعلن موعد للانتهاء.[12][13][30]",
         "تصميم الائتمان الضريبي القابل للاسترداد، الذي تريد الحكومة تطبيقه في السنة المالية 2029.[18]"
@@ -65017,8 +65141,8 @@ module.exports = {
         {
           "id": "fuel",
           "name": "دعم البنزين والديزل",
-          "gist": "أُلغيت النسبة المؤقتة لضريبة البنزين في نهاية 2025. والدعم الآن 27.3 ين للتر، ويُقلَّص تدريجيًا من ديسمبر.",
-          "amount": "منذ 26 نوفمبر يبلغ الدعم 27.3 ين للتر للبنزين والديزل والكيروسين وزيت الوقود الثقيل، و21.8 ين لوقود الطائرات (وكان منذ 19 نوفمبر 29.6 و23.6 ين). وبمعزل عن ذلك، أُلغيت النسبة المؤقتة لضريبة البنزين (25.1 ين للتر) في 31 ديسمبر 2025.[13][14]",
+          "gist": "أُلغيت النسبة المؤقتة لضريبة البنزين في نهاية 2025. والدعم الآن 24.2 ين للتر، ويُقلَّص تدريجيًا من ديسمبر.",
+          "amount": "منذ 3 ديسمبر يبلغ الدعم 24.2 ين للتر للبنزين والديزل والكيروسين وزيت الوقود الثقيل، و19.3 ين لوقود الطائرات (وكان منذ 26 نوفمبر 27.3 و21.8 ين، ومنذ 19 نوفمبر 29.6 و23.6 ين). وبمعزل عن ذلك، أُلغيت النسبة المؤقتة لضريبة البنزين (25.1 ين للتر) في 31 ديسمبر 2025.[13][14]",
           "who": "كل من يشتري الوقود. وهو ليس دفعة نقدية: يذهب الدعم إلى تجار الجملة لكبح الأسعار في المحطات.[13]",
           "when": "بدأ الإجراء الحالي في 19 مارس 2026. ومن ديسمبر يتقلص الدعم، والخطة الأساسية رفع السعر المرجعي 5 ين شهريًا حتى الربيع. وفي ديسمبر يرتفع السعر المرجعي، وهو الآن 170 ين، إلى 172 ين في اليوم 3، و174 ين في اليوم 10، و175 ين في اليوم 17. ولم يُعلن موعد للانتهاء.[12][13][30]",
           "how": "لا شيء يلزم فعله."
@@ -65192,6 +65316,12 @@ module.exports = {
           "reported"
         ],
         [
+          "2026-12-06",
+          "6 ديسمبر 2026",
+          "أفادت وكالة جيجي برس بأن الأغلبية الحاكمة تستهدف إقرار مشروع القانون في الجلسة العامة لمجلس المستشارين في 11 ديسمبر، وبأن الأسئلة الموجهة إلى الحكومة ستبلغ 26 ساعة بعد جلسة 7 ديسمبر، وبأنها تدرس تمديد الدورة نحو أسبوع (ونفى مسؤول الشؤون البرلمانية في الحزب الليبرالي الديمقراطي في مجلس المستشارين الحاجة إلى ذلك).[40]",
+          "reported"
+        ],
+        [
           "2026-12-07",
           "7 ديسمبر 2026",
           "جلسة للجنة الخاصة في مجلس المستشارين بحضور رئيسة الوزراء تاكايتشي (اتُّفق عليها في 4 ديسمبر: 6 ساعات من الأسئلة، منها 3 مع رئيسة الوزراء)؛ وبحسب وكالة جيجي يُتوقع أن تشرح خطة الدفعة فيها.[39][36]",
@@ -65238,7 +65368,7 @@ module.exports = {
         ],
         [
           "متى يُقرّ مشروع قانون دفعة تخفيف العبء عن العاملين؟",
-          "لا يُعرف بعد. فهو أمام لجنة خاصة في مجلس المستشارين. وكانت المعارضة قررت منذ 24 نوفمبر عدم المشاركة في المداولات في الوقت الحالي، لكن الجلسة العامة رفضت في 27 نوفمبر مشروع قرار اللوم ضد وزير التعليم بأغلبية 124 صوتًا مقابل 120، وتعتزم الأغلبية الحاكمة مطالبة المعارضة باستئناف المداولات سريعًا. وحتى 27 نوفمبر لم يُعلن موعد للتصويت. وتنتهي الدورة في 12 ديسمبر، ولم يُقرَّر تمديدها. واستأنفت اللجنة الخاصة عملها في 2 ديسمبر، بعد أن اتفق مسؤولا الشؤون البرلمانية في الحزب الليبرالي الديمقراطي والحزب الدستوري الديمقراطي في مجلس المستشارين على ذلك في 27 نوفمبر (ورفضت المعارضة اقتراح الأغلبية الحاكمة الاستئناف في 30 نوفمبر). وفي 4 ديسمبر اتفقا على عقد جلسة بحضور رئيسة الوزراء تاكايتشي في 7 ديسمبر: 6 ساعات من الأسئلة، منها 3 ساعات مع رئيسة الوزراء. وحتى 5 ديسمبر لم يُحدَّد موعد للتصويت. وقد عُقدت نحو 12 ساعة من الأسئلة حتى الآن، وتفيد التقارير بأن الأغلبية الحاكمة تدرس تمديد الدورة، ولم يُقرَّر ذلك.[26][28][31][9][32][33][34][38][39]"
+          "لا يُعرف بعد. فهو أمام لجنة خاصة في مجلس المستشارين. وكانت المعارضة قررت منذ 24 نوفمبر عدم المشاركة في المداولات في الوقت الحالي، لكن الجلسة العامة رفضت في 27 نوفمبر مشروع قرار اللوم ضد وزير التعليم بأغلبية 124 صوتًا مقابل 120، وتعتزم الأغلبية الحاكمة مطالبة المعارضة باستئناف المداولات سريعًا. وحتى 27 نوفمبر لم يُعلن موعد للتصويت. وتنتهي الدورة في 12 ديسمبر، ولم يُقرَّر تمديدها. واستأنفت اللجنة الخاصة عملها في 2 ديسمبر، بعد أن اتفق مسؤولا الشؤون البرلمانية في الحزب الليبرالي الديمقراطي والحزب الدستوري الديمقراطي في مجلس المستشارين على ذلك في 27 نوفمبر (ورفضت المعارضة اقتراح الأغلبية الحاكمة الاستئناف في 30 نوفمبر). وفي 4 ديسمبر اتفقا على عقد جلسة بحضور رئيسة الوزراء تاكايتشي في 7 ديسمبر: 6 ساعات من الأسئلة، منها 3 ساعات مع رئيسة الوزراء. وحتى 5 ديسمبر لم يكن قد حُدِّد موعد للتصويت. وأفادت وكالة جيجي برس في 6 ديسمبر بأن الأغلبية الحاكمة تستهدف إقرار مشروع القانون في الجلسة العامة لمجلس المستشارين في 11 ديسمبر، وبأن الأسئلة الموجهة إلى الحكومة ستبلغ 26 ساعة بعد انتهاء جلسة 7 ديسمبر (6 ساعات؛ وكانت نحو 12 ساعة حتى 27 نوفمبر)، وبأن الأغلبية الحاكمة تنقصها 4 مقاعد للوصول إلى الأغلبية في مجلس المستشارين.[40] وتفيد التقارير بأنها تدرس أيضًا تمديد الدورة نحو أسبوع، بينما نفى مسؤول الشؤون البرلمانية في الحزب الليبرالي الديمقراطي في مجلس المستشارين الحاجة إلى ذلك، ولم يُقرَّر أي تمديد. أما ما قيل في جلسة 7 ديسمبر فلم يتسنَّ التأكد منه وقت هذا التحديث.[26][28][31][9][32][33][34][38][39]"
         ],
         [
           "هل هناك دفعة للأسر المعفاة من ضريبة السكان؟",
