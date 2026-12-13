@@ -80,14 +80,14 @@ module.exports = {
     },
     {
       "id": "circles",
-      "name": "Circles（Gnosis App）",
-      "nameEn": "Circles (Gnosis App)",
+      "name": "Circles App（旧Gnosis App）",
+      "nameEn": "Circles App (formerly Gnosis App)",
       "cat": "crypto-bi",
       "type": "loop",
       "global": true,
       "inviteOnly": true,
       "ease": 3,
-      "official": "https://app.gnosis.io/",
+      "official": "https://getcircles.one/",
       "code": "",
       "ref": "https://app.getcircles.one/referral/0x3386416948f74abf4a45d0a9f1264cd2ffd24191dddfdaa8d0d255d0d8d41fa0?utm_campaign=referral",
       "added": "2026-10-23",
@@ -104,45 +104,45 @@ module.exports = {
       ],
       "ja": {
         "gain": "1時間に1 CRC（1日24 CRC）",
-        "note": "Gnosisが手がける、一人ひとりが自分の通貨を発行するしくみ。2025年5月にCircles 2.0が公開され、2026年6月にはGnosis AppがCircles中心に作り直された。このサイトの紹介リンクから登録すると、招待を受けた状態で参加できる",
-        "need": "Gnosis Appで登録し、既存のCirclesメンバーから招待を受ける。招待する側が96 CRCを払い、招待された側は歓迎ボーナスとして48 CRCを受け取る",
-        "caution": "招待してくれるメンバーがいないと始められない。CRCの市場価格や換金方法は確認できていない。Gnosis AppはGnosis Ltdから独立した会社に移る予定と発表されていて、内容が変わることがある"
+        "note": "誰もが自分の通貨を発行するしくみ。2025年5月にCircles 2.0公開。2026年6月にGnosis AppをCircles中心に刷新し、8月にGnosis Ltdからの独立が承認され、今はCircles App。Gnosisが支援、登録者2.5万人以上。紹介リンク経由なら招待付きで参加できる",
+        "need": "Circles App（旧Gnosis App）で登録し、既存のCirclesメンバーから招待を受ける。招待する側が96 CRCを払い、招待された側は歓迎ボーナスとして48 CRCを受け取る",
+        "caution": "招待してくれるメンバーがいないと始められない。CRCの市場価格や換金方法は確認できていない。アプリはGnosis Ltdから独立した会社に移ることが決まっていて、内容が変わることがある"
       },
       "en": {
         "gain": "1 CRC per hour (24 per day)",
-        "note": "A Gnosis project where every person issues their own currency. Circles 2.0 launched in May 2025, and in June 2026 the Gnosis App was rebuilt around Circles. Signing up through this site’s referral link lets you join with an invitation",
-        "need": "Sign up in the Gnosis App and get invited by an existing Circles member. The inviter pays 96 CRC and the newcomer gets 48 CRC as a welcome bonus",
-        "caution": "You can’t start without a member to invite you. CRC’s market price and ways to cash out are not confirmed. Gnosis has announced plans to spin the Gnosis App out of Gnosis Ltd into a separate company, so details may change"
+        "note": "A Gnosis project where every person issues their own currency. Circles 2.0 launched in May 2025, and in June 2026 the Gnosis App was rebuilt around Circles. In August 2026 a GnosisDAO vote (GIP-152) approved spinning the app out of Gnosis Ltd into an independent company, and it is now called Circles App. It is still backed by Gnosis, and its site says 25,000+ people have registered. Signing up through this site’s referral link lets you join with an invitation",
+        "need": "Sign up in the Circles App (formerly Gnosis App) and get invited by an existing Circles member. The inviter pays 96 CRC and the newcomer gets 48 CRC as a welcome bonus",
+        "caution": "You can’t start without a member to invite you. CRC’s market price and ways to cash out are not confirmed. The app is being spun out of Gnosis Ltd into an independent company, so details may change"
       },
       "zh": {
         "gain": "每小时 1 CRC（每天 24 CRC）",
-        "note": "由 Gnosis 推出、每个人发行自己货币的机制。Circles 2.0 于 2025 年 5 月上线，2026 年 6 月 Gnosis App 围绕 Circles 进行了重建。通过本站的推荐链接注册，即可以受邀身份加入",
-        "need": "在 Gnosis App 注册，并接受现有 Circles 成员的邀请。邀请人支付 96 CRC，被邀请人获得 48 CRC 欢迎奖励",
-        "caution": "没有成员邀请就无法开始。CRC 的市场价格和兑现方式尚未确认。Gnosis 已宣布计划将 Gnosis App 从 Gnosis Ltd 分拆为独立公司，内容可能会有变化"
+        "note": "由 Gnosis 推出、每个人发行自己货币的机制。Circles 2.0 于 2025 年 5 月上线，2026 年 6 月 Gnosis App 围绕 Circles 进行了重建。2026 年 8 月，GnosisDAO 投票（GIP-152）批准将该应用从 Gnosis Ltd 分拆为独立公司，现已更名为 Circles App。Gnosis 仍在支持，官网显示注册人数超过 25,000。通过本站的推荐链接注册，即可以受邀身份加入",
+        "need": "在 Circles App（原 Gnosis App）注册，并接受现有 Circles 成员的邀请。邀请人支付 96 CRC，被邀请人获得 48 CRC 欢迎奖励",
+        "caution": "没有成员邀请就无法开始。CRC 的市场价格和兑现方式尚未确认。该应用正从 Gnosis Ltd 分拆为独立公司，内容可能会有变化"
       },
       "hi": {
         "gain": "हर घंटे 1 CRC (रोज़ 24 CRC)",
-        "note": "Gnosis का एक प्रोजेक्ट जिसमें हर व्यक्ति अपनी खुद की करेंसी जारी करता है। Circles 2.0 मई 2025 में लॉन्च हुआ, और जून 2026 में Gnosis App को Circles के इर्द-गिर्द नए सिरे से बनाया गया। इस साइट के रेफ़रल लिंक से साइन अप करने पर आप इनवाइट के साथ जुड़ सकते हैं",
-        "need": "Gnosis App में साइन अप करें और किसी मौजूदा Circles सदस्य से इनवाइट पाएँ। इनवाइट करने वाला 96 CRC देता है और नए सदस्य को वेलकम बोनस के रूप में 48 CRC मिलते हैं",
-        "caution": "इनवाइट करने वाले सदस्य के बिना शुरू नहीं कर सकते। CRC की बाज़ार कीमत और उसे नकद में बदलने के तरीके की पुष्टि नहीं हुई है। Gnosis ने Gnosis App को Gnosis Ltd से अलग कंपनी बनाने की योजना घोषित की है, इसलिए चीज़ें बदल सकती हैं"
+        "note": "Gnosis का एक प्रोजेक्ट जिसमें हर व्यक्ति अपनी खुद की करेंसी जारी करता है। Circles 2.0 मई 2025 में लॉन्च हुआ, और जून 2026 में Gnosis App को Circles के इर्द-गिर्द नए सिरे से बनाया गया। अगस्त 2026 में GnosisDAO के वोट (GIP-152) ने ऐप को Gnosis Ltd से अलग करके स्वतंत्र कंपनी बनाने को मंज़ूरी दी, और अब इसका नाम Circles App है। Gnosis अब भी इसका समर्थन करता है, और इसकी साइट के मुताबिक 25,000+ लोग रजिस्टर हैं। इस साइट के रेफ़रल लिंक से साइन अप करने पर आप इनवाइट के साथ जुड़ सकते हैं",
+        "need": "Circles App (पहले Gnosis App) में साइन अप करें और किसी मौजूदा Circles सदस्य से इनवाइट पाएँ। इनवाइट करने वाला 96 CRC देता है और नए सदस्य को वेलकम बोनस के रूप में 48 CRC मिलते हैं",
+        "caution": "इनवाइट करने वाले सदस्य के बिना शुरू नहीं कर सकते। CRC की बाज़ार कीमत और उसे नकद में बदलने के तरीके की पुष्टि नहीं हुई है। ऐप को Gnosis Ltd से अलग करके स्वतंत्र कंपनी बनाया जा रहा है, इसलिए चीज़ें बदल सकती हैं"
       },
       "es": {
         "gain": "1 CRC por hora (24 al día)",
-        "note": "Un proyecto de Gnosis en el que cada persona emite su propia moneda. Circles 2.0 se lanzó en mayo de 2025, y en junio de 2026 la Gnosis App se rehízo en torno a Circles. Si te registras con el enlace de referido de esta web, entras con una invitación",
-        "need": "Regístrate en la Gnosis App y consigue una invitación de un miembro de Circles. Quien invita paga 96 CRC y la persona invitada recibe 48 CRC de bienvenida",
-        "caution": "No puedes empezar sin un miembro que te invite. No están confirmados el precio de mercado del CRC ni cómo convertirlo en dinero. Gnosis ha anunciado que separará la Gnosis App de Gnosis Ltd en una empresa independiente, así que los detalles pueden cambiar"
+        "note": "Un proyecto de Gnosis en el que cada persona emite su propia moneda. Circles 2.0 se lanzó en mayo de 2025, y en junio de 2026 la Gnosis App se rehízo en torno a Circles. En agosto de 2026 una votación de GnosisDAO (GIP-152) aprobó separar la app de Gnosis Ltd en una empresa independiente, y ahora se llama Circles App. Sigue respaldada por Gnosis y su web indica más de 25.000 personas registradas. Si te registras con el enlace de referido de esta web, entras con una invitación",
+        "need": "Regístrate en la Circles App (antes Gnosis App) y consigue una invitación de un miembro de Circles. Quien invita paga 96 CRC y la persona invitada recibe 48 CRC de bienvenida",
+        "caution": "No puedes empezar sin un miembro que te invite. No están confirmados el precio de mercado del CRC ni cómo convertirlo en dinero. La app se está separando de Gnosis Ltd en una empresa independiente, así que los detalles pueden cambiar"
       },
       "de": {
         "gain": "1 CRC pro Stunde (24 pro Tag)",
-        "note": "Ein Projekt von Gnosis, bei dem jede Person ihre eigene Währung ausgibt. Circles 2.0 startete im Mai 2025, und im Juni 2026 wurde die Gnosis App rund um Circles neu gebaut. Wer sich über den Empfehlungslink dieser Seite anmeldet, steigt mit einer Einladung ein",
-        "need": "In der Gnosis App anmelden und von einem bestehenden Circles-Mitglied eingeladen werden. Wer einlädt, zahlt 96 CRC, und Neue bekommen 48 CRC als Willkommensbonus",
-        "caution": "Ohne ein Mitglied, das dich einlädt, kannst du nicht starten. Marktkurs von CRC und Auszahlungswege sind nicht bestätigt. Gnosis hat angekündigt, die Gnosis App aus der Gnosis Ltd in ein eigenes Unternehmen auszugliedern, daher kann sich einiges ändern"
+        "note": "Ein Projekt von Gnosis, bei dem jede Person ihre eigene Währung ausgibt. Circles 2.0 startete im Mai 2025, und im Juni 2026 wurde die Gnosis App rund um Circles neu gebaut. Im August 2026 billigte eine Abstimmung der GnosisDAO (GIP-152), die App aus der Gnosis Ltd in ein unabhängiges Unternehmen auszugliedern; sie heißt jetzt Circles App. Gnosis unterstützt sie weiter, und laut ihrer Website sind über 25.000 Menschen registriert. Wer sich über den Empfehlungslink dieser Seite anmeldet, steigt mit einer Einladung ein",
+        "need": "In der Circles App (früher Gnosis App) anmelden und von einem bestehenden Circles-Mitglied eingeladen werden. Wer einlädt, zahlt 96 CRC, und Neue bekommen 48 CRC als Willkommensbonus",
+        "caution": "Ohne ein Mitglied, das dich einlädt, kannst du nicht starten. Marktkurs von CRC und Auszahlungswege sind nicht bestätigt. Die App wird aus der Gnosis Ltd in ein unabhängiges Unternehmen ausgegliedert, daher kann sich einiges ändern"
       },
       "ar": {
         "gain": "⁦1 CRC⁩ كل ساعة (⁦24 CRC⁩ يوميًا)",
-        "note": "مشروع من ⁦Gnosis⁩ يُصدر فيه كل شخص عملته الخاصة. أُطلق ⁦Circles 2.0⁩ في مايو 2025، وفي يونيو 2026 أُعيد بناء ⁦Gnosis App⁩ حول ⁦Circles⁩. التسجيل عبر رابط الإحالة في هذا الموقع يتيح لك الانضمام بدعوة",
-        "need": "سجّل في ⁦Gnosis App⁩ واحصل على دعوة من عضو حالي في ⁦Circles⁩. يدفع الداعي ⁦96 CRC⁩ ويحصل المدعو على ⁦48 CRC⁩ مكافأة ترحيب",
-        "caution": "لا يمكنك البدء دون عضو يدعوك. لم يتأكد سعر ⁦CRC⁩ في السوق ولا طرق تحويله إلى نقود. أعلنت ⁦Gnosis⁩ نيتها فصل ⁦Gnosis App⁩ عن ⁦Gnosis Ltd⁩ في شركة مستقلة، لذا قد تتغير التفاصيل"
+        "note": "مشروع من ⁦Gnosis⁩ يُصدر فيه كل شخص عملته الخاصة. أُطلق ⁦Circles 2.0⁩ في مايو 2025، وفي يونيو 2026 أُعيد بناء ⁦Gnosis App⁩ حول ⁦Circles⁩. وفي أغسطس 2026 وافق تصويت ⁦GnosisDAO⁩ (⁦GIP-152⁩) على فصل التطبيق عن ⁦Gnosis Ltd⁩ في شركة مستقلة، واسمه الآن ⁦Circles App⁩. لا تزال ⁦Gnosis⁩ تدعمه، ويذكر موقعه أن أكثر من 25,000 شخص سجّلوا. التسجيل عبر رابط الإحالة في هذا الموقع يتيح لك الانضمام بدعوة",
+        "need": "سجّل في ⁦Circles App⁩ (سابقًا ⁦Gnosis App⁩) واحصل على دعوة من عضو حالي في ⁦Circles⁩. يدفع الداعي ⁦96 CRC⁩ ويحصل المدعو على ⁦48 CRC⁩ مكافأة ترحيب",
+        "caution": "لا يمكنك البدء دون عضو يدعوك. لم يتأكد سعر ⁦CRC⁩ في السوق ولا طرق تحويله إلى نقود. يجري فصل التطبيق عن ⁦Gnosis Ltd⁩ في شركة مستقلة، لذا قد تتغير التفاصيل"
       }
     },
     {
@@ -2935,6 +2935,16 @@ module.exports = {
     }
   ],
   "NEWS": [
+    {
+      "date": "2026-12-13",
+      "ja": "Circles（Gnosis App）を新しい名前のCircles Appとして掲載",
+      "en": "Circles (Gnosis App) is now listed as Circles App, its new name",
+      "zh": "Circles（Gnosis App）现以新名称 Circles App 收录",
+      "hi": "Circles (Gnosis App) अब अपने नए नाम Circles App से दिखाया गया है",
+      "es": "Circles (Gnosis App) aparece ahora como Circles App, su nuevo nombre",
+      "ar": "أصبح ⁦Circles (Gnosis App)⁩ مدرجًا باسمه الجديد ⁦Circles App⁩",
+      "de": "Circles (Gnosis App) ist jetzt unter seinem neuen Namen Circles App gelistet"
+    },
     {
       "date": "2026-12-13",
       "ja": "Circles（Gnosis App）の紹介リンクを追加",
@@ -10472,13 +10482,13 @@ module.exports = {
       "region": "global",
       "svc": "circles",
       "desc": {
-        "ja": "一人ひとりが自分の通貨を少しずつ発行し、信頼でつながった人どうしで使うしくみ。Gnosisが手がけ、現在はGnosis Appから参加する（旧サイトはjoincircles.net）",
-        "en": "A system where every person slowly issues their own currency, used among people linked by trust. Built by Gnosis; you now join through the Gnosis App (the old site was joincircles.net)",
-        "zh": "每个人逐步发行自己的货币，并在相互信任的人之间使用的机制。由 Gnosis 打造，现在通过 Gnosis App 加入（旧网站为 joincircles.net）",
-        "hi": "ऐसी व्यवस्था जिसमें हर व्यक्ति धीरे-धीरे अपनी करेंसी जारी करता है और भरोसे से जुड़े लोगों में उसका इस्तेमाल होता है। Gnosis ने बनाया; अब Gnosis App से जुड़ते हैं (पुरानी साइट joincircles.net थी)",
-        "es": "Sistema en el que cada persona emite poco a poco su propia moneda, que se usa entre personas unidas por la confianza. Creado por Gnosis; ahora se entra a través de la Gnosis App (la web antigua era joincircles.net)",
-        "ar": "نظام يُصدر فيه كل شخص عملته الخاصة تدريجيًا، وتُستخدم بين أشخاص تربطهم الثقة. أنشأته ⁦Gnosis⁩، والانضمام اليوم عبر ⁦Gnosis App⁩ (الموقع القديم ⁦joincircles.net⁩)",
-        "de": "Ein System, in dem jede Person nach und nach ihre eigene Währung schöpft, die zwischen Menschen genutzt wird, die einander vertrauen. Entwickelt von Gnosis; heute steigt man über die Gnosis App ein (die alte Seite war joincircles.net)"
+        "ja": "一人ひとりが自分の通貨を少しずつ発行し、信頼でつながった人どうしで使うしくみ。Gnosisが手がけ、現在はCircles App（旧Gnosis App）から参加する（旧サイトはjoincircles.net）",
+        "en": "A system where every person slowly issues their own currency, used among people linked by trust. Built by Gnosis; you now join through the Circles App, formerly the Gnosis App (the old site was joincircles.net)",
+        "zh": "每个人逐步发行自己的货币，并在相互信任的人之间使用的机制。由 Gnosis 打造，现在通过 Circles App（原 Gnosis App）加入（旧网站为 joincircles.net）",
+        "hi": "ऐसी व्यवस्था जिसमें हर व्यक्ति धीरे-धीरे अपनी करेंसी जारी करता है और भरोसे से जुड़े लोगों में उसका इस्तेमाल होता है। Gnosis ने बनाया; अब Circles App (पहले Gnosis App) से जुड़ते हैं (पुरानी साइट joincircles.net थी)",
+        "es": "Sistema en el que cada persona emite poco a poco su propia moneda, que se usa entre personas unidas por la confianza. Creado por Gnosis; ahora se entra a través de la Circles App, antes Gnosis App (la web antigua era joincircles.net)",
+        "ar": "نظام يُصدر فيه كل شخص عملته الخاصة تدريجيًا، وتُستخدم بين أشخاص تربطهم الثقة. أنشأته ⁦Gnosis⁩، والانضمام اليوم عبر ⁦Circles App⁩ (سابقًا ⁦Gnosis App⁩) (الموقع القديم ⁦joincircles.net⁩)",
+        "de": "Ein System, in dem jede Person nach und nach ihre eigene Währung schöpft, die zwischen Menschen genutzt wird, die einander vertrauen. Entwickelt von Gnosis; heute steigt man über die Circles App (früher Gnosis App) ein (die alte Seite war joincircles.net)"
       }
     },
     {

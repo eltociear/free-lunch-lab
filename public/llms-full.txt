@@ -31,7 +31,7 @@ What you need: Face verification in the app
 
 Cautions: A security incident in May 2026 put its reserve under review. The daily amount is very small
 
-### Circles (Gnosis App)
+### Circles App (formerly Gnosis App)
 
 - Page: https://neteru-nyukin.eltociear.workers.dev/services/circles/
 - Category: Crypto basic income
@@ -41,16 +41,16 @@ Cautions: A security incident in May 2026 put its reserve under review. The dail
 - Verification: Web of trust / invites
 - Trust check: Cash out: Unverified; Market price: Unverified; Public operator: Yes
 - Last checked: 2026-12
-- Official URL: https://app.gnosis.io/
+- Official URL: https://getcircles.one/
 - Referral link (maintainer's own referral; not covered by the content license): https://app.getcircles.one/referral/0x3386416948f74abf4a45d0a9f1264cd2ffd24191dddfdaa8d0d255d0d8d41fa0?utm_campaign=referral
 
-A Gnosis project where every person issues their own currency. Circles 2.0 launched in May 2025, and in June 2026 the Gnosis App was rebuilt around Circles. Signing up through this site’s referral link lets you join with an invitation
+A Gnosis project where every person issues their own currency. Circles 2.0 launched in May 2025, and in June 2026 the Gnosis App was rebuilt around Circles. In August 2026 a GnosisDAO vote (GIP-152) approved spinning the app out of Gnosis Ltd into an independent company, and it is now called Circles App. It is still backed by Gnosis, and its site says 25,000+ people have registered. Signing up through this site’s referral link lets you join with an invitation
 
 What you get: 1 CRC per hour (24 per day)
 
-What you need: Sign up in the Gnosis App and get invited by an existing Circles member. The inviter pays 96 CRC and the newcomer gets 48 CRC as a welcome bonus
+What you need: Sign up in the Circles App (formerly Gnosis App) and get invited by an existing Circles member. The inviter pays 96 CRC and the newcomer gets 48 CRC as a welcome bonus
 
-Cautions: You can’t start without a member to invite you. CRC’s market price and ways to cash out are not confirmed. Gnosis has announced plans to spin the Gnosis App out of Gnosis Ltd into a separate company, so details may change
+Cautions: You can’t start without a member to invite you. CRC’s market price and ways to cash out are not confirmed. The app is being spun out of Gnosis Ltd into an independent company, so details may change
 
 ### ME Pass
 
@@ -4492,7 +4492,7 @@ The original Circles UBI contracts (v1): each person has a personal currency, mi
 - Language: TypeScript
 - License: MIT
 - Stars: 20
-- Last commit: 2026-10-15
+- Last commit: 2026-12-09
 - Service page: https://neteru-nyukin.eltociear.workers.dev/services/gooddollar/
 
 GoodDollar’s smart contracts (version 2): the G$ token, the reserve funded by staking yield, and the daily UBI claim
@@ -4817,8 +4817,8 @@ Web app for Idena at app.idena.io: take part in validation sessions and manage y
 - Group: Apps & wallets
 - Language: TypeScript
 - License: MIT (LICENSE)
-- Stars: 167
-- Last commit: 2026-12-05
+- Stars: 168
+- Last commit: 2026-12-12
 
 Code of the NGO Social Income, which turns donations into an unconditional basic income paid to mobile phones in the Global South (Sierra Leone); the repository holds the website, admin tools and the recipient app
 
@@ -4841,7 +4841,7 @@ Scripts that ran Steem Basic Income (SBI) on the Steem blockchain: sponsors boug
 - Language: Rust
 - License: MIT
 - Stars: 44
-- Last commit: 2026-12-04
+- Last commit: 2026-12-11
 
 Core protocol and developer docs for World ID, the anonymous proof of personhood from World (formerly Worldcoin)
 
@@ -4906,8 +4906,8 @@ Reference mobile app for BrightID: people connect with others they know, and ana
 - Group: Simulators & research
 - Language: Python
 - License: AGPL-3.0
-- Stars: 181
-- Last commit: 2026-12-04
+- Stars: 184
+- Last commit: 2026-12-13
 
 Rules engine for the US tax and benefit system, used to model the cost and poverty impact of UBI and other reforms
 
@@ -4917,8 +4917,8 @@ Rules engine for the US tax and benefit system, used to model the cost and pover
 - Group: Simulators & research
 - Language: Python
 - License: AGPL-3.0
-- Stars: 53
-- Last commit: 2026-12-01
+- Stars: 54
+- Last commit: 2026-12-12
 
 Microsimulation model of the UK tax and benefit system, including the UBI Center’s basic income parameters, used to estimate the cost and poverty impact of UBI proposals
 
@@ -4939,7 +4939,7 @@ Code that reproduces UBI Center’s Blank Slate UBI report for the UK: it search
 - Group: Simulators & research
 - Language: Python
 - License: CC0-1.0 (LICENSE)
-- Stars: 326
+- Stars: 329
 - Last commit: 2026-11-22
 
 Microsimulation model of US federal income and payroll taxes, with built-in UBI parameters (such as UBI_u18 for children) for estimating the cost and distributional effects of a basic income
@@ -4961,7 +4961,7 @@ UBI analyses from the Policy Simulation Library, including the code behind an AE
 - Group: Simulators & research
 - Language: Python
 - License: AGPL-3.0
-- Stars: 253
+- Stars: 254
 - Last commit: 2026-11-30
 
 Open engine for writing tax and benefit rules as code; country models built on it are used to simulate basic income schemes
@@ -5464,7 +5464,7 @@ Scoring (out of 100): Cash-out (can it become cash, e-money or gift cards?): yes
 33. [Perceptron Network (formerly BlockMesh)](https://neteru-nyukin.eltociear.workers.dev/services/perceptron/): 38/100
 34. [InterLink](https://neteru-nyukin.eltociear.workers.dev/services/interlink/): 36/100
 35. [KABU&](https://neteru-nyukin.eltociear.workers.dev/services/kabuand/): 36/100
-36. [Circles (Gnosis App)](https://neteru-nyukin.eltociear.workers.dev/services/circles/): 29/100
+36. [Circles App (formerly Gnosis App)](https://neteru-nyukin.eltociear.workers.dev/services/circles/): 29/100
 37. [BioMatrix](https://neteru-nyukin.eltociear.workers.dev/services/biomatrix/): 27/100
 38. [Delta Kim](https://neteru-nyukin.eltociear.workers.dev/services/deltakim/): 24/100
 39. [Mining Machine ($ORE)](https://neteru-nyukin.eltociear.workers.dev/services/miningmachine/): 24/100

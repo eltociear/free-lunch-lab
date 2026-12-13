@@ -4008,8 +4008,10 @@ function newsLink(n, lang) {
   if (/graveyard/i.test(en)) return graveAbs(lang);
   if (/organizations/i.test(en)) return orgAbs(lang);
   if (/German version/i.test(en)) return abs('de');
+  // 改名したサービスは nameEn の「(formerly 旧名)」でも古い更新履歴から辿れるようにする
+  const formerly = x => ((x.nameEn || '').match(/\(formerly ([^)]+)\)/) || [])[1];
   const svc = live.slice().sort((a, b) => (b.nameEn || b.name).length - (a.nameEn || a.name).length)
-    .find(x => en.includes((x.nameEn || x.name).split(' (')[0]) || en.includes(x.name.split('（')[0]));
+    .find(x => en.includes((x.nameEn || x.name).split(' (')[0]) || en.includes(x.name.split('（')[0]) || (formerly(x) && en.includes(formerly(x))));
   if (svc) return svcAbs(lang, svc);
   return abs(lang);
 }
