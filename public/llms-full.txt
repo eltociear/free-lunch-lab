@@ -4,7 +4,7 @@
 
 - Referral links: some sign-up links are the maintainer's referral links. They are marked in the data (`referral` in services.json) and labelled "Referral link" below; official URLs are always given too.
 - License: content is CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), referral links excluded.
-- Data last checked: 2026-11
+- Data last checked: 2026-12
 - Short index: https://neteru-nyukin.eltociear.workers.dev/llms.txt
 - About, editorial policy, how to cite and corrections: https://neteru-nyukin.eltociear.workers.dev/about/
 
@@ -40,10 +40,11 @@ Cautions: A security incident in May 2026 put its reserve under review. The dail
 - Sign-up: invite only (needs an invitation, code or approval from an existing member)
 - Verification: Web of trust / invites
 - Trust check: Cash out: Unverified; Market price: Unverified; Public operator: Yes
-- Last checked: 2026-10
+- Last checked: 2026-12
 - Official URL: https://app.gnosis.io/
+- Referral link (maintainer's own referral; not covered by the content license): https://app.getcircles.one/referral/0x3386416948f74abf4a45d0a9f1264cd2ffd24191dddfdaa8d0d255d0d8d41fa0?utm_campaign=referral
 
-A Gnosis project where every person issues their own currency. Circles 2.0 launched in May 2025, and in June 2026 the Gnosis App was rebuilt around Circles. This site has no referral link for it yet
+A Gnosis project where every person issues their own currency. Circles 2.0 launched in May 2025, and in June 2026 the Gnosis App was rebuilt around Circles. Signing up through this site’s referral link lets you join with an invitation
 
 What you get: 1 CRC per hour (24 per day)
 
@@ -4458,7 +4459,7 @@ Sources:
 
 ## Open-source projects
 
-The code behind basic income that anyone can read, run or improve: protocols that issue a UBI, the wallets used to claim it, proof-of-personhood systems and simulators that estimate what a basic income would cost. Stars and last commit dates are fetched from GitHub and GitLab when the site is built, and projects with no commit in over 12 months are marked dormant. Metadata fetched on 2026-12-05. Page: https://neteru-nyukin.eltociear.workers.dev/open-source/
+The code behind basic income that anyone can read, run or improve: protocols that issue a UBI, the wallets used to claim it, proof-of-personhood systems and simulators that estimate what a basic income would cost. Stars and last commit dates are fetched from GitHub and GitLab when the site is built, and projects with no commit in over 12 months are marked dormant. Metadata fetched on 2026-12-13. Page: https://neteru-nyukin.eltociear.workers.dev/open-source/
 
 ### Circles v2 contracts
 
@@ -4466,7 +4467,7 @@ The code behind basic income that anyone can read, run or improve: protocols tha
 - Group: Protocols
 - Language: Solidity
 - License: AGPL-3.0
-- Stars: 12
+- Stars: 13
 - Last commit: 2026-03-05
 - Service page: https://neteru-nyukin.eltociear.workers.dev/services/circles/
 
@@ -4528,7 +4529,7 @@ GoodDollar’s first smart contracts (v1), built on DAOstack: the G$ token and t
 - Language: Rust
 - License: AGPL-3.0
 - Stars: 10
-- Last commit: 2026-12-02
+- Last commit: 2026-12-07
 - Service page: https://neteru-nyukin.eltociear.workers.dev/services/g1/
 
 Node software for the Ğ1 libre currency, rebuilt on Substrate: every member of its web of trust creates a universal dividend each day
@@ -4563,7 +4564,7 @@ Early open protocol (2010–2012, built on OpenPGP) for currencies that pay ever
 - Language: TypeScript
 - License: Apache-2.0
 - Stars: 10
-- Last commit: 2026-12-04
+- Last commit: 2026-12-12
 - Service page: https://neteru-nyukin.eltociear.workers.dev/services/gradido/
 
 Server, web wallet and admin tools for Gradido, which creates money for each person as an “active basic income” for contributing to the community
@@ -4574,7 +4575,7 @@ Server, web wallet and admin tools for Gradido, which creates money for each per
 - Group: Protocols
 - Language: Go
 - License: LGPL-3.0
-- Stars: 151
+- Stars: 150
 - Last commit: 2025-12-22
 - Service page: https://neteru-nyukin.eltociear.workers.dev/services/idena/
 
@@ -4620,7 +4621,7 @@ Runtime of Encointer’s common-good parachain on Kusama, the chain where its co
 - Language: JavaScript
 - License: AGPL-3.0
 - Stars: 350
-- Last commit: 2026-12-04
+- Last commit: 2026-12-09
 
 End-to-end encrypted app for a peer-to-peer basic income: friends pledge money each month so that everyone in the group stays above an agreed minimum
 
@@ -4641,7 +4642,7 @@ Experimental new UBI chain from Democracy Earth, started in June 2026: personhoo
 - Group: Protocols
 - Language: TypeScript
 - License: ISC (package.json)
-- Stars: 231
+- Stars: 230
 - Last commit: 2022-04-18 (dormant: no commits in over 12 months)
 
 The original $UBI token for Proof of Humanity: an ERC-20 that streams newly minted UBI to every registered human
@@ -4722,7 +4723,7 @@ Web wallet and mobile client for the original Circles (v1) at circles.garden: si
 - Language: Dart
 - License: AGPL-3.0
 - Stars: 8
-- Last commit: 2026-11-28
+- Last commit: 2026-12-12
 - Service page: https://neteru-nyukin.eltociear.workers.dev/services/g1/
 
 Mobile wallet for Ğ1, built with Flutter, for sending and receiving the libre currency on Duniter v2s

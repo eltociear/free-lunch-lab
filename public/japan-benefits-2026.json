@@ -7,7 +7,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "about": "Figures behind the roundup of Japan's national cash benefits and subsidies, /guides/japan-benefits-2026/. Each fact gives its value, the benefit it belongs to (item), the date or period it refers to, its status (running: decided and running; bill: in a bill before the Diet; considering: the government says it is considering it; reported: reported by the press only; none: not decided or not planned; ended), the source URL with its name in Japanese and English, and the day it was checked. Facts shared with the Worker Burden Relief Payment page name the fact in worker-relief-2026.json under 'wrp' and have the same value and source. build.js checks that every language of the page carries the digits listed under 'digits' (any one of the alternatives in each nested list).",
   "page": "guides/japan-benefits-2026/",
-  "retrieved": "2026-12-05",
+  "retrieved": "2026-12-07",
   "facts": [
     {
       "id": "wrpMaxPerWorker",
@@ -281,18 +281,60 @@
       "value": "2026-12-12",
       "unit": "date",
       "status": "none",
-      "date": "2026-11-29",
-      "note": "69-day session to 12 December; no extension decided in the reports of 29 Nov (Jiji Press and Yomiuri Shimbun report that the ruling side is considering one; nothing found on 30 Nov)",
-      "source": "https://www.shugiin.go.jp/",
+      "date": "2026-12-06",
+      "note": "69-day session to 12 December; no extension decided as of 6 Dec (Jiji Press, 6 Dec: the ruling side has an extension of about one week in view; the LDP's Diet affairs chief in the House of Councillors denied one was needed)",
+      "source": "https://news.yahoo.co.jp/articles/334a8f365edae0b9f577d7de7aa90d77333d4647",
       "sourceLabel": {
-        "ja": "衆議院 トップページ（会期：12月12日まで）",
-        "en": "House of Representatives — home page (session until 12 December; in Japanese)"
+        "ja": "時事通信（Yahoo!ニュース）「消費減税採決へ大詰めの攻防　国会最終盤、会期延長が焦点」（2026年12月6日）",
+        "en": "Jiji Press via Yahoo! News — Final push toward a vote on the consumption tax cut; a session extension is the focus (6 Dec 2026, in Japanese)"
       },
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-07",
       "wrp": "sessionEnds",
       "digits": [
         [
           "12"
+        ]
+      ]
+    },
+    {
+      "id": "wrpPassTarget",
+      "item": "wrp",
+      "value": "2026-12-11",
+      "unit": "date the ruling side aims to pass the bill in the House of Councillors plenary session (reported plan)",
+      "status": "reported",
+      "date": "2026-12-06",
+      "note": "Jiji Press, 6 Dec 2026; the ruling side is four seats short of a majority in the House of Councillors; reported plans, not decided",
+      "source": "https://news.yahoo.co.jp/articles/334a8f365edae0b9f577d7de7aa90d77333d4647",
+      "sourceLabel": {
+        "ja": "時事通信（Yahoo!ニュース）「消費減税採決へ大詰めの攻防　国会最終盤、会期延長が焦点」（2026年12月6日）",
+        "en": "Jiji Press via Yahoo! News — Final push toward a vote on the consumption tax cut; a session extension is the focus (6 Dec 2026, in Japanese)"
+      },
+      "asOf": "2026-12-07",
+      "wrp": "passTarget",
+      "digits": [
+        [
+          "11"
+        ]
+      ]
+    },
+    {
+      "id": "wrpHoursTotal",
+      "item": "wrp",
+      "value": 26,
+      "unit": "hours of government questioning in the special committee once the 7 Dec session (6 hours) is completed (planned; about 12 hours up to 27 Nov)",
+      "status": "reported",
+      "date": "2026-12-06",
+      "note": "Jiji Press, 6 Dec 2026; the ruling side is four seats short of a majority in the House of Councillors; reported plans, not decided",
+      "source": "https://news.yahoo.co.jp/articles/334a8f365edae0b9f577d7de7aa90d77333d4647",
+      "sourceLabel": {
+        "ja": "時事通信（Yahoo!ニュース）「消費減税採決へ大詰めの攻防　国会最終盤、会期延長が焦点」（2026年12月6日）",
+        "en": "Jiji Press via Yahoo! News — Final push toward a vote on the consumption tax cut; a session extension is the focus (6 Dec 2026, in Japanese)"
+      },
+      "asOf": "2026-12-07",
+      "wrp": "hoursTotal",
+      "digits": [
+        [
+          "26"
         ]
       ]
     },
@@ -390,13 +432,13 @@
       "unit": "date of the special committee session with Prime Minister Takaichi, agreed on 4 Dec by the LDP and CDP upper house Diet affairs chiefs (six hours of questions, three of them with the Prime Minister)",
       "status": "reported",
       "date": "2026-12-04",
-      "note": "Kyodo via Tokyo Shimbun, 4 Dec 2026; Sankei Shimbun, 4 Dec: the ruling side wants the bill and the lower house electoral reform bill passed by 12 Dec, and some in the ruling camp see an extension as unavoidable; no vote date as of 5 Dec",
+      "note": "Kyodo via Tokyo Shimbun, 4 Dec 2026; Sankei Shimbun, 4 Dec: the ruling side wants the bill and the lower house electoral reform bill passed by 12 Dec, and some in the ruling camp see an extension as unavoidable; no vote date as of 6 Dec; contents of the 7 Dec session not confirmed at the time of the check",
       "source": "https://www.tokyo-np.co.jp/article/532649",
       "sourceLabel": {
         "ja": "共同通信（東京新聞）「消費税特別委、7日開催で合意　首相出席」（2026年12月4日）",
         "en": "Kyodo News via Tokyo Shimbun — Upper house consumption tax committee to meet on 7 December with the Prime Minister (4 Dec 2026, in Japanese)"
       },
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-07",
       "wrp": "committeeDec7",
       "digits": [
         [
@@ -626,20 +668,20 @@
     {
       "id": "fuelRate",
       "item": "fuel",
-      "value": 27.3,
-      "unit": "yen per litre subsidy for petrol, diesel, kerosene and heavy oil from 26 Nov 2026 (jet fuel 21.8; 29.6 and 23.6 from 19 Nov)",
+      "value": 24.2,
+      "unit": "yen per litre subsidy for petrol, diesel, kerosene and heavy oil from 3 Dec 2026 (jet fuel 19.3; 27.3 and 21.8 from 26 Nov)",
       "status": "running",
-      "date": "2026-11-26",
+      "date": "2026-12-03",
       "note": "emergency measure since 19 Mar 2026; covers the part of the national average petrol price above the base price",
       "source": "https://nenryo-teigakuhikisage.go.jp/",
       "sourceLabel": {
-        "ja": "資源エネルギー庁「中東情勢を踏まえた緊急的激変緩和措置」（2026年11月26日以降の支給単価）",
-        "en": "Agency for Natural Resources and Energy — Emergency fuel price measure (subsidy rates from 26 Nov 2026, in Japanese)"
+        "ja": "資源エネルギー庁「中東情勢を踏まえた緊急的激変緩和措置」（2026年12月3日以降の支給単価）",
+        "en": "Agency for Natural Resources and Energy — Emergency fuel price measure (subsidy rates from 3 Dec 2026, in Japanese)"
       },
-      "asOf": "2026-11-27",
+      "asOf": "2026-12-07",
       "digits": [
         [
-          "273"
+          "242"
         ]
       ]
     },

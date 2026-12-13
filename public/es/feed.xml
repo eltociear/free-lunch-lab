@@ -5,8 +5,22 @@
     <link>https://neteru-nyukin.eltociear.workers.dev/es/</link>
     <description>Apps y proyectos que te pagan solo por existir, tipo renta básica: Ğ1, Circles, Gradido, Idena y más. Con riesgos y cómo cobrar. Hay enlaces de referido.</description>
     <language>es</language>
-    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://neteru-nyukin.eltociear.workers.dev/es/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Añadido un enlace de referido para Circles (Gnosis App)</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/es/services/circles/</link>
+      <guid isPermaLink="false">news-2026-12-13-fb1d39164fb7</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Añadido un enlace de referido para Circles (Gnosis App): 1 CRC por hora (24 al día)</description>
+    </item>
+    <item>
+      <title>Actualizadas la página del pago de alivio de cargas para trabajadores y la lista de ayudas nacionales: según la prensa, el oficialismo aspira a aprobar el proyecto en el pleno de la Cámara de Consejeros el 11 de diciembre, 26 horas de preguntas al Gobierno tras la sesión del 7 de diciembre, sin prórroga decidida, y el subsidio a los combustibles en 24,2 yenes por litro desde el 3 de diciembre</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/es/guides/worker-relief-payment/</link>
+      <guid isPermaLink="false">news-2026-12-07-a8ef12d9ba82</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Actualizadas la página del pago de alivio de cargas para trabajadores y la lista de ayudas nacionales: según la prensa, el oficialismo aspira a aprobar el proyecto en el pleno de la Cámara de Consejeros el 11 de diciembre, 26 horas de preguntas al Gobierno tras la sesión del 7 de diciembre, sin prórroga decidida, y el subsidio a los combustibles en 24,2 yenes por litro desde el 3 de diciembre</description>
+    </item>
     <item>
       <title>Publicado el ensayo de datos «Hasta 100.000 ¥ al año en Japón: ¿cerca de una renta básica?» y actualizadas la página del Pago de Alivio para Trabajadores y el resumen de ayudas estatales con las informaciones del 4 de diciembre (hasta unos 100.000 yenes al año por persona en el sistema completo desde el año fiscal 2029) y la sesión de la comisión con la primera ministra el 7 de diciembre</title>
       <link>https://neteru-nyukin.eltociear.workers.dev/es/essays/support-payment-100000-yen-vs-basic-income/</link>

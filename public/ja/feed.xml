@@ -5,8 +5,22 @@
     <link>https://neteru-nyukin.eltociear.workers.dev/ja/</link>
     <description>存在するだけでお金がもらえる、ベーシックインカム型のアプリやプロジェクト（Ğ1、Circles、Gradido、Idena など）の一覧。リスクや換金のしやすさもあわせて紹介。一部は紹介リンクです。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://neteru-nyukin.eltociear.workers.dev/ja/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Circles（Gnosis App）の紹介リンクを追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/circles/</link>
+      <guid isPermaLink="false">news-2026-12-13-fb1d39164fb7</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Circles（Gnosis App）の紹介リンクを追加: 1時間に1 CRC（1日24 CRC）</description>
+    </item>
+    <item>
+      <title>就業者負担軽減支援金のページと国の給付金の一覧を更新（与党は12月11日の参議院本会議での成立を目指す・12月7日の質疑を終えると対政府質疑は計26時間・会期延長は未決定と報じられている、ガソリンなどの補助は12月3日以降1リットルあたり24.2円）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/guides/worker-relief-payment/</link>
+      <guid isPermaLink="false">news-2026-12-07-a8ef12d9ba82</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>就業者負担軽減支援金のページと国の給付金の一覧を更新（与党は12月11日の参議院本会議での成立を目指す・12月7日の質疑を終えると対政府質疑は計26時間・会期延長は未決定と報じられている、ガソリンなどの補助は12月3日以降1リットルあたり24.2円）</description>
+    </item>
     <item>
       <title>データエッセイ『支援金「最大年10万円」は月いくら？ ベーシックインカムとどこまで近いのか』を公開し、就業者負担軽減支援金のページと国の給付金のまとめに、12月4日の報道（2029年度以降の本格導入で1人あたり年最大10万円程度）と、首相が出席する12月7日の特別委員会を追加</title>
       <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/support-payment-100000-yen-vs-basic-income/</link>

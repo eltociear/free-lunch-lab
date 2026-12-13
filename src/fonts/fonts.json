@@ -1451,6 +1451,10 @@
    {
     "file": "zen-kaku-gothic-new-400-ja-4b09397a8f.woff2",
     "chars": "拒挽祝"
+   },
+   {
+    "file": "zen-kaku-gothic-new-400-ja-0052f5ba30.woff2",
+    "chars": "焦詰"
    }
   ],
   "ja:body:700": [
@@ -1769,6 +1773,10 @@
    {
     "file": "zen-kaku-gothic-new-700-ja-6224693340.woff2",
     "chars": "拒挽祝"
+   },
+   {
+    "file": "zen-kaku-gothic-new-700-ja-4f66dc2a38.woff2",
+    "chars": "焦詰"
    }
   ],
   "ja:display": [

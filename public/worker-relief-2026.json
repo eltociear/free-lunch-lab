@@ -7,7 +7,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "about": "Figures behind the page on Japan's Worker Burden Relief Payment (就業者負担軽減支援金), /guides/worker-relief-payment/. Each fact gives its value, the date it refers to, its status (decided: in the bill or government documents; considering: the government said in the Diet that it is considering it; reported: a plan reported by the press; open: not decided), the source and the day it was checked. build.js checks that every language of the page carries the digits listed under 'digits' (any one of the alternatives in each nested list), and the page's household calculator takes its amounts and rates from 'calc' (fact ids) and 'comparison'.",
   "page": "guides/worker-relief-payment/",
-  "retrieved": "2026-12-05",
+  "retrieved": "2026-12-07",
   "facts": [
     {
       "id": "foodRateNow",
@@ -462,13 +462,43 @@
       "value": "2026-12-12",
       "unit": "date",
       "status": "open",
-      "date": "2026-11-29",
-      "note": "69-day session to 12 December; no extension decided as of 5 Dec (Jiji Press and Yomiuri Shimbun, 29 Nov: the ruling side is considering one; Sankei Shimbun, 4 Dec: some in the ruling camp see it as unavoidable)",
-      "source": "https://www.shugiin.go.jp/",
-      "asOf": "2026-12-05",
+      "date": "2026-12-06",
+      "note": "69-day session to 12 December; no extension decided as of 6 Dec (Jiji Press, 6 Dec: the ruling side has an extension of about one week in view; the LDP's Diet affairs chief in the House of Councillors denied one was needed)",
+      "source": "https://news.yahoo.co.jp/articles/334a8f365edae0b9f577d7de7aa90d77333d4647",
+      "asOf": "2026-12-07",
       "digits": [
         [
           "12"
+        ]
+      ]
+    },
+    {
+      "id": "passTarget",
+      "value": "2026-12-11",
+      "unit": "date the ruling side aims to pass the bill in the House of Councillors plenary session (reported plan)",
+      "status": "reported",
+      "date": "2026-12-06",
+      "note": "Jiji Press, 6 Dec 2026; the ruling side is four seats short of a majority in the House of Councillors; reported plans, not decided",
+      "source": "https://news.yahoo.co.jp/articles/334a8f365edae0b9f577d7de7aa90d77333d4647",
+      "asOf": "2026-12-07",
+      "digits": [
+        [
+          "11"
+        ]
+      ]
+    },
+    {
+      "id": "hoursTotal",
+      "value": 26,
+      "unit": "hours of government questioning in the special committee once the 7 Dec session (6 hours) is completed (planned; about 12 hours up to 27 Nov)",
+      "status": "reported",
+      "date": "2026-12-06",
+      "note": "Jiji Press, 6 Dec 2026; the ruling side is four seats short of a majority in the House of Councillors; reported plans, not decided",
+      "source": "https://news.yahoo.co.jp/articles/334a8f365edae0b9f577d7de7aa90d77333d4647",
+      "asOf": "2026-12-07",
+      "digits": [
+        [
+          "26"
         ]
       ]
     },
@@ -631,9 +661,9 @@
       "unit": "date of the special committee session with Prime Minister Takaichi, agreed on 4 Dec by the LDP and CDP upper house Diet affairs chiefs (six hours of questions, three of them with the Prime Minister)",
       "status": "reported",
       "date": "2026-12-04",
-      "note": "Kyodo via Tokyo Shimbun, 4 Dec 2026; Sankei Shimbun, 4 Dec: the ruling side wants the bill and the lower house electoral reform bill passed by 12 Dec, and some in the ruling camp see an extension as unavoidable; no vote date as of 5 Dec",
+      "note": "Kyodo via Tokyo Shimbun, 4 Dec 2026; Sankei Shimbun, 4 Dec: the ruling side wants the bill and the lower house electoral reform bill passed by 12 Dec, and some in the ruling camp see an extension as unavoidable; no vote date as of 6 Dec; contents of the 7 Dec session not confirmed at the time of the check",
       "source": "https://www.tokyo-np.co.jp/article/532649",
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-07",
       "digits": [
         [
           "7"

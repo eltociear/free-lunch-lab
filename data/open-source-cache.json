@@ -1,5 +1,5 @@
 {
-  "fetchedOn": "2026-12-05",
+  "fetchedOn": "2026-12-13",
   "repos": {
     "git.duniter.org:clients/cesium-grp/cesium": {
       "stars": 8,
@@ -17,7 +17,7 @@
     },
     "git.duniter.org:clients/gecko": {
       "stars": 8,
-      "lastCommit": "2026-11-28",
+      "lastCommit": "2026-12-12",
       "archived": false,
       "license": "AGPL-3.0",
       "language": "Dart"
@@ -45,7 +45,7 @@
     },
     "git.duniter.org:nodes/rust/duniter-v2s": {
       "stars": 10,
-      "lastCommit": "2026-12-02",
+      "lastCommit": "2026-12-07",
       "archived": false,
       "license": "AGPL-3.0",
       "language": "Rust"
@@ -79,7 +79,7 @@
       "language": "JavaScript"
     },
     "github.com:DemocracyEarth/ubi": {
-      "stars": 231,
+      "stars": 230,
       "lastCommit": "2022-04-18",
       "archived": false,
       "license": null,
@@ -205,7 +205,7 @@
       "language": "Jupyter Notebook"
     },
     "github.com:aboutcircles/circles-contracts-v2": {
-      "stars": 12,
+      "stars": 13,
       "lastCommit": "2026-03-05",
       "archived": false,
       "license": "AGPL-3.0",
@@ -255,7 +255,7 @@
     },
     "github.com:gradido/gradido": {
       "stars": 10,
-      "lastCommit": "2026-12-04",
+      "lastCommit": "2026-12-12",
       "archived": false,
       "license": "Apache-2.0",
       "language": "TypeScript"
@@ -275,7 +275,7 @@
       "language": "JavaScript"
     },
     "github.com:idena-network/idena-go": {
-      "stars": 151,
+      "stars": 150,
       "lastCommit": "2025-12-22",
       "archived": false,
       "license": "LGPL-3.0",
@@ -297,7 +297,7 @@
     },
     "github.com:okTurtles/group-income": {
       "stars": 350,
-      "lastCommit": "2026-12-04",
+      "lastCommit": "2026-12-09",
       "archived": false,
       "license": "AGPL-3.0",
       "language": "JavaScript"
