@@ -4222,6 +4222,145 @@ module.exports = {
   },
   "BI_NEWS": [
     {
+      "updated": "2026-12-14",
+      "items": [
+        {
+          "id": "ie-bia-selection-continues",
+          "date": "2026-12-10",
+          "region": "ie",
+          "tag": "policy",
+          "timeline": [
+            "ireland-arts"
+          ],
+          "essays": [
+            "ireland-basic-income-arts-lottery"
+          ],
+          "sources": [
+            {
+              "name": "The Irish Times",
+              "url": "https://www.irishtimes.com/ireland/2026/12/10/artists-criticise-lack-of-clarity-in-basic-income-scheme-as-further-500-fund-recipients-are-confirmed/"
+            },
+            {
+              "name": "Basic Income Earth Network",
+              "url": "https://basicincome.org/news/2026/12/update-on-irelands-basic-income-for-the-arts/"
+            }
+          ],
+          "title": {
+            "en": "Ireland confirms 500 more artists for its permanent Basic Income for the Arts, as rejected applicants question the process",
+            "ja": "アイルランド、恒久化した芸術家向けベーシックインカムでさらに500人を選定、落選者は手続きに疑問",
+            "zh": "爱尔兰为常设的艺术家基本收入再确认500人，落选者质疑遴选过程",
+            "hi": "आयरलैंड ने स्थायी आर्ट्स बेसिक इनकम के लिए 500 और कलाकार चुने, अस्वीकृत आवेदकों ने प्रक्रिया पर सवाल उठाए",
+            "es": "Irlanda confirma a 500 artistas más para su renta básica permanente para las artes; los rechazados cuestionan el proceso",
+            "de": "Irland bestätigt 500 weitere Künstlerinnen und Künstler für das dauerhafte Grundeinkommen für die Kunst – Abgelehnte hinterfragen das Verfahren",
+            "ar": "أيرلندا تؤكد اختيار 500 فنان آخرين لبرنامج الدخل الأساسي للفنون الدائم، ومتقدمون مرفوضون يشككون في العملية"
+          },
+          "summary": {
+            "en": "The Irish Times reports that another 500 artists were told on 10 December they will receive €325 a week for three years, after 780 in October and 467 in November; about 250 places remain of the roughly 2,000. Some of the around 10,000 applicants criticised the lack of clarity on how selection worked.",
+            "ja": "アイルランド・タイムズによると、12月10日にさらに500人の芸術家へ週325ユーロ（3年間）の受給が通知されました。10月の780人、11月の467人に続くもので、約2,000人の枠のうち残りは約250人です。応募約1万人の一部は選考の分かりにくさを批判しています。",
+            "zh": "据《爱尔兰时报》报道，12月10日又有500名艺术家获通知将在三年内每周领取325欧元，此前10月为780人、11月为467人；约2000个名额还剩约250个。约1万名申请者中有人批评遴选方式不够清晰。",
+            "hi": "आइरिश टाइम्स के अनुसार 10 दिसंबर को 500 और कलाकारों को तीन साल तक हर हफ़्ते €325 मिलने की सूचना दी गई; इससे पहले अक्टूबर में 780 और नवंबर में 467 चुने गए थे। लगभग 2,000 जगहों में करीब 250 बाकी हैं। लगभग 10,000 आवेदकों में से कुछ ने चयन की अस्पष्टता की आलोचना की।",
+            "es": "Según The Irish Times, el 10 de diciembre se comunicó a otros 500 artistas que recibirán 325 € a la semana durante tres años, tras 780 en octubre y 467 en noviembre; quedan unas 250 plazas de las unas 2.000. Algunos de los cerca de 10.000 solicitantes criticaron la falta de claridad en la selección.",
+            "de": "Laut Irish Times wurden am 10. Dezember weitere 500 Kunstschaffende informiert, dass sie drei Jahre lang 325 € pro Woche erhalten, nach 780 im Oktober und 467 im November; von rund 2.000 Plätzen sind etwa 250 offen. Einige der rund 10.000 Bewerbenden kritisierten die unklare Auswahl.",
+            "ar": "بحسب ⁦The Irish Times⁩، أُبلغ 500 فنان آخرين في 10 ديسمبر بأنهم سيتلقون ⁦325 €⁩ أسبوعيًا لثلاث سنوات، بعد 780 في أكتوبر و467 في نوفمبر؛ وتبقى نحو 250 مكانًا من أصل نحو 2000. وانتقد بعض المتقدمين البالغ عددهم نحو 10 آلاف غموض آلية الاختيار."
+          }
+        },
+        {
+          "id": "kr-hapcheon-local-basic-income-budget",
+          "date": "2026-12-08",
+          "region": "kr",
+          "tag": "policy",
+          "sources": [
+            {
+              "name": "Hankyung TV (WOW-TV)",
+              "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080142"
+            }
+          ],
+          "title": {
+            "en": "Hapcheon County in South Korea puts a ₩400,000-a-year local basic income into its 2027 budget draft",
+            "ja": "韓国・陜川郡、年40万ウォンの地域基本所得を2027年度予算案に計上",
+            "zh": "韩国陕川郡将每人每年40万韩元的地方基本收入列入2027年度预算案",
+            "hi": "दक्षिण कोरिया की हापचोन काउंटी ने 2027 के बजट मसौदे में ₩4,00,000 सालाना स्थानीय बेसिक इनकम शामिल की",
+            "es": "El condado surcoreano de Hapcheon incluye en su proyecto de presupuesto una renta básica local de 400.000 wones al año",
+            "de": "Der südkoreanische Landkreis Hapcheon nimmt ein lokales Grundeinkommen von 400.000 Won pro Jahr in den Haushaltsentwurf auf",
+            "ar": "مقاطعة هابتشيون الكورية الجنوبية تدرج دخلًا أساسيًا محليًا بقيمة 400 ألف وون سنويًا في مشروع ميزانيتها"
+          },
+          "summary": {
+            "en": "Hapcheon County (South Gyeongsang) submitted a budget of ₩16.1 billion to its council for a basic income of ₩100,000 a quarter (₩400,000 a year) for about 39,000 residents, regardless of age or income, following a resident-initiated ordinance. The council vote is planned for 17 December; this is a proposal until it passes.",
+            "ja": "慶尚南道の陜川郡が、住民発議の条例に基づき、年齢・所得を問わず約3.9万人に四半期10万ウォン（年40万ウォン）を配る基本所得の予算161億ウォンを郡議会に提出しました。採決は12月17日の予定で、可決までは案の段階です。",
+            "zh": "庆尚南道陕川郡依据居民发起的条例，向郡议会提交161亿韩元预算，拟向约3.9万名居民不分年龄和收入，每季度发放10万韩元（每年40万韩元）基本收入。议会计划12月17日表决，通过前仍只是提案。",
+            "hi": "दक्षिण ग्योंगसांग की हापचोन काउंटी ने नागरिक-पहल वाले अध्यादेश के आधार पर परिषद को ₩16.1 अरब का बजट सौंपा है, ताकि उम्र या आय की परवाह किए बिना लगभग 39,000 निवासियों को हर तिमाही ₩1,00,000 (साल में ₩4,00,000) मिले। मतदान 17 दिसंबर को प्रस्तावित है; पारित होने तक यह केवल प्रस्ताव है।",
+            "es": "El condado de Hapcheon (Gyeongsang del Sur) presentó a su consejo un presupuesto de 16.100 millones de wones para una renta básica de 100.000 wones por trimestre (400.000 al año) para unos 39.000 residentes, sin importar edad ni ingresos, tras una ordenanza de iniciativa ciudadana. La votación está prevista el 17 de diciembre; hasta entonces es una propuesta.",
+            "de": "Der Landkreis Hapcheon (Süd-Gyeongsang) hat dem Kreisrat einen Haushalt von 16,1 Mrd. Won für ein Grundeinkommen von 100.000 Won pro Quartal (400.000 Won im Jahr) für rund 39.000 Einwohner vorgelegt, unabhängig von Alter und Einkommen, auf Grundlage einer Bürgerinitiative. Die Abstimmung ist für den 17. Dezember geplant; bis dahin ist es ein Vorschlag.",
+            "ar": "قدمت مقاطعة ⁦Hapcheon⁩ (جيونغسان الجنوبية) إلى مجلسها ميزانية بقيمة ⁦16.1 مليار وون⁩ لدخل أساسي قدره ⁦100 ألف وون⁩ كل ربع سنة (⁦400 ألف وون⁩ سنويًا) لنحو 39 ألف مقيم بغض النظر عن العمر والدخل، استنادًا إلى لائحة بمبادرة من السكان. التصويت مقرر في 17 ديسمبر، وحتى ذلك الحين يبقى مجرد مقترح."
+          }
+        },
+        {
+          "id": "kr-ubi-idea-to-reality-book",
+          "date": "2026-12-08",
+          "region": "kr",
+          "tag": "research",
+          "sources": [
+            {
+              "name": "Basic Income Earth Network",
+              "url": "https://basicincome.org/news/2026/12/ubi-from-idea-to-reality-a-new-blueprint-for-basic-income-in-south-korea/"
+            },
+            {
+              "name": "Springer (Palgrave Macmillan)",
+              "url": "https://link.springer.com/book/10.1007/978-3-032-26200-4"
+            }
+          ],
+          "title": {
+            "en": "New book proposes a three-pillar basic income model for South Korea",
+            "ja": "韓国向けの「三本柱」基本所得モデルを提案する新刊が出版",
+            "zh": "新书为韩国提出“三支柱”基本收入模式",
+            "hi": "नई किताब दक्षिण कोरिया के लिए तीन-स्तंभ बेसिक इनकम मॉडल का प्रस्ताव रखती है",
+            "es": "Un nuevo libro propone un modelo de renta básica de tres pilares para Corea del Sur",
+            "de": "Neues Buch schlägt ein Drei-Säulen-Modell für ein Grundeinkommen in Südkorea vor",
+            "ar": "كتاب جديد يقترح نموذج دخل أساسي بثلاث ركائز لكوريا الجنوبية"
+          },
+          "summary": {
+            "en": "BIEN highlights a Palgrave Macmillan book by Jong-sung You, Nam Hoon Kang and Seungju Lee that proposes combining a negative-income-tax-style basic income, a common wealth dividend and universal refundable tax credits. It uses survey and administrative data to test costs, incentives and political feasibility. It is a proposal, not policy.",
+            "ja": "BIENは、ユ・ジョンソンら3人の著者によるパルグレイブ・マクミラン刊の新刊を紹介しました。負の所得税型の基本所得、共有富の配当、普遍的な給付付き税額控除を組み合わせる案で、調査・行政データで財政や就労意欲、政治的実現性を検討しています。提案であり、政策ではありません。",
+            "zh": "BIEN介绍了Jong-sung You、Nam Hoon Kang和Seungju Lee合著、Palgrave Macmillan出版的新书，建议把负所得税式基本收入、共同财富红利和普惠的可退还税收抵免结合起来，并用调查和行政数据检验成本、激励与政治可行性。这是一项提案，而非政策。",
+            "hi": "BIEN ने Jong-sung You, Nam Hoon Kang और Seungju Lee की Palgrave Macmillan से छपी किताब की ओर ध्यान दिलाया है, जो नेगेटिव-इनकम-टैक्स जैसी बेसिक इनकम, साझा संपदा लाभांश और सार्वभौमिक रिफ़ंडेबल टैक्स क्रेडिट को मिलाने का सुझाव देती है। यह सर्वे और प्रशासनिक आँकड़ों से लागत, प्रोत्साहन और राजनीतिक व्यवहार्यता परखती है। यह प्रस्ताव है, नीति नहीं।",
+            "es": "BIEN destaca un libro de Palgrave Macmillan de Jong-sung You, Nam Hoon Kang y Seungju Lee que propone combinar una renta básica tipo impuesto negativo, un dividendo de riqueza común y créditos fiscales reembolsables universales. Usa datos de encuestas y administrativos para evaluar costes, incentivos y viabilidad política. Es una propuesta, no una política.",
+            "de": "BIEN weist auf ein Buch bei Palgrave Macmillan von Jong-sung You, Nam Hoon Kang und Seungju Lee hin, das ein Grundeinkommen nach Art einer negativen Einkommensteuer, eine Gemeinwohl-Dividende und universelle erstattungsfähige Steuergutschriften kombinieren will. Mit Umfrage- und Verwaltungsdaten prüft es Kosten, Anreize und politische Machbarkeit. Es ist ein Vorschlag, keine Politik.",
+            "ar": "سلّطت ⁦BIEN⁩ الضوء على كتاب صادر عن ⁦Palgrave Macmillan⁩ لـ ⁦Jong-sung You⁩ و⁦Nam Hoon Kang⁩ و⁦Seungju Lee⁩ يقترح الجمع بين دخل أساسي على نمط ضريبة الدخل السالبة وحصة ثروة مشتركة وائتمانات ضريبية قابلة للاسترداد شاملة. ويختبر الكتاب التكاليف والحوافز والجدوى السياسية ببيانات المسوح والبيانات الإدارية. وهو مقترح لا سياسة."
+          }
+        },
+        {
+          "id": "us-ca-gi-implementation-urban",
+          "date": "2026-12-04",
+          "region": "us",
+          "tag": "research",
+          "sources": [
+            {
+              "name": "Urban Institute",
+              "url": "https://www.urban.org/research/publication/implementation-findings-californias-guaranteed-income-pilot-program"
+            }
+          ],
+          "title": {
+            "en": "Urban Institute: participants in California's guaranteed income pilots describe easy enrollment and less stress",
+            "ja": "アーバン研究所：カリフォルニアの保証所得パイロット、参加者は簡単な申請とストレス軽減を報告",
+            "zh": "城市研究所：加州保障收入试点参与者称申请简便、压力减轻",
+            "hi": "अर्बन इंस्टीट्यूट: कैलिफ़ोर्निया के गारंटीड इनकम पायलटों के प्रतिभागियों ने आसान नामांकन और कम तनाव बताया",
+            "es": "Urban Institute: participantes de los pilotos de renta garantizada de California describen una inscripción sencilla y menos estrés",
+            "de": "Urban Institute: Teilnehmende kalifornischer Pilotprojekte mit garantiertem Einkommen berichten von einfacher Anmeldung und weniger Stress",
+            "ar": "معهد ⁦Urban Institute⁩: مشاركون في تجارب الدخل المضمون بكاليفورنيا يصفون تسجيلًا سهلًا وتوترًا أقل"
+          },
+          "summary": {
+            "en": "A 4 December Urban Institute report on seven California pilots for young people leaving foster care and pregnant people draws on interviews and focus groups. Participants described low-burden enrollment and reliable monthly payments, with reduced stress and more housing security. It is an implementation study, not a measurement of outcomes.",
+            "ja": "アーバン研究所は12月4日、里親制度を離れる若者と妊婦を対象にしたカリフォルニア州の7つのパイロットの報告書を公表しました。面接とフォーカスグループに基づき、参加者は負担の少ない申請と確実な毎月の給付、ストレス減少や住居の安定を挙げています。成果の測定ではなく実施面の調査です。",
+            "zh": "城市研究所12月4日发布报告，基于访谈和焦点小组，研究加州七个面向离开寄养体系青年和孕妇的试点。参与者提到申请负担小、每月发放可靠，并感到压力减轻、住房更稳定。这是实施情况研究，不是效果测算。",
+            "hi": "अर्बन इंस्टीट्यूट की 4 दिसंबर की रिपोर्ट कैलिफ़ोर्निया के सात पायलटों पर है, जो फ़ोस्टर केयर छोड़ने वाले युवाओं और गर्भवती लोगों के लिए हैं; यह इंटरव्यू और फ़ोकस ग्रुप पर आधारित है। प्रतिभागियों ने आसान नामांकन, भरोसेमंद मासिक भुगतान, कम तनाव और बेहतर आवास सुरक्षा बताई। यह क्रियान्वयन अध्ययन है, नतीजों का मापन नहीं।",
+            "es": "Un informe del Urban Institute del 4 de diciembre sobre siete pilotos de California para jóvenes que salen del acogimiento y personas embarazadas se basa en entrevistas y grupos focales. Los participantes describieron una inscripción poco gravosa, pagos mensuales fiables, menos estrés y más seguridad de vivienda. Es un estudio de implementación, no de resultados.",
+            "de": "Ein Bericht des Urban Institute vom 4. Dezember zu sieben kalifornischen Pilotprojekten für junge Menschen nach der Pflegefamilie und Schwangere stützt sich auf Interviews und Fokusgruppen. Die Teilnehmenden schilderten einen unkomplizierten Zugang, verlässliche Monatszahlungen, weniger Stress und mehr Wohnsicherheit. Es ist eine Umsetzungsstudie, keine Wirkungsmessung.",
+            "ar": "يستند تقرير ⁦Urban Institute⁩ الصادر في 4 ديسمبر عن سبع تجارب في كاليفورنيا للشباب الخارجين من الرعاية البديلة والحوامل إلى مقابلات ومجموعات نقاش. وصف المشاركون تسجيلًا قليل العبء ودفعات شهرية موثوقة وتوترًا أقل وأمانًا سكنيًا أكبر. وهي دراسة تنفيذ لا قياس للنتائج."
+          }
+        }
+      ]
+    },
+    {
       "updated": "2026-11-30",
       "items": [
         {
