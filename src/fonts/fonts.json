@@ -2391,6 +2391,10 @@
    {
     "file": "noto-sans-sc-400-zh-ba6613da5b.woff2",
     "chars": "円後"
+   },
+   {
+    "file": "noto-sans-sc-400-zh-08d64bdfd5.woff2",
+    "chars": "逆"
    }
   ],
   "zh:body:700": [
@@ -2729,6 +2733,10 @@
    {
     "file": "noto-sans-sc-700-zh-e94211d257.woff2",
     "chars": "円後"
+   },
+   {
+    "file": "noto-sans-sc-700-zh-b45d66bc89.woff2",
+    "chars": "逆"
    }
   ],
   "zh:display": [
