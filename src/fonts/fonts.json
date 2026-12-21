@@ -1999,6 +1999,10 @@
    {
     "file": "dela-gothic-one-400-ja-2a9eb5359f.woff2",
     "chars": "兆況状"
+   },
+   {
+    "file": "dela-gothic-one-400-ja-ea8215a507.woff2",
+    "chars": "過"
    }
   ],
   "ja:dot": [
@@ -2395,6 +2399,10 @@
    {
     "file": "noto-sans-sc-400-zh-08d64bdfd5.woff2",
     "chars": "逆"
+   },
+   {
+    "file": "noto-sans-sc-400-zh-4e6dddbc90.woff2",
+    "chars": "氏"
    }
   ],
   "zh:body:700": [
@@ -2737,6 +2745,10 @@
    {
     "file": "noto-sans-sc-700-zh-b45d66bc89.woff2",
     "chars": "逆"
+   },
+   {
+    "file": "noto-sans-sc-700-zh-8552ed3291.woff2",
+    "chars": "氏"
    }
   ],
   "zh:display": [
