@@ -63,7 +63,6 @@ Some links on the site are referral links or codes. If you sign up through them,
 | [BioMatrix](https://neteru-nyukin.eltociear.workers.dev/services/biomatrix/) | Crypto basic income | PoY tokens every month | Global (海外OK) | 2026-10 |
 | [Hapitas](https://neteru-nyukin.eltociear.workers.dev/services/hapitas/) | Cashback sites | Up to 2,300 points | Japan only | 2026-10 |
 | [Mercari](https://neteru-nyukin.eltociear.workers.dev/services/mercari/) | Cashback sites | ¥500 in points (can be auto-converted into Bitcoin and more) | Japan only | 2026-10 |
-| [WAVEE](https://neteru-nyukin.eltociear.workers.dev/services/wavee/) | Job matching | A matching reward each time you land a job | Global (海外OK) | 2026-10 |
 | [Trima](https://neteru-nyukin.eltociear.workers.dev/services/trima/) | Passive apps | 5,000 miles + miles for moving and walking | Japan only | 2026-10 |
 | [Sweatcoin](https://neteru-nyukin.eltociear.workers.dev/services/sweatcoin/) | Passive apps | 0.95 coins per 1,000 steps | Global (海外OK) | 2026-10 |
 | [Grass](https://neteru-nyukin.eltociear.workers.dev/services/grass/) | Passive apps | Points (later GRASS tokens) | Global (海外OK) | 2026-10 |
