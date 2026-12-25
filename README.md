@@ -451,6 +451,21 @@ Add the language code to `LANGS` and a key for it in `T`, `CATS`, every service,
 
 `brand/x/avatar.png` (400×400, cropped to a circle by X) and `brand/x/header.png` (1500×500) are for [@FreeLunchLab](https://x.com/FreeLunchLab) and are not part of the site. Regenerate them with `node brand/x/render.js` (same Chrome and embedded-font pipeline as `og.js`).
 
+## News-day images
+
+`scripts/news-image.js` makes the X image (1200×675), the note header (1280×670) and the X text, in Japanese and English, for four kinds of news. They are not part of the site: the script refuses to write inside the repository (default folder: the Desktop).
+
+| Command | News | What the data file needs first |
+| --- | --- | --- |
+| `node scripts/news-image.js order` | The Cabinet order for the relief payment is published | `cabinetOrderPublished` in `data/worker-relief-2026.json` |
+| `node scripts/news-image.js date` | The first payment date is announced | `firstPaymentDate` (`YYYY-MM-DD` or `YYYY-MM`) with `where` |
+| `node scripts/news-image.js start` | Payments start | `paymentStarted` with `where`, and `cabinetOrderPublished` |
+| `node scripts/news-image.js earnings --company nvda` | An AI company reports earnings | the new quarter in `data/ai-profits-2026.json` |
+
+On the day: 1. add the fact to the data file, with `value`, `status: "decided"`, `date`, `source` (an official page: go.jp, lg.jp or a city's site), `sourceLabel` (`ja`, `en`), `asOf` (the day you checked it) and, for payments, `where` (`ja`, `en`: which city). 2. After the Cabinet order, check `fy2027MaxPerWorker`, `fy2027PerChild` and `fy2027Ceiling` against the order and bump their `asOf`. 3. Run the command. 4. Look at the images, replace `NEW_TAG` in the reply link, and post by hand.
+
+If a figure, a date or a source is missing, only reported, older than the news, or longer than 280 weighted characters on X, the script lists the reasons and writes nothing. `--sample` shows the layout with "X月X日" in place of missing facts and a large SAMPLE mark; never post or commit samples.
+
 ## License
 
 This repository uses three licenses. See [NOTICE.md](NOTICE.md) for the details.
