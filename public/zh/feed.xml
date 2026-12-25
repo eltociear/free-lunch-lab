@@ -8,6 +8,13 @@
     <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://neteru-nyukin.eltociear.workers.dev/zh/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>“先装这 3 个”的第一个改为仅限邀请的聊天、通话应用 WowApp。WAVEE 的刊载暂停</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/wowapp/</link>
+      <guid isPermaLink="false">news-2026-12-25-a27def540535</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>“先装这 3 个”的第一个改为仅限邀请的聊天、通话应用 WowApp。WAVEE 的刊载暂停: 每天使用、游戏、购物等可得少量奖励</description>
+    </item>
+    <item>
       <title>更新两个给付金指南：就业者负担减轻支援金2027财年每人最多2万7,000日元（12月25日财务省资料）。新增年收入对照表、对象说明和可分享结果的计算器</title>
       <link>https://neteru-nyukin.eltociear.workers.dev/zh/guides/worker-relief-payment/</link>
       <guid isPermaLink="false">news-2026-12-25-2d058b41dac7</guid>
@@ -758,10 +765,10 @@
     </item>
     <item>
       <title>WAVEE 更新为“全球”可用</title>
-      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/wavee/</link>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/</link>
       <guid isPermaLink="false">news-2026-10-09-07d980dc2303</guid>
       <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
-      <description>WAVEE 更新为“全球”可用: 每次找到工作都有匹配奖励</description>
+      <description>WAVEE 更新为“全球”可用</description>
     </item>
     <item>
       <title>新增 Delta Kim</title>

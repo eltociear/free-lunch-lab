@@ -8,6 +8,13 @@
     <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://neteru-nyukin.eltociear.workers.dev/es/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>«Empieza por estas 3» ahora empieza por WowApp, una app de chat y llamadas solo por invitación. La ficha de WAVEE está en pausa por ahora</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/es/services/wowapp/</link>
+      <guid isPermaLink="false">news-2026-12-25-a27def540535</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>«Empieza por estas 3» ahora empieza por WowApp, una app de chat y llamadas solo por invitación. La ficha de WAVEE está en pausa por ahora: Pequeñas recompensas por usarla a diario, jugar, comprar y más</description>
+    </item>
+    <item>
       <title>Actualizadas las dos guías de ayudas: el pago de alivio de cargas para trabajadores de Japón es de hasta 27.000 yenes por persona en el año fiscal 2027 (Ministerio de Finanzas, 25 de diciembre). Nueva tabla por ingresos, respuestas sobre quién tiene derecho y calculadora con resultado para compartir</title>
       <link>https://neteru-nyukin.eltociear.workers.dev/es/guides/worker-relief-payment/</link>
       <guid isPermaLink="false">news-2026-12-25-2d058b41dac7</guid>
@@ -758,10 +765,10 @@
     </item>
     <item>
       <title>WAVEE ahora aparece como Global</title>
-      <link>https://neteru-nyukin.eltociear.workers.dev/es/services/wavee/</link>
+      <link>https://neteru-nyukin.eltociear.workers.dev/es/</link>
       <guid isPermaLink="false">news-2026-10-09-07d980dc2303</guid>
       <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
-      <description>WAVEE ahora aparece como Global: Una recompensa cada vez que consigues trabajo</description>
+      <description>WAVEE ahora aparece como Global</description>
     </item>
     <item>
       <title>Añadido Delta Kim</title>

@@ -15,7 +15,7 @@
     "de",
     "ar"
   ],
-  "count": 40,
+  "count": 39,
   "services": [
     {
       "id": "agentbank",
@@ -3455,97 +3455,6 @@
           "note": "تجربة اجتماعية أمريكية لـ«دخل أساسي يمكن لأي شخص الانضمام إليه». تذهب التبرعات إلى صندوق مستثمَر، وكل شهر يُقسَّم 0.5% منه بالتساوي على جميع المشاركين ويُدفع عبر Venmo. التبرع لا يزيد ما تحصل عليه. المؤسس Ryan Frigo. لا توجد مكافأة إحالة",
           "need": "للمقيمين في الولايات المتحدة بعمر 18 عامًا فأكثر. التحقق بمعاملة قدرها سنت واحد عبر Venmo (دون رفع هوية أو فحص للدخل)",
           "caution": "حتى أكتوبر 2026 لا يمكن استخدامه من اليابان (الشروط تقصره على المقيمين في الولايات المتحدة، وتأكدنا بالتجربة أنه لا يعمل من اليابان). الحصة للفرد ضئيلة جدًا وتنخفض مع أداء الصندوق، ويُذكر صراحةً أن الدفعات غير مضمونة وقد تتوقف في أي وقت. يصف نفسه بأنه تجربة اجتماعية غير رسمية وليس شركة. على المستلم الإبلاغ عن المبالغ بوصفها دخلًا"
-        }
-      }
-    },
-    {
-      "id": "wavee",
-      "name": "WAVEE",
-      "nameJa": "WAVEE",
-      "category": "career",
-      "categoryName": "Job matching",
-      "payout": "loop",
-      "officialUrl": "https://wavee.world/",
-      "referral": {
-        "url": "https://wavee.world/invitation/b96d00e6-b802-4a1b-8a66-2e3854a01ffd",
-        "code": null,
-        "note": "Maintainer's referral link; not covered by the content license"
-      },
-      "region": "global",
-      "availableFromJapan": true,
-      "inviteOnly": true,
-      "verify": [
-        {
-          "method": "none",
-          "optional": false
-        }
-      ],
-      "trust": {
-        "cash": "partial",
-        "price": "na",
-        "operator": "yes"
-      },
-      "ease": 1,
-      "added": null,
-      "checked": "2026-10",
-      "pageUrl": "https://neteru-nyukin.eltociear.workers.dev/services/wavee/",
-      "pageUrls": {
-        "en": "https://neteru-nyukin.eltociear.workers.dev/services/wavee/",
-        "ja": "https://neteru-nyukin.eltociear.workers.dev/ja/services/wavee/",
-        "zh": "https://neteru-nyukin.eltociear.workers.dev/zh/services/wavee/",
-        "hi": "https://neteru-nyukin.eltociear.workers.dev/hi/services/wavee/",
-        "es": "https://neteru-nyukin.eltociear.workers.dev/es/services/wavee/",
-        "de": "https://neteru-nyukin.eltociear.workers.dev/de/services/wavee/",
-        "ar": "https://neteru-nyukin.eltociear.workers.dev/ar/services/wavee/"
-      },
-      "badge": {
-        "url": "https://neteru-nyukin.eltociear.workers.dev/services/wavee/?ref=badge",
-        "image": "https://neteru-nyukin.eltociear.workers.dev/badge/listed.svg",
-        "markdown": "[![Listed on Free Lunch Lab](https://neteru-nyukin.eltociear.workers.dev/badge/listed.svg)](https://neteru-nyukin.eltociear.workers.dev/services/wavee/?ref=badge)",
-        "html": "<a href=\"https://neteru-nyukin.eltociear.workers.dev/services/wavee/?ref=badge\"><img src=\"https://neteru-nyukin.eltociear.workers.dev/badge/listed-card.svg\" alt=\"Listed on Free Lunch Lab\" width=\"240\" height=\"60\"></a>"
-      },
-      "descriptions": {
-        "en": {
-          "gain": "A matching reward each time you land a job",
-          "note": "Invite-only job matching. Every time someone you invited (or someone they invited) lands a job, you earn a referral share again and again (7.5–15%). DMM, GMO Pepabo and others post jobs",
-          "need": "Sign up via the invite link",
-          "caution": "You earn when a job is matched. Rates are from the official note of June 2024"
-        },
-        "ja": {
-          "gain": "仕事が決まるたびにマッチング報酬",
-          "note": "完全招待制の仕事マッチング。自分が招待した人や、その先の人が仕事に決まるたび、招待報酬が何度でも入る（分配率7.5〜15%）。DMMやGMOペパボなどが求人を掲載",
-          "need": "招待リンクから登録",
-          "caution": "お金が入るのは仕事が決まったとき。報酬率は2024年6月の公式noteの内容"
-        },
-        "zh": {
-          "gain": "每次找到工作都有匹配奖励",
-          "note": "完全邀请制的工作匹配平台。你邀请的人（或其邀请的人）每次找到工作，你都能反复获得推荐分成（7.5–15%）。DMM、GMO Pepabo 等公司在此发布职位",
-          "need": "通过邀请链接注册",
-          "caution": "只有在工作匹配成功时才有收入。分成比例来自 2024 年 6 月的官方 note"
-        },
-        "hi": {
-          "gain": "हर बार नौकरी मिलने पर मैचिंग इनाम",
-          "note": "इनवाइट-ओनली जॉब मैचिंग। आपके बुलाए व्यक्ति (या उनके बुलाए व्यक्ति) को जब भी नौकरी मिले, आपको बार-बार रेफ़रल हिस्सा मिलता है (7.5–15%)। DMM, GMO Pepabo जैसी कंपनियाँ नौकरियाँ डालती हैं",
-          "need": "इनवाइट लिंक से साइन अप करें",
-          "caution": "कमाई नौकरी मैच होने पर ही होती है। दरें जून 2024 के आधिकारिक नोट से हैं"
-        },
-        "es": {
-          "gain": "Una recompensa cada vez que consigues trabajo",
-          "note": "Plataforma de empleo solo por invitación. Cada vez que alguien a quien invitaste (o a quien esa persona invitó) consigue trabajo, recibes una parte del referido una y otra vez (7,5–15 %). Publican ofertas DMM, GMO Pepabo y otras",
-          "need": "Regístrate con el enlace de invitación",
-          "caution": "Solo ganas cuando se concreta un empleo. Los porcentajes son de la nota oficial de junio de 2024"
-        },
-        "de": {
-          "gain": "Eine Vermittlungsprämie bei jeder Jobvermittlung",
-          "note": "Jobvermittlung nur auf Einladung. Jedes Mal, wenn jemand, den du eingeladen hast (oder den diese Person eingeladen hat), einen Job bekommt, erhältst du immer wieder einen Empfehlungsanteil (7,5–15 %). DMM, GMO Pepabo und andere schreiben Jobs aus",
-          "need": "Über den Einladungslink anmelden",
-          "caution": "Du verdienst, wenn ein Job vermittelt wird. Die Sätze stammen aus der offiziellen Mitteilung vom Juni 2024"
-        },
-        "ar": {
-          "gain": "مكافأة في كل مرة تحصل فيها على وظيفة",
-          "note": "منصة توظيف بالدعوة فقط. في كل مرة يحصل فيها شخص دعوته (أو شخص دعاه) على وظيفة، تحصل على حصة إحالة مرارًا وتكرارًا (7.5–15%). تنشر فيها شركات مثل DMM وGMO Pepabo وظائفها",
-          "need": "سجّل عبر رابط الدعوة",
-          "caution": "تكسب فقط عند إتمام التوظيف. النسب مأخوذة من المنشور الرسمي في يونيو 2024"
         }
       }
     },

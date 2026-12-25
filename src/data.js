@@ -547,71 +547,73 @@ module.exports = {
         "caution": ""
       }
     },
-    {
-      "id": "wavee",
-      "name": "WAVEE",
-      "cat": "career",
-      "type": "loop",
-      "global": true,
-      "inviteOnly": true,
-      "ease": 1,
-      "official": "https://wavee.world/",
-      "checked": "2026-10",
-      "code": "",
-      "ref": "https://wavee.world/invitation/b96d00e6-b802-4a1b-8a66-2e3854a01ffd",
-      "trust": {
-        "cash": "partial",
-        "price": "na",
-        "operator": "yes"
-      },
-      "verify": [
-        {
-          "method": "none"
-        }
-      ],
-      "ja": {
-        "gain": "仕事が決まるたびにマッチング報酬",
-        "note": "完全招待制の仕事マッチング。自分が招待した人や、その先の人が仕事に決まるたび、招待報酬が何度でも入る（分配率7.5〜15%）。DMMやGMOペパボなどが求人を掲載",
-        "need": "招待リンクから登録",
-        "caution": "お金が入るのは仕事が決まったとき。報酬率は2024年6月の公式noteの内容"
-      },
-      "en": {
-        "gain": "A matching reward each time you land a job",
-        "note": "Invite-only job matching. Every time someone you invited (or someone they invited) lands a job, you earn a referral share again and again (7.5–15%). DMM, GMO Pepabo and others post jobs",
-        "need": "Sign up via the invite link",
-        "caution": "You earn when a job is matched. Rates are from the official note of June 2024"
-      },
-      "hi": {
-        "gain": "हर बार नौकरी मिलने पर मैचिंग इनाम",
-        "note": "इनवाइट-ओनली जॉब मैचिंग। आपके बुलाए व्यक्ति (या उनके बुलाए व्यक्ति) को जब भी नौकरी मिले, आपको बार-बार रेफ़रल हिस्सा मिलता है (7.5–15%)। DMM, GMO Pepabo जैसी कंपनियाँ नौकरियाँ डालती हैं",
-        "need": "इनवाइट लिंक से साइन अप करें",
-        "caution": "कमाई नौकरी मैच होने पर ही होती है। दरें जून 2024 के आधिकारिक नोट से हैं"
-      },
-      "zh": {
-        "gain": "每次找到工作都有匹配奖励",
-        "note": "完全邀请制的工作匹配平台。你邀请的人（或其邀请的人）每次找到工作，你都能反复获得推荐分成（7.5–15%）。DMM、GMO Pepabo 等公司在此发布职位",
-        "need": "通过邀请链接注册",
-        "caution": "只有在工作匹配成功时才有收入。分成比例来自 2024 年 6 月的官方 note"
-      },
-      "es": {
-        "gain": "Una recompensa cada vez que consigues trabajo",
-        "note": "Plataforma de empleo solo por invitación. Cada vez que alguien a quien invitaste (o a quien esa persona invitó) consigue trabajo, recibes una parte del referido una y otra vez (7,5–15 %). Publican ofertas DMM, GMO Pepabo y otras",
-        "need": "Regístrate con el enlace de invitación",
-        "caution": "Solo ganas cuando se concreta un empleo. Los porcentajes son de la nota oficial de junio de 2024"
-      },
-      "de": {
-        "gain": "Eine Vermittlungsprämie bei jeder Jobvermittlung",
-        "note": "Jobvermittlung nur auf Einladung. Jedes Mal, wenn jemand, den du eingeladen hast (oder den diese Person eingeladen hat), einen Job bekommt, erhältst du immer wieder einen Empfehlungsanteil (7,5–15 %). DMM, GMO Pepabo und andere schreiben Jobs aus",
-        "need": "Über den Einladungslink anmelden",
-        "caution": "Du verdienst, wenn ein Job vermittelt wird. Die Sätze stammen aus der offiziellen Mitteilung vom Juni 2024"
-      },
-      "ar": {
-        "gain": "مكافأة في كل مرة تحصل فيها على وظيفة",
-        "note": "منصة توظيف بالدعوة فقط. في كل مرة يحصل فيها شخص دعوته (أو شخص دعاه) على وظيفة، تحصل على حصة إحالة مرارًا وتكرارًا (7.5–15%). تنشر فيها شركات مثل DMM وGMO Pepabo وظائفها",
-        "need": "سجّل عبر رابط الدعوة",
-        "caution": "تكسب فقط عند إتمام التوظيف. النسب مأخوذة من المنشور الرسمي في يونيو 2024"
-      }
-    },
+    // 2026-12-25 停止中: サイトの持ち主の希望で、WAVEE へのリンクをいったんすべて外している。
+    // 戻すときは、下の行の先頭の「// 」を外し、src/worker.js の PAUSED から wavee を消す（PICKS と r5 も必要なら戻す）
+    // {
+    //   "id": "wavee",
+    //   "name": "WAVEE",
+    //   "cat": "career",
+    //   "type": "loop",
+    //   "global": true,
+    //   "inviteOnly": true,
+    //   "ease": 1,
+    //   "official": "https://wavee.world/",
+    //   "checked": "2026-10",
+    //   "code": "",
+    //   "ref": "https://wavee.world/invitation/b96d00e6-b802-4a1b-8a66-2e3854a01ffd",
+    //   "trust": {
+    //     "cash": "partial",
+    //     "price": "na",
+    //     "operator": "yes"
+    //   },
+    //   "verify": [
+    //     {
+    //       "method": "none"
+    //     }
+    //   ],
+    //   "ja": {
+    //     "gain": "仕事が決まるたびにマッチング報酬",
+    //     "note": "完全招待制の仕事マッチング。自分が招待した人や、その先の人が仕事に決まるたび、招待報酬が何度でも入る（分配率7.5〜15%）。DMMやGMOペパボなどが求人を掲載",
+    //     "need": "招待リンクから登録",
+    //     "caution": "お金が入るのは仕事が決まったとき。報酬率は2024年6月の公式noteの内容"
+    //   },
+    //   "en": {
+    //     "gain": "A matching reward each time you land a job",
+    //     "note": "Invite-only job matching. Every time someone you invited (or someone they invited) lands a job, you earn a referral share again and again (7.5–15%). DMM, GMO Pepabo and others post jobs",
+    //     "need": "Sign up via the invite link",
+    //     "caution": "You earn when a job is matched. Rates are from the official note of June 2024"
+    //   },
+    //   "hi": {
+    //     "gain": "हर बार नौकरी मिलने पर मैचिंग इनाम",
+    //     "note": "इनवाइट-ओनली जॉब मैचिंग। आपके बुलाए व्यक्ति (या उनके बुलाए व्यक्ति) को जब भी नौकरी मिले, आपको बार-बार रेफ़रल हिस्सा मिलता है (7.5–15%)। DMM, GMO Pepabo जैसी कंपनियाँ नौकरियाँ डालती हैं",
+    //     "need": "इनवाइट लिंक से साइन अप करें",
+    //     "caution": "कमाई नौकरी मैच होने पर ही होती है। दरें जून 2024 के आधिकारिक नोट से हैं"
+    //   },
+    //   "zh": {
+    //     "gain": "每次找到工作都有匹配奖励",
+    //     "note": "完全邀请制的工作匹配平台。你邀请的人（或其邀请的人）每次找到工作，你都能反复获得推荐分成（7.5–15%）。DMM、GMO Pepabo 等公司在此发布职位",
+    //     "need": "通过邀请链接注册",
+    //     "caution": "只有在工作匹配成功时才有收入。分成比例来自 2024 年 6 月的官方 note"
+    //   },
+    //   "es": {
+    //     "gain": "Una recompensa cada vez que consigues trabajo",
+    //     "note": "Plataforma de empleo solo por invitación. Cada vez que alguien a quien invitaste (o a quien esa persona invitó) consigue trabajo, recibes una parte del referido una y otra vez (7,5–15 %). Publican ofertas DMM, GMO Pepabo y otras",
+    //     "need": "Regístrate con el enlace de invitación",
+    //     "caution": "Solo ganas cuando se concreta un empleo. Los porcentajes son de la nota oficial de junio de 2024"
+    //   },
+    //   "de": {
+    //     "gain": "Eine Vermittlungsprämie bei jeder Jobvermittlung",
+    //     "note": "Jobvermittlung nur auf Einladung. Jedes Mal, wenn jemand, den du eingeladen hast (oder den diese Person eingeladen hat), einen Job bekommt, erhältst du immer wieder einen Empfehlungsanteil (7,5–15 %). DMM, GMO Pepabo und andere schreiben Jobs aus",
+    //     "need": "Über den Einladungslink anmelden",
+    //     "caution": "Du verdienst, wenn ein Job vermittelt wird. Die Sätze stammen aus der offiziellen Mitteilung vom Juni 2024"
+    //   },
+    //   "ar": {
+    //     "gain": "مكافأة في كل مرة تحصل فيها على وظيفة",
+    //     "note": "منصة توظيف بالدعوة فقط. في كل مرة يحصل فيها شخص دعوته (أو شخص دعاه) على وظيفة، تحصل على حصة إحالة مرارًا وتكرارًا (7.5–15%). تنشر فيها شركات مثل DMM وGMO Pepabo وظائفها",
+    //     "need": "سجّل عبر رابط الدعوة",
+    //     "caution": "تكسب فقط عند إتمام التوظيف. النسب مأخوذة من المنشور الرسمي في يونيو 2024"
+    //   }
+    // },
     {
       "id": "trima",
       "name": "トリマ",
@@ -2904,14 +2906,14 @@ module.exports = {
   ],
   "PICKS": [
     {
-      "id": "wavee",
-      "ja": "招待制の仕事マッチング。招待した人が仕事に決まるたびに報酬が入る",
-      "en": "Invite-only job matching. You earn a reward each time someone you invited lands a job",
-      "zh": "邀请制的工作匹配平台。你邀请的人每次找到工作，你都能获得奖励",
-      "hi": "सिर्फ़ इनवाइट से जॉब मैचिंग। आपके बुलाए व्यक्ति को जब भी नौकरी मिले, आपको इनाम मिलता है",
-      "es": "Empleo solo por invitación. Ganas una recompensa cada vez que alguien a quien invitaste consigue trabajo",
-      "ar": "منصة توظيف بالدعوة فقط. تحصل على مكافأة في كل مرة يحصل فيها شخص دعوته على وظيفة",
-      "de": "Jobvermittlung nur auf Einladung. Du bekommst eine Prämie, wenn jemand, den du eingeladen hast, einen Job findet"
+      "id": "wowapp",
+      "ja": "招待制のチャット・通話アプリ。毎日使うと少額の報酬がたまる。1日の額はごくわずかで、多段階の紹介のしくみがある",
+      "en": "Invite-only chat and calling app with small rewards for daily use. Daily amounts are tiny, and referrals are multi-level",
+      "zh": "仅限邀请的聊天、通话应用，每天使用可得少量奖励。每天的金额极少，推荐为多层级模式",
+      "hi": "सिर्फ़ निमंत्रण वाला चैट और कॉलिंग ऐप, रोज़ के इस्तेमाल पर थोड़े इनाम। रोज़ की रकम बहुत कम है और रेफ़रल मल्टी-लेवल है",
+      "es": "App de chat y llamadas solo por invitación, con pequeñas recompensas por usarla a diario. Los importes son mínimos y los referidos son multinivel",
+      "ar": "تطبيق دردشة ومكالمات بالدعوة فقط، بمكافآت صغيرة للاستخدام اليومي. المبالغ اليومية ضئيلة جدًا والإحالات متعددة المستويات",
+      "de": "Chat- und Telefonie-App nur auf Einladung, mit kleinen Prämien für tägliche Nutzung. Die Tagesbeträge sind winzig, das Empfehlungssystem ist mehrstufig"
     },
     {
       "id": "pawns",
@@ -2935,6 +2937,16 @@ module.exports = {
     }
   ],
   "NEWS": [
+    {
+      "date": "2026-12-25",
+      "ja": "「まず入れるならこの3つ」の1つ目を招待制のチャット・通話アプリ「WowApp」に変更。WAVEEの掲載は一時停止中です",
+      "en": "“Start with these 3” now begins with WowApp, an invite-only chat and calling app. The WAVEE listing is paused for now",
+      "zh": "“先装这 3 个”的第一个改为仅限邀请的聊天、通话应用 WowApp。WAVEE 的刊载暂停",
+      "hi": "“शुरुआत इन 3 से करें” में अब पहले नंबर पर WowApp है, जो सिर्फ़ निमंत्रण वाला चैट और कॉलिंग ऐप है। WAVEE की लिस्टिंग फ़िलहाल रोकी गई है",
+      "es": "«Empieza por estas 3» ahora empieza por WowApp, una app de chat y llamadas solo por invitación. La ficha de WAVEE está en pausa por ahora",
+      "de": "„Fang mit diesen 3 an“ beginnt jetzt mit WowApp, einer Chat- und Telefonie-App nur auf Einladung. Der Eintrag zu WAVEE pausiert vorerst",
+      "ar": "قسم «ابدأ بهذه الثلاثة» يبدأ الآن بـ⁦WowApp⁩، تطبيق دردشة ومكالمات بالدعوة فقط. وإدراج ⁦WAVEE⁩ متوقف مؤقتًا"
+    },
     {
       "date": "2026-12-25",
       "en": "Updated both benefits guides: Japan’s Worker Burden Relief Payment is up to ¥27,000 per person for fiscal 2027 (Finance Ministry, 25 December). Added a table by income, answers on who qualifies and a calculator with a shareable result",
@@ -5019,7 +5031,7 @@ module.exports = {
       "r3": "キュウフ PoY",
       "r3v": "毎月",
       "r4": "ショウカイ ハピタス",
-      "r5": "ホウシュウ WAVEE",
+      "r5": "ホウシュウ WowApp",
       "r5v": "マッチ時",
       "bookNote": "※ イメージです。実際の特典と条件は各カードをご確認ください。",
       "hanko": "寝て<br>た日",
@@ -5751,7 +5763,7 @@ module.exports = {
       "r3": "GRANT POY",
       "r3v": "MONTHLY",
       "r4": "REFERRAL HAPITAS",
-      "r5": "REWARD WAVEE",
+      "r5": "REWARD WowApp",
       "r5v": "ON MATCH",
       "bookNote": "Illustration only. See each card for the actual bonus and conditions.",
       "hanko": "PAID<br>ASLEEP",
@@ -6482,7 +6494,7 @@ module.exports = {
       "r3": "अनुदान PoY",
       "r3v": "मासिक",
       "r4": "रेफ़रल HAPITAS",
-      "r5": "इनाम WAVEE",
+      "r5": "इनाम WowApp",
       "r5v": "मैच पर",
       "bookNote": "सिर्फ़ उदाहरण। असली बोनस और शर्तें हर कार्ड पर देखें।",
       "hanko": "सोते<br>हुए",
@@ -7213,7 +7225,7 @@ module.exports = {
       "r3": "发放 PoY",
       "r3v": "每月",
       "r4": "推荐 HAPITAS",
-      "r5": "奖励 WAVEE",
+      "r5": "奖励 WowApp",
       "r5v": "匹配时",
       "bookNote": "仅为示意。实际奖励和条件请查看各卡片。",
       "hanko": "躺着<br>到账",
@@ -7946,7 +7958,7 @@ module.exports = {
       "r3": "SUBSIDIO POY",
       "r3v": "MENSUAL",
       "r4": "REFERIDO HAPITAS",
-      "r5": "PREMIO WAVEE",
+      "r5": "PREMIO WowApp",
       "r5v": "AL CONTRATAR",
       "bookNote": "Solo es una ilustración. Consulta cada tarjeta para ver el bono y las condiciones reales.",
       "hanko": "COBRADO<br>DORMIDO",
@@ -8677,7 +8689,7 @@ module.exports = {
       "r3": "منحة PoY",
       "r3v": "شهريًا",
       "r4": "إحالة HAPITAS",
-      "r5": "مكافأة WAVEE",
+      "r5": "مكافأة WowApp",
       "r5v": "عند التوظيف",
       "bookNote": "للتوضيح فقط. راجع كل بطاقة لمعرفة المكافأة والشروط الفعلية.",
       "hanko": "دُفع<br>وأنت نائم",
@@ -9408,7 +9420,7 @@ module.exports = {
       "r3": "ZUTEILUNG POY",
       "r3v": "MONATLICH",
       "r4": "EMPFEHLUNG HAPITAS",
-      "r5": "PRÄMIE WAVEE",
+      "r5": "PRÄMIE WowApp",
       "r5v": "BEI MATCH",
       "bookNote": "Nur zur Veranschaulichung. Die tatsächlichen Boni und Bedingungen stehen auf den einzelnen Karten.",
       "hanko": "IM<br>SCHLAF",

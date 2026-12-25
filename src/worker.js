@@ -10,10 +10,15 @@ import HH_CARDS from './household-cards.json';
 const LANGS = new Set(['ja', 'zh', 'hi', 'es', 'de', 'ar']);
 const BOT = /bot|crawl|spider|slurp|preview|fetch|monitor|headless|lighthouse|curl|wget|python|httpclient|java\/|go-http|node/i;
 
+// 掲載を一時停止しているサービスのページは、その言語の一覧へ 302 で送る（戻すときは id をここから消す）
+const PAUSED = /^\/((?:ja|zh|hi|es|de|ar)\/)?services\/(?:wavee)\/?$/;
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     if (url.pathname === '/b') return beacon(request, env, url);
+    const paused = url.pathname.match(PAUSED);
+    if (paused) return new Response(null, { status: 302, headers: { location: `/${paused[1] || ''}#list`, 'cache-control': 'no-store' } });
     const res = await env.ASSETS.fetch(request);
     // 末尾の / がない URL（/ja → /ja/ など）には静的ファイル側が 307 を返す。検索エンジン向けに 301 にそろえる（クエリはそのまま）。
     // 存在しないパスはリダイレクトされず、そのまま 404 になる。リダイレクトはページの表示として数えない
