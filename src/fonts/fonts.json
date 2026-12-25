@@ -191,6 +191,10 @@
    {
     "file": "noto-kufi-arabic-700-ar-87f8705982.woff2",
     "chars": "!Qz"
+   },
+   {
+    "file": "noto-kufi-arabic-700-ar-5a725c1720.woff2",
+    "chars": "£"
    }
   ],
   "ar:dot": [
@@ -435,6 +439,10 @@
    {
     "file": "dela-gothic-one-400-de-8a15f1cb09.woff2",
     "chars": "!"
+   },
+   {
+    "file": "dela-gothic-one-400-de-4522799383.woff2",
+    "chars": "£"
    }
   ],
   "de:dot": [
@@ -671,6 +679,10 @@
    {
     "file": "dela-gothic-one-400-en-8a15f1cb09.woff2",
     "chars": "!"
+   },
+   {
+    "file": "dela-gothic-one-400-en-74b2cfc582.woff2",
+    "chars": "£₩"
    }
   ],
   "en:dot": [
@@ -943,6 +955,10 @@
    {
     "file": "dela-gothic-one-400-es-8a15f1cb09.woff2",
     "chars": "!"
+   },
+   {
+    "file": "dela-gothic-one-400-es-4522799383.woff2",
+    "chars": "£"
    }
   ],
   "es:dot": [
@@ -1455,6 +1471,10 @@
    {
     "file": "zen-kaku-gothic-new-400-ja-0052f5ba30.woff2",
     "chars": "焦詰"
+   },
+   {
+    "file": "zen-kaku-gothic-new-400-ja-5ce3967f03.woff2",
+    "chars": "刊幕陜"
    }
   ],
   "ja:body:700": [
@@ -1777,6 +1797,10 @@
    {
     "file": "zen-kaku-gothic-new-700-ja-4f66dc2a38.woff2",
     "chars": "焦詰"
+   },
+   {
+    "file": "zen-kaku-gothic-new-700-ja-716abd0366.woff2",
+    "chars": "刊幕陜"
    }
   ],
   "ja:display": [
@@ -2007,6 +2031,10 @@
    {
     "file": "dela-gothic-one-400-ja-a21896d461.woff2",
     "chars": "務夫妻弁扶養"
+   },
+   {
+    "file": "dela-gothic-one-400-ja-e3d3ed27f9.woff2",
+    "chars": "三刊単可展柱疑簡能英落設遅防降陜院題"
    }
   ],
   "ja:dot": [
@@ -2407,6 +2435,10 @@
    {
     "file": "noto-sans-sc-400-zh-4e6dddbc90.woff2",
     "chars": "氏"
+   },
+   {
+    "file": "noto-sans-sc-400-zh-61b0813b94.woff2",
+    "chars": "患狂番疯癌遴陕"
    }
   ],
   "zh:body:700": [
@@ -2753,6 +2785,10 @@
    {
     "file": "noto-sans-sc-700-zh-8552ed3291.woff2",
     "chars": "氏"
+   },
+   {
+    "file": "noto-sans-sc-700-zh-78109fdb6b.woff2",
+    "chars": "患狂番疯癌遴陕"
    }
   ],
   "zh:display": [
@@ -2979,6 +3015,10 @@
    {
     "file": "noto-sans-sc-900-zh-5b65b9ef99.woff2",
     "chars": "偶养兼化围抚缴范辩"
+   },
+   {
+    "file": "noto-sans-sc-900-zh-8f5fc341d5.woff2",
+    "chars": "书千压原县含城川柱止疑简落话质遴镑陕院"
    }
   ],
   "zh:dot": [

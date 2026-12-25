@@ -83,6 +83,7 @@
 @font-face{font-family:"Noto Kufi Arabic";font-style:normal;font-weight:700;font-display:optional;src:url(/fonts/noto-kufi-arabic-700-ar-adaa029bda.woff2) format("woff2");unicode-range:U+27}
 @font-face{font-family:"Noto Kufi Arabic";font-style:normal;font-weight:700;font-display:optional;src:url(/fonts/noto-kufi-arabic-700-ar-89315cdebd.woff2) format("woff2");unicode-range:U+2013}
 @font-face{font-family:"Noto Kufi Arabic";font-style:normal;font-weight:700;font-display:optional;src:url(/fonts/noto-kufi-arabic-700-ar-87f8705982.woff2) format("woff2");unicode-range:U+21,U+51,U+7a}
+@font-face{font-family:"Noto Kufi Arabic";font-style:normal;font-weight:700;font-display:optional;src:url(/fonts/noto-kufi-arabic-700-ar-5a725c1720.woff2) format("woff2");unicode-range:U+a3}
 @font-face{font-family:"Dela Gothic One";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/dela-gothic-one-400-ar-7bae6950fd.woff2) format("woff2");unicode-range:U+41-4d,U+4f-62,U+67-11e}
 @font-face{font-family:"Dela Gothic One";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/dela-gothic-one-400-ar-db092fbc2a.woff2) format("woff2");unicode-range:U+65}
 @font-face{font-family:"Dela Gothic One";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/dela-gothic-one-400-ar-11be7147c8.woff2) format("woff2");unicode-range:U+4e}
@@ -181,7 +182,13 @@ html[lang="hi"] .label,html[lang="hi"] .cat,html[lang="ar"] .label,html[lang="ar
 .qz-home{margin-top:10px;display:flex;flex-wrap:wrap;gap:0 20px}
 .qz-home a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:.95rem;color:var(--gold);text-underline-offset:4px}
 /* ヒーローの下の入口: 国の費用・わが家の計算機・新しいエッセイ */
-.he{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding-bottom:clamp(28px,5vw,48px)}
+.now{width:fit-content;max-width:100%;position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;margin-top:12px;padding:2px 16px;border-radius:12px;border:1px solid color-mix(in srgb,var(--gold) 45%,var(--line));background:color-mix(in srgb,var(--surface) 88%,transparent)}
+.now b{flex:none;font-size:.8125rem;color:var(--gold)}
+.now ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 22px;min-width:0}
+.now li{min-width:0}
+.now a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:.92rem;line-height:1.5;color:var(--ink);text-underline-offset:4px;overflow-wrap:break-word}
+@media (max-width:760px){.now{display:block;padding:8px 14px 4px}.now ul{display:grid;gap:0}}
+.he{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding-block:0 clamp(28px,5vw,48px)}
 .he-c{display:grid;gap:8px;align-content:start;min-width:0;padding:20px 22px;border-radius:14px;border:1px solid var(--line);border-inline-start:4px solid var(--gold);background:color-mix(in srgb,var(--surface) 78%,transparent)}
 .he-c h2{font-size:clamp(1.25rem,3vw,1.6rem);color:#fff;overflow-wrap:break-word}
 .he-c p{margin:0;font-size:.95rem;line-height:1.75;overflow-wrap:break-word}
@@ -608,7 +615,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
   .foot>span:first-child,.foot>span:last-child{grid-column:1/-1;padding-block:8px}
   .horizon{height:110px}
   .picks{grid-template-columns:1fr}
-  .moon{width:76px;height:76px;top:150px;inset-inline-end:4px;opacity:.85}
+  .moon{width:76px;height:76px;top:330px;inset-inline-end:4px;opacity:.85}
   /* 動かない寝息はスマホだと見出しの上の文字に重なるので出さない */
   .zzz{display:none}
   .ledger table{min-width:300px}
@@ -1093,7 +1100,7 @@ html[lang="zh-Hans"] .qz-t,html[lang="hi"] .qz-t,html[lang="ar"] .qz-t{font-weig
 <main class="cx cx-wide">
 <header class="orgs-head"><p class="eyebrow"><a href="/ar/timeline/">الخط الزمني</a></p><h1>101 تجربة للدخل المضمون في الولايات المتحدة</h1><p class="orgs-intro">دفعت مدن ومقاطعات وولايات ومنظمات غير ربحية في الولايات المتحدة للناس مبلغًا نقديًا ثابتًا كل شهر دون شروط، لمعرفة أثر الدخل المضمون. هذه هي التجارب الـ101 في خطنا الزمني التي استطعنا التحقق منها عبر صفحة رسمية أو تقييم منشور. افتح أي صف لترى من نفّذها ومن كان يحق له التقديم وكم دُفع وما الذي تبيّن.</p>
 <p class="us-sum"><span>31 ولاية</span><span>54 لها تقييم منشور</span></p>
-<p class="oss-note">الجدول بصيغة ⁦JSON⁩: <a href="https://neteru-nyukin.eltociear.workers.dev/us-pilots.json" dir="ltr">us-pilots.json</a> (⁦CC BY 4.0⁩) · <a href="/ar/data/#ds-us-pilots">البيانات المفتوحة: كل المجموعات وعددها 21</a> · <a href="/ar/about/">عن هذا الموقع: المصادر والاستشهاد والتصحيحات</a></p>
+<p class="oss-note">الجدول بصيغة ⁦JSON⁩: <a href="https://neteru-nyukin.eltociear.workers.dev/us-pilots.json" dir="ltr">us-pilots.json</a> (⁦CC BY 4.0⁩) · <a href="/ar/data/#ds-us-pilots">البيانات المفتوحة: كل المجموعات وعددها 22</a> · <a href="/ar/about/">عن هذا الموقع: المصادر والاستشهاد والتصحيحات</a></p>
 <div class="shr"><a class="btn shr-x" href="https://x.com/intent/post?text=101%20%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9%20%D9%84%D9%84%D8%AF%D8%AE%D9%84%20%D8%A7%D9%84%D9%85%D8%B6%D9%85%D9%88%D9%86%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9%0Ahttps%3A%2F%2Fneteru-nyukin.eltociear.workers.dev%2Far%2Fpilots%2Fus%2F%3Fs%3Dshare%20%23%D8%A7%D9%84%D8%AF%D8%AE%D9%84_%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A" target="_blank" rel="noopener"><svg class="xicon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>شارك على ⁦X⁩</span></a><button class="btn shr-o" type="button" data-copy="https://neteru-nyukin.eltociear.workers.dev/ar/pilots/us/?s=share">نسخ الرابط</button><button class="btn shr-o" type="button" data-native="https://neteru-nyukin.eltociear.workers.dev/ar/pilots/us/?s=share" data-text="101 تجربة للدخل المضمون في الولايات المتحدة #الدخل_الأساسي" hidden>مشاركة</button></div></header>
 <label class="cx-q"><span class="vh">ابحث بالمدينة أو الولاية أو البرنامج</span><input class="cx-num" id="cxQ" type="search" placeholder="ابحث بالمدينة أو الولاية أو البرنامج" autocomplete="off"></label>
 <div class="cx-tw"><table class="cx-tbl us-tbl" id="cxTbl"><thead><tr><th scope="col" aria-sort="ascending"><button type="button" data-k="n">البرنامج</button></th><th scope="col" class="us-st"><button type="button" data-k="s">الولاية</button></th><th scope="col" class="num us-y"><button type="button" data-k="y">السنوات</button></th><th scope="col" class="num"><button type="button" data-k="m">بالدولار شهريًا</button></th><th scope="col" class="num"><button type="button" data-k="c">المستفيدون</button></th><th scope="col"><button type="button" data-k="e">التقييم</button></th></tr></thead><tbody>

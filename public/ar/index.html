@@ -89,6 +89,7 @@
 @font-face{font-family:"Noto Kufi Arabic";font-style:normal;font-weight:700;font-display:optional;src:url(/fonts/noto-kufi-arabic-700-ar-adaa029bda.woff2) format("woff2");unicode-range:U+27}
 @font-face{font-family:"Noto Kufi Arabic";font-style:normal;font-weight:700;font-display:optional;src:url(/fonts/noto-kufi-arabic-700-ar-89315cdebd.woff2) format("woff2");unicode-range:U+2013}
 @font-face{font-family:"Noto Kufi Arabic";font-style:normal;font-weight:700;font-display:optional;src:url(/fonts/noto-kufi-arabic-700-ar-87f8705982.woff2) format("woff2");unicode-range:U+21,U+51,U+7a}
+@font-face{font-family:"Noto Kufi Arabic";font-style:normal;font-weight:700;font-display:optional;src:url(/fonts/noto-kufi-arabic-700-ar-5a725c1720.woff2) format("woff2");unicode-range:U+a3}
 @font-face{font-family:"Dela Gothic One";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/dela-gothic-one-400-ar-7bae6950fd.woff2) format("woff2");unicode-range:U+41-4d,U+4f-62,U+67-11e}
 @font-face{font-family:"Dela Gothic One";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/dela-gothic-one-400-ar-db092fbc2a.woff2) format("woff2");unicode-range:U+65}
 @font-face{font-family:"Dela Gothic One";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/dela-gothic-one-400-ar-11be7147c8.woff2) format("woff2");unicode-range:U+4e}
@@ -187,7 +188,13 @@ html[lang="hi"] .label,html[lang="hi"] .cat,html[lang="ar"] .label,html[lang="ar
 .qz-home{margin-top:10px;display:flex;flex-wrap:wrap;gap:0 20px}
 .qz-home a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:.95rem;color:var(--gold);text-underline-offset:4px}
 /* ヒーローの下の入口: 国の費用・わが家の計算機・新しいエッセイ */
-.he{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding-bottom:clamp(28px,5vw,48px)}
+.now{width:fit-content;max-width:100%;position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;margin-top:12px;padding:2px 16px;border-radius:12px;border:1px solid color-mix(in srgb,var(--gold) 45%,var(--line));background:color-mix(in srgb,var(--surface) 88%,transparent)}
+.now b{flex:none;font-size:.8125rem;color:var(--gold)}
+.now ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 22px;min-width:0}
+.now li{min-width:0}
+.now a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:.92rem;line-height:1.5;color:var(--ink);text-underline-offset:4px;overflow-wrap:break-word}
+@media (max-width:760px){.now{display:block;padding:8px 14px 4px}.now ul{display:grid;gap:0}}
+.he{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding-block:0 clamp(28px,5vw,48px)}
 .he-c{display:grid;gap:8px;align-content:start;min-width:0;padding:20px 22px;border-radius:14px;border:1px solid var(--line);border-inline-start:4px solid var(--gold);background:color-mix(in srgb,var(--surface) 78%,transparent)}
 .he-c h2{font-size:clamp(1.25rem,3vw,1.6rem);color:#fff;overflow-wrap:break-word}
 .he-c p{margin:0;font-size:.95rem;line-height:1.75;overflow-wrap:break-word}
@@ -614,7 +621,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
   .foot>span:first-child,.foot>span:last-child{grid-column:1/-1;padding-block:8px}
   .horizon{height:110px}
   .picks{grid-template-columns:1fr}
-  .moon{width:76px;height:76px;top:150px;inset-inline-end:4px;opacity:.85}
+  .moon{width:76px;height:76px;top:330px;inset-inline-end:4px;opacity:.85}
   /* 動かない寝息はスマホだと見出しの上の文字に重なるので出さない */
   .zzz{display:none}
   .ledger table{min-width:300px}
@@ -642,6 +649,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 <div class="zzz" aria-hidden="true"><i>z</i><i>z</i><i>Z</i></div>
 <div class="wrap">
 <p class="pr"><b>PR</b><span>تحتوي هذه الصفحة على روابط ورموز إحالة. إذا سجّلت عبرها، فقد يحصل صاحب الموقع أيضًا على مكافأة.</span></p>
+<nav class="now" aria-label="الآن"><b>الآن</b><ul><li><a href="essays/altman-trillion-ai-tokens/?s=home-now-essay">تريليون رمز ذكاء اصطناعي لكل فرد؟ الحساب يقول مليارًا</a></li><li><a href="guides/worker-relief-payment/?s=home-now-wrp">دفعة الدعم اليابانية 2027: حتى 27,000 ين حسب الدخل</a></li></ul></nav>
 
 <header class="hero" id="top">
   <div>
@@ -687,8 +695,8 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 <section class="he" aria-label="حاسبة الدخل الأساسي">
 <div class="he-c"><h2>كم يكلّف في بلدك؟</h2><p>إعطاء الجميع في مصر مبلغ ⁦‏1,000 E£⁩ شهريًا (المبلغ المرجعي في الحاسبة) يكلّف 1.42 تريليون جنيه في السنة (نحو 28.6 مليار دولار أمريكي)، أي 7.8‎%‎ من الناتج المحلي الإجمالي.</p><p class="he-n">211 بلدًا وإقليمًا، ببيانات رسمية ومصادر.</p><p class="he-a"><a class="btn solid" href="calc/eg/?s=home-country">اطّلع على أرقام مصر ←</a><a href="calc/countries/?s=home-country">مقارنة بين 211 بلدًا وإقليمًا ←</a></p></div>
 <div class="he-c"><h2>هل تربح أسرتك أم تخسر؟</h2><p>أدخل أسرتك ودخلك ومعاشك والمساعدة العامة لترى كم تربح أسرتك أو تخسر كل شهر مع دخل أساسي من 30,000 إلى 100,000 ين شهريًا.</p><p class="he-n">للأسر في اليابان: تستخدم أرقام السنة المالية ⁦2026⁩ في اليابان لإعانة الأطفال والمعاشات والمساعدة العامة، بالين.</p><p class="he-a"><a class="btn solid" href="calc/household/?s=home-hh">احسب لأسرتي ←</a></p></div>
-<nav class="he-es" aria-label="أحدث المقالات"><b>أحدث المقالات</b><ul><li><span class="he-k">بيانات</span><a href="essays/support-payment-100000-yen-vs-basic-income/?s=home-essay">100,000 ين سنويًا: كم تقترب من الدخل الأساسي؟</a></li><li><span class="he-k">بيانات</span><a href="essays/japan-uniform-payment-vs-targeted/?s=home-essay">لماذا لا مال للجميع هذه المرة؟ ثلاث دفعات يابانية</a></li><li><span class="he-k">بيانات</span><a href="essays/ireland-basic-income-arts-lottery/?s=home-essay">دخل أساسي بالقرعة؟ برنامج فناني أيرلندا</a></li><li><span class="he-k">مقال رأي</span><a href="essays/ai-unemployment-basic-income/?s=home-essay">إذا أنهى الذكاء الاصطناعي الوظائف، فلن تصمد الرعاية. لهذا نحتاج دخلًا أساسيًا</a></li></ul><a class="he-all" href="essays/">كل المقالات ←</a></nav>
-<p class="he-r"><span>للباحثين والصحفيين:</span><a href="about/?s=home-about">عن هذا الموقع: المصادر والاستشهاد والتصحيحات</a><a href="data/?s=home-data">البيانات المفتوحة: كل المجموعات وعددها 21</a></p>
+<nav class="he-es" aria-label="أحدث المقالات"><b>أحدث المقالات</b><ul><li><span class="he-k">بيانات</span><a href="essays/altman-trillion-ai-tokens/?s=home-essay">تريليون رمز ذكاء اصطناعي بدل النقود؟ الحساب يقول مليارًا</a></li><li><span class="he-k">بيانات</span><a href="essays/support-payment-100000-yen-vs-basic-income/?s=home-essay">100,000 ين سنويًا: كم تقترب من الدخل الأساسي؟</a></li><li><span class="he-k">بيانات</span><a href="essays/japan-uniform-payment-vs-targeted/?s=home-essay">لماذا لا مال للجميع هذه المرة؟ ثلاث دفعات يابانية</a></li><li><span class="he-k">مقال رأي</span><a href="essays/ai-unemployment-basic-income/?s=home-essay">إذا أنهى الذكاء الاصطناعي الوظائف، فلن تصمد الرعاية. لهذا نحتاج دخلًا أساسيًا</a></li></ul><a class="he-all" href="essays/">كل المقالات ←</a></nav>
+<p class="he-r"><span>للباحثين والصحفيين:</span><a href="about/?s=home-about">عن هذا الموقع: المصادر والاستشهاد والتصحيحات</a><a href="data/?s=home-data">البيانات المفتوحة: كل المجموعات وعددها 22</a></p>
 </section>
 </div>
 </div>
@@ -1288,7 +1296,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 
 <section id="news">
   <div class="sec-head rv"><p class="eyebrow"><span class="dot">02:00</span>التحديثات</p><h2>آخر التحديثات</h2></div>
-  <ol class="news rv"><li><time class="dot" datetime="2026-12-25">2026.12.25</time><ul><li>قسم «ابدأ بهذه الثلاثة» يبدأ الآن بـ⁦WowApp⁩، تطبيق دردشة ومكالمات بالدعوة فقط. وإدراج ⁦WAVEE⁩ متوقف مؤقتًا</li><li>حدّثنا دليلي المدفوعات: دفعة تخفيف العبء عن العاملين في اليابان حتى 27,000 ين للفرد في السنة المالية 2027 (وزارة المالية، 25 ديسمبر). أضفنا جدولًا حسب الدخل وإجابات عن المستحقين وحاسبة يمكن مشاركة نتيجتها</li></ul></li><li><time class="dot" datetime="2026-12-21">2026.12.21</time><ul><li>حدّثنا صفحة دفعة تخفيف العبء عن العاملين وقائمة المدفوعات الوطنية: أقرّت الجلسة العامة لمجلس المستشارين القانون في 14 ديسمبر بـ 126 صوتًا مقابل 117 وصدر في 18 ديسمبر؛ ولا تزال المبالغ وحدود الدخل بانتظار مرسوم حكومي؛ ودعم البنزين 17.3 ينًا للتر منذ 17 ديسمبر</li></ul></li><li><time class="dot" datetime="2026-12-14">2026.12.14</time><ul><li>حدّثنا صفحة دفعة تخفيف العبء عن العاملين وقائمة المدفوعات الوطنية: تفيد التقارير بأن اللجنة الخاصة في مجلس المستشارين رفضت مشروع القانون في 11 ديسمبر بـ 19 صوتًا مقابل 20، وتم تمديد الدورة حتى 23 ديسمبر، ومن المقرر أن يجري التصويت في الجلسة العامة في 14 ديسمبر، ودعم الوقود 23.2 ين للتر منذ 10 ديسمبر</li></ul></li><li><time class="dot" datetime="2026-12-13">2026.12.13</time><ul><li>أصبح ⁦Circles (Gnosis App)⁩ مدرجًا باسمه الجديد ⁦Circles App⁩</li><li>أضفنا رابط إحالة لـ⁦Circles (Gnosis App)⁩</li></ul></li><li><time class="dot" datetime="2026-12-07">2026.12.07</time><ul><li>حدّثنا صفحة دفعة تخفيف العبء عن العاملين وقائمة المدفوعات الوطنية: تفيد التقارير بأن الأغلبية الحاكمة تستهدف إقرار مشروع القانون في الجلسة العامة لمجلس المستشارين في 11 ديسمبر، و26 ساعة من الأسئلة الموجهة إلى الحكومة بعد جلسة 7 ديسمبر، ولم يُقرَّر تمديد الدورة، ويبلغ دعم الوقود 24.2 ين للتر منذ 3 ديسمبر</li></ul></li></ol>
+  <ol class="news rv"><li><time class="dot" datetime="2026-12-25">2026.12.25</time><ul><li>أضفنا مقالًا عن «تريليون رمز ذكاء اصطناعي للجميع» مع بياناته، وأخبار الدخل الأساسي لثلاثة أسابيع من ديسمبر.</li><li>قسم «ابدأ بهذه الثلاثة» يبدأ الآن بـ⁦WowApp⁩، تطبيق دردشة ومكالمات بالدعوة فقط. وإدراج ⁦WAVEE⁩ متوقف مؤقتًا</li><li>حدّثنا دليلي المدفوعات: دفعة تخفيف العبء عن العاملين في اليابان حتى 27,000 ين للفرد في السنة المالية 2027 (وزارة المالية، 25 ديسمبر). أضفنا جدولًا حسب الدخل وإجابات عن المستحقين وحاسبة يمكن مشاركة نتيجتها</li></ul></li><li><time class="dot" datetime="2026-12-21">2026.12.21</time><ul><li>حدّثنا صفحة دفعة تخفيف العبء عن العاملين وقائمة المدفوعات الوطنية: أقرّت الجلسة العامة لمجلس المستشارين القانون في 14 ديسمبر بـ 126 صوتًا مقابل 117 وصدر في 18 ديسمبر؛ ولا تزال المبالغ وحدود الدخل بانتظار مرسوم حكومي؛ ودعم البنزين 17.3 ينًا للتر منذ 17 ديسمبر</li></ul></li><li><time class="dot" datetime="2026-12-14">2026.12.14</time><ul><li>حدّثنا صفحة دفعة تخفيف العبء عن العاملين وقائمة المدفوعات الوطنية: تفيد التقارير بأن اللجنة الخاصة في مجلس المستشارين رفضت مشروع القانون في 11 ديسمبر بـ 19 صوتًا مقابل 20، وتم تمديد الدورة حتى 23 ديسمبر، ومن المقرر أن يجري التصويت في الجلسة العامة في 14 ديسمبر، ودعم الوقود 23.2 ين للتر منذ 10 ديسمبر</li></ul></li><li><time class="dot" datetime="2026-12-13">2026.12.13</time><ul><li>أصبح ⁦Circles (Gnosis App)⁩ مدرجًا باسمه الجديد ⁦Circles App⁩</li><li>أضفنا رابط إحالة لـ⁦Circles (Gnosis App)⁩</li></ul></li><li><time class="dot" datetime="2026-12-07">2026.12.07</time><ul><li>حدّثنا صفحة دفعة تخفيف العبء عن العاملين وقائمة المدفوعات الوطنية: تفيد التقارير بأن الأغلبية الحاكمة تستهدف إقرار مشروع القانون في الجلسة العامة لمجلس المستشارين في 11 ديسمبر، و26 ساعة من الأسئلة الموجهة إلى الحكومة بعد جلسة 7 ديسمبر، ولم يُقرَّر تمديد الدورة، ويبلغ دعم الوقود 24.2 ين للتر منذ 3 ديسمبر</li></ul></li></ol>
   <p class="news-more rv"><a class="orgs-tl" href="news/">أخبار الدخل الأساسي، تُحدَّث أسبوعيًا →</a></p>
 </section>
 

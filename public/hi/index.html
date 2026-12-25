@@ -181,7 +181,13 @@ html[lang="hi"] .label,html[lang="hi"] .cat,html[lang="ar"] .label,html[lang="ar
 .qz-home{margin-top:10px;display:flex;flex-wrap:wrap;gap:0 20px}
 .qz-home a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:.95rem;color:var(--gold);text-underline-offset:4px}
 /* ヒーローの下の入口: 国の費用・わが家の計算機・新しいエッセイ */
-.he{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding-bottom:clamp(28px,5vw,48px)}
+.now{width:fit-content;max-width:100%;position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;margin-top:12px;padding:2px 16px;border-radius:12px;border:1px solid color-mix(in srgb,var(--gold) 45%,var(--line));background:color-mix(in srgb,var(--surface) 88%,transparent)}
+.now b{flex:none;font-size:.8125rem;color:var(--gold)}
+.now ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 22px;min-width:0}
+.now li{min-width:0}
+.now a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:.92rem;line-height:1.5;color:var(--ink);text-underline-offset:4px;overflow-wrap:break-word}
+@media (max-width:760px){.now{display:block;padding:8px 14px 4px}.now ul{display:grid;gap:0}}
+.he{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding-block:0 clamp(28px,5vw,48px)}
 .he-c{display:grid;gap:8px;align-content:start;min-width:0;padding:20px 22px;border-radius:14px;border:1px solid var(--line);border-inline-start:4px solid var(--gold);background:color-mix(in srgb,var(--surface) 78%,transparent)}
 .he-c h2{font-size:clamp(1.25rem,3vw,1.6rem);color:#fff;overflow-wrap:break-word}
 .he-c p{margin:0;font-size:.95rem;line-height:1.75;overflow-wrap:break-word}
@@ -608,7 +614,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
   .foot>span:first-child,.foot>span:last-child{grid-column:1/-1;padding-block:8px}
   .horizon{height:110px}
   .picks{grid-template-columns:1fr}
-  .moon{width:76px;height:76px;top:150px;inset-inline-end:4px;opacity:.85}
+  .moon{width:76px;height:76px;top:330px;inset-inline-end:4px;opacity:.85}
   /* 動かない寝息はスマホだと見出しの上の文字に重なるので出さない */
   .zzz{display:none}
   .ledger table{min-width:300px}
@@ -636,6 +642,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 <div class="zzz" aria-hidden="true"><i>z</i><i>z</i><i>Z</i></div>
 <div class="wrap">
 <p class="pr"><b>PR</b><span>इस पेज पर रेफ़रल लिंक और कोड हैं। इनके ज़रिए साइन अप करने पर साइट चलाने वाले को भी बोनस मिल सकता है।</span></p>
+<nav class="now" aria-label="अभी की बात"><b>अभी की बात</b><ul><li><a href="essays/altman-trillion-ai-tokens/?s=home-now-essay">सबको 1 ट्रिलियन एआई टोकन? हिसाब कहता है 1 अरब</a></li><li><a href="guides/worker-relief-payment/?s=home-now-wrp">जापान का 2027 का सहायता भुगतान: आय के हिसाब से 27,000 येन तक</a></li></ul></nav>
 
 <header class="hero" id="top">
   <div>
@@ -681,8 +688,8 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 <section class="he" aria-label="बेसिक इनकम कैलकुलेटर">
 <div class="he-c"><h2>आपके देश में बेसिक इनकम पर कितना खर्च होगा?</h2><p>भारत में सभी को हर महीने ₹2,000 (कैलकुलेटर की मानक रकम) देने पर सालाना 35.1 लाख करोड़ रुपये (करीब 40,200 करोड़ अमेरिकी डॉलर) खर्च होगा, यानी कर राजस्व का 147% और GDP का 10.2%।</p><p class="he-n">211 देश और क्षेत्र, सरकारी आँकड़े और स्रोत।</p><p class="he-a"><a class="btn solid" href="calc/in/?s=home-country">भारत के आँकड़े देखें →</a><a href="calc/countries/?s=home-country">सभी 211 देशों और क्षेत्रों की तुलना →</a></p></div>
 <div class="he-c"><h2>आपके परिवार को फ़ायदा होगा या नुक़सान?</h2><p>परिवार, आमदनी, पेंशन और सरकारी सहायता डालें और देखें कि हर महीने 30,000 से 1,00,000 येन की बेसिक इनकम से आपके परिवार को हर महीने कितना फ़ायदा या नुक़सान होगा।</p><p class="he-n">यह जापान के परिवारों के लिए है: इसमें जापान के 2026 वित्त वर्ष के बाल भत्ते, पेंशन और सरकारी सहायता के आँकड़े येन में हैं।</p><p class="he-a"><a class="btn solid" href="calc/household/?s=home-hh">मेरे परिवार का हिसाब लगाएँ →</a></p></div>
-<nav class="he-es" aria-label="नए निबंध"><b>नए निबंध</b><ul><li><span class="he-k">डेटा</span><a href="essays/support-payment-100000-yen-vs-basic-income/?s=home-essay">जापान का ‘साल में 1,00,000 येन तक’: बेसिक इनकम के कितना क़रीब?</a></li><li><span class="he-k">डेटा</span><a href="essays/japan-uniform-payment-vs-targeted/?s=home-essay">इस बार सबको एक जैसा नकद क्यों नहीं? जापान के तीन भुगतानों की तुलना</a></li><li><span class="he-k">डेटा</span><a href="essays/ireland-basic-income-arts-lottery/?s=home-essay">लॉटरी से बेसिक इनकम? आयरलैंड की कला योजना की जाँच</a></li><li><span class="he-k">राय (लेखक का मत)</span><a href="essays/ai-unemployment-basic-income/?s=home-essay">अगर AI लगभग सबकी नौकरी ले ले, तो आज का कल्याण तंत्र टिक नहीं पाएगा। इसलिए बेसिक इनकम चाहिए</a></li></ul><a class="he-all" href="essays/">सभी निबंध →</a></nav>
-<p class="he-r"><span>शोधकर्ताओं और पत्रकारों के लिए:</span><a href="about/?s=home-about">इस साइट के बारे में: स्रोत, हवाला और सुधार</a><a href="data/?s=home-data">ओपन डेटा: सभी 21 डेटासेट</a></p>
+<nav class="he-es" aria-label="नए निबंध"><b>नए निबंध</b><ul><li><span class="he-k">डेटा</span><a href="essays/altman-trillion-ai-tokens/?s=home-essay">नकद की जगह हर व्यक्ति को 1 ट्रिलियन एआई टोकन? हिसाब कहता है 1 अरब</a></li><li><span class="he-k">डेटा</span><a href="essays/support-payment-100000-yen-vs-basic-income/?s=home-essay">जापान का ‘साल में 1,00,000 येन तक’: बेसिक इनकम के कितना क़रीब?</a></li><li><span class="he-k">डेटा</span><a href="essays/japan-uniform-payment-vs-targeted/?s=home-essay">इस बार सबको एक जैसा नकद क्यों नहीं? जापान के तीन भुगतानों की तुलना</a></li><li><span class="he-k">राय (लेखक का मत)</span><a href="essays/ai-unemployment-basic-income/?s=home-essay">अगर AI लगभग सबकी नौकरी ले ले, तो आज का कल्याण तंत्र टिक नहीं पाएगा। इसलिए बेसिक इनकम चाहिए</a></li></ul><a class="he-all" href="essays/">सभी निबंध →</a></nav>
+<p class="he-r"><span>शोधकर्ताओं और पत्रकारों के लिए:</span><a href="about/?s=home-about">इस साइट के बारे में: स्रोत, हवाला और सुधार</a><a href="data/?s=home-data">ओपन डेटा: सभी 22 डेटासेट</a></p>
 </section>
 </div>
 </div>
@@ -1282,7 +1289,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 
 <section id="news">
   <div class="sec-head rv"><p class="eyebrow"><span class="dot">02:00</span>अपडेट</p><h2>नया क्या है</h2></div>
-  <ol class="news rv"><li><time class="dot" datetime="2026-12-25">2026.12.25</time><ul><li>“शुरुआत इन 3 से करें” में अब पहले नंबर पर WowApp है, जो सिर्फ़ निमंत्रण वाला चैट और कॉलिंग ऐप है। WAVEE की लिस्टिंग फ़िलहाल रोकी गई है</li><li>दोनों भुगतान गाइड अपडेट किए: वर्कर बर्डन रिलीफ़ पेमेंट वित्त वर्ष 2027 में हर व्यक्ति को अधिकतम 27,000 येन (वित्त मंत्रालय, 25 दिसंबर)। आय के हिसाब से तालिका, पात्रता के जवाब और नतीजा शेयर करने वाला कैलकुलेटर जोड़ा</li></ul></li><li><time class="dot" datetime="2026-12-21">2026.12.21</time><ul><li>वर्कर बर्डन रिलीफ़ पेमेंट पेज और राष्ट्रीय भुगतानों की सूची अपडेट की: क़ानून 14 दिसंबर को पार्षद सभा के पूर्ण सदन से 126 बनाम 117 से पारित हुआ और 18 दिसंबर को प्रख्यापित हुआ; रक़म और आय की सीमाएँ अभी मंत्रिमंडल के आदेश से तय होनी हैं; पेट्रोल सब्सिडी 17 दिसंबर से 17.3 येन प्रति लीटर</li></ul></li><li><time class="dot" datetime="2026-12-14">2026.12.14</time><ul><li>वर्कर बर्डन रिलीफ़ पेमेंट पेज और राष्ट्रीय भुगतानों की सूची अपडेट की: ख़बरों के मुताबिक़ पार्षद सभा की विशेष समिति ने 11 दिसंबर को विधेयक 19 के मुक़ाबले 20 मतों से ख़ारिज किया, सत्र 23 दिसंबर तक बढ़ा और पूर्ण सदन का मतदान 14 दिसंबर को तय है; ईंधन सब्सिडी 10 दिसंबर से 23.2 येन प्रति लीटर</li></ul></li><li><time class="dot" datetime="2026-12-13">2026.12.13</time><ul><li>Circles (Gnosis App) अब अपने नए नाम Circles App से दिखाया गया है</li><li>Circles (Gnosis App) का रेफ़रल लिंक जोड़ा</li></ul></li><li><time class="dot" datetime="2026-12-07">2026.12.07</time><ul><li>वर्कर बर्डन रिलीफ़ पेमेंट पेज और राष्ट्रीय भुगतानों की सूची अपडेट की: ख़बरों के मुताबिक़ सत्ता पक्ष 11 दिसंबर को पार्षद सभा के पूर्ण सदन में विधेयक पारित कराना चाहता है, 7 दिसंबर के बाद सरकार से कुल 26 घंटे के सवाल-जवाब, सत्र-विस्तार तय नहीं, और ईंधन सब्सिडी 3 दिसंबर से 24.2 येन प्रति लीटर</li></ul></li></ol>
+  <ol class="news rv"><li><time class="dot" datetime="2026-12-25">2026.12.25</time><ul><li>“सबको 1 ट्रिलियन एआई टोकन?” पर निबंध और उसका डेटा, और दिसंबर के तीन हफ़्तों की बेसिक इनकम ख़बरें जोड़ीं।</li><li>“शुरुआत इन 3 से करें” में अब पहले नंबर पर WowApp है, जो सिर्फ़ निमंत्रण वाला चैट और कॉलिंग ऐप है। WAVEE की लिस्टिंग फ़िलहाल रोकी गई है</li><li>दोनों भुगतान गाइड अपडेट किए: वर्कर बर्डन रिलीफ़ पेमेंट वित्त वर्ष 2027 में हर व्यक्ति को अधिकतम 27,000 येन (वित्त मंत्रालय, 25 दिसंबर)। आय के हिसाब से तालिका, पात्रता के जवाब और नतीजा शेयर करने वाला कैलकुलेटर जोड़ा</li></ul></li><li><time class="dot" datetime="2026-12-21">2026.12.21</time><ul><li>वर्कर बर्डन रिलीफ़ पेमेंट पेज और राष्ट्रीय भुगतानों की सूची अपडेट की: क़ानून 14 दिसंबर को पार्षद सभा के पूर्ण सदन से 126 बनाम 117 से पारित हुआ और 18 दिसंबर को प्रख्यापित हुआ; रक़म और आय की सीमाएँ अभी मंत्रिमंडल के आदेश से तय होनी हैं; पेट्रोल सब्सिडी 17 दिसंबर से 17.3 येन प्रति लीटर</li></ul></li><li><time class="dot" datetime="2026-12-14">2026.12.14</time><ul><li>वर्कर बर्डन रिलीफ़ पेमेंट पेज और राष्ट्रीय भुगतानों की सूची अपडेट की: ख़बरों के मुताबिक़ पार्षद सभा की विशेष समिति ने 11 दिसंबर को विधेयक 19 के मुक़ाबले 20 मतों से ख़ारिज किया, सत्र 23 दिसंबर तक बढ़ा और पूर्ण सदन का मतदान 14 दिसंबर को तय है; ईंधन सब्सिडी 10 दिसंबर से 23.2 येन प्रति लीटर</li></ul></li><li><time class="dot" datetime="2026-12-13">2026.12.13</time><ul><li>Circles (Gnosis App) अब अपने नए नाम Circles App से दिखाया गया है</li><li>Circles (Gnosis App) का रेफ़रल लिंक जोड़ा</li></ul></li><li><time class="dot" datetime="2026-12-07">2026.12.07</time><ul><li>वर्कर बर्डन रिलीफ़ पेमेंट पेज और राष्ट्रीय भुगतानों की सूची अपडेट की: ख़बरों के मुताबिक़ सत्ता पक्ष 11 दिसंबर को पार्षद सभा के पूर्ण सदन में विधेयक पारित कराना चाहता है, 7 दिसंबर के बाद सरकार से कुल 26 घंटे के सवाल-जवाब, सत्र-विस्तार तय नहीं, और ईंधन सब्सिडी 3 दिसंबर से 24.2 येन प्रति लीटर</li></ul></li></ol>
   <p class="news-more rv"><a class="orgs-tl" href="news/">बेसिक इनकम समाचार, हर हफ़्ते अपडेट →</a></p>
 </section>
 

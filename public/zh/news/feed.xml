@@ -5,8 +5,80 @@
     <link>https://neteru-nyukin.eltociear.workers.dev/zh/news/</link>
     <description>每周汇总全球基本收入、保障收入和现金转移的新闻：试点、政策、研究以及 AI 与资金的动向。每条新闻都经人工核实来源，用我们自己的话概括，并附上原文链接，方便查证。</description>
     <language>zh-Hans</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://neteru-nyukin.eltociear.workers.dev/zh/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>英国模型估算：每周96英镑的基本收入每年或可预防或推迟21.5万例健康问题</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/news/#n-uk-ubi-health-modelling-study</link>
+      <guid isPermaLink="false">bi-news-uk-ubi-health-modelling-study</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>研究</category>
+      <description>诺森比亚大学牵头、NIHR资助的报告（12月18日）模拟了每周向劳动年龄成人发放96英镑、养老金领取者242英镑、每个孩子56英镑。估计每年患抑郁障碍的成人减少11万，有身体健康问题的成人减少10.5万。这是模型估算，不是试点中观察到的结果。 来源: Northumbria University https://newsroom.northumbria.ac.uk/pressreleases/basic-income-could-prevent-or-delay-215000-health-problems-a-year-report-finds-3488467, Morning Star https://www.morningstaronline.co.uk/article/universal-basic-income-could-prevent-100000s-health-problems-no-cost-taxpayer-study</description>
+    </item>
+    <item>
+      <title>丹佛基本收入项目在市政府停止出资后设立长期“共享财富基金”</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/news/#n-us-denver-shared-wealth-fund</link>
+      <guid isPermaLink="false">bi-news-us-denver-shared-wealth-fund</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>试点</category>
+      <description>丹佛市不再为试点出资后，该项目正在筹集一笔由11名前参与者设计的基金。按4%的分配率，每7500美元可为一人长期支撑每月25美元。目前已筹集约7万美元，首批发放预计在2027年。 来源: Invisible People https://invisiblepeople.tv/denvers-guaranteed-income-pilot-becomes-a-permanent-wealth-fund/</description>
+    </item>
+    <item>
+      <title>韩国陕川郡议会通过面向全体居民、每人每年40万韩元基本收入的预算</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/news/#n-kr-hapcheon-resident-basic-income</link>
+      <guid isPermaLink="false">bi-news-kr-hapcheon-resident-basic-income</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <category>政策</category>
+      <description>12月17日，郡议会通过2027年预算，其中161亿韩元用于该项目：不论年龄和收入，约3.9万名居民每季度领取10万韩元。居民联名提案的条例已于12月7日通过。发放方式和开始时间仍在确定中。 来源: Newsfreezone https://www.newsfreezone.co.kr/news/articleView.html?idxno=724973, Asia Economy https://view.asiae.co.kr/article/2026120715064036866</description>
+    </item>
+    <item>
+      <title>美国加州康特拉科斯塔县审议保障收入试点报告（含基线调查结果）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/news/#n-us-contra-costa-pilot-report</link>
+      <guid isPermaLink="false">bi-news-us-contra-costa-pilot-report</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>试点</category>
+      <description>县监事会原定12月15日听取这项为期18个月的试点的年度报告：四类参与者（寄养青年、福利转就业家庭、缓刑人员、老年人）每人共获1.8万美元，最终登记433人。对374人的基线调查显示，多数人无法应对400美元的突发开支。这是起点状况，不是成效。 来源: Contra Costa News https://contracosta.news/2026/12/15/board-of-supervisors-to-receive-report-on-guaranteed-basic-income-pilot-program/amp/</description>
+    </item>
+    <item>
+      <title>爱尔兰为常设的艺术家基本收入再确认500人，落选者质疑遴选过程</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/news/#n-ie-bia-selection-continues</link>
+      <guid isPermaLink="false">bi-news-ie-bia-selection-continues</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category>政策</category>
+      <description>据《爱尔兰时报》报道，12月10日又有500名艺术家获通知将在三年内每周领取325欧元，此前10月为780人、11月为467人；约2000个名额还剩约250个。约1万名申请者中有人批评遴选方式不够清晰。 来源: The Irish Times https://www.irishtimes.com/ireland/2026/12/10/artists-criticise-lack-of-clarity-in-basic-income-scheme-as-further-500-fund-recipients-are-confirmed/, Basic Income Earth Network https://basicincome.org/news/2026/12/update-on-irelands-basic-income-for-the-arts/</description>
+    </item>
+    <item>
+      <title>新书为韩国提出“三支柱”基本收入模式</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/news/#n-kr-ubi-idea-to-reality-book</link>
+      <guid isPermaLink="false">bi-news-kr-ubi-idea-to-reality-book</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category>研究</category>
+      <description>BIEN介绍了Jong-sung You、Nam Hoon Kang和Seungju Lee合著、Palgrave Macmillan出版的新书，建议把负所得税式基本收入、共同财富红利和普惠的可退还税收抵免结合起来，并用调查和行政数据检验成本、激励与政治可行性。这是一项提案，而非政策。 来源: Basic Income Earth Network https://basicincome.org/news/2026/12/ubi-from-idea-to-reality-a-new-blueprint-for-basic-income-in-south-korea/, Springer (Palgrave Macmillan) https://link.springer.com/book/10.1007/978-3-032-26200-4</description>
+    </item>
+    <item>
+      <title>城市研究所：加州保障收入试点参与者称申请简便、压力减轻</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/news/#n-us-ca-gi-implementation-urban</link>
+      <guid isPermaLink="false">bi-news-us-ca-gi-implementation-urban</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>研究</category>
+      <description>城市研究所12月4日发布报告，基于访谈和焦点小组，研究加州七个面向离开寄养体系青年和孕妇的试点。参与者提到申请负担小、每月发放可靠，并感到压力减轻、住房更稳定。这是实施情况研究，不是效果测算。 来源: Urban Institute https://www.urban.org/research/publication/implementation-findings-californias-guaranteed-income-pilot-program</description>
+    </item>
+    <item>
+      <title>韩国公布农渔村基本收入2027年新增19个郡，试点扩至36个郡</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/news/#n-kr-rural-2027-19-counties-selected</link>
+      <guid isPermaLink="false">bi-news-kr-rural-2027-19-counties-selected</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <category>政策</category>
+      <description>农林畜产食品部从34个申请郡中选出19个，试点在2027年由17个郡扩至36个郡。居民每月领取15万韩元地区商品券，1月开始受理申请。中央财政从3047亿韩元增至1.1658万亿韩元。该部称首批10个郡的人口增长了5.0%。 来源: Business Post https://www.businesspost.co.kr/BP?command=article_view&amp;num=453663, Yonhap News (via Korean Center) https://www.koreancenter.or.kr/news/articleView.html?idxno=1449126, MTN https://news.mtn.co.kr/article/2026120409583030099</description>
+    </item>
+    <item>
+      <title>韩国农村经济研究院建议验证试点成果后于2028年后推广至全国</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/news/#n-kr-krei-rural-basic-society-report</link>
+      <guid isPermaLink="false">bi-news-kr-krei-rural-basic-society-report</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category>研究</category>
+      <description>韩国农村经济研究院的一份报告经《Herald Business》12月1日报道，建议先验证试点对生活质量和人口的影响，再于2028年后配合立法与稳定财源推向全国，并提出为社区服务另加补贴。这是研究建议，并非政府政策。 来源: The Herald Business https://mbiz.heraldcorp.com/article/10954579</description>
+    </item>
     <item>
       <title>韩国推迟公布2027年农渔村基本收入新试点郡，改至12月初</title>
       <link>https://neteru-nyukin.eltociear.workers.dev/zh/news/#n-kr-rural-2027-selection-delayed</link>

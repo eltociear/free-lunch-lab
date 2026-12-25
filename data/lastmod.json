@@ -1,18 +1,18 @@
 {
  "/": [
-  "0f83440c4c921049",
+  "d7e949c349395921",
   "2026-12-25"
  ],
  "/about/": [
-  "cdec9490c4979ce9",
+  "6ab1d158ad00df98",
   "2026-12-25"
  ],
  "/ar/": [
-  "25ce111afffc8b5f",
+  "9a16046dc58bbbad",
   "2026-12-25"
  ],
  "/ar/about/": [
-  "75efb6e1e3bf74cd",
+  "c32bd79aca5e2339",
   "2026-12-25"
  ],
  "/ar/badge/": [
@@ -880,7 +880,7 @@
   "2026-11-19"
  ],
  "/ar/data/": [
-  "489a85e23b1758a0",
+  "4e0b35e396c40298",
   "2026-12-25"
  ],
  "/ar/embed/": [
@@ -888,8 +888,8 @@
   "2026-11-11"
  ],
  "/ar/essays/": [
-  "a5583de617203cb1",
-  "2026-12-05"
+  "cfab0ec9e0f83e83",
+  "2026-12-25"
  ],
  "/ar/essays/ai-agent-basic-income/": [
   "f07302ea6dd1a75d",
@@ -902,6 +902,10 @@
  "/ar/essays/ai-unemployment-basic-income/": [
   "f95db415240e5d9d",
   "2026-11-19"
+ ],
+ "/ar/essays/altman-trillion-ai-tokens/": [
+  "8844aa05ac05cfb5",
+  "2026-12-25"
  ],
  "/ar/essays/basic-income-inflation/": [
   "383ed90a0685ad34",
@@ -1040,8 +1044,8 @@
   "2026-12-25"
  ],
  "/ar/news/": [
-  "e2f34e153d6e05fe",
-  "2026-12-04"
+  "3a1d0dadf67a92e3",
+  "2026-12-25"
  ],
  "/ar/open-source/": [
   "f33da8c3cd33f36b",
@@ -1052,8 +1056,8 @@
   "2026-12-13"
  ],
  "/ar/pilots/us/": [
-  "35aa0114088bc643",
-  "2026-12-05"
+  "b3d74d0ddb9878c6",
+  "2026-12-25"
  ],
  "/ar/ranking/": [
   "aee56e07d7811767",
@@ -2140,15 +2144,15 @@
   "2026-11-19"
  ],
  "/data/": [
-  "126b0f899799d2d2",
+  "a3d9fd708f69b5ef",
   "2026-12-25"
  ],
  "/de/": [
-  "3ed8da9f60eebba2",
+  "0e4fcbe350815b12",
   "2026-12-25"
  ],
  "/de/about/": [
-  "9742e5dba4b39519",
+  "46f1b3ddd2600281",
   "2026-12-25"
  ],
  "/de/badge/": [
@@ -3016,7 +3020,7 @@
   "2026-11-19"
  ],
  "/de/data/": [
-  "0b39d521675d593b",
+  "98a1f6ceccf5969f",
   "2026-12-25"
  ],
  "/de/embed/": [
@@ -3024,8 +3028,8 @@
   "2026-11-11"
  ],
  "/de/essays/": [
-  "0ffbd27bc3faf301",
-  "2026-12-05"
+  "c856d487a24ac8d4",
+  "2026-12-25"
  ],
  "/de/essays/ai-agent-basic-income/": [
   "b33421dbb81ae37d",
@@ -3038,6 +3042,10 @@
  "/de/essays/ai-unemployment-basic-income/": [
   "7084cf583ba4e7e9",
   "2026-11-19"
+ ],
+ "/de/essays/altman-trillion-ai-tokens/": [
+  "e778cbe8f18d19cb",
+  "2026-12-25"
  ],
  "/de/essays/basic-income-inflation/": [
   "540ad542ab83c794",
@@ -3176,8 +3184,8 @@
   "2026-12-25"
  ],
  "/de/news/": [
-  "1f243eb8cb1691e6",
-  "2026-12-04"
+  "336e6504f1adc341",
+  "2026-12-25"
  ],
  "/de/open-source/": [
   "2d8f3d927e1404df",
@@ -3188,8 +3196,8 @@
   "2026-12-13"
  ],
  "/de/pilots/us/": [
-  "684be44f9067d0d5",
-  "2026-12-05"
+  "17549edf0b9897f7",
+  "2026-12-25"
  ],
  "/de/ranking/": [
   "3692c4b91bc86b9f",
@@ -3416,11 +3424,11 @@
   "2026-11-11"
  ],
  "/es/": [
-  "22ffb630b98e777d",
+  "9ee6361078933f14",
   "2026-12-25"
  ],
  "/es/about/": [
-  "3029a259bcf0a951",
+  "f0e7d0df8dfe365e",
   "2026-12-25"
  ],
  "/es/badge/": [
@@ -4288,7 +4296,7 @@
   "2026-11-19"
  ],
  "/es/data/": [
-  "fe279f43d5341af3",
+  "93a780b10f07b756",
   "2026-12-25"
  ],
  "/es/embed/": [
@@ -4296,8 +4304,8 @@
   "2026-11-11"
  ],
  "/es/essays/": [
-  "cfd42d0e3de7c0bf",
-  "2026-12-05"
+  "9c61e5d3c0437e81",
+  "2026-12-25"
  ],
  "/es/essays/ai-agent-basic-income/": [
   "2abb04143608077b",
@@ -4310,6 +4318,10 @@
  "/es/essays/ai-unemployment-basic-income/": [
   "069d2aeb5500df0d",
   "2026-11-19"
+ ],
+ "/es/essays/altman-trillion-ai-tokens/": [
+  "06aa54e61d6d9524",
+  "2026-12-25"
  ],
  "/es/essays/basic-income-inflation/": [
   "6843c6a1daac1591",
@@ -4448,8 +4460,8 @@
   "2026-12-25"
  ],
  "/es/news/": [
-  "b88d3126fd240748",
-  "2026-12-04"
+  "e26a097ada0240b6",
+  "2026-12-25"
  ],
  "/es/open-source/": [
   "1f43e6cd6c932f01",
@@ -4460,8 +4472,8 @@
   "2026-12-13"
  ],
  "/es/pilots/us/": [
-  "0fba3b0d9c7a7111",
-  "2026-12-05"
+  "00401daa1ae745aa",
+  "2026-12-25"
  ],
  "/es/ranking/": [
   "ab0689c344bf94a6",
@@ -4684,8 +4696,8 @@
   "2026-11-24"
  ],
  "/essays/": [
-  "65ce941287a0f525",
-  "2026-12-05"
+  "9baab0df54e1982c",
+  "2026-12-25"
  ],
  "/essays/ai-agent-basic-income/": [
   "5425e102339e3088",
@@ -4698,6 +4710,10 @@
  "/essays/ai-unemployment-basic-income/": [
   "e9cd069bb8daa11a",
   "2026-11-19"
+ ],
+ "/essays/altman-trillion-ai-tokens/": [
+  "4463629fa4ff0f1f",
+  "2026-12-25"
  ],
  "/essays/basic-income-inflation/": [
   "bd4054cee6f1c6d0",
@@ -4836,11 +4852,11 @@
   "2026-12-25"
  ],
  "/hi/": [
-  "429c2f85d8bc454a",
+  "9b7692b97511255a",
   "2026-12-25"
  ],
  "/hi/about/": [
-  "a0ed44ff3c0bbdf8",
+  "c4f60f142e14d718",
   "2026-12-25"
  ],
  "/hi/badge/": [
@@ -5708,7 +5724,7 @@
   "2026-11-19"
  ],
  "/hi/data/": [
-  "eb481bf7a6a44a44",
+  "983ffa8458d02905",
   "2026-12-25"
  ],
  "/hi/embed/": [
@@ -5716,8 +5732,8 @@
   "2026-11-11"
  ],
  "/hi/essays/": [
-  "c85f7873b1123b6c",
-  "2026-12-05"
+  "0f5988f134ded7ae",
+  "2026-12-25"
  ],
  "/hi/essays/ai-agent-basic-income/": [
   "bf11e7bea1bd9c1f",
@@ -5730,6 +5746,10 @@
  "/hi/essays/ai-unemployment-basic-income/": [
   "dcad8c7c85a87c4a",
   "2026-11-19"
+ ],
+ "/hi/essays/altman-trillion-ai-tokens/": [
+  "8a0ee1d2ad580c67",
+  "2026-12-25"
  ],
  "/hi/essays/basic-income-inflation/": [
   "80e71ea6b80e17aa",
@@ -5868,8 +5888,8 @@
   "2026-12-25"
  ],
  "/hi/news/": [
-  "60da3caf1c2ffdc3",
-  "2026-12-04"
+  "edd2e530f196b1f4",
+  "2026-12-25"
  ],
  "/hi/open-source/": [
   "8ce52f24585ce3a9",
@@ -5880,8 +5900,8 @@
   "2026-12-13"
  ],
  "/hi/pilots/us/": [
-  "4e94ebdf9151db9e",
-  "2026-12-05"
+  "d2fc1897b89fed76",
+  "2026-12-25"
  ],
  "/hi/ranking/": [
   "836ebb47cb44c4ff",
@@ -6104,11 +6124,11 @@
   "2026-11-24"
  ],
  "/ja/": [
-  "87765a80c3ffc505",
+  "8c1ee000e808097a",
   "2026-12-25"
  ],
  "/ja/about/": [
-  "5e0a786f52494262",
+  "fa54f9fdc249592a",
   "2026-12-25"
  ],
  "/ja/badge/": [
@@ -6976,7 +6996,7 @@
   "2026-11-19"
  ],
  "/ja/data/": [
-  "c7da0dbae86b79b4",
+  "f160c29f66573d48",
   "2026-12-25"
  ],
  "/ja/embed/": [
@@ -6984,8 +7004,8 @@
   "2026-11-11"
  ],
  "/ja/essays/": [
-  "4f627f12b5039cac",
-  "2026-12-05"
+  "2490f6da0c59f7b8",
+  "2026-12-25"
  ],
  "/ja/essays/ai-agent-basic-income/": [
   "4c2bdd72f5f7a3e2",
@@ -6998,6 +7018,10 @@
  "/ja/essays/ai-unemployment-basic-income/": [
   "f2e223a7030a3db8",
   "2026-11-19"
+ ],
+ "/ja/essays/altman-trillion-ai-tokens/": [
+  "12415b5dae9a0014",
+  "2026-12-25"
  ],
  "/ja/essays/basic-income-inflation/": [
   "0f82e16635b28a15",
@@ -7136,8 +7160,8 @@
   "2026-12-25"
  ],
  "/ja/news/": [
-  "e53fea8d50e5f961",
-  "2026-12-04"
+  "d58640a88f64bd6a",
+  "2026-12-25"
  ],
  "/ja/open-source/": [
   "411ca1b2b8b72cab",
@@ -7148,8 +7172,8 @@
   "2026-12-13"
  ],
  "/ja/pilots/us/": [
-  "a36cbf2adbfe546a",
-  "2026-12-05"
+  "b489574640d0cc48",
+  "2026-12-25"
  ],
  "/ja/ranking/": [
   "1bbcc03dbd8ce621",
@@ -7372,8 +7396,8 @@
   "2026-11-24"
  ],
  "/news/": [
-  "09531100057c3606",
-  "2026-12-04"
+  "b1c698871e35e197",
+  "2026-12-25"
  ],
  "/open-source/": [
   "32d8cc221560dba5",
@@ -7384,8 +7408,8 @@
   "2026-12-13"
  ],
  "/pilots/us/": [
-  "43726aeadbf2b484",
-  "2026-12-05"
+  "329394858d475e44",
+  "2026-12-25"
  ],
  "/ranking/": [
   "4a2fef31ce8aa30e",
@@ -7608,11 +7632,11 @@
   "2026-11-24"
  ],
  "/zh/": [
-  "f3dd6b4664c48ccd",
+  "3e9efc38db43a97a",
   "2026-12-25"
  ],
  "/zh/about/": [
-  "a1e62e01bc0f0cef",
+  "a448ed770c86136c",
   "2026-12-25"
  ],
  "/zh/badge/": [
@@ -8480,7 +8504,7 @@
   "2026-11-19"
  ],
  "/zh/data/": [
-  "fa6101545aa0cbcf",
+  "d415e87dc7493be2",
   "2026-12-25"
  ],
  "/zh/embed/": [
@@ -8488,8 +8512,8 @@
   "2026-11-11"
  ],
  "/zh/essays/": [
-  "1d5f6ee23541bfcc",
-  "2026-12-05"
+  "c8e66e53cd45f2eb",
+  "2026-12-25"
  ],
  "/zh/essays/ai-agent-basic-income/": [
   "542e79b98bae6c51",
@@ -8502,6 +8526,10 @@
  "/zh/essays/ai-unemployment-basic-income/": [
   "0e5369a10339e933",
   "2026-11-19"
+ ],
+ "/zh/essays/altman-trillion-ai-tokens/": [
+  "cffec590b546e146",
+  "2026-12-25"
  ],
  "/zh/essays/basic-income-inflation/": [
   "c0c98f9c8675337e",
@@ -8640,8 +8668,8 @@
   "2026-12-25"
  ],
  "/zh/news/": [
-  "a3b39fdba9330373",
-  "2026-12-04"
+  "3992e330b3ac44c5",
+  "2026-12-25"
  ],
  "/zh/open-source/": [
   "c6476e971e134b47",
@@ -8652,8 +8680,8 @@
   "2026-12-13"
  ],
  "/zh/pilots/us/": [
-  "9ea9dfafff6d2e13",
-  "2026-12-05"
+  "05833a6b9e4c0868",
+  "2026-12-25"
  ],
  "/zh/ranking/": [
   "0e8ba8c13f4e429c",

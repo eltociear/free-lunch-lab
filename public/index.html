@@ -95,13 +95,14 @@
 @font-face{font-family:"Zen Kaku Gothic New";font-style:normal;font-weight:700;font-display:block;src:url(/fonts/zen-kaku-gothic-new-700-en-9891ca2f6d.woff2) format("woff2");unicode-range:U+30b5,U+30c1,U+30ea,U+30ef}
 @font-face{font-family:"DotGothic16";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/dotgothic16-400-en-98b716c5f9.woff2) format("woff2");unicode-range:U+21-11e,U+201c-2726}
 @font-face{font-family:"DotGothic16";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/dotgothic16-400-en-722cee16bd.woff2) format("woff2");unicode-range:U+2013}
-@font-face{font-family:"Dela Gothic One";font-style:normal;font-weight:400;font-display:block;src:url(/fonts/dela-gothic-one-400-en-8d230865a2.woff2) format("woff2");unicode-range:U+24-26,U+28-3d,U+41-b6,U+11e,U+2019-20ac}
+@font-face{font-family:"Dela Gothic One";font-style:normal;font-weight:400;font-display:block;src:url(/fonts/dela-gothic-one-400-en-8d230865a2.woff2) format("woff2");unicode-range:U+24-26,U+28-3d,U+41-7a,U+a5-b6,U+11e,U+2019-201d,U+20ac}
 @font-face{font-family:"Dela Gothic One";font-style:normal;font-weight:400;font-display:block;src:url(/fonts/dela-gothic-one-400-en-83e62d9e47.woff2) format("woff2");unicode-range:U+3f,U+2014}
 @font-face{font-family:"Dela Gothic One";font-style:normal;font-weight:400;font-display:block;src:url(/fonts/dela-gothic-one-400-en-2c4f09ba3c.woff2) format("woff2");unicode-range:U+2018}
 @font-face{font-family:"Dela Gothic One";font-style:normal;font-weight:400;font-display:block;src:url(/fonts/dela-gothic-one-400-en-a9c79872b3.woff2) format("woff2");unicode-range:U+27}
 @font-face{font-family:"Dela Gothic One";font-style:normal;font-weight:400;font-display:block;src:url(/fonts/dela-gothic-one-400-en-009f1def4c.woff2) format("woff2");unicode-range:U+2013}
 @font-face{font-family:"Dela Gothic One";font-style:normal;font-weight:400;font-display:block;src:url(/fonts/dela-gothic-one-400-en-22f6b4decc.woff2) format("woff2");unicode-range:U+e3-fc}
 @font-face{font-family:"Dela Gothic One";font-style:normal;font-weight:400;font-display:block;src:url(/fonts/dela-gothic-one-400-en-8a15f1cb09.woff2) format("woff2");unicode-range:U+21}
+@font-face{font-family:"Dela Gothic One";font-style:normal;font-weight:400;font-display:block;src:url(/fonts/dela-gothic-one-400-en-74b2cfc582.woff2) format("woff2");unicode-range:U+a3,U+20a9}
 @font-face{font-family:"FLL Logo";font-style:normal;font-weight:900;font-display:block;src:url(/fonts/zen-kaku-gothic-new-900-logo-2f843f4f31.woff2) format("woff2");unicode-range:U+46-7a76}</style>
 <style>
 /* Layout: a bank passbook. Sticky ledger-tab bar on top, printed passbook hero, services as ledger cards with a code slip. */
@@ -197,7 +198,13 @@ html[lang="hi"] .label,html[lang="hi"] .cat,html[lang="ar"] .label,html[lang="ar
 .qz-home{margin-top:10px;display:flex;flex-wrap:wrap;gap:0 20px}
 .qz-home a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:.95rem;color:var(--gold);text-underline-offset:4px}
 /* ヒーローの下の入口: 国の費用・わが家の計算機・新しいエッセイ */
-.he{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding-bottom:clamp(28px,5vw,48px)}
+.now{width:fit-content;max-width:100%;position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;margin-top:12px;padding:2px 16px;border-radius:12px;border:1px solid color-mix(in srgb,var(--gold) 45%,var(--line));background:color-mix(in srgb,var(--surface) 88%,transparent)}
+.now b{flex:none;font-size:.8125rem;color:var(--gold)}
+.now ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 22px;min-width:0}
+.now li{min-width:0}
+.now a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:.92rem;line-height:1.5;color:var(--ink);text-underline-offset:4px;overflow-wrap:break-word}
+@media (max-width:760px){.now{display:block;padding:8px 14px 4px}.now ul{display:grid;gap:0}}
+.he{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding-block:0 clamp(28px,5vw,48px)}
 .he-c{display:grid;gap:8px;align-content:start;min-width:0;padding:20px 22px;border-radius:14px;border:1px solid var(--line);border-inline-start:4px solid var(--gold);background:color-mix(in srgb,var(--surface) 78%,transparent)}
 .he-c h2{font-size:clamp(1.25rem,3vw,1.6rem);color:#fff;overflow-wrap:break-word}
 .he-c p{margin:0;font-size:.95rem;line-height:1.75;overflow-wrap:break-word}
@@ -624,7 +631,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
   .foot>span:first-child,.foot>span:last-child{grid-column:1/-1;padding-block:8px}
   .horizon{height:110px}
   .picks{grid-template-columns:1fr}
-  .moon{width:76px;height:76px;top:150px;inset-inline-end:4px;opacity:.85}
+  .moon{width:76px;height:76px;top:330px;inset-inline-end:4px;opacity:.85}
   /* 動かない寝息はスマホだと見出しの上の文字に重なるので出さない */
   .zzz{display:none}
   .ledger table{min-width:300px}
@@ -652,6 +659,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 <div class="zzz" aria-hidden="true"><i>z</i><i>z</i><i>Z</i></div>
 <div class="wrap">
 <p class="pr"><b>PR</b><span>This page contains referral links and codes. If you sign up through them, the site owner may also receive a bonus.</span></p>
+<nav class="now" aria-label="Right now"><b>Right now</b><ul><li><a href="essays/altman-trillion-ai-tokens/?s=home-now-essay">A trillion AI tokens for everyone? The math says a billion</a></li><li><a href="guides/worker-relief-payment/?s=home-now-wrp">Japan’s 2027 support payment: up to ¥27,000, by income</a></li></ul></nav>
 
 <header class="hero" id="top">
   <div>
@@ -697,8 +705,8 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 <section class="he" aria-label="Basic income cost calculator">
 <div class="he-c"><h2>How much would your country cost?</h2><p>Paying everyone in the United States $1,000 a month (the calculator's standard amount) would cost 4.17 trillion US dollars a year, 126% of tax revenue and 13.5% of GDP.</p><p class="he-n">211 countries and territories, official data with sources.</p><p class="he-a"><a class="btn solid" href="calc/countries/?s=home-country">Compare all 211 countries →</a><a href="calc/us/?s=home-country">United States: full figures and sources →</a></p></div>
 <div class="he-c"><h2>Would your household gain or lose?</h2><p>Enter your family, income, pension and public assistance to see how much a basic income of 30,000 to 100,000 yen a month would change your household’s money each month.</p><p class="he-n">For households in Japan: it uses Japan’s FY2026 child allowance, pension and public assistance figures, in yen.</p><p class="he-a"><a class="btn solid" href="calc/household/?s=home-hh">Calculate for my household →</a></p></div>
-<nav class="he-es" aria-label="Latest essays"><b>Latest essays</b><ul><li><span class="he-k">Data</span><a href="essays/support-payment-100000-yen-vs-basic-income/?s=home-essay">Japan’s ¥100,000 a year payment vs a basic income</a></li><li><span class="he-k">Data</span><a href="essays/japan-uniform-payment-vs-targeted/?s=home-essay">Why no cash for all this time? Japan’s 3 payments compared</a></li><li><span class="he-k">Data</span><a href="essays/ireland-basic-income-arts-lottery/?s=home-essay">A basic income by lottery: is Ireland’s arts scheme a basic income?</a></li><li><span class="he-k">Opinion</span><a href="essays/ai-unemployment-basic-income/?s=home-essay">If AI puts almost everyone out of work, welfare as we know it breaks. That is the case for basic income</a></li></ul><a class="he-all" href="essays/">All essays →</a></nav>
-<p class="he-r"><span>For researchers and journalists:</span><a href="about/?s=home-about">About this site: sources, citation and corrections</a><a href="data/?s=home-data">Open data: all 21 datasets</a></p>
+<nav class="he-es" aria-label="Latest essays"><b>Latest essays</b><ul><li><span class="he-k">Data</span><a href="essays/altman-trillion-ai-tokens/?s=home-essay">A trillion AI tokens instead of cash? The math says a billion</a></li><li><span class="he-k">Data</span><a href="essays/support-payment-100000-yen-vs-basic-income/?s=home-essay">Japan’s ¥100,000 a year payment vs a basic income</a></li><li><span class="he-k">Data</span><a href="essays/japan-uniform-payment-vs-targeted/?s=home-essay">Why no cash for all this time? Japan’s 3 payments compared</a></li><li><span class="he-k">Opinion</span><a href="essays/ai-unemployment-basic-income/?s=home-essay">If AI puts almost everyone out of work, welfare as we know it breaks. That is the case for basic income</a></li></ul><a class="he-all" href="essays/">All essays →</a></nav>
+<p class="he-r"><span>For researchers and journalists:</span><a href="about/?s=home-about">About this site: sources, citation and corrections</a><a href="data/?s=home-data">Open data: all 22 datasets</a></p>
 </section>
 </div>
 </div>
@@ -1298,7 +1306,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 
 <section id="news">
   <div class="sec-head rv"><p class="eyebrow"><span class="dot">02:00</span>Updates</p><h2>What’s new</h2></div>
-  <ol class="news rv"><li><time class="dot" datetime="2026-12-25">2026.12.25</time><ul><li>“Start with these 3” now begins with WowApp, an invite-only chat and calling app. The WAVEE listing is paused for now</li><li>Updated both benefits guides: Japan’s Worker Burden Relief Payment is up to ¥27,000 per person for fiscal 2027 (Finance Ministry, 25 December). Added a table by income, answers on who qualifies and a calculator with a shareable result</li></ul></li><li><time class="dot" datetime="2026-12-21">2026.12.21</time><ul><li>Updated the Worker Burden Relief Payment page and the roundup of national benefits: the law passed the House of Councillors plenary on 14 December, 126 votes to 117, and was promulgated on 18 December; amounts and income lines are still to be set by Cabinet order; the petrol subsidy is ¥17.3 a litre from 17 December</li></ul></li><li><time class="dot" datetime="2026-12-14">2026.12.14</time><ul><li>Updated the Worker Burden Relief Payment page and the roundup of national benefits: the House of Councillors special committee rejected the bill on 11 December, 19 votes to 20, the session was extended to 23 December and the plenary vote is scheduled for 14 December (reported), and the fuel subsidy is ¥23.2 a litre from 10 December</li></ul></li><li><time class="dot" datetime="2026-12-13">2026.12.13</time><ul><li>Circles (Gnosis App) is now listed as Circles App, its new name</li><li>Added a referral link for Circles (Gnosis App)</li></ul></li><li><time class="dot" datetime="2026-12-07">2026.12.07</time><ul><li>Updated the Worker Burden Relief Payment page and the roundup of national benefits: the ruling side is reported to aim to pass the bill in the House of Councillors plenary session on 11 December, 26 hours of questioning of the government once the 7 December session is over, no session extension decided, and the fuel subsidy at ¥24.2 a litre from 3 December</li></ul></li></ol>
+  <ol class="news rv"><li><time class="dot" datetime="2026-12-25">2026.12.25</time><ul><li>Added an essay on “a trillion AI tokens for everyone” with its data, and three weeks of December basic income news.</li><li>“Start with these 3” now begins with WowApp, an invite-only chat and calling app. The WAVEE listing is paused for now</li><li>Updated both benefits guides: Japan’s Worker Burden Relief Payment is up to ¥27,000 per person for fiscal 2027 (Finance Ministry, 25 December). Added a table by income, answers on who qualifies and a calculator with a shareable result</li></ul></li><li><time class="dot" datetime="2026-12-21">2026.12.21</time><ul><li>Updated the Worker Burden Relief Payment page and the roundup of national benefits: the law passed the House of Councillors plenary on 14 December, 126 votes to 117, and was promulgated on 18 December; amounts and income lines are still to be set by Cabinet order; the petrol subsidy is ¥17.3 a litre from 17 December</li></ul></li><li><time class="dot" datetime="2026-12-14">2026.12.14</time><ul><li>Updated the Worker Burden Relief Payment page and the roundup of national benefits: the House of Councillors special committee rejected the bill on 11 December, 19 votes to 20, the session was extended to 23 December and the plenary vote is scheduled for 14 December (reported), and the fuel subsidy is ¥23.2 a litre from 10 December</li></ul></li><li><time class="dot" datetime="2026-12-13">2026.12.13</time><ul><li>Circles (Gnosis App) is now listed as Circles App, its new name</li><li>Added a referral link for Circles (Gnosis App)</li></ul></li><li><time class="dot" datetime="2026-12-07">2026.12.07</time><ul><li>Updated the Worker Burden Relief Payment page and the roundup of national benefits: the ruling side is reported to aim to pass the bill in the House of Councillors plenary session on 11 December, 26 hours of questioning of the government once the 7 December session is over, no session extension decided, and the fuel subsidy at ¥24.2 a litre from 3 December</li></ul></li></ol>
   <p class="news-more rv"><a class="orgs-tl" href="news/">Basic income news, updated weekly →</a></p>
 </section>
 

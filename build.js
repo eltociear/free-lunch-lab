@@ -516,6 +516,14 @@ const spDrift = (() => {
   });
   return [off.length ? `WARNING: data/support-payment-2026.json: ${off.join(', ')} differ from data/worker-relief-2026.json or japan-payments-2026.json; update the data file and the essay` : '', w].filter(Boolean).join('\n');
 })();
+// データエッセイ altman-trillion-ai-tokens: 1人あたりのトークン（800京÷80億）、1日あたり、定価での年額と月額、モデル間の値段の差、発言の数とのずれ、OpenResearch の年額を計算し直して確かめる
+const atDrift = dataEssayDrift('ai-tokens-2026.json', F => {
+  const each = F.sharedTokens.value / F.worldPeople.value, cost = k => F[k].value * each / 1e6;
+  if (F.marketTokens.value + F.sharedTokens.value !== F.worldTokens.value) throw new Error('ai-tokens-2026.json: market + shared is not the world total');
+  return { each: [each / 1e9, each / 1e8, each / 1e6], daily: (each / 365 / 1e4).toFixed(0), off: F.statedPerPerson.value / each, spread: F.priceAstra.value / F.priceLuna.value,
+    ...Object.fromEntries(['priceLuna', 'priceTerra', 'priceSol', 'priceAstra'].flatMap(k => [[`${k}Year`, cost(k)], [`${k}Month`, Math.round(cost(k) / 12)]])),
+    openResearchYear: [F.openResearchMonthly.value * 12, F.openResearchMonthly.value * 12 % 10000] };
+});
 const mapRegionName = (lang, id) => { const c = CALC_WORLD.find(x => x.id === id); if (c) return c.name[lang]; try { return new Intl.DisplayNames([LANG_TAG[lang]], { type: 'region' }).of(id.toUpperCase()); } catch { return id.toUpperCase(); } };
 const mapYear = (lang, r) => (r.base ? (r.base.year ? String(r.base.year) : T[lang].mapBudgetYear) : '');
 function mapTip(lang, r, id) {
@@ -1210,6 +1218,10 @@ function clientScript(lang) {
 </script>`;
 }
 
+// トップのいちばん上の「いま」の2行（?s=home-now-…）。ja は給付金、ほかの言語はエッセイが先。話題が変わったら NOW と文言を入れ替える
+const NOW = { wrp: `guides/${WRP.id}/`, essay: 'essays/altman-trillion-ai-tokens/' };
+const homeNow = lang => { const L = T[lang], O = L.homeNow; return `<nav class="now" aria-label="${esc(O.label)}"><b>${esc(O.label)}</b><ul>${(lang === 'ja' ? ['wrp', 'essay'] : ['essay', 'wrp']).map(k => `<li><a href="${NOW[k]}?s=home-now-${k}">${esc(O[k])}</a></li>`).join('')}</ul></nav>`; };
+
 // トップのヒーローの下の入口（相対パス。?s=home-country / home-hh / home-essay で押された数を数える）。
 // 国のカードは言語の既定の国（en はアメリカの数字を見せて、主ボタンは全部の国の一覧）。エッセイは新しい順に3本
 function homeEntry(lang) {
@@ -1266,6 +1278,7 @@ for (const lang of LANGS) {
     verifyBlock: verifyPages.map(m => { const b = byMethod(m); return `<a href="verify/${m}/" dir="auto">${esc(VERIFY[m].name[lang])}<span>${b.req.length + b.opt.length}</span></a>`; }).join(''),
     quizCard: qzCard(lang, 'home-quiz'),
     homeEntry: homeEntry(lang),
+    homeNow: homeNow(lang),
     homeTools: `<nav class="hq" aria-label="${esc(L.hqLabel)}"><a href="calc/countries/?s=home-top-countries">${esc(cfill(L.footCountries, { n: CALC_WORLD.length }))}</a><a href="calc/household/?s=home-top-hh">${esc(L.hqHh)}</a><a href="shindan/?s=home-top-quiz">${esc(L.shindanTitle)}</a><a href="pilots/us/?s=home-top-pilots">${esc(L.hqUs)}</a></nav>`,
     rankHome: `<p class="news-more rv"><a class="orgs-tl" href="ranking/">${esc(L.rankHome.replace('{n}', live.length))} →</a></p>`,
     calcIdxHome: esc(L.calcIdxLink.replace('{n}', CALC_WORLD.length)),
@@ -3894,6 +3907,7 @@ if (temptationDrift) console.warn(temptationDrift);
 if (biaDrift) console.warn(biaDrift);
 if (payDrift) console.warn(payDrift);
 if (spDrift) console.warn(spDrift);
+if (atDrift) console.warn(atDrift);
 { const w = wrpDrift(); if (w) console.warn(w); else console.log(`worker relief payment: the page carries every figure of data/worker-relief-2026.json in ${LANGS.length} languages`); }
 { const w = jbDrift(); if (w) console.warn(w); else console.log(`japan benefits: the page carries every figure of data/japan-benefits-2026.json in ${LANGS.length} languages`); }
 if (workDrift) console.warn(workDrift);
@@ -4376,6 +4390,7 @@ const ESSAY_FILES = {
   'temptation-2026.json': { essay: 'cash-transfers-alcohol-gambling', license: 'CC BY 4.0 (figures from the papers, reports and surveys named in each entry)' },
   'ireland-bia-2026.json': { essay: 'ireland-basic-income-arts-lottery', license: 'CC BY 4.0 (figures from the Irish government, Dáil and other sources named in each entry)' },
   'japan-payments-2026.json': { essay: 'japan-uniform-payment-vs-targeted', license: 'CC BY 4.0 (figures from the Japanese government, Diet, research and news sources named in each entry)' },
+  'ai-tokens-2026.json': { essay: 'altman-trillion-ai-tokens', license: 'CC BY 4.0 (figures from the podcasts, price list and study named in each entry)' },
   'support-payment-2026.json': { essay: 'support-payment-100000-yen-vs-basic-income', license: 'CC BY 4.0 (figures from the Japanese government, Diet, research and news sources named in each entry)' },
   'japan-benefits-2026.json': { page: () => jbAbs(DEFAULT_LANG), license: 'CC BY 4.0 (figures from the government, Diet, municipal and news sources named in each entry)' },
   'worker-relief-2026.json': { page: () => wrpAbs(DEFAULT_LANG), license: 'CC BY 4.0 (figures from the bill, the government documents, the Diet record and the news reports named in each entry)' },
@@ -4407,6 +4422,7 @@ const CSV_ROWS = {
   'temptation-2026.csv': PUB['temptation-2026.json'].facts.map(({ digits, value, ...f }) => ({ figure: f.id, value: Array.isArray(value) ? value.join(';') : value, unit: f.unit ?? null, date: f.date ?? null, year: f.year ?? null, period: f.period ?? null, note: f.note ?? null, source: f.source, asOf: f.asOf })),
   'ireland-bia-2026.csv': PUB['ireland-bia-2026.json'].facts.map(({ digits, value, ...f }) => ({ figure: f.id, value: Array.isArray(value) ? value.join(';') : value, unit: f.unit ?? null, date: f.date ?? null, year: f.year ?? null, period: f.period ?? null, note: f.note ?? null, source: f.source, asOf: f.asOf })),
   'japan-payments-2026.csv': PUB['japan-payments-2026.json'].facts.map(({ digits, value, ...f }) => ({ figure: f.id, value: Array.isArray(value) ? value.join(';') : value, unit: f.unit ?? null, status: f.status ?? null, date: f.date ?? null, year: f.year ?? null, period: f.period ?? null, note: f.note ?? null, source: f.source, asOf: f.asOf })),
+  'ai-tokens-2026.csv': PUB['ai-tokens-2026.json'].facts.map(({ id, digits, value, unit, date, note, source, asOf }) => ({ figure: id, value, unit, date, note, source, asOf })),
   'support-payment-2026.csv': PUB['support-payment-2026.json'].facts.map(({ digits, value, ...f }) => ({ figure: f.id, value: Array.isArray(value) ? value.join(';') : value, unit: f.unit ?? null, status: f.status ?? null, date: f.date ?? null, year: f.year ?? null, period: f.period ?? null, note: f.note ?? null, source: f.source, asOf: f.asOf })),
 };
 const CSV = {};
@@ -4419,7 +4435,7 @@ for (const [file, obj] of Object.entries(PUB)) fs.writeFileSync(path.join(OUT, f
 // データセットごとの行・項目（CSV があれば CSV の列、なければ JSON の1行目のキー）
 const DS_ROWS = {
   countries: countriesJson.countries, 'us-pilots': usPilotsJson.pilots, news: biNewsJson.weeks.flatMap(w => w.items), services: servicesJson.services, graveyard: graveJson.graveyard,
-  'open-source': ossJson.projects, 'open-data': dataJson.datasets, 'billionaires-2026': CSV_ROWS['billionaires-2026.csv'], 'ai-profits-2026': CSV_ROWS['ai-profits-2026.csv'], 'japan-2026': CSV_ROWS['japan-2026.csv'], 'germany-2026': CSV_ROWS['germany-2026.csv'], 'us-2026': CSV_ROWS['us-2026.csv'], 'inflation-2026': CSV_ROWS['inflation-2026.csv'], 'crafts-2026': CSV_ROWS['crafts-2026.csv'], 'lottery-2026': CSV_ROWS['lottery-2026.csv'], 'temptation-2026': CSV_ROWS['temptation-2026.csv'], 'ireland-bia-2026': CSV_ROWS['ireland-bia-2026.csv'], 'japan-payments-2026': CSV_ROWS['japan-payments-2026.csv'], 'support-payment-2026': CSV_ROWS['support-payment-2026.csv'], 'worker-relief-2026': CSV_ROWS['worker-relief-2026.csv'], 'japan-benefits-2026': CSV_ROWS['japan-benefits-2026.csv'],
+  'ai-tokens-2026': CSV_ROWS['ai-tokens-2026.csv'], 'open-source': ossJson.projects, 'open-data': dataJson.datasets, 'billionaires-2026': CSV_ROWS['billionaires-2026.csv'], 'ai-profits-2026': CSV_ROWS['ai-profits-2026.csv'], 'japan-2026': CSV_ROWS['japan-2026.csv'], 'germany-2026': CSV_ROWS['germany-2026.csv'], 'us-2026': CSV_ROWS['us-2026.csv'], 'inflation-2026': CSV_ROWS['inflation-2026.csv'], 'crafts-2026': CSV_ROWS['crafts-2026.csv'], 'lottery-2026': CSV_ROWS['lottery-2026.csv'], 'temptation-2026': CSV_ROWS['temptation-2026.csv'], 'ireland-bia-2026': CSV_ROWS['ireland-bia-2026.csv'], 'japan-payments-2026': CSV_ROWS['japan-payments-2026.csv'], 'support-payment-2026': CSV_ROWS['support-payment-2026.csv'], 'worker-relief-2026': CSV_ROWS['worker-relief-2026.csv'], 'japan-benefits-2026': CSV_ROWS['japan-benefits-2026.csv'],
 };
 {
   const seen = new Set();

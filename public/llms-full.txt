@@ -816,6 +816,84 @@ Cautions: Whether rewards need Orb verification is unknown, and we have not test
 
 ## Essays
 
+### A trillion AI tokens instead of cash? The math says a billion
+
+- Page: https://neteru-nyukin.eltociear.workers.dev/essays/altman-trillion-ai-tokens/
+- Published: 2026-12-25
+
+Sam Altman of OpenAI has described giving everyone on Earth a share of what AI makes, paid in tokens (the units AI reads and writes in) instead of cash. The line that spread was one trillion tokens each. With the figures Altman gave, the answer is one billion each, 1,000 times less. At OpenAI’s list prices that is $500 to $40,000 a year, depending on the model. No such program exists, and it was offered as a thought, not a plan.[1][3][4]
+
+#### What was said
+
+It comes from the podcast “This Past Weekend”, published on 23 July 2025. Altman wanted people to have an ownership share in what AI creates, more than a monthly check, and supposed that the world makes 20 quintillion tokens a year. Twelve would go to the ordinary market and the other 8 quintillion would be split equally among 8 billion people. “So everybody gets 1 trillion tokens”, Altman said. People could sell theirs or pool them for a project. Altman also said the 20 quintillion was made up, called the idea crazy and allowed that it might be a bad one (checked against the video’s automatic captions).[1]
+
+A similar idea came up on the All-In podcast in May 2024: the future may look more like a universal basic compute than a basic income, with everyone getting a slice of a future model’s computing power to use, resell or donate to cancer research.[2] The 2025 clip spread again in December 2026, and TechRadar and others pointed out the arithmetic.[3]
+
+#### The math: 1,000 times less
+
+| Step | Number |
+| --- | --- |
+| Tokens made in the world a year (assumed) | 20 quintillion |
+| To the market | 12 quintillion |
+| Shared by everyone | 8 quintillion |
+| World population, as stated | 8 billion |
+| Each person a year | 1 billion |
+| Each person, as stated | 1 trillion |
+
+Eight quintillion divided by 8 billion is 1 billion, or about 2.74 million tokens a day. For a trillion each, the shared part alone would have to be 1,000 times larger.
+
+#### What is a billion tokens worth?
+
+This is the price of a billion tokens on OpenAI’s price list for developers, checked on 25 December 2026, if all of them are output, the part the AI writes.[4]
+
+| Model | 1 million output tokens | 1 billion tokens a year | Per month |
+| --- | --- | --- | --- |
+| gpt-6-luna | $0.50 | $500 | About $42 |
+| gpt-6.1-terra | $5 | $5,000 | About $417 |
+| gpt-6.2-sol | $10 | $10,000 | About $833 |
+| gpt-6.3-astra | $40 | $40,000 | About $3,333 |
+
+These are prices for buying, not what you would get by selling. We found no market where individuals sell tokens, and if everyone sold at once the price would be expected to fall. The same billion tokens costs 80 times more on one model than on another.
+
+For comparison, the OpenResearch study that Altman helped fund paid 1,000 people $1,000 a month in cash, $12,000 a year, for three years.[5] Cash pays rent and buys food. Tokens do so only if someone buys them. Another essay (https://neteru-nyukin.eltociear.workers.dev/essays/openresearch-cash-study/) covers what that study found.
+
+#### Is it a basic income?
+
+The Basic Income Earth Network (BIEN) defines a basic income by five features.[6] Here is the token idea next to them.
+
+| Feature | The token idea |
+| --- | --- |
+| Paid in cash | No: tokens. They could be sold, but there is no market |
+| Paid regularly | Described as an amount per year; no schedule given |
+| Paid to individuals | Yes, counted per person |
+| Paid to everyone | Yes, all 8 billion people |
+| No conditions | Conditions were not discussed |
+
+#### What nobody knows
+
+Altman did not say who would pay, whose tokens and which model they would be, whether they would expire or how trading would work. The 20 quintillion was an invented figure, so there is no way to forecast an amount per person. The figures in this essay, with sources and dates, are in ai-tokens-2026.json (https://neteru-nyukin.eltociear.workers.dev/ai-tokens-2026.json). For real figures, see what AI companies’ profits come to per person (https://neteru-nyukin.eltociear.workers.dev/essays/ai-company-profits-per-person/).
+
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/openresearch-cash-study/
+
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/ai-company-profits-per-person/
+
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/universal-high-income/
+
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/ai-unemployment-basic-income/
+
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/generative-ai-jobs-basic-income/
+
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/ai-agent-basic-income/
+
+Sources:
+
+1. This Past Weekend w/ Theo Von — #599 Sam Altman (YouTube, 23 Jul 2025; automatic captions, about 19:37–21:58): https://www.youtube.com/watch?v=aYn8VKW6vXA
+2. All-In Podcast — interview with Sam Altman (YouTube, 10 May 2024; about 51:52–52:22): https://www.youtube.com/watch?v=nSM0xd8xHUM
+3. TechRadar — on the resurfaced clip and its arithmetic (Benedict Collins, 18 Dec 2026): https://www.techradar.com/ai-platforms-assistants/let-them-eat-compute-sam-altmans-idea-of-giving-everyone-ai-tokens-instead-of-cash-has-resurfaced-and-the-internet-isnt-impressed
+4. OpenAI — API pricing (standard, short context; checked 25 Dec 2026): https://developers.openai.com/api/docs/pricing
+5. OpenResearch — Unconditional Cash Study (study overview): https://www.openresearchlab.org/projects/unconditional-cash-study
+6. Basic Income Earth Network (BIEN) — About Basic Income: https://basicincome.org/about-basic-income/
+
 ### Japan’s ¥100,000 a year payment vs a basic income
 
 - Page: https://neteru-nyukin.eltociear.workers.dev/essays/support-payment-100000-yen-vs-basic-income/
@@ -5254,6 +5332,24 @@ What's in it: Five-wave panel survey microdata (household, individual, community
 ## Basic income news
 
 A weekly roundup of basic income, guaranteed income and cash transfer news, checked by hand. Each item is summarised in our own words and links to its source; proposals are labelled as proposals. For changes to this site itself, see the update log on the home page. Page: https://neteru-nyukin.eltociear.workers.dev/news/
+
+### Week of 2026-12-21 (updated 2026-12-21)
+
+- 2026-12-18, United Kingdom (Research): UK modelling: a £96-a-week basic income could prevent or delay 215,000 health problems a year. A Northumbria University-led report funded by the NIHR (18 December) modelled £96 a week for working-age adults, £242 for pensioners and £56 per child. It estimates 110,000 fewer adults with depressive disorder and 105,000 fewer with physical health problems each year. These are modelled estimates, not results observed in a pilot. Source: Northumbria University, https://newsroom.northumbria.ac.uk/pressreleases/basic-income-could-prevent-or-delay-215000-health-problems-a-year-report-finds-3488467; Morning Star, https://www.morningstaronline.co.uk/article/universal-basic-income-could-prevent-100000s-health-problems-no-cost-taxpayer-study
+- 2026-12-18, United States (Pilot): Denver Basic Income Project builds a permanent Shared Wealth Fund after the city stopped funding. After Denver declined to keep funding its pilot, the project is raising an endowment designed by 11 former participants. At a 4% payout, every $7,500 sustains $25 a month for one person. About $70,000 is raised so far, with first payments expected in 2027. Source: Invisible People, https://invisiblepeople.tv/denvers-guaranteed-income-pilot-becomes-a-permanent-wealth-fund/
+- 2026-12-17, South Korea (Policy): Hapcheon County council approves a 400,000-won-a-year basic income for every resident. On 17 December the council passed the 2027 budget with 16.1 billion won for the scheme, which pays about 39,000 residents 100,000 won a quarter regardless of age or income. The ordinance, from a residents’ petition, passed on 7 December. Payment method and start date are still being set. Source: Newsfreezone, https://www.newsfreezone.co.kr/news/articleView.html?idxno=724973; Asia Economy, https://view.asiae.co.kr/article/2026120715064036866
+- 2026-12-15, United States (Pilot): Contra Costa County, California, reviews its guaranteed income pilot with baseline survey findings. The board was due on 15 December to receive its annual report on the 18-month pilot, which gives each of 433 participants $18,000 (foster youth, welfare-to-work families, people on probation, older adults). A baseline survey of 374 shows most could not cover a $400 emergency. These are starting conditions, not outcomes. Source: Contra Costa News, https://contracosta.news/2026/12/15/board-of-supervisors-to-receive-report-on-guaranteed-basic-income-pilot-program/amp/
+
+### Week of 2026-12-14 (updated 2026-12-14)
+
+- 2026-12-10, Ireland (Policy): Ireland confirms 500 more artists for its permanent Basic Income for the Arts, as rejected applicants question the process. The Irish Times reports that another 500 artists were told on 10 December they will receive €325 a week for three years, after 780 in October and 467 in November; about 250 places remain of the roughly 2,000. Some of the around 10,000 applicants criticised the lack of clarity on how selection worked. Source: The Irish Times, https://www.irishtimes.com/ireland/2026/12/10/artists-criticise-lack-of-clarity-in-basic-income-scheme-as-further-500-fund-recipients-are-confirmed/; Basic Income Earth Network, https://basicincome.org/news/2026/12/update-on-irelands-basic-income-for-the-arts/
+- 2026-12-08, South Korea (Research): New book proposes a three-pillar basic income model for South Korea. BIEN highlights a Palgrave Macmillan book by Jong-sung You, Nam Hoon Kang and Seungju Lee that proposes combining a negative-income-tax-style basic income, a common wealth dividend and universal refundable tax credits. It uses survey and administrative data to test costs, incentives and political feasibility. It is a proposal, not policy. Source: Basic Income Earth Network, https://basicincome.org/news/2026/12/ubi-from-idea-to-reality-a-new-blueprint-for-basic-income-in-south-korea/; Springer (Palgrave Macmillan), https://link.springer.com/book/10.1007/978-3-032-26200-4
+- 2026-12-04, United States (Research): Urban Institute: participants in California's guaranteed income pilots describe easy enrollment and less stress. A 4 December Urban Institute report on seven California pilots for young people leaving foster care and pregnant people draws on interviews and focus groups. Participants described low-burden enrollment and reliable monthly payments, with reduced stress and more housing security. It is an implementation study, not a measurement of outcomes. Source: Urban Institute, https://www.urban.org/research/publication/implementation-findings-californias-guaranteed-income-pilot-program
+
+### Week of 2026-12-07 (updated 2026-12-07)
+
+- 2026-12-03, South Korea (Policy): South Korea names 19 new counties for its rural basic income pilot, taking it to 36 in 2027. The agriculture ministry picked 19 of 34 applicant counties, so the pilot grows from 17 to 36 counties in 2027. Residents get 150,000 won a month in local vouchers, and applications open in January. Central funding rises from 304.7 billion to 1.17 trillion won. The ministry says population grew 5.0% in the first 10 counties. Source: Business Post, https://www.businesspost.co.kr/BP?command=article_view&num=453663; Yonhap News (via Korean Center), https://www.koreancenter.or.kr/news/articleView.html?idxno=1449126; MTN, https://news.mtn.co.kr/article/2026120409583030099
+- 2026-12-01, South Korea (Research): Korean research institute proposes nationwide rural basic income after 2028, once pilot results are checked. A Korea Rural Economic Institute report, covered by the Herald Business on 1 December, recommends first verifying the pilot's effects on quality of life and population, then expanding nationwide after 2028 with legislation and stable funding. It also floats extra pay for community work. These are research recommendations, not government policy. Source: The Herald Business, https://mbiz.heraldcorp.com/article/10954579
 
 ### Week of 2026-11-30 (updated 2026-11-30)
 

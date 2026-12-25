@@ -98,6 +98,7 @@
 @font-face{font-family:"Dela Gothic One";font-style:normal;font-weight:400;font-display:block;src:url(/fonts/dela-gothic-one-400-de-a9c79872b3.woff2) format("woff2");unicode-range:U+27}
 @font-face{font-family:"Dela Gothic One";font-style:normal;font-weight:400;font-display:block;src:url(/fonts/dela-gothic-one-400-de-ac445b6276.woff2) format("woff2");unicode-range:U+d6,U+e3,U+e7-f4}
 @font-face{font-family:"Dela Gothic One";font-style:normal;font-weight:400;font-display:block;src:url(/fonts/dela-gothic-one-400-de-8a15f1cb09.woff2) format("woff2");unicode-range:U+21}
+@font-face{font-family:"Dela Gothic One";font-style:normal;font-weight:400;font-display:block;src:url(/fonts/dela-gothic-one-400-de-4522799383.woff2) format("woff2");unicode-range:U+a3}
 @font-face{font-family:"FLL Logo";font-style:normal;font-weight:900;font-display:block;src:url(/fonts/zen-kaku-gothic-new-900-logo-2f843f4f31.woff2) format("woff2");unicode-range:U+46-7a76}</style>
 <style>
 /* Layout: a bank passbook. Sticky ledger-tab bar on top, printed passbook hero, services as ledger cards with a code slip. */
@@ -193,7 +194,13 @@ html[lang="hi"] .label,html[lang="hi"] .cat,html[lang="ar"] .label,html[lang="ar
 .qz-home{margin-top:10px;display:flex;flex-wrap:wrap;gap:0 20px}
 .qz-home a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:.95rem;color:var(--gold);text-underline-offset:4px}
 /* ヒーローの下の入口: 国の費用・わが家の計算機・新しいエッセイ */
-.he{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding-bottom:clamp(28px,5vw,48px)}
+.now{width:fit-content;max-width:100%;position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;margin-top:12px;padding:2px 16px;border-radius:12px;border:1px solid color-mix(in srgb,var(--gold) 45%,var(--line));background:color-mix(in srgb,var(--surface) 88%,transparent)}
+.now b{flex:none;font-size:.8125rem;color:var(--gold)}
+.now ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 22px;min-width:0}
+.now li{min-width:0}
+.now a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:.92rem;line-height:1.5;color:var(--ink);text-underline-offset:4px;overflow-wrap:break-word}
+@media (max-width:760px){.now{display:block;padding:8px 14px 4px}.now ul{display:grid;gap:0}}
+.he{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding-block:0 clamp(28px,5vw,48px)}
 .he-c{display:grid;gap:8px;align-content:start;min-width:0;padding:20px 22px;border-radius:14px;border:1px solid var(--line);border-inline-start:4px solid var(--gold);background:color-mix(in srgb,var(--surface) 78%,transparent)}
 .he-c h2{font-size:clamp(1.25rem,3vw,1.6rem);color:#fff;overflow-wrap:break-word}
 .he-c p{margin:0;font-size:.95rem;line-height:1.75;overflow-wrap:break-word}
@@ -620,7 +627,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
   .foot>span:first-child,.foot>span:last-child{grid-column:1/-1;padding-block:8px}
   .horizon{height:110px}
   .picks{grid-template-columns:1fr}
-  .moon{width:76px;height:76px;top:150px;inset-inline-end:4px;opacity:.85}
+  .moon{width:76px;height:76px;top:330px;inset-inline-end:4px;opacity:.85}
   /* 動かない寝息はスマホだと見出しの上の文字に重なるので出さない */
   .zzz{display:none}
   .ledger table{min-width:300px}
@@ -1105,7 +1112,7 @@ html[lang="zh-Hans"] .qz-t,html[lang="hi"] .qz-t,html[lang="ar"] .qz-t{font-weig
 <main class="cx cx-wide">
 <header class="orgs-head"><p class="eyebrow"><a href="/de/timeline/">Zeitleiste</a></p><h1>101 Pilotprojekte zum garantierten Einkommen in den USA</h1><p class="orgs-intro">Städte, Countys, Bundesstaaten und gemeinnützige Organisationen in den USA haben Menschen jeden Monat einen festen Betrag ohne Bedingungen gezahlt, um zu sehen, was ein garantiertes Einkommen bewirkt. Das sind die 101 Pilotprojekte unserer Zeitleiste, die wir anhand einer offiziellen Seite oder einer veröffentlichten Auswertung prüfen konnten. Öffne eine Zeile: wer es betrieb, wer sich bewerben konnte, was gezahlt wurde und was herauskam.</p>
 <p class="us-sum"><span>31 Bundesstaaten</span><span>54 mit veröffentlichter Auswertung</span></p>
-<p class="oss-note">Die Tabelle als JSON: <a href="https://neteru-nyukin.eltociear.workers.dev/us-pilots.json" dir="ltr">us-pilots.json</a> (CC BY 4.0) · <a href="/de/data/#ds-us-pilots">Offene Daten: alle 21 Datensätze</a> · <a href="/de/about/">Über diese Website: Quellen, Zitieren und Korrekturen</a></p>
+<p class="oss-note">Die Tabelle als JSON: <a href="https://neteru-nyukin.eltociear.workers.dev/us-pilots.json" dir="ltr">us-pilots.json</a> (CC BY 4.0) · <a href="/de/data/#ds-us-pilots">Offene Daten: alle 22 Datensätze</a> · <a href="/de/about/">Über diese Website: Quellen, Zitieren und Korrekturen</a></p>
 <div class="shr"><a class="btn shr-x" href="https://x.com/intent/post?text=101%20Pilotprojekte%20zum%20garantierten%20Einkommen%20in%20den%20USA%0Ahttps%3A%2F%2Fneteru-nyukin.eltociear.workers.dev%2Fde%2Fpilots%2Fus%2F%3Fs%3Dshare%20%23Grundeinkommen" target="_blank" rel="noopener"><svg class="xicon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>Auf X teilen</span></a><button class="btn shr-o" type="button" data-copy="https://neteru-nyukin.eltociear.workers.dev/de/pilots/us/?s=share">Link kopieren</button><button class="btn shr-o" type="button" data-native="https://neteru-nyukin.eltociear.workers.dev/de/pilots/us/?s=share" data-text="101 Pilotprojekte zum garantierten Einkommen in den USA #Grundeinkommen" hidden>Teilen</button></div></header>
 <label class="cx-q"><span class="vh">Nach Stadt, Staat oder Programm suchen</span><input class="cx-num" id="cxQ" type="search" placeholder="Nach Stadt, Staat oder Programm suchen" autocomplete="off"></label>
 <div class="cx-tw"><table class="cx-tbl us-tbl" id="cxTbl"><thead><tr><th scope="col" aria-sort="ascending"><button type="button" data-k="n">Programm</button></th><th scope="col" class="us-st"><button type="button" data-k="s">Staat</button></th><th scope="col" class="num us-y"><button type="button" data-k="y">Jahre</button></th><th scope="col" class="num"><button type="button" data-k="m">$ im Monat</button></th><th scope="col" class="num"><button type="button" data-k="c">Empfänger</button></th><th scope="col"><button type="button" data-k="e">Auswertung</button></th></tr></thead><tbody>

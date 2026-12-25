@@ -5,8 +5,80 @@
     <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/</link>
     <description>世界のベーシックインカム、保障所得、現金給付のニュースを毎週まとめています。実験、政策、研究、AIと財源の動きを、出典を確かめたうえで自分たちの言葉で要約し、元の記事へのリンクを添えています。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://neteru-nyukin.eltociear.workers.dev/ja/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>英国の試算：週96ポンドの基本所得で、年21.5万件の健康問題を防ぐか遅らせる可能性</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/#n-uk-ubi-health-modelling-study</link>
+      <guid isPermaLink="false">bi-news-uk-ubi-health-modelling-study</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>研究</category>
+      <description>ノーサンブリア大学が主導し、NIHRが資金を出した12月18日の報告書です。週96ポンド（現役世代）、242ポンド（年金受給者）、56ポンド（子ども）を配ると、毎年、抑うつ性障害の成人が11万人、身体の健康問題のある成人が10.5万人減ると推計しました。モデルによる試算で、実験で観察された結果ではありません。 出典: Northumbria University https://newsroom.northumbria.ac.uk/pressreleases/basic-income-could-prevent-or-delay-215000-health-problems-a-year-report-finds-3488467, Morning Star https://www.morningstaronline.co.uk/article/universal-basic-income-could-prevent-100000s-health-problems-no-cost-taxpayer-study</description>
+    </item>
+    <item>
+      <title>デンバー基本所得プロジェクト、市の資金打ち切り後に恒久的「共有資産基金」を設立へ</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/#n-us-denver-shared-wealth-fund</link>
+      <guid isPermaLink="false">bi-news-us-denver-shared-wealth-fund</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>実験</category>
+      <description>デンバー市が試験事業への資金提供を続けなかったため、同プロジェクトは元参加者11人が設計した基金を積み立てています。分配率4％で、7,500ドルにつき1人に月25ドルを継続して支給できます。現在約7万ドルで、初回支給は2027年の予定です。 出典: Invisible People https://invisiblepeople.tv/denvers-guaranteed-income-pilot-becomes-a-permanent-wealth-fund/</description>
+    </item>
+    <item>
+      <title>韓国・陜川郡議会、全住民に年40万ウォンの基本所得の予算を可決</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/#n-kr-hapcheon-resident-basic-income</link>
+      <guid isPermaLink="false">bi-news-kr-hapcheon-resident-basic-income</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <category>政策</category>
+      <description>郡議会は12月17日、2027年度予算を可決し、年齢・所得を問わず約3万9千人に四半期ごと10万ウォンを払う事業に161億ウォンを計上しました。住民請求の条例は12月7日に成立。支給方法と開始時期は準備中です。 出典: Newsfreezone https://www.newsfreezone.co.kr/news/articleView.html?idxno=724973, Asia Economy https://view.asiae.co.kr/article/2026120715064036866</description>
+    </item>
+    <item>
+      <title>米カリフォルニア州コントラコスタ郡、保証所得パイロットの報告を審議（事前調査の結果）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/#n-us-contra-costa-pilot-report</link>
+      <guid isPermaLink="false">bi-news-us-contra-costa-pilot-report</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>実験</category>
+      <description>郡の監督委員会は12月15日、18か月のパイロットの年次報告を受ける予定でした。参加者4グループ（里親出身の若者、就労支援家庭、保護観察中の人、高齢者）に1人1万8千ドルを支給し、最終登録は433人。事前調査（374人）では大半が400ドルの急な出費を賄えません。成果ではなく開始時の状況です。 出典: Contra Costa News https://contracosta.news/2026/12/15/board-of-supervisors-to-receive-report-on-guaranteed-basic-income-pilot-program/amp/</description>
+    </item>
+    <item>
+      <title>アイルランド、恒久化した芸術家向けベーシックインカムでさらに500人を選定、落選者は手続きに疑問</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/#n-ie-bia-selection-continues</link>
+      <guid isPermaLink="false">bi-news-ie-bia-selection-continues</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category>政策</category>
+      <description>アイルランド・タイムズによると、12月10日にさらに500人の芸術家へ週325ユーロ（3年間）の受給が通知されました。10月の780人、11月の467人に続くもので、約2,000人の枠のうち残りは約250人です。応募約1万人の一部は選考の分かりにくさを批判しています。 出典: The Irish Times https://www.irishtimes.com/ireland/2026/12/10/artists-criticise-lack-of-clarity-in-basic-income-scheme-as-further-500-fund-recipients-are-confirmed/, Basic Income Earth Network https://basicincome.org/news/2026/12/update-on-irelands-basic-income-for-the-arts/</description>
+    </item>
+    <item>
+      <title>韓国向けの「三本柱」基本所得モデルを提案する新刊が出版</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/#n-kr-ubi-idea-to-reality-book</link>
+      <guid isPermaLink="false">bi-news-kr-ubi-idea-to-reality-book</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category>研究</category>
+      <description>BIENは、ユ・ジョンソンら3人の著者によるパルグレイブ・マクミラン刊の新刊を紹介しました。負の所得税型の基本所得、共有富の配当、普遍的な給付付き税額控除を組み合わせる案で、調査・行政データで財政や就労意欲、政治的実現性を検討しています。提案であり、政策ではありません。 出典: Basic Income Earth Network https://basicincome.org/news/2026/12/ubi-from-idea-to-reality-a-new-blueprint-for-basic-income-in-south-korea/, Springer (Palgrave Macmillan) https://link.springer.com/book/10.1007/978-3-032-26200-4</description>
+    </item>
+    <item>
+      <title>アーバン研究所：カリフォルニアの保証所得パイロット、参加者は簡単な申請とストレス軽減を報告</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/#n-us-ca-gi-implementation-urban</link>
+      <guid isPermaLink="false">bi-news-us-ca-gi-implementation-urban</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>研究</category>
+      <description>アーバン研究所は12月4日、里親制度を離れる若者と妊婦を対象にしたカリフォルニア州の7つのパイロットの報告書を公表しました。面接とフォーカスグループに基づき、参加者は負担の少ない申請と確実な毎月の給付、ストレス減少や住居の安定を挙げています。成果の測定ではなく実施面の調査です。 出典: Urban Institute https://www.urban.org/research/publication/implementation-findings-californias-guaranteed-income-pilot-program</description>
+    </item>
+    <item>
+      <title>韓国、農漁村基本所得の2027年新規対象に19郡を選定、計36郡へ</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/#n-kr-rural-2027-19-counties-selected</link>
+      <guid isPermaLink="false">bi-news-kr-rural-2027-19-counties-selected</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <category>政策</category>
+      <description>農林畜産食品部は応募34郡から19郡を選び、2027年に対象は17郡から36郡へ広がります。住民には月15万ウォンが地域商品券で支給され、申請は1月開始。国費は3,047億ウォンから1兆1,658億ウォンへ。同部は先行10郡の人口が5.0％増えたとしています。 出典: Business Post https://www.businesspost.co.kr/BP?command=article_view&amp;num=453663, Yonhap News (via Korean Center) https://www.koreancenter.or.kr/news/articleView.html?idxno=1449126, MTN https://news.mtn.co.kr/article/2026120409583030099</description>
+    </item>
+    <item>
+      <title>韓国農村経済研究院、パイロットの検証後に2028年以降の全国展開を提案</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/#n-kr-krei-rural-basic-society-report</link>
+      <guid isPermaLink="false">bi-news-kr-krei-rural-basic-society-report</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category>研究</category>
+      <description>韓国農村経済研究院の報告書をヘラルド経済が12月1日に報じました。まずパイロットが生活の質や人口に与えた効果を検証し、その後2028年以降に法整備と安定財源を整えて全国に広げるよう提言しています。地域活動への上乗せ支給案も含みます。研究上の提言で、政府の方針ではありません。 出典: The Herald Business https://mbiz.heraldcorp.com/article/10954579</description>
+    </item>
     <item>
       <title>韓国、農漁村基本所得の2027年新規対象郡の発表を12月初めに延期</title>
       <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/#n-kr-rural-2027-selection-delayed</link>

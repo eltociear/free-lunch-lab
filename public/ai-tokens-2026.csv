@@ -1,0 +1,11 @@
+figure,value,unit,date,note,source,asOf
+worldTokens,20000000000000000000,"tokens a year, assumed",2025-07-23,Sam Altman said the number was made up,https://www.youtube.com/watch?v=aYn8VKW6vXA,2026-12-25
+marketTokens,12000000000000000000,"tokens a year, to the ordinary market",2025-07-23,As stated,https://www.youtube.com/watch?v=aYn8VKW6vXA,2026-12-25
+sharedTokens,8000000000000000000,"tokens a year, split equally among everyone",2025-07-23,As stated,https://www.youtube.com/watch?v=aYn8VKW6vXA,2026-12-25
+worldPeople,8000000000,"people, as stated",2025-07-23,Rounded figure used in the podcast,https://www.youtube.com/watch?v=aYn8VKW6vXA,2026-12-25
+statedPerPerson,1000000000000,"tokens per person, as stated",2025-07-23,"Does not follow from the figures above, which give 1 billion",https://www.youtube.com/watch?v=aYn8VKW6vXA,2026-12-25
+priceLuna,0.5,"US dollars per 1 million output tokens, gpt-6-luna",2026-12-25,"Standard, short context; input $0.10",https://developers.openai.com/api/docs/pricing,2026-12-25
+priceTerra,5,"US dollars per 1 million output tokens, gpt-6.1-terra",2026-12-25,"Standard, short context; input $1",https://developers.openai.com/api/docs/pricing,2026-12-25
+priceSol,10,"US dollars per 1 million output tokens, gpt-6.2-sol",2026-12-25,"Standard, short context; input $2",https://developers.openai.com/api/docs/pricing,2026-12-25
+priceAstra,40,"US dollars per 1 million output tokens, gpt-6.3-astra",2026-12-25,"Standard, short context; input $8",https://developers.openai.com/api/docs/pricing,2026-12-25
+openResearchMonthly,1000,"US dollars a month in cash, 1,000 people, Nov 2020 to Oct 2023",2024-07-21,"Control group of 2,000 received $50",https://www.openresearchlab.org/projects/unconditional-cash-study,2026-12-25

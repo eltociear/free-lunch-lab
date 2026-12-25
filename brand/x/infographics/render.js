@@ -878,6 +878,68 @@ const GRAPHICS = {
       };
     },
   },
+  // X post image for the data essay altman-trillion-ai-tokens: the stated 1 trillion tokens each against the 1 billion the same figures give, and that
+  // billion at OpenAI's list prices; all numbers from data/ai-tokens-2026.json (the file the build checks the essay against). 1200x675, ja/en.
+  'tokens': {
+    w: 1200, h: 675, langs: ['ja', 'en'],
+    build: lang => {
+      const F = Object.fromEntries(require('../../../data/ai-tokens-2026.json').facts.map(x => [x.id, x]));
+      const each = F.sharedTokens.value / F.worldPeople.value, off = F.statedPerPerson.value / each;
+      const n = v => v.toLocaleString('en-US');
+      const year = k => F[k].value * each / 1e6, models = [['gpt-6-luna', 'priceLuna'], ['gpt-6.1-terra', 'priceTerra'], ['gpt-6.2-sol', 'priceSol'], ['gpt-6.3-astra', 'priceAstra']];
+      const X = {
+        ja: { eb: 'データエッセイ', hl: '全員に「1人1兆AIトークン」？', sb: 'OpenAIのサム・アルトマンが2025年にポッドキャストで話した案。制度はありません',
+          a: ['発言', '1兆', '1人あたり'], z: ['同じ数字で計算すると', `${each / 1e8}億`, `${F.sharedTokens.value / 1e16}京 ÷ ${F.worldPeople.value / 1e8}億人。${n(off)}分の1`],
+          pr: `${each / 1e8}億トークンは、定価で年いくら分？`, v: k => `${n(year(k))}<small>ドル</small>`,
+          big: '定価は買うときの値段で、売って手に入る額ではありません。現金でもないので、ベーシックインカムの定義には合いません', wm: '不労所得研究所', path: 'ja/' },
+        en: { eb: 'Data essay', hl: 'A trillion AI tokens each?', sb: 'An idea Sam Altman of OpenAI described on a podcast in 2025. No such program exists',
+          a: ['As stated', '1 trillion', 'per person'], z: ['The same figures give', '1 billion', `${F.sharedTokens.value / 1e18} quintillion ÷ ${F.worldPeople.value / 1e9} billion people: ${n(off)} times less`],
+          pr: 'What a billion tokens costs a year at list price', v: k => `$${n(year(k))}`,
+          big: 'List price is what you pay to buy, not what you would get by selling. It is not cash, so it does not fit the definition of a basic income', wm: 'Free <em>Lunch</em> Lab', path: '' },
+      }[lang];
+      return {
+        bare: true,
+        moon: [1146, 58, 24],
+        body: `
+<p class="eb"><span>${X.eb}</span></p>
+<h1 class="hl">${X.hl}</h1>
+<p class="sb">${X.sb}</p>
+<div class="vs"><section class="a"><p>${X.a[0]}</p><b>${X.a[1]}</b><p>${X.a[2]}</p></section><i>→</i><section class="z"><p>${X.z[0]}</p><b>${X.z[1]}</b><p>${X.z[2]}</p></section></div>
+<p class="pr">${X.pr}</p>
+<div class="ms">${models.map(([m, k]) => `<p><span>${m}</span><b>${X.v(k)}</b></p>`).join('')}</div>
+<p class="big">${X.big}</p>
+<div class="ft">
+  <svg width="56" height="39" viewBox="-8 -8 256 184">${bento}</svg>
+  <p class="wm ${lang}">${X.wm}</p>
+  <p class="url">neteru-nyukin.eltociear.workers.dev/${X.path}essays/altman-trillion-ai-tokens/</p>
+</div>`,
+        css: `
+.page{padding:30px 52px 22px}
+.eb span{display:inline-block;font-size:18px;font-weight:700;color:#14182E;background:#6CF0B0;padding:3px 14px;border-radius:999px}
+.hl{margin-top:10px;font-family:"Dela Gothic One",sans-serif;font-weight:400;font-size:50px;line-height:1.12;padding-right:80px;white-space:nowrap;text-shadow:0 6px 40px rgba(120,100,255,.45)}
+.sb{margin-top:8px;font-size:21px;line-height:1.4;color:#C9D0F0}
+.vs{margin-top:16px;display:grid;grid-template-columns:1fr 50px 1.5fr;align-items:center;flex:1;min-height:0}
+.vs i{font-style:normal;font-size:36px;text-align:center;color:#A9B2D8}
+.vs section{height:100%;display:flex;flex-direction:column;justify-content:center;border-radius:18px;padding:10px 26px;background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.14);font-size:20px;color:#C9D0F0}
+.vs b{font-family:"Dela Gothic One",sans-serif;font-weight:400;font-size:62px;line-height:1.2;color:#A9B2D8;white-space:nowrap}
+.vs .a b{text-decoration:line-through;text-decoration-thickness:5px;text-decoration-color:#FF8FA3}
+.vs .z{border-color:rgba(255,214,107,.6);background:rgba(255,214,107,.08)}
+.vs .z b{color:#FFD66B}
+.pr{margin-top:14px;font-size:20px;font-weight:700}
+.ms{margin-top:8px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.ms p{display:grid;border-radius:14px;background:rgba(255,255,255,.06);padding:8px 16px}
+.ms span{font-size:17px;color:#A9B2D8}
+.ms b{font-family:"Dela Gothic One",sans-serif;font-weight:400;font-size:30px;line-height:1.25;color:#fff;white-space:nowrap}
+.ms small{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:.55em;margin-left:3px}
+.big{margin:12px 0;font-size:18px;line-height:1.4;color:#E3E8FF}
+.ft{margin-top:auto;display:flex;align-items:center;gap:14px;padding-top:10px;border-top:2px solid rgba(255,255,255,.12)}
+.ft .wm{font-size:24px}
+.ft .wm.ja{font-size:26px}
+.url{margin-left:auto;font-size:15px;color:#EEF1FF;background:rgba(255,255,255,.08);border:2px solid rgba(255,214,107,.55);padding:6px 16px;border-radius:999px}
+`,
+      };
+    },
+  },
   // X post image for the data essay support-payment-100000-yen-vs-basic-income: the reported ¥100,000 a year per person (full scheme from FY2029), per month,
   // the couple with two children, the pension support payment and ¥100,000 a year for everyone; all numbers from data/support-payment-2026.json (the file the build checks the essay against). 1200x675, ja/en.
   'support': {
@@ -1897,6 +1959,56 @@ h1{font-size:${ja ? 64 : 52}px}
 <div class="wrap">
   <p class="kicker">今週の給付金ニュース 11/27</p>
   <h1 class="hero">問責案は否決。<br>支援金法案は、<em>まだ止まったまま。</em></h1>
+  <div class="grid">
+    ${rows.map(([n, k, s, d]) => `<div class="cell"><p class="nm"><span>${n}</span><i class="${k}">${s}</i></p><p class="dt">${d}</p></div>`).join('')}
+  </div>
+</div>
+<div class="foot2">
+  <svg width="64" height="45" viewBox="-8 -8 256 184">${bento}</svg>
+  <p class="wm ja">不労所得研究所</p>
+  <p class="handle">@FreeLunchLab</p>
+</div>`,
+        css: `
+.page{padding:0}
+.wrap{position:absolute;left:110px;top:72px;width:1060px}
+.kicker{display:inline-block;font-size:28px;line-height:1;color:#141A3A;background:#FFD66B;padding:10px 22px 12px;border-radius:999px;white-space:nowrap}
+.hero{margin-top:18px;font-size:60px;line-height:1.16;padding-right:0;white-space:nowrap}
+.hero em{font-style:normal;background:linear-gradient(100deg,#FFD66B 10%,#6CF0B0 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.grid{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cell{padding:14px 20px 14px;border-radius:18px;background:rgba(20,26,58,.72);border:2px solid rgba(207,214,255,.18)}
+.nm{display:flex;align-items:center;justify-content:space-between;gap:12px;white-space:nowrap}
+.nm span{font-size:28px;line-height:1.15;font-weight:900;color:#FFFFFF}
+.nm i{font-style:normal;font-size:20px;font-weight:900;line-height:1;padding:6px 14px 7px;border-radius:999px;border:2.5px solid currentColor}
+.nm .running{color:#6CF0B0;background:rgba(108,240,176,.12)}
+.nm .bill{color:#FFD66B;background:rgba(255,214,107,.12)}
+.nm .none{color:#FF6E61;background:rgba(255,110,97,.12)}
+.dt{margin-top:7px;font-size:23px;line-height:1.15;font-weight:700;color:#C9D0F0;white-space:nowrap}
+.foot2{position:absolute;left:110px;right:110px;bottom:62px;display:flex;align-items:center;gap:16px}
+.foot2 .wm{font-size:30px}
+.foot2 .handle{margin-left:10px;font-size:28px;padding:6px 20px}
+`,
+      };
+    },
+  },
+  // note.com header for the essay altman-trillion-ai-tokens (same layout as note-wk-20261127); numbers from data/ai-tokens-2026.json
+  'note-tokens': {
+    w: 1280, h: 670, langs: ['ja'], safe: [1100, 560],
+    build: () => {
+      const F = Object.fromEntries(require('../../../data/ai-tokens-2026.json').facts.map(x => [x.id, x]));
+      const each = F.sharedTokens.value / F.worldPeople.value, yr = k => (F[k].value * each / 1e6).toLocaleString('en-US');
+      const rows = [
+        ['発言', 'none', '1人1兆', 'ポッドキャストでの思いつき'],
+        ['計算', 'running', `1人${each / 1e8}億`, `${F.sharedTokens.value / 1e16}京トークン÷${F.worldPeople.value / 1e8}億人`],
+        ['定価なら', 'bill', `年${yr('priceLuna')}〜${yr('priceAstra')}ドル`, `モデルで${F.priceAstra.value / F.priceLuna.value}倍ちがう`],
+        ['制度', 'none', 'なし', '個人が売る市場は見当たらない'],
+      ];
+      return {
+        bare: true,
+        moon: [1192, 92, 44],
+        body: `
+<div class="wrap">
+  <p class="kicker">データエッセイ</p>
+  <h1 class="hero">現金の代わりに「1兆AIトークン」？<br>計算すると、<em>10億だった。</em></h1>
   <div class="grid">
     ${rows.map(([n, k, s, d]) => `<div class="cell"><p class="nm"><span>${n}</span><i class="${k}">${s}</i></p><p class="dt">${d}</p></div>`).join('')}
   </div>

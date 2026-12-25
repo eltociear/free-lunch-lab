@@ -2939,6 +2939,16 @@ module.exports = {
   "NEWS": [
     {
       "date": "2026-12-25",
+      "ja": "エッセイ「現金の代わりに1人1兆AIトークン？」とそのデータ、12月のベーシックインカムのニュース3週分を追加しました。",
+      "en": "Added an essay on “a trillion AI tokens for everyone” with its data, and three weeks of December basic income news.",
+      "zh": "新增文章“每人1万亿AI代币？”及其数据，并补充12月三周的基本收入新闻。",
+      "hi": "“सबको 1 ट्रिलियन एआई टोकन?” पर निबंध और उसका डेटा, और दिसंबर के तीन हफ़्तों की बेसिक इनकम ख़बरें जोड़ीं।",
+      "es": "Nuevo ensayo sobre «un billón de tokens de IA para todos» con sus datos, y tres semanas de noticias de diciembre sobre renta básica.",
+      "de": "Neuer Essay über „eine Billion KI-Token für alle“ mit Daten sowie drei Wochen Grundeinkommens-Nachrichten vom Dezember.",
+      "ar": "أضفنا مقالًا عن «تريليون رمز ذكاء اصطناعي للجميع» مع بياناته، وأخبار الدخل الأساسي لثلاثة أسابيع من ديسمبر."
+    },
+    {
+      "date": "2026-12-25",
       "ja": "「まず入れるならこの3つ」の1つ目を招待制のチャット・通話アプリ「WowApp」に変更。WAVEEの掲載は一時停止中です",
       "en": "“Start with these 3” now begins with WowApp, an invite-only chat and calling app. The WAVEE listing is paused for now",
       "zh": "“先装这 3 个”的第一个改为仅限邀请的聊天、通话应用 WowApp。WAVEE 的刊载暂停",
@@ -4349,19 +4359,19 @@ module.exports = {
             }
           ],
           "title": {
-            "en": "Hapcheon County council approves a ₩400,000-a-year basic income for every resident",
+            "en": "Hapcheon County council approves a 400,000-won-a-year basic income for every resident",
             "ja": "韓国・陜川郡議会、全住民に年40万ウォンの基本所得の予算を可決",
             "zh": "韩国陕川郡议会通过面向全体居民、每人每年40万韩元基本收入的预算",
-            "hi": "दक्षिण कोरिया की हापचेन काउंटी परिषद ने हर निवासी को सालाना ₩4,00,000 की बेसिक इनकम का बजट पास किया",
+            "hi": "दक्षिण कोरिया की हापचेन काउंटी परिषद ने हर निवासी को सालाना 4,00,000 वॉन की बेसिक इनकम का बजट पास किया",
             "es": "El consejo del condado de Hapcheon aprueba una renta básica de 400.000 wones al año para todos los residentes",
             "de": "Kreisrat von Hapcheon beschließt 400.000 Won Grundeinkommen im Jahr für alle Einwohner",
             "ar": "مجلس مقاطعة ⁦Hapcheon⁩ يقر دخلًا أساسيًا قدره ⁦400,000⁩ وون سنويًا لكل مقيم"
           },
           "summary": {
-            "en": "On 17 December the council passed the 2027 budget with ₩16.1 billion for the scheme, which pays about 39,000 residents ₩100,000 a quarter regardless of age or income. The ordinance, from a residents’ petition, passed on 7 December. Payment method and start date are still being set.",
+            "en": "On 17 December the council passed the 2027 budget with 16.1 billion won for the scheme, which pays about 39,000 residents 100,000 won a quarter regardless of age or income. The ordinance, from a residents’ petition, passed on 7 December. Payment method and start date are still being set.",
             "ja": "郡議会は12月17日、2027年度予算を可決し、年齢・所得を問わず約3万9千人に四半期ごと10万ウォンを払う事業に161億ウォンを計上しました。住民請求の条例は12月7日に成立。支給方法と開始時期は準備中です。",
             "zh": "12月17日，郡议会通过2027年预算，其中161亿韩元用于该项目：不论年龄和收入，约3.9万名居民每季度领取10万韩元。居民联名提案的条例已于12月7日通过。发放方式和开始时间仍在确定中。",
-            "hi": "17 दिसंबर को परिषद ने 2027 का बजट पास किया, जिसमें इस योजना के लिए ₩16.1 अरब हैं; उम्र या आय की परवाह किए बिना लगभग 39,000 निवासियों को हर तिमाही ₩1,00,000 मिलेंगे। निवासियों की याचिका से आया अध्यादेश 7 दिसंबर को पारित हुआ। भुगतान का तरीका और शुरुआत अभी तय हो रहे हैं।",
+            "hi": "17 दिसंबर को परिषद ने 2027 का बजट पास किया, जिसमें इस योजना के लिए 16.1 अरब वॉन हैं; उम्र या आय की परवाह किए बिना लगभग 39,000 निवासियों को हर तिमाही 1,00,000 वॉन मिलेंगे। निवासियों की याचिका से आया अध्यादेश 7 दिसंबर को पारित हुआ। भुगतान का तरीका और शुरुआत अभी तय हो रहे हैं।",
             "es": "El 17 de diciembre el consejo aprobó el presupuesto de 2027 con 16.100 millones de wones para el programa, que paga a unos 39.000 residentes 100.000 wones al trimestre sin importar edad ni ingresos. La ordenanza, de iniciativa popular, se aprobó el 7 de diciembre. Aún se definen la forma de pago y el inicio.",
             "de": "Am 17. Dezember verabschiedete der Rat den Haushalt 2027 mit 16,1 Mrd. Won für das Programm: rund 39.000 Einwohner erhalten unabhängig von Alter und Einkommen 100.000 Won pro Quartal. Die per Bürgerbegehren eingebrachte Satzung wurde am 7. Dezember beschlossen. Zahlweg und Start stehen noch aus.",
             "ar": "أقر المجلس في 17 ديسمبر ميزانية 2027 متضمنة ⁦16.1⁩ مليار وون للبرنامج، الذي يدفع لنحو ⁦39,000⁩ مقيم ⁦100,000⁩ وون كل ربع سنة بصرف النظر عن العمر والدخل. وأُقرّت اللائحة المقدمة بعريضة من السكان في 7 ديسمبر. ولا تزال طريقة الدفع وموعد البدء قيد التحديد."
@@ -4543,10 +4553,10 @@ module.exports = {
             "ar": "كوريا الجنوبية تختار 19 مقاطعة جديدة لتجربة الدخل الأساسي الريفي لتصل إلى 36 في 2027"
           },
           "summary": {
-            "en": "The agriculture ministry picked 19 of 34 applicant counties, so the pilot grows from 17 to 36 counties in 2027. Residents get ₩150,000 a month in local vouchers, and applications open in January. Central funding rises from ₩304.7 billion to ₩1.17 trillion. The ministry says population grew 5.0% in the first 10 counties.",
+            "en": "The agriculture ministry picked 19 of 34 applicant counties, so the pilot grows from 17 to 36 counties in 2027. Residents get 150,000 won a month in local vouchers, and applications open in January. Central funding rises from 304.7 billion to 1.17 trillion won. The ministry says population grew 5.0% in the first 10 counties.",
             "ja": "農林畜産食品部は応募34郡から19郡を選び、2027年に対象は17郡から36郡へ広がります。住民には月15万ウォンが地域商品券で支給され、申請は1月開始。国費は3,047億ウォンから1兆1,658億ウォンへ。同部は先行10郡の人口が5.0％増えたとしています。",
             "zh": "农林畜产食品部从34个申请郡中选出19个，试点在2027年由17个郡扩至36个郡。居民每月领取15万韩元地区商品券，1月开始受理申请。中央财政从3047亿韩元增至1.1658万亿韩元。该部称首批10个郡的人口增长了5.0%。",
-            "hi": "कृषि मंत्रालय ने 34 आवेदक काउंटियों में से 19 चुनीं, इसलिए पायलट 2027 में 17 से बढ़कर 36 काउंटियों में होगा। निवासियों को हर महीने ₩1,50,000 स्थानीय वाउचर में मिलते हैं; आवेदन जनवरी में खुलेंगे। केंद्रीय निधि ₩304.7 अरब से बढ़कर ₩1.17 ट्रिलियन होगी। मंत्रालय के अनुसार पहली 10 काउंटियों की आबादी 5.0% बढ़ी।",
+            "hi": "कृषि मंत्रालय ने 34 आवेदक काउंटियों में से 19 चुनीं, इसलिए पायलट 2027 में 17 से बढ़कर 36 काउंटियों में होगा। निवासियों को हर महीने 1,50,000 वॉन स्थानीय वाउचर में मिलते हैं; आवेदन जनवरी में खुलेंगे। केंद्रीय निधि 304.7 अरब से बढ़कर 1.17 ट्रिलियन वॉन होगी। मंत्रालय के अनुसार पहली 10 काउंटियों की आबादी 5.0% बढ़ी।",
             "es": "El ministerio de agricultura eligió 19 de 34 condados solicitantes, así que el piloto pasa de 17 a 36 condados en 2027. Los residentes reciben 150.000 wones al mes en vales locales y las solicitudes abren en enero. La financiación central sube de 304.700 millones a 1,17 billones de wones. El ministerio dice que la población creció un 5,0 % en los primeros 10 condados.",
             "de": "Das Landwirtschaftsministerium wählte 19 von 34 bewerbenden Landkreisen aus; das Pilotprojekt wächst 2027 von 17 auf 36 Kreise. Einwohner erhalten 150.000 Won im Monat als lokale Gutscheine, Anträge starten im Januar. Die Bundesmittel steigen von 304,7 Mrd. auf 1,17 Billionen Won. Laut Ministerium wuchs die Bevölkerung in den ersten 10 Kreisen um 5,0 %.",
             "ar": "اختارت وزارة الزراعة 19 مقاطعة من أصل 34 متقدمة، فتتوسع التجربة من 17 إلى 36 مقاطعة في 2027. يحصل السكان على ⁦150,000⁩ وون شهريًا في صورة قسائم محلية، وتُفتح الطلبات في يناير. ترتفع الأموال المركزية من ⁦304.7⁩ مليار إلى ⁦1.17⁩ تريليون وون. وتقول الوزارة إن عدد السكان نما ⁦5.0%⁩ في أول 10 مقاطعات."
@@ -6058,7 +6068,12 @@ module.exports = {
       "mapBudgetYear": "2026年度",
       "mapData": "データのJSON：{file}（CC BY 4.0）。地図の形：Natural Earth（world-atlas 経由、パブリックドメイン）。",
       "mapEssay": "エッセイ",
-      "calcIdxData": "この表のJSON：{file}（CC BY 4.0）"
+      "calcIdxData": "この表のJSON：{file}（CC BY 4.0）",
+      "homeNow": {
+        "label": "いまの話題",
+        "wrp": "2027年度の支援金は最大2万7,000円。あなたはいくら？",
+        "essay": "AIトークンを「1人1兆」配る案、計算すると10億だった"
+      }
     },
     "en": {
       "brand": "Free Lunch <span>Lab</span>",
@@ -6789,7 +6804,12 @@ module.exports = {
       "mapBudgetYear": "FY2026",
       "mapData": "The data as JSON: {file} (CC BY 4.0). Map shapes: Natural Earth via world-atlas (public domain).",
       "mapEssay": "Essay",
-      "calcIdxData": "The table as JSON: {file} (CC BY 4.0)"
+      "calcIdxData": "The table as JSON: {file} (CC BY 4.0)",
+      "homeNow": {
+        "label": "Right now",
+        "essay": "A trillion AI tokens for everyone? The math says a billion",
+        "wrp": "Japan’s 2027 support payment: up to ¥27,000, by income"
+      }
     },
     "hi": {
       "brand": "Free Lunch <span>Lab</span>",
@@ -7520,7 +7540,12 @@ module.exports = {
       "mapBudgetYear": "वित्त वर्ष 2026",
       "mapData": "डेटा JSON में: {file} (CC BY 4.0)। मानचित्र की आकृतियाँ: Natural Earth, world-atlas के ज़रिए (पब्लिक डोमेन)।",
       "mapEssay": "लेख",
-      "calcIdxData": "यह तालिका JSON में: {file} (CC BY 4.0)"
+      "calcIdxData": "यह तालिका JSON में: {file} (CC BY 4.0)",
+      "homeNow": {
+        "label": "अभी की बात",
+        "essay": "सबको 1 ट्रिलियन एआई टोकन? हिसाब कहता है 1 अरब",
+        "wrp": "जापान का 2027 का सहायता भुगतान: आय के हिसाब से 27,000 येन तक"
+      }
     },
     "zh": {
       "brand": "Free Lunch <span>Lab</span>",
@@ -8253,7 +8278,12 @@ module.exports = {
       "mapBudgetYear": "2026财年",
       "mapData": "数据JSON：{file}（CC BY 4.0）。地图形状：Natural Earth（经 world-atlas，公有领域）。",
       "mapEssay": "文章",
-      "calcIdxData": "本表的JSON：{file}（CC BY 4.0）"
+      "calcIdxData": "本表的JSON：{file}（CC BY 4.0）",
+      "homeNow": {
+        "label": "最新话题",
+        "essay": "给每人发1万亿AI代币？算下来是10亿",
+        "wrp": "日本2027财年的支援金：最多2.7万日元，看收入"
+      }
     },
     "es": {
       "brand": "Free Lunch <span>Lab</span>",
@@ -8984,7 +9014,12 @@ module.exports = {
       "mapBudgetYear": "año fiscal 2026",
       "mapData": "Los datos en JSON: {file} (CC BY 4.0). Formas del mapa: Natural Earth vía world-atlas (dominio público).",
       "mapEssay": "Ensayo",
-      "calcIdxData": "La tabla en JSON: {file} (CC BY 4.0)"
+      "calcIdxData": "La tabla en JSON: {file} (CC BY 4.0)",
+      "homeNow": {
+        "label": "Ahora mismo",
+        "essay": "¿Un billón de tokens de IA para cada uno? La cuenta da mil millones",
+        "wrp": "El pago de apoyo de Japón en 2027: hasta 27.000 yenes según ingresos"
+      }
     },
     "ar": {
       "brand": "Free Lunch <span>Lab</span>",
@@ -9715,7 +9750,12 @@ module.exports = {
       "mapBudgetYear": "السنة المالية 2026",
       "mapData": "البيانات بصيغة ⁦JSON⁩: {file} (⁦CC BY 4.0⁩). أشكال الخريطة: ⁦Natural Earth⁩ عبر ⁦world-atlas⁩ (ملكية عامة).",
       "mapEssay": "مقال",
-      "calcIdxData": "الجدول بصيغة ⁦JSON⁩: {file} (⁦CC BY 4.0⁩)"
+      "calcIdxData": "الجدول بصيغة ⁦JSON⁩: {file} (⁦CC BY 4.0⁩)",
+      "homeNow": {
+        "label": "الآن",
+        "essay": "تريليون رمز ذكاء اصطناعي لكل فرد؟ الحساب يقول مليارًا",
+        "wrp": "دفعة الدعم اليابانية 2027: حتى 27,000 ين حسب الدخل"
+      }
     },
     "de": {
       "brand": "Free Lunch <span>Lab</span>",
@@ -10446,7 +10486,12 @@ module.exports = {
       "mapBudgetYear": "Haushalt 2026",
       "mapData": "Die Daten als JSON: {file} (CC BY 4.0). Kartenformen: Natural Earth über world-atlas (gemeinfrei).",
       "mapEssay": "Essay",
-      "calcIdxData": "Die Tabelle als JSON: {file} (CC BY 4.0)"
+      "calcIdxData": "Die Tabelle als JSON: {file} (CC BY 4.0)",
+      "homeNow": {
+        "label": "Gerade aktuell",
+        "essay": "Eine Billion KI-Token für jeden? Die Rechnung ergibt eine Milliarde",
+        "wrp": "Japans Unterstützungszahlung 2027: bis zu 27.000 Yen je nach Einkommen"
+      }
     }
   },
   "ORG_REGIONS": {
@@ -11844,6 +11889,33 @@ module.exports = {
     }
   ],
   "DATASETS": [
+    {
+      "id": "ai-tokens-2026",
+      "files": [
+        "ai-tokens-2026.json",
+        "ai-tokens-2026.csv"
+      ],
+      "page": "essays/altman-trillion-ai-tokens/",
+      "lic": "odLicSrc",
+      "name": {
+        "en": "AI tokens for everyone: the figures",
+        "ja": "AIトークンを全員に配る案の数字",
+        "zh": "向所有人发放AI代币的设想：相关数字",
+        "hi": "सबको एआई टोकन: आंकड़े",
+        "es": "Tokens de IA para todos: las cifras",
+        "de": "KI-Token für alle: die Zahlen",
+        "ar": "رموز الذكاء الاصطناعي للجميع: الأرقام"
+      },
+      "desc": {
+        "en": "The figures behind the essay on Sam Altman’s idea of sharing AI tokens with everyone: the amounts stated in the podcast, OpenAI’s list prices on 25 December 2026 and the OpenResearch cash study, each with its source and date.",
+        "ja": "サム・アルトマンが語った、AIトークンを全員に配る案のエッセイの数字。ポッドキャストで挙げた量、OpenAIの定価（2026年12月25日）、OpenResearchの現金給付の研究。それぞれ出典と日付つき。",
+        "zh": "萨姆·奥尔特曼谈到向所有人发放AI代币一文所用的数字：播客中提到的数量、OpenAI标价（2026年12月25日）和OpenResearch现金研究，每项均附出处和日期。",
+        "hi": "सबमें एआई टोकन बाँटने के सैम ऑल्टमैन के ख़याल पर निबंध के आंकड़े: पॉडकास्ट में बताई मात्राएँ, 25 दिसंबर 2026 की OpenAI की सूची क़ीमतें और OpenResearch का नकद अध्ययन, स्रोत और तारीख़ के साथ।",
+        "es": "Las cifras del ensayo sobre la idea de Sam Altman de repartir tokens de IA entre todos: las cantidades citadas en el pódcast, los precios de lista de OpenAI el 25 de diciembre de 2026 y el estudio de OpenResearch, con fuente y fecha.",
+        "de": "Die Zahlen hinter dem Essay zu Sam Altmans Idee, KI-Token an alle zu verteilen: die im Podcast genannten Mengen, OpenAIs Listenpreise am 25. Dezember 2026 und die Geldstudie von OpenResearch, jeweils mit Quelle und Datum.",
+        "ar": "أرقام المقال عن فكرة سام ألتمان توزيع رموز الذكاء الاصطناعي على الجميع: الكميات المذكورة في البودكاست، وأسعار قائمة ⁦OpenAI⁩ في 25 ديسمبر 2026، ودراسة ⁦OpenResearch⁩ النقدية، مع المصدر والتاريخ."
+      }
+    },
     {
       "id": "countries",
       "files": [
@@ -20417,6 +20489,560 @@ module.exports = {
     }
   ],
   "ESSAYS": [
+    {
+      "id": "altman-trillion-ai-tokens",
+      "date": "2026-12-25",
+      "related": [
+        "openresearch-cash-study",
+        "ai-company-profits-per-person",
+        "universal-high-income",
+        "ai-unemployment-basic-income",
+        "generative-ai-jobs-basic-income",
+        "ai-agent-basic-income"
+      ],
+      "title": {
+        "en": "A trillion AI tokens instead of cash? The math says a billion",
+        "ja": "現金の代わりに「1人1兆AIトークン」？ 計算すると10億だった",
+        "zh": "不发现金，发“每人1万亿AI代币”？算下来是10亿",
+        "hi": "नकद की जगह हर व्यक्ति को 1 ट्रिलियन एआई टोकन? हिसाब कहता है 1 अरब",
+        "es": "¿Un billón de tokens de IA en vez de dinero? La cuenta da mil millones",
+        "de": "Eine Billion KI-Token statt Geld? Die Rechnung ergibt eine Milliarde",
+        "ar": "تريليون رمز ذكاء اصطناعي بدل النقود؟ الحساب يقول مليارًا"
+      },
+      "desc": {
+        "en": "Sam Altman of OpenAI described sharing AI computing power with everyone on Earth. Split 8 quintillion tokens among 8 billion people and each gets a billion, not a trillion: $500 to $40,000 a year at list price. No program exists and it is not cash. What was said, the math, the price and how it differs from a basic income.",
+        "ja": "OpenAIのサム・アルトマンが語った、AIの計算能力を世界の全員に配る案。800京トークンを80億人で割ると、1人1兆ではなく10億です。定価なら年500〜4万ドル分。制度はなく、現金でもありません。発言、計算、値段、ベーシックインカムとの違いを出典つきで整理しました。",
+        "zh": "OpenAI的萨姆·奥尔特曼谈到把AI算力分给全世界所有人。800亿亿个代币除以80亿人，每人是10亿，而不是1万亿；按标价每年值500至4万美元。没有这样的制度，也不是现金。本文整理发言、计算、价格以及与基本收入的区别，均附出处。",
+        "hi": "OpenAI के सैम ऑल्टमैन ने एआई की कंप्यूटिंग ताक़त सबमें बाँटने की बात की। 8 क्विंटिलियन टोकन 8 अरब लोगों में बाँटें तो हर एक को 1 ट्रिलियन नहीं, 1 अरब मिलते हैं: सूची क़ीमत पर साल में $500 से $40,000। ऐसी कोई योजना नहीं है और यह नकद नहीं है। बयान, हिसाब, क़ीमत और बेसिक इनकम से फ़र्क़।",
+        "es": "Sam Altman, de OpenAI, habló de repartir capacidad de IA entre toda la humanidad. 8 trillones de tokens entre 8.000 millones de personas dan mil millones por persona, no un billón: de 500 a 40.000 dólares al año a precio de lista. No existe ningún programa y no es dinero. Lo que dijo, la cuenta, el precio y la diferencia con una renta básica.",
+        "de": "Sam Altman von OpenAI sprach davon, KI-Rechenleistung an alle Menschen zu verteilen. 8 Trillionen Token geteilt durch 8 Milliarden Menschen sind eine Milliarde pro Kopf, keine Billion: 500 bis 40.000 Dollar im Jahr zum Listenpreis. Ein Programm gibt es nicht, und Geld ist es auch nicht. Aussage, Rechnung, Preis und Unterschied zum Grundeinkommen.",
+        "ar": "تحدث سام ألتمان من ⁦OpenAI⁩ عن توزيع قدرة الذكاء الاصطناعي على كل البشر. 8 كوينتليونات رمز على 8 مليارات إنسان تعني مليارًا لكل فرد لا تريليونًا: من ⁦$500⁩ إلى ⁦$40,000⁩ سنويًا بسعر القائمة. لا يوجد برنامج كهذا، وهو ليس نقدًا. ما قيل، والحساب، والسعر، والفرق عن الدخل الأساسي."
+      },
+      "blocks": {
+        "en": [
+          [
+            "p",
+            "Sam Altman of OpenAI has described giving everyone on Earth a share of what AI makes, paid in tokens (the units AI reads and writes in) instead of cash. The line that spread was one trillion tokens each. With the figures Altman gave, the answer is one billion each, 1,000 times less. At OpenAI’s list prices that is $500 to $40,000 a year, depending on the model. No such program exists, and it was offered as a thought, not a plan.[1][3][4]"
+          ],
+          [
+            "h",
+            "What was said"
+          ],
+          [
+            "p",
+            "It comes from the podcast “This Past Weekend”, published on 23 July 2025. Altman wanted people to have an ownership share in what AI creates, more than a monthly check, and supposed that the world makes 20 quintillion tokens a year. Twelve would go to the ordinary market and the other 8 quintillion would be split equally among 8 billion people. “So everybody gets 1 trillion tokens”, Altman said. People could sell theirs or pool them for a project. Altman also said the 20 quintillion was made up, called the idea crazy and allowed that it might be a bad one (checked against the video’s automatic captions).[1]"
+          ],
+          [
+            "p",
+            "A similar idea came up on the All-In podcast in May 2024: the future may look more like a universal basic compute than a basic income, with everyone getting a slice of a future model’s computing power to use, resell or donate to cancer research.[2] The 2025 clip spread again in December 2026, and TechRadar and others pointed out the arithmetic.[3]"
+          ],
+          [
+            "h",
+            "The math: 1,000 times less"
+          ],
+          [
+            "t",
+            "Step | Number\nTokens made in the world a year (assumed) | 20 quintillion\nTo the market | 12 quintillion\nShared by everyone | 8 quintillion\nWorld population, as stated | 8 billion\nEach person a year | 1 billion\nEach person, as stated | 1 trillion"
+          ],
+          [
+            "p",
+            "Eight quintillion divided by 8 billion is 1 billion, or about 2.74 million tokens a day. For a trillion each, the shared part alone would have to be 1,000 times larger."
+          ],
+          [
+            "h",
+            "What is a billion tokens worth?"
+          ],
+          [
+            "p",
+            "This is the price of a billion tokens on OpenAI’s price list for developers, checked on 25 December 2026, if all of them are output, the part the AI writes.[4]"
+          ],
+          [
+            "t",
+            "Model | 1 million output tokens | 1 billion tokens a year | Per month\ngpt-6-luna | $0.50 | $500 | About $42\ngpt-6.1-terra | $5 | $5,000 | About $417\ngpt-6.2-sol | $10 | $10,000 | About $833\ngpt-6.3-astra | $40 | $40,000 | About $3,333"
+          ],
+          [
+            "p",
+            "These are prices for buying, not what you would get by selling. We found no market where individuals sell tokens, and if everyone sold at once the price would be expected to fall. The same billion tokens costs 80 times more on one model than on another."
+          ],
+          [
+            "p",
+            "For comparison, the OpenResearch study that Altman helped fund paid 1,000 people $1,000 a month in cash, $12,000 a year, for three years.[5] Cash pays rent and buys food. Tokens do so only if someone buys them. {Another essay|/essays/openresearch-cash-study/} covers what that study found."
+          ],
+          [
+            "h",
+            "Is it a basic income?"
+          ],
+          [
+            "p",
+            "The Basic Income Earth Network (BIEN) defines a basic income by five features.[6] Here is the token idea next to them."
+          ],
+          [
+            "t",
+            "Feature | The token idea\nPaid in cash | No: tokens. They could be sold, but there is no market\nPaid regularly | Described as an amount per year; no schedule given\nPaid to individuals | Yes, counted per person\nPaid to everyone | Yes, all 8 billion people\nNo conditions | Conditions were not discussed"
+          ],
+          [
+            "h",
+            "What nobody knows"
+          ],
+          [
+            "p",
+            "Altman did not say who would pay, whose tokens and which model they would be, whether they would expire or how trading would work. The 20 quintillion was an invented figure, so there is no way to forecast an amount per person. The figures in this essay, with sources and dates, are in {ai-tokens-2026.json|/ai-tokens-2026.json}. For real figures, see {what AI companies’ profits come to per person|/essays/ai-company-profits-per-person/}."
+          ]
+        ],
+        "ja": [
+          [
+            "p",
+            "OpenAIのサム・アルトマンは、AIが生む分け前を、現金ではなくトークン（AIが文章を読み書きする単位）で世界の全員に配る案を語りました。1人1兆トークンという話が広まりましたが、本人が挙げた数字で計算すると1人10億トークンで、1,000分の1です。OpenAIの定価では、使うモデルによって年500ドルから4万ドル分にあたります。配る制度はなく、これは思いつきとして話されたものです。[1][3][4]"
+          ],
+          [
+            "h",
+            "何と言ったのか"
+          ],
+          [
+            "p",
+            "発言は、2025年7月23日に公開されたポッドキャスト「This Past Weekend」のものです。アルトマンは、毎月お金を受け取るだけでなく、AIが生み出すものの持ち分がほしいと話し、世界で年2,000京トークンが作られると仮定しました。1,200京は普通の市場に回し、残りの800京を80億人で等しく分けます。そして“So everybody gets 1 trillion tokens”（だから全員が1兆トークン）と言いました。受け取った人は売ることも、持ち寄って使うこともできるという説明です。2,000京という数字は適当に作ったものだと断り、おかしな案だとも、悪い案かもしれないとも言っています（動画の自動字幕で確認）。[1]"
+          ],
+          [
+            "p",
+            "似た話は2024年5月のポッドキャスト「All-In」にもあります。そこでは、将来は基本所得より「基本計算能力」に近いものになるかもしれず、全員がAIの計算能力を一切れずつ持ち、使う、売る、がん研究に寄付するといったことができると話していました。[2] 2025年の映像は2026年12月に再び広まり、TechRadarなどが計算の誤りを指摘しています。[3]"
+          ],
+          [
+            "h",
+            "計算すると1,000分の1"
+          ],
+          [
+            "t",
+            "計算 | 数\n世界で作られる量（仮定、年） | 2,000京トークン\n市場に回す分 | 1,200京トークン\n全員で分ける分 | 800京トークン\n世界の人口（発言の数字） | 80億人\n1人あたり（年） | 10億トークン\n発言の1人あたり | 1兆トークン"
+          ],
+          [
+            "p",
+            "800京を80億で割ると10億です。1日あたりでは約274万トークンになります。1人1兆にするには、分ける分だけで1,000倍の量が必要です。"
+          ],
+          [
+            "h",
+            "10億トークンは、いくら分？"
+          ],
+          [
+            "p",
+            "OpenAIの開発者向けの料金表（2026年12月25日に確認）で、10億トークンをすべて出力（AIが書く側）に使った場合の値段です。[4]"
+          ],
+          [
+            "t",
+            "モデル | 出力100万トークン | 10億トークン（年） | 1か月あたり\ngpt-6-luna | 0.50ドル | 500ドル | 約42ドル\ngpt-6.1-terra | 5ドル | 5,000ドル | 約417ドル\ngpt-6.2-sol | 10ドル | 10,000ドル | 約833ドル\ngpt-6.3-astra | 40ドル | 40,000ドル | 約3,333ドル"
+          ],
+          [
+            "p",
+            "これは買うときの定価で、売って手に入る金額ではありません。個人がトークンを売る市場は見当たらず、全員が同時に売れば値段は下がるはずです。同じ10億トークンの値段は、モデルしだいで80倍違います。"
+          ],
+          [
+            "p",
+            "現金と比べると、アルトマンが資金を出したOpenResearchの研究は、1,000人に月1,000ドル（年1万2,000ドル）を3年間配りました。[5] 現金は家賃や食費に使えますが、トークンは買い手がいなければ使えません。この研究の結果は{別のエッセイ|/essays/openresearch-cash-study/}にまとめています。"
+          ],
+          [
+            "h",
+            "ベーシックインカムと言えるか"
+          ],
+          [
+            "p",
+            "ベーシックインカムの国際組織BIENの定義は、5つの条件からなります。[6] 発言の内容と並べます。"
+          ],
+          [
+            "t",
+            "条件 | トークンを配る案\n現金で払う | 当てはまらない（トークン。売れるという話だが市場はない）\n定期的に払う | 年あたりの量として話した。配る間隔は不明\n個人に払う | 1人ずつで計算\n全員に払う | 世界の80億人\n無条件 | 条件には触れていない"
+          ],
+          [
+            "h",
+            "わからないこと"
+          ],
+          [
+            "p",
+            "誰が費用を出すのか、どの会社のどのモデルのトークンか、古いトークンに期限があるか、売買をどう認めるかは、どれも語られていません。世界で年2,000京という量も、本人が作った仮の数字です。だから、1人いくらになるかは予測できません。このエッセイの数字は、出典と日付とともに{ai-tokens-2026.json|/ai-tokens-2026.json}にまとめています。AI企業の利益を実際の数字で割った結果は{AI企業の利益のエッセイ|/essays/ai-company-profits-per-person/}にあります。"
+          ]
+        ],
+        "zh": [
+          [
+            "p",
+            "OpenAI的萨姆·奥尔特曼谈到，把AI创造的成果不以现金、而以代币（token，AI读写文字的单位）分给全世界所有人。流传开的说法是每人1万亿个代币。但按奥尔特曼自己给出的数字计算，每人是10亿个，只有千分之一。按OpenAI的标价，依模型不同，每年值500至4万美元。目前没有这样的制度，这只是谈话中的设想。[1][3][4]"
+          ],
+          [
+            "h",
+            "原话说了什么"
+          ],
+          [
+            "p",
+            "这番话出自2025年7月23日发布的播客“This Past Weekend”。奥尔特曼希望人们不只是每月领钱，而是拥有AI所创造成果的份额，并假设全世界每年产生2,000亿亿个代币：1,200亿亿进入普通市场，其余800亿亿由80亿人平分。接着说“So everybody gets 1 trillion tokens”（所以每人得到1万亿个代币）。人们可以出售，也可以凑在一起使用。奥尔特曼说明2,000亿亿是随口编的数字，称这个想法很疯狂，也承认可能是个坏主意（根据视频自动字幕核对）。[1]"
+          ],
+          [
+            "p",
+            "2024年5月的播客“All-In”中也有类似说法：未来也许更像“全民基本算力”，而不是基本收入；每个人分得一份未来模型的算力，可以自己用、转卖或捐给癌症研究。[2] 2025年的片段在2026年12月再次流传，TechRadar等指出了计算错误。[3]"
+          ],
+          [
+            "h",
+            "算下来只有千分之一"
+          ],
+          [
+            "t",
+            "步骤 | 数量\n全世界每年产生的代币（假设） | 2,000亿亿\n进入市场 | 1,200亿亿\n由所有人平分 | 800亿亿\n世界人口（发言中的数字） | 80亿\n每人每年 | 10亿\n发言中的每人数量 | 1万亿"
+          ],
+          [
+            "p",
+            "800亿亿除以80亿等于10亿，约合每天274万个代币。要让每人得到1万亿，光是平分的部分就要增加到1,000倍。"
+          ],
+          [
+            "h",
+            "10亿个代币值多少钱？"
+          ],
+          [
+            "p",
+            "以下是按OpenAI面向开发者的价目表（2026年12月25日核对），把10亿个代币全部用于输出（AI写出的部分）时的价格。[4]"
+          ],
+          [
+            "t",
+            "模型 | 100万个输出代币 | 每年10亿个代币 | 每月\ngpt-6-luna | 0.50美元 | 500美元 | 约42美元\ngpt-6.1-terra | 5美元 | 5,000美元 | 约417美元\ngpt-6.2-sol | 10美元 | 10,000美元 | 约833美元\ngpt-6.3-astra | 40美元 | 40,000美元 | 约3,333美元"
+          ],
+          [
+            "p",
+            "这是购买时的标价，不是卖出能得到的钱。我们没有找到个人出售代币的市场；如果所有人同时出售，价格应会下跌。同样10亿个代币，不同模型的价格相差80倍。"
+          ],
+          [
+            "p",
+            "与现金相比：奥尔特曼出资支持的OpenResearch研究，连续三年每月向1,000人发放1,000美元，即每年1万2,000美元。[5] 现金可以付房租、买食物，代币则要有人买才行。研究结果见{另一篇文章|/essays/openresearch-cash-study/}。"
+          ],
+          [
+            "h",
+            "这算基本收入吗？"
+          ],
+          [
+            "p",
+            "国际组织BIEN对基本收入的定义包含五个条件。[6] 与代币设想对照如下。"
+          ],
+          [
+            "t",
+            "条件 | 代币设想\n以现金支付 | 不符合（是代币；说可以出售，但没有市场）\n定期支付 | 按每年的数量描述，没有说明发放间隔\n支付给个人 | 按每个人计算\n支付给所有人 | 全世界80亿人\n无条件 | 没有谈到条件"
+          ],
+          [
+            "h",
+            "不知道的事"
+          ],
+          [
+            "p",
+            "由谁出钱、是哪家公司哪个模型的代币、是否会过期、如何买卖，都没有谈到。每年2,000亿亿也是编出来的数字，因此无法预测每人能得到多少。本文的数字及其出处和日期收录在{ai-tokens-2026.json|/ai-tokens-2026.json}。按实际数字计算的结果，见{AI企业利润除以人数|/essays/ai-company-profits-per-person/}。"
+          ]
+        ],
+        "hi": [
+          [
+            "p",
+            "OpenAI के सैम ऑल्टमैन ने कहा है कि एआई जो पैदा करे, उसका हिस्सा दुनिया के हर व्यक्ति को नकद की जगह टोकन (वह इकाई जिसमें एआई पढ़ता और लिखता है) में दिया जा सकता है। जो बात फैली वह थी हर व्यक्ति को 1 ट्रिलियन टोकन। ऑल्टमैन के अपने आँकड़ों से हिसाब करें तो हर एक को 1 अरब मिलते हैं, यानी 1,000 गुना कम। OpenAI की सूची क़ीमत पर यह मॉडल के हिसाब से साल में $500 से $40,000 है। ऐसी कोई योजना मौजूद नहीं है; यह एक ख़याल के तौर पर कहा गया था।[1][3][4]"
+          ],
+          [
+            "h",
+            "क्या कहा गया था"
+          ],
+          [
+            "p",
+            "यह बात 23 जुलाई 2025 को जारी पॉडकास्ट “This Past Weekend” की है। ऑल्टमैन चाहते थे कि लोगों को सिर्फ़ मासिक चेक नहीं, बल्कि एआई की बनाई चीज़ों में हिस्सेदारी मिले, और मान लिया कि दुनिया साल में 20 क्विंटिलियन टोकन बनाती है (1 क्विंटिलियन में 18 शून्य)। 12 क्विंटिलियन आम बाज़ार को जाएँ और बाक़ी 8 क्विंटिलियन 8 अरब लोगों में बराबर बँटें। फिर कहा: “So everybody gets 1 trillion tokens” (तो हर एक को 1 ट्रिलियन टोकन)। लोग अपने टोकन बेच सकते हैं या मिलकर किसी काम में लगा सकते हैं। ऑल्टमैन ने यह भी कहा कि 20 क्विंटिलियन मन से बनाई संख्या है, इस ख़याल को अजीब बताया और माना कि यह बुरा भी हो सकता है (वीडियो के अपने-आप बने कैप्शन से जाँचा)।[1]"
+          ],
+          [
+            "p",
+            "ऐसी ही बात मई 2024 के All-In पॉडकास्ट में आई थी: भविष्य बेसिक इनकम से ज़्यादा ‘यूनिवर्सल बेसिक कंप्यूट’ जैसा हो सकता है, जिसमें हर किसी को भविष्य के मॉडल की कंप्यूटिंग का एक टुकड़ा मिले, जिसे वह इस्तेमाल करे, बेचे या कैंसर शोध को दान करे।[2] 2025 का वीडियो दिसंबर 2026 में फिर फैला, और TechRadar जैसे मीडिया ने हिसाब की ग़लती बताई।[3]"
+          ],
+          [
+            "h",
+            "हिसाब: 1,000 गुना कम"
+          ],
+          [
+            "t",
+            "चरण | संख्या\nदुनिया में साल भर में बने टोकन (माना गया) | 20 क्विंटिलियन\nबाज़ार को | 12 क्विंटिलियन\nसबमें बँटने वाले | 8 क्विंटिलियन\nदुनिया की आबादी (बयान के मुताबिक़) | 8 अरब\nहर व्यक्ति को साल में | 1 अरब\nबयान में हर व्यक्ति को | 1 ट्रिलियन"
+          ],
+          [
+            "p",
+            "8 क्विंटिलियन को 8 अरब से भाग दें तो 1 अरब आता है, यानी रोज़ लगभग 27.4 लाख टोकन (2.74 मिलियन)। हर एक को 1 ट्रिलियन देने के लिए सिर्फ़ बँटने वाला हिस्सा ही 1,000 गुना बड़ा होना चाहिए।"
+          ],
+          [
+            "h",
+            "1 अरब टोकन की क़ीमत कितनी है?"
+          ],
+          [
+            "p",
+            "यह डेवलपरों के लिए OpenAI की क़ीमत सूची (25 दिसंबर 2026 को जाँची) पर 1 अरब टोकन का दाम है, अगर सारे आउटपुट, यानी एआई के लिखे हिस्से, में लगें।[4]"
+          ],
+          [
+            "t",
+            "मॉडल | 10 लाख आउटपुट टोकन | साल में 1 अरब टोकन | हर महीने\ngpt-6-luna | $0.50 | $500 | लगभग $42\ngpt-6.1-terra | $5 | $5,000 | लगभग $417\ngpt-6.2-sol | $10 | $10,000 | लगभग $833\ngpt-6.3-astra | $40 | $40,000 | लगभग $3,333"
+          ],
+          [
+            "p",
+            "यह ख़रीदने की क़ीमत है, बेचने पर मिलने वाला पैसा नहीं। हमें ऐसा कोई बाज़ार नहीं मिला जहाँ आम लोग टोकन बेचते हों, और सब एक साथ बेचें तो दाम गिरने की उम्मीद है। वही 1 अरब टोकन एक मॉडल पर दूसरे से 80 गुना महँगे हैं।"
+          ],
+          [
+            "p",
+            "नकद से तुलना: OpenResearch का अध्ययन, जिसमें ऑल्टमैन ने पैसा दिया, तीन साल तक 1,000 लोगों को हर महीने $1,000 नकद देता रहा, यानी साल में $12,000।[5] नकद से किराया और खाना चलता है। टोकन से तभी, जब कोई ख़रीदे। उस अध्ययन के नतीजे {दूसरे निबंध|/essays/openresearch-cash-study/} में हैं।"
+          ],
+          [
+            "h",
+            "क्या यह बेसिक इनकम है?"
+          ],
+          [
+            "p",
+            "बेसिक इनकम का अंतरराष्ट्रीय संगठन BIEN इसे पाँच बातों से परिभाषित करता है।[6] टोकन वाला ख़याल उनके सामने ऐसा दिखता है।"
+          ],
+          [
+            "t",
+            "शर्त | टोकन वाला ख़याल\nनकद में भुगतान | नहीं: टोकन। बेचे जा सकते हैं, ऐसा कहा गया, पर बाज़ार नहीं है\nनियमित भुगतान | साल की मात्रा बताई गई; समय-सारणी नहीं\nहर व्यक्ति को अलग | हाँ, प्रति व्यक्ति हिसाब\nसबको | हाँ, पूरे 8 अरब लोग\nबिना शर्त | शर्तों पर बात नहीं हुई"
+          ],
+          [
+            "h",
+            "जो पता नहीं है"
+          ],
+          [
+            "p",
+            "ऑल्टमैन ने नहीं बताया कि पैसा कौन देगा, टोकन किस कंपनी और किस मॉडल के होंगे, उनकी मियाद होगी या नहीं, और ख़रीद-बिक्री कैसे होगी। 20 क्विंटिलियन भी मन से बनाई संख्या थी, इसलिए प्रति व्यक्ति रक़म का अनुमान नहीं लगाया जा सकता। इस निबंध के आँकड़े, स्रोत और तारीख़ों के साथ, {ai-tokens-2026.json|/ai-tokens-2026.json} में हैं। असली आँकड़ों के लिए देखें {एआई कंपनियों का मुनाफ़ा प्रति व्यक्ति|/essays/ai-company-profits-per-person/}।"
+          ]
+        ],
+        "es": [
+          [
+            "p",
+            "Sam Altman, de OpenAI, ha descrito la idea de dar a cada persona del mundo una parte de lo que produce la IA, no en dinero sino en tokens (las unidades con que la IA lee y escribe). Se difundió la frase de un billón de tokens por persona. Con las cifras del propio Altman salen mil millones, 1.000 veces menos. A los precios de lista de OpenAI equivalen a entre 500 y 40.000 dólares al año, según el modelo. No existe ningún programa así, y se planteó como una ocurrencia, no como un plan.[1][3][4]"
+          ],
+          [
+            "h",
+            "Qué dijo"
+          ],
+          [
+            "p",
+            "La frase es del pódcast «This Past Weekend», publicado el 23 de julio de 2025. Altman quería que la gente tuviera una participación en lo que crea la IA, más que un cheque mensual, y supuso que el mundo produce 20 trillones de tokens al año (un trillón es un 1 con 18 ceros). Doce irían al mercado normal y los otros 8 trillones se repartirían por igual entre 8.000 millones de personas. «So everybody gets 1 trillion tokens», dijo: un billón, en español, para cada uno. Se podrían vender o juntar para un proyecto. También dijo que los 20 trillones eran una cifra inventada, llamó loca a la idea y admitió que quizá fuera mala (comprobado con los subtítulos automáticos del vídeo).[1]"
+          ],
+          [
+            "p",
+            "Algo parecido salió en el pódcast All-In en mayo de 2024: el futuro podría parecerse más a una «computación básica universal» que a una renta básica, con una porción de la capacidad de un modelo futuro para cada persona, que podría usarla, revenderla o donarla a la investigación del cáncer.[2] El vídeo de 2025 volvió a circular en diciembre de 2026, y TechRadar y otros señalaron el error de cálculo.[3]"
+          ],
+          [
+            "h",
+            "La cuenta: 1.000 veces menos"
+          ],
+          [
+            "t",
+            "Paso | Cantidad\nTokens producidos en el mundo al año (supuesto) | 20 trillones\nAl mercado | 12 trillones\nPara repartir entre todos | 8 trillones\nPoblación mundial, según dijo | 8.000 millones\nPor persona al año | 1.000 millones\nPor persona, según dijo | 1 billón"
+          ],
+          [
+            "p",
+            "Ocho trillones entre 8.000 millones son 1.000 millones, unos 2,74 millones de tokens al día. Para llegar a un billón por persona, solo la parte repartida tendría que ser 1.000 veces mayor."
+          ],
+          [
+            "h",
+            "¿Cuánto valen mil millones de tokens?"
+          ],
+          [
+            "p",
+            "Este es el precio de mil millones de tokens en la lista de OpenAI para desarrolladores, comprobada el 25 de diciembre de 2026, si todos fueran de salida, es decir, lo que escribe la IA.[4]"
+          ],
+          [
+            "t",
+            "Modelo | 1 millón de tokens de salida | 1.000 millones al año | Al mes\ngpt-6-luna | 0,50 $ | 500 $ | Unos 42 $\ngpt-6.1-terra | 5 $ | 5.000 $ | Unos 417 $\ngpt-6.2-sol | 10 $ | 10.000 $ | Unos 833 $\ngpt-6.3-astra | 40 $ | 40.000 $ | Unos 3.333 $"
+          ],
+          [
+            "p",
+            "Son precios de compra, no lo que se obtendría al vender. No encontramos ningún mercado donde los particulares vendan tokens, y si todos vendieran a la vez cabe esperar que el precio bajara. Los mismos mil millones cuestan 80 veces más en un modelo que en otro."
+          ],
+          [
+            "p",
+            "En comparación, el estudio de OpenResearch que Altman ayudó a financiar pagó a 1.000 personas 1.000 dólares al mes en efectivo, 12.000 al año, durante tres años.[5] Con dinero se paga el alquiler y la comida. Con tokens, solo si alguien los compra. Los resultados están en {otro ensayo|/essays/openresearch-cash-study/}."
+          ],
+          [
+            "h",
+            "¿Es una renta básica?"
+          ],
+          [
+            "p",
+            "La red internacional BIEN define la renta básica con cinco rasgos.[6] Así queda la idea de los tokens."
+          ],
+          [
+            "t",
+            "Rasgo | La idea de los tokens\nSe paga en dinero | No: tokens. Se podrían vender, pero no hay mercado\nSe paga con regularidad | Se habló de una cantidad al año, sin calendario\nSe paga a cada individuo | Sí, se cuenta por persona\nSe paga a todos | Sí, a 8.000 millones de personas\nSin condiciones | No se habló de condiciones"
+          ],
+          [
+            "h",
+            "Lo que no se sabe"
+          ],
+          [
+            "p",
+            "Altman no dijo quién pagaría, de qué empresa y modelo serían los tokens, si caducarían ni cómo se comprarían y venderían. Los 20 trillones eran una cifra inventada, así que no se puede prever una cantidad por persona. Las cifras de este ensayo, con fuentes y fechas, están en {ai-tokens-2026.json|/ai-tokens-2026.json}. Para cifras reales, mira {los beneficios de las empresas de IA por persona|/essays/ai-company-profits-per-person/}."
+          ]
+        ],
+        "de": [
+          [
+            "p",
+            "Sam Altman von OpenAI hat beschrieben, wie alle Menschen einen Anteil an dem bekommen könnten, was KI erzeugt: nicht als Geld, sondern als Token (die Einheiten, in denen KI liest und schreibt). Verbreitet hat sich der Satz von einer Billion Token pro Person. Mit Altmans eigenen Zahlen kommt eine Milliarde heraus, 1.000-mal weniger. Zu OpenAIs Listenpreisen sind das je nach Modell 500 bis 40.000 Dollar im Jahr. Ein solches Programm gibt es nicht; es war ein Gedankenspiel, kein Plan.[1][3][4]"
+          ],
+          [
+            "h",
+            "Was gesagt wurde"
+          ],
+          [
+            "p",
+            "Der Satz stammt aus dem Podcast „This Past Weekend“ vom 23. Juli 2025. Altman wünschte sich für die Menschen eine Beteiligung an dem, was KI schafft, statt nur eines monatlichen Schecks, und nahm an, die Welt erzeuge 20 Trillionen Token im Jahr (eine Trillion hat 18 Nullen). Zwölf gingen in den normalen Markt, die übrigen 8 Trillionen würden gleichmäßig auf 8 Milliarden Menschen verteilt. „So everybody gets 1 trillion tokens“, sagte Altman, auf Deutsch: eine Billion für jeden. Man könne sie verkaufen oder für ein Projekt zusammenlegen. Altman sagte auch, die 20 Trillionen seien erfunden, nannte die Idee verrückt und räumte ein, sie sei vielleicht schlecht (geprüft anhand der automatischen Untertitel).[1]"
+          ],
+          [
+            "p",
+            "Ähnliches fiel im Mai 2024 im Podcast All-In: Die Zukunft könnte eher einer „universellen Grund-Rechenleistung“ gleichen als einem Grundeinkommen. Jeder bekäme ein Stück der Rechenleistung eines künftigen Modells und könnte es nutzen, weiterverkaufen oder der Krebsforschung spenden.[2] Der Ausschnitt von 2025 verbreitete sich im Dezember 2026 erneut, und TechRadar und andere wiesen auf den Rechenfehler hin.[3]"
+          ],
+          [
+            "h",
+            "Die Rechnung: 1.000-mal weniger"
+          ],
+          [
+            "t",
+            "Schritt | Menge\nWeltweit erzeugte Token im Jahr (angenommen) | 20 Trillionen\nFür den Markt | 12 Trillionen\nFür alle zum Teilen | 8 Trillionen\nWeltbevölkerung laut Aussage | 8 Milliarden\nPro Person und Jahr | 1 Milliarde\nPro Person laut Aussage | 1 Billion"
+          ],
+          [
+            "p",
+            "8 Trillionen geteilt durch 8 Milliarden sind 1 Milliarde, etwa 2,74 Millionen Token am Tag. Für eine Billion pro Kopf müsste allein der geteilte Teil 1.000-mal so groß sein."
+          ],
+          [
+            "h",
+            "Was ist eine Milliarde Token wert?"
+          ],
+          [
+            "p",
+            "So viel kostet eine Milliarde Token laut OpenAIs Preisliste für Entwickler (geprüft am 25. Dezember 2026), wenn alle auf die Ausgabe entfallen, also auf das, was die KI schreibt.[4]"
+          ],
+          [
+            "t",
+            "Modell | 1 Million Ausgabe-Token | 1 Milliarde im Jahr | Pro Monat\ngpt-6-luna | 0,50 $ | 500 $ | Etwa 42 $\ngpt-6.1-terra | 5 $ | 5.000 $ | Etwa 417 $\ngpt-6.2-sol | 10 $ | 10.000 $ | Etwa 833 $\ngpt-6.3-astra | 40 $ | 40.000 $ | Etwa 3.333 $"
+          ],
+          [
+            "p",
+            "Das sind Kaufpreise, nicht der Erlös beim Verkauf. Einen Markt, auf dem Privatleute Token verkaufen, haben wir nicht gefunden, und wenn alle zugleich verkauften, dürfte der Preis fallen. Dieselbe Milliarde kostet bei einem Modell 80-mal so viel wie bei einem anderen."
+          ],
+          [
+            "p",
+            "Zum Vergleich: Die von Altman mitfinanzierte Studie von OpenResearch zahlte 1.000 Menschen drei Jahre lang 1.000 Dollar im Monat bar, also 12.000 im Jahr.[5] Mit Geld zahlt man Miete und Essen. Mit Token nur, wenn jemand sie kauft. Die Ergebnisse stehen in {einem anderen Essay|/essays/openresearch-cash-study/}."
+          ],
+          [
+            "h",
+            "Ist das ein Grundeinkommen?"
+          ],
+          [
+            "p",
+            "Das internationale Netzwerk BIEN beschreibt ein Grundeinkommen mit fünf Merkmalen.[6] Daneben die Token-Idee."
+          ],
+          [
+            "t",
+            "Merkmal | Die Token-Idee\nIn Geld gezahlt | Nein: Token. Verkaufen soll möglich sein, einen Markt gibt es nicht\nRegelmäßig gezahlt | Als Menge pro Jahr beschrieben, ohne Zeitplan\nAn Einzelne gezahlt | Ja, pro Person gerechnet\nAn alle gezahlt | Ja, an 8 Milliarden Menschen\nOhne Bedingungen | Bedingungen kamen nicht zur Sprache"
+          ],
+          [
+            "h",
+            "Was niemand weiß"
+          ],
+          [
+            "p",
+            "Altman sagte nicht, wer zahlen würde, von welcher Firma und welchem Modell die Token kämen, ob sie verfallen und wie der Handel liefe. Die 20 Trillionen waren eine erfundene Zahl, ein Betrag pro Kopf lässt sich also nicht vorhersagen. Die Zahlen dieses Essays stehen mit Quellen und Daten in {ai-tokens-2026.json|/ai-tokens-2026.json}. Echte Zahlen zeigt {der Gewinn der KI-Firmen pro Kopf|/essays/ai-company-profits-per-person/}."
+          ]
+        ],
+        "ar": [
+          [
+            "p",
+            "وصف سام ألتمان من ⁦OpenAI⁩ فكرة منح كل إنسان حصة مما ينتجه الذكاء الاصطناعي، لا نقدًا بل رموزًا (الوحدات التي يقرأ بها الذكاء الاصطناعي ويكتب). وانتشرت عبارة تريليون رمز لكل فرد. لكن الأرقام التي ذكرها ألتمان تعطي مليارًا لكل فرد، أي أقل بـ1,000 مرة. وبأسعار قائمة ⁦OpenAI⁩ يساوي ذلك من ⁦$500⁩ إلى ⁦$40,000⁩ سنويًا بحسب النموذج. لا يوجد برنامج كهذا، وقد طُرح كخاطرة لا كخطة.[1][3][4]"
+          ],
+          [
+            "h",
+            "ماذا قيل"
+          ],
+          [
+            "p",
+            "جاء الكلام في بودكاست ⁦This Past Weekend⁩ المنشور في 23 يوليو 2025. أراد ألتمان أن يملك الناس حصة فيما يصنعه الذكاء الاصطناعي لا مجرد شيك شهري، وافترض أن العالم ينتج 20 كوينتليون رمز سنويًا (الكوينتليون واحد وأمامه 18 صفرًا). يذهب 12 منها إلى السوق العادية، وتُقسم الـ8 الباقية بالتساوي على 8 مليارات إنسان. ثم قال: ⁦“So everybody gets 1 trillion tokens”⁩ (إذن يحصل كل فرد على تريليون رمز). ويمكن للناس بيعها أو جمعها لمشروع مشترك. وقال ألتمان أيضًا إن رقم 20 كوينتليون مختلق، ووصف الفكرة بالجنونية، وأقر بأنها قد تكون سيئة (تحققنا من الترجمة الآلية للفيديو).[1]"
+          ],
+          [
+            "p",
+            "وطُرحت فكرة مشابهة في بودكاست ⁦All-In⁩ في مايو 2024: قد يشبه المستقبل «حوسبة أساسية شاملة» أكثر من دخل أساسي، فيحصل كل فرد على شريحة من قدرة نموذج مستقبلي ليستخدمها أو يبيعها أو يتبرع بها لأبحاث السرطان.[2] وعاد مقطع 2025 إلى الانتشار في ديسمبر 2026، وأشار ⁦TechRadar⁩ وغيره إلى الخطأ الحسابي.[3]"
+          ],
+          [
+            "h",
+            "الحساب: أقل بـ1,000 مرة"
+          ],
+          [
+            "t",
+            "الخطوة | العدد\nالرموز المنتجة في العالم سنويًا (افتراض) | 20 كوينتليون\nللسوق | 12 كوينتليون\nللتقاسم بين الجميع | 8 كوينتليونات\nسكان العالم كما ذُكر | 8 مليارات\nلكل فرد سنويًا | 1 مليار\nلكل فرد كما ذُكر | 1 تريليون"
+          ],
+          [
+            "p",
+            "8 كوينتليونات مقسومة على 8 مليارات تساوي 1 مليار، أي نحو 2.74 مليون رمز يوميًا. ولكي يحصل كل فرد على تريليون يجب أن يكون الجزء المقسوم وحده أكبر بـ1,000 مرة."
+          ],
+          [
+            "h",
+            "كم يساوي مليار رمز؟"
+          ],
+          [
+            "p",
+            "هذا سعر مليار رمز في قائمة أسعار ⁦OpenAI⁩ للمطورين (روجعت في 25 ديسمبر 2026) إذا كانت كلها مخرجات، أي ما يكتبه الذكاء الاصطناعي.[4]"
+          ],
+          [
+            "t",
+            "النموذج | مليون رمز مخرجات | مليار رمز سنويًا | شهريًا\n⁦gpt-6-luna⁩ | ⁦$0.50⁩ | ⁦$500⁩ | نحو ⁦$42⁩\n⁦gpt-6.1-terra⁩ | ⁦$5⁩ | ⁦$5,000⁩ | نحو ⁦$417⁩\n⁦gpt-6.2-sol⁩ | ⁦$10⁩ | ⁦$10,000⁩ | نحو ⁦$833⁩\n⁦gpt-6.3-astra⁩ | ⁦$40⁩ | ⁦$40,000⁩ | نحو ⁦$3,333⁩"
+          ],
+          [
+            "p",
+            "هذه أسعار شراء، لا ما ستحصل عليه إذا بعت. ولم نجد سوقًا يبيع فيها الأفراد الرموز، ولو باع الجميع معًا فالمتوقع أن ينخفض السعر. والمليار نفسه يكلف في نموذج 80 ضعف ما يكلفه في آخر."
+          ],
+          [
+            "p",
+            "وللمقارنة، دفعت دراسة ⁦OpenResearch⁩ التي ساهم ألتمان في تمويلها ⁦$1,000⁩ شهريًا نقدًا لـ1,000 شخص مدة ثلاث سنوات، أي ⁦$12,000⁩ سنويًا.[5] النقد يدفع الإيجار ويشتري الطعام، أما الرموز فلا تفعل ذلك إلا إذا اشتراها أحد. ونتائج الدراسة في {مقال آخر|/essays/openresearch-cash-study/}."
+          ],
+          [
+            "h",
+            "هل هذا دخل أساسي؟"
+          ],
+          [
+            "p",
+            "تعرّف الشبكة العالمية للدخل الأساسي (⁦BIEN⁩) الدخل الأساسي بخمس سمات.[6] وهذه فكرة الرموز إلى جانبها."
+          ],
+          [
+            "t",
+            "السمة | فكرة الرموز\nيُدفع نقدًا | لا: رموز. قيل إنها تُباع، لكن لا سوق لها\nيُدفع بانتظام | ذُكرت كمية سنوية بلا جدول زمني\nيُدفع للفرد | نعم، محسوبة لكل فرد\nيُدفع للجميع | نعم، 8 مليارات إنسان\nبلا شروط | لم يُتطرق إلى الشروط"
+          ],
+          [
+            "h",
+            "ما لا يعرفه أحد"
+          ],
+          [
+            "p",
+            "لم يقل ألتمان من سيدفع، ولا رموز أي شركة وأي نموذج ستكون، ولا هل تنتهي صلاحيتها، ولا كيف تُباع وتُشترى. ورقم 20 كوينتليون مختلق، فلا يمكن توقع مبلغ لكل فرد. أرقام هذا المقال مع مصادرها وتواريخها في {⁦ai-tokens-2026.json⁩|/ai-tokens-2026.json}. وللأرقام الحقيقية انظر {أرباح شركات الذكاء الاصطناعي لكل فرد|/essays/ai-company-profits-per-person/}."
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "n": 1,
+          "label": "This Past Weekend w/ Theo Von — #599 Sam Altman (YouTube, 23 Jul 2025; automatic captions, about 19:37–21:58)",
+          "url": "https://www.youtube.com/watch?v=aYn8VKW6vXA"
+        },
+        {
+          "n": 2,
+          "label": "All-In Podcast — interview with Sam Altman (YouTube, 10 May 2024; about 51:52–52:22)",
+          "url": "https://www.youtube.com/watch?v=nSM0xd8xHUM"
+        },
+        {
+          "n": 3,
+          "label": "TechRadar — on the resurfaced clip and its arithmetic (Benedict Collins, 18 Dec 2026)",
+          "url": "https://www.techradar.com/ai-platforms-assistants/let-them-eat-compute-sam-altmans-idea-of-giving-everyone-ai-tokens-instead-of-cash-has-resurfaced-and-the-internet-isnt-impressed"
+        },
+        {
+          "n": 4,
+          "label": "OpenAI — API pricing (standard, short context; checked 25 Dec 2026)",
+          "url": "https://developers.openai.com/api/docs/pricing"
+        },
+        {
+          "n": 5,
+          "label": "OpenResearch — Unconditional Cash Study (study overview)",
+          "url": "https://www.openresearchlab.org/projects/unconditional-cash-study"
+        },
+        {
+          "n": 6,
+          "label": "Basic Income Earth Network (BIEN) — About Basic Income",
+          "url": "https://basicincome.org/about-basic-income/"
+        }
+      ]
+    },
     {
       "id": "support-payment-100000-yen-vs-basic-income",
       "date": "2026-12-05",
