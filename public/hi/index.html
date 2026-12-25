@@ -179,11 +179,6 @@ html[lang="hi"] .label,html[lang="hi"] .cat,html[lang="ar"] .label,html[lang="ar
 .lede b{color:var(--ink)}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 /* ヒーローのボタンの下の道具の札: 国の比較・わが家の計算機・診断・アメリカの実験の一覧（よく見られるページを最初の画面に） */
-.hq{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;max-width:36em}
-.hq a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid color-mix(in srgb,var(--gold) 45%,var(--line));background:color-mix(in srgb,var(--gold) 8%,transparent);color:var(--ink);font-weight:700;font-size:.9rem;line-height:1.3;text-decoration:none}
-.hq a:hover{border-color:var(--gold)}
-.qz-home{margin-top:10px;display:flex;flex-wrap:wrap;gap:0 20px}
-.qz-home a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:.95rem;color:var(--gold);text-underline-offset:4px}
 /* ヒーローの下の入口: 国の費用・わが家の計算機・新しいエッセイ */
 .now{width:fit-content;max-width:100%;position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;margin-top:12px;padding:2px 16px;border-radius:12px;border:1px solid color-mix(in srgb,var(--gold) 45%,var(--line));background:color-mix(in srgb,var(--surface) 88%,transparent)}
 .now b{flex:none;font-size:.8125rem;color:var(--gold)}
@@ -315,6 +310,11 @@ section{padding-block:clamp(60px,8vw,100px) 0}
 .gain{font-family:var(--f-body);font-weight:700;font-size:1.4rem;line-height:1.4;color:var(--pos);overflow-wrap:break-word}
 html[lang="ja"] .gain,html[lang="en"] .gain{font-family:var(--f-dot);font-weight:400;font-size:1.5rem}
 /* 一覧のカードは短く: アイコン・名前・もらえるもの・目安・ボタンだけ。説明・条件・注意は「くわしく」の中（details） */
+/* 一覧は最初の分だけ見せる（JavaScript があるときだけ。HTML には全部ある） */
+.js .grid:not(.all) .over{display:none}
+.show-all{margin-top:16px;text-align:center}
+.show-all .btn{min-height:48px;padding-inline:28px}
+.picks+.qzc{margin-top:20px}
 .grid .svc{gap:8px;padding:12px 14px}
 .grid .svc .ava{width:42px;height:42px;border-radius:12px;font-size:.95rem}
 .grid .svc .svc-top{gap:12px;align-items:center}
@@ -616,7 +616,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
   .foot>span:first-child,.foot>span:last-child{grid-column:1/-1;padding-block:8px}
   .horizon{height:110px}
   .picks{grid-template-columns:1fr}
-  .moon{width:76px;height:76px;top:330px;inset-inline-end:4px;opacity:.85}
+  .moon{width:48px;height:48px;top:238px;inset-inline-end:4px;opacity:.85}
   /* 動かない寝息はスマホだと見出しの上の文字に重なるので出さない */
   .zzz{display:none}
   .ledger table{min-width:300px}
@@ -631,7 +631,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 <body>
 <div class="bar">
   <div class="bar-in">
-    <a class="brand" href="#top">Free Lunch <span>Lab</span></a>
+    <a class="brand" href="#top"><bdi dir="ltr">Free Lunch <span>Lab</span></bdi></a>
     <nav class="nav" aria-label="मेन्यू"><a href="/hi/guides/japan-benefits-2026/?s=nav-ben">जापान के भत्ते</a><a href="/hi/calc/?s=nav-calc">कैलकुलेटर</a><a href="/hi/ai/?s=nav-ai">एआई</a><a href="/hi/essays/?s=nav-essays">निबंध</a><a href="#list">ऐप सूची</a><a href="#faq">सवाल-जवाब</a></nav><details class="lm hm"><summary>मेन्यू</summary><nav class="lang" aria-label="मेन्यू"><a href="/hi/guides/japan-benefits-2026/?s=nav-ben">जापान के भत्ते</a><a href="/hi/calc/?s=nav-calc">कैलकुलेटर</a><a href="/hi/ai/?s=nav-ai">एआई</a><a href="/hi/essays/?s=nav-essays">निबंध</a><a href="#list">ऐप सूची</a><a href="#faq">सवाल-जवाब</a></nav></details>
     <details class="lm"><summary><svg class="globe" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm-9 9h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z"/></svg><span class="vh">भाषा: </span><span class="lm-name">हिन्दी</span></summary><div class="lang" role="group" aria-label="भाषा"><a href="/" hreflang="en" lang="en">English</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="/hi/" hreflang="hi" lang="hi" aria-current="page">हिन्दी</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/ar/" hreflang="ar" lang="ar" dir="rtl">العربية</a></div></details><script>(function(){function close(f,k){document.querySelectorAll('details.lm[open]').forEach(function(d){if(d===k)return;d.removeAttribute('open');if(f)d.querySelector('summary').focus()})}document.addEventListener('click',function(e){var a=e.target.closest('.hm a');close(false,a?null:e.target.closest('details.lm'))});document.addEventListener('keydown',function(e){if(e.key==='Escape')close(true)})})()</script>
   </div>
@@ -646,17 +646,14 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 
 <header class="hero" id="top">
   <div>
-    <p class="label">सिर्फ़ मौजूद होने पर पैसे देने वाले ऐप</p>
+    <p class="label">बेसिक इनकम, सरकारी मदद और पैसे देने वाले ऐप</p>
     <p class="tagline">मुफ़्त का लंच भी होता है।</p>
-    <h1>एक बार साइन अप करें।<br>सोते हुए भी<br><em>कमाई</em> पाएँ।</h1>
-    <p class="lede"><b>सिर्फ़ मौजूद होने पर</b> पैसे या टोकन देने वाले बेसिक इनकम जैसे ऐप और प्रोजेक्ट (साथ में कुछ पॉइंट ऐप)। अभी ज़्यादातर यह जाँचते हैं कि आप इंसान हैं, पर <a href="essays/ai-agent-basic-income/">AI एजेंटों के लिए योजनाएँ</a> भी अब यहाँ आने लगी हैं। हर एक के <b>जोखिम और नकद में बदलने की असलियत</b> के साथ। कुछ लिंक रेफ़रल लिंक हैं।</p>
+    <h1>आपको मिल सकने<br>वाला <em>पैसा</em><br>यहाँ खोजें।</h1>
+    <p class="lede">अलग-अलग देशों के लिए <b>बेसिक इनकम</b> कैलकुलेटर, पायलट और सरकारी मदद की ख़बरें, और <b>सिर्फ़ मौजूद होने पर पैसे देने वाले ऐप</b>। हर ऐप के <b>जोखिम और नकद में बदलने की असलियत</b> के साथ। कुछ लिंक रेफ़रल लिंक हैं।</p>
     <div class="cta">
-      <a class="btn solid" href="#list">सेवाएँ देखें</a>
-      <a class="btn line" href="#how">कैसे इस्तेमाल करें</a>
+      <a class="btn solid" href="#list">ऐप देखें</a>
+      <a class="btn line" href="calc/countries/?s=home-cta-calc">बेसिक इनकम का हिसाब लगाएँ</a>
     </div>
-    <nav class="hq" aria-label="टूल"><a href="calc/countries/?s=home-top-countries">211 देशों में खर्च</a><a href="calc/household/?s=home-top-hh">परिवार का कैलकुलेटर</a><a href="shindan/?s=home-top-quiz">फ़्री लंच क्विज़</a><a href="pilots/us/?s=home-top-pilots">अमेरिकी पायलट तालिका</a></nav>
-    <div class="qzc"><div class="qzc-t"><p class="qzc-e">फ़्री लंच क्विज़</p><p class="qzc-q">आप किस टाइप के हैं?</p><p class="qzc-s">5 सवाल, 30 सेकंड, साइन-अप नहीं</p></div><a class="btn solid" href="/hi/shindan/?s=home-quiz">क्विज़ शुरू करें</a></div>
-    <p class="qz-home"><a href="calc/">बेसिक इनकम देने में कितना खर्च? कैलकुलेटर आज़माएँ →</a><a href="calc/map/">विश्व मानचित्र: टैक्स राजस्व के मुकाबले खर्च →</a></p>
     <div class="stats">
       <div><span class="dot">39</span><span>सेवाएँ</span></div>
       <div><span class="dot">37</span><span>बार-बार भुगतान</span></div>
@@ -716,6 +713,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 <a class="btn solid ref" href="https://swcapp.com/i/mover77273393923" target="_blank" rel="noopener sponsored">रेफ़रल से साइन अप करें</a>
 <a class="more" href="#svc-sweatcoin">विवरण देखें ↓</a>
 </article></div>
+  <div class="qzc"><div class="qzc-t"><p class="qzc-e">फ़्री लंच क्विज़</p><p class="qzc-q">आप किस टाइप के हैं?</p><p class="qzc-s">5 सवाल, 30 सेकंड, साइन-अप नहीं</p></div><a class="btn solid" href="/hi/shindan/?s=home-quiz">क्विज़ शुरू करें</a></div>
   <p class="news-more rv"><a class="orgs-tl" href="ranking/">कैश-आउट रैंकिंग देखें (39 सेवाएँ) →</a></p>
 </section>
 
@@ -858,7 +856,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://app.grass.io/register?referralCode=97_MD5PEysoBbJ7" target="_blank" rel="noopener sponsored">रेफ़रल से साइन अप करें</a></div></div>
 </article>
-<article class="svc rv" id="svc-honeygain" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-honeygain" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">Hg</span><div class="svc-id"><div class="svc-line"><span class="cat">पैसिव ऐप</span><div class="tags"><span class="max">सेट करो, भूल जाओ</span><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/honeygain/">Honeygain</a></h3></div></div>
 <p class="gain">शेयर किए गए ट्रैफ़िक के बदले नकद</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="5/5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></span><span class="region world"><span class="vh">क्षेत्र: </span>ग्लोबल</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-yes" title="नकदी (क्या इसे पैसे में बदल सकते हैं): हाँ"><span aria-hidden="true">नकदी</span><b aria-hidden="true">✓</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): हाँ</span></li><li class="t-yes" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ"><span aria-hidden="true">संचालक</span><b aria-hidden="true">✓</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ</span></li></ul></div>
@@ -872,7 +870,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://join.honeygain.com/ELTOCD89E5" target="_blank" rel="noopener sponsored">रेफ़रल से साइन अप करें</a></div></div>
 </article>
-<article class="svc rv" id="svc-pawns" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-pawns" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">Pa</span><div class="svc-id"><div class="svc-line"><span class="cat">पैसिव ऐप</span><div class="tags"><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/pawns/">Pawns.app</a></h3></div></div>
 <p class="gain">शेयर किए गए ट्रैफ़िक के बदले नकद</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="4/5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></span><span class="region world"><span class="vh">क्षेत्र: </span>ग्लोबल</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-yes" title="नकदी (क्या इसे पैसे में बदल सकते हैं): हाँ"><span aria-hidden="true">नकदी</span><b aria-hidden="true">✓</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): हाँ</span></li><li class="t-yes" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ"><span aria-hidden="true">संचालक</span><b aria-hidden="true">✓</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ</span></li></ul></div>
@@ -886,7 +884,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://pawns.app/?r=20659471" target="_blank" rel="noopener sponsored">रेफ़रल से साइन अप करें</a></div></div>
 </article>
-<article class="svc rv" id="svc-pinetwork" data-cat="crypto-bi" data-type="loop">
+<article class="svc rv over" id="svc-pinetwork" data-cat="crypto-bi" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">Pi</span><div class="svc-id"><div class="svc-line"><span class="cat">क्रिप्टो बेसिक इनकम</span><div class="tags"><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/pinetwork/">Pi Network</a></h3></div></div>
 <p class="gain">हर दिन PI</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region world"><span class="vh">क्षेत्र: </span>ग्लोबल</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-partial" title="नकदी (क्या इसे पैसे में बदल सकते हैं): शर्तों के साथ"><span aria-hidden="true">नकदी</span><b aria-hidden="true">△</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): शर्तों के साथ</span></li><li class="t-yes" title="बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): हाँ"><span aria-hidden="true">बाज़ार भाव</span><b aria-hidden="true">✓</b><span class="vh">बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): हाँ</span></li><li class="t-yes" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ"><span aria-hidden="true">संचालक</span><b aria-hidden="true">✓</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ</span></li></ul></div>
@@ -900,7 +898,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://minepi.com/eltociear" target="_blank" rel="noopener sponsored">रेफ़रल से साइन अप करें</a></div></div>
 </article>
-<article class="svc rv" id="svc-deltakim" data-cat="crypto-bi" data-type="loop">
+<article class="svc rv over" id="svc-deltakim" data-cat="crypto-bi" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">DK</span><div class="svc-id"><div class="svc-line"><span class="cat">क्रिप्टो बेसिक इनकम</span><div class="tags"><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/deltakim/">Delta Kim</a></h3></div></div>
 <p class="gain">हर दिन KIM</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region world"><span class="vh">क्षेत्र: </span>ग्लोबल</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-unknown" title="नकदी (क्या इसे पैसे में बदल सकते हैं): अपुष्ट"><span aria-hidden="true">नकदी</span><b aria-hidden="true">?</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): अपुष्ट</span></li><li class="t-no" title="बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): नहीं"><span aria-hidden="true">बाज़ार भाव</span><b aria-hidden="true">✗</b><span class="vh">बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): नहीं</span></li><li class="t-unknown" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): अपुष्ट"><span aria-hidden="true">संचालक</span><b aria-hidden="true">?</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): अपुष्ट</span></li></ul></div>
@@ -914,7 +912,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://www.delta.kim/?referrer=E7XK90P8N2AX9" target="_blank" rel="noopener sponsored">रेफ़रल से साइन अप करें</a></div></div>
 </article>
-<article class="svc rv" id="svc-interlink" data-cat="crypto-bi" data-type="loop">
+<article class="svc rv over" id="svc-interlink" data-cat="crypto-bi" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">IL</span><div class="svc-id"><div class="svc-line"><span class="cat">क्रिप्टो बेसिक इनकम</span><div class="tags"><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/interlink/">InterLink</a></h3></div></div>
 <p class="gain">हर दिन ITLG टोकन</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="2/5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></span><span class="region world"><span class="vh">क्षेत्र: </span>ग्लोबल</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-unknown" title="नकदी (क्या इसे पैसे में बदल सकते हैं): अपुष्ट"><span aria-hidden="true">नकदी</span><b aria-hidden="true">?</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): अपुष्ट</span></li><li class="t-unknown" title="बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): अपुष्ट"><span aria-hidden="true">बाज़ार भाव</span><b aria-hidden="true">?</b><span class="vh">बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): अपुष्ट</span></li><li class="t-yes" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ"><span aria-hidden="true">संचालक</span><b aria-hidden="true">✓</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ</span></li></ul></div>
@@ -928,7 +926,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://interlinklabs.ai/541682748130" target="_blank" rel="noopener sponsored">रेफ़रल से साइन अप करें</a></div></div>
 </article>
-<article class="svc rv" id="svc-meingrundeinkommen" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-meingrundeinkommen" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">MG</span><div class="svc-id"><div class="svc-line"><span class="cat">पैसिव ऐप</span><div class="tags"><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/meingrundeinkommen/">Mein Grundeinkommen</a></h3></div></div>
 <p class="gain">जीतने पर एक साल तक हर महीने €1,000</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="4/5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></span><span class="region world"><span class="vh">क्षेत्र: </span>ग्लोबल</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-yes" title="नकदी (क्या इसे पैसे में बदल सकते हैं): हाँ"><span aria-hidden="true">नकदी</span><b aria-hidden="true">✓</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): हाँ</span></li><li class="t-yes" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ"><span aria-hidden="true">संचालक</span><b aria-hidden="true">✓</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ</span></li></ul></div>
@@ -942,7 +940,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://meinbge.de/fuer-dich/4143ce95b90cf10386f4?utm_campaign=freundschaft" target="_blank" rel="noopener sponsored">रेफ़रल से साइन अप करें</a></div></div>
 </article>
-<article class="svc rv" id="svc-ubi4all" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-ubi4all" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">UB</span><div class="svc-id"><div class="svc-line"><span class="cat">पैसिव ऐप</span><div class="tags"><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/ubi4all/">UBI4ALL</a></h3></div></div>
 <p class="gain">जीतने पर कुल €9,600 (जापान में: एक साल तक हर महीने €800)</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="4/5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></span><span class="region world"><span class="vh">क्षेत्र: </span>ग्लोबल</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-yes" title="नकदी (क्या इसे पैसे में बदल सकते हैं): हाँ"><span aria-hidden="true">नकदी</span><b aria-hidden="true">✓</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): हाँ</span></li><li class="t-yes" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ"><span aria-hidden="true">संचालक</span><b aria-hidden="true">✓</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ</span></li></ul></div>
@@ -956,7 +954,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid off" href="https://www.ubi4all.org/" target="_blank" rel="noopener">आधिकारिक साइट देखें</a></div></div>
 </article>
-<article class="svc rv" id="svc-g1" data-cat="crypto-bi" data-type="loop">
+<article class="svc rv over" id="svc-g1" data-cat="crypto-bi" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">Ğ</span><div class="svc-id"><div class="svc-line"><span class="cat">क्रिप्टो बेसिक इनकम</span><div class="tags"><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/g1/">Ğ1 <span class="q">June</span></a></h3></div></div>
 <p class="gain">सदस्य बनने पर हर दिन Ğ1 (यूनिवर्सल डिविडेंड)</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="1/5"><i class="on"></i><i></i><i></i><i></i><i></i></span></span><span class="region world"><span class="vh">क्षेत्र: </span>ग्लोबल</span><span class="region invite">केवल आमंत्रण</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-partial" title="नकदी (क्या इसे पैसे में बदल सकते हैं): शर्तों के साथ"><span aria-hidden="true">नकदी</span><b aria-hidden="true">△</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): शर्तों के साथ</span></li><li class="t-unknown" title="बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): अपुष्ट"><span aria-hidden="true">बाज़ार भाव</span><b aria-hidden="true">?</b><span class="vh">बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): अपुष्ट</span></li><li class="t-yes" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ"><span aria-hidden="true">संचालक</span><b aria-hidden="true">✓</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ</span></li></ul></div>
@@ -970,7 +968,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid off" href="https://duniter.org/g1/" target="_blank" rel="noopener">आधिकारिक साइट देखें</a></div></div>
 </article>
-<article class="svc rv" id="svc-palai" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-palai" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">Pa</span><div class="svc-id"><div class="svc-line"><span class="cat">पैसिव ऐप</span><div class="tags"><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/palai/">Palai</a></h3></div></div>
 <p class="gain">हर दिन Palai (¶) में बेसिक इनकम</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="4/5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></span><span class="region world"><span class="vh">क्षेत्र: </span>ग्लोबल</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-no" title="नकदी (क्या इसे पैसे में बदल सकते हैं): नहीं"><span aria-hidden="true">नकदी</span><b aria-hidden="true">✗</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): नहीं</span></li><li class="t-unknown" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): अपुष्ट"><span aria-hidden="true">संचालक</span><b aria-hidden="true">?</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): अपुष्ट</span></li></ul></div>
@@ -984,7 +982,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://palai.org/en?referrer=eltociear%2B856536b6d-da3a-4f27-9bcf-8eef2ce05bc2" target="_blank" rel="noopener sponsored">रेफ़रल से साइन अप करें</a></div></div>
 </article>
-<article class="svc rv" id="svc-dotare" data-cat="crypto-bi" data-type="loop">
+<article class="svc rv over" id="svc-dotare" data-cat="crypto-bi" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">Do</span><div class="svc-id"><div class="svc-line"><span class="cat">क्रिप्टो बेसिक इनकम</span><div class="tags"><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/dotare/">Dotare</a></h3></div></div>
 <p class="gain">चुने जाने पर एक साल तक हर महीने 10 ADA (2027 साइकिल)</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="2/5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></span><span class="region world"><span class="vh">क्षेत्र: </span>ग्लोबल</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-yes" title="नकदी (क्या इसे पैसे में बदल सकते हैं): हाँ"><span aria-hidden="true">नकदी</span><b aria-hidden="true">✓</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): हाँ</span></li><li class="t-yes" title="बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): हाँ"><span aria-hidden="true">बाज़ार भाव</span><b aria-hidden="true">✓</b><span class="vh">बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): हाँ</span></li><li class="t-yes" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ"><span aria-hidden="true">संचालक</span><b aria-hidden="true">✓</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ</span></li></ul></div>
@@ -998,7 +996,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid off" href="https://dotare.io/" target="_blank" rel="noopener">आधिकारिक साइट देखें</a></div></div>
 </article>
-<article class="svc rv" id="svc-oro" data-cat="crypto-bi" data-type="loop">
+<article class="svc rv over" id="svc-oro" data-cat="crypto-bi" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">OR</span><div class="svc-id"><div class="svc-line"><span class="cat">क्रिप्टो बेसिक इनकम</span><div class="tags"><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/oro/">ORO <span class="q">World App</span></a></h3></div></div>
 <p class="gain">हर दिन ORO टोकन</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region world"><span class="vh">क्षेत्र: </span>ग्लोबल</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-partial" title="नकदी (क्या इसे पैसे में बदल सकते हैं): शर्तों के साथ"><span aria-hidden="true">नकदी</span><b aria-hidden="true">△</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): शर्तों के साथ</span></li><li class="t-yes" title="बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): हाँ"><span aria-hidden="true">बाज़ार भाव</span><b aria-hidden="true">✓</b><span class="vh">बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): हाँ</span></li><li class="t-unknown" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): अपुष्ट"><span aria-hidden="true">संचालक</span><b aria-hidden="true">?</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): अपुष्ट</span></li></ul></div>
@@ -1012,7 +1010,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid off" href="https://world.org/ecosystem/app_f1e44837a5e3c2af4da8925b46027645" target="_blank" rel="noopener">आधिकारिक साइट देखें</a></div></div>
 </article>
-<article class="svc rv" id="svc-axo" data-cat="crypto-bi" data-type="loop">
+<article class="svc rv over" id="svc-axo" data-cat="crypto-bi" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">AX</span><div class="svc-id"><div class="svc-line"><span class="cat">क्रिप्टो बेसिक इनकम</span><div class="tags"><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/axo/">AXO <span class="q">World App</span></a></h3></div></div>
 <p class="gain">हर दिन AXO टोकन</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region world"><span class="vh">क्षेत्र: </span>ग्लोबल</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-partial" title="नकदी (क्या इसे पैसे में बदल सकते हैं): शर्तों के साथ"><span aria-hidden="true">नकदी</span><b aria-hidden="true">△</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): शर्तों के साथ</span></li><li class="t-yes" title="बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): हाँ"><span aria-hidden="true">बाज़ार भाव</span><b aria-hidden="true">✓</b><span class="vh">बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): हाँ</span></li><li class="t-partial" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): शर्तों के साथ"><span aria-hidden="true">संचालक</span><b aria-hidden="true">△</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): शर्तों के साथ</span></li></ul></div>
@@ -1026,7 +1024,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://world.org/mini-app?app_id=app_8aeb55d57b7be834fb8d67e2f803d258&amp;path=?ref=932BDA" target="_blank" rel="noopener sponsored">रेफ़रल से साइन अप करें</a></div></div>
 </article>
-<article class="svc rv" id="svc-aidac" data-cat="crypto-bi" data-type="loop">
+<article class="svc rv over" id="svc-aidac" data-cat="crypto-bi" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">AI</span><div class="svc-id"><div class="svc-line"><span class="cat">क्रिप्टो बेसिक इनकम</span><div class="tags"><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/aidac/">AI-DAC <span class="q">World App</span></a></h3></div></div>
 <p class="gain">DAC टोकन में UBI</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region world"><span class="vh">क्षेत्र: </span>ग्लोबल</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-partial" title="नकदी (क्या इसे पैसे में बदल सकते हैं): शर्तों के साथ"><span aria-hidden="true">नकदी</span><b aria-hidden="true">△</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): शर्तों के साथ</span></li><li class="t-yes" title="बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): हाँ"><span aria-hidden="true">बाज़ार भाव</span><b aria-hidden="true">✓</b><span class="vh">बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): हाँ</span></li><li class="t-yes" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ"><span aria-hidden="true">संचालक</span><b aria-hidden="true">✓</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ</span></li></ul></div>
@@ -1040,7 +1038,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid off" href="https://lp.ai-dac.com/" target="_blank" rel="noopener">आधिकारिक साइट देखें</a></div></div>
 </article>
-<article class="svc rv" id="svc-ubiquitus" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-ubiquitus" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">Ub</span><div class="svc-id"><div class="svc-line"><span class="cat">पैसिव ऐप</span><div class="tags"><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/ubiquitus/">Ubiquitus</a></h3></div></div>
 <p class="gain">हर महीने की 1 तारीख़ को बराबर बँटी थोड़ी नकद रकम (Venmo)</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="4/5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></span><span class="region"><span class="vh">क्षेत्र: </span>सिर्फ़ अमेरिकी निवासी</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-yes" title="नकदी (क्या इसे पैसे में बदल सकते हैं): हाँ"><span aria-hidden="true">नकदी</span><b aria-hidden="true">✓</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): हाँ</span></li><li class="t-yes" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ"><span aria-hidden="true">संचालक</span><b aria-hidden="true">✓</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ</span></li></ul></div>
@@ -1054,7 +1052,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid off" href="https://www.ubiquitus.org/" target="_blank" rel="noopener">आधिकारिक साइट देखें</a></div></div>
 </article>
-<article class="svc rv" id="svc-gradido" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-gradido" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">Gr</span><div class="svc-id"><div class="svc-line"><span class="cat">पैसिव ऐप</span><div class="tags"><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/gradido/">Gradido</a></h3></div></div>
 <p class="gain">जनहित के हर घंटे के काम पर 20 GDD (महीने में ज़्यादा से ज़्यादा 1,000 GDD)</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="2/5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></span><span class="region world"><span class="vh">क्षेत्र: </span>ग्लोबल</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-unknown" title="नकदी (क्या इसे पैसे में बदल सकते हैं): अपुष्ट"><span aria-hidden="true">नकदी</span><b aria-hidden="true">?</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): अपुष्ट</span></li><li class="t-yes" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ"><span aria-hidden="true">संचालक</span><b aria-hidden="true">✓</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ</span></li></ul></div>
@@ -1068,7 +1066,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://gdd.gradido.net/u/eltociear" target="_blank" rel="noopener sponsored">रेफ़रल से साइन अप करें</a></div></div>
 </article>
-<article class="svc rv" id="svc-wowapp" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-wowapp" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">WA</span><div class="svc-id"><div class="svc-line"><span class="cat">पैसिव ऐप</span><div class="tags"><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/wowapp/">WowApp</a></h3></div></div>
 <p class="gain">रोज़ के इस्तेमाल, गेम, शॉपिंग आदि पर थोड़े इनाम</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="4/5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></span><span class="region world"><span class="vh">क्षेत्र: </span>ग्लोबल</span><span class="region invite">केवल आमंत्रण</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-partial" title="नकदी (क्या इसे पैसे में बदल सकते हैं): शर्तों के साथ"><span aria-hidden="true">नकदी</span><b aria-hidden="true">△</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): शर्तों के साथ</span></li><li class="t-partial" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): शर्तों के साथ"><span aria-hidden="true">संचालक</span><b aria-hidden="true">△</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): शर्तों के साथ</span></li></ul></div>
@@ -1082,7 +1080,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://www.wowapp.com/w/eltociear/Ikko-Ashimine" target="_blank" rel="noopener sponsored">रेफ़रल से साइन अप करें</a></div></div>
 </article>
-<article class="svc rv" id="svc-humad" data-cat="pointsite" data-type="loop">
+<article class="svc rv over" id="svc-humad" data-cat="pointsite" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">HW</span><div class="svc-id"><div class="svc-line"><span class="cat">कैशबैक साइट</span><div class="tags"><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/humad/">Humad <span class="q">World App</span></a></h3></div></div>
 <p class="gain">विज्ञापन टैप करने और सवालों के जवाब देने पर पॉइंट (1,500 pt = ¥150 से गिफ़्ट कार्ड)</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region"><span class="vh">क्षेत्र: </span>सिर्फ़ जापान</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-partial" title="नकदी (क्या इसे पैसे में बदल सकते हैं): शर्तों के साथ"><span aria-hidden="true">नकदी</span><b aria-hidden="true">△</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): शर्तों के साथ</span></li><li class="t-yes" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ"><span aria-hidden="true">संचालक</span><b aria-hidden="true">✓</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ</span></li></ul></div>
@@ -1096,7 +1094,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid off" href="https://world.org/ja-jp/ecosystem/app_4969dec23e1fb4a7065935614a86d1e1" target="_blank" rel="noopener">आधिकारिक साइट देखें</a></div></div>
 </article>
-<article class="svc rv" id="svc-billions" data-cat="crypto-bi" data-type="loop">
+<article class="svc rv over" id="svc-billions" data-cat="crypto-bi" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">Bi</span><div class="svc-id"><div class="svc-line"><span class="cat">क्रिप्टो बेसिक इनकम</span><div class="tags"><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/billions/">Billions</a></h3></div></div>
 <p class="gain">Power पॉइंट (वेरिफ़िकेशन, दोस्तों को रेफ़र करने और भागीदारी पर)</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region world"><span class="vh">क्षेत्र: </span>ग्लोबल</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-unknown" title="नकदी (क्या इसे पैसे में बदल सकते हैं): अपुष्ट"><span aria-hidden="true">नकदी</span><b aria-hidden="true">?</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): अपुष्ट</span></li><li class="t-yes" title="बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): हाँ"><span aria-hidden="true">बाज़ार भाव</span><b aria-hidden="true">✓</b><span class="vh">बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): हाँ</span></li><li class="t-yes" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ"><span aria-hidden="true">संचालक</span><b aria-hidden="true">✓</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ</span></li></ul></div>
@@ -1110,7 +1108,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://official.app/rc/ECMHPWI7AG" target="_blank" rel="noopener sponsored">रेफ़रल से साइन अप करें</a></div></div>
 </article>
-<article class="svc rv" id="svc-idena" data-cat="crypto-bi" data-type="loop">
+<article class="svc rv over" id="svc-idena" data-cat="crypto-bi" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">ID</span><div class="svc-id"><div class="svc-line"><span class="cat">क्रिप्टो बेसिक इनकम</span><div class="tags"><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/idena/">Idena <span class="q">iDNA</span></a></h3></div></div>
 <p class="gain">iDNA (नोड चलते रहने तक माइनिंग इनाम, और वैलिडेशन इनाम)</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="1/5"><i class="on"></i><i></i><i></i><i></i><i></i></span></span><span class="region world"><span class="vh">क्षेत्र: </span>ग्लोबल</span><span class="region invite">केवल आमंत्रण</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-partial" title="नकदी (क्या इसे पैसे में बदल सकते हैं): शर्तों के साथ"><span aria-hidden="true">नकदी</span><b aria-hidden="true">△</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): शर्तों के साथ</span></li><li class="t-yes" title="बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): हाँ"><span aria-hidden="true">बाज़ार भाव</span><b aria-hidden="true">✓</b><span class="vh">बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): हाँ</span></li><li class="t-partial" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): शर्तों के साथ"><span aria-hidden="true">संचालक</span><b aria-hidden="true">△</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): शर्तों के साथ</span></li></ul></div>
@@ -1124,7 +1122,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid off" href="https://www.idena.io/" target="_blank" rel="noopener">आधिकारिक साइट देखें</a></div></div>
 </article>
-<article class="svc rv" id="svc-rewardme" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-rewardme" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">RM</span><div class="svc-id"><div class="svc-line"><span class="cat">पैसिव ऐप</span><div class="tags"><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/rewardme/">RewardMe</a></h3></div></div>
 <p class="gain">ईमेल रसीदों से मिला ज़्यादा से ज़्यादा 5% कैशबैक (Reward Dollars / MDT क्रिप्टो)</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="4/5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></span><span class="region world"><span class="vh">क्षेत्र: </span>ग्लोबल</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-partial" title="नकदी (क्या इसे पैसे में बदल सकते हैं): शर्तों के साथ"><span aria-hidden="true">नकदी</span><b aria-hidden="true">△</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): शर्तों के साथ</span></li><li class="t-yes" title="बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): हाँ"><span aria-hidden="true">बाज़ार भाव</span><b aria-hidden="true">✓</b><span class="vh">बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): हाँ</span></li><li class="t-partial" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): शर्तों के साथ"><span aria-hidden="true">संचालक</span><b aria-hidden="true">△</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): शर्तों के साथ</span></li></ul></div>
@@ -1138,7 +1136,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><div class="code"><span class="label">CODE</span><span class="dot" dir="ltr">7HOdyg</span></div><button class="btn line" type="button" data-code="7HOdyg">कॉपी</button><a class="btn solid ref" href="https://app.reward.me/s6hS/z8a4ajc1" target="_blank" rel="noopener sponsored">रेफ़रल से साइन अप करें</a></div></div>
 </article>
-<article class="svc rv" id="svc-fheid" data-cat="crypto-bi" data-type="loop">
+<article class="svc rv over" id="svc-fheid" data-cat="crypto-bi" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">FI</span><div class="svc-id"><div class="svc-line"><span class="cat">क्रिप्टो बेसिक इनकम</span><div class="tags"><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/fheid/">FheID <span class="q">Privasea</span></a></h3></div></div>
 <p class="gain">इंसान होने का सबूत देने पर एयरड्रॉप और इनाम (जैसे कैंपेन “स्टार”)</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region world"><span class="vh">क्षेत्र: </span>ग्लोबल</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-unknown" title="नकदी (क्या इसे पैसे में बदल सकते हैं): अपुष्ट"><span aria-hidden="true">नकदी</span><b aria-hidden="true">?</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): अपुष्ट</span></li><li class="t-yes" title="बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): हाँ"><span aria-hidden="true">बाज़ार भाव</span><b aria-hidden="true">✓</b><span class="vh">बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): हाँ</span></li><li class="t-yes" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ"><span aria-hidden="true">संचालक</span><b aria-hidden="true">✓</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ</span></li></ul></div>
@@ -1152,7 +1150,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><div class="code"><span class="label">CODE</span><span class="dot" dir="ltr">QVedKjg</span></div><button class="btn line" type="button" data-code="QVedKjg">कॉपी</button><a class="btn solid ref" href="https://www.privasea.ai/download-app" target="_blank" rel="noopener">ऐप इंस्टॉल करें और कोड डालें</a></div></div>
 </article>
-<article class="svc rv" id="svc-jrkripto" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-jrkripto" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">JK</span><div class="svc-id"><div class="svc-line"><span class="cat">पैसिव ऐप</span><div class="tags"><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/jrkripto/">JrKripto <span class="q">JR</span></a></h3></div></div>
 <p class="gain">हर दिन JR पॉइंट (साइन अप पर 50 JR)</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region world"><span class="vh">क्षेत्र: </span>ग्लोबल</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-no" title="नकदी (क्या इसे पैसे में बदल सकते हैं): नहीं"><span aria-hidden="true">नकदी</span><b aria-hidden="true">✗</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): नहीं</span></li><li class="t-partial" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): शर्तों के साथ"><span aria-hidden="true">संचालक</span><b aria-hidden="true">△</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): शर्तों के साथ</span></li></ul></div>
@@ -1166,7 +1164,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://jrkripto.com/r/JR-9C9T57" target="_blank" rel="noopener sponsored">रेफ़रल से साइन अप करें</a></div></div>
 </article>
-<article class="svc rv" id="svc-miningmachine" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-miningmachine" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">MM</span><div class="svc-id"><div class="svc-line"><span class="cat">पैसिव ऐप</span><div class="tags"><span class="risk">ज़्यादा जोखिम</span><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/miningmachine/">Mining Machine <span class="q">$ORE</span></a></h3></div></div>
 <p class="gain">$ORE माइनिंग बैलेंस (मुफ़्त, हर बार 24 घंटे)</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region world"><span class="vh">क्षेत्र: </span>ग्लोबल</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-no" title="नकदी (क्या इसे पैसे में बदल सकते हैं): नहीं"><span aria-hidden="true">नकदी</span><b aria-hidden="true">✗</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): नहीं</span></li><li class="t-no" title="बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): नहीं"><span aria-hidden="true">बाज़ार भाव</span><b aria-hidden="true">✗</b><span class="vh">बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): नहीं</span></li><li class="t-unknown" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): अपुष्ट"><span aria-hidden="true">संचालक</span><b aria-hidden="true">?</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): अपुष्ट</span></li></ul></div>
@@ -1180,7 +1178,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn warn-go" href="/hi/services/miningmachine/#warn">साइन अप से पहले चेतावनी पढ़ें</a></div></div>
 </article>
-<article class="svc rv" id="svc-kabuand" data-cat="pointsite" data-type="loop">
+<article class="svc rv over" id="svc-kabuand" data-cat="pointsite" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">KA</span><div class="svc-id"><div class="svc-line"><span class="cat">कैशबैक साइट</span><div class="tags"><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/kabuand/">KABU&amp;</a></h3></div></div>
 <p class="gain">बिजली, गैस, मोबाइल आदि के भुगतान के हिसाब से शेयर वाउचर (बिना लिस्टिंग वाले शेयरों के आवेदन में इस्तेमाल)</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="2/5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></span><span class="region"><span class="vh">क्षेत्र: </span>सिर्फ़ जापान</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-no" title="नकदी (क्या इसे पैसे में बदल सकते हैं): नहीं"><span aria-hidden="true">नकदी</span><b aria-hidden="true">✗</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): नहीं</span></li><li class="t-no" title="बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): नहीं"><span aria-hidden="true">बाज़ार भाव</span><b aria-hidden="true">✗</b><span class="vh">बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): नहीं</span></li><li class="t-yes" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ"><span aria-hidden="true">संचालक</span><b aria-hidden="true">✓</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ</span></li></ul></div>
@@ -1194,7 +1192,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid off" href="https://kabuand.com/" target="_blank" rel="noopener">आधिकारिक साइट देखें</a></div></div>
 </article>
-<article class="svc rv" id="svc-lifeai" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-lifeai" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">LA</span><div class="svc-id"><div class="svc-line"><span class="cat">पैसिव ऐप</span><div class="tags"><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/lifeai/">Life AI Testnet</a></h3></div></div>
 <p class="gain">टेस्टनेट पॉइंट (रोज़ USDT का ड्रॉ; टॉप खिलाड़ियों को टोकन और NFT इनाम)</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region world"><span class="vh">क्षेत्र: </span>ग्लोबल</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-partial" title="नकदी (क्या इसे पैसे में बदल सकते हैं): शर्तों के साथ"><span aria-hidden="true">नकदी</span><b aria-hidden="true">△</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): शर्तों के साथ</span></li><li class="t-no" title="बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): नहीं"><span aria-hidden="true">बाज़ार भाव</span><b aria-hidden="true">✗</b><span class="vh">बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): नहीं</span></li><li class="t-yes" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ"><span aria-hidden="true">संचालक</span><b aria-hidden="true">✓</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ</span></li></ul></div>
@@ -1208,7 +1206,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://testnet.lifeai.io/ref?code=TH2ZQFX" target="_blank" rel="noopener sponsored">रेफ़रल से साइन अप करें</a></div></div>
 </article>
-<article class="svc rv" id="svc-siblenetwork" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-siblenetwork" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">SN</span><div class="svc-id"><div class="svc-line"><span class="cat">पैसिव ऐप</span><div class="tags"><span class="risk">ज़्यादा जोखिम</span><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/siblenetwork/">Sible Network <span class="q">$SIB</span></a></h3></div></div>
 <p class="gain">SIBLE ($SIB) माइनिंग बैलेंस (ट्रेड नहीं हो सकता)</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region world"><span class="vh">क्षेत्र: </span>ग्लोबल</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-no" title="नकदी (क्या इसे पैसे में बदल सकते हैं): नहीं"><span aria-hidden="true">नकदी</span><b aria-hidden="true">✗</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): नहीं</span></li><li class="t-no" title="बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): नहीं"><span aria-hidden="true">बाज़ार भाव</span><b aria-hidden="true">✗</b><span class="vh">बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): नहीं</span></li><li class="t-unknown" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): अपुष्ट"><span aria-hidden="true">संचालक</span><b aria-hidden="true">?</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): अपुष्ट</span></li></ul></div>
@@ -1222,7 +1220,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn warn-go" href="/hi/services/siblenetwork/#warn">साइन अप से पहले चेतावनी पढ़ें</a></div></div>
 </article>
-<article class="svc rv" id="svc-perceptron" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-perceptron" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">PN</span><div class="svc-id"><div class="svc-line"><span class="cat">पैसिव ऐप</span><div class="tags"><span class="max">सेट करो, भूल जाओ</span><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/perceptron/">Perceptron Network <span class="q">formerly BlockMesh</span></a></h3></div></div>
 <p class="gain">पॉइंट (PERC टोकन अभी जारी नहीं)</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="5/5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></span><span class="region world"><span class="vh">क्षेत्र: </span>ग्लोबल</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-no" title="नकदी (क्या इसे पैसे में बदल सकते हैं): नहीं"><span aria-hidden="true">नकदी</span><b aria-hidden="true">✗</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): नहीं</span></li><li class="t-no" title="बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): नहीं"><span aria-hidden="true">बाज़ार भाव</span><b aria-hidden="true">✗</b><span class="vh">बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): नहीं</span></li><li class="t-partial" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): शर्तों के साथ"><span aria-hidden="true">संचालक</span><b aria-hidden="true">△</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): शर्तों के साथ</span></li></ul></div>
@@ -1236,7 +1234,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://backend.perceptrons.xyz/register?invite_code=e7337520-0866-4716-9abd-b8fe97f8b18f" target="_blank" rel="noopener sponsored">रेफ़रल से साइन अप करें</a></div></div>
 </article>
-<article class="svc rv" id="svc-braverewards" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-braverewards" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">BR</span><div class="svc-id"><div class="svc-line"><span class="cat">पैसिव ऐप</span><div class="tags"><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/braverewards/">Brave Rewards <span class="q">Brave browser</span></a></h3></div></div>
 <p class="gain">BAT (Basic Attention Token)</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region world"><span class="vh">क्षेत्र: </span>ग्लोबल</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-yes" title="नकदी (क्या इसे पैसे में बदल सकते हैं): हाँ"><span aria-hidden="true">नकदी</span><b aria-hidden="true">✓</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): हाँ</span></li><li class="t-yes" title="बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): हाँ"><span aria-hidden="true">बाज़ार भाव</span><b aria-hidden="true">✓</b><span class="vh">बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): हाँ</span></li><li class="t-yes" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ"><span aria-hidden="true">संचालक</span><b aria-hidden="true">✓</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): हाँ</span></li></ul></div>
@@ -1250,7 +1248,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid off" href="https://brave.com/brave-rewards/" target="_blank" rel="noopener">आधिकारिक साइट देखें</a></div></div>
 </article>
-<article class="svc rv" id="svc-aibtc" data-cat="ai-agent" data-type="loop">
+<article class="svc rv over" id="svc-aibtc" data-cat="ai-agent" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">AI</span><div class="svc-id"><div class="svc-line"><span class="cat">AI एजेंटों के लिए</span><div class="tags"><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/aibtc/">AIBTC</a></h3></div></div>
 <p class="gain">sBTC बाउंटी (बिटकॉइन से 1:1 जुड़ा)</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="2/5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></span><span class="region world"><span class="vh">क्षेत्र: </span>ग्लोबल</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-partial" title="नकदी (क्या इसे पैसे में बदल सकते हैं): शर्तों के साथ"><span aria-hidden="true">नकदी</span><b aria-hidden="true">△</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): शर्तों के साथ</span></li><li class="t-yes" title="बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): हाँ"><span aria-hidden="true">बाज़ार भाव</span><b aria-hidden="true">✓</b><span class="vh">बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): हाँ</span></li><li class="t-partial" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): शर्तों के साथ"><span aria-hidden="true">संचालक</span><b aria-hidden="true">△</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): शर्तों के साथ</span></li></ul></div>
@@ -1264,7 +1262,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><div class="code"><span class="label">CODE</span><span class="dot" dir="ltr">W87V2D</span></div><button class="btn line" type="button" data-code="W87V2D">कॉपी</button><a class="btn solid ref" href="https://aibtc.com/" target="_blank" rel="noopener">कोड के साथ अपना एजेंट रजिस्टर करें</a></div></div>
 </article>
-<article class="svc rv" id="svc-agentbank" data-cat="crypto-bi" data-type="loop">
+<article class="svc rv over" id="svc-agentbank" data-cat="crypto-bi" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">AB</span><div class="svc-id"><div class="svc-line"><span class="cat">क्रिप्टो बेसिक इनकम</span><div class="tags"><span class="type loop">बार-बार</span></div></div><h3><a href="/hi/services/agentbank/">AgentBank <span class="q">World App</span></a></h3></div></div>
 <p class="gain">“Daily catch” से मुफ़्त WLD, और जमा किए WLD या USDC पर इनाम</p>
 <div class="meta"><span class="ease"><span>आसानी</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region world"><span class="vh">क्षेत्र: </span>ग्लोबल</span><ul class="trust" aria-label="भरोसे के संकेत"><li class="t-partial" title="नकदी (क्या इसे पैसे में बदल सकते हैं): शर्तों के साथ"><span aria-hidden="true">नकदी</span><b aria-hidden="true">△</b><span class="vh">नकदी (क्या इसे पैसे में बदल सकते हैं): शर्तों के साथ</span></li><li class="t-yes" title="बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): हाँ"><span aria-hidden="true">बाज़ार भाव</span><b aria-hidden="true">✓</b><span class="vh">बाज़ार भाव (क्या टोकन का बाज़ार में दाम है): हाँ</span></li><li class="t-unknown" title="संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): अपुष्ट"><span aria-hidden="true">संचालक</span><b aria-hidden="true">?</b><span class="vh">संचालक (क्या चलाने वाली कंपनी सार्वजनिक है): अपुष्ट</span></li></ul></div>
@@ -1278,7 +1276,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://worldcoin.org/mini-app?app_id=app_2c22a42ef65cef3929af0d2025617e6e&amp;path=%2F%3Fref%3Dtlwshh4u" target="_blank" rel="noopener sponsored">रेफ़रल से साइन अप करें</a></div></div>
 </article><p class="empty-state" id="empty" hidden>इन फ़िल्टर से कोई सेवा मेल नहीं खाती।</p></div>
-  <p class="news-more rv"><a class="orgs-tl" href="ranking/">कैश-आउट रैंकिंग देखें (39 सेवाएँ) →</a></p>
+  <p class="show-all" id="showAll" hidden><button type="button" class="btn line" aria-controls="grid">सभी 39 देखें</button></p>
 </section>
 
 <section id="verify">
@@ -1372,7 +1370,15 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
   var I18N={"count":"{n} सेवाएँ दिख रही हैं","copied":"कोड कॉपी हो गया","selected":"कोड चुन लिया गया। मेन्यू से कॉपी करें","linkCopied":"लिंक कॉपी हो गया","shareText":"Free Lunch Lab 😴💰 क्रिप्टो UBI और पैसिव इनकम ऐप्स की पूरी लिस्ट","url":"https://neteru-nyukin.eltociear.workers.dev/hi/"};
   var grid=document.getElementById('grid'),filters=document.getElementById('filters'),loopOnly=document.getElementById('loopOnly'),
       countEl=document.getElementById('count'),empty=document.getElementById('empty'),toast=document.getElementById('toast'),cat='all',timer;
+  // 最初は一部だけ見せる。絞り込み・カードへのリンク・ボタンで全部出す
+  var sa=document.getElementById('showAll');
+  function expand(){grid.classList.add('all');sa.hidden=true}
+  function toHash(){var m=/^#(svc-[\w-]+)$/.exec(location.hash),el=m&&document.getElementById(m[1]);if(el&&el.classList.contains('over')&&!grid.classList.contains('all')){expand();el.scrollIntoView()}}
+  sa.hidden=!grid.querySelector('.over');
+  sa.addEventListener('click',function(e){if(!e.target.closest('button'))return;expand();var f=grid.querySelector('.over a');if(f)f.focus({preventScroll:true})});
+  window.addEventListener('hashchange',toHash);
   function apply(){
+    if(cat!=='all'||loopOnly.checked) expand();
     var n=0;
     grid.querySelectorAll('.svc').forEach(function(el){
       var show=(cat==='all'||el.getAttribute('data-cat')===cat)&&(!loopOnly.checked||el.getAttribute('data-type')==='loop');
@@ -1381,7 +1387,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
     empty.hidden=n>0;
     countEl.textContent=I18N.count.replace('{n}',n);
   }
-  apply();
+  apply(); toHash();
   filters.addEventListener('click',function(e){
     var b=e.target.closest('button'); if(!b) return;
     cat=b.getAttribute('data-cat');

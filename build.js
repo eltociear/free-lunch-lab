@@ -856,11 +856,12 @@ function mono(s, name) {
   return caps.length >= 2 ? caps.slice(0, 2) : name.replace(/[^A-Za-z]/g, '').slice(0, 2);
 }
 
-function card(s, lang) {
+const HOME_FIRST = 9; // トップの一覧で最初に見せる件数（残りは「すべて見る」で出す）
+function card(s, lang, i = 0) {
   const L = T[lang];
   const d = s[lang] || s.en;
   const name = lang === 'ja' ? s.name : s.nameEn || s.name;
-  return `<article class="svc rv" id="svc-${s.id}" data-cat="${s.cat}" data-type="${s.type}">
+  return `<article class="svc rv${i >= HOME_FIRST ? ' over' : ''}" id="svc-${s.id}" data-cat="${s.cat}" data-type="${s.type}">
 <div class="svc-top">${ava(s, name)}<div class="svc-id"><div class="svc-line"><span class="cat">${esc(CATS[lang][s.cat])}</span>${tags(s, L, lang)}</div><h3><a href="${svcPath(lang, s)}">${nameHtml(name)}</a></h3></div></div>
 <p class="gain">${esc(d.gain)}</p>
 ${meta(s, lang)}
@@ -1141,7 +1142,15 @@ function clientScript(lang) {
   var I18N=${JSON.stringify(i18n)};
   var grid=document.getElementById('grid'),filters=document.getElementById('filters'),loopOnly=document.getElementById('loopOnly'),
       countEl=document.getElementById('count'),empty=document.getElementById('empty'),toast=document.getElementById('toast'),cat='all',timer;
+  // 最初は一部だけ見せる。絞り込み・カードへのリンク・ボタンで全部出す
+  var sa=document.getElementById('showAll');
+  function expand(){grid.classList.add('all');sa.hidden=true}
+  function toHash(){var m=/^#(svc-[\\w-]+)$/.exec(location.hash),el=m&&document.getElementById(m[1]);if(el&&el.classList.contains('over')&&!grid.classList.contains('all')){expand();el.scrollIntoView()}}
+  sa.hidden=!grid.querySelector('.over');
+  sa.addEventListener('click',function(e){if(!e.target.closest('button'))return;expand();var f=grid.querySelector('.over a');if(f)f.focus({preventScroll:true})});
+  window.addEventListener('hashchange',toHash);
   function apply(){
+    if(cat!=='all'||loopOnly.checked) expand();
     var n=0;
     grid.querySelectorAll('.svc').forEach(function(el){
       var show=(cat==='all'||el.getAttribute('data-cat')===cat)&&(!loopOnly.checked||el.getAttribute('data-type')==='loop');
@@ -1150,7 +1159,7 @@ function clientScript(lang) {
     empty.hidden=n>0;
     countEl.textContent=I18N.count.replace('{n}',n);
   }
-  apply();
+  apply(); toHash();
   filters.addEventListener('click',function(e){
     var b=e.target.closest('button'); if(!b) return;
     cat=b.getAttribute('data-cat');
@@ -1279,7 +1288,7 @@ for (const lang of LANGS) {
     langMenu: langMenu(lang, urlPath) + MENU_JS,
     navMenu: navMenu(lang, urlPath(lang)),
     filters: filters(lang),
-    cards: live.map(s => card(s, lang)).join('\n'),
+    cards: live.map((s, i) => card(s, lang, i)).join('\n'),
     count: esc(L.count.replace('{n}', live.length)),
     statAll: live.length,
     statLoop: live.filter(s => s.type === 'loop').length,
@@ -1300,10 +1309,10 @@ for (const lang of LANGS) {
     quizCard: qzCard(lang, 'home-quiz'),
     homeEntry: homeEntry(lang),
     homeNow: homeNow(lang),
-    homeTools: `<nav class="hq" aria-label="${esc(L.hqLabel)}"><a href="calc/countries/?s=home-top-countries">${esc(cfill(L.footCountries, { n: CALC_WORLD.length }))}</a><a href="calc/household/?s=home-top-hh">${esc(L.hqHh)}</a><a href="shindan/?s=home-top-quiz">${esc(L.shindanTitle)}</a><a href="pilots/us/?s=home-top-pilots">${esc(L.hqUs)}</a></nav>`,
+    cta2: lang === 'ja' ? `guides/${JB.id}/?s=home-cta-ben` : 'calc/countries/?s=home-cta-calc',
+    showAll: esc(L.showAll.replace('{n}', live.length)),
     rankHome: `<p class="news-more rv"><a class="orgs-tl" href="ranking/">${esc(L.rankHome.replace('{n}', live.length))} →</a></p>`,
     calcIdxHome: esc(L.calcIdxLink.replace('{n}', CALC_WORLD.length)),
-    mapHome: esc(L.mapLink),
     usHome: esc(L.usH1.replace('{n}', US_TL.length)),
     footCountries: esc(L.footCountries.replace('{n}', CALC_WORLD.length)),
     script: clientScript(lang),
@@ -1995,7 +2004,7 @@ ${langs.includes(DEFAULT_LANG) ? `<link rel="alternate" hreflang="x-default" hre
 <body>
 <div class="bar">
   <div class="bar-in">
-    <a class="brand" href="${home}">${L.brand}${L.brandSub ? `<small dir="auto">${esc(L.brandSub)}</small>` : ''}</a>
+    <a class="brand" href="${home}"><bdi dir="ltr">${L.brand}</bdi>${L.brandSub ? `<small dir="auto">${esc(L.brandSub)}</small>` : ''}</a>
     ${navMenu(lang, pathFor(lang))}
     ${langMenu(lang, pathFor, langs)}${MENU_JS}
   </div>

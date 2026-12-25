@@ -93,11 +93,6 @@ html[lang="hi"] .label,html[lang="hi"] .cat,html[lang="ar"] .label,html[lang="ar
 .lede b{color:var(--ink)}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 /* ヒーローのボタンの下の道具の札: 国の比較・わが家の計算機・診断・アメリカの実験の一覧（よく見られるページを最初の画面に） */
-.hq{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;max-width:36em}
-.hq a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid color-mix(in srgb,var(--gold) 45%,var(--line));background:color-mix(in srgb,var(--gold) 8%,transparent);color:var(--ink);font-weight:700;font-size:.9rem;line-height:1.3;text-decoration:none}
-.hq a:hover{border-color:var(--gold)}
-.qz-home{margin-top:10px;display:flex;flex-wrap:wrap;gap:0 20px}
-.qz-home a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:.95rem;color:var(--gold);text-underline-offset:4px}
 /* ヒーローの下の入口: 国の費用・わが家の計算機・新しいエッセイ */
 .now{width:fit-content;max-width:100%;position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;margin-top:12px;padding:2px 16px;border-radius:12px;border:1px solid color-mix(in srgb,var(--gold) 45%,var(--line));background:color-mix(in srgb,var(--surface) 88%,transparent)}
 .now b{flex:none;font-size:.8125rem;color:var(--gold)}
@@ -229,6 +224,11 @@ section{padding-block:clamp(60px,8vw,100px) 0}
 .gain{font-family:var(--f-body);font-weight:700;font-size:1.4rem;line-height:1.4;color:var(--pos);overflow-wrap:break-word}
 html[lang="ja"] .gain,html[lang="en"] .gain{font-family:var(--f-dot);font-weight:400;font-size:1.5rem}
 /* 一覧のカードは短く: アイコン・名前・もらえるもの・目安・ボタンだけ。説明・条件・注意は「くわしく」の中（details） */
+/* 一覧は最初の分だけ見せる（JavaScript があるときだけ。HTML には全部ある） */
+.js .grid:not(.all) .over{display:none}
+.show-all{margin-top:16px;text-align:center}
+.show-all .btn{min-height:48px;padding-inline:28px}
+.picks+.qzc{margin-top:20px}
 .grid .svc{gap:8px;padding:12px 14px}
 .grid .svc .ava{width:42px;height:42px;border-radius:12px;font-size:.95rem}
 .grid .svc .svc-top{gap:12px;align-items:center}
@@ -530,7 +530,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
   .foot>span:first-child,.foot>span:last-child{grid-column:1/-1;padding-block:8px}
   .horizon{height:110px}
   .picks{grid-template-columns:1fr}
-  .moon{width:76px;height:76px;top:330px;inset-inline-end:4px;opacity:.85}
+  .moon{width:48px;height:48px;top:238px;inset-inline-end:4px;opacity:.85}
   /* 動かない寝息はスマホだと見出しの上の文字に重なるので出さない */
   .zzz{display:none}
   .ledger table{min-width:300px}
@@ -544,7 +544,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 
 <div class="bar">
   <div class="bar-in">
-    <a class="brand" href="#top">{{t.brand}}{{brandSub}}</a>
+    <a class="brand" href="#top"><bdi dir="ltr">{{t.brand}}</bdi>{{brandSub}}</a>
     {{navMenu}}
     {{langMenu}}
   </div>
@@ -565,11 +565,8 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
     <p class="lede">{{t.lede}}</p>
     <div class="cta">
       <a class="btn solid" href="#list">{{t.ctaList}}</a>
-      <a class="btn line" href="#how">{{t.ctaHow}}</a>
+      <a class="btn line" href="{{cta2}}">{{t.ctaHow}}</a>
     </div>
-    {{homeTools}}
-    {{quizCard}}
-    <p class="qz-home"><a href="calc/">{{t.calcHome}} →</a><a href="calc/map/">{{mapHome}} →</a></p>
     <div class="stats">
       <div><span class="dot">{{statAll}}</span><span>{{t.statAll}}</span></div>
       <div><span class="dot">{{statLoop}}</span><span>{{t.statLoop}}</span></div>
@@ -610,6 +607,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
   <div class="sec-head rv"><p class="eyebrow"><span class="dot">23:00</span>{{t.ebPicks}}</p><h2>{{t.picksH}}</h2></div>
   <p class="intro">{{t.picksSub}}</p>
   <div class="picks">{{picks}}</div>
+  {{quizCard}}
   {{rankHome}}
 </section>
 
@@ -627,7 +625,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
   </div>
   <p class="count" id="count" aria-live="polite">{{count}}</p>
   <div class="grid" id="grid">{{cards}}<p class="empty-state" id="empty" hidden>{{t.none}}</p></div>
-  {{rankHome}}
+  <p class="show-all" id="showAll" hidden><button type="button" class="btn line" aria-controls="grid">{{showAll}}</button></p>
 </section>
 
 <section id="verify">

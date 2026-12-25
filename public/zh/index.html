@@ -379,11 +379,6 @@ html[lang="hi"] .label,html[lang="hi"] .cat,html[lang="ar"] .label,html[lang="ar
 .lede b{color:var(--ink)}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 /* ヒーローのボタンの下の道具の札: 国の比較・わが家の計算機・診断・アメリカの実験の一覧（よく見られるページを最初の画面に） */
-.hq{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;max-width:36em}
-.hq a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid color-mix(in srgb,var(--gold) 45%,var(--line));background:color-mix(in srgb,var(--gold) 8%,transparent);color:var(--ink);font-weight:700;font-size:.9rem;line-height:1.3;text-decoration:none}
-.hq a:hover{border-color:var(--gold)}
-.qz-home{margin-top:10px;display:flex;flex-wrap:wrap;gap:0 20px}
-.qz-home a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:.95rem;color:var(--gold);text-underline-offset:4px}
 /* ヒーローの下の入口: 国の費用・わが家の計算機・新しいエッセイ */
 .now{width:fit-content;max-width:100%;position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;margin-top:12px;padding:2px 16px;border-radius:12px;border:1px solid color-mix(in srgb,var(--gold) 45%,var(--line));background:color-mix(in srgb,var(--surface) 88%,transparent)}
 .now b{flex:none;font-size:.8125rem;color:var(--gold)}
@@ -515,6 +510,11 @@ section{padding-block:clamp(60px,8vw,100px) 0}
 .gain{font-family:var(--f-body);font-weight:700;font-size:1.4rem;line-height:1.4;color:var(--pos);overflow-wrap:break-word}
 html[lang="ja"] .gain,html[lang="en"] .gain{font-family:var(--f-dot);font-weight:400;font-size:1.5rem}
 /* 一覧のカードは短く: アイコン・名前・もらえるもの・目安・ボタンだけ。説明・条件・注意は「くわしく」の中（details） */
+/* 一覧は最初の分だけ見せる（JavaScript があるときだけ。HTML には全部ある） */
+.js .grid:not(.all) .over{display:none}
+.show-all{margin-top:16px;text-align:center}
+.show-all .btn{min-height:48px;padding-inline:28px}
+.picks+.qzc{margin-top:20px}
 .grid .svc{gap:8px;padding:12px 14px}
 .grid .svc .ava{width:42px;height:42px;border-radius:12px;font-size:.95rem}
 .grid .svc .svc-top{gap:12px;align-items:center}
@@ -816,7 +816,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
   .foot>span:first-child,.foot>span:last-child{grid-column:1/-1;padding-block:8px}
   .horizon{height:110px}
   .picks{grid-template-columns:1fr}
-  .moon{width:76px;height:76px;top:330px;inset-inline-end:4px;opacity:.85}
+  .moon{width:48px;height:48px;top:238px;inset-inline-end:4px;opacity:.85}
   /* 動かない寝息はスマホだと見出しの上の文字に重なるので出さない */
   .zzz{display:none}
   .ledger table{min-width:300px}
@@ -831,7 +831,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 <body>
 <div class="bar">
   <div class="bar-in">
-    <a class="brand" href="#top">Free Lunch <span>Lab</span><small dir="auto">免费午餐研究所</small></a>
+    <a class="brand" href="#top"><bdi dir="ltr">Free Lunch <span>Lab</span></bdi><small dir="auto">免费午餐研究所</small></a>
     <nav class="nav" aria-label="菜单"><a href="/zh/guides/japan-benefits-2026/?s=nav-ben">日本给付金</a><a href="/zh/calc/?s=nav-calc">计算器</a><a href="/zh/ai/?s=nav-ai">AI</a><a href="/zh/essays/?s=nav-essays">随笔</a><a href="#list">应用列表</a><a href="#faq">常见问题</a></nav><details class="lm hm"><summary>菜单</summary><nav class="lang" aria-label="菜单"><a href="/zh/guides/japan-benefits-2026/?s=nav-ben">日本给付金</a><a href="/zh/calc/?s=nav-calc">计算器</a><a href="/zh/ai/?s=nav-ai">AI</a><a href="/zh/essays/?s=nav-essays">随笔</a><a href="#list">应用列表</a><a href="#faq">常见问题</a></nav></details>
     <details class="lm"><summary><svg class="globe" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm-9 9h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z"/></svg><span class="vh">语言: </span><span class="lm-name">中文</span></summary><div class="lang" role="group" aria-label="语言"><a href="/" hreflang="en" lang="en">English</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/zh/" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">中文</a><a href="/hi/" hreflang="hi" lang="hi">हिन्दी</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/ar/" hreflang="ar" lang="ar" dir="rtl">العربية</a></div></details><script>(function(){function close(f,k){document.querySelectorAll('details.lm[open]').forEach(function(d){if(d===k)return;d.removeAttribute('open');if(f)d.querySelector('summary').focus()})}document.addEventListener('click',function(e){var a=e.target.closest('.hm a');close(false,a?null:e.target.closest('details.lm'))});document.addEventListener('keydown',function(e){if(e.key==='Escape')close(true)})})()</script>
   </div>
@@ -846,17 +846,14 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 
 <header class="hero" id="top">
   <div>
-    <p class="label">只要存在就能领钱的应用与项目</p>
+    <p class="label">基本收入、补贴与能领钱的应用</p>
     <p class="tagline">天下竟然有免费的午餐。</p>
-    <h1>注册一次，<br>躺着也能<br><em>到账</em>。</h1>
-    <p class="lede">收录<b>只要存在</b>就能领钱或代币的基本收入型应用与项目（也有少量积分应用）。目前大多需要验证你是真人，但也开始收录<a href="essays/ai-agent-basic-income/">面向 AI 智能体的机制</a>了。每个都注明<b>风险和兑现的实际情况</b>。部分为推荐链接。</p>
+    <h1>能领的<em>钱</em>，<br>在这里查。</h1>
+    <p class="lede">各国<b>基本收入</b>计算器、试点与补贴的新闻，以及<b>只要存在就能领钱的应用</b>。每个应用都写明<b>风险和兑现的实际情况</b>。部分为推荐链接。</p>
     <div class="cta">
-      <a class="btn solid" href="#list">查看服务</a>
-      <a class="btn line" href="#how">使用方法</a>
+      <a class="btn solid" href="#list">查看能领钱的应用</a>
+      <a class="btn line" href="calc/countries/?s=home-cta-calc">计算基本收入</a>
     </div>
-    <nav class="hq" aria-label="工具"><a href="calc/countries/?s=home-top-countries">211个国家和地区的费用</a><a href="calc/household/?s=home-top-hh">我家基本收入计算器</a><a href="shindan/?s=home-top-quiz">免费午餐测试</a><a href="pilots/us/?s=home-top-pilots">美国试点一览</a></nav>
-    <div class="qzc"><div class="qzc-t"><p class="qzc-e">免费午餐测试</p><p class="qzc-q">你是哪一型？</p><p class="qzc-s">5 个问题，30 秒，无需注册</p></div><a class="btn solid" href="/zh/shindan/?s=home-quiz">开始测试</a></div>
-    <p class="qz-home"><a href="calc/">发放基本收入要花多少钱？试试计算器 →</a><a href="calc/map/">世界地图：费用与税收之比 →</a></p>
     <div class="stats">
       <div><span class="dot">39</span><span>收录服务</span></div>
       <div><span class="dot">37</span><span>持续到账</span></div>
@@ -916,6 +913,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 <a class="btn solid ref" href="https://swcapp.com/i/mover77273393923" target="_blank" rel="noopener sponsored">通过推荐链接注册</a>
 <a class="more" href="#svc-sweatcoin">查看详情 ↓</a>
 </article></div>
+  <div class="qzc"><div class="qzc-t"><p class="qzc-e">免费午餐测试</p><p class="qzc-q">你是哪一型？</p><p class="qzc-s">5 个问题，30 秒，无需注册</p></div><a class="btn solid" href="/zh/shindan/?s=home-quiz">开始测试</a></div>
   <p class="news-more rv"><a class="orgs-tl" href="ranking/">查看提现难易排行（39个服务） →</a></p>
 </section>
 
@@ -1058,7 +1056,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://app.grass.io/register?referralCode=97_MD5PEysoBbJ7" target="_blank" rel="noopener sponsored">通过推荐链接注册</a></div></div>
 </article>
-<article class="svc rv" id="svc-honeygain" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-honeygain" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">Hg</span><div class="svc-id"><div class="svc-line"><span class="cat">躺赚应用</span><div class="tags"><span class="max">最省心</span><span class="type loop">持续</span></div></div><h3><a href="/zh/services/honeygain/">Honeygain</a></h3></div></div>
 <p class="gain">按共享流量获得现金</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="5/5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></span><span class="region world"><span class="vh">地区: </span>全球</span><ul class="trust" aria-label="可信度参考"><li class="t-yes" title="变现（能否换成现金）：有"><span aria-hidden="true">变现</span><b aria-hidden="true">✓</b><span class="vh">变现（能否换成现金）：有</span></li><li class="t-yes" title="运营方公开（是否公开运营公司）：有"><span aria-hidden="true">运营方</span><b aria-hidden="true">✓</b><span class="vh">运营方公开（是否公开运营公司）：有</span></li></ul></div>
@@ -1072,7 +1070,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://join.honeygain.com/ELTOCD89E5" target="_blank" rel="noopener sponsored">通过推荐链接注册</a></div></div>
 </article>
-<article class="svc rv" id="svc-pawns" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-pawns" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">Pa</span><div class="svc-id"><div class="svc-line"><span class="cat">躺赚应用</span><div class="tags"><span class="type loop">持续</span></div></div><h3><a href="/zh/services/pawns/">Pawns.app</a></h3></div></div>
 <p class="gain">按共享流量获得现金</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="4/5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></span><span class="region world"><span class="vh">地区: </span>全球</span><ul class="trust" aria-label="可信度参考"><li class="t-yes" title="变现（能否换成现金）：有"><span aria-hidden="true">变现</span><b aria-hidden="true">✓</b><span class="vh">变现（能否换成现金）：有</span></li><li class="t-yes" title="运营方公开（是否公开运营公司）：有"><span aria-hidden="true">运营方</span><b aria-hidden="true">✓</b><span class="vh">运营方公开（是否公开运营公司）：有</span></li></ul></div>
@@ -1086,7 +1084,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://pawns.app/?r=20659471" target="_blank" rel="noopener sponsored">通过推荐链接注册</a></div></div>
 </article>
-<article class="svc rv" id="svc-pinetwork" data-cat="crypto-bi" data-type="loop">
+<article class="svc rv over" id="svc-pinetwork" data-cat="crypto-bi" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">Pi</span><div class="svc-id"><div class="svc-line"><span class="cat">加密货币基本收入</span><div class="tags"><span class="type loop">持续</span></div></div><h3><a href="/zh/services/pinetwork/">Pi Network</a></h3></div></div>
 <p class="gain">每天获得 PI</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region world"><span class="vh">地区: </span>全球</span><ul class="trust" aria-label="可信度参考"><li class="t-partial" title="变现（能否换成现金）：有条件"><span aria-hidden="true">变现</span><b aria-hidden="true">△</b><span class="vh">变现（能否换成现金）：有条件</span></li><li class="t-yes" title="市价（代币是否有市场价格）：有"><span aria-hidden="true">市价</span><b aria-hidden="true">✓</b><span class="vh">市价（代币是否有市场价格）：有</span></li><li class="t-yes" title="运营方公开（是否公开运营公司）：有"><span aria-hidden="true">运营方</span><b aria-hidden="true">✓</b><span class="vh">运营方公开（是否公开运营公司）：有</span></li></ul></div>
@@ -1100,7 +1098,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://minepi.com/eltociear" target="_blank" rel="noopener sponsored">通过推荐链接注册</a></div></div>
 </article>
-<article class="svc rv" id="svc-deltakim" data-cat="crypto-bi" data-type="loop">
+<article class="svc rv over" id="svc-deltakim" data-cat="crypto-bi" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">DK</span><div class="svc-id"><div class="svc-line"><span class="cat">加密货币基本收入</span><div class="tags"><span class="type loop">持续</span></div></div><h3><a href="/zh/services/deltakim/">Delta Kim</a></h3></div></div>
 <p class="gain">每天获得 KIM</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region world"><span class="vh">地区: </span>全球</span><ul class="trust" aria-label="可信度参考"><li class="t-unknown" title="变现（能否换成现金）：未确认"><span aria-hidden="true">变现</span><b aria-hidden="true">?</b><span class="vh">变现（能否换成现金）：未确认</span></li><li class="t-no" title="市价（代币是否有市场价格）：无"><span aria-hidden="true">市价</span><b aria-hidden="true">✗</b><span class="vh">市价（代币是否有市场价格）：无</span></li><li class="t-unknown" title="运营方公开（是否公开运营公司）：未确认"><span aria-hidden="true">运营方</span><b aria-hidden="true">?</b><span class="vh">运营方公开（是否公开运营公司）：未确认</span></li></ul></div>
@@ -1114,7 +1112,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://www.delta.kim/?referrer=E7XK90P8N2AX9" target="_blank" rel="noopener sponsored">通过推荐链接注册</a></div></div>
 </article>
-<article class="svc rv" id="svc-interlink" data-cat="crypto-bi" data-type="loop">
+<article class="svc rv over" id="svc-interlink" data-cat="crypto-bi" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">IL</span><div class="svc-id"><div class="svc-line"><span class="cat">加密货币基本收入</span><div class="tags"><span class="type loop">持续</span></div></div><h3><a href="/zh/services/interlink/">InterLink</a></h3></div></div>
 <p class="gain">每天获得 ITLG 代币</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="2/5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></span><span class="region world"><span class="vh">地区: </span>全球</span><ul class="trust" aria-label="可信度参考"><li class="t-unknown" title="变现（能否换成现金）：未确认"><span aria-hidden="true">变现</span><b aria-hidden="true">?</b><span class="vh">变现（能否换成现金）：未确认</span></li><li class="t-unknown" title="市价（代币是否有市场价格）：未确认"><span aria-hidden="true">市价</span><b aria-hidden="true">?</b><span class="vh">市价（代币是否有市场价格）：未确认</span></li><li class="t-yes" title="运营方公开（是否公开运营公司）：有"><span aria-hidden="true">运营方</span><b aria-hidden="true">✓</b><span class="vh">运营方公开（是否公开运营公司）：有</span></li></ul></div>
@@ -1128,7 +1126,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://interlinklabs.ai/541682748130" target="_blank" rel="noopener sponsored">通过推荐链接注册</a></div></div>
 </article>
-<article class="svc rv" id="svc-meingrundeinkommen" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-meingrundeinkommen" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">MG</span><div class="svc-id"><div class="svc-line"><span class="cat">躺赚应用</span><div class="tags"><span class="type loop">持续</span></div></div><h3><a href="/zh/services/meingrundeinkommen/">Mein Grundeinkommen</a></h3></div></div>
 <p class="gain">中奖后每月 1,000 欧元，持续一年</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="4/5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></span><span class="region world"><span class="vh">地区: </span>全球</span><ul class="trust" aria-label="可信度参考"><li class="t-yes" title="变现（能否换成现金）：有"><span aria-hidden="true">变现</span><b aria-hidden="true">✓</b><span class="vh">变现（能否换成现金）：有</span></li><li class="t-yes" title="运营方公开（是否公开运营公司）：有"><span aria-hidden="true">运营方</span><b aria-hidden="true">✓</b><span class="vh">运营方公开（是否公开运营公司）：有</span></li></ul></div>
@@ -1142,7 +1140,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://meinbge.de/fuer-dich/4143ce95b90cf10386f4?utm_campaign=freundschaft" target="_blank" rel="noopener sponsored">通过推荐链接注册</a></div></div>
 </article>
-<article class="svc rv" id="svc-ubi4all" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-ubi4all" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">UB</span><div class="svc-id"><div class="svc-line"><span class="cat">躺赚应用</span><div class="tags"><span class="type loop">持续</span></div></div><h3><a href="/zh/services/ubi4all/">UBI4ALL</a></h3></div></div>
 <p class="gain">中奖后共得 9,600 欧元（在日本为每月 800 欧元，持续一年）</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="4/5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></span><span class="region world"><span class="vh">地区: </span>全球</span><ul class="trust" aria-label="可信度参考"><li class="t-yes" title="变现（能否换成现金）：有"><span aria-hidden="true">变现</span><b aria-hidden="true">✓</b><span class="vh">变现（能否换成现金）：有</span></li><li class="t-yes" title="运营方公开（是否公开运营公司）：有"><span aria-hidden="true">运营方</span><b aria-hidden="true">✓</b><span class="vh">运营方公开（是否公开运营公司）：有</span></li></ul></div>
@@ -1156,7 +1154,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid off" href="https://www.ubi4all.org/" target="_blank" rel="noopener">查看官方网站</a></div></div>
 </article>
-<article class="svc rv" id="svc-g1" data-cat="crypto-bi" data-type="loop">
+<article class="svc rv over" id="svc-g1" data-cat="crypto-bi" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">Ğ</span><div class="svc-id"><div class="svc-line"><span class="cat">加密货币基本收入</span><div class="tags"><span class="type loop">持续</span></div></div><h3><a href="/zh/services/g1/">Ğ1 <span class="q">June</span></a></h3></div></div>
 <p class="gain">成为成员后每天获得 Ğ1（全民红利）</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="1/5"><i class="on"></i><i></i><i></i><i></i><i></i></span></span><span class="region world"><span class="vh">地区: </span>全球</span><span class="region invite">仅限邀请</span><ul class="trust" aria-label="可信度参考"><li class="t-partial" title="变现（能否换成现金）：有条件"><span aria-hidden="true">变现</span><b aria-hidden="true">△</b><span class="vh">变现（能否换成现金）：有条件</span></li><li class="t-unknown" title="市价（代币是否有市场价格）：未确认"><span aria-hidden="true">市价</span><b aria-hidden="true">?</b><span class="vh">市价（代币是否有市场价格）：未确认</span></li><li class="t-yes" title="运营方公开（是否公开运营公司）：有"><span aria-hidden="true">运营方</span><b aria-hidden="true">✓</b><span class="vh">运营方公开（是否公开运营公司）：有</span></li></ul></div>
@@ -1170,7 +1168,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid off" href="https://duniter.org/g1/" target="_blank" rel="noopener">查看官方网站</a></div></div>
 </article>
-<article class="svc rv" id="svc-palai" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-palai" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">Pa</span><div class="svc-id"><div class="svc-line"><span class="cat">躺赚应用</span><div class="tags"><span class="type loop">持续</span></div></div><h3><a href="/zh/services/palai/">Palai</a></h3></div></div>
 <p class="gain">每天领取 Palai（¶）基本收入</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="4/5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></span><span class="region world"><span class="vh">地区: </span>全球</span><ul class="trust" aria-label="可信度参考"><li class="t-no" title="变现（能否换成现金）：无"><span aria-hidden="true">变现</span><b aria-hidden="true">✗</b><span class="vh">变现（能否换成现金）：无</span></li><li class="t-unknown" title="运营方公开（是否公开运营公司）：未确认"><span aria-hidden="true">运营方</span><b aria-hidden="true">?</b><span class="vh">运营方公开（是否公开运营公司）：未确认</span></li></ul></div>
@@ -1184,7 +1182,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://palai.org/en?referrer=eltociear%2B856536b6d-da3a-4f27-9bcf-8eef2ce05bc2" target="_blank" rel="noopener sponsored">通过推荐链接注册</a></div></div>
 </article>
-<article class="svc rv" id="svc-dotare" data-cat="crypto-bi" data-type="loop">
+<article class="svc rv over" id="svc-dotare" data-cat="crypto-bi" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">Do</span><div class="svc-id"><div class="svc-line"><span class="cat">加密货币基本收入</span><div class="tags"><span class="type loop">持续</span></div></div><h3><a href="/zh/services/dotare/">Dotare</a></h3></div></div>
 <p class="gain">入选受益人后每月 10 ADA，持续一年（2027 年度）</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="2/5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></span><span class="region world"><span class="vh">地区: </span>全球</span><ul class="trust" aria-label="可信度参考"><li class="t-yes" title="变现（能否换成现金）：有"><span aria-hidden="true">变现</span><b aria-hidden="true">✓</b><span class="vh">变现（能否换成现金）：有</span></li><li class="t-yes" title="市价（代币是否有市场价格）：有"><span aria-hidden="true">市价</span><b aria-hidden="true">✓</b><span class="vh">市价（代币是否有市场价格）：有</span></li><li class="t-yes" title="运营方公开（是否公开运营公司）：有"><span aria-hidden="true">运营方</span><b aria-hidden="true">✓</b><span class="vh">运营方公开（是否公开运营公司）：有</span></li></ul></div>
@@ -1198,7 +1196,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid off" href="https://dotare.io/" target="_blank" rel="noopener">查看官方网站</a></div></div>
 </article>
-<article class="svc rv" id="svc-oro" data-cat="crypto-bi" data-type="loop">
+<article class="svc rv over" id="svc-oro" data-cat="crypto-bi" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">OR</span><div class="svc-id"><div class="svc-line"><span class="cat">加密货币基本收入</span><div class="tags"><span class="type loop">持续</span></div></div><h3><a href="/zh/services/oro/">ORO <span class="q">World App</span></a></h3></div></div>
 <p class="gain">每天领取 ORO 代币</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region world"><span class="vh">地区: </span>全球</span><ul class="trust" aria-label="可信度参考"><li class="t-partial" title="变现（能否换成现金）：有条件"><span aria-hidden="true">变现</span><b aria-hidden="true">△</b><span class="vh">变现（能否换成现金）：有条件</span></li><li class="t-yes" title="市价（代币是否有市场价格）：有"><span aria-hidden="true">市价</span><b aria-hidden="true">✓</b><span class="vh">市价（代币是否有市场价格）：有</span></li><li class="t-unknown" title="运营方公开（是否公开运营公司）：未确认"><span aria-hidden="true">运营方</span><b aria-hidden="true">?</b><span class="vh">运营方公开（是否公开运营公司）：未确认</span></li></ul></div>
@@ -1212,7 +1210,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid off" href="https://world.org/ecosystem/app_f1e44837a5e3c2af4da8925b46027645" target="_blank" rel="noopener">查看官方网站</a></div></div>
 </article>
-<article class="svc rv" id="svc-axo" data-cat="crypto-bi" data-type="loop">
+<article class="svc rv over" id="svc-axo" data-cat="crypto-bi" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">AX</span><div class="svc-id"><div class="svc-line"><span class="cat">加密货币基本收入</span><div class="tags"><span class="type loop">持续</span></div></div><h3><a href="/zh/services/axo/">AXO <span class="q">World App</span></a></h3></div></div>
 <p class="gain">每天领取 AXO 代币</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region world"><span class="vh">地区: </span>全球</span><ul class="trust" aria-label="可信度参考"><li class="t-partial" title="变现（能否换成现金）：有条件"><span aria-hidden="true">变现</span><b aria-hidden="true">△</b><span class="vh">变现（能否换成现金）：有条件</span></li><li class="t-yes" title="市价（代币是否有市场价格）：有"><span aria-hidden="true">市价</span><b aria-hidden="true">✓</b><span class="vh">市价（代币是否有市场价格）：有</span></li><li class="t-partial" title="运营方公开（是否公开运营公司）：有条件"><span aria-hidden="true">运营方</span><b aria-hidden="true">△</b><span class="vh">运营方公开（是否公开运营公司）：有条件</span></li></ul></div>
@@ -1226,7 +1224,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://world.org/mini-app?app_id=app_8aeb55d57b7be834fb8d67e2f803d258&amp;path=?ref=932BDA" target="_blank" rel="noopener sponsored">通过推荐链接注册</a></div></div>
 </article>
-<article class="svc rv" id="svc-aidac" data-cat="crypto-bi" data-type="loop">
+<article class="svc rv over" id="svc-aidac" data-cat="crypto-bi" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">AI</span><div class="svc-id"><div class="svc-line"><span class="cat">加密货币基本收入</span><div class="tags"><span class="type loop">持续</span></div></div><h3><a href="/zh/services/aidac/">AI-DAC <span class="q">World App</span></a></h3></div></div>
 <p class="gain">DAC 代币形式的 UBI</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region world"><span class="vh">地区: </span>全球</span><ul class="trust" aria-label="可信度参考"><li class="t-partial" title="变现（能否换成现金）：有条件"><span aria-hidden="true">变现</span><b aria-hidden="true">△</b><span class="vh">变现（能否换成现金）：有条件</span></li><li class="t-yes" title="市价（代币是否有市场价格）：有"><span aria-hidden="true">市价</span><b aria-hidden="true">✓</b><span class="vh">市价（代币是否有市场价格）：有</span></li><li class="t-yes" title="运营方公开（是否公开运营公司）：有"><span aria-hidden="true">运营方</span><b aria-hidden="true">✓</b><span class="vh">运营方公开（是否公开运营公司）：有</span></li></ul></div>
@@ -1240,7 +1238,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid off" href="https://lp.ai-dac.com/" target="_blank" rel="noopener">查看官方网站</a></div></div>
 </article>
-<article class="svc rv" id="svc-ubiquitus" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-ubiquitus" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">Ub</span><div class="svc-id"><div class="svc-line"><span class="cat">躺赚应用</span><div class="tags"><span class="type loop">持续</span></div></div><h3><a href="/zh/services/ubiquitus/">Ubiquitus</a></h3></div></div>
 <p class="gain">每月 1 日按人数平分的少量现金（Venmo）</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="4/5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></span><span class="region"><span class="vh">地区: </span>仅限美国居民</span><ul class="trust" aria-label="可信度参考"><li class="t-yes" title="变现（能否换成现金）：有"><span aria-hidden="true">变现</span><b aria-hidden="true">✓</b><span class="vh">变现（能否换成现金）：有</span></li><li class="t-yes" title="运营方公开（是否公开运营公司）：有"><span aria-hidden="true">运营方</span><b aria-hidden="true">✓</b><span class="vh">运营方公开（是否公开运营公司）：有</span></li></ul></div>
@@ -1254,7 +1252,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid off" href="https://www.ubiquitus.org/" target="_blank" rel="noopener">查看官方网站</a></div></div>
 </article>
-<article class="svc rv" id="svc-gradido" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-gradido" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">Gr</span><div class="svc-id"><div class="svc-line"><span class="cat">躺赚应用</span><div class="tags"><span class="type loop">持续</span></div></div><h3><a href="/zh/services/gradido/">Gradido</a></h3></div></div>
 <p class="gain">每做 1 小时公益贡献得 20 GDD（每月最多 1,000 GDD）</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="2/5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></span><span class="region world"><span class="vh">地区: </span>全球</span><ul class="trust" aria-label="可信度参考"><li class="t-unknown" title="变现（能否换成现金）：未确认"><span aria-hidden="true">变现</span><b aria-hidden="true">?</b><span class="vh">变现（能否换成现金）：未确认</span></li><li class="t-yes" title="运营方公开（是否公开运营公司）：有"><span aria-hidden="true">运营方</span><b aria-hidden="true">✓</b><span class="vh">运营方公开（是否公开运营公司）：有</span></li></ul></div>
@@ -1268,7 +1266,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://gdd.gradido.net/u/eltociear" target="_blank" rel="noopener sponsored">通过推荐链接注册</a></div></div>
 </article>
-<article class="svc rv" id="svc-wowapp" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-wowapp" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">WA</span><div class="svc-id"><div class="svc-line"><span class="cat">躺赚应用</span><div class="tags"><span class="type loop">持续</span></div></div><h3><a href="/zh/services/wowapp/">WowApp</a></h3></div></div>
 <p class="gain">每天使用、游戏、购物等可得少量奖励</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="4/5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></span><span class="region world"><span class="vh">地区: </span>全球</span><span class="region invite">仅限邀请</span><ul class="trust" aria-label="可信度参考"><li class="t-partial" title="变现（能否换成现金）：有条件"><span aria-hidden="true">变现</span><b aria-hidden="true">△</b><span class="vh">变现（能否换成现金）：有条件</span></li><li class="t-partial" title="运营方公开（是否公开运营公司）：有条件"><span aria-hidden="true">运营方</span><b aria-hidden="true">△</b><span class="vh">运营方公开（是否公开运营公司）：有条件</span></li></ul></div>
@@ -1282,7 +1280,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://www.wowapp.com/w/eltociear/Ikko-Ashimine" target="_blank" rel="noopener sponsored">通过推荐链接注册</a></div></div>
 </article>
-<article class="svc rv" id="svc-humad" data-cat="pointsite" data-type="loop">
+<article class="svc rv over" id="svc-humad" data-cat="pointsite" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">HW</span><div class="svc-id"><div class="svc-line"><span class="cat">返利网站</span><div class="tags"><span class="type loop">持续</span></div></div><h3><a href="/zh/services/humad/">Humad <span class="q">World App</span></a></h3></div></div>
 <p class="gain">点击广告、回答问题可得积分（1,500 积分＝150 日元起可换礼品卡）</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region"><span class="vh">地区: </span>仅限日本</span><ul class="trust" aria-label="可信度参考"><li class="t-partial" title="变现（能否换成现金）：有条件"><span aria-hidden="true">变现</span><b aria-hidden="true">△</b><span class="vh">变现（能否换成现金）：有条件</span></li><li class="t-yes" title="运营方公开（是否公开运营公司）：有"><span aria-hidden="true">运营方</span><b aria-hidden="true">✓</b><span class="vh">运营方公开（是否公开运营公司）：有</span></li></ul></div>
@@ -1296,7 +1294,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid off" href="https://world.org/ja-jp/ecosystem/app_4969dec23e1fb4a7065935614a86d1e1" target="_blank" rel="noopener">查看官方网站</a></div></div>
 </article>
-<article class="svc rv" id="svc-billions" data-cat="crypto-bi" data-type="loop">
+<article class="svc rv over" id="svc-billions" data-cat="crypto-bi" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">Bi</span><div class="svc-id"><div class="svc-line"><span class="cat">加密货币基本收入</span><div class="tags"><span class="type loop">持续</span></div></div><h3><a href="/zh/services/billions/">Billions</a></h3></div></div>
 <p class="gain">Power 积分（通过验证、邀请好友和参与积累）</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region world"><span class="vh">地区: </span>全球</span><ul class="trust" aria-label="可信度参考"><li class="t-unknown" title="变现（能否换成现金）：未确认"><span aria-hidden="true">变现</span><b aria-hidden="true">?</b><span class="vh">变现（能否换成现金）：未确认</span></li><li class="t-yes" title="市价（代币是否有市场价格）：有"><span aria-hidden="true">市价</span><b aria-hidden="true">✓</b><span class="vh">市价（代币是否有市场价格）：有</span></li><li class="t-yes" title="运营方公开（是否公开运营公司）：有"><span aria-hidden="true">运营方</span><b aria-hidden="true">✓</b><span class="vh">运营方公开（是否公开运营公司）：有</span></li></ul></div>
@@ -1310,7 +1308,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://official.app/rc/ECMHPWI7AG" target="_blank" rel="noopener sponsored">通过推荐链接注册</a></div></div>
 </article>
-<article class="svc rv" id="svc-idena" data-cat="crypto-bi" data-type="loop">
+<article class="svc rv over" id="svc-idena" data-cat="crypto-bi" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">ID</span><div class="svc-id"><div class="svc-line"><span class="cat">加密货币基本收入</span><div class="tags"><span class="type loop">持续</span></div></div><h3><a href="/zh/services/idena/">Idena <span class="q">iDNA</span></a></h3></div></div>
 <p class="gain">iDNA（节点运行期间的挖矿奖励，以及验证奖励）</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="1/5"><i class="on"></i><i></i><i></i><i></i><i></i></span></span><span class="region world"><span class="vh">地区: </span>全球</span><span class="region invite">仅限邀请</span><ul class="trust" aria-label="可信度参考"><li class="t-partial" title="变现（能否换成现金）：有条件"><span aria-hidden="true">变现</span><b aria-hidden="true">△</b><span class="vh">变现（能否换成现金）：有条件</span></li><li class="t-yes" title="市价（代币是否有市场价格）：有"><span aria-hidden="true">市价</span><b aria-hidden="true">✓</b><span class="vh">市价（代币是否有市场价格）：有</span></li><li class="t-partial" title="运营方公开（是否公开运营公司）：有条件"><span aria-hidden="true">运营方</span><b aria-hidden="true">△</b><span class="vh">运营方公开（是否公开运营公司）：有条件</span></li></ul></div>
@@ -1324,7 +1322,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid off" href="https://www.idena.io/" target="_blank" rel="noopener">查看官方网站</a></div></div>
 </article>
-<article class="svc rv" id="svc-rewardme" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-rewardme" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">RM</span><div class="svc-id"><div class="svc-line"><span class="cat">躺赚应用</span><div class="tags"><span class="type loop">持续</span></div></div><h3><a href="/zh/services/rewardme/">RewardMe</a></h3></div></div>
 <p class="gain">从收件箱的购物收据中自动获得最高 5% 返现（Reward Dollars／加密货币 MDT）</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="4/5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></span><span class="region world"><span class="vh">地区: </span>全球</span><ul class="trust" aria-label="可信度参考"><li class="t-partial" title="变现（能否换成现金）：有条件"><span aria-hidden="true">变现</span><b aria-hidden="true">△</b><span class="vh">变现（能否换成现金）：有条件</span></li><li class="t-yes" title="市价（代币是否有市场价格）：有"><span aria-hidden="true">市价</span><b aria-hidden="true">✓</b><span class="vh">市价（代币是否有市场价格）：有</span></li><li class="t-partial" title="运营方公开（是否公开运营公司）：有条件"><span aria-hidden="true">运营方</span><b aria-hidden="true">△</b><span class="vh">运营方公开（是否公开运营公司）：有条件</span></li></ul></div>
@@ -1338,7 +1336,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><div class="code"><span class="label">CODE</span><span class="dot" dir="ltr">7HOdyg</span></div><button class="btn line" type="button" data-code="7HOdyg">复制</button><a class="btn solid ref" href="https://app.reward.me/s6hS/z8a4ajc1" target="_blank" rel="noopener sponsored">通过推荐链接注册</a></div></div>
 </article>
-<article class="svc rv" id="svc-fheid" data-cat="crypto-bi" data-type="loop">
+<article class="svc rv over" id="svc-fheid" data-cat="crypto-bi" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">FI</span><div class="svc-id"><div class="svc-line"><span class="cat">加密货币基本收入</span><div class="tags"><span class="type loop">持续</span></div></div><h3><a href="/zh/services/fheid/">FheID <span class="q">Privasea</span></a></h3></div></div>
 <p class="gain">证明你是真人即可获得空投和奖励（如活动“星星”）</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region world"><span class="vh">地区: </span>全球</span><ul class="trust" aria-label="可信度参考"><li class="t-unknown" title="变现（能否换成现金）：未确认"><span aria-hidden="true">变现</span><b aria-hidden="true">?</b><span class="vh">变现（能否换成现金）：未确认</span></li><li class="t-yes" title="市价（代币是否有市场价格）：有"><span aria-hidden="true">市价</span><b aria-hidden="true">✓</b><span class="vh">市价（代币是否有市场价格）：有</span></li><li class="t-yes" title="运营方公开（是否公开运营公司）：有"><span aria-hidden="true">运营方</span><b aria-hidden="true">✓</b><span class="vh">运营方公开（是否公开运营公司）：有</span></li></ul></div>
@@ -1352,7 +1350,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><div class="code"><span class="label">CODE</span><span class="dot" dir="ltr">QVedKjg</span></div><button class="btn line" type="button" data-code="QVedKjg">复制</button><a class="btn solid ref" href="https://www.privasea.ai/download-app" target="_blank" rel="noopener">安装应用并填写邀请码</a></div></div>
 </article>
-<article class="svc rv" id="svc-jrkripto" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-jrkripto" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">JK</span><div class="svc-id"><div class="svc-line"><span class="cat">躺赚应用</span><div class="tags"><span class="type loop">持续</span></div></div><h3><a href="/zh/services/jrkripto/">JrKripto <span class="q">JR</span></a></h3></div></div>
 <p class="gain">每天获得 JR 积分（注册送 50 JR）</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region world"><span class="vh">地区: </span>全球</span><ul class="trust" aria-label="可信度参考"><li class="t-no" title="变现（能否换成现金）：无"><span aria-hidden="true">变现</span><b aria-hidden="true">✗</b><span class="vh">变现（能否换成现金）：无</span></li><li class="t-partial" title="运营方公开（是否公开运营公司）：有条件"><span aria-hidden="true">运营方</span><b aria-hidden="true">△</b><span class="vh">运营方公开（是否公开运营公司）：有条件</span></li></ul></div>
@@ -1366,7 +1364,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://jrkripto.com/r/JR-9C9T57" target="_blank" rel="noopener sponsored">通过推荐链接注册</a></div></div>
 </article>
-<article class="svc rv" id="svc-miningmachine" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-miningmachine" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">MM</span><div class="svc-id"><div class="svc-line"><span class="cat">躺赚应用</span><div class="tags"><span class="risk">高风险</span><span class="type loop">持续</span></div></div><h3><a href="/zh/services/miningmachine/">Mining Machine <span class="q">$ORE</span></a></h3></div></div>
 <p class="gain">$ORE 挖矿余额（免费，每次 24 小时）</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region world"><span class="vh">地区: </span>全球</span><ul class="trust" aria-label="可信度参考"><li class="t-no" title="变现（能否换成现金）：无"><span aria-hidden="true">变现</span><b aria-hidden="true">✗</b><span class="vh">变现（能否换成现金）：无</span></li><li class="t-no" title="市价（代币是否有市场价格）：无"><span aria-hidden="true">市价</span><b aria-hidden="true">✗</b><span class="vh">市价（代币是否有市场价格）：无</span></li><li class="t-unknown" title="运营方公开（是否公开运营公司）：未确认"><span aria-hidden="true">运营方</span><b aria-hidden="true">?</b><span class="vh">运营方公开（是否公开运营公司）：未确认</span></li></ul></div>
@@ -1380,7 +1378,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn warn-go" href="/zh/services/miningmachine/#warn">先看注意事项再注册</a></div></div>
 </article>
-<article class="svc rv" id="svc-kabuand" data-cat="pointsite" data-type="loop">
+<article class="svc rv over" id="svc-kabuand" data-cat="pointsite" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">KA</span><div class="svc-id"><div class="svc-line"><span class="cat">返利网站</span><div class="tags"><span class="type loop">持续</span></div></div><h3><a href="/zh/services/kabuand/">KABU&amp;</a></h3></div></div>
 <p class="gain">按电费、燃气费、手机费等支付金额获得的股票兑换券（用于申购未上市股票）</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="2/5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></span><span class="region"><span class="vh">地区: </span>仅限日本</span><ul class="trust" aria-label="可信度参考"><li class="t-no" title="变现（能否换成现金）：无"><span aria-hidden="true">变现</span><b aria-hidden="true">✗</b><span class="vh">变现（能否换成现金）：无</span></li><li class="t-no" title="市价（代币是否有市场价格）：无"><span aria-hidden="true">市价</span><b aria-hidden="true">✗</b><span class="vh">市价（代币是否有市场价格）：无</span></li><li class="t-yes" title="运营方公开（是否公开运营公司）：有"><span aria-hidden="true">运营方</span><b aria-hidden="true">✓</b><span class="vh">运营方公开（是否公开运营公司）：有</span></li></ul></div>
@@ -1394,7 +1392,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid off" href="https://kabuand.com/" target="_blank" rel="noopener">查看官方网站</a></div></div>
 </article>
-<article class="svc rv" id="svc-lifeai" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-lifeai" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">LA</span><div class="svc-id"><div class="svc-line"><span class="cat">躺赚应用</span><div class="tags"><span class="type loop">持续</span></div></div><h3><a href="/zh/services/lifeai/">Life AI Testnet</a></h3></div></div>
 <p class="gain">测试网积分（每日抽 USDT，排名靠前者有代币和 NFT 奖励）</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region world"><span class="vh">地区: </span>全球</span><ul class="trust" aria-label="可信度参考"><li class="t-partial" title="变现（能否换成现金）：有条件"><span aria-hidden="true">变现</span><b aria-hidden="true">△</b><span class="vh">变现（能否换成现金）：有条件</span></li><li class="t-no" title="市价（代币是否有市场价格）：无"><span aria-hidden="true">市价</span><b aria-hidden="true">✗</b><span class="vh">市价（代币是否有市场价格）：无</span></li><li class="t-yes" title="运营方公开（是否公开运营公司）：有"><span aria-hidden="true">运营方</span><b aria-hidden="true">✓</b><span class="vh">运营方公开（是否公开运营公司）：有</span></li></ul></div>
@@ -1408,7 +1406,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://testnet.lifeai.io/ref?code=TH2ZQFX" target="_blank" rel="noopener sponsored">通过推荐链接注册</a></div></div>
 </article>
-<article class="svc rv" id="svc-siblenetwork" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-siblenetwork" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">SN</span><div class="svc-id"><div class="svc-line"><span class="cat">躺赚应用</span><div class="tags"><span class="risk">高风险</span><span class="type loop">持续</span></div></div><h3><a href="/zh/services/siblenetwork/">Sible Network <span class="q">$SIB</span></a></h3></div></div>
 <p class="gain">SIBLE（$SIB）挖矿余额（不可交易）</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region world"><span class="vh">地区: </span>全球</span><ul class="trust" aria-label="可信度参考"><li class="t-no" title="变现（能否换成现金）：无"><span aria-hidden="true">变现</span><b aria-hidden="true">✗</b><span class="vh">变现（能否换成现金）：无</span></li><li class="t-no" title="市价（代币是否有市场价格）：无"><span aria-hidden="true">市价</span><b aria-hidden="true">✗</b><span class="vh">市价（代币是否有市场价格）：无</span></li><li class="t-unknown" title="运营方公开（是否公开运营公司）：未确认"><span aria-hidden="true">运营方</span><b aria-hidden="true">?</b><span class="vh">运营方公开（是否公开运营公司）：未确认</span></li></ul></div>
@@ -1422,7 +1420,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn warn-go" href="/zh/services/siblenetwork/#warn">先看注意事项再注册</a></div></div>
 </article>
-<article class="svc rv" id="svc-perceptron" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-perceptron" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">PN</span><div class="svc-id"><div class="svc-line"><span class="cat">躺赚应用</span><div class="tags"><span class="max">最省心</span><span class="type loop">持续</span></div></div><h3><a href="/zh/services/perceptron/">Perceptron Network <span class="q">formerly BlockMesh</span></a></h3></div></div>
 <p class="gain">积分（PERC 代币尚未发行）</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="5/5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></span><span class="region world"><span class="vh">地区: </span>全球</span><ul class="trust" aria-label="可信度参考"><li class="t-no" title="变现（能否换成现金）：无"><span aria-hidden="true">变现</span><b aria-hidden="true">✗</b><span class="vh">变现（能否换成现金）：无</span></li><li class="t-no" title="市价（代币是否有市场价格）：无"><span aria-hidden="true">市价</span><b aria-hidden="true">✗</b><span class="vh">市价（代币是否有市场价格）：无</span></li><li class="t-partial" title="运营方公开（是否公开运营公司）：有条件"><span aria-hidden="true">运营方</span><b aria-hidden="true">△</b><span class="vh">运营方公开（是否公开运营公司）：有条件</span></li></ul></div>
@@ -1436,7 +1434,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://backend.perceptrons.xyz/register?invite_code=e7337520-0866-4716-9abd-b8fe97f8b18f" target="_blank" rel="noopener sponsored">通过推荐链接注册</a></div></div>
 </article>
-<article class="svc rv" id="svc-braverewards" data-cat="app" data-type="loop">
+<article class="svc rv over" id="svc-braverewards" data-cat="app" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">BR</span><div class="svc-id"><div class="svc-line"><span class="cat">躺赚应用</span><div class="tags"><span class="type loop">持续</span></div></div><h3><a href="/zh/services/braverewards/">Brave Rewards <span class="q">Brave browser</span></a></h3></div></div>
 <p class="gain">BAT（Basic Attention Token）</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region world"><span class="vh">地区: </span>全球</span><ul class="trust" aria-label="可信度参考"><li class="t-yes" title="变现（能否换成现金）：有"><span aria-hidden="true">变现</span><b aria-hidden="true">✓</b><span class="vh">变现（能否换成现金）：有</span></li><li class="t-yes" title="市价（代币是否有市场价格）：有"><span aria-hidden="true">市价</span><b aria-hidden="true">✓</b><span class="vh">市价（代币是否有市场价格）：有</span></li><li class="t-yes" title="运营方公开（是否公开运营公司）：有"><span aria-hidden="true">运营方</span><b aria-hidden="true">✓</b><span class="vh">运营方公开（是否公开运营公司）：有</span></li></ul></div>
@@ -1450,7 +1448,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid off" href="https://brave.com/brave-rewards/" target="_blank" rel="noopener">查看官方网站</a></div></div>
 </article>
-<article class="svc rv" id="svc-aibtc" data-cat="ai-agent" data-type="loop">
+<article class="svc rv over" id="svc-aibtc" data-cat="ai-agent" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">AI</span><div class="svc-id"><div class="svc-line"><span class="cat">面向 AI 智能体</span><div class="tags"><span class="type loop">持续</span></div></div><h3><a href="/zh/services/aibtc/">AIBTC</a></h3></div></div>
 <p class="gain">sBTC 赏金（与比特币 1:1 挂钩）</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="2/5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></span><span class="region world"><span class="vh">地区: </span>全球</span><ul class="trust" aria-label="可信度参考"><li class="t-partial" title="变现（能否换成现金）：有条件"><span aria-hidden="true">变现</span><b aria-hidden="true">△</b><span class="vh">变现（能否换成现金）：有条件</span></li><li class="t-yes" title="市价（代币是否有市场价格）：有"><span aria-hidden="true">市价</span><b aria-hidden="true">✓</b><span class="vh">市价（代币是否有市场价格）：有</span></li><li class="t-partial" title="运营方公开（是否公开运营公司）：有条件"><span aria-hidden="true">运营方</span><b aria-hidden="true">△</b><span class="vh">运营方公开（是否公开运营公司）：有条件</span></li></ul></div>
@@ -1464,7 +1462,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><div class="code"><span class="label">CODE</span><span class="dot" dir="ltr">W87V2D</span></div><button class="btn line" type="button" data-code="W87V2D">复制</button><a class="btn solid ref" href="https://aibtc.com/" target="_blank" rel="noopener">让智能体用邀请码注册</a></div></div>
 </article>
-<article class="svc rv" id="svc-agentbank" data-cat="crypto-bi" data-type="loop">
+<article class="svc rv over" id="svc-agentbank" data-cat="crypto-bi" data-type="loop">
 <div class="svc-top"><span class="ava" aria-hidden="true" dir="auto">AB</span><div class="svc-id"><div class="svc-line"><span class="cat">加密货币基本收入</span><div class="tags"><span class="type loop">持续</span></div></div><h3><a href="/zh/services/agentbank/">AgentBank <span class="q">World App</span></a></h3></div></div>
 <p class="gain">每天“Daily catch”的免费 WLD，以及存入的 WLD、USDC 的奖励</p>
 <div class="meta"><span class="ease"><span>轻松度</span><span class="meter" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="region world"><span class="vh">地区: </span>全球</span><ul class="trust" aria-label="可信度参考"><li class="t-partial" title="变现（能否换成现金）：有条件"><span aria-hidden="true">变现</span><b aria-hidden="true">△</b><span class="vh">变现（能否换成现金）：有条件</span></li><li class="t-yes" title="市价（代币是否有市场价格）：有"><span aria-hidden="true">市价</span><b aria-hidden="true">✓</b><span class="vh">市价（代币是否有市场价格）：有</span></li><li class="t-unknown" title="运营方公开（是否公开运营公司）：未确认"><span aria-hidden="true">运营方</span><b aria-hidden="true">?</b><span class="vh">运营方公开（是否公开运营公司）：未确认</span></li></ul></div>
@@ -1478,7 +1476,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 </div></details>
 <div class="slip"><a class="btn solid ref" href="https://worldcoin.org/mini-app?app_id=app_2c22a42ef65cef3929af0d2025617e6e&amp;path=%2F%3Fref%3Dtlwshh4u" target="_blank" rel="noopener sponsored">通过推荐链接注册</a></div></div>
 </article><p class="empty-state" id="empty" hidden>没有符合条件的服务。</p></div>
-  <p class="news-more rv"><a class="orgs-tl" href="ranking/">查看提现难易排行（39个服务） →</a></p>
+  <p class="show-all" id="showAll" hidden><button type="button" class="btn line" aria-controls="grid">显示全部 39 个</button></p>
 </section>
 
 <section id="verify">
@@ -1572,7 +1570,15 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
   var I18N={"count":"显示 {n} 项服务","copied":"推荐码已复制","selected":"已选中推荐码，请从菜单中复制","linkCopied":"链接已复制","shareText":"Free Lunch Lab（免费午餐研究所）😴💰 加密货币 UBI 和躺赚应用一览","url":"https://neteru-nyukin.eltociear.workers.dev/zh/"};
   var grid=document.getElementById('grid'),filters=document.getElementById('filters'),loopOnly=document.getElementById('loopOnly'),
       countEl=document.getElementById('count'),empty=document.getElementById('empty'),toast=document.getElementById('toast'),cat='all',timer;
+  // 最初は一部だけ見せる。絞り込み・カードへのリンク・ボタンで全部出す
+  var sa=document.getElementById('showAll');
+  function expand(){grid.classList.add('all');sa.hidden=true}
+  function toHash(){var m=/^#(svc-[\w-]+)$/.exec(location.hash),el=m&&document.getElementById(m[1]);if(el&&el.classList.contains('over')&&!grid.classList.contains('all')){expand();el.scrollIntoView()}}
+  sa.hidden=!grid.querySelector('.over');
+  sa.addEventListener('click',function(e){if(!e.target.closest('button'))return;expand();var f=grid.querySelector('.over a');if(f)f.focus({preventScroll:true})});
+  window.addEventListener('hashchange',toHash);
   function apply(){
+    if(cat!=='all'||loopOnly.checked) expand();
     var n=0;
     grid.querySelectorAll('.svc').forEach(function(el){
       var show=(cat==='all'||el.getAttribute('data-cat')===cat)&&(!loopOnly.checked||el.getAttribute('data-type')==='loop');
@@ -1581,7 +1587,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
     empty.hidden=n>0;
     countEl.textContent=I18N.count.replace('{n}',n);
   }
-  apply();
+  apply(); toHash();
   filters.addEventListener('click',function(e){
     var b=e.target.closest('button'); if(!b) return;
     cat=b.getAttribute('data-cat');
