@@ -1,5 +1,5 @@
 {
-  "fetchedOn": "2026-12-13",
+  "fetchedOn": "2026-12-25",
   "repos": {
     "git.duniter.org:clients/cesium-grp/cesium": {
       "stars": 8,
@@ -17,7 +17,7 @@
     },
     "git.duniter.org:clients/gecko": {
       "stars": 8,
-      "lastCommit": "2026-12-12",
+      "lastCommit": "2026-12-22",
       "archived": false,
       "license": "AGPL-3.0",
       "language": "Dart"
@@ -58,8 +58,8 @@
       "language": "TypeScript"
     },
     "github.com:BrightID/BrightID": {
-      "stars": 244,
-      "lastCommit": "2025-10-20",
+      "stars": 243,
+      "lastCommit": "2026-12-16",
       "archived": false,
       "license": "ISC",
       "language": "TypeScript"
@@ -79,7 +79,7 @@
       "language": "JavaScript"
     },
     "github.com:DemocracyEarth/ubi": {
-      "stars": 230,
+      "stars": 229,
       "lastCommit": "2022-04-18",
       "archived": false,
       "license": null,
@@ -108,13 +108,13 @@
     },
     "github.com:GoodDollar/GoodDAPP": {
       "stars": 135,
-      "lastCommit": "2026-11-01",
+      "lastCommit": "2026-12-20",
       "archived": false,
       "license": "MIT",
       "language": "JavaScript"
     },
     "github.com:GoodDollar/GoodProtocol": {
-      "stars": 20,
+      "stars": 21,
       "lastCommit": "2026-12-09",
       "archived": false,
       "license": "MIT",
@@ -149,21 +149,21 @@
       "language": "Jupyter Notebook"
     },
     "github.com:PolicyEngine/policyengine-uk": {
-      "stars": 54,
-      "lastCommit": "2026-12-12",
+      "stars": 55,
+      "lastCommit": "2026-12-25",
       "archived": false,
       "license": "AGPL-3.0",
       "language": "Python"
     },
     "github.com:PolicyEngine/policyengine-us": {
-      "stars": 184,
-      "lastCommit": "2026-12-13",
+      "stars": 188,
+      "lastCommit": "2026-12-25",
       "archived": false,
       "license": "AGPL-3.0",
       "language": "Python"
     },
     "github.com:Proof-Of-Humanity/Proof-Of-Humanity": {
-      "stars": 169,
+      "stars": 168,
       "lastCommit": "2021-07-24",
       "archived": false,
       "license": "MIT",
@@ -248,14 +248,14 @@
     },
     "github.com:encointer/pallets": {
       "stars": 18,
-      "lastCommit": "2026-11-23",
+      "lastCommit": "2026-12-20",
       "archived": false,
       "license": "GPL-3.0",
       "language": "Rust"
     },
     "github.com:gradido/gradido": {
       "stars": 10,
-      "lastCommit": "2026-12-12",
+      "lastCommit": "2026-12-24",
       "archived": false,
       "license": "Apache-2.0",
       "language": "TypeScript"
@@ -296,29 +296,29 @@
       "language": "TypeScript"
     },
     "github.com:okTurtles/group-income": {
-      "stars": 350,
-      "lastCommit": "2026-12-09",
+      "stars": 351,
+      "lastCommit": "2026-12-23",
       "archived": false,
       "license": "AGPL-3.0",
       "language": "JavaScript"
     },
     "github.com:openfisca/openfisca-core": {
-      "stars": 254,
+      "stars": 255,
       "lastCommit": "2026-11-30",
       "archived": false,
       "license": "AGPL-3.0",
       "language": "Python"
     },
     "github.com:socialincome-san/public": {
-      "stars": 168,
-      "lastCommit": "2026-12-12",
+      "stars": 170,
+      "lastCommit": "2026-12-24",
       "archived": false,
       "license": null,
       "language": "TypeScript"
     },
     "github.com:worldcoin/world-id-protocol": {
-      "stars": 44,
-      "lastCommit": "2026-12-11",
+      "stars": 45,
+      "lastCommit": "2026-12-22",
       "archived": false,
       "license": "MIT",
       "language": "Rust"

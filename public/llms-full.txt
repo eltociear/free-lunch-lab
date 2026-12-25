@@ -844,6 +844,8 @@ Cautions: Whether rewards need Orb verification is unknown, and we have not test
 
 On 4 December 2026 NHK reported that the government is arranging for its income-linked support payment to reach “up to about ¥100,000 a year per person when fully introduced”.[1] ¥100,000 a year is ¥8,333 a month. This essay checks, from the reports and official documents, who that figure is for, from when, and whether it is per person or per household; how it differs from the figures reported in November and from those in the bill now before the Diet; and how the monthly amount compares with other payments and with a basic income. It makes no recommendation, and every figure has a source.
 
+Added on 25 December: Finance Ministry papers for the fiscal 2027 budget proposal, approved that day, show about ¥100,000 per person and about ¥40,000 per child for the full scheme, a ceiling of ¥6.4 million with two children and about 35 million recipients. For fiscal 2027 the maximum is ¥27,000 per person.[23] Amounts by income are on the Worker Burden Relief Payment page (https://neteru-nyukin.eltociear.workers.dev/guides/worker-relief-payment/).
+
 #### What was reported on 4 December
 
 According to NHK, the government is arranging to set the income-linked support payment (called the Worker Burden Relief Payment (https://neteru-nyukin.eltociear.workers.dev/guides/worker-relief-payment/) in the bill) at up to about ¥100,000 a year per person when it is fully introduced from fiscal 2029, after the cut in the consumption tax on food ends.[1] Nikkei, Nippon TV, TBS, Jiji Press and FNN reported the same on 4 and 5 December, all of them per person; Nippon TV cites several government officials.[2][3][4][5][6] About ¥40,000 a year would be added for each child, and a dual-earner couple with two children would get up to about ¥280,000 a year, according to Nikkei and Jiji Press.[2][5]
@@ -940,6 +942,7 @@ Sources:
 20. Sankei Shimbun via Yahoo! News — Upper house special committee on the consumption tax cut bill to meet on 7 December with the Prime Minister; session ends on 12 December (4 Dec 2026, in Japanese): https://news.yahoo.co.jp/articles/ad07ab8e9a460f3201b55804fd6653a4e904445a
 21. Cabinet Secretariat — Outline for the temporary cut in the consumption tax rate on food and the Worker Burden Relief Payment (Cabinet decision, 15 Sep 2026; PDF, in Japanese): https://www.cas.go.jp/jp/seisaku/shouhizei_futankeigenshienkin/dai1/sanko2.pdf
 22. Jiji Press via Yahoo! News — Finance Minister Katayama: income floor of about ¥560,000 under consideration (19 Nov 2026, in Japanese): https://news.yahoo.co.jp/articles/51723a0d8b8a8c7f2a4e1ab311e10e18e61be6f8
+23. [object Object]: https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/01.pdf
 
 ### Why no cash for all this time? Japan’s 3 payments compared
 
@@ -4459,7 +4462,7 @@ Sources:
 
 ## Open-source projects
 
-The code behind basic income that anyone can read, run or improve: protocols that issue a UBI, the wallets used to claim it, proof-of-personhood systems and simulators that estimate what a basic income would cost. Stars and last commit dates are fetched from GitHub and GitLab when the site is built, and projects with no commit in over 12 months are marked dormant. Metadata fetched on 2026-12-13. Page: https://neteru-nyukin.eltociear.workers.dev/open-source/
+The code behind basic income that anyone can read, run or improve: protocols that issue a UBI, the wallets used to claim it, proof-of-personhood systems and simulators that estimate what a basic income would cost. Stars and last commit dates are fetched from GitHub and GitLab when the site is built, and projects with no commit in over 12 months are marked dormant. Metadata fetched on 2026-12-25. Page: https://neteru-nyukin.eltociear.workers.dev/open-source/
 
 ### Circles v2 contracts
 
@@ -4491,7 +4494,7 @@ The original Circles UBI contracts (v1): each person has a personal currency, mi
 - Group: Protocols
 - Language: TypeScript
 - License: MIT
-- Stars: 20
+- Stars: 21
 - Last commit: 2026-12-09
 - Service page: https://neteru-nyukin.eltociear.workers.dev/services/gooddollar/
 
@@ -4564,7 +4567,7 @@ Early open protocol (2010–2012, built on OpenPGP) for currencies that pay ever
 - Language: TypeScript
 - License: Apache-2.0
 - Stars: 10
-- Last commit: 2026-12-12
+- Last commit: 2026-12-24
 - Service page: https://neteru-nyukin.eltociear.workers.dev/services/gradido/
 
 Server, web wallet and admin tools for Gradido, which creates money for each person as an “active basic income” for contributing to the community
@@ -4576,7 +4579,7 @@ Server, web wallet and admin tools for Gradido, which creates money for each per
 - Language: Go
 - License: LGPL-3.0
 - Stars: 150
-- Last commit: 2025-12-22
+- Last commit: 2025-12-22 (dormant: no commits in over 12 months)
 - Service page: https://neteru-nyukin.eltociear.workers.dev/services/idena/
 
 Node for Idena, a blockchain where people prove they are human by solving AI-resistant “flip” puzzles at the same moment worldwide, and validated identities earn rewards
@@ -4588,7 +4591,7 @@ Node for Idena, a blockchain where people prove they are human by solving AI-res
 - Language: Rust
 - License: GPL-3.0
 - Stars: 18
-- Last commit: 2026-11-23
+- Last commit: 2026-12-20
 
 Substrate pallets behind Encointer: local community currencies that pay a UBI to everyone who attends regular in-person meetups
 
@@ -4620,8 +4623,8 @@ Runtime of Encointer’s common-good parachain on Kusama, the chain where its co
 - Group: Protocols
 - Language: JavaScript
 - License: AGPL-3.0
-- Stars: 350
-- Last commit: 2026-12-09
+- Stars: 351
+- Last commit: 2026-12-23
 
 End-to-end encrypted app for a peer-to-peer basic income: friends pledge money each month so that everyone in the group stays above an agreed minimum
 
@@ -4642,7 +4645,7 @@ Experimental new UBI chain from Democracy Earth, started in June 2026: personhoo
 - Group: Protocols
 - Language: TypeScript
 - License: ISC (package.json)
-- Stars: 230
+- Stars: 229
 - Last commit: 2022-04-18 (dormant: no commits in over 12 months)
 
 The original $UBI token for Proof of Humanity: an ERC-20 that streams newly minted UBI to every registered human
@@ -4665,7 +4668,7 @@ Smart contracts for impactMarket on Celo: donations fund “UBI communities”, 
 - Language: Solidity
 - License: MIT
 - Stars: 17
-- Last commit: 2025-12-16
+- Last commit: 2025-12-16 (dormant: no commits in over 12 months)
 
 Contracts behind World’s recurring WLD grants that people verified with World ID could claim; the monthly airdrops stopped taking new or renewed cycles on 1 June 2026
 
@@ -4687,7 +4690,7 @@ Node for UBIC, an experimental cryptocurrency (2017–2020): people prove they a
 - Language: JavaScript
 - License: MIT
 - Stars: 135
-- Last commit: 2026-11-01
+- Last commit: 2026-12-20
 - Service page: https://neteru-nyukin.eltociear.workers.dev/services/gooddollar/
 
 The GoodDollar wallet: the web and React Native app where people claim their daily G$
@@ -4723,7 +4726,7 @@ Web wallet and mobile client for the original Circles (v1) at circles.garden: si
 - Language: Dart
 - License: AGPL-3.0
 - Stars: 8
-- Last commit: 2026-12-12
+- Last commit: 2026-12-22
 - Service page: https://neteru-nyukin.eltociear.workers.dev/services/g1/
 
 Mobile wallet for Ğ1, built with Flutter, for sending and receiving the libre currency on Duniter v2s
@@ -4817,8 +4820,8 @@ Web app for Idena at app.idena.io: take part in validation sessions and manage y
 - Group: Apps & wallets
 - Language: TypeScript
 - License: MIT (LICENSE)
-- Stars: 168
-- Last commit: 2026-12-12
+- Stars: 170
+- Last commit: 2026-12-24
 
 Code of the NGO Social Income, which turns donations into an unconditional basic income paid to mobile phones in the Global South (Sierra Leone); the repository holds the website, admin tools and the recipient app
 
@@ -4840,8 +4843,8 @@ Scripts that ran Steem Basic Income (SBI) on the Steem blockchain: sponsors boug
 - Group: Proof of personhood
 - Language: Rust
 - License: MIT
-- Stars: 44
-- Last commit: 2026-12-11
+- Stars: 45
+- Last commit: 2026-12-22
 
 Core protocol and developer docs for World ID, the anonymous proof of personhood from World (formerly Worldcoin)
 
@@ -4873,7 +4876,7 @@ Web app for Proof of Humanity v2 at v2.proofofhumanity.id: apply with a photo an
 - Group: Proof of personhood
 - Language: JavaScript
 - License: MIT
-- Stars: 169
+- Stars: 168
 - Last commit: 2021-07-24 (dormant: no commits in over 12 months)
 
 Smart contracts for the original Proof of Humanity (v1) by Kleros: the registry of humans that the original $UBI token depended on. Proof of Humanity v2 has since succeeded it
@@ -4895,8 +4898,8 @@ Web app for the original Proof of Humanity (v1): people submitted a profile with
 - Group: Proof of personhood
 - Language: TypeScript
 - License: ISC
-- Stars: 244
-- Last commit: 2025-10-20 (dormant: no commits in over 12 months)
+- Stars: 243
+- Last commit: 2026-12-16
 
 Reference mobile app for BrightID: people connect with others they know, and analysis of that social graph lets apps check that each account is a unique person, with UBI distribution among its intended uses
 
@@ -4906,8 +4909,8 @@ Reference mobile app for BrightID: people connect with others they know, and ana
 - Group: Simulators & research
 - Language: Python
 - License: AGPL-3.0
-- Stars: 184
-- Last commit: 2026-12-13
+- Stars: 188
+- Last commit: 2026-12-25
 
 Rules engine for the US tax and benefit system, used to model the cost and poverty impact of UBI and other reforms
 
@@ -4917,8 +4920,8 @@ Rules engine for the US tax and benefit system, used to model the cost and pover
 - Group: Simulators & research
 - Language: Python
 - License: AGPL-3.0
-- Stars: 54
-- Last commit: 2026-12-12
+- Stars: 55
+- Last commit: 2026-12-25
 
 Microsimulation model of the UK tax and benefit system, including the UBI Center’s basic income parameters, used to estimate the cost and poverty impact of UBI proposals
 
@@ -4961,7 +4964,7 @@ UBI analyses from the Policy Simulation Library, including the code behind an AE
 - Group: Simulators & research
 - Language: Python
 - License: AGPL-3.0
-- Stars: 254
+- Stars: 255
 - Last commit: 2026-11-30
 
 Open engine for writing tax and benefit rules as code; country models built on it are used to simulate basic income schemes

@@ -2536,8 +2536,8 @@ const UPD_TAG = { ja: d => `【${d.getUTCMonth() + 1}月${d.getUTCDate()}日更�
 const updTitle = (title, iso, lang) => UPD_TAG[lang] ? title + UPD_TAG[lang](new Date(iso + 'T00:00:00Z')) : title;
 const WR_STATUS = ['decided', 'considering', 'reported', 'open'];
 const WR_DAY = /^\d{4}-\d\d-\d\d$/;
-const WR_FIELDS = ['title', 'short', 'eb', 'desc', 'asOf', 'lead', 'answerH', 'answer', 'legend', 'openH', 'open', 'toc', 'sections', 'timelineH', 'timeline', 'faqH', 'faq', 'calcH', 'calcIntro', 'calc', 'relatedH', 'related', 'logH', 'updatedL', 'statusL', 'essayLink', 'hhLink', 'hhBack', 'about'];
-const WR_CALC_KEYS = ['family', 'workers', 'workersHint', 'kids', 'kidsHint', 'others', 'othersHint', 'food', 'foodL', 'foodHint', 'minus', 'plus', 'resEb', 'status', 'year', 'totalSub', 'payH', 'payF', 'payNote', 'foodH', 'foodF', 'foodNote', 'totalH', 'biH', 'biRow', 'biF', 'biNote', 'noJs'];
+const WR_FIELDS = ['title', 'short', 'eb', 'desc', 'asOf', 'tldr', 'lead', 'answerH', 'answer', 'legend', 'openH', 'open', 'toc', 'sections', 'timelineH', 'timeline', 'faqH', 'faq', 'calcH', 'calcIntro', 'calc', 'relatedH', 'related', 'logH', 'updatedL', 'statusL', 'essayLink', 'hhLink', 'hhBack', 'about'];
+const WR_CALC_KEYS = ['family', 'workers', 'workersHint', 'kids', 'kidsHint', 'others', 'othersHint', 'food', 'foodL', 'foodHint', 'minus', 'plus', 'resEb', 'status', 'year', 'totalSub', 'payH', 'payF', 'payNote', 'foodH', 'foodF', 'foodNote', 'totalH', 'biH', 'biRow', 'biF', 'biNote', 'noJs', 'shareH', 'shareT'];
 const WRF_BY = Object.fromEntries(WRF.facts.map(f => [f.id, f]));
 // calc の値は事実の id か comparison.{key}（比較の行だけに使う、政策ではない数字）
 const wrVal = k => (k.startsWith('comparison.') ? WRF.comparison[k.slice(11)] : (WRF_BY[k] || {}).value);
@@ -2574,6 +2574,12 @@ const wrVal = k => (k.startsWith('comparison.') ? WRF.comparison[k.slice(11)] : 
 // 計算機に渡す数字（data/worker-relief-2026.json の calc が指す事実の値）と、言語ごとの書式（わが家のBI計算機と同じ HOUSEHOLD.fmt）
 const WR_D = Object.fromEntries(LANGS.map(l => [l, { def: WRP.def, fmt: HOUSEHOLD.fmt[l], ...Object.fromEntries(Object.entries(WRF.calc).map(([k, id]) => [k, wrVal(id)])) }]));
 const WR_CTX = Object.fromEntries(LANGS.map(l => [l, wrJs.context(l, WR_D[l], WRP[l].calc)]));
+// 節の中身: 文字列は段落、配列は箇条書き、{t} は表（行は改行、セルは " | "）、{qa} は小見出しつきの問いと答え
+const wrBlock = fn => p => Array.isArray(p) ? `<ul class="g-list">${p.map(x => `<li>${fn(x)}</li>`).join('')}</ul>`
+  : p.t ? (() => { const [head, ...rows] = p.t.split('\n').map(r => r.split(' | ')); return `<div class="wr-tab"><table><thead><tr>${head.map(c => `<th scope="col">${fn(c)}</th>`).join('')}</tr></thead><tbody>${rows.map((r, i) => `<tr${i === 3 ? ' class="wr-max"' : ''}><th scope="row">${fn(r[0])}</th>${r.slice(1).map(c => `<td>${fn(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`; })()
+  : p.qa ? `<div class="wr-qa">${p.qa.map(([q, a]) => `<h3>${fn(q)}</h3><p>${fn(a)}</p>`).join('')}</div>` : `<p>${fn(p)}</p>`;
+// 計算機の結果のシェア: 投稿文に入るのは結果の金額だけ。URL は入力を含まないページの URL（?s=wrr-経路）
+const wrShare = (lang, s) => { const C = WRP[lang].calc, head = C.shareT.replace('{n}', WR_CTX[lang].yen(WR_CTX[lang].calc(s).pay)); return channelShare(lang, head, k => `${wrpAbs(lang)}?s=wrr-${k}`, { primary: T[lang].calcShareX, label: C.shareH, id: 'wrShare', order: CH_ORDER[lang].filter(k => k !== 'hb') }).replace('id="wrShare"', `id="wrShare" data-head="${esc(head)}"`); };
 // ビルド時の照合: 計算機の結果を、データファイルの数字から別に計算した値とくらべる（入力の組み合わせをいくつか）
 {
   const v = id => wrVal(WRF.calc[id]), bad = [];
@@ -2586,6 +2592,17 @@ const WR_CTX = Object.fromEntries(LANGS.map(l => [l, wrJs.context(l, WR_D[l], WR
   if (/\b(25000|5000|108)\b|\b[0-9] ?\/ ?108/.test(wrJs.CLIENT)) throw new Error('src/worker-relief.js: amounts and rates come from data/worker-relief-2026.json, not the code');
 }
 const WR_CSS = `<style>
+.fnref+.fnref{margin-inline-start:5px}
+.wr-tldr{margin:0;padding:6px 16px 16px;font-size:1.05rem;line-height:1.85;font-weight:600;overflow-wrap:anywhere}
+.wr-tldr+dl{border-top:1px solid var(--line)}
+.wr-tab{margin-top:10px;border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden}
+.wr-tab table{width:100%;border-collapse:collapse;font-size:.9rem;line-height:1.6;font-variant-numeric:tabular-nums}
+.wr-tab th,.wr-tab td{padding:9px 12px;text-align:start;vertical-align:top;border-top:1px solid var(--line);overflow-wrap:break-word}
+.wr-tab thead th{border-top:0;font-size:.8125rem;color:var(--muted)}
+.wr-tab tr.wr-max{background:color-mix(in srgb,var(--gold) 14%,transparent)}
+@media (max-width:520px){.wr-tab th,.wr-tab td{padding:8px 8px}.wr-tab table{font-size:.84rem}}
+.wr-qa h3{margin:18px 0 4px;font-family:var(--f-body);font-weight:700;font-size:1rem}
+.wr-qa p{margin:0}
 .wr-ans{display:grid;gap:0;margin-top:8px;border:1px solid color-mix(in srgb,var(--gold) 45%,var(--line));border-inline-start:4px solid var(--gold);border-radius:14px;background:var(--surface);overflow:hidden}
 .wr-ans>h2{margin:0;padding:14px 16px 4px;font-family:var(--f-body);font-weight:700;font-size:1.1rem;color:var(--gold)}
 .wr-ans dl{margin:0;display:grid}
@@ -2622,33 +2639,37 @@ function wrpPage(lang) {
     { '@context': 'https://schema.org', '@type': 'Article', headline: updTitle(W.title, WRP.updated, lang), description: W.desc, inLanguage: LANG_TAG[lang], datePublished: WRP.published, dateModified: WRP.updated,
       author: { '@type': 'Organization', name: 'Free Lunch Lab', url: abs(DEFAULT_LANG) }, publisher: { '@type': 'Organization', name: 'Free Lunch Lab', url: abs(DEFAULT_LANG) },
       mainEntityOfPage: url, image: ogImage(`guide/${lang}/${WRP.id}.jpg`), isBasedOn: `${SITE_URL}/worker-relief-2026.json` },
-    { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: W.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: plain(a) } })) },
+    { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [...W.faq, ...W.sections.flatMap(([, , ps]) => ps.flatMap(p => p.qa || []).slice(1))].map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: plain(a) } })) },
   ];
-  const toc = [...W.sections.map(([id, h]) => [id, h]), ['wr-calc', W.calcH], ['wr-dates', W.timelineH], ['wr-faq', W.faqH], ['wr-log', W.logH]];
+  const toc = [W.sections[1].slice(0, 2), ['wr-calc', W.calcH], W.sections[0].slice(0, 2), ...W.sections.slice(2).map(([id, h]) => [id, h]), ['wr-dates', W.timelineH], ['wr-faq', W.faqH], ['wr-log', W.logH]];
   const sources = WRP.sources.map(x => `<li id="fn-${x.n}"><a href="${esc(x.url)}" target="_blank" rel="noopener" dir="auto">${esc(typeof x.label === 'string' ? x.label : (x.label[lang] || x.label.en))}</a> <a class="fnback" href="#ref-${x.n}" aria-label="↩">↩</a></li>`).join('');
   const related = [
     ...essays.map(e => [essayPath(lang, e) + '?s=wrp', e.title[lang] || e.title.en]),
     ...W.related.map(([href, text]) => [`${urlPath(lang)}${href.slice(1)}`, text]),
     [`${jbPath(lang)}?s=wrp`, JB[lang].short],
   ];
+  const secs = (a, z) => W.sections.slice(a, z).map(([id, h, paras]) => sec(id, h, paras.map(wrBlock(fn)).join(''))).join('\n');
   const body = `<nav class="crumbs" aria-label="${esc(L.crumbLabel)}"><ol><li><a href="${home}">${esc(L.brandPlain)}</a></li><li aria-current="page">${esc(W.short)}</li></ol></nav>
 <main class="guide wr">
 <article>
 <header class="orgs-head"><p class="eyebrow">${esc(W.eb)}</p><h1>${esc(updTitle(W.title, WRP.updated, lang))}</h1><p class="byline">${esc(L.essayBy)} · <time datetime="${WRP.updated}">${esc(W.updatedL)} ${esc(longDate(WRP.updated, lang))}</time></p><p class="wr-asof">${esc(W.asOf)}</p>
 ${shareRow(lang, W.title, url, { compact: true, mk: k => `${url}?s=${k}` })}</header>
-<section class="wr-ans" id="wr-answer" aria-labelledby="wr-ans-h"><h2 id="wr-ans-h">${esc(W.answerH)}</h2><dl>${W.answer.map(([k, v, st]) => `<div><dt>${esc(k)}</dt><dd>${fn(v)}${chip(st)}</dd></div>`).join('')}</dl>
+<section class="wr-ans" id="wr-answer" aria-labelledby="wr-ans-h"><h2 id="wr-ans-h">${esc(W.answerH)}</h2><p class="wr-tldr">${fn(W.tldr)}</p><dl>${W.answer.map(([k, v, st]) => `<div><dt>${esc(k)}</dt><dd>${fn(v)}${chip(st)}</dd></div>`).join('')}</dl>
 <div class="wr-open"><h3>${esc(W.openH)}</h3><ul>${W.open.map(x => `<li>${fn(x)}</li>`).join('')}</ul></div></section>
 <p class="wr-legend">${WR_STATUS.map(k => chip(k)).join(' ')} ${esc(W.legend)}</p>
-<p class="cx-idx"><a href="${jbPath(lang)}?s=wrp-top">${esc(JB[lang].wrpLink)} ${arrow}</a></p>
-<section class="g-sum" aria-label="${esc(W.short)}">${W.lead.map(p => `<p>${fn(p)}</p>`).join('')}</section>
-<nav class="org-toc g-toc" aria-label="${esc(W.toc)}">${toc.map(([id, h]) => `<a href="#${id}">${esc(h)}</a>`).join('')}</nav>
-${W.sections.map(([id, h, paras]) => sec(id, h, paras.map(p => Array.isArray(p) ? `<ul class="g-list">${p.map(x => `<li>${fn(x)}</li>`).join('')}</ul>` : `<p>${fn(p)}</p>`).join(''))).join('\n')}
+${secs(1, 2)}
 <section class="g-sec" id="wr-calc"><h2>${esc(W.calcH)}</h2><p>${fn(W.calcIntro)}</p>
 <noscript><p class="hh-nojs">${esc(C.noJs)}</p></noscript>
 <form class="cx-form hh-form" id="wr" onsubmit="return false"><div class="hh-ctl" id="wrCtl">${X.controls(s0)}</div></form>
 <p class="hh-sr" id="wrLive" aria-live="polite"></p>
 <section class="cx-res hh-res" id="wrRes">${X.result(s0)}</section>
+${wrShare(lang, s0)}
 <p class="cx-idx"><a href="${hhPath(lang)}?s=wrp-calc">${esc(W.hhLink)} ${arrow}</a></p></section>
+<p class="cx-idx"><a href="${jbPath(lang)}?s=wrp-top">${esc(JB[lang].wrpLink)} ${arrow}</a></p>
+<section class="g-sum" aria-label="${esc(W.short)}">${W.lead.map(p => `<p>${fn(p)}</p>`).join('')}</section>
+<nav class="org-toc g-toc" aria-label="${esc(W.toc)}">${toc.map(([id, h]) => `<a href="#${id}">${esc(h)}</a>`).join('')}</nav>
+${secs(0, 1)}
+${secs(2)}
 ${sec('wr-dates', W.timelineH, `<ol class="tl g-tl">${W.timeline.map(([iso, when, t, st]) => `<li class="tl-item"><div class="tl-when"><time${/^\d{4}(-\d\d(-\d\d)?)?$/.test(iso) ? ` datetime="${iso}"` : ''}>${esc(when)}</time>${chip(st)}</div><p>${fn(t)}</p></li>`).join('')}</ol>`)}
 ${sec('wr-faq', W.faqH, `<div class="faq">${W.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${fn(a)}</p></details>`).join('')}</div>`)}
 <section class="g-sec" id="wr-related"><h2>${esc(W.relatedH)}</h2><ul class="g-list">${related.map(([href, t]) => `<li><a href="${href}">${esc(t)}</a></li>`).join('')}</ul></section>
@@ -2686,7 +2707,7 @@ const jbPath = l => `${urlPath(l)}guides/${JB.id}/`;
 const jbAbs = l => SITE_URL + jbPath(l);
 const JBF = require('./data/japan-benefits-2026.json');
 const JB_STATUS = ['running', 'bill', 'considering', 'reported', 'none', 'ended'];
-const JB_FIELDS = ['title', 'short', 'eb', 'desc', 'asOf', 'lead', 'answerH', 'answer', 'legend', 'openH', 'open', 'toc', 'listH', 'items', 'fieldL', 'scamH', 'scam', 'localH', 'local', 'timelineH', 'timeline', 'faqH', 'faq', 'relatedH', 'related', 'logH', 'updatedL', 'statusL', 'wrpLink', 'hhLink', 'about'];
+const JB_FIELDS = ['title', 'short', 'eb', 'desc', 'asOf', 'tldr', 'nextH', 'next', 'calcH', 'calcIntro', 'calcMore', 'lead', 'answerH', 'answer', 'legend', 'openH', 'open', 'toc', 'listH', 'items', 'fieldL', 'scamH', 'scam', 'localH', 'local', 'timelineH', 'timeline', 'faqH', 'faq', 'relatedH', 'related', 'logH', 'updatedL', 'statusL', 'wrpLink', 'hhLink', 'about'];
 const JB_ITEM_FIELDS = ['name', 'gist', 'amount', 'who', 'when', 'how'];
 const JB_FIELD_L = ['amount', 'who', 'when', 'how', 'checked', 'more'];
 {
@@ -2721,7 +2742,7 @@ const JB_FIELD_L = ['amount', 'who', 'when', 'how', 'checked', 'more'];
       if (it.more && !Array.isArray(it.more)) throw new Error(`JB.${l}.items.${it.id}.more: must be a list`);
       if ((it.more || []).length !== (JB.ja.items[i].more || []).length) throw new Error(`JB.${l}.items.${it.id}.more: differs in length from ja`);
     });
-    if (J.answer.length !== JB.ja.answer.length || J.timeline.length !== JB.ja.timeline.length || J.faq.length !== JB.ja.faq.length || J.open.length !== JB.ja.open.length || J.scam.length !== JB.ja.scam.length || J.local.length !== JB.ja.local.length) throw new Error(`JB.${l}: answer, open, timeline, faq, scam or local differ in length from ja`);
+    if (J.answer.length !== JB.ja.answer.length || J.timeline.length !== JB.ja.timeline.length || J.faq.length !== JB.ja.faq.length || J.open.length !== JB.ja.open.length || J.next.length !== JB.ja.next.length || J.scam.length !== JB.ja.scam.length || J.local.length !== JB.ja.local.length) throw new Error(`JB.${l}: answer, open, timeline, faq, scam or local differ in length from ja`);
     J.answer.forEach((a, i) => { if (a[2] !== JB.ja.answer[i][2] || !JB_STATUS.includes(a[2])) throw new Error(`JB.${l}.answer ${i}: status must match ja`); });
     J.timeline.forEach((t, i) => { if (t[0] !== JB.ja.timeline[i][0] || t[3] !== JB.ja.timeline[i][3] || !JB_STATUS.includes(t[3])) throw new Error(`JB.${l}.timeline ${i}: date and status must match ja`); });
     const refs = JSON.stringify(J).match(/\[(\d+)\]/g) || [];
@@ -2757,6 +2778,9 @@ const JB_CSS = `<style>
 .jb-scam ul{margin:0;padding-inline-start:1.2em;display:grid;gap:4px;font-size:.92rem;line-height:1.7}
 .wr-asof.jb-asof{font-size:.95rem;font-weight:700;color:var(--ink)}
 </style>`;
+// 一覧のページの計算機は、支援金だけの小さい版（D.mini）
+const JB_D = Object.fromEntries(LANGS.map(l => [l, { ...WR_D[l], mini: 1 }]));
+const context2 = l => wrJs.context(l, JB_D[l], WRP[l].calc);
 function jbPage(lang) {
   const L = T[lang], J = JB[lang], home = urlPath(lang), url = jbAbs(lang), rtl = RTL.has(lang), arrow = rtl ? '←' : '→';
   const seen = new Set();
@@ -2774,7 +2798,8 @@ function jbPage(lang) {
       mainEntityOfPage: url, image: ogImage(`guide/${lang}/${JB.id}.jpg`), isBasedOn: `${SITE_URL}/japan-benefits-2026.json` },
     { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: J.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: plain(a) } })) },
   ];
-  const toc = [['jb-list', J.listH], ...J.items.map(it => [`jb-${it.id}`, it.name]), ['jb-local', J.localH], ['jb-scam', J.scamH], ['jb-dates', J.timelineH], ['jb-faq', J.faqH], ['jb-log', J.logH]];
+  const X = context2(lang), s0 = X.parse({});
+  const toc = [['wr-calc', J.calcH], ['jb-next', J.nextH], ['jb-list', J.listH], ...J.items.map(it => [`jb-${it.id}`, it.name]), ['jb-local', J.localH], ['jb-scam', J.scamH], ['jb-dates', J.timelineH], ['jb-faq', J.faqH], ['jb-log', J.logH]];
   const sources = JB.sources.map(x => `<li id="fn-${x.n}"><a href="${esc(x.url)}" target="_blank" rel="noopener" dir="auto">${esc(x.label[lang] || x.label.en)}</a> <a class="fnback" href="#ref-${x.n}" aria-label="↩">↩</a></li>`).join('');
   const related = [[`${wrpPath(lang)}?s=jb`, WRP[lang].short], ...J.related.map(([href, text]) => [`${urlPath(lang)}${href.slice(1)}`, text])];
   const items = J.items.map(it => {
@@ -2790,9 +2815,16 @@ function jbPage(lang) {
 <article>
 <header class="orgs-head"><p class="eyebrow">${esc(J.eb)}</p><h1>${esc(updTitle(J.title, JB.updated, lang))}</h1><p class="byline">${esc(L.essayBy)} · <time datetime="${JB.updated}">${esc(J.updatedL)} ${esc(longDate(JB.updated, lang))}</time></p><p class="wr-asof jb-asof">${esc(J.asOf)}</p>
 ${shareRow(lang, J.title, url, { compact: true, mk: k => `${url}?s=${k}` })}</header>
-<section class="wr-ans" id="jb-answer" aria-labelledby="jb-ans-h"><h2 id="jb-ans-h">${esc(J.answerH)}</h2><dl>${J.answer.map(([k, v, st]) => `<div><dt>${esc(k)}</dt><dd>${fn(v)}${chip(st)}</dd></div>`).join('')}</dl>
+<section class="wr-ans" id="jb-answer" aria-labelledby="jb-ans-h"><h2 id="jb-ans-h">${esc(J.answerH)}</h2><p class="wr-tldr">${fn(J.tldr)}</p><dl>${J.answer.map(([k, v, st]) => `<div><dt>${esc(k)}</dt><dd>${fn(v)}${chip(st)}</dd></div>`).join('')}</dl>
 <div class="wr-open"><h3>${esc(J.openH)}</h3><ul>${J.open.map(x => `<li>${fn(x)}</li>`).join('')}</ul></div></section>
 <p class="wr-legend">${JB_STATUS.map(k => chip(k)).join(' ')} ${esc(J.legend)}</p>
+<section class="g-sec" id="wr-calc"><h2>${esc(J.calcH)}</h2><p>${esc(J.calcIntro)}</p>
+<form class="cx-form hh-form" id="wr" onsubmit="return false"><div class="hh-ctl" id="wrCtl">${X.controls(s0)}</div></form>
+<p class="hh-sr" id="wrLive" aria-live="polite"></p>
+<section class="cx-res hh-res" id="wrRes">${X.result(s0)}</section>
+${wrShare(lang, s0)}
+<p class="cx-idx"><a href="${wrpPath(lang)}?s=jb-calc">${esc(J.calcMore)} ${arrow}</a></p></section>
+${sec('jb-next', J.nextH, `<dl class="jb-dl">${J.next.map(([w, t, st]) => `<div><dt>${esc(w)}</dt><dd>${fn(t)}${chip(st)}</dd></div>`).join('')}</dl>`)}
 <section class="g-sum" aria-label="${esc(J.short)}">${J.lead.map(p => `<p>${fn(p)}</p>`).join('')}</section>
 <nav class="org-toc g-toc" aria-label="${esc(J.toc)}">${toc.map(([id, h]) => `<a href="#${id}">${esc(h)}</a>`).join('')}</nav>
 ${sec('jb-list', J.listH, `<ul class="jb-ov">${J.items.map(it => `<li><a class="jb-n" href="#jb-${it.id}">${esc(it.name)}</a><span>${chip(meta(it.id).status)}</span><p class="jb-g">${esc(plain(it.gist))}</p></li>`).join('')}</ul>`)}
@@ -2807,7 +2839,7 @@ ${sec('jb-log', J.logH, `<ol class="g-log">${JB.log.map(x => `<li><time datetime
 </article>
 <p class="back"><a class="btn line" href="${home}">${rtl ? '→' : '←'} ${esc(L.backHome)}</a></p>
 </main>`;
-  return shell(lang, { title: `${updTitle(J.title, JB.updated, lang)} | ${L.title}`, desc: clip(J.desc, lang), hrefFor: jbAbs, pathFor: jbPath, ld, ogType: 'article', body, script: shareScript(L), image: ogImage(`guide/${lang}/${JB.id}.jpg`), extraHead: WR_CSS + '\n' + JB_CSS + '\n' });
+  return shell(lang, { title: `${updTitle(J.title, JB.updated, lang)} | ${L.title}`, desc: clip(J.desc, lang), hrefFor: jbAbs, pathFor: jbPath, ld, ogType: 'article', body, script: shareScript(L) + `<script>(function(){var D=${jsonScript(JB_D[lang])},L=${jsonScript(WRP[lang].calc)},LANG=${JSON.stringify(lang)};${wrJs.CLIENT}${wrJs.BOOT}})()</script>`, image: ogImage(`guide/${lang}/${JB.id}.jpg`), extraHead: HH_CSS + '\n' + WR_CSS + '\n' + JB_CSS + '\n' });
 }
 // 照合: データファイルの事実ごとの digits が、各言語のページの本文（<main>）にあるか（就業者負担軽減支援金のページと同じ読み方）
 const pageNums = file => {

@@ -7,7 +7,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "about": "Figures behind the roundup of Japan's national cash benefits and subsidies, /guides/japan-benefits-2026/. Each fact gives its value, the benefit it belongs to (item), the date or period it refers to, its status (running: decided and running; bill: in a bill before the Diet; considering: the government says it is considering it; reported: reported by the press only; none: not decided or not planned; ended), the source URL with its name in Japanese and English, and the day it was checked. Facts shared with the Worker Burden Relief Payment page name the fact in worker-relief-2026.json under 'wrp' and have the same value and source. build.js checks that every language of the page carries the digits listed under 'digits' (any one of the alternatives in each nested list).",
   "page": "guides/japan-benefits-2026/",
-  "retrieved": "2026-12-07",
+  "retrieved": "2026-12-25",
   "facts": [
     {
       "id": "wrpMaxPerWorker",
@@ -278,42 +278,138 @@
     {
       "id": "wrpSessionEnds",
       "item": "wrp",
-      "value": "2026-12-12",
-      "unit": "date",
-      "status": "none",
-      "date": "2026-12-06",
-      "note": "69-day session to 12 December; no extension decided as of 6 Dec (Jiji Press, 6 Dec: the ruling side has an extension of about one week in view; the LDP's Diet affairs chief in the House of Councillors denied one was needed)",
-      "source": "https://news.yahoo.co.jp/articles/334a8f365edae0b9f577d7de7aa90d77333d4647",
+      "value": "2026-12-23",
+      "unit": "date the Diet session now ends, extended by 11 days from 12 December (voted by the House of Representatives plenary on 11 Dec at the request of the LDP and Ishin, with the DPP among those in favour)",
+      "status": "reported",
+      "date": "2026-12-11",
+      "note": "NHK, 11 Dec 2026; the session was originally due to end on 12 December",
+      "source": "https://news.web.nhk/newsweb/na/nd-20261211de90477",
       "sourceLabel": {
-        "ja": "時事通信（Yahoo!ニュース）「消費減税採決へ大詰めの攻防　国会最終盤、会期延長が焦点」（2026年12月6日）",
-        "en": "Jiji Press via Yahoo! News — Final push toward a vote on the consumption tax cut; a session extension is the focus (6 Dec 2026, in Japanese)"
+        "ja": "NHK（2026年12月11日）衆議院本会議が国会の会期を12月23日まで11日間延長することを議決",
+        "en": "NHK — House of Representatives plenary extends the Diet session by 11 days to 23 December (11 Dec 2026, in Japanese)"
       },
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-14",
       "wrp": "sessionEnds",
       "digits": [
         [
-          "12"
+          "23"
         ]
       ]
     },
     {
       "id": "wrpPassTarget",
       "item": "wrp",
-      "value": "2026-12-11",
-      "unit": "date the ruling side aims to pass the bill in the House of Councillors plenary session (reported plan)",
-      "status": "reported",
-      "date": "2026-12-06",
-      "note": "Jiji Press, 6 Dec 2026; the ruling side is four seats short of a majority in the House of Councillors; reported plans, not decided",
-      "source": "https://news.yahoo.co.jp/articles/334a8f365edae0b9f577d7de7aa90d77333d4647",
+      "value": "2026-12-14",
+      "unit": "date the House of Councillors plenary passed the bill (by majority, push-button vote), after its special committee rejected it on 11 Dec; the bill became law",
+      "status": "bill",
+      "date": "2026-12-14",
+      "note": "House of Councillors bill record, Cabinet Bill No. 1 of the 222nd Diet",
+      "source": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222001.htm",
       "sourceLabel": {
-        "ja": "時事通信（Yahoo!ニュース）「消費減税採決へ大詰めの攻防　国会最終盤、会期延長が焦点」（2026年12月6日）",
-        "en": "Jiji Press via Yahoo! News — Final push toward a vote on the consumption tax cut; a session extension is the focus (6 Dec 2026, in Japanese)"
+        "ja": "参議院「議案情報」閣法第1号（第222回国会）：参議院本会議で可決（2026年12月14日）、公布（12月18日、法律第102号）",
+        "en": "House of Councillors — Bill information, Cabinet Bill No. 1, 222nd Diet: passed in the plenary (14 Dec 2026), promulgated (18 Dec, Act No. 102) (in Japanese)"
       },
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-21",
       "wrp": "passTarget",
       "digits": [
         [
+          "14"
+        ]
+      ]
+    },
+    {
+      "id": "wrpVoteCount",
+      "item": "wrp",
+      "value": "126-117",
+      "unit": "votes in favour and against in the House of Councillors plenary on 14 Dec 2026",
+      "status": "reported",
+      "date": "2026-12-14",
+      "note": "Kyodo News: ruling bloc plus some opposition and independent members voted in favour",
+      "source": "https://kumanichi.com/articles/2068456",
+      "sourceLabel": {
+        "ja": "共同通信（熊本日日新聞）「消費減税、来年4月から実施 飲食料品1%、就業者に新給付」（2026年12月14日）",
+        "en": "Kyodo News via Kumamoto Nichinichi Shimbun — Consumption tax cut from next April; food at 1%, new payment for workers (14 Dec 2026, in Japanese)"
+      },
+      "asOf": "2026-12-21",
+      "wrp": "voteCount",
+      "digits": [
+        [
+          "126"
+        ],
+        [
+          "117"
+        ]
+      ]
+    },
+    {
+      "id": "wrpPromulgated",
+      "item": "wrp",
+      "value": "2026-12-18",
+      "unit": "date the law was promulgated (Act No. 102)",
+      "status": "bill",
+      "date": "2026-12-18",
+      "note": "House of Councillors bill record: promulgation 18 Dec 2026, law number 102",
+      "source": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222001.htm",
+      "sourceLabel": {
+        "ja": "参議院「議案情報」閣法第1号（第222回国会）：公布（2026年12月18日、法律第102号）",
+        "en": "House of Councillors — Bill information, Cabinet Bill No. 1, 222nd Diet: promulgated 18 Dec 2026, Act No. 102 (in Japanese)"
+      },
+      "asOf": "2026-12-21",
+      "wrp": "promulgated",
+      "digits": [
+        [
+          "18"
+        ],
+        [
+          "102"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFundingPostponed",
+      "item": "wrp",
+      "value": "about 10 trillion yen over two years",
+      "unit": "cost of the food tax cut and related measures over two years, with how to fund it put off (Kyodo)",
+      "status": "reported",
+      "date": "2026-12-14",
+      "note": "Kyodo News, 14 Dec 2026",
+      "source": "https://kumanichi.com/articles/2068456",
+      "sourceLabel": {
+        "ja": "共同通信（熊本日日新聞）「消費減税、来年4月から実施 飲食料品1%、就業者に新給付」（2026年12月14日）",
+        "en": "Kyodo News via Kumamoto Nichinichi Shimbun — Consumption tax cut from next April; food at 1%, new payment for workers (14 Dec 2026, in Japanese)"
+      },
+      "asOf": "2026-12-21",
+      "wrp": "fundingPostponed",
+      "digits": [
+        [
+          "10"
+        ]
+      ]
+    },
+    {
+      "id": "wrpCommitteeVote",
+      "item": "wrp",
+      "value": "2026-12-11",
+      "unit": "date the House of Councillors special committee rejected the bill, 19 votes to 20",
+      "status": "reported",
+      "date": "2026-12-11",
+      "note": "Mainichi Shimbun via Yahoo! News: first rejection of a government bill by an upper house committee since 2009; a plenary reversal passage would be the first since 1979 (47 years); NHK, 11 Dec 2026 also reports the rejection",
+      "source": "https://news.yahoo.co.jp/articles/365ac8e2533ad4ed57880face71434d413e83695",
+      "sourceLabel": {
+        "ja": "毎日新聞（Yahoo!ニュース）「消費税減税法案、14日参院採決へ 政府、本会議で逆転可決目指す」（2026年12月）",
+        "en": "Mainichi Shimbun via Yahoo! News — Consumption tax cut bill to go to an upper house vote on the 14th; the government aims for a reversal passage in the plenary (Dec 2026, in Japanese)"
+      },
+      "asOf": "2026-12-21",
+      "wrp": "committeeVote",
+      "digits": [
+        [
           "11"
+        ],
+        [
+          "19"
+        ],
+        [
+          "20"
         ]
       ]
     },
@@ -478,13 +574,13 @@
       "unit": "% consumption tax on food and drink (national 0.78% plus local)",
       "status": "bill",
       "period": "2027-04-01 to 2029-03-31",
-      "note": "bill (outline 9 Oct 2026); same food as the current reduced rate",
+      "note": "bill (outline 9 Oct 2026); same food as the current reduced rate; the law passed the House of Councillors plenary on 14 Dec 2026 and was promulgated on 18 Dec",
       "source": "https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20261009/siryou2.pdf",
       "sourceLabel": {
         "ja": "内閣官房・財務省「法律案要綱」（2026年10月9日、PDF）",
         "en": "Cabinet Secretariat and Ministry of Finance — Outline (yōkō) of the bill (9 Oct 2026; PDF, in Japanese)"
       },
-      "asOf": "2026-11-23",
+      "asOf": "2026-12-21",
       "wrp": "foodRateCut",
       "digits": [
         "1"
@@ -668,20 +764,20 @@
     {
       "id": "fuelRate",
       "item": "fuel",
-      "value": 24.2,
-      "unit": "yen per litre subsidy for petrol, diesel, kerosene and heavy oil from 3 Dec 2026 (jet fuel 19.3; 27.3 and 21.8 from 26 Nov)",
+      "value": 17.3,
+      "unit": "yen per litre subsidy for petrol, diesel, kerosene and heavy oil from 17 Dec 2026 (jet fuel 13.8; 23.2 and 18.5 from 10 Dec, 24.2 and 19.3 from 3 Dec, 27.3 and 21.8 from 26 Nov)",
       "status": "running",
-      "date": "2026-12-03",
+      "date": "2026-12-17",
       "note": "emergency measure since 19 Mar 2026; covers the part of the national average petrol price above the base price",
       "source": "https://nenryo-teigakuhikisage.go.jp/",
       "sourceLabel": {
-        "ja": "資源エネルギー庁「中東情勢を踏まえた緊急的激変緩和措置」（2026年12月3日以降の支給単価）",
-        "en": "Agency for Natural Resources and Energy — Emergency fuel price measure (subsidy rates from 3 Dec 2026, in Japanese)"
+        "ja": "資源エネルギー庁「中東情勢を踏まえた緊急的激変緩和措置」（2026年12月17日以降の支給単価）",
+        "en": "Agency for Natural Resources and Energy — Emergency fuel price measure (subsidy rates from 17 Dec 2026, in Japanese)"
       },
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-21",
       "digits": [
         [
-          "242"
+          "173"
         ]
       ]
     },
@@ -1091,6 +1187,138 @@
       "digits": [
         [
           "5000"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFy2027MaxPerWorker",
+      "item": "wrp",
+      "value": 27000,
+      "unit": "yen per person per year, maximum ('support base amount'), FY2027",
+      "status": "bill",
+      "date": "2026-12-25",
+      "note": "Shown as an illustration (image) in the Ministry of Finance document; formally set by Cabinet order",
+      "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/01.pdf",
+      "sourceLabel": {
+        "ja": "財務省「令和9年度予算のポイント」（2026年12月25日、PDF）",
+        "en": "Ministry of Finance — Key points of the fiscal 2027 budget proposal (25 Dec 2026, PDF, in Japanese)"
+      },
+      "asOf": "2026-12-25",
+      "wrp": "fy2027MaxPerWorker",
+      "digits": [
+        [
+          "27000"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFy2027PerChild",
+      "item": "wrp",
+      "value": 5000,
+      "unit": "yen per child under 16 per year, FY2027",
+      "status": "bill",
+      "date": "2026-12-25",
+      "note": "Same chart",
+      "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/01.pdf",
+      "sourceLabel": {
+        "ja": "財務省「令和9年度予算のポイント」（2026年12月25日、PDF）",
+        "en": "Ministry of Finance — Key points of the fiscal 2027 budget proposal (25 Dec 2026, PDF, in Japanese)"
+      },
+      "asOf": "2026-12-25",
+      "wrp": "fy2027PerChild",
+      "digits": [
+        [
+          "5000"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFy2027Floor",
+      "item": "wrp",
+      "value": 560000,
+      "unit": "yen of annual salary: lower limit, FY2027",
+      "status": "bill",
+      "date": "2026-12-25",
+      "note": "Same chart",
+      "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/01.pdf",
+      "sourceLabel": {
+        "ja": "財務省「令和9年度予算のポイント」（2026年12月25日、PDF）",
+        "en": "Ministry of Finance — Key points of the fiscal 2027 budget proposal (25 Dec 2026, PDF, in Japanese)"
+      },
+      "asOf": "2026-12-25",
+      "wrp": "fy2027Floor",
+      "digits": [
+        [
+          "560000",
+          "56"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFy2027Ceiling",
+      "item": "wrp",
+      "value": 4800000,
+      "unit": "yen of annual salary: upper limit, no children",
+      "status": "bill",
+      "date": "2026-12-25",
+      "note": "Same chart",
+      "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/01.pdf",
+      "sourceLabel": {
+        "ja": "財務省「令和9年度予算のポイント」（2026年12月25日、PDF）",
+        "en": "Ministry of Finance — Key points of the fiscal 2027 budget proposal (25 Dec 2026, PDF, in Japanese)"
+      },
+      "asOf": "2026-12-25",
+      "wrp": "fy2027Ceiling",
+      "digits": [
+        [
+          "4800000",
+          "480",
+          "48"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFy2027People",
+      "item": "wrp",
+      "value": 34000000,
+      "unit": "people, about 60% of current workers",
+      "status": "bill",
+      "date": "2026-12-25",
+      "note": "Same page",
+      "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/01.pdf",
+      "sourceLabel": {
+        "ja": "財務省「令和9年度予算のポイント」（2026年12月25日、PDF）",
+        "en": "Ministry of Finance — Key points of the fiscal 2027 budget proposal (25 Dec 2026, PDF, in Japanese)"
+      },
+      "asOf": "2026-12-25",
+      "wrp": "fy2027People",
+      "digits": [
+        [
+          "34000000",
+          "3400",
+          "34"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFy2029MaxPerWorker",
+      "item": "wrp",
+      "value": 100000,
+      "unit": "yen per person per year, about, full scheme from FY2029",
+      "status": "bill",
+      "date": "2026-12-25",
+      "note": "Same chart, marked as about",
+      "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/01.pdf",
+      "sourceLabel": {
+        "ja": "財務省「令和9年度予算のポイント」（2026年12月25日、PDF）",
+        "en": "Ministry of Finance — Key points of the fiscal 2027 budget proposal (25 Dec 2026, PDF, in Japanese)"
+      },
+      "asOf": "2026-12-25",
+      "wrp": "fy2029MaxPerWorker",
+      "digits": [
+        [
+          "100000",
+          "10"
         ]
       ]
     }

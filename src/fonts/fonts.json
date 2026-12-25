@@ -2003,6 +2003,10 @@
    {
     "file": "dela-gothic-one-400-ja-ea8215a507.woff2",
     "chars": "過"
+   },
+   {
+    "file": "dela-gothic-one-400-ja-a21896d461.woff2",
+    "chars": "務夫妻弁扶養"
    }
   ],
   "ja:dot": [
@@ -2971,6 +2975,10 @@
    {
     "file": "noto-sans-sc-900-zh-af325ec7a8.woff2",
     "chars": "截折离"
+   },
+   {
+    "file": "noto-sans-sc-900-zh-5b65b9ef99.woff2",
+    "chars": "偶养兼化围抚缴范辩"
    }
   ],
   "zh:dot": [

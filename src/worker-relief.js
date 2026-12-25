@@ -25,7 +25,7 @@ function parse(q) {
   var d = D.def;
   return { w: int(q.w, 0, 10, d.w), c: int(q.c, 0, 10, d.c), o: int(q.o, 0, 10, d.o), f: int(q.f, 0, 2000000, d.f) };
 }
-function query(s) { return 'w=' + s.w + '&c=' + s.c + (s.o ? '&o=' + s.o : '') + '&f=' + s.f; }
+function query(s) { return D.mini ? 'w=' + s.w + '&c=' + s.c : 'w=' + s.w + '&c=' + s.c + (s.o ? '&o=' + s.o : '') + '&f=' + s.f; }
 function calc(s) {
   var pay = D.perWorker * s.w + D.perChild * s.c;
   var food = Math.round(s.f * 12 * (D.rateNow - D.rateCut) / (100 + D.rateNow));
@@ -42,10 +42,10 @@ function controls(s) {
   return '<fieldset class="cx-f"><legend>' + esc(L.family) + '</legend><div class="hh-sts">'
     + stepper('w', L.workers, s.w, L.workersHint)
     + stepper('c', L.kids, s.c, L.kidsHint)
-    + stepper('o', L.others, s.o, L.othersHint) + '</div></fieldset>'
-    + '<fieldset class="cx-f"><legend>' + esc(L.food) + '</legend>'
+    + (D.mini ? '' : stepper('o', L.others, s.o, L.othersHint)) + '</div></fieldset>'
+    + (D.mini ? '' : '<fieldset class="cx-f"><legend>' + esc(L.food) + '</legend>'
     + '<label class="cx-own"><span class="cx-own-l">' + esc(L.foodL) + '</span><span class="cx-own-in"><input class="cx-num" name="f" type="number" inputmode="numeric" min="0" max="2000000" step="1000" value="' + s.f + '"><span class="cx-cur">' + esc(D.fmt.unit) + '</span></span></label>'
-    + '<p class="hh-note">' + esc(L.foodHint) + '</p></fieldset>';
+    + '<p class="hh-note">' + esc(L.foodHint) + '</p></fieldset>');
 }
 function row(label, sub, v, cls) {
   return '<div' + (cls ? ' class="' + cls + '"' : '') + '><dt>' + esc(label) + (sub ? '<small>' + sub + '</small>' : '') + '</dt><dd>' + esc(yen(v)) + '</dd></div>';
@@ -55,6 +55,9 @@ function result(s) {
   var payF = fill(L.payF, { a: yen(D.perWorker), w: iso(s.w), k: yen(D.perChild), c: iso(s.c) });
   var foodF = fill(L.foodF, { f: yen(s.f), d: iso(D.rateNow - D.rateCut), b: iso(100 + D.rateNow) });
   var biF = fill(L.biF, { m: yen(D.bi), n: iso(r.n) });
+  // 給付金の一覧のページに置く小さい版: 支援金だけ
+  if (D.mini) return '<p class="eyebrow">' + esc(L.resEb) + '</p><p class="hh-bk hh-even">' + esc(L.status) + '</p>'
+    + '<p class="hh-main"><b id="wrTotal">' + esc(fill(L.year, { n: yen(r.pay) })) + '</b></p><p class="hh-rg">' + esc(payF) + '</p><p class="hh-now">' + esc(L.payNote) + '</p>';
   return '<p class="eyebrow">' + esc(L.resEb) + '</p>'
     + '<p class="hh-bk hh-even">' + esc(L.status) + '</p>'
     + '<p class="hh-main"><b id="wrTotal">' + esc(fill(L.year, { n: yen(r.total) })) + '</b></p>'
@@ -81,7 +84,17 @@ const BOOT = String.raw`
     if (all) ctl.innerHTML = controls(s);
     res.innerHTML = result(s);
     if (k) { var el = ctl.querySelector(k); if (el && el.disabled) el = el.parentNode.querySelector('.hh-sb:not([disabled])'); if (el) el.focus(); }
-    if (!quiet) { try { history.replaceState(null, '', location.pathname + '?' + query(s) + (mark ? '&s=' + mark : '') + location.hash); } catch (e) {} live.textContent = fill(L.year, { n: yen(calc(s).total) }); }
+    if (!quiet) { try { history.replaceState(null, '', location.pathname + '?' + query(s) + (mark ? '&s=' + mark : '') + location.hash); } catch (e) {} live.textContent = fill(L.year, { n: yen(D.mini ? calc(s).pay : calc(s).total) }); }
+    reshare();
+  }
+  // シェアの文の金額だけを、いまの結果に合わせる（URL には入力を入れない）
+  function reshare() {
+    var box = document.getElementById('wrShare');
+    if (!box) return;
+    var was = box.getAttribute('data-head'), now = fill(L.shareT, { n: yen(calc(s).pay) }), e = encodeURIComponent;
+    [].forEach.call(box.querySelectorAll('a[href]'), function (a) { a.setAttribute('href', a.getAttribute('href').split(e(was)).join(e(now))); });
+    [].forEach.call(box.querySelectorAll('[data-text]'), function (b) { b.setAttribute('data-text', b.getAttribute('data-text').split(was).join(now)); });
+    box.setAttribute('data-head', now);
   }
   ctl.addEventListener('click', function (e) {
     var b = e.target.closest ? e.target.closest('.hh-sb') : null;
