@@ -8,6 +8,7 @@ import CARDS from './calc-cards.json';
 import QZ_CARDS from './shindan-cards.json';
 import HH_CARDS from './household-cards.json';
 import AID_CARDS from './ai-dividend-cards.json';
+import H27_CARDS from './home-2027-cards.json';
 // 一部のページだけがある言語（src/partial/）: { pt: { home, notFound } }。build.js が書く
 import PARTIAL from './partial-langs.json';
 const LANGS = new Set(['ja', 'zh', 'hi', 'es', 'de', 'ar', ...Object.keys(PARTIAL)]);
@@ -52,7 +53,7 @@ export default {
       }
     } catch {}
     if (EMBED_PATH.test(url.pathname)) return framable(res);
-    return calcCard(request, url, res) || shindanCard(request, url, res) || householdCard(request, url, res) || aidCard(request, url, res) || res;
+    return calcCard(request, url, res) || shindanCard(request, url, res) || householdCard(request, url, res) || aidCard(request, url, res) || home2027Card(request, url, res) || res;
   },
 };
 
@@ -155,6 +156,15 @@ function aidCard(request, url, res) {
   const hit = Object.prototype.hasOwnProperty.call(AID_CARDS[lang] || {}, id) ? AID_CARDS[lang][id] : null;
   if (!hit) return res;
   return swapMeta(res, `${SITE}/og/aid/${lang}/${id}.jpg`, hit[0], hit[1]);
+}
+
+// 2027年の家計計算機のシェア: /calc/2027/?r={合計を1万円単位に丸めた数} なら、その合計だけのカード（/og/h27/{lang}/{r}.jpg）に差し替える
+function home2027Card(request, url, res) {
+  const m = request.method === 'GET' && res.status === 200 && url.search ? url.pathname.match(/^\/(?:(ja)\/)?calc\/2027\/$/) : null;
+  if (!m) return null;
+  const lang = m[1] || 'en', id = url.searchParams.get('r') || '';
+  const hit = Object.prototype.hasOwnProperty.call(H27_CARDS[lang] || {}, id) ? H27_CARDS[lang][id] : null;
+  return hit ? swapMeta(res, `${SITE}/og/h27/${lang}/${id}.jpg`, hit[0], hit[1]) : res;
 }
 
 function swapMeta(res, image, title, desc) {

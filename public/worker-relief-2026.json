@@ -1053,6 +1053,12 @@
   "calc": {
     "perWorker": "fy2027MaxPerWorker",
     "perChild": "fy2027PerChild",
+    "flat": "fy2027Flat",
+    "floor": "fy2027Floor",
+    "inStart": "fy2027PhaseInStart",
+    "inEnd": "fy2027PhaseInEnd",
+    "outStart": "fy2027PhaseOutStart",
+    "ceiling": "fy2027Ceiling",
     "rateNow": "foodRateNow",
     "rateCut": "foodRateCut",
     "bi": "comparison.biMonthly"

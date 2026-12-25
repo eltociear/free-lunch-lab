@@ -2,14 +2,27 @@
 // 最初の状態の HTML を書き出し、ビルド時の照合にも使う。数字は data/worker-relief-2026.json から build.js が D に入れて渡す（このファイルに金額や税率は書かない）
 //
 // 計算（年額）:
-//   支援金 = 1人あたりの最大額（検討中）× 対象になりうる働く大人 + 子ども1人あたりの加算（検討中）× 16歳未満の子ども
+//   支援金 = 1人あたりの最大額 × 対象になりうる働く大人 + 子ども1人あたりの加算 × 16歳未満の子ども（働く大人がいるときだけ）
 //   食料品の消費税の軽減 = 家で食べる食料品の支出（月・税込み）× (いまの税率 − 下げたあとの税率) / (100 + いまの税率) × 12
 //     （8% → 1% なら 7/108。税込みの値段が、下がった税率の分だけそのまま下がると仮定）
 //   合計 = 支援金 + 軽減
 //   比較の行: 全員に月 D.bi 円のベーシックインカム = D.bi × 12 × (働く大人 + 子ども + そのほかの家族)
 const vm = require('vm');
 
-const CLIENT = String.raw`
+// 支援金の1人あたりの年額（給与収入 inc、扶養している16歳未満の子ども kids 人）。/calc/2027/（src/home-2027.js）も同じ関数を使う。
+// 大綱の決まり: 下限を超えたら定額、逓増開始から逓増終了までまっすぐ増え、子どもの加算を足す。逓減開始からは（最大額＋加算）から一定の割合で減らし、低い方。1,000円単位に切り上げ。
+// 減る割合は子どもがいても同じ（最大額が ceiling でゼロになる割合）。子ども2人の上限は資料の554万円と一致する（build.js が確かめる）
+const SUPPORT = String.raw`
+function support(inc, kids) {
+  if (!(inc > D.floor)) return 0;
+  var add = D.perChild * kids, a = inc <= D.inStart ? D.flat : inc < D.inEnd ? D.flat + (D.perWorker - D.flat) * (inc - D.inStart) / (D.inEnd - D.inStart) : D.perWorker;
+  a += add;
+  if (inc > D.outStart) a = Math.min(a, D.perWorker + add - (inc - D.outStart) * D.perWorker / (D.ceiling - D.outStart));
+  return a <= 0 ? 0 : Math.ceil(a / 1000 - 1e-9) * 1000;
+}
+`;
+
+const CLIENT = SUPPORT + String.raw`
 function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 function fill(t, o) { return String(t).replace(/\{(\w+)\}/g, function (m, k) { return k in o ? o[k] : m; }); }
 // ar では数字の並びを LRI/PDI で囲む
@@ -27,7 +40,8 @@ function parse(q) {
 }
 function query(s) { return D.mini ? 'w=' + s.w + '&c=' + s.c : 'w=' + s.w + '&c=' + s.c + (s.o ? '&o=' + s.o : '') + '&f=' + s.f; }
 function calc(s) {
-  var pay = D.perWorker * s.w + D.perChild * s.c;
+  // 全員が最大額の年収（D.inEnd）として計算。子どもの加算は働く人の支援金に付くので、働く人がいなければ0
+  var pay = s.w ? support(D.inEnd, s.c) + support(D.inEnd, 0) * (s.w - 1) : 0;
   var food = Math.round(s.f * 12 * (D.rateNow - D.rateCut) / (100 + D.rateNow));
   return { pay: pay, food: food, total: pay + food, bi: D.bi * 12 * (s.w + s.c + s.o), n: s.w + s.c + s.o };
 }
@@ -52,7 +66,7 @@ function row(label, sub, v, cls) {
 }
 function result(s) {
   var r = calc(s);
-  var payF = fill(L.payF, { a: yen(D.perWorker), w: iso(s.w), k: yen(D.perChild), c: iso(s.c) });
+  var payF = fill(L.payF, { a: yen(D.perWorker), w: iso(s.w), k: yen(D.perChild), c: iso(s.w ? s.c : 0) });
   var foodF = fill(L.foodF, { f: yen(s.f), d: iso(D.rateNow - D.rateCut), b: iso(100 + D.rateNow) });
   var biF = fill(L.biF, { m: yen(D.bi), n: iso(r.n) });
   // 給付金の一覧のページに置く小さい版: 支援金だけ
@@ -130,4 +144,4 @@ function context(lang, D, L) {
     yen: n => call('yen', n),
   };
 }
-module.exports = { CLIENT, BOOT, context };
+module.exports = { CLIENT, SUPPORT, BOOT, context };

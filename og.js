@@ -496,6 +496,19 @@ for (const lang of ONLY) {
   { const html = wrpHtml(lang), rel = `guide/${lang}/${WRP.id}.jpg`, key = hash(html); if (fresh(rel, key)) kept++; else todo.push({ rel, key, mk: () => html, format: 'jpeg' }); }
   { const html = jbHtml(lang), rel = `guide/${lang}/${JB.id}.jpg`, key = hash(html); if (fresh(rel, key)) kept++; else todo.push({ rel, key, mk: () => html, format: 'jpeg' }); }
 }
+// 2027年の家計計算機（/calc/2027/、ja と en）: 入口と、合計だけの結果カード（文字は build.js が書く src/home-2027-cards.json）
+const H27 = require('./src/home-2027.js'), H27_CARDS = JSON.parse(fs.readFileSync(path.join(__dirname, 'src/home-2027-cards.json'), 'utf8'));
+for (const lang of ONLY.filter(l => H27.LANGS.includes(l))) {
+  const M = H27.TEXT[lang], card = (lead, main, sub, site) => frame(lang, 'essay', `<div class="mid">
+<p class="lbl hhc-lead">${esc(lead)}</p>
+<p class="hhc-b" data-fit="122,46,180"><bdi>${esc(main)}</bdi></p>
+<p class="desc hhc-s" data-fit="32,22,100">${esc(sub)}</p>
+</div>
+<div class="chips"><span>${esc(M.short)}</span><span class="site">${esc(site)}</span></div>`)
+    .replace('</style>', `.hhc-lead{letter-spacing:0;font-size:36px;color:#EEF1FF}.hhc-b{font-family:"${BODY[lang]}",sans-serif;font-weight:700;line-height:1.2;color:#FFD66B;word-break:auto-phrase;text-wrap:balance}.hhc-s{-webkit-line-clamp:2;color:#C9D0EE}.chips .site{font-size:26px;color:#FFD66B}</style>`);
+  const list = [[`h27/${lang}/index.jpg`, card(M.ogLead, M.idxMain, M.ogSub, M.ogYours)], ...Object.entries(H27_CARDS[lang]).map(([k, c]) => [`h27/${lang}/${k}.jpg`, card(c[2], c[3], c[4], M.ogYours)])];
+  for (const [rel, html] of list) { const key = hash(html); if (fresh(rel, key)) kept++; else todo.push({ rel, key, mk: () => html, format: 'jpeg' }); }
+}
 // 一部のページだけがある言語: 入口・計算機の結果・その言語だけのページ
 for (const lang of PARTS) {
   const P = PART[lang], card = (t, d, eb) => essayHtml({ title: { [lang]: t }, desc: { [lang]: d } }, lang).replace(/(<p class="cat"[^>]*>)[^<]*/, `$1${esc(eb)}`).replace('</style>', `${P.fonts.ogCss || ''}</style>`).replace('</body>', OP_REFIT + '</body>');

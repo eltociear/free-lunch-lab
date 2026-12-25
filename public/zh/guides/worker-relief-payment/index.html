@@ -1473,7 +1473,15 @@ html[lang="zh-Hans"] .qz-t,html[lang="hi"] .qz-t,html[lang="ar"] .qz-t{font-weig
 })();
 </script><script>(function(){function o(h,s){var t;try{t=h.length>1&&document.getElementById(decodeURIComponent(h.slice(1)))}catch(e){}if(!t)return;var c=0,k=t.classList.contains('g-fold')&&t.firstElementChild;if(k&&!k.open){k.open=true;c=1}for(var p=t.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS'&&!p.open){p.open=true;c=1}if(c&&s)t.scrollIntoView()}
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a){o(a.getAttribute('href'));var m=a.closest('.g-toc-m');if(m)m.open=false}});addEventListener('hashchange',function(){o(location.hash,1)});o(location.hash,1);
-addEventListener('beforeprint',function(){[].forEach.call(document.querySelectorAll('.g-fold>details,.g-old'),function(d){d.open=true})})})()</script><script>(function(){var D={"def":{"w":2,"c":2,"o":0,"f":60000},"fmt":{"man":true,"cur":"日元","unit":"日元","sep":",","paren":"（{x}）","colon":"："},"perWorker":27000,"perChild":5000,"rateNow":8,"rateCut":1,"bi":10000},L={"family":"家庭","workers":"可能符合条件的劳动者（成人）","workersHint":"上一年工作并有收入的人。年收入169万至280万日元可领满额","kids":"未满16岁的孩子","kidsHint":"2027、2028财年儿童加算的对象","others":"其他家庭成员","othersHint":"16岁以上的孩子、不工作的成人等。只计入下方的比较行","food":"食品支出","foodL":"在家吃的食品支出（每月，含税）","foodHint":"不包括外食和酒类（与目前的轻减税率一样不在范围内）。包括外带和配送的食品。初始值6万日元只是示例。","minus":"减少一位：{what}","plus":"增加一位：{what}","resEb":"我家的情况（每年）","status":"按2027财年的最高额计算","year":"每年{n}","totalSub":"支援金加上食品消费税下降部分的合计","payH":"支援金（最高额）","payF":"{a} × {w}人 ＋ {k} × {c}人","payNote":"每人最高额适用于年收入169万至280万日元的人，其他收入会减少或不符合条件。收入线等正式由政令决定。","foodH":"食品消费税下降的部分（8%→1%）","foodF":"{f} × {d}/{b} × 12个月","foodNote":"假设含税价格正好按税率差下降计算（含税108日元的商品变为101日元）。实际能降多少取决于商店。","totalH":"合计（每年）","biH":"比较：如果给所有人每月1万日元的基本收入","biRow":"基本收入（每月1万日元）","biF":"{m} × 12个月 × {n}人","biNote":"仅供比较的参考行。包括不工作的人在内，全家每个人都算，没有收入界线。不考虑财源。","noJs":"开启JavaScript后，可以改变人数和金额来计算。下面是两名工作的成人、两名未满16岁的孩子、每月食品支出6万日元的示例。","shareH":"分享结果","shareT":"日本的新支援金，我家最多能领{n}。你家呢？"},LANG="zh";
+addEventListener('beforeprint',function(){[].forEach.call(document.querySelectorAll('.g-fold>details,.g-old'),function(d){d.open=true})})})()</script><script>(function(){var D={"def":{"w":2,"c":2,"o":0,"f":60000},"fmt":{"man":true,"cur":"日元","unit":"日元","sep":",","paren":"（{x}）","colon":"："},"perWorker":27000,"perChild":5000,"flat":5000,"floor":560000,"inStart":1190000,"inEnd":1690000,"outStart":2800000,"ceiling":4800000,"rateNow":8,"rateCut":1,"bi":10000},L={"family":"家庭","workers":"可能符合条件的劳动者（成人）","workersHint":"上一年工作并有收入的人。年收入169万至280万日元可领满额","kids":"未满16岁的孩子","kidsHint":"2027、2028财年儿童加算的对象","others":"其他家庭成员","othersHint":"16岁以上的孩子、不工作的成人等。只计入下方的比较行","food":"食品支出","foodL":"在家吃的食品支出（每月，含税）","foodHint":"不包括外食和酒类（与目前的轻减税率一样不在范围内）。包括外带和配送的食品。初始值6万日元只是示例。","minus":"减少一位：{what}","plus":"增加一位：{what}","resEb":"我家的情况（每年）","status":"按2027财年的最高额计算","year":"每年{n}","totalSub":"支援金加上食品消费税下降部分的合计","payH":"支援金（最高额）","payF":"{a} × {w}人 ＋ {k} × {c}人","payNote":"每人最高额适用于年收入169万至280万日元的人，其他收入会减少或不符合条件。收入线等正式由政令决定。","foodH":"食品消费税下降的部分（8%→1%）","foodF":"{f} × {d}/{b} × 12个月","foodNote":"假设含税价格正好按税率差下降计算（含税108日元的商品变为101日元）。实际能降多少取决于商店。","totalH":"合计（每年）","biH":"比较：如果给所有人每月1万日元的基本收入","biRow":"基本收入（每月1万日元）","biF":"{m} × 12个月 × {n}人","biNote":"仅供比较的参考行。包括不工作的人在内，全家每个人都算，没有收入界线。不考虑财源。","noJs":"开启JavaScript后，可以改变人数和金额来计算。下面是两名工作的成人、两名未满16岁的孩子、每月食品支出6万日元的示例。","shareH":"分享结果","shareT":"日本的新支援金，我家最多能领{n}。你家呢？"},LANG="zh";
+function support(inc, kids) {
+  if (!(inc > D.floor)) return 0;
+  var add = D.perChild * kids, a = inc <= D.inStart ? D.flat : inc < D.inEnd ? D.flat + (D.perWorker - D.flat) * (inc - D.inStart) / (D.inEnd - D.inStart) : D.perWorker;
+  a += add;
+  if (inc > D.outStart) a = Math.min(a, D.perWorker + add - (inc - D.outStart) * D.perWorker / (D.ceiling - D.outStart));
+  return a <= 0 ? 0 : Math.ceil(a / 1000 - 1e-9) * 1000;
+}
+
 function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 function fill(t, o) { return String(t).replace(/\{(\w+)\}/g, function (m, k) { return k in o ? o[k] : m; }); }
 // ar では数字の並びを LRI/PDI で囲む
@@ -1491,7 +1499,8 @@ function parse(q) {
 }
 function query(s) { return D.mini ? 'w=' + s.w + '&c=' + s.c : 'w=' + s.w + '&c=' + s.c + (s.o ? '&o=' + s.o : '') + '&f=' + s.f; }
 function calc(s) {
-  var pay = D.perWorker * s.w + D.perChild * s.c;
+  // 全員が最大額の年収（D.inEnd）として計算。子どもの加算は働く人の支援金に付くので、働く人がいなければ0
+  var pay = s.w ? support(D.inEnd, s.c) + support(D.inEnd, 0) * (s.w - 1) : 0;
   var food = Math.round(s.f * 12 * (D.rateNow - D.rateCut) / (100 + D.rateNow));
   return { pay: pay, food: food, total: pay + food, bi: D.bi * 12 * (s.w + s.c + s.o), n: s.w + s.c + s.o };
 }
@@ -1516,7 +1525,7 @@ function row(label, sub, v, cls) {
 }
 function result(s) {
   var r = calc(s);
-  var payF = fill(L.payF, { a: yen(D.perWorker), w: iso(s.w), k: yen(D.perChild), c: iso(s.c) });
+  var payF = fill(L.payF, { a: yen(D.perWorker), w: iso(s.w), k: yen(D.perChild), c: iso(s.w ? s.c : 0) });
   var foodF = fill(L.foodF, { f: yen(s.f), d: iso(D.rateNow - D.rateCut), b: iso(100 + D.rateNow) });
   var biF = fill(L.biF, { m: yen(D.bi), n: iso(r.n) });
   // 給付金の一覧のページに置く小さい版: 支援金だけ

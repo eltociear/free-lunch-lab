@@ -1,0 +1,19 @@
+{
+ "about": "Average monthly spending on food by household size in Japan, 2025, from the Statistics Bureau's Family Income and Expenditure Survey. Used by /calc/2027/ to prefill food spending: food minus alcohol minus eating out (including school lunches), rounded to the nearest ¥1,000. Yen per household per month, tax included.",
+ "retrieved": "2026-12-25",
+ "period": "2025 (annual average)",
+ "published": "2026-02-06",
+ "sources": {
+  "twoPlus": { "table": "3-1", "url": "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040409532" },
+  "single": { "table": "2 (one-person households)", "url": "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040409816" },
+  "categories": "https://www.stat.go.jp/data/kakei/2025np/pdf/fr8.pdf"
+ },
+ "rows": [
+  { "size": 1, "source": "single", "food": 44659, "alcohol": 1947, "eatingOut": 9761 },
+  { "size": 2, "source": "twoPlus", "food": 79340, "alcohol": 3845, "eatingOut": 10805 },
+  { "size": 3, "source": "twoPlus", "food": 92240, "alcohol": 3415, "eatingOut": 14899 },
+  { "size": 4, "source": "twoPlus", "food": 103384, "alcohol": 3367, "eatingOut": 20472 },
+  { "size": 5, "source": "twoPlus", "food": 112019, "alcohol": 3404, "eatingOut": 21459 },
+  { "size": 6, "source": "twoPlus", "food": 123241, "alcohol": 4377, "eatingOut": 20382, "note": "6 or more people (average 6.3)" }
+ ]
+}

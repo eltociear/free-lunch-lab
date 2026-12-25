@@ -1828,8 +1828,6 @@
   "https://neteru-nyukin.eltociear.workers.dev/es/essays/refundable-tax-credit-vs-basic-income/": "5e850c77c4496fc4",
   "https://neteru-nyukin.eltociear.workers.dev/de/essays/refundable-tax-credit-vs-basic-income/": "49ea78d0414d0772",
   "https://neteru-nyukin.eltociear.workers.dev/ar/essays/refundable-tax-credit-vs-basic-income/": "397c57f0c541498c",
-  "https://neteru-nyukin.eltociear.workers.dev/calc/household/": "666627ee685389ac",
-  "https://neteru-nyukin.eltociear.workers.dev/ja/calc/household/": "1a7a1e228b7658d8",
   "https://neteru-nyukin.eltociear.workers.dev/zh/calc/household/": "ce9e13f1ecb2de8e",
   "https://neteru-nyukin.eltociear.workers.dev/hi/calc/household/": "4125f46071ca5de7",
   "https://neteru-nyukin.eltociear.workers.dev/es/calc/household/": "2aa2864563978763",
@@ -2053,8 +2051,6 @@
   "https://neteru-nyukin.eltociear.workers.dev/ja/essays/use-to-own/": "c5ef4e34f8bf417d",
   "https://neteru-nyukin.eltociear.workers.dev/ja/essays/universal-high-income/": "0e4db54130732ce6",
   "https://neteru-nyukin.eltociear.workers.dev/ja/essays/ai-agent-basic-income/": "5be9be0e2d16f323",
-  "https://neteru-nyukin.eltociear.workers.dev/guides/japan-benefits-2026/": "6ef3c3c1ace50d55",
-  "https://neteru-nyukin.eltociear.workers.dev/ja/guides/japan-benefits-2026/": "d1cf223bd1aade33",
   "https://neteru-nyukin.eltociear.workers.dev/zh/guides/japan-benefits-2026/": "1da610ee3ef5b52e",
   "https://neteru-nyukin.eltociear.workers.dev/hi/guides/japan-benefits-2026/": "69ee8f844d47236a",
   "https://neteru-nyukin.eltociear.workers.dev/es/guides/japan-benefits-2026/": "fae4948ccd1a2213",
@@ -2073,8 +2069,6 @@
   "https://neteru-nyukin.eltociear.workers.dev/ar/timeline/": "fb24a8fd64119716",
   "https://neteru-nyukin.eltociear.workers.dev/pt/calc/ai-dividend/": "a78287b637272c02",
   "https://neteru-nyukin.eltociear.workers.dev/ko/calc/ai-dividend/": "f472a0354a6dea56",
-  "https://neteru-nyukin.eltociear.workers.dev/guides/worker-relief-payment/": "fc7bcd773d5d27ac",
-  "https://neteru-nyukin.eltociear.workers.dev/ja/guides/worker-relief-payment/": "29772af7d00c60a3",
   "https://neteru-nyukin.eltociear.workers.dev/zh/guides/worker-relief-payment/": "57c3e7afa08e1e29",
   "https://neteru-nyukin.eltociear.workers.dev/hi/guides/worker-relief-payment/": "76ca871a6f45df4a",
   "https://neteru-nyukin.eltociear.workers.dev/es/guides/worker-relief-payment/": "cf1b411d0de4cc7d",
@@ -2247,6 +2241,14 @@
   "https://neteru-nyukin.eltociear.workers.dev/hi/services/kabuand/": "bea8490c4d5d5e0d",
   "https://neteru-nyukin.eltociear.workers.dev/es/services/kabuand/": "5764f1c9ce922e30",
   "https://neteru-nyukin.eltociear.workers.dev/de/services/kabuand/": "083d16b898fc23ea",
-  "https://neteru-nyukin.eltociear.workers.dev/ar/services/kabuand/": "b774c9ee97bd00de"
+  "https://neteru-nyukin.eltociear.workers.dev/ar/services/kabuand/": "b774c9ee97bd00de",
+  "https://neteru-nyukin.eltociear.workers.dev/guides/worker-relief-payment/": "728aa3fc0dbfec0e",
+  "https://neteru-nyukin.eltociear.workers.dev/ja/guides/worker-relief-payment/": "3461c08f678ac915",
+  "https://neteru-nyukin.eltociear.workers.dev/guides/japan-benefits-2026/": "420743f847f682d9",
+  "https://neteru-nyukin.eltociear.workers.dev/ja/guides/japan-benefits-2026/": "413a720b4decb728",
+  "https://neteru-nyukin.eltociear.workers.dev/calc/household/": "f386edfbb71a9284",
+  "https://neteru-nyukin.eltociear.workers.dev/ja/calc/household/": "48ce31aaa635f8e0",
+  "https://neteru-nyukin.eltociear.workers.dev/calc/2027/": "fd61554011e1b13d",
+  "https://neteru-nyukin.eltociear.workers.dev/ja/calc/2027/": "8c88a38d6d350936"
  }
 }
