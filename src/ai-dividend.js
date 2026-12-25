@@ -49,15 +49,19 @@ function aidControls(s) {
       ? '<fieldset class="cx-f"><legend>' + esc(A().modelL) + '</legend><div class="cx-chips">' + D.aid.models.map(function (m, i) { return chip('x', i, iso(m[0]) + ' (' + dol(m[1]) + ')', i === s.x); }).join('') + '</div><p class="hh-note">' + esc(A().modelN) + '</p></fieldset>'
       : '<fieldset class="cx-f"><legend>' + esc(A().growL) + ' <span class="aid-hy">' + esc(A().hypo) + '</span></legend><div class="cx-chips">' + GROW.map(function (g) { return chip('g', g, g === 1 ? A().now : '×' + nf(g), g === s.g); }).join('') + '</div><p class="hh-note">' + esc(A().growN) + '</p></fieldset>');
 }
+// 金額だけの帯: 入力の上に置き、入力を変えている間も画面に残る（position:sticky）
+function aidTop(s) {
+  var r = aidCalc(s);
+  return '<p class="eyebrow">' + esc(fill(A().resEb, { who: whoName(s) })) + '</p>'
+    + '<p class="cx-total">' + esc(fill(A().month, { n: loc(r.month, r.cur) })) + '</p>'
+    + (s.b === 'p' && s.g > 1 ? '<p class="hh-bk hh-even">' + esc(fill(A().hypoRes, { g: nf(s.g) })) + '</p>' : '');
+}
 function aidResult(s) {
   var r = aidCalc(s), usdCur = r.cur.currency === 'USD';
   var f = s.b === 't' ? fill(A().fTok, { t: num(sig3(r.each)), m: iso(D.aid.models[s.x][0]), pr: dol(D.aid.models[s.x][1]) })
     : fill(A().fProfit, { t: dol(D.aid.net), g: s.g > 1 ? ' × ' + nf(s.g) : '', p: s.p, n: num(r.n) });
   var refM = loc(r.ref, r.cur);
-  return '<p class="eyebrow">' + esc(fill(A().resEb, { who: whoName(s) })) + '</p>'
-    + (s.b === 'p' && s.g > 1 ? '<p class="hh-bk hh-even">' + esc(fill(A().hypoRes, { g: nf(s.g) })) + '</p>' : '')
-    + '<p class="cx-total">' + esc(fill(A().month, { n: loc(r.month, r.cur) })) + '</p>'
-    + '<p class="cx-usd">' + esc(fill(A().year, { n: loc(r.year, r.cur) }) + (usdCur ? '' : ' (' + fill(A().month, { n: dol(r.month) }) + ')')) + '</p>'
+  return '<p class="cx-usd">' + esc(fill(A().year, { n: loc(r.year, r.cur) }) + (usdCur ? '' : ' (' + fill(A().month, { n: dol(r.month) }) + ')')) + '</p>'
     + '<p class="cx-formula">' + esc(f) + '</p>'
     + '<p class="aid-cmp">' + esc(fill(r.c ? A().refCty : A().refWorld, { n: refM })) + '</p>'
     + '<span class="cx-bar" aria-hidden="true"><i style="width:' + Math.max(1, Math.min(100, r.ratio * 100)).toFixed(1) + '%"></i></span>'
@@ -68,14 +72,14 @@ function aidResult(s) {
 
 const BOOT = String.raw`
 (function () {
-  var form = document.getElementById('aid'), ctl = document.getElementById('aidCtl'), res = document.getElementById('aidRes'), box = document.getElementById('aidShare');
+  var form = document.getElementById('aid'), ctl = document.getElementById('aidCtl'), res = document.getElementById('aidRes'), top = document.getElementById('aidTop'), box = document.getElementById('aidShare');
   var q = {}; location.search.replace(/^\?/, '').split('&').forEach(function (kv) { var p = kv.split('='); if (p[0]) try { q[decodeURIComponent(p[0])] = decodeURIComponent(p[1] || ''); } catch (e) {} });
   var s = aidParse(q), mark = /^[\w-]{1,32}$/.test(q.s || '') ? q.s : '', e = encodeURIComponent;
   function swap(t, was, now) { return t.split(was).join(now); }
   function draw(all, quiet) {
     if (all) { var a = document.activeElement, n = a && ctl.contains(a) ? a.name : ''; ctl.innerHTML = aidControls(s); if (n) { var el = ctl.querySelector('[name="' + n + '"]:checked') || ctl.querySelector('[name="' + n + '"]'); if (el) el.focus(); } }
     else { var o = document.getElementById('aidP'); if (o) o.textContent = s.p + '%'; }
-    res.innerHTML = aidResult(s);
+    top.innerHTML = aidTop(s); res.innerHTML = aidResult(s);
     if (!quiet) try { history.replaceState(null, '', location.pathname + '?' + aidQuery(s) + (mark ? '&s=' + mark : '') + location.hash); } catch (x) {}
     // シェアの文と URL を、いまの結果に合わせる
     var t0 = box.getAttribute('data-head'), t1 = aidText(s), q0 = box.getAttribute('data-q'), q1 = aidQuery(s);
@@ -103,7 +107,7 @@ function context(lang, D, L, extra = '') {
   const ctx = vm.createContext({ D, L, LANG: lang, LOC: calcJs.LOCALE[lang], PAGE_C: null });
   vm.runInContext(calcJs.CLIENT + CLIENT + extra, ctx);
   const call = (fn, ...args) => { ctx.__a = JSON.parse(JSON.stringify(args)); const v = vm.runInContext(`${fn}.apply(null, __a)`, ctx); return v === undefined ? v : JSON.parse(JSON.stringify(v)); };
-  return { presets: JSON.parse(vm.runInContext('JSON.stringify(PRESETS)', ctx)), parse: q => call('aidParse', q), query: s => call('aidQuery', s), calc: s => call('aidCalc', s), controls: s => call('aidControls', s), result: s => call('aidResult', s), text: s => call('aidText', s), who: s => call('whoName', s),
+  return { presets: JSON.parse(vm.runInContext('JSON.stringify(PRESETS)', ctx)), parse: q => call('aidParse', q), query: s => call('aidQuery', s), calc: s => call('aidCalc', s), controls: s => call('aidControls', s), top: s => call('aidTop', s), result: s => call('aidResult', s), text: s => call('aidText', s), who: s => call('whoName', s),
     loc: (n, id) => { ctx.__n = n; ctx.__i = id; return vm.runInContext('loc(__n, country(__i))', ctx); }, dol: n => call('dol', n), num: n => call('num', n), pct: n => call('pct', n), times: n => call('times', n) };
 }
 module.exports = { CLIENT, BOOT, context };

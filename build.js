@@ -2459,7 +2459,11 @@ const aidCard = (l, k) => { const X = AID_CTX[l], s = X.presets[k], r = X.calc(s
   const file = path.join(__dirname, 'src/ai-dividend-cards.json'), json = JSON.stringify(list) + '\n';
   if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== json) fs.writeFileSync(file, json);
 }
-const AID_CSS = `<style>.hh-note{margin:8px 0 0;font-size:.8125rem;line-height:1.7;color:var(--muted)}.hh-bk{justify-self:start;margin:0;padding:4px 14px;border-radius:999px;font-weight:700;font-size:.92rem;background:var(--accent-soft);color:var(--ink)}.cx-tbl small{color:var(--muted)}.aid-r{display:flex;align-items:center;gap:14px;max-width:28rem}.aid-r input{flex:1;min-width:0;height:44px;accent-color:var(--gold);cursor:pointer}.aid-r output{min-width:3.4em;font-weight:700;font-size:1.3rem;text-align:end;font-variant-numeric:tabular-nums}.aid-hy{display:inline-block;margin-inline-start:6px;padding:0 9px;border-radius:999px;border:1px solid var(--muted);font-size:.75rem;color:var(--muted)}.aid-cmp{margin:0;font-size:.95rem;line-height:1.7}.aid-share{margin-top:16px}</style>`;
+const AID_CSS = `<style>.hh-note{margin:8px 0 0;font-size:.8125rem;line-height:1.7;color:var(--muted)}.hh-bk{justify-self:start;margin:0;padding:4px 14px;border-radius:999px;font-weight:700;font-size:.92rem;background:var(--accent-soft);color:var(--ink)}.cx-tbl small{color:var(--muted)}.aid-r{display:flex;align-items:center;gap:14px;max-width:28rem}.aid-r input{flex:1;min-width:0;height:44px;accent-color:var(--gold);cursor:pointer}.aid-r output{min-width:3.4em;font-weight:700;font-size:1.3rem;text-align:end;font-variant-numeric:tabular-nums}.aid-hy{display:inline-block;margin-inline-start:6px;padding:0 9px;border-radius:999px;border:1px solid var(--muted);font-size:.75rem;color:var(--muted)}.aid-cmp{margin:0;font-size:.95rem;line-height:1.7}.aid-share{margin-top:16px}
+.aid-top{--p:clamp(16px,4vw,24px);position:sticky;top:calc(52px + env(safe-area-inset-top,0px));z-index:2;margin:calc(var(--p) * -1) calc(var(--p) * -1) 0;padding:12px var(--p);border-bottom:1px solid var(--line);border-radius:18px 18px 0 0;background:var(--surface);display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px}
+.aid-top .eyebrow{flex-basis:100%;margin:0}.aid-top .cx-total{font-size:clamp(1.6rem,7.4vw,2.6rem)}.aid-top .hh-bk{font-size:.8125rem;padding:2px 12px}
+#aidCtl input,#aidCtl select{scroll-margin-top:190px}.cx-usd{font-size:1.1rem}
+@media (max-height:480px){.aid-top{position:static}}</style>`;
 function aidPage(lang) {
   const L = T[lang], A = L.aid, X = AID_CTX[lang], home = urlPath(lang), url = aidAbs(lang), rtl = RTL.has(lang), arrow = rtl ? '←' : '→';
   const s0 = X.parse({}), w = X.calc(s0), head = X.text(s0), q0 = X.query(s0);
@@ -2472,8 +2476,8 @@ function aidPage(lang) {
   const body = `<nav class="crumbs" aria-label="${esc(L.crumbLabel)}"><ol><li><a href="${home}">${esc(L.brandPlain)}</a></li><li><a href="${calcPath(lang)}">${esc(L.calcTitle)}</a></li><li aria-current="page">${esc(A.short)}</li></ol></nav>
 <main class="cx">
 <header class="orgs-head"><p class="eyebrow">${esc(A.short)}</p><h1>${esc(A.h1)}</h1><p class="orgs-intro">${esc(ans)}</p></header>
-<form class="cx-form" id="aid" onsubmit="return false"><div id="aidCtl" style="display:grid;gap:20px">${X.controls(s0)}</div></form>
-<section class="cx-res" id="aidRes" aria-live="polite">${X.result(s0)}</section>
+<form class="cx-form" id="aid" onsubmit="return false"><div class="aid-top" id="aidTop" aria-live="polite" aria-atomic="true">${X.top(s0)}</div><div id="aidCtl" style="display:grid;gap:20px">${X.controls(s0)}</div></form>
+<section class="cx-res" id="aidRes">${X.result(s0)}</section>
 <div class="aid-share">${channelShare(lang, head, k => `${url}?${q0}&s=aid-${k}`, { primary: L.calcShareX, label: A.shareH, id: 'aidShare', order: CH_ORDER[lang].filter(k => k !== 'hb') }).replace('id="aidShare"', `id="aidShare" data-head="${esc(head)}" data-q="${esc(q0)}"`)}</div>
 ${readNext(lang, PART[lang] ? ['own', 'hub', 'altman-trillion-ai-tokens'] : ['altman-trillion-ai-tokens', 'hub', 'ai-company-profits-per-person'], 'aid')}
 <section class="g-sec"><h2>${esc(A.tabH)}</h2><div class="cx-tw"><table class="cx-tbl"><thead><tr>${A.tab.split(' | ').map(c => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div></section>
