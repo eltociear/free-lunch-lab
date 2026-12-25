@@ -38,7 +38,16 @@ function langMenu(lang, pathFor) {
   return `<details class="lm"><summary>${GLOBE}<span class="vh">${esc(L.langLabel)}: </span><span class="lm-name">${LANG_LABEL[lang]}</span></summary><div class="lang" role="group" aria-label="${esc(L.langLabel)}">${links}</div></details>`;
 }
 // 言語メニューの外を押すか Esc で閉じる
-const MENU_JS = `<script>(function(){function close(f){document.querySelectorAll('details.lm[open]').forEach(function(d){d.removeAttribute('open');if(f)d.querySelector('summary').focus()})}document.addEventListener('click',function(e){if(!e.target.closest('details.lm'))close()});document.addEventListener('keydown',function(e){if(e.key==='Escape')close(true)})})()</script>`;
+const MENU_JS = `<script>(function(){function close(f,k){document.querySelectorAll('details.lm[open]').forEach(function(d){if(d===k)return;d.removeAttribute('open');if(f)d.querySelector('summary').focus()})}document.addEventListener('click',function(e){var a=e.target.closest('.hm a');close(false,a?null:e.target.closest('details.lm'))});document.addEventListener('keydown',function(e){if(e.key==='Escape')close(true)})})()</script>`;
+// ヘッダーの行き先（全ページ共通）: 給付金・計算機・AI・エッセイ・アプリ一覧・FAQ。?s=nav-… で数える。
+// 広い画面は横並び（.nav）、狭い画面はメニュー（details なので JS なしでも開く）。どちらか一方だけが表示される
+const NAV = [['ben', l => `${urlPath(l)}guides/${JB.id}/`], ['calc', l => `${urlPath(l)}calc/`], ['ai', l => `${urlPath(l)}ai/`], ['essays', l => `${urlPath(l)}essays/`], ['apps', l => urlPath(l), '#list'], ['faq', l => urlPath(l), '#faq']];
+function navMenu(lang, here) {
+  const L = T[lang], [menu, ...names] = L.navM;
+  if (names.length !== NAV.length) throw new Error(`${lang}.navM: ${NAV.length + 1} labels needed`);
+  const links = NAV.map(([k, f, hash = ''], i) => { const to = f(lang); return `<a href="${hash && here === to ? hash : `${to}?s=nav-${k}${hash}`}"${!hash && (here === to || here.startsWith(to)) ? ` aria-current="${here === to ? 'page' : 'true'}"` : ''}>${esc(names[i])}</a>`; }).join('');
+  return `<nav class="nav" aria-label="${esc(menu)}">${links}</nav><details class="lm hm"><summary>${esc(menu)}</summary><nav class="lang" aria-label="${esc(menu)}">${links}</nav></details>`;
+}
 
 const live = SERVICES.filter(s => s.ref || s.noRef); // 紹介リンクがあるもの（と紹介制度のない noRef）だけ表示
 // 表示するサービスには「最終確認月」（checked: "YYYY-MM"）が必須
@@ -1258,6 +1267,7 @@ for (const lang of LANGS) {
   const vars = {
     head: head(lang),
     langMenu: langMenu(lang, urlPath) + MENU_JS,
+    navMenu: navMenu(lang, urlPath(lang)),
     filters: filters(lang),
     cards: live.map(s => card(s, lang)).join('\n'),
     count: esc(L.count.replace('{n}', live.length)),
@@ -1961,7 +1971,7 @@ ${alts}
 <div class="bar">
   <div class="bar-in">
     <a class="brand" href="${home}">${L.brand}${L.brandSub ? `<small dir="auto">${esc(L.brandSub)}</small>` : ''}</a>
-    <nav class="nav" aria-label="${esc(L.navLabel)}"><a href="${home}#list">${esc(L.navList)}</a><a class="nav-how" href="${home}#how">${esc(L.navHow)}</a><a href="${home}#faq"><span class="nav-l">${esc(L.navFaq)}</span><span class="nav-s">${esc(L.navFaqS)}</span></a></nav>
+    ${navMenu(lang, pathFor(lang))}
     ${langMenu(lang, pathFor)}${MENU_JS}
   </div>
 </div>

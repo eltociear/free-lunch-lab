@@ -6154,7 +6154,16 @@ module.exports = {
       },
       "rnH": "次に読む",
       "gAboutH": "このページの読み方と経緯",
-      "gOlder": "これより前の{n}件"
+      "gOlder": "これより前の{n}件",
+      "navM": [
+        "メニュー",
+        "給付金",
+        "計算機",
+        "AI",
+        "エッセイ",
+        "アプリ一覧",
+        "よくある質問"
+      ]
     },
     "en": {
       "brand": "Free Lunch <span>Lab</span>",
@@ -6961,7 +6970,16 @@ module.exports = {
       },
       "rnH": "Read next",
       "gAboutH": "How to read this page, and the background",
-      "gOlder": "{n} earlier entries"
+      "gOlder": "{n} earlier entries",
+      "navM": [
+        "Menu",
+        "Japan benefits",
+        "Calculators",
+        "AI",
+        "Essays",
+        "Apps",
+        "FAQ"
+      ]
     },
     "hi": {
       "brand": "Free Lunch <span>Lab</span>",
@@ -7768,7 +7786,16 @@ module.exports = {
       },
       "rnH": "आगे पढ़ें",
       "gAboutH": "इस पेज को कैसे पढ़ें, और पृष्ठभूमि",
-      "gOlder": "इससे पहले की {n} प्रविष्टियाँ"
+      "gOlder": "इससे पहले की {n} प्रविष्टियाँ",
+      "navM": [
+        "मेन्यू",
+        "जापान के भत्ते",
+        "कैलकुलेटर",
+        "एआई",
+        "निबंध",
+        "ऐप सूची",
+        "सवाल-जवाब"
+      ]
     },
     "zh": {
       "brand": "Free Lunch <span>Lab</span>",
@@ -8577,7 +8604,16 @@ module.exports = {
       },
       "rnH": "接着读",
       "gAboutH": "本页的读法与背景",
-      "gOlder": "更早的{n}条"
+      "gOlder": "更早的{n}条",
+      "navM": [
+        "菜单",
+        "日本给付金",
+        "计算器",
+        "AI",
+        "随笔",
+        "应用列表",
+        "常见问题"
+      ]
     },
     "es": {
       "brand": "Free Lunch <span>Lab</span>",
@@ -9384,7 +9420,16 @@ module.exports = {
       },
       "rnH": "Sigue leyendo",
       "gAboutH": "Cómo leer esta página y contexto",
-      "gOlder": "{n} entradas anteriores"
+      "gOlder": "{n} entradas anteriores",
+      "navM": [
+        "Menú",
+        "Ayudas en Japón",
+        "Calculadoras",
+        "IA",
+        "Ensayos",
+        "Apps",
+        "Preguntas"
+      ]
     },
     "ar": {
       "brand": "Free Lunch <span>Lab</span>",
@@ -10191,7 +10236,16 @@ module.exports = {
       },
       "rnH": "اقرأ بعد ذلك",
       "gAboutH": "كيف تقرأ هذه الصفحة، والخلفية",
-      "gOlder": "{n} من المحطات الأقدم"
+      "gOlder": "{n} من المحطات الأقدم",
+      "navM": [
+        "القائمة",
+        "إعانات اليابان",
+        "الحاسبات",
+        "الذكاء الاصطناعي",
+        "مقالات",
+        "التطبيقات",
+        "الأسئلة الشائعة"
+      ]
     },
     "de": {
       "brand": "Free Lunch <span>Lab</span>",
@@ -10998,7 +11052,16 @@ module.exports = {
       },
       "rnH": "Als Nächstes lesen",
       "gAboutH": "So lesen Sie diese Seite, und der Hintergrund",
-      "gOlder": "{n} frühere Einträge"
+      "gOlder": "{n} frühere Einträge",
+      "navM": [
+        "Menü",
+        "Leistungen in Japan",
+        "Rechner",
+        "KI",
+        "Essays",
+        "Apps",
+        "FAQ"
+      ]
     }
   },
   "ORG_REGIONS": {

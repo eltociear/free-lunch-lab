@@ -46,7 +46,11 @@ section[id],header[id]{scroll-margin-top:calc(var(--bar-h,56px) + 16px)}
 .nav{display:flex;gap:2px;margin-inline-start:auto;font-size:.9rem}
 .nav a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding-inline:10px;border-radius:8px;color:var(--ink);text-decoration:none;white-space:nowrap}
 .nav a:hover{color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,transparent)}
-.nav-s{display:none}
+.nav a[aria-current]{color:var(--accent);font-weight:700}
+.hm{display:none}
+.hm .lang a[aria-current="true"]{color:var(--accent)}
+.hm .lang a[aria-current="true"]::after{content:none}
+@media (max-width:899px){.nav{display:none}.hm{display:block;margin-inline-start:auto}}
 /* 言語メニュー: 🌐 日本語 ▾ を押すと一覧が開く（JS なしでも details で開閉できる） */
 .lm{position:relative;flex:none}
 .lm summary{list-style:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 12px;border:1.5px solid var(--line);border-radius:999px;cursor:pointer;font-size:.875rem;font-weight:700;white-space:nowrap;color:var(--ink)}
@@ -342,10 +346,8 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
   .hero{grid-template-columns:1fr}
   .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px}
   .book{transform:none}
-  /* スマホのヘッダーは1行: ロゴ・一覧・FAQ・言語メニュー */
-  .nav .nav-how,.nav-l,.brand small{display:none}
-  .nav-s{display:inline}
-  .nav a{padding-inline:8px}
+  /* スマホのヘッダーは1行: ロゴ・メニュー・言語メニュー */
+  .brand small{display:none}
   .brand{font-size:1rem}
   .lm summary{padding:0 10px}
   /* スマホではカテゴリを1行で横にスクロール。続きがあるときは端をぼかして、スクロールできることを見せる。上には貼りつけない */
@@ -371,7 +373,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
   .step:not(:last-child)::after{top:80px;bottom:10px;inset-inline-start:33px;width:1px;height:auto}
   .warn{padding:18px}
 }
-@media (max-width:379px){.lm-name{display:none}.nav a{padding-inline:7px}}
+@media (max-width:479px){.lm-name{display:none}}
 @media (prefers-reduced-motion:reduce){.ledger tbody tr{animation:none}html{scroll-behavior:auto}}
 
 /* night hero: always a night sky, whatever the theme */
@@ -543,9 +545,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 <div class="bar">
   <div class="bar-in">
     <a class="brand" href="#top">{{t.brand}}{{brandSub}}</a>
-    <nav class="nav" aria-label="{{t.navLabel}}">
-      <a href="#list">{{t.navList}}</a><a class="nav-how" href="#how">{{t.navHow}}</a><a href="#faq"><span class="nav-l">{{t.navFaq}}</span><span class="nav-s">{{t.navFaqS}}</span></a>
-    </nav>
+    {{navMenu}}
     {{langMenu}}
   </div>
 </div>

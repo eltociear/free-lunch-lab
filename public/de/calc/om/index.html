@@ -145,7 +145,11 @@ section[id],header[id]{scroll-margin-top:calc(var(--bar-h,56px) + 16px)}
 .nav{display:flex;gap:2px;margin-inline-start:auto;font-size:.9rem}
 .nav a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding-inline:10px;border-radius:8px;color:var(--ink);text-decoration:none;white-space:nowrap}
 .nav a:hover{color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,transparent)}
-.nav-s{display:none}
+.nav a[aria-current]{color:var(--accent);font-weight:700}
+.hm{display:none}
+.hm .lang a[aria-current="true"]{color:var(--accent)}
+.hm .lang a[aria-current="true"]::after{content:none}
+@media (max-width:899px){.nav{display:none}.hm{display:block;margin-inline-start:auto}}
 /* 言語メニュー: 🌐 日本語 ▾ を押すと一覧が開く（JS なしでも details で開閉できる） */
 .lm{position:relative;flex:none}
 .lm summary{list-style:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 12px;border:1.5px solid var(--line);border-radius:999px;cursor:pointer;font-size:.875rem;font-weight:700;white-space:nowrap;color:var(--ink)}
@@ -441,10 +445,8 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
   .hero{grid-template-columns:1fr}
   .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px}
   .book{transform:none}
-  /* スマホのヘッダーは1行: ロゴ・一覧・FAQ・言語メニュー */
-  .nav .nav-how,.nav-l,.brand small{display:none}
-  .nav-s{display:inline}
-  .nav a{padding-inline:8px}
+  /* スマホのヘッダーは1行: ロゴ・メニュー・言語メニュー */
+  .brand small{display:none}
   .brand{font-size:1rem}
   .lm summary{padding:0 10px}
   /* スマホではカテゴリを1行で横にスクロール。続きがあるときは端をぼかして、スクロールできることを見せる。上には貼りつけない */
@@ -470,7 +472,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
   .step:not(:last-child)::after{top:80px;bottom:10px;inset-inline-start:33px;width:1px;height:auto}
   .warn{padding:18px}
 }
-@media (max-width:379px){.lm-name{display:none}.nav a{padding-inline:7px}}
+@media (max-width:479px){.lm-name{display:none}}
 @media (prefers-reduced-motion:reduce){.ledger tbody tr{animation:none}html{scroll-behavior:auto}}
 
 /* night hero: always a night sky, whatever the theme */
@@ -1104,8 +1106,8 @@ html[lang="zh-Hans"] .qz-t,html[lang="hi"] .qz-t,html[lang="ar"] .qz-t{font-weig
 <div class="bar">
   <div class="bar-in">
     <a class="brand" href="/de/">Free Lunch <span>Lab</span></a>
-    <nav class="nav" aria-label="Bereiche"><a href="/de/#list">Dienste</a><a class="nav-how" href="/de/#how">So geht’s</a><a href="/de/#faq"><span class="nav-l">FAQ</span><span class="nav-s">FAQ</span></a></nav>
-    <details class="lm"><summary><svg class="globe" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm-9 9h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z"/></svg><span class="vh">Sprache: </span><span class="lm-name">Deutsch</span></summary><div class="lang" role="group" aria-label="Sprache"><a href="/calc/om/" hreflang="en" lang="en">English</a><a href="/ja/calc/om/" hreflang="ja" lang="ja">日本語</a><a href="/zh/calc/om/" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="/hi/calc/om/" hreflang="hi" lang="hi">हिन्दी</a><a href="/es/calc/om/" hreflang="es" lang="es">Español</a><a href="/de/calc/om/" hreflang="de" lang="de" aria-current="page">Deutsch</a><a href="/ar/calc/om/" hreflang="ar" lang="ar" dir="rtl">العربية</a></div></details><script>(function(){function close(f){document.querySelectorAll('details.lm[open]').forEach(function(d){d.removeAttribute('open');if(f)d.querySelector('summary').focus()})}document.addEventListener('click',function(e){if(!e.target.closest('details.lm'))close()});document.addEventListener('keydown',function(e){if(e.key==='Escape')close(true)})})()</script>
+    <nav class="nav" aria-label="Menü"><a href="/de/guides/japan-benefits-2026/?s=nav-ben">Leistungen in Japan</a><a href="/de/calc/?s=nav-calc" aria-current="true">Rechner</a><a href="/de/ai/?s=nav-ai">KI</a><a href="/de/essays/?s=nav-essays">Essays</a><a href="/de/?s=nav-apps#list">Apps</a><a href="/de/?s=nav-faq#faq">FAQ</a></nav><details class="lm hm"><summary>Menü</summary><nav class="lang" aria-label="Menü"><a href="/de/guides/japan-benefits-2026/?s=nav-ben">Leistungen in Japan</a><a href="/de/calc/?s=nav-calc" aria-current="true">Rechner</a><a href="/de/ai/?s=nav-ai">KI</a><a href="/de/essays/?s=nav-essays">Essays</a><a href="/de/?s=nav-apps#list">Apps</a><a href="/de/?s=nav-faq#faq">FAQ</a></nav></details>
+    <details class="lm"><summary><svg class="globe" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm-9 9h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z"/></svg><span class="vh">Sprache: </span><span class="lm-name">Deutsch</span></summary><div class="lang" role="group" aria-label="Sprache"><a href="/calc/om/" hreflang="en" lang="en">English</a><a href="/ja/calc/om/" hreflang="ja" lang="ja">日本語</a><a href="/zh/calc/om/" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="/hi/calc/om/" hreflang="hi" lang="hi">हिन्दी</a><a href="/es/calc/om/" hreflang="es" lang="es">Español</a><a href="/de/calc/om/" hreflang="de" lang="de" aria-current="page">Deutsch</a><a href="/ar/calc/om/" hreflang="ar" lang="ar" dir="rtl">العربية</a></div></details><script>(function(){function close(f,k){document.querySelectorAll('details.lm[open]').forEach(function(d){if(d===k)return;d.removeAttribute('open');if(f)d.querySelector('summary').focus()})}document.addEventListener('click',function(e){var a=e.target.closest('.hm a');close(false,a?null:e.target.closest('details.lm'))});document.addEventListener('keydown',function(e){if(e.key==='Escape')close(true)})})()</script>
   </div>
 </div>
 <div class="wrap">
