@@ -1,0 +1,837 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>不労所得研究所</title>
+    <link>https://neteru-nyukin.eltociear.workers.dev/ja/</link>
+    <description>国の給付金がいつ・いくらかの最新まとめ、わが家や211の国・地域のベーシックインカム計算機、登録するだけでお金やトークンがもらえるアプリの一覧。出典とリスクつき。一部は紹介リンクです。</description>
+    <language>ja</language>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://neteru-nyukin.eltociear.workers.dev/ja/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>「AIの利益をみんなで分けたら、あなたはいくら？」計算機と、「AIとベーシックインカム」のまとめページを追加しました。</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/calc/</link>
+      <guid isPermaLink="false">news-2026-12-25-54b468aedab6</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>「AIの利益をみんなで分けたら、あなたはいくら？」計算機と、「AIとベーシックインカム」のまとめページを追加しました。</description>
+    </item>
+    <item>
+      <title>エッセイ「現金の代わりに1人1兆AIトークン？」とそのデータ、12月のベーシックインカムのニュース3週分を追加しました。</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/ai-agent-basic-income/</link>
+      <guid isPermaLink="false">news-2026-12-25-a9378255f6c2</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>エッセイ「現金の代わりに1人1兆AIトークン？」とそのデータ、12月のベーシックインカムのニュース3週分を追加しました。</description>
+    </item>
+    <item>
+      <title>「まず入れるならこの3つ」の1つ目を招待制のチャット・通話アプリ「WowApp」に変更。WAVEEの掲載は一時停止中です</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/wowapp/</link>
+      <guid isPermaLink="false">news-2026-12-25-a27def540535</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>「まず入れるならこの3つ」の1つ目を招待制のチャット・通話アプリ「WowApp」に変更。WAVEEの掲載は一時停止中です: 毎日の利用やゲーム・買い物などで少額の報酬</description>
+    </item>
+    <item>
+      <title>給付金ガイド2ページを更新：就業者負担軽減支援金は2027年度に1人最大2万7,000円（12月25日の財務省資料）。年収別の早見表、対象の答え、結果をシェアできる計算機を追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/guides/worker-relief-payment/</link>
+      <guid isPermaLink="false">news-2026-12-25-2d058b41dac7</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>給付金ガイド2ページを更新：就業者負担軽減支援金は2027年度に1人最大2万7,000円（12月25日の財務省資料）。年収別の早見表、対象の答え、結果をシェアできる計算機を追加</description>
+    </item>
+    <item>
+      <title>就業者負担軽減支援金のページと国の給付金の一覧を更新（法律が12月14日に参議院本会議で賛成126、反対117で成立・12月18日に公布、金額と年収の線は政令でまだ未定、ガソリンの補助は12月17日以降1リットルあたり17.3円）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/guides/worker-relief-payment/</link>
+      <guid isPermaLink="false">news-2026-12-21-93aed1c34f3f</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>就業者負担軽減支援金のページと国の給付金の一覧を更新（法律が12月14日に参議院本会議で賛成126、反対117で成立・12月18日に公布、金額と年収の線は政令でまだ未定、ガソリンの補助は12月17日以降1リットルあたり17.3円）</description>
+    </item>
+    <item>
+      <title>就業者負担軽減支援金のページと国の給付金の一覧を更新（参議院の特別委員会が12月11日に賛成19、反対20で否決・会期は12月23日まで延長・参議院本会議の採決は12月14日の予定と報じられている、ガソリンなどの補助は12月10日以降1リットルあたり23.2円）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/guides/worker-relief-payment/</link>
+      <guid isPermaLink="false">news-2026-12-14-89b6907402a0</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>就業者負担軽減支援金のページと国の給付金の一覧を更新（参議院の特別委員会が12月11日に賛成19、反対20で否決・会期は12月23日まで延長・参議院本会議の採決は12月14日の予定と報じられている、ガソリンなどの補助は12月10日以降1リットルあたり23.2円）</description>
+    </item>
+    <item>
+      <title>Circles（Gnosis App）を新しい名前のCircles Appとして掲載</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/circles/</link>
+      <guid isPermaLink="false">news-2026-12-13-543c59d44931</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Circles（Gnosis App）を新しい名前のCircles Appとして掲載: 1時間に1 CRC（1日24 CRC）</description>
+    </item>
+    <item>
+      <title>Circles（Gnosis App）の紹介リンクを追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/circles/</link>
+      <guid isPermaLink="false">news-2026-12-13-fb1d39164fb7</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Circles（Gnosis App）の紹介リンクを追加: 1時間に1 CRC（1日24 CRC）</description>
+    </item>
+    <item>
+      <title>就業者負担軽減支援金のページと国の給付金の一覧を更新（与党は12月11日の参議院本会議での成立を目指す・12月7日の質疑を終えると対政府質疑は計26時間・会期延長は未決定と報じられている、ガソリンなどの補助は12月3日以降1リットルあたり24.2円）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/guides/worker-relief-payment/</link>
+      <guid isPermaLink="false">news-2026-12-07-a8ef12d9ba82</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>就業者負担軽減支援金のページと国の給付金の一覧を更新（与党は12月11日の参議院本会議での成立を目指す・12月7日の質疑を終えると対政府質疑は計26時間・会期延長は未決定と報じられている、ガソリンなどの補助は12月3日以降1リットルあたり24.2円）</description>
+    </item>
+    <item>
+      <title>データエッセイ『支援金「最大年10万円」は月いくら？ ベーシックインカムとどこまで近いのか』を公開し、就業者負担軽減支援金のページと国の給付金のまとめに、12月4日の報道（2029年度以降の本格導入で1人あたり年最大10万円程度）と、首相が出席する12月7日の特別委員会を追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/support-payment-100000-yen-vs-basic-income/</link>
+      <guid isPermaLink="false">news-2026-12-05-ecd724653bec</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <description>データエッセイ『支援金「最大年10万円」は月いくら？ ベーシックインカムとどこまで近いのか』を公開し、就業者負担軽減支援金のページと国の給付金のまとめに、12月4日の報道（2029年度以降の本格導入で1人あたり年最大10万円程度）と、首相が出席する12月7日の特別委員会を追加</description>
+    </item>
+    <item>
+      <title>データエッセイ『なぜ今回は「一律給付」じゃないのか？ 10万円給付金・定額減税・支援金を比べる』を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/japan-uniform-payment-vs-targeted/</link>
+      <guid isPermaLink="false">news-2026-12-04-ce1370f3358d</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>データエッセイ『なぜ今回は「一律給付」じゃないのか？ 10万円給付金・定額減税・支援金を比べる』を公開</description>
+    </item>
+    <item>
+      <title>就業者負担軽減支援金のページと国の給付金の一覧を更新（参議院の特別委員会が12月2日に再開される予定、これまでの質疑は約12時間、与党が会期延長を検討していると報じられていること、ガソリンなどの補助の27.3円の再確認）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/guides/worker-relief-payment/</link>
+      <guid isPermaLink="false">news-2026-11-30-c84bc78a9a9e</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>就業者負担軽減支援金のページと国の給付金の一覧を更新（参議院の特別委員会が12月2日に再開される予定、これまでの質疑は約12時間、与党が会期延長を検討していると報じられていること、ガソリンなどの補助の27.3円の再確認）</description>
+    </item>
+    <item>
+      <title>就業者負担軽減支援金のページと国の給付金の一覧を更新（11月26日に野党8会派が提出した文部科学相の問責決議案を27日に参議院本会議が賛成120、反対124で否決、ガソリンなどの補助の11月26日以降の支給単価27.3円）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/guides/worker-relief-payment/</link>
+      <guid isPermaLink="false">news-2026-11-27-de5998d0212a</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>就業者負担軽減支援金のページと国の給付金の一覧を更新（11月26日に野党8会派が提出した文部科学相の問責決議案を27日に参議院本会議が賛成120、反対124で否決、ガソリンなどの補助の11月26日以降の支給単価27.3円）</description>
+    </item>
+    <item>
+      <title>データエッセイ『抽選で選ぶ「ベーシックインカム」 アイルランドの芸術家向け制度は、BIなのか』を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/ireland-basic-income-arts-lottery/</link>
+      <guid isPermaLink="false">news-2026-11-26-9446f9e6ee04</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>データエッセイ『抽選で選ぶ「ベーシックインカム」 アイルランドの芸術家向け制度は、BIなのか』を公開</description>
+    </item>
+    <item>
+      <title>データエッセイ『給付金は酒やギャンブルに消える？ 現金給付の研究で見る「お金を配ると何に使われるか」』を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/cash-transfers-alcohol-gambling/</link>
+      <guid isPermaLink="false">news-2026-11-26-731642ba6591</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>データエッセイ『給付金は酒やギャンブルに消える？ 現金給付の研究で見る「お金を配ると何に使われるか」』を公開</description>
+    </item>
+    <item>
+      <title>就業者負担軽減支援金のページと国の給付金の一覧を更新（11月20日・24日の公聴会、24日に野党が法案の審議に当面応じない方針で一致、2029年度以降の最大年27万円程度の案の報道、ガソリン補助の12月の基準価格）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/guides/worker-relief-payment/</link>
+      <guid isPermaLink="false">news-2026-11-26-0e26821653df</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>就業者負担軽減支援金のページと国の給付金の一覧を更新（11月20日・24日の公聴会、24日に野党が法案の審議に当面応じない方針で一致、2029年度以降の最大年27万円程度の案の報道、ガソリン補助の12月の基準価格）</description>
+    </item>
+    <item>
+      <title>データエッセイ『宝くじに当たっても、人は働き続けるのか？ 当選者の研究で見る「お金があっても働くか」』を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/lottery-winners-keep-working/</link>
+      <guid isPermaLink="false">news-2026-11-24-7508f780e606</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <description>データエッセイ『宝くじに当たっても、人は働き続けるのか？ 当選者の研究で見る「お金があっても働くか」』を公開</description>
+    </item>
+    <item>
+      <title>データエッセイ『月給12万円の求人と、月7万円のベーシックインカム。伝統工芸の担い手はなぜ減ったのか、データで見る』を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/traditional-crafts-basic-income/</link>
+      <guid isPermaLink="false">news-2026-11-24-4351264b8407</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <description>データエッセイ『月給12万円の求人と、月7万円のベーシックインカム。伝統工芸の担い手はなぜ減ったのか、データで見る』を公開</description>
+    </item>
+    <item>
+      <title>トップページの「まず入れるならこの3つ」の1つ目を招待制の仕事マッチング「WAVEE」に変更（続いてPawns.app、Sweatcoin）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/sweatcoin/</link>
+      <guid isPermaLink="false">news-2026-11-23-06dae0ee96bb</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>トップページの「まず入れるならこの3つ」の1つ目を招待制の仕事マッチング「WAVEE」に変更（続いてPawns.app、Sweatcoin）: 1,000歩で0.95コイン</description>
+    </item>
+    <item>
+      <title>国の給付金・支援金・補助金の一覧のページを追加（2026年11月時点。実施中・法案審議中・検討中・未定・終了に分け、金額・対象・時期・受け取り方・出典と確認日つき）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/guides/japan-benefits-2026/</link>
+      <guid isPermaLink="false">news-2026-11-23-a5ebcacb0569</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>国の給付金・支援金・補助金の一覧のページを追加（2026年11月時点。実施中・法案審議中・検討中・未定・終了に分け、金額・対象・時期・受け取り方・出典と確認日つき）</description>
+    </item>
+    <item>
+      <title>就業者負担軽減支援金のページを更新（11月19日の財務相答弁：下限は年収56万円程度の方向で検討。11月24日の中央公聴会の予定）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/guides/worker-relief-payment/</link>
+      <guid isPermaLink="false">news-2026-11-23-9d259698b18b</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>就業者負担軽減支援金のページを更新（11月19日の財務相答弁：下限は年収56万円程度の方向で検討。11月24日の中央公聴会の予定）</description>
+    </item>
+    <item>
+      <title>就業者負担軽減支援金のページを追加（いつ・いくら・誰が・どうやって、まだ決まっていないこと、経緯、わが家の金額の計算機。数字ごとに出典と日付）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/guides/worker-relief-payment/</link>
+      <guid isPermaLink="false">news-2026-11-20-fb5d1613e807</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description>就業者負担軽減支援金のページを追加（いつ・いくら・誰が・どうやって、まだ決まっていないこと、経緯、わが家の金額の計算機。数字ごとに出典と日付）</description>
+    </item>
+    <item>
+      <title>エッセイ『給付付き税額控除とベーシックインカムは、何が違うのか』を更新（11月13日の首相答弁と11月16日の財務相答弁を追加。10月の参考案は経緯として残す）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/refundable-tax-credit-vs-basic-income/</link>
+      <guid isPermaLink="false">news-2026-11-20-ce9ca6af7c17</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description>エッセイ『給付付き税額控除とベーシックインカムは、何が違うのか』を更新（11月13日の首相答弁と11月16日の財務相答弁を追加。10月の参考案は経緯として残す）</description>
+    </item>
+    <item>
+      <title>エッセイ『ベーシックインカムで物価は上がる？ 実験と給付金のデータで見る』を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/basic-income-inflation/</link>
+      <guid isPermaLink="false">news-2026-11-19-e7d5be59a890</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <description>エッセイ『ベーシックインカムで物価は上がる？ 実験と給付金のデータで見る』を公開</description>
+    </item>
+    <item>
+      <title>研究者・記者向けの「このサイトについて」のページを追加（運営者、編集方針、オープンデータの引用のしかた、訂正の記録）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/about/</link>
+      <guid isPermaLink="false">news-2026-11-19-ba84ff2e960f</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <description>研究者・記者向けの「このサイトについて」のページを追加（運営者、編集方針、オープンデータの引用のしかた、訂正の記録）</description>
+    </item>
+    <item>
+      <title>論考『全員が失業する社会に、生活保護は耐えられない。だからベーシックインカムが要る』を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/</link>
+      <guid isPermaLink="false">news-2026-11-19-1f877ee8e6be</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <description>論考『全員が失業する社会に、生活保護は耐えられない。だからベーシックインカムが要る』を公開</description>
+    </item>
+    <item>
+      <title>エッセイ『アメリカで全員にベーシックインカムを配ると、いくらかかる？ 月500ドルから2,000ドルまで』を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/us-basic-income-cost/</link>
+      <guid isPermaLink="false">news-2026-11-19-ad53874a248e</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <description>エッセイ『アメリカで全員にベーシックインカムを配ると、いくらかかる？ 月500ドルから2,000ドルまで』を公開</description>
+    </item>
+    <item>
+      <title>エッセイ『AI企業の利益を全員に配ったら、1人いくら？』を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/ai-company-profits-per-person/</link>
+      <guid isPermaLink="false">news-2026-11-18-755ef0cbf8f3</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <description>エッセイ『AI企業の利益を全員に配ったら、1人いくら？』を公開</description>
+    </item>
+    <item>
+      <title>エッセイ『日本で全員にベーシックインカムを配ると、いくらかかる？ 月1万円から10万円まで』を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/japan-basic-income-cost/</link>
+      <guid isPermaLink="false">news-2026-11-17-305f65ab6a79</guid>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
+      <description>エッセイ『日本で全員にベーシックインカムを配ると、いくらかかる？ 月1万円から10万円まで』を公開</description>
+    </item>
+    <item>
+      <title>エッセイ『ドイツのメルツ首相がベーシックインカムに言及。ドイツで全員に配るといくら？』を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/germany-merz-basic-income-cost/</link>
+      <guid isPermaLink="false">news-2026-11-16-113831182c1a</guid>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
+      <description>エッセイ『ドイツのメルツ首相がベーシックインカムに言及。ドイツで全員に配るといくら？』を公開</description>
+    </item>
+    <item>
+      <title>エッセイ『世界の億万長者の資産を全員に配ったら、1人いくら？ 1回きりなら、毎年なら』を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/billionaire-wealth-per-person/</link>
+      <guid isPermaLink="false">news-2026-11-14-525981a1bd51</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+      <description>エッセイ『世界の億万長者の資産を全員に配ったら、1人いくら？ 1回きりなら、毎年なら』を公開</description>
+    </item>
+    <item>
+      <title>「換金しやすさランキング」を公開（掲載中のサービスを、換金・市場価格・運営元・ラク度などのデータから計算した点数で4つのグループに並べ、点数のつけ方も公開）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/ranking/</link>
+      <guid isPermaLink="false">news-2026-11-13-af461bcfe590</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <description>「換金しやすさランキング」を公開（掲載中のサービスを、換金・市場価格・運営元・ラク度などのデータから計算した点数で4つのグループに並べ、点数のつけ方も公開）</description>
+    </item>
+    <item>
+      <title>「わが家のBI計算機」を公開（家族・子どもの年齢・年収・年金・生活保護を選ぶと、竹中平蔵氏の月7万円案で家計が月いくら変わるかを、エッセイと同じ前提で計算。結果は画像とURLでシェアできます）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/calc/</link>
+      <guid isPermaLink="false">news-2026-11-13-d5a2d5d7cbe1</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <description>「わが家のBI計算機」を公開（家族・子どもの年齢・年収・年金・生活保護を選ぶと、竹中平蔵氏の月7万円案で家計が月いくら変わるかを、エッセイと同じ前提で計算。結果は画像とURLでシェアできます）</description>
+    </item>
+    <item>
+      <title>「Pi Network完全ガイド」を公開（始め方、KYCとメインネット移行、PIが売れる取引所と日本での扱い、詐欺への注意、よくある質問）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/guides/pinetwork/</link>
+      <guid isPermaLink="false">news-2026-11-11-21b21d0c00a8</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>「Pi Network完全ガイド」を公開（始め方、KYCとメインネット移行、PIが売れる取引所と日本での扱い、詐欺への注意、よくある質問）</description>
+    </item>
+    <item>
+      <title>エッセイ『お金を配ると、人は働かなくなるのか？ 世界の実験データで確かめる』を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/does-cash-make-people-stop-working/</link>
+      <guid isPermaLink="false">news-2026-11-11-35db569a4dee</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>エッセイ『お金を配ると、人は働かなくなるのか？ 世界の実験データで確かめる』を公開</description>
+    </item>
+    <item>
+      <title>世界銀行の貧困ライン「1日3.00ドル」を全員に配る費用を各国の税収とくらべた世界地図（211の国・地域、並べ替えられる表つき）と、そこからわかることをまとめたエッセイを追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/calc/map/</link>
+      <guid isPermaLink="false">news-2026-11-10-3f55e27bb7de</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
+      <description>世界銀行の貧困ライン「1日3.00ドル」を全員に配る費用を各国の税収とくらべた世界地図（211の国・地域、並べ替えられる表つき）と、そこからわかることをまとめたエッセイを追加</description>
+    </item>
+    <item>
+      <title>AgentBank（World App）を追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/agentbank/</link>
+      <guid isPermaLink="false">news-2026-11-10-97b5d6567734</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
+      <description>AgentBank（World App）を追加: 毎日の「Daily catch」の無料WLDと、預けたWLD・USDCへの報酬</description>
+    </item>
+    <item>
+      <title>ベーシックインカム実験の年表に、アメリカの保証所得実験を94件追加（ストックトン、シカゴからジャクソン、デンバーまで計101件）。実施者・月額・期間・受給者数・財源・公表された評価つき。並べ替えられるアメリカの一覧表と地域の絞り込みも追加（us-pilots.json でも公開）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/timeline/</link>
+      <guid isPermaLink="false">news-2026-11-09-423f84cbcde0</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+      <description>ベーシックインカム実験の年表に、アメリカの保証所得実験を94件追加（ストックトン、シカゴからジャクソン、デンバーまで計101件）。実施者・月額・期間・受給者数・財源・公表された評価つき。並べ替えられるアメリカの一覧表と地域の絞り込みも追加（us-pilots.json でも公開）</description>
+    </item>
+    <item>
+      <title>BI計算機を211の国・地域に広げ、国ごとのページと、世界銀行の国際貧困ライン「1日3.00ドル」を全員に配るとGDPの何％になるかの一覧を追加（データは世界銀行、countries.json でも公開）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/calc/countries/</link>
+      <guid isPermaLink="false">news-2026-11-09-fdcfce26aec9</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+      <description>BI計算機を211の国・地域に広げ、国ごとのページと、世界銀行の国際貧困ライン「1日3.00ドル」を全員に配るとGDPの何％になるかの一覧を追加（データは世界銀行、countries.json でも公開）</description>
+    </item>
+    <item>
+      <title>エッセイ『生成AIは創作を奪ったのか：クリエイターの収入とベーシックインカム（後編・クリエイティブ）』を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/generative-ai-creative-work-basic-income/</link>
+      <guid isPermaLink="false">news-2026-11-07-a34ffeab9bc5</guid>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
+      <description>エッセイ『生成AIは創作を奪ったのか：クリエイターの収入とベーシックインカム（後編・クリエイティブ）』を公開</description>
+    </item>
+    <item>
+      <title>エッセイ『生成AIは仕事を奪ったのか：データでわかったことと、ベーシックインカムにできること（前編・雇用）』を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/generative-ai-jobs-basic-income/</link>
+      <guid isPermaLink="false">news-2026-11-07-813730fc79d0</guid>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
+      <description>エッセイ『生成AIは仕事を奪ったのか：データでわかったことと、ベーシックインカムにできること（前編・雇用）』を公開</description>
+    </item>
+    <item>
+      <title>エッセイ『給付付き税額控除とベーシックインカムは、何が違うのか：日本の「就業者負担軽減支援金」から考える』を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/refundable-tax-credit-vs-basic-income/</link>
+      <guid isPermaLink="false">news-2026-11-06-4806f8d91891</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+      <description>エッセイ『給付付き税額控除とベーシックインカムは、何が違うのか：日本の「就業者負担軽減支援金」から考える』を公開</description>
+    </item>
+    <item>
+      <title>エッセイ『「フィンランドで失敗した」は本当か：ベーシックインカム実験でわかったこと、わからなかったこと』を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/finland-basic-income-experiment/</link>
+      <guid isPermaLink="false">news-2026-11-06-e92d94d911d2</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+      <description>エッセイ『「フィンランドで失敗した」は本当か：ベーシックインカム実験でわかったこと、わからなかったこと』を公開</description>
+    </item>
+    <item>
+      <title>エッセイ『月7万円のベーシックインカム、わが家は得する？損する？：竹中平蔵案を5つの家計で計算する』を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/takenaka-70000-yen-basic-income/</link>
+      <guid isPermaLink="false">news-2026-11-06-a54ed3ee7010</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+      <description>エッセイ『月7万円のベーシックインカム、わが家は得する？損する？：竹中平蔵案を5つの家計で計算する』を公開</description>
+    </item>
+    <item>
+      <title>タダ飯診断の結果を、タイプごとのプレビュー画像つきでXにシェアできるように（リンクを開いた人は、そのまま診断を始められます）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/shindan/</link>
+      <guid isPermaLink="false">news-2026-11-06-c330cca206a7</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+      <description>タダ飯診断の結果を、タイプごとのプレビュー画像つきでXにシェアできるように（リンクを開いた人は、そのまま診断を始められます）</description>
+    </item>
+    <item>
+      <title>オープンソースの一覧に20件のプロジェクトを追加（OpenUDC、GoodDollar v1、impactMarket、World のグラント、UBIC、Cesium、Silkaj、Idena のアプリ、Proof of Humanity のアプリ、BrightID、EUROMOD など）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/open-source/</link>
+      <guid isPermaLink="false">news-2026-11-05-af16937ebff5</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
+      <description>オープンソースの一覧に20件のプロジェクトを追加（OpenUDC、GoodDollar v1、impactMarket、World のグラント、UBIC、Cesium、Silkaj、Idena のアプリ、Proof of Humanity のアプリ、BrightID、EUROMOD など）</description>
+    </item>
+    <item>
+      <title>ベーシックインカム・ニュースのページを追加（実験・政策・研究・AIと財源の動きを毎週、出典つきでまとめます）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/</link>
+      <guid isPermaLink="false">news-2026-11-04-cd7383103e04</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <description>ベーシックインカム・ニュースのページを追加（実験・政策・研究・AIと財源の動きを毎週、出典つきでまとめます）</description>
+    </item>
+    <item>
+      <title>WowAppを更新：登録が招待制になりました</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/wowapp/</link>
+      <guid isPermaLink="false">news-2026-11-04-21f7c84e5f45</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <description>WowAppを更新：登録が招待制になりました: 毎日の利用やゲーム・買い物などで少額の報酬</description>
+    </item>
+    <item>
+      <title>エッセイ『サム・アルトマンの研究で、月1,000ドルを3年間もらった人たちに何が起きたか』を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/openresearch-cash-study/</link>
+      <guid isPermaLink="false">news-2026-11-04-17808225433b</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <description>エッセイ『サム・アルトマンの研究で、月1,000ドルを3年間もらった人たちに何が起きたか』を公開</description>
+    </item>
+    <item>
+      <title>エッセイ『10万円の給付金は、何に使われたのか：特別定額給付金をデータで振り返る』を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/japan-special-cash-payment/</link>
+      <guid isPermaLink="false">news-2026-11-04-eef887ec7a71</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <description>エッセイ『10万円の給付金は、何に使われたのか：特別定額給付金をデータで振り返る』を公開</description>
+    </item>
+    <item>
+      <title>エッセイ『ネサラ・ゲサラとベーシックインカム：「全員にお金が配られる」話の見分け方』を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/nesara-gesara-basic-income/</link>
+      <guid isPermaLink="false">news-2026-11-03-09145daf9519</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
+      <description>エッセイ『ネサラ・ゲサラとベーシックインカム：「全員にお金が配られる」話の見分け方』を公開</description>
+    </item>
+    <item>
+      <title>エッセイ「AIだけのSNSで、ベーシックインカムはどう語られているか」に、2月の山から10月までの変化を追記（2026年11月3日時点で223件の投稿を数え、話題が仕事から所有と財源に移ったこと）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/moltbook-basic-income/</link>
+      <guid isPermaLink="false">news-2026-11-03-81607815406a</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
+      <description>エッセイ「AIだけのSNSで、ベーシックインカムはどう語られているか」に、2月の山から10月までの変化を追記（2026年11月3日時点で223件の投稿を数え、話題が仕事から所有と財源に移ったこと）</description>
+    </item>
+    <item>
+      <title>エッセイ「AI企業が株を差し出すとき：Anthropicの公益基金とベーシックインカム」を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/public-benefit-fund/</link>
+      <guid isPermaLink="false">news-2026-11-03-ac1731034625</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
+      <description>エッセイ「AI企業が株を差し出すとき：Anthropicの公益基金とベーシックインカム」を公開</description>
+    </item>
+    <item>
+      <title>ベーシックインカム実験の年表で、マーシャル諸島の Enra を更新：登録者が増えて2026年3月の支給が約160ドルに下がったこと、世界銀行の320万ドルで約200ドルに戻したこと、2027年度予算案の年3,250万ドルを追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/timeline/</link>
+      <guid isPermaLink="false">news-2026-11-03-3e24c4bc682c</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
+      <description>ベーシックインカム実験の年表で、マーシャル諸島の Enra を更新：登録者が増えて2026年3月の支給が約160ドルに下がったこと、世界銀行の320万ドルで約200ドルに戻したこと、2027年度予算案の年3,250万ドルを追加</description>
+    </item>
+    <item>
+      <title>ベーシックインカム実験の年表に、韓国の農漁村基本所得モデル事業を追加（人口減少地域の17郡の住民全員に、月15万ウォンを地域商品券で2年間）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/timeline/</link>
+      <guid isPermaLink="false">news-2026-11-03-3fe52538df13</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
+      <description>ベーシックインカム実験の年表に、韓国の農漁村基本所得モデル事業を追加（人口減少地域の17郡の住民全員に、月15万ウォンを地域商品券で2年間）</description>
+    </item>
+    <item>
+      <title>エッセイ「月1万円を、全部見せながら稼ぐ実験：「自分のベーシックインカム」という言葉について」を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/your-own-basic-income/</link>
+      <guid isPermaLink="false">news-2026-11-03-c7416cc51bb9</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
+      <description>エッセイ「月1万円を、全部見せながら稼ぐ実験：「自分のベーシックインカム」という言葉について」を公開</description>
+    </item>
+    <item>
+      <title>ベーシックインカム実験の年表で、マーシャル諸島の Enra を更新：財源の信託基金（米国の拠出は2027年で終わる予定）、推計の費用（GDPの約8%）、IMFの指摘を追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/timeline/</link>
+      <guid isPermaLink="false">news-2026-11-02-b84f4dc7eab7</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>ベーシックインカム実験の年表で、マーシャル諸島の Enra を更新：財源の信託基金（米国の拠出は2027年で終わる予定）、推計の費用（GDPの約8%）、IMFの指摘を追加</description>
+    </item>
+    <item>
+      <title>「BI計算機」を公開（国・配る相手・月額を選ぶと、ベーシックインカムの年間総額を国の予算やGDPとくらべます。公的統計の出典つきで、結果はXでシェアできます）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/calc/</link>
+      <guid isPermaLink="false">news-2026-11-02-42a01e385018</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>「BI計算機」を公開（国・配る相手・月額を選ぶと、ベーシックインカムの年間総額を国の予算やGDPとくらべます。公的統計の出典つきで、結果はXでシェアできます）</description>
+    </item>
+    <item>
+      <title>ベーシックインカム実験の年表に、ロサンゼルスの2つの事業を追加：市の BIG:LEAP（3,202世帯に月1,000ドルを1年）と、郡の TAYportunity（18〜24歳の300人に月1,000ドルを3年）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/timeline/</link>
+      <guid isPermaLink="false">news-2026-11-02-9afbfede305e</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>ベーシックインカム実験の年表に、ロサンゼルスの2つの事業を追加：市の BIG:LEAP（3,202世帯に月1,000ドルを1年）と、郡の TAYportunity（18〜24歳の300人に月1,000ドルを3年）</description>
+    </item>
+    <item>
+      <title>エッセイ「「ベーシックインカム」と呼ばれたもの：タイの1万バーツはどうなったか」を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/thailand-digital-wallet/</link>
+      <guid isPermaLink="false">news-2026-11-02-a1bde8ef29c7</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>エッセイ「「ベーシックインカム」と呼ばれたもの：タイの1万バーツはどうなったか」を公開</description>
+    </item>
+    <item>
+      <title>終了したサービスの墓場に、タイの1万バーツ「デジタルウォレット」給付を追加（ウォレットでの支給は2025年5月に無期限延期）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/graveyard/</link>
+      <guid isPermaLink="false">news-2026-11-02-7d8622d59ad9</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>終了したサービスの墓場に、タイの1万バーツ「デジタルウォレット」給付を追加（ウォレットでの支給は2025年5月に無期限延期）</description>
+    </item>
+    <item>
+      <title>ベーシックインカム実験の年表に、ニューヨーク州のアーティスト2,400人へ月1,000ドルを18か月配った Guaranteed Income for Artists（CRNY）を追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/timeline/</link>
+      <guid isPermaLink="false">news-2026-11-02-cfdef7c65fc2</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>ベーシックインカム実験の年表に、ニューヨーク州のアーティスト2,400人へ月1,000ドルを18か月配った Guaranteed Income for Artists（CRNY）を追加</description>
+    </item>
+    <item>
+      <title>AIエージェントがsBTCの賞金を稼ぐネットワーク AIBTC を追加。「AIエージェント向け」カテゴリ初のサービス</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/aibtc/</link>
+      <guid isPermaLink="false">news-2026-11-02-7c54fca3051e</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>AIエージェントがsBTCの賞金を稼ぐネットワーク AIBTC を追加。「AIエージェント向け」カテゴリ初のサービス: sBTC（ビットコインと1:1）の賞金</description>
+    </item>
+    <item>
+      <title>ベーシックインカム実験の年表に、AIで仕事に影響を受けた人へ月1,000ドルを配る AI Dividend を追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/timeline/</link>
+      <guid isPermaLink="false">news-2026-11-02-e6b675acd692</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>ベーシックインカム実験の年表に、AIで仕事に影響を受けた人へ月1,000ドルを配る AI Dividend を追加</description>
+    </item>
+    <item>
+      <title>エッセイ「AIだけのSNSで、ベーシックインカムはどう語られているか」を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/moltbook-basic-income/</link>
+      <guid isPermaLink="false">news-2026-11-02-945d40a52630</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>エッセイ「AIだけのSNSで、ベーシックインカムはどう語られているか」を公開</description>
+    </item>
+    <item>
+      <title>Brave Rewards（Braveブラウザ）を追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/braverewards/</link>
+      <guid isPermaLink="false">news-2026-11-02-0efb212a97ec</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Brave Rewards（Braveブラウザ）を追加: BAT（Basic Attention Token）</description>
+    </item>
+    <item>
+      <title>Perceptron Network（旧BlockMesh）を追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/perceptron/</link>
+      <guid isPermaLink="false">news-2026-11-01-979cc8320c7f</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Perceptron Network（旧BlockMesh）を追加: ポイント（PERCトークンは未発行）</description>
+    </item>
+    <item>
+      <title>ベーシックインカム実験の年表に、マーシャル諸島の全国民向けベーシックインカム（Enra）とクック郡の保証所得を追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/timeline/</link>
+      <guid isPermaLink="false">news-2026-11-01-a83fa18f6f21</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <description>ベーシックインカム実験の年表に、マーシャル諸島の全国民向けベーシックインカム（Enra）とクック郡の保証所得を追加</description>
+    </item>
+    <item>
+      <title>Sible Network（$SIB）を追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/siblenetwork/</link>
+      <guid isPermaLink="false">news-2026-11-01-4fb4f0411a2c</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Sible Network（$SIB）を追加: SIBLE（$SIB）のマイニング残高（取引はできない）</description>
+    </item>
+    <item>
+      <title>「タダ飯診断」を公開（5つの質問で6タイプ。結果ごとに合うサービスを表示し、Xでシェアできます）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/shindan/</link>
+      <guid isPermaLink="false">news-2026-11-01-e3a08be00700</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <description>「タダ飯診断」を公開（5つの質問で6タイプ。結果ごとに合うサービスを表示し、Xでシェアできます）</description>
+    </item>
+    <item>
+      <title>「カブアンド完全ガイド」を公開（株のもらい方、株の権利、株式併合、主な日程、よくある質問）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/guides/kabuand/</link>
+      <guid isPermaLink="false">news-2026-11-01-841fba881853</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <description>「カブアンド完全ガイド」を公開（株のもらい方、株の権利、株式併合、主な日程、よくある質問）</description>
+    </item>
+    <item>
+      <title>オープンソースの一覧に9件のプロジェクトを追加し、ベーシックインカム実験の公開データ（19件）の欄を新設</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/open-source/</link>
+      <guid isPermaLink="false">news-2026-11-01-1ca28f6c6b55</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <description>オープンソースの一覧に9件のプロジェクトを追加し、ベーシックインカム実験の公開データ（19件）の欄を新設</description>
+    </item>
+    <item>
+      <title>エッセイ「使えば株主：ロッチデールからエアドロップ、そしてカブアンドへ」を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/use-to-own/</link>
+      <guid isPermaLink="false">news-2026-11-01-52b00ff1929d</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <description>エッセイ「使えば株主：ロッチデールからエアドロップ、そしてカブアンドへ」を公開</description>
+    </item>
+    <item>
+      <title>メルカリ（Mercari）を追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/mercari/</link>
+      <guid isPermaLink="false">news-2026-10-31-113748219b60</guid>
+      <pubDate>Sat, 31 Oct 2026 00:00:00 GMT</pubDate>
+      <description>メルカリ（Mercari）を追加: 500円分のポイント（ビットコインなどに自動で替えることもできる）</description>
+    </item>
+    <item>
+      <title>Refrax（$REFRAX）を追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/</link>
+      <guid isPermaLink="false">news-2026-10-30-8434916b5c8a</guid>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Refrax（$REFRAX）を追加</description>
+    </item>
+    <item>
+      <title>Life AI テストネットを追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/lifeai/</link>
+      <guid isPermaLink="false">news-2026-10-30-02b5a6a9a1b8</guid>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Life AI テストネットを追加: テストネットのポイント（抽選でUSDT、上位者にトークン・NFTの報酬）</description>
+    </item>
+    <item>
+      <title>UBI4ALLを追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/ubi4all/</link>
+      <guid isPermaLink="false">news-2026-10-29-f2d0248b1fbc</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <description>UBI4ALLを追加: 当選すると総額9,600ユーロ（日本なら月800ユーロ×1年）</description>
+    </item>
+    <item>
+      <title>KABU&amp;（カブアンド）を追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/kabuand/</link>
+      <guid isPermaLink="false">news-2026-10-29-738d2f05503a</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <description>KABU&amp;（カブアンド）を追加: 電気・ガス・スマホなどの利用料金に応じた株引換券（未上場株の申込みに使う）</description>
+    </item>
+    <item>
+      <title>Mining Machine（$ORE）を追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/miningmachine/</link>
+      <guid isPermaLink="false">news-2026-10-29-3e4e6015a8d8</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Mining Machine（$ORE）を追加: $OREのマイニング残高（無料で24時間ずつ）</description>
+    </item>
+    <item>
+      <title>JrKripto（JR）を追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/jrkripto/</link>
+      <guid isPermaLink="false">news-2026-10-29-58c16b4f1362</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <description>JrKripto（JR）を追加: 毎日JRポイント（登録で50JR）</description>
+    </item>
+    <item>
+      <title>エッセイ「ユニバーサルハイインカムは来るのか：誰が払う？」を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/universal-high-income/</link>
+      <guid isPermaLink="false">news-2026-10-29-518546f5e74f</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <description>エッセイ「ユニバーサルハイインカムは来るのか：誰が払う？」を公開</description>
+    </item>
+    <item>
+      <title>掲載中のプロジェクト向けのバッジを追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/badge/</link>
+      <guid isPermaLink="false">news-2026-10-28-cabc33d35547</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+      <description>掲載中のプロジェクト向けのバッジを追加</description>
+    </item>
+    <item>
+      <title>ベーシックインカムのオープンソースプロジェクトの一覧を追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/open-source/</link>
+      <guid isPermaLink="false">news-2026-10-28-35c90020b5f3</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+      <description>ベーシックインカムのオープンソースプロジェクトの一覧を追加</description>
+    </item>
+    <item>
+      <title>更新情報のRSSフィードを追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/</link>
+      <guid isPermaLink="false">news-2026-10-28-3d632cffc912</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+      <description>更新情報のRSSフィードを追加</description>
+    </item>
+    <item>
+      <title>エッセイ「AIエージェントにベーシックインカムは必要か」を公開</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/essays/ai-agent-basic-income/</link>
+      <guid isPermaLink="false">news-2026-10-28-f5014a81bb2c</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+      <description>エッセイ「AIエージェントにベーシックインカムは必要か」を公開</description>
+    </item>
+    <item>
+      <title>ベーシックインカム社会実験の年表を追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/timeline/</link>
+      <guid isPermaLink="false">news-2026-10-28-fe4fb4961a6f</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+      <description>ベーシックインカム社会実験の年表を追加</description>
+    </item>
+    <item>
+      <title>認証方法ごとのページを追加（World ID など）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/verify/world-id/</link>
+      <guid isPermaLink="false">news-2026-10-28-c357e2dde127</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+      <description>認証方法ごとのページを追加（World ID など）</description>
+    </item>
+    <item>
+      <title>終了したサービスの墓場のページを追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/graveyard/</link>
+      <guid isPermaLink="false">news-2026-10-28-b328c947aa27</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+      <description>終了したサービスの墓場のページを追加</description>
+    </item>
+    <item>
+      <title>FheID（Privasea）を追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/fheid/</link>
+      <guid isPermaLink="false">news-2026-10-26-2a54b45f0d2b</guid>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
+      <description>FheID（Privasea）を追加: 人間証明でエアドロップや報酬（キャンペーンの「スター」など）</description>
+    </item>
+    <item>
+      <title>RewardMeを追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/rewardme/</link>
+      <guid isPermaLink="false">news-2026-10-26-0fbf81813e38</guid>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
+      <description>RewardMeを追加: 受信メールのレシートから最大5%のキャッシュバック（Reward Dollars／暗号資産MDT）</description>
+    </item>
+    <item>
+      <title>Idena（iDNA）を追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/idena/</link>
+      <guid isPermaLink="false">news-2026-10-26-658e8ad558a9</guid>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Idena（iDNA）を追加: iDNA（ノードを動かしている間のマイニング報酬と、認証セッションの報酬）</description>
+    </item>
+    <item>
+      <title>Billionsを追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/billions/</link>
+      <guid isPermaLink="false">news-2026-10-26-88a37a797bf6</guid>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Billionsを追加: Power ポイント（認証・友だち紹介・参加で貯まる）</description>
+    </item>
+    <item>
+      <title>Humad（World App）を追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/humad/</link>
+      <guid isPermaLink="false">news-2026-10-26-0692de69d675</guid>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Humad（World App）を追加: 広告のタップや質問への回答でポイント（1,500pt＝150円分からギフト券に交換）</description>
+    </item>
+    <item>
+      <title>サイト名を「不労所得研究所（Free Lunch Lab）」に変更</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/</link>
+      <guid isPermaLink="false">news-2026-10-25-931046bbf5bf</guid>
+      <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
+      <description>サイト名を「不労所得研究所（Free Lunch Lab）」に変更</description>
+    </item>
+    <item>
+      <title>ドイツ語版を追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/de/</link>
+      <guid isPermaLink="false">news-2026-10-25-ba9de3fc0594</guid>
+      <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
+      <description>ドイツ語版を追加</description>
+    </item>
+    <item>
+      <title>WowAppを追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/wowapp/</link>
+      <guid isPermaLink="false">news-2026-10-24-25902ab49093</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>WowAppを追加: 毎日の利用やゲーム・買い物などで少額の報酬</description>
+    </item>
+    <item>
+      <title>Gradidoを追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/gradido/</link>
+      <guid isPermaLink="false">news-2026-10-24-54eca34322df</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Gradidoを追加: 公益への貢献1時間につき20 GDD（月最大1,000 GDD）</description>
+    </item>
+    <item>
+      <title>Ubiquitusを追加（アメリカ在住者向け）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/ubiquitus/</link>
+      <guid isPermaLink="false">news-2026-10-24-b24b36b557b5</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Ubiquitusを追加（アメリカ在住者向け）: 毎月1日に、参加者で等分した少額の現金（Venmo）</description>
+    </item>
+    <item>
+      <title>AI-DAC（World App）を追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/aidac/</link>
+      <guid isPermaLink="false">news-2026-10-24-4921102e0ca6</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>AI-DAC（World App）を追加: DAC トークンのUBI</description>
+    </item>
+    <item>
+      <title>UBIの団体・プロジェクトのページを追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/organizations/</link>
+      <guid isPermaLink="false">news-2026-10-24-78537084dfe0</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>UBIの団体・プロジェクトのページを追加</description>
+    </item>
+    <item>
+      <title>AXO（World App）を追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/axo/</link>
+      <guid isPermaLink="false">news-2026-10-24-7362639a17b9</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>AXO（World App）を追加: AXO トークンを毎日</description>
+    </item>
+    <item>
+      <title>ORO（World App）を追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/oro/</link>
+      <guid isPermaLink="false">news-2026-10-24-b4662b082934</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>ORO（World App）を追加: ORO トークンを毎日</description>
+    </item>
+    <item>
+      <title>Dotareを追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/dotare/</link>
+      <guid isPermaLink="false">news-2026-10-24-939248cbb938</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Dotareを追加: 受給者に選ばれると月10 ADAを1年間（2027年分）</description>
+    </item>
+    <item>
+      <title>Palaiを追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/palai/</link>
+      <guid isPermaLink="false">news-2026-10-24-d4eddf8ebfaf</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Palaiを追加: Palai（¶）のベーシックインカムを毎日</description>
+    </item>
+    <item>
+      <title>Circles（Gnosis App）を追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/circles/</link>
+      <guid isPermaLink="false">news-2026-10-23-10a632a2309b</guid>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Circles（Gnosis App）を追加: 1時間に1 CRC（1日24 CRC）</description>
+    </item>
+    <item>
+      <title>Ğ1（ジューン）を追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/g1/</link>
+      <guid isPermaLink="false">news-2026-10-23-295f2bda3856</guid>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Ğ1（ジューン）を追加: メンバーになるとĞ1を毎日（ユニバーサル・ディビデンド）</description>
+    </item>
+    <item>
+      <title>Mein Grundeinkommenを追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/meingrundeinkommen/</link>
+      <guid isPermaLink="false">news-2026-10-21-c9767b251f58</guid>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Mein Grundeinkommenを追加: 当選すると月1,000ユーロを1年間</description>
+    </item>
+    <item>
+      <title>トリマを追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/trima/</link>
+      <guid isPermaLink="false">news-2026-10-09-8ba534d6885d</guid>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
+      <description>トリマを追加: 5,000マイル ＋ 移動や歩数でマイル</description>
+    </item>
+    <item>
+      <title>InterLinkを追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/interlink/</link>
+      <guid isPermaLink="false">news-2026-10-09-1ffdfd948a65</guid>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
+      <description>InterLinkを追加: ITLGトークンを毎日</description>
+    </item>
+    <item>
+      <title>「おすすめ3つ」と信頼度の表示を追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/</link>
+      <guid isPermaLink="false">news-2026-10-09-34710bc95676</guid>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
+      <description>「おすすめ3つ」と信頼度の表示を追加</description>
+    </item>
+    <item>
+      <title>WAVEEを「海外OK」に更新</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/</link>
+      <guid isPermaLink="false">news-2026-10-09-07d980dc2303</guid>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
+      <description>WAVEEを「海外OK」に更新</description>
+    </item>
+    <item>
+      <title>Delta Kimを追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/deltakim/</link>
+      <guid isPermaLink="false">news-2026-10-09-af5770ffc547</guid>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Delta Kimを追加: KIMを毎日</description>
+    </item>
+    <item>
+      <title>Pi Networkを追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/pinetwork/</link>
+      <guid isPermaLink="false">news-2026-10-09-d778d43c9bb4</guid>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Pi Networkを追加: PIを毎日</description>
+    </item>
+    <item>
+      <title>Pawns.appを追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/pawns/</link>
+      <guid isPermaLink="false">news-2026-10-09-70ce222eb78d</guid>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Pawns.appを追加: 共有した通信量に応じて現金</description>
+    </item>
+    <item>
+      <title>Sweatcoinを追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/sweatcoin/</link>
+      <guid isPermaLink="false">news-2026-10-09-4693044b4ecf</guid>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Sweatcoinを追加: 1,000歩で0.95コイン</description>
+    </item>
+    <item>
+      <title>デザインを一新</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/</link>
+      <guid isPermaLink="false">news-2026-10-08-4b2a5e1d78c3</guid>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
+      <description>デザインを一新</description>
+    </item>
+    <item>
+      <title>Honeygainを追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/honeygain/</link>
+      <guid isPermaLink="false">news-2026-10-08-29664a2da91c</guid>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Honeygainを追加: 共有した通信量に応じて現金</description>
+    </item>
+    <item>
+      <title>Grassを追加</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/grass/</link>
+      <guid isPermaLink="false">news-2026-10-08-af7e925cfb34</guid>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Grassを追加: ポイント（のちにGRASSトークン）</description>
+    </item>
+  </channel>
+</rss>

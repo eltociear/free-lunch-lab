@@ -1,0 +1,837 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Free Lunch Lab（免费午餐研究所）</title>
+    <link>https://neteru-nyukin.eltociear.workers.dev/zh/</link>
+    <description>收录只要存在就能领钱的全民基本收入（UBI）型应用与项目（如 Ğ1、Circles、Gradido、Idena），并注明风险、认证方式和能否兑现。部分为推荐链接。</description>
+    <language>zh-Hans</language>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://neteru-nyukin.eltociear.workers.dev/zh/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>新增“把AI的利润分给所有人”计算器和“AI与基本收入”专题页。</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/calc/</link>
+      <guid isPermaLink="false">news-2026-12-25-54b468aedab6</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>新增“把AI的利润分给所有人”计算器和“AI与基本收入”专题页。</description>
+    </item>
+    <item>
+      <title>新增文章“每人1万亿AI代币？”及其数据，并补充12月三周的基本收入新闻。</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/ai-agent-basic-income/</link>
+      <guid isPermaLink="false">news-2026-12-25-a9378255f6c2</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>新增文章“每人1万亿AI代币？”及其数据，并补充12月三周的基本收入新闻。</description>
+    </item>
+    <item>
+      <title>“先装这 3 个”的第一个改为仅限邀请的聊天、通话应用 WowApp。WAVEE 的刊载暂停</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/wowapp/</link>
+      <guid isPermaLink="false">news-2026-12-25-a27def540535</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>“先装这 3 个”的第一个改为仅限邀请的聊天、通话应用 WowApp。WAVEE 的刊载暂停: 每天使用、游戏、购物等可得少量奖励</description>
+    </item>
+    <item>
+      <title>更新两个给付金指南：就业者负担减轻支援金2027财年每人最多2万7,000日元（12月25日财务省资料）。新增年收入对照表、对象说明和可分享结果的计算器</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/guides/worker-relief-payment/</link>
+      <guid isPermaLink="false">news-2026-12-25-2d058b41dac7</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>更新两个给付金指南：就业者负担减轻支援金2027财年每人最多2万7,000日元（12月25日财务省资料）。新增年收入对照表、对象说明和可分享结果的计算器</description>
+    </item>
+    <item>
+      <title>更新就业者负担减轻支援金页面和国家给付金一览：法律12月14日经参议院全体会议以126票对117票通过，12月18日公布；金额和收入线仍待政令决定；汽油补贴自12月17日起为每升17.3日元</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/guides/worker-relief-payment/</link>
+      <guid isPermaLink="false">news-2026-12-21-93aed1c34f3f</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>更新就业者负担减轻支援金页面和国家给付金一览：法律12月14日经参议院全体会议以126票对117票通过，12月18日公布；金额和收入线仍待政令决定；汽油补贴自12月17日起为每升17.3日元</description>
+    </item>
+    <item>
+      <title>更新就业者负担减轻支援金页面和国家给付金一览：据报道，参议院特别委员会12月11日以19票对20票否决法案、会期延长至12月23日、参议院全体会议定于12月14日表决，燃料补贴自12月10日起为每升23.2日元</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/guides/worker-relief-payment/</link>
+      <guid isPermaLink="false">news-2026-12-14-89b6907402a0</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>更新就业者负担减轻支援金页面和国家给付金一览：据报道，参议院特别委员会12月11日以19票对20票否决法案、会期延长至12月23日、参议院全体会议定于12月14日表决，燃料补贴自12月10日起为每升23.2日元</description>
+    </item>
+    <item>
+      <title>Circles（Gnosis App）现以新名称 Circles App 收录</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/circles/</link>
+      <guid isPermaLink="false">news-2026-12-13-543c59d44931</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Circles（Gnosis App）现以新名称 Circles App 收录: 每小时 1 CRC（每天 24 CRC）</description>
+    </item>
+    <item>
+      <title>新增 Circles（Gnosis App）的推荐链接</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/circles/</link>
+      <guid isPermaLink="false">news-2026-12-13-fb1d39164fb7</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>新增 Circles（Gnosis App）的推荐链接: 每小时 1 CRC（每天 24 CRC）</description>
+    </item>
+    <item>
+      <title>更新就业者负担减轻支援金页面和国家给付金一览：据报道执政党力争12月11日在参议院全体会议上通过法案、12月7日质询结束后对政府的质询累计26小时、尚未决定延长会期，燃料补贴自12月3日起为每升24.2日元</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/guides/worker-relief-payment/</link>
+      <guid isPermaLink="false">news-2026-12-07-a8ef12d9ba82</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>更新就业者负担减轻支援金页面和国家给付金一览：据报道执政党力争12月11日在参议院全体会议上通过法案、12月7日质询结束后对政府的质询累计26小时、尚未决定延长会期，燃料补贴自12月3日起为每升24.2日元</description>
+    </item>
+    <item>
+      <title>发布数据随笔《支援金“每年最多10万日元”每月多少？离基本收入有多近》，并在就业者负担减轻支援金页面和国家给付汇总中加入12月4日的报道（2029财年起正式实施时每人每年最多约10万日元）以及12月7日首相出席的特别委员会</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/support-payment-100000-yen-vs-basic-income/</link>
+      <guid isPermaLink="false">news-2026-12-05-ecd724653bec</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <description>发布数据随笔《支援金“每年最多10万日元”每月多少？离基本收入有多近》，并在就业者负担减轻支援金页面和国家给付汇总中加入12月4日的报道（2029财年起正式实施时每人每年最多约10万日元）以及12月7日首相出席的特别委员会</description>
+    </item>
+    <item>
+      <title>发布数据随笔《这次为何不“全民发钱”？日本三种给付方式比较》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/japan-uniform-payment-vs-targeted/</link>
+      <guid isPermaLink="false">news-2026-12-04-ce1370f3358d</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>发布数据随笔《这次为何不“全民发钱”？日本三种给付方式比较》</description>
+    </item>
+    <item>
+      <title>更新就业者负担减轻支援金页面和国家给付金一览：参议院特别委员会预定12月2日恢复审议、目前已质询约12小时、据报道执政党正在考虑延长会期，并再次核对每升27.3日元的燃料补贴</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/guides/worker-relief-payment/</link>
+      <guid isPermaLink="false">news-2026-11-30-c84bc78a9a9e</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>更新就业者负担减轻支援金页面和国家给付金一览：参议院特别委员会预定12月2日恢复审议、目前已质询约12小时、据报道执政党正在考虑延长会期，并再次核对每升27.3日元的燃料补贴</description>
+    </item>
+    <item>
+      <title>更新就业者负担减轻支援金页面和国家给付金一览：8个在野党会派11月26日提出的针对文部科学大臣的问责决议案，于27日在参议院全体会议上以赞成120票、反对124票被否决，以及11月26日起每升27.3日元的燃料补贴</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/guides/worker-relief-payment/</link>
+      <guid isPermaLink="false">news-2026-11-27-de5998d0212a</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>更新就业者负担减轻支援金页面和国家给付金一览：8个在野党会派11月26日提出的针对文部科学大臣的问责决议案，于27日在参议院全体会议上以赞成120票、反对124票被否决，以及11月26日起每升27.3日元的燃料补贴</description>
+    </item>
+    <item>
+      <title>发布数据随笔《抽签发放的“基本收入”：爱尔兰的艺术家计划算是基本收入吗？》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/ireland-basic-income-arts-lottery/</link>
+      <guid isPermaLink="false">news-2026-11-26-9446f9e6ee04</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布数据随笔《抽签发放的“基本收入”：爱尔兰的艺术家计划算是基本收入吗？》</description>
+    </item>
+    <item>
+      <title>发布数据随笔《发钱会被花在酒和赌博上吗？现金转移研究的发现》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/cash-transfers-alcohol-gambling/</link>
+      <guid isPermaLink="false">news-2026-11-26-731642ba6591</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布数据随笔《发钱会被花在酒和赌博上吗？现金转移研究的发现》</description>
+    </item>
+    <item>
+      <title>更新就业者负担减轻支援金页面和国家给付金一览：加入11月20日和24日的公听会、24日在野党决定暂不参加该法案审议、2029财年起每年最多约27万日元方案的报道，以及燃料补贴12月的基准价格</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/guides/worker-relief-payment/</link>
+      <guid isPermaLink="false">news-2026-11-26-0e26821653df</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>更新就业者负担减轻支援金页面和国家给付金一览：加入11月20日和24日的公听会、24日在野党决定暂不参加该法案审议、2029财年起每年最多约27万日元方案的报道，以及燃料补贴12月的基准价格</description>
+    </item>
+    <item>
+      <title>发布数据随笔《中了彩票的人还会继续工作吗？中奖者研究的发现》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/lottery-winners-keep-working/</link>
+      <guid isPermaLink="false">news-2026-11-24-7508f780e606</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布数据随笔《中了彩票的人还会继续工作吗？中奖者研究的发现》</description>
+    </item>
+    <item>
+      <title>发布数据随笔《月薪12万日元的招聘与每月7万日元的基本收入：日本传统工艺为何留不住手艺人》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/traditional-crafts-basic-income/</link>
+      <guid isPermaLink="false">news-2026-11-24-4351264b8407</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布数据随笔《月薪12万日元的招聘与每月7万日元的基本收入：日本传统工艺为何留不住手艺人》</description>
+    </item>
+    <item>
+      <title>首页“先装这 3 个”的第一个改为邀请制工作匹配平台 WAVEE，其后是 Pawns.app 和 Sweatcoin</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/sweatcoin/</link>
+      <guid isPermaLink="false">news-2026-11-23-06dae0ee96bb</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>首页“先装这 3 个”的第一个改为邀请制工作匹配平台 WAVEE，其后是 Pawns.app 和 Sweatcoin: 每 1,000 步 0.95 枚币</description>
+    </item>
+    <item>
+      <title>新增日本国家给付金、支援金与补贴一览页面（截至2026年11月）：分为实施中、法案审议中、研究中、未定和已结束，每项附金额、对象、时间、领取方式、出处和日期</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/guides/japan-benefits-2026/</link>
+      <guid isPermaLink="false">news-2026-11-23-a5ebcacb0569</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>新增日本国家给付金、支援金与补贴一览页面（截至2026年11月）：分为实施中、法案审议中、研究中、未定和已结束，每项附金额、对象、时间、领取方式、出处和日期</description>
+    </item>
+    <item>
+      <title>更新就业者负担减轻支援金页面：加入11月19日财务大臣答辩（正在研究把下限定为年收入约56万日元）和11月24日的中央公听会日程</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/guides/worker-relief-payment/</link>
+      <guid isPermaLink="false">news-2026-11-23-9d259698b18b</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>更新就业者负担减轻支援金页面：加入11月19日财务大臣答辩（正在研究把下限定为年收入约56万日元）和11月24日的中央公听会日程</description>
+    </item>
+    <item>
+      <title>新增日本“就业者负担减轻支援金”页面：何时、多少、谁、怎么领，尚未确定的事项、来龙去脉和我家金额计算器，每个数字附出处和日期</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/guides/worker-relief-payment/</link>
+      <guid isPermaLink="false">news-2026-11-20-fb5d1613e807</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description>新增日本“就业者负担减轻支援金”页面：何时、多少、谁、怎么领，尚未确定的事项、来龙去脉和我家金额计算器，每个数字附出处和日期</description>
+    </item>
+    <item>
+      <title>更新随笔《可退还税收抵免与基本收入有何不同？从日本新的“就业者负担减轻支援金”说起》：加入11月13日的首相答辩和11月16日的财务大臣答辩（10月的参考方案作为经过保留）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/refundable-tax-credit-vs-basic-income/</link>
+      <guid isPermaLink="false">news-2026-11-20-ce9ca6af7c17</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description>更新随笔《可退还税收抵免与基本收入有何不同？从日本新的“就业者负担减轻支援金”说起》：加入11月13日的首相答辩和11月16日的财务大臣答辩（10月的参考方案作为经过保留）</description>
+    </item>
+    <item>
+      <title>发布随笔《基本收入会推高物价吗？》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/basic-income-inflation/</link>
+      <guid isPermaLink="false">news-2026-11-19-e7d5be59a890</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布随笔《基本收入会推高物价吗？》</description>
+    </item>
+    <item>
+      <title>新增“关于本站”页面，写给研究者和记者：运营者、编辑方针、开放数据的引用方式和更正记录</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/about/</link>
+      <guid isPermaLink="false">news-2026-11-19-ba84ff2e960f</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <description>新增“关于本站”页面，写给研究者和记者：运营者、编辑方针、开放数据的引用方式和更正记录</description>
+    </item>
+    <item>
+      <title>发布评论文章《如果AI让几乎所有人失业，现有福利撑不住。所以需要基本收入》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/</link>
+      <guid isPermaLink="false">news-2026-11-19-1f877ee8e6be</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布评论文章《如果AI让几乎所有人失业，现有福利撑不住。所以需要基本收入》</description>
+    </item>
+    <item>
+      <title>发布随笔《在美国给每个人发基本收入，要花多少钱？从每月500到2,000美元》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/us-basic-income-cost/</link>
+      <guid isPermaLink="false">news-2026-11-19-ad53874a248e</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布随笔《在美国给每个人发基本收入，要花多少钱？从每月500到2,000美元》</description>
+    </item>
+    <item>
+      <title>发布随笔《把AI公司的利润分给所有人，每人能拿多少？》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/ai-company-profits-per-person/</link>
+      <guid isPermaLink="false">news-2026-11-18-755ef0cbf8f3</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布随笔《把AI公司的利润分给所有人，每人能拿多少？》</description>
+    </item>
+    <item>
+      <title>发布随笔《在日本给每个人发基本收入，要花多少钱？从每月1万到10万日元》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/japan-basic-income-cost/</link>
+      <guid isPermaLink="false">news-2026-11-17-305f65ab6a79</guid>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布随笔《在日本给每个人发基本收入，要花多少钱？从每月1万到10万日元》</description>
+    </item>
+    <item>
+      <title>发布随笔《德国总理默茨被问到基本收入。在德国给每个人发钱要花多少？》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/germany-merz-basic-income-cost/</link>
+      <guid isPermaLink="false">news-2026-11-16-113831182c1a</guid>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布随笔《德国总理默茨被问到基本收入。在德国给每个人发钱要花多少？》</description>
+    </item>
+    <item>
+      <title>发布随笔《把全世界亿万富豪的财富分给所有人，每人能拿多少？一次分完，还是每年分》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/billionaire-wealth-per-person/</link>
+      <guid isPermaLink="false">news-2026-11-14-525981a1bd51</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布随笔《把全世界亿万富豪的财富分给所有人，每人能拿多少？一次分完，还是每年分》</description>
+    </item>
+    <item>
+      <title>发布“提现难易排行”（根据提现、市场价格、运营方、轻松度等数据计算分数，把收录的服务分成四组排序，并公开评分方法）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/ranking/</link>
+      <guid isPermaLink="false">news-2026-11-13-af461bcfe590</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布“提现难易排行”（根据提现、市场价格、运营方、轻松度等数据计算分数，把收录的服务分成四组排序，并公开评分方法）</description>
+    </item>
+    <item>
+      <title>新增“我家基本收入计算器”：选择家庭、孩子年龄、收入、养老金和生活保护，按与文章相同的前提，计算竹中平藏每月7万日元方案会让家庭收支每月变化多少，结果可以图片和链接分享</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/calc/</link>
+      <guid isPermaLink="false">news-2026-11-13-d5a2d5d7cbe1</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <description>新增“我家基本收入计算器”：选择家庭、孩子年龄、收入、养老金和生活保护，按与文章相同的前提，计算竹中平藏每月7万日元方案会让家庭收支每月变化多少，结果可以图片和链接分享</description>
+    </item>
+    <item>
+      <title>发布《Pi Network 完全指南》（如何开始、KYC 与主网迁移、PI 的交易场所和在日本的情况、防骗提醒和常见问题）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/guides/pinetwork/</link>
+      <guid isPermaLink="false">news-2026-11-11-21b21d0c00a8</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布《Pi Network 完全指南》（如何开始、KYC 与主网迁移、PI 的交易场所和在日本的情况、防骗提醒和常见问题）</description>
+    </item>
+    <item>
+      <title>发布随笔《发钱会让人不再工作吗？用世界各地的实验数据来检验》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/does-cash-make-people-stop-working/</link>
+      <guid isPermaLink="false">news-2026-11-11-35db569a4dee</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布随笔《发钱会让人不再工作吗？用世界各地的实验数据来检验》</description>
+    </item>
+    <item>
+      <title>新增世界地图：给每个人发放世界银行“每天3.00美元”贫困线的费用与各国税收之比（211个国家和地区，附可排序表格），以及一篇解读文章</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/calc/map/</link>
+      <guid isPermaLink="false">news-2026-11-10-3f55e27bb7de</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
+      <description>新增世界地图：给每个人发放世界银行“每天3.00美元”贫困线的费用与各国税收之比（211个国家和地区，附可排序表格），以及一篇解读文章</description>
+    </item>
+    <item>
+      <title>新增 AgentBank（World App）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/agentbank/</link>
+      <guid isPermaLink="false">news-2026-11-10-97b5d6567734</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
+      <description>新增 AgentBank（World App）: 每天“Daily catch”的免费 WLD，以及存入的 WLD、USDC 的奖励</description>
+    </item>
+    <item>
+      <title>基本收入实验年表新增94个美国保障收入试点（从斯托克顿、芝加哥到杰克逊、丹佛，共101个），逐项列出实施方、金额、期限、领取人数、资金来源和已发布的评估，并新增可排序的美国试点一览表和按地区筛选（也以 us-pilots.json 公开）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/timeline/</link>
+      <guid isPermaLink="false">news-2026-11-09-423f84cbcde0</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+      <description>基本收入实验年表新增94个美国保障收入试点（从斯托克顿、芝加哥到杰克逊、丹佛，共101个），逐项列出实施方、金额、期限、领取人数、资金来源和已发布的评估，并新增可排序的美国试点一览表和按地区筛选（也以 us-pilots.json 公开）</description>
+    </item>
+    <item>
+      <title>基本收入计算器扩展到211个国家和地区，每个都有自己的页面，并新增一览表：向所有人发放世界银行“每天3.00美元”的贫困线相当于GDP的多少（世界银行数据，也以 countries.json 公开）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/calc/countries/</link>
+      <guid isPermaLink="false">news-2026-11-09-fdcfce26aec9</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+      <description>基本收入计算器扩展到211个国家和地区，每个都有自己的页面，并新增一览表：向所有人发放世界银行“每天3.00美元”的贫困线相当于GDP的多少（世界银行数据，也以 countries.json 公开）</description>
+    </item>
+    <item>
+      <title>发布随笔《生成式 AI 在抢走创意工作吗？艺术家的收入与基本收入（下篇）》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/generative-ai-creative-work-basic-income/</link>
+      <guid isPermaLink="false">news-2026-11-07-a34ffeab9bc5</guid>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布随笔《生成式 AI 在抢走创意工作吗？艺术家的收入与基本收入（下篇）》</description>
+    </item>
+    <item>
+      <title>发布随笔《生成式 AI 抢走了我们的工作吗？数据显示了什么，基本收入能做什么（上篇）》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/generative-ai-jobs-basic-income/</link>
+      <guid isPermaLink="false">news-2026-11-07-813730fc79d0</guid>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布随笔《生成式 AI 抢走了我们的工作吗？数据显示了什么，基本收入能做什么（上篇）》</description>
+    </item>
+    <item>
+      <title>发布随笔《可退还税收抵免与基本收入有何不同？从日本新的“就业者负担减轻支援金”说起》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/refundable-tax-credit-vs-basic-income/</link>
+      <guid isPermaLink="false">news-2026-11-06-4806f8d91891</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布随笔《可退还税收抵免与基本收入有何不同？从日本新的“就业者负担减轻支援金”说起》</description>
+    </item>
+    <item>
+      <title>发布随笔《“芬兰已经试过了，失败了”是真的吗？基本收入实验弄清了什么，又没能弄清什么》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/finland-basic-income-experiment/</link>
+      <guid isPermaLink="false">news-2026-11-06-e92d94d911d2</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布随笔《“芬兰已经试过了，失败了”是真的吗？基本收入实验弄清了什么，又没能弄清什么》</description>
+    </item>
+    <item>
+      <title>发布随笔《每人每月 7 万日元的基本收入，我家是赚还是亏？用五个家庭算一算竹中平藏方案》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/takenaka-70000-yen-basic-income/</link>
+      <guid isPermaLink="false">news-2026-11-06-a54ed3ee7010</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布随笔《每人每月 7 万日元的基本收入，我家是赚还是亏？用五个家庭算一算竹中平藏方案》</description>
+    </item>
+    <item>
+      <title>免费午餐测试的结果现在可以带着该类型的预览图分享到 X（打开链接的人可以直接开始测试）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/shindan/</link>
+      <guid isPermaLink="false">news-2026-11-06-c330cca206a7</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+      <description>免费午餐测试的结果现在可以带着该类型的预览图分享到 X（打开链接的人可以直接开始测试）</description>
+    </item>
+    <item>
+      <title>开源列表新增 20 个项目（OpenUDC、GoodDollar v1、impactMarket、World 赠款、UBIC、Cesium、Silkaj、Idena 和 Proof of Humanity 的应用、BrightID、EUROMOD 等）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/open-source/</link>
+      <guid isPermaLink="false">news-2026-11-05-af16937ebff5</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
+      <description>开源列表新增 20 个项目（OpenUDC、GoodDollar v1、impactMarket、World 赠款、UBIC、Cesium、Silkaj、Idena 和 Proof of Humanity 的应用、BrightID、EUROMOD 等）</description>
+    </item>
+    <item>
+      <title>新增“基本收入新闻”页面：每周汇总试点、政策、研究及 AI 与资金动向，附来源</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/news/</link>
+      <guid isPermaLink="false">news-2026-11-04-cd7383103e04</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <description>新增“基本收入新闻”页面：每周汇总试点、政策、研究及 AI 与资金动向，附来源</description>
+    </item>
+    <item>
+      <title>更新 WowApp：注册改为仅限邀请</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/wowapp/</link>
+      <guid isPermaLink="false">news-2026-11-04-21f7c84e5f45</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <description>更新 WowApp：注册改为仅限邀请: 每天使用、游戏、购物等可得少量奖励</description>
+    </item>
+    <item>
+      <title>发布随笔《当山姆·阿尔特曼的研究连续三年每月发给人们 1,000 美元，发生了什么》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/openresearch-cash-study/</link>
+      <guid isPermaLink="false">news-2026-11-04-17808225433b</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布随笔《当山姆·阿尔特曼的研究连续三年每月发给人们 1,000 美元，发生了什么》</description>
+    </item>
+    <item>
+      <title>发布随笔《那 10 万日元去了哪里？用数据回看日本 2020 年的特别定额给付金》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/japan-special-cash-payment/</link>
+      <guid isPermaLink="false">news-2026-11-04-eef887ec7a71</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布随笔《那 10 万日元去了哪里？用数据回看日本 2020 年的特别定额给付金》</description>
+    </item>
+    <item>
+      <title>发布随笔《NESARA/GESARA 与基本收入：如何分辨“给每个人发钱”的说法》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/nesara-gesara-basic-income/</link>
+      <guid isPermaLink="false">news-2026-11-03-09145daf9519</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布随笔《NESARA/GESARA 与基本收入：如何分辨“给每个人发钱”的说法》</description>
+    </item>
+    <item>
+      <title>更新随笔《在只属于 AI 智能体的社交网络上，它们如何谈论基本收入》，补记从 2 月高峰到 10 月的变化（截至 2026 年 11 月 3 日共统计 223 条帖子；话题从工作转向所有权和财源）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/moltbook-basic-income/</link>
+      <guid isPermaLink="false">news-2026-11-03-81607815406a</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
+      <description>更新随笔《在只属于 AI 智能体的社交网络上，它们如何谈论基本收入》，补记从 2 月高峰到 10 月的变化（截至 2026 年 11 月 3 日共统计 223 条帖子；话题从工作转向所有权和财源）</description>
+    </item>
+    <item>
+      <title>发布随笔《当 AI 公司拿出股份：Anthropic 的公益基金与基本收入》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/public-benefit-fund/</link>
+      <guid isPermaLink="false">news-2026-11-03-ac1731034625</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布随笔《当 AI 公司拿出股份：Anthropic 的公益基金与基本收入》</description>
+    </item>
+    <item>
+      <title>更新基本收入实验年表中的马绍尔群岛 Enra：登记人数增加使 2026 年 3 月的发放降到约 160 美元，世界银行的 320 万美元使其恢复到约 200 美元，2027 财年预算提案拟每年拨款 3,250 万美元</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/timeline/</link>
+      <guid isPermaLink="false">news-2026-11-03-3e24c4bc682c</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
+      <description>更新基本收入实验年表中的马绍尔群岛 Enra：登记人数增加使 2026 年 3 月的发放降到约 160 美元，世界银行的 320 万美元使其恢复到约 200 美元，2027 财年预算提案拟每年拨款 3,250 万美元</description>
+    </item>
+    <item>
+      <title>在基本收入实验年表中新增韩国的农渔村基本收入试点（向人口减少地区 17 个郡的全体居民，以地区商品券每月发放 15 万韩元，为期两年）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/timeline/</link>
+      <guid isPermaLink="false">news-2026-11-03-3fe52538df13</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
+      <description>在基本收入实验年表中新增韩国的农渔村基本收入试点（向人口减少地区 17 个郡的全体居民，以地区商品券每月发放 15 万韩元，为期两年）</description>
+    </item>
+    <item>
+      <title>发布随笔《把账本全部公开、每月赚 1 万日元的实验：关于“自己的基本收入”这个说法》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/your-own-basic-income/</link>
+      <guid isPermaLink="false">news-2026-11-03-c7416cc51bb9</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布随笔《把账本全部公开、每月赚 1 万日元的实验：关于“自己的基本收入”这个说法》</description>
+    </item>
+    <item>
+      <title>更新基本收入实验年表中的马绍尔群岛 Enra：补充资金来源（美国按计划注资到 2027 年为止的信托基金）、估算费用（约为 GDP 的 8%）以及 IMF 的意见</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/timeline/</link>
+      <guid isPermaLink="false">news-2026-11-02-b84f4dc7eab7</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>更新基本收入实验年表中的马绍尔群岛 Enra：补充资金来源（美国按计划注资到 2027 年为止的信托基金）、估算费用（约为 GDP 的 8%）以及 IMF 的意见</description>
+    </item>
+    <item>
+      <title>上线「基本收入计算器」（选择国家、发放对象和每月金额，即可看到一年的总费用并与国家预算或 GDP 比较；附官方统计出处，结果可分享到 X）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/calc/</link>
+      <guid isPermaLink="false">news-2026-11-02-42a01e385018</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>上线「基本收入计算器」（选择国家、发放对象和每月金额，即可看到一年的总费用并与国家预算或 GDP 比较；附官方统计出处，结果可分享到 X）</description>
+    </item>
+    <item>
+      <title>在基本收入实验年表中新增洛杉矶的两个项目：市级的 BIG:LEAP（向 3,202 个家庭每月发放 1,000 美元，为期一年）和县级的 TAYportunity（向 300 名 18 至 24 岁青年每月发放 1,000 美元，为期三年）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/timeline/</link>
+      <guid isPermaLink="false">news-2026-11-02-9afbfede305e</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>在基本收入实验年表中新增洛杉矶的两个项目：市级的 BIG:LEAP（向 3,202 个家庭每月发放 1,000 美元，为期一年）和县级的 TAYportunity（向 300 名 18 至 24 岁青年每月发放 1,000 美元，为期三年）</description>
+    </item>
+    <item>
+      <title>发布随笔《被称为“基本收入”的东西：泰国的 1 万泰铢后来怎样了》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/thailand-digital-wallet/</link>
+      <guid isPermaLink="false">news-2026-11-02-a1bde8ef29c7</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布随笔《被称为“基本收入”的东西：泰国的 1 万泰铢后来怎样了》</description>
+    </item>
+    <item>
+      <title>在墓地中新增泰国的 1 万泰铢“数字钱包”发放（通过钱包发放的部分于 2025 年 5 月被无限期推迟）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/graveyard/</link>
+      <guid isPermaLink="false">news-2026-11-02-7d8622d59ad9</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>在墓地中新增泰国的 1 万泰铢“数字钱包”发放（通过钱包发放的部分于 2025 年 5 月被无限期推迟）</description>
+    </item>
+    <item>
+      <title>在基本收入实验年表中新增 Guaranteed Income for Artists（CRNY）：向纽约州 2,400 名艺术家每月发放 1,000 美元，为期 18 个月</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/timeline/</link>
+      <guid isPermaLink="false">news-2026-11-02-cfdef7c65fc2</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>在基本收入实验年表中新增 Guaranteed Income for Artists（CRNY）：向纽约州 2,400 名艺术家每月发放 1,000 美元，为期 18 个月</description>
+    </item>
+    <item>
+      <title>新增 AIBTC：AI 智能体赚取 sBTC 赏金的网络，也是“面向 AI 智能体”分类的第一个服务</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/aibtc/</link>
+      <guid isPermaLink="false">news-2026-11-02-7c54fca3051e</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>新增 AIBTC：AI 智能体赚取 sBTC 赏金的网络，也是“面向 AI 智能体”分类的第一个服务: sBTC 赏金（与比特币 1:1 挂钩）</description>
+    </item>
+    <item>
+      <title>在基本收入实验年表中新增 AI Dividend：向工作受 AI 冲击的人每月发放 1,000 美元</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/timeline/</link>
+      <guid isPermaLink="false">news-2026-11-02-e6b675acd692</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>在基本收入实验年表中新增 AI Dividend：向工作受 AI 冲击的人每月发放 1,000 美元</description>
+    </item>
+    <item>
+      <title>发布随笔《在只属于 AI 智能体的社交网络上，它们如何谈论基本收入》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/moltbook-basic-income/</link>
+      <guid isPermaLink="false">news-2026-11-02-945d40a52630</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布随笔《在只属于 AI 智能体的社交网络上，它们如何谈论基本收入》</description>
+    </item>
+    <item>
+      <title>新增 Brave Rewards（Brave 浏览器）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/braverewards/</link>
+      <guid isPermaLink="false">news-2026-11-02-0efb212a97ec</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>新增 Brave Rewards（Brave 浏览器）: BAT（Basic Attention Token）</description>
+    </item>
+    <item>
+      <title>新增 Perceptron Network（原 BlockMesh）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/perceptron/</link>
+      <guid isPermaLink="false">news-2026-11-01-979cc8320c7f</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <description>新增 Perceptron Network（原 BlockMesh）: 积分（PERC 代币尚未发行）</description>
+    </item>
+    <item>
+      <title>在基本收入实验年表中新增马绍尔群岛的全民基本收入（Enra）和库克县的保障收入</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/timeline/</link>
+      <guid isPermaLink="false">news-2026-11-01-a83fa18f6f21</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <description>在基本收入实验年表中新增马绍尔群岛的全民基本收入（Enra）和库克县的保障收入</description>
+    </item>
+    <item>
+      <title>新增 Sible Network（$SIB）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/siblenetwork/</link>
+      <guid isPermaLink="false">news-2026-11-01-4fb4f0411a2c</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <description>新增 Sible Network（$SIB）: SIBLE（$SIB）挖矿余额（不可交易）</description>
+    </item>
+    <item>
+      <title>上线「免费午餐测试」（5 个问题、6 种类型；每个结果都会列出适合的服务，并可分享到 X）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/shindan/</link>
+      <guid isPermaLink="false">news-2026-11-01-e3a08be00700</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <description>上线「免费午餐测试」（5 个问题、6 种类型；每个结果都会列出适合的服务，并可分享到 X）</description>
+    </item>
+    <item>
+      <title>发布《KABU&amp; 完全指南》（如何获得股票、股票权利、股票合并、重要日期和常见问题）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/guides/kabuand/</link>
+      <guid isPermaLink="false">news-2026-11-01-841fba881853</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布《KABU&amp; 完全指南》（如何获得股票、股票权利、股票合并、重要日期和常见问题）</description>
+    </item>
+    <item>
+      <title>开源列表新增 9 个项目，并新设基本收入实验公开数据栏目（19 个数据集）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/open-source/</link>
+      <guid isPermaLink="false">news-2026-11-01-1ca28f6c6b55</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <description>开源列表新增 9 个项目，并新设基本收入实验公开数据栏目（19 个数据集）</description>
+    </item>
+    <item>
+      <title>发布随笔《用了就成股东：从罗奇代尔到空投，再到 KABU&amp;》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/use-to-own/</link>
+      <guid isPermaLink="false">news-2026-11-01-52b00ff1929d</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <description>发布随笔《用了就成股东：从罗奇代尔到空投，再到 KABU&amp;》</description>
+    </item>
+    <item>
+      <title>新增 Mercari（メルカリ）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/mercari/</link>
+      <guid isPermaLink="false">news-2026-10-31-113748219b60</guid>
+      <pubDate>Sat, 31 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 Mercari（メルカリ）: 价值 500 日元的积分（可自动换成比特币等）</description>
+    </item>
+    <item>
+      <title>新增 Refrax（$REFRAX）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/</link>
+      <guid isPermaLink="false">news-2026-10-30-8434916b5c8a</guid>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 Refrax（$REFRAX）</description>
+    </item>
+    <item>
+      <title>新增 Life AI 测试网</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/lifeai/</link>
+      <guid isPermaLink="false">news-2026-10-30-02b5a6a9a1b8</guid>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 Life AI 测试网: 测试网积分（每日抽 USDT，排名靠前者有代币和 NFT 奖励）</description>
+    </item>
+    <item>
+      <title>新增 UBI4ALL</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/ubi4all/</link>
+      <guid isPermaLink="false">news-2026-10-29-f2d0248b1fbc</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 UBI4ALL: 中奖后共得 9,600 欧元（在日本为每月 800 欧元，持续一年）</description>
+    </item>
+    <item>
+      <title>新增 KABU&amp;（カブアンド）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/kabuand/</link>
+      <guid isPermaLink="false">news-2026-10-29-738d2f05503a</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 KABU&amp;（カブアンド）: 按电费、燃气费、手机费等支付金额获得的股票兑换券（用于申购未上市股票）</description>
+    </item>
+    <item>
+      <title>新增 Mining Machine（$ORE）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/miningmachine/</link>
+      <guid isPermaLink="false">news-2026-10-29-3e4e6015a8d8</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 Mining Machine（$ORE）: $ORE 挖矿余额（免费，每次 24 小时）</description>
+    </item>
+    <item>
+      <title>新增 JrKripto（JR）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/jrkripto/</link>
+      <guid isPermaLink="false">news-2026-10-29-58c16b4f1362</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 JrKripto（JR）: 每天获得 JR 积分（注册送 50 JR）</description>
+    </item>
+    <item>
+      <title>发布随笔《全民高收入：谁来买单？》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/universal-high-income/</link>
+      <guid isPermaLink="false">news-2026-10-29-518546f5e74f</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <description>发布随笔《全民高收入：谁来买单？》</description>
+    </item>
+    <item>
+      <title>新增给已收录项目的徽章</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/badge/</link>
+      <guid isPermaLink="false">news-2026-10-28-cabc33d35547</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增给已收录项目的徽章</description>
+    </item>
+    <item>
+      <title>新增基本收入开源项目列表</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/open-source/</link>
+      <guid isPermaLink="false">news-2026-10-28-35c90020b5f3</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增基本收入开源项目列表</description>
+    </item>
+    <item>
+      <title>新增更新信息的 RSS 订阅</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/</link>
+      <guid isPermaLink="false">news-2026-10-28-3d632cffc912</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增更新信息的 RSS 订阅</description>
+    </item>
+    <item>
+      <title>发布随笔《AI 智能体需要基本收入吗？》</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/essays/ai-agent-basic-income/</link>
+      <guid isPermaLink="false">news-2026-10-28-f5014a81bb2c</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+      <description>发布随笔《AI 智能体需要基本收入吗？》</description>
+    </item>
+    <item>
+      <title>新增基本收入实验年表</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/timeline/</link>
+      <guid isPermaLink="false">news-2026-10-28-fe4fb4961a6f</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增基本收入实验年表</description>
+    </item>
+    <item>
+      <title>新增按验证方式分类的页面（World ID 等）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/verify/world-id/</link>
+      <guid isPermaLink="false">news-2026-10-28-c357e2dde127</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增按验证方式分类的页面（World ID 等）</description>
+    </item>
+    <item>
+      <title>新增已结束服务的墓地页面</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/graveyard/</link>
+      <guid isPermaLink="false">news-2026-10-28-b328c947aa27</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增已结束服务的墓地页面</description>
+    </item>
+    <item>
+      <title>新增 FheID（Privasea）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/fheid/</link>
+      <guid isPermaLink="false">news-2026-10-26-2a54b45f0d2b</guid>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 FheID（Privasea）: 证明你是真人即可获得空投和奖励（如活动“星星”）</description>
+    </item>
+    <item>
+      <title>新增 RewardMe</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/rewardme/</link>
+      <guid isPermaLink="false">news-2026-10-26-0fbf81813e38</guid>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 RewardMe: 从收件箱的购物收据中自动获得最高 5% 返现（Reward Dollars／加密货币 MDT）</description>
+    </item>
+    <item>
+      <title>新增 Idena（iDNA）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/idena/</link>
+      <guid isPermaLink="false">news-2026-10-26-658e8ad558a9</guid>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 Idena（iDNA）: iDNA（节点运行期间的挖矿奖励，以及验证奖励）</description>
+    </item>
+    <item>
+      <title>新增 Billions</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/billions/</link>
+      <guid isPermaLink="false">news-2026-10-26-88a37a797bf6</guid>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 Billions: Power 积分（通过验证、邀请好友和参与积累）</description>
+    </item>
+    <item>
+      <title>新增 Humad（World App）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/humad/</link>
+      <guid isPermaLink="false">news-2026-10-26-0692de69d675</guid>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 Humad（World App）: 点击广告、回答问题可得积分（1,500 积分＝150 日元起可换礼品卡）</description>
+    </item>
+    <item>
+      <title>网站更名为 Free Lunch Lab（免费午餐研究所）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/</link>
+      <guid isPermaLink="false">news-2026-10-25-931046bbf5bf</guid>
+      <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
+      <description>网站更名为 Free Lunch Lab（免费午餐研究所）</description>
+    </item>
+    <item>
+      <title>新增德语版</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/de/</link>
+      <guid isPermaLink="false">news-2026-10-25-ba9de3fc0594</guid>
+      <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增德语版</description>
+    </item>
+    <item>
+      <title>新增 WowApp</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/wowapp/</link>
+      <guid isPermaLink="false">news-2026-10-24-25902ab49093</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 WowApp: 每天使用、游戏、购物等可得少量奖励</description>
+    </item>
+    <item>
+      <title>新增 Gradido</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/gradido/</link>
+      <guid isPermaLink="false">news-2026-10-24-54eca34322df</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 Gradido: 每做 1 小时公益贡献得 20 GDD（每月最多 1,000 GDD）</description>
+    </item>
+    <item>
+      <title>新增 Ubiquitus（仅限美国居民）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/ubiquitus/</link>
+      <guid isPermaLink="false">news-2026-10-24-b24b36b557b5</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 Ubiquitus（仅限美国居民）: 每月 1 日按人数平分的少量现金（Venmo）</description>
+    </item>
+    <item>
+      <title>新增 AI-DAC（World App）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/aidac/</link>
+      <guid isPermaLink="false">news-2026-10-24-4921102e0ca6</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 AI-DAC（World App）: DAC 代币形式的 UBI</description>
+    </item>
+    <item>
+      <title>新增 UBI 团体与项目页面</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/organizations/</link>
+      <guid isPermaLink="false">news-2026-10-24-78537084dfe0</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 UBI 团体与项目页面</description>
+    </item>
+    <item>
+      <title>新增 AXO（World App）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/axo/</link>
+      <guid isPermaLink="false">news-2026-10-24-7362639a17b9</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 AXO（World App）: 每天领取 AXO 代币</description>
+    </item>
+    <item>
+      <title>新增 ORO（World App）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/oro/</link>
+      <guid isPermaLink="false">news-2026-10-24-b4662b082934</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 ORO（World App）: 每天领取 ORO 代币</description>
+    </item>
+    <item>
+      <title>新增 Dotare</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/dotare/</link>
+      <guid isPermaLink="false">news-2026-10-24-939248cbb938</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 Dotare: 入选受益人后每月 10 ADA，持续一年（2027 年度）</description>
+    </item>
+    <item>
+      <title>新增 Palai</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/palai/</link>
+      <guid isPermaLink="false">news-2026-10-24-d4eddf8ebfaf</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 Palai: 每天领取 Palai（¶）基本收入</description>
+    </item>
+    <item>
+      <title>新增 Circles（Gnosis App）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/circles/</link>
+      <guid isPermaLink="false">news-2026-10-23-10a632a2309b</guid>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 Circles（Gnosis App）: 每小时 1 CRC（每天 24 CRC）</description>
+    </item>
+    <item>
+      <title>新增 Ğ1</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/g1/</link>
+      <guid isPermaLink="false">news-2026-10-23-295f2bda3856</guid>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 Ğ1: 成为成员后每天获得 Ğ1（全民红利）</description>
+    </item>
+    <item>
+      <title>新增 Mein Grundeinkommen</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/meingrundeinkommen/</link>
+      <guid isPermaLink="false">news-2026-10-21-c9767b251f58</guid>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 Mein Grundeinkommen: 中奖后每月 1,000 欧元，持续一年</description>
+    </item>
+    <item>
+      <title>新增 Trima</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/trima/</link>
+      <guid isPermaLink="false">news-2026-10-09-8ba534d6885d</guid>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 Trima: 5,000 里程 ＋ 移动和步数也能赚里程</description>
+    </item>
+    <item>
+      <title>新增 InterLink</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/interlink/</link>
+      <guid isPermaLink="false">news-2026-10-09-1ffdfd948a65</guid>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 InterLink: 每天获得 ITLG 代币</description>
+    </item>
+    <item>
+      <title>新增“推荐 3 个”和可信度标识</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/</link>
+      <guid isPermaLink="false">news-2026-10-09-34710bc95676</guid>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增“推荐 3 个”和可信度标识</description>
+    </item>
+    <item>
+      <title>WAVEE 更新为“全球”可用</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/</link>
+      <guid isPermaLink="false">news-2026-10-09-07d980dc2303</guid>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
+      <description>WAVEE 更新为“全球”可用</description>
+    </item>
+    <item>
+      <title>新增 Delta Kim</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/deltakim/</link>
+      <guid isPermaLink="false">news-2026-10-09-af5770ffc547</guid>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 Delta Kim: 每天获得 KIM</description>
+    </item>
+    <item>
+      <title>新增 Pi Network</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/pinetwork/</link>
+      <guid isPermaLink="false">news-2026-10-09-d778d43c9bb4</guid>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 Pi Network: 每天获得 PI</description>
+    </item>
+    <item>
+      <title>新增 Pawns.app</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/pawns/</link>
+      <guid isPermaLink="false">news-2026-10-09-70ce222eb78d</guid>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 Pawns.app: 按共享流量获得现金</description>
+    </item>
+    <item>
+      <title>新增 Sweatcoin</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/sweatcoin/</link>
+      <guid isPermaLink="false">news-2026-10-09-4693044b4ecf</guid>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 Sweatcoin: 每 1,000 步 0.95 枚币</description>
+    </item>
+    <item>
+      <title>网站改版</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/</link>
+      <guid isPermaLink="false">news-2026-10-08-4b2a5e1d78c3</guid>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
+      <description>网站改版</description>
+    </item>
+    <item>
+      <title>新增 Honeygain</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/honeygain/</link>
+      <guid isPermaLink="false">news-2026-10-08-29664a2da91c</guid>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 Honeygain: 按共享流量获得现金</description>
+    </item>
+    <item>
+      <title>新增 Grass</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/services/grass/</link>
+      <guid isPermaLink="false">news-2026-10-08-af7e925cfb34</guid>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
+      <description>新增 Grass: 积分（之后换成 GRASS 代币）</description>
+    </item>
+  </channel>
+</rss>

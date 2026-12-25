@@ -3,6 +3,7 @@ const fs = require('fs');
 const crypto = require('crypto');
 const path = require('path');
 const { SITE_URL, LANGS, DEFAULT_LANG, SERVICES, PICKS, NEWS, CATS, T, ORGS, ORG_GROUPS, ORG_REGIONS, ORG_PREVIEW, GRAVE, VERIFY, VERIFY_ORDER, TIMELINE, ESSAYS, OSS_GROUPS, OSS_PREVIEW, OPEN_DATA, DATASETS = [], GUIDES = [], QUIZ, CALC, BI_NEWS = [], BI_NEWS_REGIONS = {}, HOUSEHOLD, CORRECTIONS = [], WRP, JB } = require('./src/data.js');
+const HUB = require('./src/ai-hub.js');
 const { servicesFor } = require('./src/shindan.js');
 const { ranking: rankingOf, TIERS: RANK_TIERS, POINTS: RANK_POINTS, MAX: RANK_MAX, FRESH_MONTHS: RANK_FRESH_MONTHS } = require('./src/ranking.js');
 const calcJs = require('./src/calc.js');
@@ -2421,7 +2422,6 @@ ${readNext(lang, ['altman-trillion-ai-tokens', 'hub', 'ai-company-profits-per-pe
 }
 
 // ---- 「AIとベーシックインカム」の入口（/ai/）。中身は src/ai-hub.js
-const HUB = require('./src/ai-hub.js');
 const hubPath = l => `${urlPath(l)}ai/`;
 const hubAbs = l => SITE_URL + hubPath(l);
 for (const l of LANGS) {

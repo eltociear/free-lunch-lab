@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>أخبار الدخل الأساسي | Free Lunch Lab (مختبر الغداء المجاني)</title>
+    <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/</link>
+    <description>حصاد أسبوعي نتحقق منه يدويًا لأخبار الدخل الأساسي والدخل المضمون والتحويلات النقدية من حول العالم، نلخّصها بكلماتنا الخاصة ونرفق بكل خبر رابط مصدره.</description>
+    <language>ar</language>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://neteru-nyukin.eltociear.workers.dev/ar/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>نموذج بريطاني: دخل أساسي قدره £96 أسبوعيًا قد يمنع أو يؤخر 215,000 مشكلة صحية سنويًا</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/#n-uk-ubi-health-modelling-study</link>
+      <guid isPermaLink="false">bi-news-uk-ubi-health-modelling-study</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>بحث</category>
+      <description>حاكى تقرير بقيادة جامعة نورثمبريا وبتمويل من المعهد الوطني لأبحاث الصحة والرعاية (18 ديسمبر) دفع £96 أسبوعيًا للبالغين في سن العمل و£242 للمتقاعدين و£56 لكل طفل. ويقدّر أن يقل سنويًا عدد البالغين المصابين بالاكتئاب 110,000 وعدد من لديهم مشكلات جسدية 105,000. هذه تقديرات نموذج لا نتائج تجربة. المصدر: Northumbria University https://newsroom.northumbria.ac.uk/pressreleases/basic-income-could-prevent-or-delay-215000-health-problems-a-year-report-finds-3488467, Morning Star https://www.morningstaronline.co.uk/article/universal-basic-income-could-prevent-100000s-health-problems-no-cost-taxpayer-study</description>
+    </item>
+    <item>
+      <title>مشروع Denver Basic Income ينشئ صندوق ثروة مشتركة دائمًا بعد توقف تمويل المدينة</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/#n-us-denver-shared-wealth-fund</link>
+      <guid isPermaLink="false">bi-news-us-denver-shared-wealth-fund</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>تجربة</category>
+      <description>بعد أن رفضت مدينة Denver مواصلة تمويل التجربة، يجمع المشروع صندوقًا صمّمه 11 مشاركًا سابقًا. وبمعدل توزيع 4% يكفل كل $7,500 مبلغ $25 شهريًا لشخص واحد بصورة مستمرة. جُمع حتى الآن نحو $70,000، ومن المتوقع أن تبدأ أولى الدفعات في 2027. المصدر: Invisible People https://invisiblepeople.tv/denvers-guaranteed-income-pilot-becomes-a-permanent-wealth-fund/</description>
+    </item>
+    <item>
+      <title>مجلس مقاطعة Hapcheon يقر دخلًا أساسيًا قدره 400,000 وون سنويًا لكل مقيم</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/#n-kr-hapcheon-resident-basic-income</link>
+      <guid isPermaLink="false">bi-news-kr-hapcheon-resident-basic-income</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <category>سياسات</category>
+      <description>أقر المجلس في 17 ديسمبر ميزانية 2027 متضمنة 16.1 مليار وون للبرنامج، الذي يدفع لنحو 39,000 مقيم 100,000 وون كل ربع سنة بصرف النظر عن العمر والدخل. وأُقرّت اللائحة المقدمة بعريضة من السكان في 7 ديسمبر. ولا تزال طريقة الدفع وموعد البدء قيد التحديد. المصدر: Newsfreezone https://www.newsfreezone.co.kr/news/articleView.html?idxno=724973, Asia Economy https://view.asiae.co.kr/article/2026120715064036866</description>
+    </item>
+    <item>
+      <title>مقاطعة Contra Costa في كاليفورنيا تراجع تقرير تجربة الدخل المضمون وفيه نتائج مسح أولي</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/#n-us-contra-costa-pilot-report</link>
+      <guid isPermaLink="false">bi-news-us-contra-costa-pilot-report</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>تجربة</category>
+      <description>كان من المقرر أن يتلقى مجلس المشرفين في 15 ديسمبر التقرير السنوي للتجربة التي تمتد 18 شهرًا وتمنح كل مشارك $18,000 في أربع فئات: شباب الرعاية البديلة وأسر برنامج الانتقال من الرعاية إلى العمل ومن هم تحت المراقبة وكبار السن. بلغ التسجيل النهائي 433. ويظهر مسح أولي شمل 374 أن معظمهم لا يستطيع تغطية طارئ بقيمة $400. هذه أوضاع البداية وليست نتائج. المصدر: Contra Costa News https://contracosta.news/2026/12/15/board-of-supervisors-to-receive-report-on-guaranteed-basic-income-pilot-program/amp/</description>
+    </item>
+    <item>
+      <title>أيرلندا تؤكد اختيار 500 فنان آخرين لبرنامج الدخل الأساسي للفنون الدائم، ومتقدمون مرفوضون يشككون في العملية</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/#n-ie-bia-selection-continues</link>
+      <guid isPermaLink="false">bi-news-ie-bia-selection-continues</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category>سياسات</category>
+      <description>بحسب The Irish Times، أُبلغ 500 فنان آخرين في 10 ديسمبر بأنهم سيتلقون 325 € أسبوعيًا لثلاث سنوات، بعد 780 في أكتوبر و467 في نوفمبر؛ وتبقى نحو 250 مكانًا من أصل نحو 2000. وانتقد بعض المتقدمين البالغ عددهم نحو 10 آلاف غموض آلية الاختيار. المصدر: The Irish Times https://www.irishtimes.com/ireland/2026/12/10/artists-criticise-lack-of-clarity-in-basic-income-scheme-as-further-500-fund-recipients-are-confirmed/, Basic Income Earth Network https://basicincome.org/news/2026/12/update-on-irelands-basic-income-for-the-arts/</description>
+    </item>
+    <item>
+      <title>كتاب جديد يقترح نموذج دخل أساسي بثلاث ركائز لكوريا الجنوبية</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/#n-kr-ubi-idea-to-reality-book</link>
+      <guid isPermaLink="false">bi-news-kr-ubi-idea-to-reality-book</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category>بحث</category>
+      <description>سلّطت BIEN الضوء على كتاب صادر عن Palgrave Macmillan لـ Jong-sung You وNam Hoon Kang وSeungju Lee يقترح الجمع بين دخل أساسي على نمط ضريبة الدخل السالبة وحصة ثروة مشتركة وائتمانات ضريبية قابلة للاسترداد شاملة. ويختبر الكتاب التكاليف والحوافز والجدوى السياسية ببيانات المسوح والبيانات الإدارية. وهو مقترح لا سياسة. المصدر: Basic Income Earth Network https://basicincome.org/news/2026/12/ubi-from-idea-to-reality-a-new-blueprint-for-basic-income-in-south-korea/, Springer (Palgrave Macmillan) https://link.springer.com/book/10.1007/978-3-032-26200-4</description>
+    </item>
+    <item>
+      <title>معهد Urban Institute: مشاركون في تجارب الدخل المضمون بكاليفورنيا يصفون تسجيلًا سهلًا وتوترًا أقل</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/#n-us-ca-gi-implementation-urban</link>
+      <guid isPermaLink="false">bi-news-us-ca-gi-implementation-urban</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>بحث</category>
+      <description>يستند تقرير Urban Institute الصادر في 4 ديسمبر عن سبع تجارب في كاليفورنيا للشباب الخارجين من الرعاية البديلة والحوامل إلى مقابلات ومجموعات نقاش. وصف المشاركون تسجيلًا قليل العبء ودفعات شهرية موثوقة وتوترًا أقل وأمانًا سكنيًا أكبر. وهي دراسة تنفيذ لا قياس للنتائج. المصدر: Urban Institute https://www.urban.org/research/publication/implementation-findings-californias-guaranteed-income-pilot-program</description>
+    </item>
+    <item>
+      <title>كوريا الجنوبية تختار 19 مقاطعة جديدة لتجربة الدخل الأساسي الريفي لتصل إلى 36 في 2027</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/#n-kr-rural-2027-19-counties-selected</link>
+      <guid isPermaLink="false">bi-news-kr-rural-2027-19-counties-selected</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <category>سياسات</category>
+      <description>اختارت وزارة الزراعة 19 مقاطعة من أصل 34 متقدمة، فتتوسع التجربة من 17 إلى 36 مقاطعة في 2027. يحصل السكان على 150,000 وون شهريًا في صورة قسائم محلية، وتُفتح الطلبات في يناير. ترتفع الأموال المركزية من 304.7 مليار إلى 1.17 تريليون وون. وتقول الوزارة إن عدد السكان نما 5.0% في أول 10 مقاطعات. المصدر: Business Post https://www.businesspost.co.kr/BP?command=article_view&amp;num=453663, Yonhap News (via Korean Center) https://www.koreancenter.or.kr/news/articleView.html?idxno=1449126, MTN https://news.mtn.co.kr/article/2026120409583030099</description>
+    </item>
+    <item>
+      <title>معهد بحثي كوري يقترح تعميم الدخل الأساسي الريفي بعد 2028 بعد تقييم نتائج التجربة</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/#n-kr-krei-rural-basic-society-report</link>
+      <guid isPermaLink="false">bi-news-kr-krei-rural-basic-society-report</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category>بحث</category>
+      <description>أوصى تقرير لـKorea Rural Economic Institute نقلته Herald Business في 1 ديسمبر بالتحقق أولًا من أثر التجربة على جودة الحياة والسكان، ثم تعميمها بعد 2028 بتشريع وتمويل مستقر، مع اقتراح مبلغ إضافي لمن يخدمون مجتمعهم. هذه توصيات بحثية وليست سياسة حكومية. المصدر: The Herald Business https://mbiz.heraldcorp.com/article/10954579</description>
+    </item>
+    <item>
+      <title>كوريا الجنوبية تؤجل إعلان المقاطعات الجديدة للدخل الأساسي الريفي إلى مطلع ديسمبر</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/#n-kr-rural-2027-selection-delayed</link>
+      <guid isPermaLink="false">bi-news-kr-rural-2027-selection-delayed</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <category>سياسات</category>
+      <description>أفادت صحيفة Daejeon Ilbo بأن وزارة الزراعة أجّلت إعلان مقاطعات التجربة الريفية للدخل الأساسي لعام 2027 من 19 نوفمبر إلى مطلع ديسمبر. من أصل 52 مقاطعة مؤهلة تقدمت 34 واجتازت 27 منها الفحص الأول للوثائق، ويُنتظر اختيار نحو 18 مقاطعة رهنًا بموازنة 2027 في الجمعية الوطنية. ولم يُحسم شيء بعد. المصدر: Daejeon Ilbo https://www.daejonilbo.com/news/articleView.html?idxno=2317203, Ministry of Agriculture, Food and Rural Affairs https://www.mafra.go.kr/bbs/home/792/579390/artclView.do</description>
+    </item>
+    <item>
+      <title>منظمة Cool Earth تخطط لتجربة جديدة في الأمازون البيروفي مع مجتمعات ضابطة</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/#n-pe-cool-earth-second-trial</link>
+      <guid isPermaLink="false">bi-news-pe-cool-earth-second-trial</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <category>تجربة</category>
+      <description>تخطط جمعية Cool Earth البريطانية لتجربة جديدة للتحويلات النقدية غير المشروطة في الأمازون البيروفي: نحو 400 من السكان الأصليين يتلقون قرابة 57 جنيهًا إسترلينيًا شهريًا لعامين على الأقل وربما أربعة. وعلى خلاف تجربتها عام 2023 تضيف مجتمعين ضابطين ورصدًا بيئيًا أدق لاختبار ما إذا كانت الدفعات تساعد في حماية الغابة. إنها خطة وليست نتائج. المصدر: New Scientist https://www.newscientist.com/article/2600784-new-basic-income-trial-in-peru-aims-to-prove-rainforest-protection-merits/, Basic Income Earth Network https://basicincome.org/news/2026/11/can-giving-indigenous-communities-an-unconditional-income-help-protect-the-amazon-rainforest/</description>
+    </item>
+    <item>
+      <title>بروكلين في ماساتشوستس تنهي عامًا من دفع 750 دولارًا شهريًا لـ53 من سكان السكن العام</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/#n-us-brookline-uptogether-ends</link>
+      <guid isPermaLink="false">bi-news-us-brookline-uptogether-ends</guid>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
+      <category>تجربة</category>
+      <description>دفعت تجربة في بروكلين 750 دولارًا شهريًا لمدة 12 شهرًا إلى 53 من سكان السكن العام والمدعوم، واحتفلت بنهايتها في فعالية. ووجد استطلاع أجرته UpTogether نفسها أن جميع من كانوا متأخرين في الإيجار عند البداية سددوا المتأخرات، وأن 60% زادوا مشاركتهم في مجتمعهم. وهذا استطلاع البرنامج وليس تقييمًا مستقلًا. المصدر: Brookline.News https://brookline.news/dozens-of-brookline-public-housing-residents-got-750-a-month-for-a-year-heres-how-they-used-the-money/, Basic Income Earth Network https://basicincome.org/news/2026/11/dozens-of-brookline-public-housing-residents-got-750-a-month-for-a-year-heres-how-they-used-the-money/</description>
+    </item>
+    <item>
+      <title>سيدني تمنح 40 فنانًا محليًا 25 ألف دولار أسترالي لكل منهم دون اشتراط مشروع</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/#n-au-sydney-artist-support-grants</link>
+      <guid isPermaLink="false">bi-news-au-sydney-artist-support-grants</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <category>أخرى</category>
+      <description>أقرّ مجلس مدينة سيدني منحًا لدعم الفنانين بقيمة مليون دولار أسترالي: 25 ألفًا لكل واحد من 40 فنانًا محليًا، يُنفقونها خلال عام على المعيشة أو على أي جانب من عملهم الفني، دون مشروع محدد يُسلَّم. وهي منحة لمرة واحدة لفنانين مختارين وليست دخلًا أساسيًا، وقد استند إليها مقال على موقع شبكة الدخل الأساسي العالمية (BIEN) للدعوة إلى أمن دخل دائم للفنانين. المصدر: City of Sydney (Medianet) https://newshub.medianet.com.au/2026/11/1m-awarded-to-sydney-artists-to-combat-exodus-of-creative-talent/182368/, City of Sydney https://www.cityofsydney.nsw.gov.au/opportunities/apply-artist-support-grant, Basic Income Earth Network https://basicincome.org/news/2026/11/beyond-project-grants-why-artists-need-income-security/</description>
+    </item>
+    <item>
+      <title>مشروع موازنة جونّام-غوانغجو يخصص 433 مليار وون للدخل الأساسي الريفي في 16 مقاطعة</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/#n-kr-jeonnam-gwangju-rural-budget-2027</link>
+      <guid isPermaLink="false">bi-news-kr-jeonnam-gwangju-rural-budget-2027</guid>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
+      <category>سياسات</category>
+      <description>خصص مشروع موازنة جونّام-غوانغجو لعام 2027 نحو 433 مليار وون لدفع الدخل الأساسي الريفي لنحو 709 آلاف من سكان مقاطعاتها الست عشرة التي يتناقص سكانها: 150 ألف وون شهريًا في المقاطعات المختارة للتجربة الوطنية، ونحو 75 ألف وون في البقية اعتبارًا من النصف الثاني من 2027. ولم يقرّه مجلس المدينة بعد. المصدر: Pressian https://www.pressian.com/pages/articles/2026111821154308453, Kyunghyang Shinmun https://khan.co.kr/article/202611180600091</description>
+    </item>
+    <item>
+      <title>سكان أوميتارا يروون صعوبة العيش منذ انتهاء تجربة الدخل الأساسي في ناميبيا</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/#n-na-omitara-after-big-pilot</link>
+      <guid isPermaLink="false">bi-news-na-omitara-after-big-pilot</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
+      <category>تجربة</category>
+      <description>قال سكان أوميتارا، حيث دفعت تجربة BIG في 2008 و2009 مئة دولار ناميبي شهريًا، لصحيفة The Namibian إن الحياة صارت أصعب منذ توقف الدفعات وإن الأسر كثيرًا ما ينقصها الطعام. وهذه روايات للسكان وليست دراسة جديدة. ولم تصل منحة الحكومة المشروطة البالغة 600 دولار ناميبي إلى أوميتارا، وقد أوقفت مطلع أكتوبر لنقص التمويل. المصدر: The Namibian https://www.namibian.com.na/omitara-hungers-for-basic-income-grant-return/, Basic Income Earth Network https://basicincome.org/news/2026/11/namibias-omitara-what-happens-when-basic-income-disappears/</description>
+    </item>
+    <item>
+      <title>رئيسة وكالة التوظيف الألمانية: الذكاء الاصطناعي سيلغي 800 ألف وظيفة خلال 15 عامًا</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/#n-de-nahles-ai-800k-jobs</link>
+      <guid isPermaLink="false">bi-news-de-nahles-ai-800k-jobs</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
+      <category>الذكاء الاصطناعي والتمويل</category>
+      <description>قالت أندريا ناهلس، رئيسة الوكالة الاتحادية للتوظيف في ألمانيا، لصحيفة Handelsblatt إنها تتوقع أن يلغي الذكاء الاصطناعي نحو 800 ألف وظيفة في ألمانيا خلال 15 عامًا وأن يخلق عددًا مماثلًا، وأن بعض القطاعات ستتأثر أكثر، مثل خدمات الشركات والأعمال التحليلية في البنوك وشركات التأمين. ولم تذكر الدخل الأساسي، لكن مقالًا نُشر على موقع شبكة الدخل الأساسي العالمية (BIEN) استشهد بالتوقع سببًا لإعادة التفكير في أمن الدخل. المصدر: ZDFheute (dpa) https://www.zdfheute.de/wirtschaft/ki-jobs-stellenstreichungen-100.html, Basic Income Earth Network https://basicincome.org/news/2026/11/ai-the-future-of-work-and-why-we-need-to-rethink-income-security/</description>
+    </item>
+    <item>
+      <title>34 مقاطعة كورية تتقدّم للانضمام إلى تجربة الدخل الأساسي الريفي في 2027</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/#n-kr-rural-pilot-2027-applications</link>
+      <guid isPermaLink="false">bi-news-kr-rural-pilot-2027-applications</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <category>تجربة</category>
+      <description>تقدّمت 34 من أصل 52 مقاطعة مؤهلة يتناقص سكانها للانضمام إلى تجربة الدخل الأساسي الريفي اعتبارًا من 2027، أي نحو 1.9 متقدّم لكل مقعد من قرابة 18 مقعدًا. وكان متوقعًا إعلان الاختيار نحو 19 نوفمبر بعد تقييم الخبراء، لكن وزارة الزراعة أبلغت المقاطعات في ذلك اليوم بأنها ستقرر في ديسمبر بعد أن يُقرّ البرلمان موازنة 2027. المصدر: Ministry of Agriculture, Food and Rural Affairs (Korea) https://www.mafra.go.kr/bbs/home/792/611224/download.do, Newsis https://www.newsis.com/view/NISX20261119_0003874509, Kangwon Domin Ilbo https://www.kado.net/news/articleView.html?idxno=2085844</description>
+    </item>
+    <item>
+      <title>رئيسة بلدية أتلانتا السابقة صاحبة تجربة الدخل المضمون تُنتخب حاكمةً لجورجيا</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/#n-us-georgia-bottoms-governor</link>
+      <guid isPermaLink="false">bi-news-us-georgia-bottoms-governor</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
+      <category>سياسات</category>
+      <description>فازت كيشا لانس بوتومز في انتخابات حاكم ولاية جورجيا يوم 3 نوفمبر. وحين كانت رئيسة بلدية أتلانتا ساعدت في إطلاق تجربة I.M.P.A.C.T. التي دفعت 500 دولار شهريًا لـ300 من السكان محدودي الدخل. ولم تقترح دخلًا أساسيًا على مستوى الولاية، وتشير Newsweek إلى أن فرص برنامج تموّله الولاية ضئيلة في مجلس شيوخ الولاية ذي الأغلبية الجمهورية. المصدر: Newsweek https://www.newsweek.com/keisha-lance-bottoms-universal-basic-income-georgia-12708938, Basic Income Earth Network https://basicincome.org/news/2026/11/can-political-leadership-help-move-guaranteed-income-from-temporary-pilots-towards-lasting-public-policy/</description>
+    </item>
+    <item>
+      <title>الرئيس لي يزور تجربة الدخل الأساسي الريفي في كوريا الجنوبية</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/#n-kr-lee-visits-rural-pilot</link>
+      <guid isPermaLink="false">bi-news-kr-lee-visits-rural-pilot</guid>
+      <pubDate>Sat, 31 Oct 2026 00:00:00 GMT</pubDate>
+      <category>تجربة</category>
+      <description>زار الرئيس لي جاي-ميونغ مقاطعة غيونغسانغ الشمالية دون إعلان مسبق للاطلاع على تجربة الدخل الأساسي الريفي، التي تدفع للسكان 150,000 وون شهريًا في صورة قسائم محلية. وتجري التجربة الآن في 17 من أصل 69 مقاطعة تصنّفها الحكومة مناطق يتناقص سكانها. المصدر: Korea JoongAng Daily (Yonhap) https://www.koreajoongangdaily.com/korea/lee-visits-southeastern-province-to-inspect-pilot-basic-income-scheme/12948336</description>
+    </item>
+    <item>
+      <title>حزب الفرصة في نيوزيلندا يخوض الانتخابات بوعد «دخل المواطن»</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/#n-nz-opportunity-citizens-income</link>
+      <guid isPermaLink="false">bi-news-nz-opportunity-citizens-income</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+      <category>سياسات</category>
+      <description>قبل انتخابات 7 نوفمبر، يقترح الحزب دفعة معفاة من الضرائب تصل إلى NZ$370 أسبوعيًا لكل البالغين تقريبًا، تحل محل معظم الإعانات وتُموَّل بضريبة على قيمة الأراضي. إنه اقتراح انتخابي وليس سياسة حكومية. المصدر: BIEN https://basicincome.org/news/2026/10/a-universal-basic-income-proposal-might-be-on-the-table-in-new-zealand/, 1News https://www.1news.co.nz/2026/08/15/what-are-the-opportunity-partys-land-tax-and-citizens-income/</description>
+    </item>
+    <item>
+      <title>دفعة تايوان النقدية البالغة NT$10,000 تُحال إلى اللجان، ومعها مشروع منافس بقيمة NT$20,000</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/#n-tw-cash-handout-budget</link>
+      <guid isPermaLink="false">bi-news-tw-cash-handout-budget</guid>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
+      <category>سياسات</category>
+      <description>أحال البرلمان موازنة 2027 إلى مراجعة اللجان، وهي تتضمن NT$235.7 مليار لدفع NT$10,000 لكل مقيم مؤهل. ويدعم حزب KMT المعارض مشروعه الخاص بقيمة NT$20,000؛ ولا يزال الاثنان مجرد مقترحات قبل الانتخابات المحلية في 28 نوفمبر. المصدر: Focus Taiwan (CNA) https://focustaiwan.tw/politics/202610270020, Taipei Times https://www.taipeitimes.com/News/taiwan/archives/2026/10/16/2003866092</description>
+    </item>
+    <item>
+      <title>بيرو: تجربة للدخل الأساسي في الأمازون تُظهر غذاءً أفضل وحماية أكبر للغابات</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/#n-pe-conservation-basic-income</link>
+      <guid isPermaLink="false">bi-news-pe-conservation-basic-income</guid>
+      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
+      <category>بحث</category>
+      <description>وجد تقييم أجرته جامعة باث لتجربة Cool Earth التي استمرت عامين، ودفعت لـ211 شخصًا في ثلاث مجتمعات من شعب الأشانينكا نحو £2 يوميًا، أن نسبة الأسر العاجزة عن تحمّل غذاء مغذٍّ انخفضت من 73% إلى 26%. ولم تتضمن الدراسة مجموعة ضابطة. المصدر: University of Bath https://www.bath.ac.uk/announcements/world-first-basic-income-trial-boosts-indigenous-livelihoods-and-amazon-rainforest-protection/</description>
+    </item>
+    <item>
+      <title>ماسك يتعهد بسهم من SpaceX لكل طفل في الولايات المتحدة</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/#n-us-musk-spacex-shares</link>
+      <guid isPermaLink="false">bi-news-us-musk-spacex-shares</guid>
+      <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
+      <category>الذكاء الاصطناعي والتمويل</category>
+      <description>بعد إعلان Anthropic، قال إيلون ماسك إنه سيمنح كل طفل أمريكي سهمًا من SpaceX العام المقبل، بقيمة إجمالية تقارب $10.7 مليار بسعر الإغلاق الأخير. ولم يحدد من يستحقه ولا كيف ستُسلَّم الأسهم. المصدر: Al Jazeera https://www.aljazeera.com/news/2026/10/21/musk-pledges-10bn-in-spacex-shares-for-us-children-who-really-gains</description>
+    </item>
+    <item>
+      <title>Anthropic تخصص 5% من أسهمها لصندوق للمنفعة العامة</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/#n-us-anthropic-public-benefit-fund</link>
+      <guid isPermaLink="false">bi-news-us-anthropic-public-benefit-fund</guid>
+      <pubDate>Sun, 18 Oct 2026 00:00:00 GMT</pubDate>
+      <category>الذكاء الاصطناعي والتمويل</category>
+      <description>تضع شركة الذكاء الاصطناعي 5% من أسهمها، رهنًا بموافقة المساهمين، في صندوق جديد قد يقدّم تبرعات كبيرة وربما يدرس توزيعات مباشرة على فئات سكانية محددة. وهذا ليس دخلًا أساسيًا، وستُعلن تفاصيل الحوكمة في الأشهر المقبلة. المصدر: Anthropic https://www.anthropic.com/news/public-benefit-fund</description>
+    </item>
+    <item>
+      <title>انطلاق الدخل الأساسي الدائم للفنانين في أيرلندا</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/#n-ie-basic-income-arts-permanent</link>
+      <guid isPermaLink="false">bi-news-ie-basic-income-arts-permanent</guid>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
+      <category>سياسات</category>
+      <description>سيحصل 2,000 فنان اختيروا من بين ما يزيد قليلًا على 10,000 متقدم على €325 أسبوعيًا لمدة ثلاث سنوات. يُبلَّغ أوائل المستفيدين اعتبارًا من 15 أكتوبر، على أن تُحتسب الدفعات بأثر رجعي من سبتمبر، ومن يناير لمن يبدأ في 2027. ويقول وزير الثقافة إن هدفه الأول في تقديرات الموازنة كان ضمان التمويل الكامل للبرنامج في 2027. المصدر: RTÉ https://www.rte.ie/culture/2026/1013/1595211-basic-income-for-the-arts-first-recipients-to-hear-this-week/, TheJournal.ie https://www.thejournal.ie/basic-income-for-the-arts-7191890-Oct2026/</description>
+    </item>
+    <item>
+      <title>كوريا الجنوبية تدعو مزيدًا من المقاطعات إلى الانضمام لتجربة الدخل الأساسي الريفي في 2027</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/#n-kr-rural-pilot-2027-call</link>
+      <guid isPermaLink="false">bi-news-kr-rural-pilot-2027-call</guid>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
+      <category>تجربة</category>
+      <description>فتحت وزارة الزراعة باب التقدّم أمام نحو 18 مقاطعة أخرى يتناقص سكانها، مع قبول الطلبات من 20 أكتوبر إلى 3 نوفمبر؛ وسيحصل السكان على 150,000 وون شهريًا في صورة قسائم محلية. ويرفع مشروع موازنة 2027 حصة الحكومة المركزية من التكلفة من 40% إلى 50%، رهنًا بموافقة البرلمان. المصدر: Ministry of Agriculture, Food and Rural Affairs (Korea) https://www.mafra.go.kr/bbs/home/792/579390/artclView.do</description>
+    </item>
+    <item>
+      <title>ألاسكا تدفع عائد الصندوق الدائم لعام 2026: $1,200</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/news/#n-us-alaska-pfd-2026</link>
+      <guid isPermaLink="false">bi-news-us-alaska-pfd-2026</guid>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+      <category>سياسات</category>
+      <description>عائد هذا العام $1,000 إضافة إلى دفعة $200 للإغاثة من تكاليف الطاقة. وبدأت الإيداعات المباشرة في 1 أكتوبر، مع مواعيد دفع لاحقة في 22 أكتوبر و19 نوفمبر و17 ديسمبر. المصدر: Alaska Department of Revenue, PFD Division https://pfd.alaska.gov/, Alaska’s News Source https://www.alaskasnewssource.com/2026/09/30/permanent-fund-dividends-will-be-distributed-alaskans-starting-this-week/</description>
+    </item>
+  </channel>
+</rss>

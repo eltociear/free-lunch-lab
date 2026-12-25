@@ -1,0 +1,1326 @@
+{
+  "name": "Free Lunch Lab: Japan’s national cash benefits and subsidies, November 2026",
+  "description": "Every figure on the roundup of Japan’s national cash benefits: amounts, who gets them, dates and periods for each benefit or subsidy, each with its status (running, in a bill, under consideration, reported only, not decided or not planned, ended), source, source name in Japanese and English, and check date.",
+  "source": "https://neteru-nyukin.eltociear.workers.dev/guides/japan-benefits-2026/",
+  "repository": "https://github.com/eltociear/free-lunch-lab",
+  "license": "CC BY 4.0 (figures from the government, Diet, municipal and news sources named in each entry)",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "about": "Figures behind the roundup of Japan's national cash benefits and subsidies, /guides/japan-benefits-2026/. Each fact gives its value, the benefit it belongs to (item), the date or period it refers to, its status (running: decided and running; bill: in a bill before the Diet; considering: the government says it is considering it; reported: reported by the press only; none: not decided or not planned; ended), the source URL with its name in Japanese and English, and the day it was checked. Facts shared with the Worker Burden Relief Payment page name the fact in worker-relief-2026.json under 'wrp' and have the same value and source. build.js checks that every language of the page carries the digits listed under 'digits' (any one of the alternatives in each nested list).",
+  "page": "guides/japan-benefits-2026/",
+  "retrieved": "2026-12-25",
+  "facts": [
+    {
+      "id": "wrpMaxPerWorker",
+      "item": "wrp",
+      "value": 25000,
+      "unit": "yen per person per year, maximum ('support base amount'), FY2027-28",
+      "status": "considering",
+      "date": "2026-11-13",
+      "note": "Prime Minister Takaichi, House of Councillors special committee: 'about ¥25,000 at most as the base' (Kyodo); Jiji: support base amount ¥25,000 a year",
+      "source": "https://www.jiji.com/jc/article?k=2026111300707&g=pol",
+      "sourceLabel": {
+        "ja": "時事通信 支援基本額2万5000円、定額支援額・子ども加算5000円、対象5割以上（2026年11月13日）",
+        "en": "Jiji Press — Base amount ¥25,000, flat amount and child add-on ¥5,000, 50% or more of workers (13 Nov 2026, in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "wrp": "maxPerWorker",
+      "digits": [
+        [
+          "25000"
+        ]
+      ]
+    },
+    {
+      "id": "wrpPerChild",
+      "item": "wrp",
+      "value": 5000,
+      "unit": "yen per child under 16 per year, FY2027-28",
+      "status": "considering",
+      "date": "2026-11-13",
+      "note": "'about ¥5,000 per child' (Kyodo); under 16 in FY2027-28 per the bill (under 19 in the full scheme)",
+      "source": "https://www.tokyo-np.co.jp/article/527904",
+      "sourceLabel": {
+        "ja": "共同通信（東京新聞）首相答弁：最大2万5千円程度を基本に検討、子ども1人5千円程度を上乗せ（2026年11月13日）",
+        "en": "Kyodo News via Tokyo Shimbun — PM: up to about ¥25,000 as the base, about ¥5,000 extra per child (13 Nov 2026, in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "wrp": "perChild",
+      "digits": [
+        [
+          "5000"
+        ]
+      ]
+    },
+    {
+      "id": "wrpCoupleTwoKids",
+      "item": "wrp",
+      "value": 60000,
+      "unit": "yen per year, maximum for a couple with two children",
+      "status": "considering",
+      "date": "2026-11-13",
+      "note": "Prime Minister: a household of a couple and two children receiving the full amount gets ¥60,000 in total",
+      "source": "https://www.tokyo-np.co.jp/article/527998",
+      "sourceLabel": {
+        "ja": "東京新聞 夫婦と子2人で合計6万円（2026年11月13日）",
+        "en": "Tokyo Shimbun — ¥60,000 in total for a couple with two children (13 Nov 2026, in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "wrp": "coupleTwoKids",
+      "digits": [
+        [
+          "60000"
+        ]
+      ]
+    },
+    {
+      "id": "wrpIncomeImageLow",
+      "item": "wrp",
+      "value": 1000000,
+      "unit": "yen annual income, lower end of the 'rough image'",
+      "status": "considering",
+      "date": "2026-11-16",
+      "note": "Finance Minister Katayama: about 30 million people with incomes of ¥1 million to ¥4.5 million",
+      "source": "https://news.yahoo.co.jp/articles/d49e9f989b6e9b568c08754073e30c209be89024",
+      "sourceLabel": {
+        "ja": "時事通信（Yahoo!ニュース）片山財務相「年収100万〜450万円の3000万人程度」（2026年11月16日）",
+        "en": "Jiji Press via Yahoo! News — Finance Minister: about 30 million people with incomes of ¥1 million to ¥4.5 million (16 Nov 2026, in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "wrp": "incomeImageLow",
+      "digits": [
+        [
+          "1000000",
+          "1",
+          "100",
+          "10"
+        ]
+      ]
+    },
+    {
+      "id": "wrpIncomeImageHigh",
+      "item": "wrp",
+      "value": 4500000,
+      "unit": "yen annual income, upper end of the 'rough image'",
+      "status": "considering",
+      "date": "2026-11-16",
+      "source": "https://news.yahoo.co.jp/articles/d49e9f989b6e9b568c08754073e30c209be89024",
+      "sourceLabel": {
+        "ja": "時事通信（Yahoo!ニュース）片山財務相「年収100万〜450万円の3000万人程度」（2026年11月16日）",
+        "en": "Jiji Press via Yahoo! News — Finance Minister: about 30 million people with incomes of ¥1 million to ¥4.5 million (16 Nov 2026, in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "wrp": "incomeImageHigh",
+      "digits": [
+        [
+          "4500000",
+          "45",
+          "450"
+        ]
+      ]
+    },
+    {
+      "id": "wrpIncomeFloor",
+      "item": "wrp",
+      "value": 560000,
+      "unit": "yen annual income at which payments start (floor under consideration)",
+      "status": "considering",
+      "date": "2026-11-19",
+      "note": "Finance Minister Katayama, House of Councillors special committee, answering Komeito's Daijiro Harada: 'will consider about ¥560,000', recalculated with the FY2026 minimum wage; earlier options about ¥530,000, ¥740,000 and about ¥1.06 million (Jiji)",
+      "source": "https://news.yahoo.co.jp/articles/51723a0d8b8a8c7f2a4e1ab311e10e18e61be6f8",
+      "sourceLabel": {
+        "ja": "時事通信（Yahoo!ニュース）「年収下限は56万円程度　所得連動給付で検討表明　片山財務相」（2026年11月19日）",
+        "en": "Jiji Press via Yahoo! News — Finance Minister Katayama: income floor of about ¥560,000 under consideration (19 Nov 2026, in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "wrp": "incomeFloorStated",
+      "digits": [
+        [
+          "560000",
+          "56"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFullSchemeMax",
+      "item": "wrp",
+      "value": 270000,
+      "unit": "yen per year, maximum for some dual-earner couples with two children in the full scheme from FY2029 (plan under consideration in the government)",
+      "status": "reported",
+      "date": "2026-11-24",
+      "note": "Asahi Shimbun, citing several government officials; the government puts the net burden of a model couple with two children up to ¥270,000 above the US, Germany and France; amounts to be decided in light of wages and the economy and of permanent funding; not in any government document",
+      "source": "https://news.yahoo.co.jp/articles/a230baefbc16dfb47d2a46bae9ac8b364c997e1c",
+      "sourceLabel": {
+        "ja": "朝日新聞（Yahoo!ニュース）「夫婦と子2人世帯で最大年27万円給付検討　消費減税後の支援金制度」（2026年11月24日）",
+        "en": "Asahi Shimbun via Yahoo! News — Up to ¥270,000 a year under consideration for couples with two children in the relief payment after the tax cut (24 Nov 2026, in Japanese)"
+      },
+      "asOf": "2026-11-27",
+      "wrp": "fullSchemeMax",
+      "digits": [
+        [
+          "270000",
+          "27"
+        ]
+      ]
+    },
+    {
+      "id": "wrpPublicHearing",
+      "item": "wrp",
+      "value": "2026-11-24",
+      "unit": "date of the special committee's central public hearing (held; 4 witnesses)",
+      "status": "bill",
+      "date": "2026-11-24",
+      "source": "https://www.sangiin.go.jp/jpn/ugoki/r8/261124-2.html",
+      "sourceLabel": {
+        "ja": "参議院「参議院の動き」消費税・支援金法案に関する特別委員会公聴会（2026年11月24日）",
+        "en": "House of Councillors — The special committee’s public hearing on the consumption tax and relief payment bill (24 Nov 2026, in Japanese)"
+      },
+      "asOf": "2026-11-27",
+      "wrp": "publicHearing",
+      "digits": [
+        [
+          "24"
+        ],
+        [
+          "4"
+        ]
+      ]
+    },
+    {
+      "id": "wrpOppositionBoycott",
+      "item": "wrp",
+      "value": "2026-11-24",
+      "unit": "date the Diet affairs chiefs of 6 opposition parties in the House of Councillors agreed not to take part in deliberations on the bill for the time being",
+      "status": "reported",
+      "date": "2026-11-24",
+      "note": "reason given: Education Minister Yoshihiro Seki's false answer in the special committee about political fundraising parties (on 19 Nov he said officials attended only 2 parties, in 2024; on 20 Nov he disclosed 3 more, per Tokyo Shimbun); they also agreed to submit a censure motion against him; PM Takaichi said he is fulfilling his duty to explain (Kyodo; Tokyo Shimbun 24 Nov)",
+      "source": "https://www.47news.jp/15277179.html",
+      "sourceLabel": {
+        "ja": "共同通信（47NEWS）「野党、消費減税法案の審議に当面応じず」（2026年11月24日）",
+        "en": "Kyodo News via 47NEWS — Opposition will not take part in deliberations on the consumption tax cut bill for now (24 Nov 2026, in Japanese)"
+      },
+      "asOf": "2026-11-27",
+      "wrp": "oppositionBoycott",
+      "digits": [
+        [
+          "6"
+        ]
+      ]
+    },
+    {
+      "id": "wrpCensureMotion",
+      "item": "wrp",
+      "value": "2026-11-27",
+      "unit": "date the House of Councillors plenary rejected the censure motion against the education minister, 124 votes against and 120 in favour (submitted on 26 Nov by 8 opposition groups)",
+      "status": "reported",
+      "date": "2026-11-27",
+      "note": "Jiji Press, 27 Nov: the ruling side plans to ask the opposition to resume, as soon as possible, deliberations on the suspended food consumption tax cut bills; no vote date for the bill reported as of 27 Nov",
+      "source": "https://www.jiji.com/jc/article?k=2026112700415&g=pol",
+      "sourceLabel": {
+        "ja": "時事通信「参院、関文科相問責案を否決　与党、消費税審議再開要請へ」（2026年11月27日）",
+        "en": "Jiji Press — House of Councillors rejects the censure motion against Education Minister Seki; the ruling side to ask for deliberations on the consumption tax bills to resume (27 Nov 2026, in Japanese)"
+      },
+      "asOf": "2026-11-27",
+      "wrp": "censureMotion",
+      "digits": [
+        [
+          "27"
+        ],
+        [
+          "120"
+        ],
+        [
+          "124"
+        ]
+      ]
+    },
+    {
+      "id": "wrpCommitteeResume",
+      "item": "wrp",
+      "value": "2026-12-02",
+      "unit": "date the House of Councillors special committee is due to resume questions on the bill (agreed on 27 Nov by the Diet affairs chiefs of the Liberal Democratic Party and the Constitutional Democratic Party in the House of Councillors)",
+      "status": "reported",
+      "date": "2026-11-27",
+      "note": "NHK, 27 Nov; the opposition had turned down the ruling side's proposal to restart on 30 Nov (Yomiuri Shimbun, 29 Nov)",
+      "source": "https://news.web.nhk/newsweb/na/nd-20261127de82743",
+      "sourceLabel": {
+        "ja": "NHK「参議院 消費税減税法案 来月2日に質疑実施で与野党が合意」（2026年11月27日）",
+        "en": "NHK — Upper house: ruling and opposition agree to hold questions on the consumption tax cut bill on 2 December (27 Nov 2026, in Japanese)"
+      },
+      "asOf": "2026-11-30",
+      "wrp": "committeeResume",
+      "digits": [
+        [
+          "2"
+        ]
+      ]
+    },
+    {
+      "id": "wrpDeliberationHours",
+      "item": "wrp",
+      "value": 12,
+      "unit": "hours of government questioning held in the special committee by 27 Nov (about)",
+      "status": "reported",
+      "date": "2026-11-29",
+      "note": "Jiji Press, 29 Nov: 12 hours of government questioning so far; Yomiuri Shimbun, 29 Nov: about 12 hours over four days up to 27 Nov",
+      "source": "https://www.jiji.com/jc/article?k=2026112800237&g=pol",
+      "sourceLabel": {
+        "ja": "時事通信「与党、消費税審議の挽回図る　国会会期末にらみ攻防激化」（2026年11月29日）",
+        "en": "Jiji Press — Ruling side seeks to make up lost time on the consumption tax bills as the end of the session nears (29 Nov 2026, in Japanese)"
+      },
+      "asOf": "2026-11-30",
+      "wrp": "deliberationHours",
+      "digits": [
+        [
+          "12"
+        ]
+      ]
+    },
+    {
+      "id": "wrpSessionEnds",
+      "item": "wrp",
+      "value": "2026-12-23",
+      "unit": "date the Diet session now ends, extended by 11 days from 12 December (voted by the House of Representatives plenary on 11 Dec at the request of the LDP and Ishin, with the DPP among those in favour)",
+      "status": "reported",
+      "date": "2026-12-11",
+      "note": "NHK, 11 Dec 2026; the session was originally due to end on 12 December",
+      "source": "https://news.web.nhk/newsweb/na/nd-20261211de90477",
+      "sourceLabel": {
+        "ja": "NHK（2026年12月11日）衆議院本会議が国会の会期を12月23日まで11日間延長することを議決",
+        "en": "NHK — House of Representatives plenary extends the Diet session by 11 days to 23 December (11 Dec 2026, in Japanese)"
+      },
+      "asOf": "2026-12-14",
+      "wrp": "sessionEnds",
+      "digits": [
+        [
+          "23"
+        ]
+      ]
+    },
+    {
+      "id": "wrpPassTarget",
+      "item": "wrp",
+      "value": "2026-12-14",
+      "unit": "date the House of Councillors plenary passed the bill (by majority, push-button vote), after its special committee rejected it on 11 Dec; the bill became law",
+      "status": "bill",
+      "date": "2026-12-14",
+      "note": "House of Councillors bill record, Cabinet Bill No. 1 of the 222nd Diet",
+      "source": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222001.htm",
+      "sourceLabel": {
+        "ja": "参議院「議案情報」閣法第1号（第222回国会）：参議院本会議で可決（2026年12月14日）、公布（12月18日、法律第102号）",
+        "en": "House of Councillors — Bill information, Cabinet Bill No. 1, 222nd Diet: passed in the plenary (14 Dec 2026), promulgated (18 Dec, Act No. 102) (in Japanese)"
+      },
+      "asOf": "2026-12-21",
+      "wrp": "passTarget",
+      "digits": [
+        [
+          "14"
+        ]
+      ]
+    },
+    {
+      "id": "wrpVoteCount",
+      "item": "wrp",
+      "value": "126-117",
+      "unit": "votes in favour and against in the House of Councillors plenary on 14 Dec 2026",
+      "status": "reported",
+      "date": "2026-12-14",
+      "note": "Kyodo News: ruling bloc plus some opposition and independent members voted in favour",
+      "source": "https://kumanichi.com/articles/2068456",
+      "sourceLabel": {
+        "ja": "共同通信（熊本日日新聞）「消費減税、来年4月から実施 飲食料品1%、就業者に新給付」（2026年12月14日）",
+        "en": "Kyodo News via Kumamoto Nichinichi Shimbun — Consumption tax cut from next April; food at 1%, new payment for workers (14 Dec 2026, in Japanese)"
+      },
+      "asOf": "2026-12-21",
+      "wrp": "voteCount",
+      "digits": [
+        [
+          "126"
+        ],
+        [
+          "117"
+        ]
+      ]
+    },
+    {
+      "id": "wrpPromulgated",
+      "item": "wrp",
+      "value": "2026-12-18",
+      "unit": "date the law was promulgated (Act No. 102)",
+      "status": "bill",
+      "date": "2026-12-18",
+      "note": "House of Councillors bill record: promulgation 18 Dec 2026, law number 102",
+      "source": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222080222001.htm",
+      "sourceLabel": {
+        "ja": "参議院「議案情報」閣法第1号（第222回国会）：公布（2026年12月18日、法律第102号）",
+        "en": "House of Councillors — Bill information, Cabinet Bill No. 1, 222nd Diet: promulgated 18 Dec 2026, Act No. 102 (in Japanese)"
+      },
+      "asOf": "2026-12-21",
+      "wrp": "promulgated",
+      "digits": [
+        [
+          "18"
+        ],
+        [
+          "102"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFundingPostponed",
+      "item": "wrp",
+      "value": "about 10 trillion yen over two years",
+      "unit": "cost of the food tax cut and related measures over two years, with how to fund it put off (Kyodo)",
+      "status": "reported",
+      "date": "2026-12-14",
+      "note": "Kyodo News, 14 Dec 2026",
+      "source": "https://kumanichi.com/articles/2068456",
+      "sourceLabel": {
+        "ja": "共同通信（熊本日日新聞）「消費減税、来年4月から実施 飲食料品1%、就業者に新給付」（2026年12月14日）",
+        "en": "Kyodo News via Kumamoto Nichinichi Shimbun — Consumption tax cut from next April; food at 1%, new payment for workers (14 Dec 2026, in Japanese)"
+      },
+      "asOf": "2026-12-21",
+      "wrp": "fundingPostponed",
+      "digits": [
+        [
+          "10"
+        ]
+      ]
+    },
+    {
+      "id": "wrpCommitteeVote",
+      "item": "wrp",
+      "value": "2026-12-11",
+      "unit": "date the House of Councillors special committee rejected the bill, 19 votes to 20",
+      "status": "reported",
+      "date": "2026-12-11",
+      "note": "Mainichi Shimbun via Yahoo! News: first rejection of a government bill by an upper house committee since 2009; a plenary reversal passage would be the first since 1979 (47 years); NHK, 11 Dec 2026 also reports the rejection",
+      "source": "https://news.yahoo.co.jp/articles/365ac8e2533ad4ed57880face71434d413e83695",
+      "sourceLabel": {
+        "ja": "毎日新聞（Yahoo!ニュース）「消費税減税法案、14日参院採決へ 政府、本会議で逆転可決目指す」（2026年12月）",
+        "en": "Mainichi Shimbun via Yahoo! News — Consumption tax cut bill to go to an upper house vote on the 14th; the government aims for a reversal passage in the plenary (Dec 2026, in Japanese)"
+      },
+      "asOf": "2026-12-21",
+      "wrp": "committeeVote",
+      "digits": [
+        [
+          "11"
+        ],
+        [
+          "19"
+        ],
+        [
+          "20"
+        ]
+      ]
+    },
+    {
+      "id": "wrpHoursTotal",
+      "item": "wrp",
+      "value": 26,
+      "unit": "hours of government questioning in the special committee once the 7 Dec session (6 hours) is completed (planned; about 12 hours up to 27 Nov)",
+      "status": "reported",
+      "date": "2026-12-06",
+      "note": "Jiji Press, 6 Dec 2026; the ruling side is four seats short of a majority in the House of Councillors; reported plans, not decided",
+      "source": "https://news.yahoo.co.jp/articles/334a8f365edae0b9f577d7de7aa90d77333d4647",
+      "sourceLabel": {
+        "ja": "時事通信（Yahoo!ニュース）「消費減税採決へ大詰めの攻防　国会最終盤、会期延長が焦点」（2026年12月6日）",
+        "en": "Jiji Press via Yahoo! News — Final push toward a vote on the consumption tax cut; a session extension is the focus (6 Dec 2026, in Japanese)"
+      },
+      "asOf": "2026-12-07",
+      "wrp": "hoursTotal",
+      "digits": [
+        [
+          "26"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFullSchemeMaxPerPerson",
+      "item": "wrp",
+      "value": 100000,
+      "unit": "yen per person per year, maximum (about), full scheme from FY2029 (newer than fullSchemeMax and fullSchemeCost)",
+      "status": "reported",
+      "date": "2026-12-04",
+      "note": "NHK, 4 Dec 2026: the government is arranging to set the payment at up to about ¥100,000 a year per person when the scheme is fully introduced from FY2029; the same in Nikkei, Nippon TV, TBS (4 Dec), Jiji Press and FNN (5 Dec); per person, not per household; not in any government document; amounts set by Cabinet order",
+      "source": "https://news.web.nhk/newsweb/na/nd-20261204de86338",
+      "sourceLabel": {
+        "ja": "NHK「“本格導入時 1人最大年10万円程度”で調整 所得に応じた支援金」（2026年12月4日）",
+        "en": "NHK — Government arranging up to about ¥100,000 a year per person for the full introduction of the income-linked support payment (4 Dec 2026, in Japanese)"
+      },
+      "asOf": "2026-12-05",
+      "wrp": "fullSchemeMaxPerPerson",
+      "digits": [
+        [
+          "100000",
+          "10"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFullSchemePerChild",
+      "item": "wrp",
+      "value": 40000,
+      "unit": "yen per child per year added (about), full scheme from FY2029",
+      "status": "reported",
+      "date": "2026-12-04",
+      "note": "Jiji Press, 5 Dec 2026 (also Nikkei, TBS and FNN); Jiji: funding not yet shown; the Prime Minister is expected to explain the plan in the special committee on 7 Dec",
+      "source": "https://www.jiji.com/jc/article?k=2026120404304&g=eco",
+      "sourceLabel": {
+        "ja": "時事通信「最大10万円給付で調整　29年度以降の支援金、子4万円加算　政府」（2026年12月5日）",
+        "en": "Jiji Press — Up to ¥100,000 under arrangement for the support payment from FY2029, ¥40,000 per child (5 Dec 2026, in Japanese)"
+      },
+      "asOf": "2026-12-05",
+      "wrp": "fullSchemePerChild",
+      "digits": [
+        [
+          "40000",
+          "4"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFullSchemeCoupleTwoKids",
+      "item": "wrp",
+      "value": 280000,
+      "unit": "yen per year, maximum (about) for a dual-earner couple with two children, full scheme (2 x ¥100,000 + 2 x ¥40,000)",
+      "status": "reported",
+      "date": "2026-12-04",
+      "note": "Nikkei, 4 Dec 2026, and Jiji Press, 5 Dec; the Asahi Shimbun had reported about ¥270,000 on 24 Nov (fullSchemeMax)",
+      "source": "https://www.nikkei.com/article/DGXZQOUA0489K0U6A201C2000000/",
+      "sourceLabel": {
+        "ja": "日本経済新聞「29年度からの支援金、1人あたり最大年10万円程度　政府検討」（2026年12月4日）",
+        "en": "Nikkei — Support payment from FY2029 up to about ¥100,000 a year per person; about ¥280,000 for a dual-earner couple with two children (4 Dec 2026, in Japanese)"
+      },
+      "asOf": "2026-12-05",
+      "wrp": "fullSchemeCoupleTwoKids",
+      "digits": [
+        [
+          "280000",
+          "28"
+        ]
+      ]
+    },
+    {
+      "id": "wrpCommitteeResumed",
+      "item": "wrp",
+      "value": "2026-12-02",
+      "unit": "date the House of Councillors special committee resumed questions on the bill",
+      "status": "reported",
+      "date": "2026-12-02",
+      "note": "TV Tokyo, 2 Dec 2026: no prospect yet of passing the bills, calls in the ruling party to extend the session; the committee also met on 4 Dec (Sankei Shimbun, 4 Dec)",
+      "source": "https://txbiz.tv-tokyo.co.jp/hiru/news/post_353740",
+      "sourceLabel": {
+        "ja": "テレビ東京「消費税減税法案　成立のめど立たず　与党内に会期延長論」（2026年12月2日）",
+        "en": "TV Tokyo — No prospect yet of passing the consumption tax cut bills; calls in the ruling party to extend the session (2 Dec 2026, in Japanese)"
+      },
+      "asOf": "2026-12-05",
+      "wrp": "committeeResumed",
+      "digits": [
+        [
+          "2"
+        ]
+      ]
+    },
+    {
+      "id": "wrpCommitteeDec7",
+      "item": "wrp",
+      "value": "2026-12-07",
+      "unit": "date of the special committee session with Prime Minister Takaichi, agreed on 4 Dec by the LDP and CDP upper house Diet affairs chiefs (six hours of questions, three of them with the Prime Minister)",
+      "status": "reported",
+      "date": "2026-12-04",
+      "note": "Kyodo via Tokyo Shimbun, 4 Dec 2026; Sankei Shimbun, 4 Dec: the ruling side wants the bill and the lower house electoral reform bill passed by 12 Dec, and some in the ruling camp see an extension as unavoidable; no vote date as of 6 Dec; contents of the 7 Dec session not confirmed at the time of the check",
+      "source": "https://www.tokyo-np.co.jp/article/532649",
+      "sourceLabel": {
+        "ja": "共同通信（東京新聞）「消費税特別委、7日開催で合意　首相出席」（2026年12月4日）",
+        "en": "Kyodo News via Tokyo Shimbun — Upper house consumption tax committee to meet on 7 December with the Prime Minister (4 Dec 2026, in Japanese)"
+      },
+      "asOf": "2026-12-07",
+      "wrp": "committeeDec7",
+      "digits": [
+        [
+          "7"
+        ],
+        [
+          "6"
+        ],
+        [
+          "3"
+        ]
+      ]
+    },
+    {
+      "id": "foodRateNow",
+      "item": "food",
+      "value": 8,
+      "unit": "% consumption tax on food and drink (reduced rate, excluding alcohol and eating out)",
+      "status": "running",
+      "date": "2026-11-20",
+      "note": "current reduced rate; newspaper subscriptions also 8% and stay at 8%",
+      "source": "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/01.htm",
+      "sourceLabel": {
+        "ja": "国税庁「消費税の軽減税率制度の実施について」",
+        "en": "National Tax Agency — The reduced consumption tax rate (in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "wrp": "foodRateNow",
+      "digits": [
+        "8"
+      ]
+    },
+    {
+      "id": "foodRateCut",
+      "item": "food",
+      "value": 1,
+      "unit": "% consumption tax on food and drink (national 0.78% plus local)",
+      "status": "bill",
+      "period": "2027-04-01 to 2029-03-31",
+      "note": "bill (outline 9 Oct 2026); same food as the current reduced rate; the law passed the House of Councillors plenary on 14 Dec 2026 and was promulgated on 18 Dec",
+      "source": "https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20261009/siryou2.pdf",
+      "sourceLabel": {
+        "ja": "内閣官房・財務省「法律案要綱」（2026年10月9日、PDF）",
+        "en": "Cabinet Secretariat and Ministry of Finance — Outline (yōkō) of the bill (9 Oct 2026; PDF, in Japanese)"
+      },
+      "asOf": "2026-12-21",
+      "wrp": "foodRateCut",
+      "digits": [
+        "1"
+      ]
+    },
+    {
+      "id": "elecLowDec",
+      "item": "energy",
+      "value": 1,
+      "unit": "yen per kWh off the electricity bill, low voltage (households), December 2026 usage",
+      "status": "running",
+      "period": "2026-12 usage",
+      "note": "usage from the December meter reading to the January reading, in principle; no application",
+      "source": "https://denkigas-gekihenkanwa.go.jp/",
+      "sourceLabel": {
+        "ja": "資源エネルギー庁「電気・都市ガスをご利用するみなさまへ（電気・ガス料金支援）」",
+        "en": "Agency for Natural Resources and Energy — Electricity and gas price support, for users (in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "digits": [
+        [
+          "10",
+          "1"
+        ]
+      ]
+    },
+    {
+      "id": "elecLowJanFeb",
+      "item": "energy",
+      "value": 4.5,
+      "unit": "yen per kWh, low voltage (households), January and February 2027 usage",
+      "status": "running",
+      "period": "2027-01 to 2027-02 usage",
+      "source": "https://denkigas-gekihenkanwa.go.jp/",
+      "sourceLabel": {
+        "ja": "資源エネルギー庁「電気・都市ガスをご利用するみなさまへ（電気・ガス料金支援）」",
+        "en": "Agency for Natural Resources and Energy — Electricity and gas price support, for users (in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "digits": [
+        [
+          "45"
+        ]
+      ]
+    },
+    {
+      "id": "elecHighDec",
+      "item": "energy",
+      "value": 0.5,
+      "unit": "yen per kWh, high voltage, December 2026 usage",
+      "status": "running",
+      "period": "2026-12 usage",
+      "source": "https://denkigas-gekihenkanwa.go.jp/",
+      "sourceLabel": {
+        "ja": "資源エネルギー庁「電気・都市ガスをご利用するみなさまへ（電気・ガス料金支援）」",
+        "en": "Agency for Natural Resources and Energy — Electricity and gas price support, for users (in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "digits": [
+        [
+          "05"
+        ]
+      ]
+    },
+    {
+      "id": "elecHighJanFeb",
+      "item": "energy",
+      "value": 2.3,
+      "unit": "yen per kWh, high voltage, January and February 2027 usage",
+      "status": "running",
+      "period": "2027-01 to 2027-02 usage",
+      "source": "https://denkigas-gekihenkanwa.go.jp/",
+      "sourceLabel": {
+        "ja": "資源エネルギー庁「電気・都市ガスをご利用するみなさまへ（電気・ガス料金支援）」",
+        "en": "Agency for Natural Resources and Energy — Electricity and gas price support, for users (in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "digits": [
+        [
+          "23"
+        ]
+      ]
+    },
+    {
+      "id": "gasDec",
+      "item": "energy",
+      "value": 4,
+      "unit": "yen per m3 off the city gas bill, December 2026 usage",
+      "status": "running",
+      "period": "2026-12 usage",
+      "note": "households and companies with annual contracts under 10 million m3; LP gas is not covered",
+      "source": "https://denkigas-gekihenkanwa.go.jp/",
+      "sourceLabel": {
+        "ja": "資源エネルギー庁「電気・都市ガスをご利用するみなさまへ（電気・ガス料金支援）」",
+        "en": "Agency for Natural Resources and Energy — Electricity and gas price support, for users (in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "digits": [
+        [
+          "40",
+          "4"
+        ]
+      ]
+    },
+    {
+      "id": "gasJanFeb",
+      "item": "energy",
+      "value": 18,
+      "unit": "yen per m3, city gas, January and February 2027 usage",
+      "status": "running",
+      "period": "2027-01 to 2027-02 usage",
+      "source": "https://denkigas-gekihenkanwa.go.jp/",
+      "sourceLabel": {
+        "ja": "資源エネルギー庁「電気・都市ガスをご利用するみなさまへ（電気・ガス料金支援）」",
+        "en": "Agency for Natural Resources and Energy — Electricity and gas price support, for users (in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "digits": [
+        [
+          "180",
+          "18"
+        ]
+      ]
+    },
+    {
+      "id": "energyBudget",
+      "item": "energy",
+      "value": 521875491000,
+      "unit": "yen from the FY2026 reserve fund for the electricity and gas relief (Ministry of Economy, Trade and Industry; ¥521,875,491 thousand)",
+      "status": "running",
+      "date": "2026-11-13",
+      "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2026/r81113kakugikettei.pdf",
+      "sourceLabel": {
+        "ja": "財務省「令和8年度一般会計予備費使用」閣議決定（2026年11月13日、PDF）",
+        "en": "Ministry of Finance — Use of the FY2026 general account reserve fund, cabinet decision (13 Nov 2026; PDF, in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "digits": [
+        [
+          "521875491000",
+          "5219",
+          "521900"
+        ]
+      ]
+    },
+    {
+      "id": "energyHousehold",
+      "item": "energy",
+      "value": 7000,
+      "unit": "yen, about, for a standard household over the three months (electricity and gas)",
+      "status": "running",
+      "date": "2026-10-29",
+      "note": "Prime Minister's press conference; for March 2027 the government will 'consider a response after looking at the situation'",
+      "source": "https://www.kantei.go.jp/jp/105/statement/2026/1029kaiken.html",
+      "sourceLabel": {
+        "ja": "首相官邸「中東情勢を踏まえた『緊急的激変緩和措置』の今後の対応についての会見」（2026年10月29日）",
+        "en": "Prime Minister’s Office — Press conference on the emergency price measures in light of the Middle East situation (29 Oct 2026, in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "digits": [
+        [
+          "7000"
+        ]
+      ]
+    },
+    {
+      "id": "energyMarch",
+      "item": "energy",
+      "value": "not decided",
+      "unit": "support for March 2027 usage",
+      "status": "considering",
+      "date": "2026-10-29",
+      "note": "Prime Minister: to be considered in light of the weather and energy prices",
+      "source": "https://www.kantei.go.jp/jp/105/statement/2026/1029kaiken.html",
+      "sourceLabel": {
+        "ja": "首相官邸「中東情勢を踏まえた『緊急的激変緩和措置』の今後の対応についての会見」（2026年10月29日）",
+        "en": "Prime Minister’s Office — Press conference on the emergency price measures in light of the Middle East situation (29 Oct 2026, in Japanese)"
+      },
+      "asOf": "2026-11-26"
+    },
+    {
+      "id": "fuelRate",
+      "item": "fuel",
+      "value": 17.3,
+      "unit": "yen per litre subsidy for petrol, diesel, kerosene and heavy oil from 17 Dec 2026 (jet fuel 13.8; 23.2 and 18.5 from 10 Dec, 24.2 and 19.3 from 3 Dec, 27.3 and 21.8 from 26 Nov)",
+      "status": "running",
+      "date": "2026-12-17",
+      "note": "emergency measure since 19 Mar 2026; covers the part of the national average petrol price above the base price",
+      "source": "https://nenryo-teigakuhikisage.go.jp/",
+      "sourceLabel": {
+        "ja": "資源エネルギー庁「中東情勢を踏まえた緊急的激変緩和措置」（2026年12月17日以降の支給単価）",
+        "en": "Agency for Natural Resources and Energy — Emergency fuel price measure (subsidy rates from 17 Dec 2026, in Japanese)"
+      },
+      "asOf": "2026-12-21",
+      "digits": [
+        [
+          "173"
+        ]
+      ]
+    },
+    {
+      "id": "fuelBaseStep",
+      "item": "fuel",
+      "value": 5,
+      "unit": "yen per month rise of the base price towards spring, from December 2026 (basic plan)",
+      "status": "running",
+      "date": "2026-10-29",
+      "note": "no end date given",
+      "source": "https://www.kantei.go.jp/jp/105/statement/2026/1029kaiken.html",
+      "sourceLabel": {
+        "ja": "首相官邸「中東情勢を踏まえた『緊急的激変緩和措置』の今後の対応についての会見」（2026年10月29日）",
+        "en": "Prime Minister’s Office — Press conference on the emergency price measures in light of the Middle East situation (29 Oct 2026, in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "digits": [
+        [
+          "5"
+        ]
+      ]
+    },
+    {
+      "id": "fuelStart",
+      "item": "fuel",
+      "value": "2026-03-19",
+      "unit": "start of the current fuel subsidy",
+      "status": "running",
+      "date": "2026-03-19",
+      "source": "https://nenryo-teigakuhikisage.go.jp/",
+      "sourceLabel": {
+        "ja": "資源エネルギー庁「中東情勢を踏まえた緊急的激変緩和措置」（2026年11月26日以降の支給単価）",
+        "en": "Agency for Natural Resources and Energy — Emergency fuel price measure (subsidy rates from 26 Nov 2026, in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "digits": [
+        [
+          "19"
+        ]
+      ]
+    },
+    {
+      "id": "fuelBaseDec",
+      "item": "fuel",
+      "value": 175,
+      "unit": "yen per litre, base price of the petrol subsidy from 17 Dec 2026 (172 from 3 Dec, 174 from 10 Dec; 170 before)",
+      "status": "running",
+      "date": "2026-11-06",
+      "note": "notice to subsidised companies; diesel, heavy oil and kerosene keep the same subsidy as petrol, domestic jet fuel 80% of it; the rates page showed the rates from 26 Nov on 27 Nov",
+      "source": "https://nenryo-teigakuhikisage.go.jp/assets/pdf/261106_%E5%9F%BA%E6%BA%96%E4%BE%A1%E6%A0%BC%E3%81%AE%E6%AE%B5%E9%9A%8E%E7%9A%84%E3%81%AA%E5%BC%95%E4%B8%8A%E3%81%92%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%88%E8%A3%9C%E5%8A%A9%E4%BA%8B%E6%A5%AD%E8%80%85%EF%BC%89.pdf",
+      "sourceLabel": {
+        "ja": "資源エネルギー庁・公正取引委員会「緊急的激変緩和措置の基準価格の段階的な引上げについて（依頼）」（2026年11月6日、PDF）",
+        "en": "Agency for Natural Resources and Energy and Japan Fair Trade Commission — Stepwise rise of the base price under the emergency fuel measure (6 Nov 2026; PDF, in Japanese)"
+      },
+      "asOf": "2026-11-27",
+      "digits": [
+        [
+          "172"
+        ],
+        [
+          "174"
+        ],
+        [
+          "175"
+        ]
+      ]
+    },
+    {
+      "id": "gasolineTaxCut",
+      "item": "fuel",
+      "value": 25.1,
+      "unit": "yen per litre, provisional petrol tax rate abolished (53.8 to 28.7 yen per litre)",
+      "status": "running",
+      "date": "2025-12-31",
+      "source": "https://www.nta.go.jp/information/other/data/r07/kihatsu/index.htm",
+      "sourceLabel": {
+        "ja": "国税庁「揮発油税等の特例税率の廃止について」（2025年12月）",
+        "en": "National Tax Agency — Abolition of the special (provisional) petrol tax rates (Dec 2025, in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "digits": [
+        [
+          "251"
+        ]
+      ]
+    },
+    {
+      "id": "incomeTaxLow",
+      "item": "incometax",
+      "value": 30000,
+      "unit": "yen per taxpayer, lower end of the income tax cut (Prime Minister)",
+      "status": "running",
+      "date": "2026-10-29",
+      "note": "settled in the December 2026 year-end adjustment",
+      "source": "https://www.kantei.go.jp/jp/105/statement/2026/1029kaiken.html",
+      "sourceLabel": {
+        "ja": "首相官邸「中東情勢を踏まえた『緊急的激変緩和措置』の今後の対応についての会見」（2026年10月29日）",
+        "en": "Prime Minister’s Office — Press conference on the emergency price measures in light of the Middle East situation (29 Oct 2026, in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "digits": [
+        [
+          "30000",
+          "3"
+        ]
+      ]
+    },
+    {
+      "id": "incomeTaxHigh",
+      "item": "incometax",
+      "value": 60000,
+      "unit": "yen per taxpayer, upper end of the income tax cut (Prime Minister)",
+      "status": "running",
+      "date": "2026-10-29",
+      "source": "https://www.kantei.go.jp/jp/105/statement/2026/1029kaiken.html",
+      "sourceLabel": {
+        "ja": "首相官邸「中東情勢を踏まえた『緊急的激変緩和措置』の今後の対応についての会見」（2026年10月29日）",
+        "en": "Prime Minister’s Office — Press conference on the emergency price measures in light of the Middle East situation (29 Oct 2026, in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "digits": [
+        [
+          "60000",
+          "6"
+        ]
+      ]
+    },
+    {
+      "id": "incomeTaxStart",
+      "item": "incometax",
+      "value": "2026-12-01",
+      "unit": "date the higher basic deduction and other changes take effect (income tax for 2026)",
+      "status": "running",
+      "date": "2026-12-01",
+      "note": "year-end adjustment in December 2026; monthly withholding up to November unchanged",
+      "source": "https://www.nta.go.jp/users/gensen/2026kiso/index.htm",
+      "sourceLabel": {
+        "ja": "国税庁「令和8年度税制改正による所得税の基礎控除の引上げ等について」",
+        "en": "National Tax Agency — Higher basic deduction for income tax under the FY2026 tax reform (in Japanese)"
+      },
+      "asOf": "2026-11-23"
+    },
+    {
+      "id": "kosodatePerChild",
+      "item": "kosodate",
+      "value": 20000,
+      "unit": "yen per child, once (物価高対応子育て応援手当)",
+      "status": "ended",
+      "date": "2025-12-16",
+      "note": "children born 2 Apr 2007 to 31 Mar 2026 (0 to high-school age); no income limit; not taxed; mostly paid automatically into the child allowance account",
+      "source": "https://www.cfa.go.jp/policies/kokoseido/kosodate-ouenteate",
+      "sourceLabel": {
+        "ja": "こども家庭庁「物価高対応子育て応援手当」",
+        "en": "Children and Families Agency — Child-rearing support allowance for high prices (in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "digits": [
+        [
+          "20000",
+          "2"
+        ]
+      ]
+    },
+    {
+      "id": "kosodateBudget",
+      "item": "kosodate",
+      "value": 367700000000,
+      "unit": "yen, FY2025 supplementary budget (benefits 356.6 billion, administration 11.1 billion)",
+      "status": "ended",
+      "date": "2025-12-16",
+      "source": "https://www.cfa.go.jp/policies/kokoseido/kosodate-ouenteate",
+      "sourceLabel": {
+        "ja": "こども家庭庁「物価高対応子育て応援手当」",
+        "en": "Children and Families Agency — Child-rearing support allowance for high prices (in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "digits": [
+        [
+          "367700000000",
+          "3677",
+          "367700"
+        ]
+      ]
+    },
+    {
+      "id": "kosodatePaidChildren",
+      "item": "kosodate",
+      "value": 17827000,
+      "unit": "children paid by the end of March 2026 (figures under review)",
+      "status": "ended",
+      "date": "2026-03-31",
+      "note": "published 10 Jun 2026; 3,565.3億円 across 1,741 municipalities",
+      "source": "https://www.cfa.go.jp/policies/kokoseido/kosodate-ouenteate",
+      "sourceLabel": {
+        "ja": "こども家庭庁「物価高対応子育て応援手当」",
+        "en": "Children and Families Agency — Child-rearing support allowance for high prices (in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "digits": [
+        [
+          "17827000",
+          "17827"
+        ]
+      ]
+    },
+    {
+      "id": "kosodateCallCentreEnd",
+      "item": "kosodate",
+      "value": "2026-07-31",
+      "unit": "date the national call centre closed",
+      "status": "ended",
+      "date": "2026-07-31",
+      "source": "https://www.cfa.go.jp/policies/kokoseido/kosodate-ouenteate",
+      "sourceLabel": {
+        "ja": "こども家庭庁「物価高対応子育て応援手当」",
+        "en": "Children and Families Agency — Child-rearing support allowance for high prices (in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "digits": [
+        [
+          "31"
+        ]
+      ]
+    },
+    {
+      "id": "uniform2025",
+      "item": "uniform",
+      "value": 20000,
+      "unit": "yen per person, the 2025 uniform payment plan, dropped",
+      "status": "none",
+      "date": "2025-10-20",
+      "note": "coalition agreement: the payment of ¥40,000 for children and adults in residence-tax-exempt households and ¥20,000 for others 'will not be carried out'",
+      "source": "https://storage2.jimin.jp/pdf/news/information/211626.pdf",
+      "sourceLabel": {
+        "ja": "自由民主党・日本維新の会「連立政権合意書」（2025年10月20日、PDF）",
+        "en": "LDP and Nippon Ishin no Kai — Coalition agreement (20 Oct 2025; PDF, in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "digits": [
+        [
+          "20000",
+          "2"
+        ]
+      ]
+    },
+    {
+      "id": "uniform2025Kids",
+      "item": "uniform",
+      "value": 40000,
+      "unit": "yen per child or adult in a residence-tax-exempt household, the same dropped plan",
+      "status": "none",
+      "date": "2025-10-20",
+      "source": "https://storage2.jimin.jp/pdf/news/information/211626.pdf",
+      "sourceLabel": {
+        "ja": "自由民主党・日本維新の会「連立政権合意書」（2025年10月20日、PDF）",
+        "en": "LDP and Nippon Ishin no Kai — Coalition agreement (20 Oct 2025; PDF, in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "digits": [
+        [
+          "40000",
+          "4"
+        ]
+      ]
+    },
+    {
+      "id": "uniformNow",
+      "item": "uniform",
+      "value": "none",
+      "unit": "uniform cash payment to everyone decided or proposed by the government as of 23 Nov 2026",
+      "status": "none",
+      "date": "2026-11-23",
+      "note": "the 5 Aug 2026 basic policy describes the new payment as income-linked, unlike flat payments in past packages",
+      "source": "https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20260805/01_siryou1.pdf",
+      "sourceLabel": {
+        "ja": "内閣官房「基本方針」（社会保障国民会議、2026年8月5日、PDF）",
+        "en": "Cabinet Secretariat — Basic policy (Social Security National Council, 5 Aug 2026; PDF, in Japanese)"
+      },
+      "asOf": "2026-11-23"
+    },
+    {
+      "id": "creditTarget",
+      "item": "credit",
+      "value": "FY2029",
+      "unit": "target year for introducing the income-linked benefit (refundable tax credit)",
+      "status": "considering",
+      "date": "2026-08-05",
+      "note": "the Worker Burden Relief Payment and the 1% food tax are the two-year bridge",
+      "source": "https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20260805/01_siryou1.pdf",
+      "sourceLabel": {
+        "ja": "内閣官房「基本方針」（社会保障国民会議、2026年8月5日、PDF）",
+        "en": "Cabinet Secretariat — Basic policy (Social Security National Council, 5 Aug 2026; PDF, in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "digits": [
+        [
+          "2029"
+        ]
+      ]
+    },
+    {
+      "id": "grantReserve",
+      "item": "lowincome",
+      "value": 130000000000,
+      "unit": "yen, the same grant from the FY2026 reserve fund (cabinet decision 13 Nov 2026)",
+      "status": "running",
+      "date": "2026-11-13",
+      "note": "recommended for energy support for low-income and elderly households (including LP gas and kerosene); December 2026 grants limited to users of extra-high voltage, LP gas and kerosene",
+      "source": "https://www.chisou.go.jp/tiiki/rinjikoufukin/juutenshien.html",
+      "sourceLabel": {
+        "ja": "内閣府地方創生推進室「物価高騰対応重点支援地方創生臨時交付金」",
+        "en": "Cabinet Office — Priority regional grant for price rises (in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "digits": [
+        [
+          "130000000000",
+          "1300",
+          "130",
+          "130000"
+        ]
+      ]
+    },
+    {
+      "id": "grantR7",
+      "item": "grant",
+      "value": 2037700000000,
+      "unit": "yen, regional grant for price rises (重点支援地方創生臨時交付金), FY2025 supplementary budget",
+      "status": "running",
+      "date": "2025-12-16",
+      "note": "recommended menu 2.0 trillion yen, of which 0.4 trillion a special addition for food prices (premium vouchers, e-coupons, rice vouchers, food in kind); support for low-income and elderly households",
+      "source": "https://www.chisou.go.jp/tiiki/rinjikoufukin/juutenshien.html",
+      "sourceLabel": {
+        "ja": "内閣府地方創生推進室「物価高騰対応重点支援地方創生臨時交付金」",
+        "en": "Cabinet Office — Priority regional grant for price rises (in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "digits": [
+        [
+          "2037700000000",
+          "20377",
+          "377"
+        ]
+      ]
+    },
+    {
+      "id": "grantR8",
+      "item": "grant",
+      "value": 100000000000,
+      "unit": "yen, the same grant, FY2026 supplementary budget",
+      "status": "running",
+      "date": "2026-06-05",
+      "source": "https://www.chisou.go.jp/tiiki/rinjikoufukin/juutenshien.html",
+      "sourceLabel": {
+        "ja": "内閣府地方創生推進室「物価高騰対応重点支援地方創生臨時交付金」",
+        "en": "Cabinet Office — Priority regional grant for price rises (in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "digits": [
+        [
+          "100000000000",
+          "1000",
+          "100",
+          "100000"
+        ]
+      ]
+    },
+    {
+      "id": "yatsushiro",
+      "item": "grant",
+      "value": 10000,
+      "unit": "yen per person, Yatsushiro City (Kumamoto), residents registered on 1 Jan 2026",
+      "status": "running",
+      "period": "applications until 2026-12-28 (postmark)",
+      "note": "funded by the national priority regional grant; deadline extended from 30 Sep; most households paid without applying in early July 2026",
+      "source": "https://www.city.yatsushiro.lg.jp/kiji00325683/index.html",
+      "sourceLabel": {
+        "ja": "八代市「八代市物価高騰重点支援給付金のお知らせ」（2026年9月25日更新）",
+        "en": "Yatsushiro City — Price-rise priority support payment (updated 25 Sep 2026, in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "digits": [
+        [
+          "10000",
+          "1"
+        ],
+        [
+          "28"
+        ]
+      ]
+    },
+    {
+      "id": "kuwana",
+      "item": "grant",
+      "value": 5000,
+      "unit": "yen per person, Kuwana City (Mie), residents registered on 1 Mar 2026 born on or before 1 Apr 2007",
+      "status": "running",
+      "period": "bank-transfer applications until 2026-12-31 (postmark)",
+      "note": "the city page does not name the funding source",
+      "source": "https://www.city.kuwana.lg.jp/kyufu/shien.html",
+      "sourceLabel": {
+        "ja": "桑名市「『実感』手元に現金5000円お届け事業」（2026年11月9日更新）",
+        "en": "Kuwana City — ¥5,000 in cash per resident (updated 9 Nov 2026, in Japanese)"
+      },
+      "asOf": "2026-11-23",
+      "digits": [
+        [
+          "5000"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFy2027MaxPerWorker",
+      "item": "wrp",
+      "value": 27000,
+      "unit": "yen per person per year, maximum ('support base amount'), FY2027",
+      "status": "bill",
+      "date": "2026-12-25",
+      "note": "Shown as an illustration (image) in the Ministry of Finance document; formally set by Cabinet order",
+      "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/01.pdf",
+      "sourceLabel": {
+        "ja": "財務省「令和9年度予算のポイント」（2026年12月25日、PDF）",
+        "en": "Ministry of Finance — Key points of the fiscal 2027 budget proposal (25 Dec 2026, PDF, in Japanese)"
+      },
+      "asOf": "2026-12-25",
+      "wrp": "fy2027MaxPerWorker",
+      "digits": [
+        [
+          "27000"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFy2027PerChild",
+      "item": "wrp",
+      "value": 5000,
+      "unit": "yen per child under 16 per year, FY2027",
+      "status": "bill",
+      "date": "2026-12-25",
+      "note": "Same chart",
+      "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/01.pdf",
+      "sourceLabel": {
+        "ja": "財務省「令和9年度予算のポイント」（2026年12月25日、PDF）",
+        "en": "Ministry of Finance — Key points of the fiscal 2027 budget proposal (25 Dec 2026, PDF, in Japanese)"
+      },
+      "asOf": "2026-12-25",
+      "wrp": "fy2027PerChild",
+      "digits": [
+        [
+          "5000"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFy2027Floor",
+      "item": "wrp",
+      "value": 560000,
+      "unit": "yen of annual salary: lower limit, FY2027",
+      "status": "bill",
+      "date": "2026-12-25",
+      "note": "Same chart",
+      "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/01.pdf",
+      "sourceLabel": {
+        "ja": "財務省「令和9年度予算のポイント」（2026年12月25日、PDF）",
+        "en": "Ministry of Finance — Key points of the fiscal 2027 budget proposal (25 Dec 2026, PDF, in Japanese)"
+      },
+      "asOf": "2026-12-25",
+      "wrp": "fy2027Floor",
+      "digits": [
+        [
+          "560000",
+          "56"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFy2027Ceiling",
+      "item": "wrp",
+      "value": 4800000,
+      "unit": "yen of annual salary: upper limit, no children",
+      "status": "bill",
+      "date": "2026-12-25",
+      "note": "Same chart",
+      "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/01.pdf",
+      "sourceLabel": {
+        "ja": "財務省「令和9年度予算のポイント」（2026年12月25日、PDF）",
+        "en": "Ministry of Finance — Key points of the fiscal 2027 budget proposal (25 Dec 2026, PDF, in Japanese)"
+      },
+      "asOf": "2026-12-25",
+      "wrp": "fy2027Ceiling",
+      "digits": [
+        [
+          "4800000",
+          "480",
+          "48"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFy2027People",
+      "item": "wrp",
+      "value": 34000000,
+      "unit": "people, about 60% of current workers",
+      "status": "bill",
+      "date": "2026-12-25",
+      "note": "Same page",
+      "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/01.pdf",
+      "sourceLabel": {
+        "ja": "財務省「令和9年度予算のポイント」（2026年12月25日、PDF）",
+        "en": "Ministry of Finance — Key points of the fiscal 2027 budget proposal (25 Dec 2026, PDF, in Japanese)"
+      },
+      "asOf": "2026-12-25",
+      "wrp": "fy2027People",
+      "digits": [
+        [
+          "34000000",
+          "3400",
+          "34"
+        ]
+      ]
+    },
+    {
+      "id": "wrpFy2029MaxPerWorker",
+      "item": "wrp",
+      "value": 100000,
+      "unit": "yen per person per year, about, full scheme from FY2029",
+      "status": "bill",
+      "date": "2026-12-25",
+      "note": "Same chart, marked as about",
+      "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/01.pdf",
+      "sourceLabel": {
+        "ja": "財務省「令和9年度予算のポイント」（2026年12月25日、PDF）",
+        "en": "Ministry of Finance — Key points of the fiscal 2027 budget proposal (25 Dec 2026, PDF, in Japanese)"
+      },
+      "asOf": "2026-12-25",
+      "wrp": "fy2029MaxPerWorker",
+      "digits": [
+        [
+          "100000",
+          "10"
+        ]
+      ]
+    }
+  ]
+}
