@@ -6152,7 +6152,9 @@ module.exports = {
         "homeP": "AI関連9社の利益をみんなで分けたら、あなたはいくら？",
         "same": "ほぼ同じ額です"
       },
-      "rnH": "次に読む"
+      "rnH": "次に読む",
+      "gAboutH": "このページの読み方と経緯",
+      "gOlder": "これより前の{n}件"
     },
     "en": {
       "brand": "Free Lunch <span>Lab</span>",
@@ -6957,7 +6959,9 @@ module.exports = {
         "homeP": "If AI profits were shared with everyone, how much would you get?",
         "same": "That is about the same amount"
       },
-      "rnH": "Read next"
+      "rnH": "Read next",
+      "gAboutH": "How to read this page, and the background",
+      "gOlder": "{n} earlier entries"
     },
     "hi": {
       "brand": "Free Lunch <span>Lab</span>",
@@ -7762,7 +7766,9 @@ module.exports = {
         "homeP": "एआई का मुनाफ़ा सबमें बँटे, तो आपको कितना मिलेगा?",
         "same": "दोनों लगभग बराबर हैं"
       },
-      "rnH": "आगे पढ़ें"
+      "rnH": "आगे पढ़ें",
+      "gAboutH": "इस पेज को कैसे पढ़ें, और पृष्ठभूमि",
+      "gOlder": "इससे पहले की {n} प्रविष्टियाँ"
     },
     "zh": {
       "brand": "Free Lunch <span>Lab</span>",
@@ -8569,7 +8575,9 @@ module.exports = {
         "homeP": "如果把AI的利润分给所有人，你能拿到多少？",
         "same": "两者大致相同"
       },
-      "rnH": "接着读"
+      "rnH": "接着读",
+      "gAboutH": "本页的读法与背景",
+      "gOlder": "更早的{n}条"
     },
     "es": {
       "brand": "Free Lunch <span>Lab</span>",
@@ -9374,7 +9382,9 @@ module.exports = {
         "homeP": "Si los beneficios de la IA se repartieran entre todos, ¿cuánto te tocaría?",
         "same": "Es más o menos la misma cantidad"
       },
-      "rnH": "Sigue leyendo"
+      "rnH": "Sigue leyendo",
+      "gAboutH": "Cómo leer esta página y contexto",
+      "gOlder": "{n} entradas anteriores"
     },
     "ar": {
       "brand": "Free Lunch <span>Lab</span>",
@@ -10179,7 +10189,9 @@ module.exports = {
         "homeP": "لو وُزعت أرباح الذكاء الاصطناعي على الجميع، كم سيكون نصيبك؟",
         "same": "المبلغان متقاربان"
       },
-      "rnH": "اقرأ بعد ذلك"
+      "rnH": "اقرأ بعد ذلك",
+      "gAboutH": "كيف تقرأ هذه الصفحة، والخلفية",
+      "gOlder": "{n} من المحطات الأقدم"
     },
     "de": {
       "brand": "Free Lunch <span>Lab</span>",
@@ -10984,7 +10996,9 @@ module.exports = {
         "homeP": "Wenn KI-Gewinne an alle verteilt würden: Wie viel bekämst du?",
         "same": "Das ist ungefähr gleich viel"
       },
-      "rnH": "Als Nächstes lesen"
+      "rnH": "Als Nächstes lesen",
+      "gAboutH": "So lesen Sie diese Seite, und der Hintergrund",
+      "gOlder": "{n} frühere Einträge"
     }
   },
   "ORG_REGIONS": {
@@ -61537,24 +61551,24 @@ module.exports = {
       "answerH": "答え：いつ・いくら・誰が・どうやって",
       "answer": [
         [
-          "いつ",
-          "制度は2027年4月から（法律は12月14日に成立、18日に公布）。2027・2028年度は、年度ごとに原則年1回の支給です。最初の支給の時期はまだ決まっておらず、2027年秋と報じられています。[3][6][13][42]",
+          "申請",
+          "公金受取口座を登録していれば、原則いりません。[3]",
           "decided"
         ],
         [
-          "いくら",
-          "2027年度は1人あたり年最大2万7,000円、16歳未満の子ども1人につき5,000円の加算、所得が低い人への定額は5,000円です（12月25日の財務省資料）。11月の答弁の2万5,000円程度から2,000円増えました。2029年度からの本格導入は、1人10万円程度、子ども1人4万円程度とされています。[43][45]",
+          "回数と税金",
+          "2027・2028年度は年1回が原則で、税金はかかりません。[2][3]",
           "decided"
         ],
         [
-          "誰が",
-          "前の年に働いて収入があった人です（個人単位）。2027年度は給与収入で56万円から480万円まで（子ども2人を扶養なら554万円まで）、満額は169万〜280万円です。働く人の約6割、3,400万人程度と、扶養されている16歳未満の子ども650万人程度が対象とされています。[43]",
+          "2029年度から",
+          "1人10万円程度、子ども1人4万円程度とされています。[43]",
           "decided"
         ],
         [
-          "どうやって",
-          "住んでいる市区町村が受給資格を認定して振り込みます。公金受取口座を登録していれば、申請なしが原則です（登録率は5割程度）。税金はかからず、差し押さえもできません。[1][2][3]",
-          "decided"
+          "最初の振込日",
+          "決まっていません。2027年秋は報道だけの情報です。[13]",
+          "open"
         ]
       ],
       "openH": "まだ決まっていないこと",
@@ -61608,6 +61622,7 @@ module.exports = {
               "12月4日：本格導入（2029年度以降）では、年収の上限を480万円程度とし、子どもを扶養している人は引き上げる（子ども2人なら先行実施で560万円、本格導入で640万円）方向と報じられました。対象は働く人の約6割、3,400万人程度とされています。[31][32]",
               "12月25日：財務省の資料に2027年度の線が載りました。下限56万円、増え始め119万円、満額169万円から、減り始め280万円、上限480万円（子ども2人なら554万円）です。[43]"
             ],
+            "財務省の資料は、2027年度の対象を、働く人の約6割にあたる3,400万人程度と、扶養されている16歳未満の子ども650万人程度としています。[43]",
             "前の年に働いていない人は、この支援金の対象ではありません。病気や障害、介護などで働けない人への対応は、2028年度中に検討して結論を出すとされています。生活保護を受けている人の場合、支援金は収入として認定されます。[2][3]"
           ]
         ],
@@ -61990,24 +62005,24 @@ module.exports = {
       "answerH": "The answer: when, how much, who and how",
       "answer": [
         [
-          "When",
-          "The scheme starts in April 2027 (the law passed on 14 December and was promulgated on 18 December). In fiscal 2027 and 2028 it pays once a year in principle. The date of the first payment has not been set; it is reported to be autumn 2027.[3][6][13][42]",
+          "Applying",
+          "Not needed in principle if you have registered a public-funds receipt account.[3]",
           "decided"
         ],
         [
-          "How much",
-          "For fiscal 2027: up to ¥27,000 a year per person, ¥5,000 more per child under 16, and a flat ¥5,000 for low earners (Finance Ministry, 25 December). That is ¥2,000 more than the ¥25,000 or so given in the Diet in November. The full scheme from fiscal 2029 is put at about ¥100,000 per person and about ¥40,000 per child.[43][45]",
+          "How often, and tax",
+          "Once a year in principle in fiscal 2027 and 2028. It is not taxed.[2][3]",
           "decided"
         ],
         [
-          "Who",
-          "People who worked and had earnings the year before, assessed one by one. For fiscal 2027 that means salaries from ¥560,000 to ¥4.8 million (¥5.54 million with two dependent children), in full from ¥1.69 million to ¥2.8 million. The ministry counts about 34 million people, some 60% of workers, plus about 6.5 million dependent children under 16.[43]",
+          "From fiscal 2029",
+          "Put at about ¥100,000 per person and ¥40,000 per child.[43]",
           "decided"
         ],
         [
-          "How",
-          "The municipality you live in certifies you and pays into your account. If you have registered a public-funds receipt account (kōkin uketori kōza), no application is needed in principle (about 50% of people have registered). The payment is not taxed and cannot be seized.[1][2][3]",
-          "decided"
+          "First payment date",
+          "Not set. Autumn 2027 comes only from press reports.[13]",
+          "open"
         ]
       ],
       "openH": "Not decided yet",
@@ -62061,6 +62076,7 @@ module.exports = {
               "4 December: for the full scheme from fiscal 2029, an income ceiling of about ¥4.8 million was reported, raised for people with dependent children (with two children ¥5.6 million in the first stage and ¥6.4 million in the full scheme), reaching about 34 million people, about 60% of workers.[31][32]",
               "25 December: the Finance Ministry’s papers show the fiscal 2027 lines: a floor of ¥560,000, rising from ¥1.19 million, the full amount from ¥1.69 million, shrinking from ¥2.8 million and a ceiling of ¥4.8 million (¥5.54 million with two children).[43]"
             ],
+            "For fiscal 2027 the ministry counts about 34 million people, some 60% of workers, plus about 6.5 million dependent children under 16.[43]",
             "People who did not work in the previous year are not covered. A response for people who cannot work because of illness, disability or care duties is to be considered and decided during fiscal 2028. For people on public assistance, the payment counts as income.[2][3]"
           ]
         ],
@@ -62443,24 +62459,24 @@ module.exports = {
       "answerH": "答案：何时、多少、谁、怎么领",
       "answer": [
         [
-          "何时",
-          "制度自2027年4月开始（法律于12月14日成立，18日公布）。2027、2028财年原则上每年发放一次。首次发放时间尚未确定，据报道为2027年秋季。[3][6][13][42]",
+          "申请",
+          "已登记公款领取账户的人原则上无需申请。[3]",
           "decided"
         ],
         [
-          "多少",
-          "2027财年：每人每年最多2万7,000日元，每名未满16岁的孩子加5,000日元，低收入者的定额为5,000日元（12月25日财务省资料）。比11月答辩时的约2万5,000日元多2,000日元。2029财年起的正式实施，资料写的是每人约10万日元、每个孩子约4万日元。[43][45]",
+          "次数与税",
+          "2027、2028财年原则上每年一次，不征税。[2][3]",
           "decided"
         ],
         [
-          "谁",
-          "上一年工作并有收入的人，以个人为单位。2027财年为工资收入56万至480万日元（抚养两个孩子则到554万日元），169万至280万日元可领满额。资料估计对象约3,400万人，约占在职者的六成，另有约650万名受抚养的未满16岁孩子。[43]",
+          "2029财年起",
+          "资料写的是每人约10万日元、每个孩子约4万日元。[43]",
           "decided"
         ],
         [
-          "怎么领",
-          "由居住地的市区町村认定资格并打款到账户。如果已登记“公金受取口座”（公款领取账户），原则上无需申请（登记率约为50%）。支援金不征税，也不能被扣押。[1][2][3]",
-          "decided"
+          "首次到账日",
+          "尚未确定。2027年秋季只是媒体报道。[13]",
+          "open"
         ]
       ],
       "openH": "尚未确定的事项",
@@ -62514,6 +62530,7 @@ module.exports = {
               "12月4日：据报道，2029财年起正式实施时，收入上限约为480万日元，抚养孩子的人上限提高（两个孩子的话，先行实施阶段560万日元，正式实施640万日元），对象约3,400万人，约占就业者的6成。[31][32]",
               "12月25日：财务省资料列出2027财年的收入线：下限56万日元，119万日元起递增，169万日元起满额，280万日元起递减，上限480万日元（两个孩子则为554万日元）。[43]"
             ],
+            "资料估计2027财年的对象约3,400万人，约占在职者的六成，另有约650万名受抚养的未满16岁孩子。[43]",
             "上一年没有工作的人不属于这项支援金的对象。对于因疾病、残疾或照护等原因无法工作的人，将在2028财年内研究并得出结论。领取生活保护（最低生活保障）的人，支援金会被认定为收入。[2][3]"
           ]
         ],
@@ -62896,24 +62913,24 @@ module.exports = {
       "answerH": "जवाब: कब, कितना, किसे और कैसे",
       "answer": [
         [
-          "कब",
-          "योजना अप्रैल 2027 से शुरू होगी (क़ानून 14 दिसंबर को पारित हुआ और 18 दिसंबर को प्रख्यापित)। वित्त वर्ष 2027 और 2028 में सिद्धांततः साल में एक बार भुगतान होगा। पहले भुगतान की तारीख़ तय नहीं हुई है; ख़बरों में शरद 2027 बताया गया है।[3][6][13][42]",
+          "आवेदन",
+          "सरकारी भुगतान पाने वाला खाता पंजीकृत है तो आम तौर पर ज़रूरत नहीं।[3]",
           "decided"
         ],
         [
-          "कितना",
-          "वित्त वर्ष 2027 में: हर व्यक्ति को सालाना अधिकतम 27,000 येन, 16 साल से कम उम्र के हर बच्चे पर 5,000 येन और, तथा कम आय वालों को एकमुश्त 5,000 येन (वित्त मंत्रालय, 25 दिसंबर)। यह नवंबर में संसद में बताए गए लगभग 25,000 येन से 2,000 येन ज़्यादा है। वित्त वर्ष 2029 से पूरी योजना में हर व्यक्ति को लगभग 100,000 येन और हर बच्चे पर लगभग 40,000 येन बताए गए हैं।[43][45]",
+          "कितनी बार, और टैक्स",
+          "वित्त वर्ष 2027 और 2028 में आम तौर पर साल में एक बार। इस पर टैक्स नहीं लगता।[2][3]",
           "decided"
         ],
         [
-          "किसे",
-          "वे लोग जिन्होंने पिछले साल काम करके कमाई की; हर व्यक्ति अलग गिना जाता है। वित्त वर्ष 2027 में वेतन 560,000 से 4.8 मिलियन येन तक (दो आश्रित बच्चों पर 5.54 मिलियन येन तक), और 1.69 से 2.8 मिलियन येन पर पूरी रक़म। दस्तावेज़ के अनुसार लगभग 34 मिलियन लोग, यानी कामगारों का लगभग 60%, और 16 साल से कम उम्र के लगभग 6.5 मिलियन आश्रित बच्चे।[43]",
+          "वित्त वर्ष 2029 से",
+          "प्रति व्यक्ति लगभग 100,000 येन और प्रति बच्चा लगभग 40,000 येन बताया गया है।[43]",
           "decided"
         ],
         [
-          "कैसे",
-          "आप जिस नगरपालिका में रहते हैं, वह आपको प्रमाणित करती है और आपके खाते में पैसे डालती है। अगर आपने सार्वजनिक धन प्राप्ति खाता (kōkin uketori kōza) पंजीकृत किया है, तो सिद्धांततः आवेदन की ज़रूरत नहीं (लगभग 50% लोगों ने पंजीकरण किया है)। इस भुगतान पर टैक्स नहीं लगता और इसे ज़ब्त नहीं किया जा सकता।[1][2][3]",
-          "decided"
+          "पहले भुगतान की तारीख़",
+          "तय नहीं है। 2027 का पतझड़ केवल मीडिया की ख़बर है।[13]",
+          "open"
         ]
       ],
       "openH": "अभी तय नहीं",
@@ -62967,6 +62984,7 @@ module.exports = {
               "4 दिसंबर: ख़बर आई कि वित्त वर्ष 2029 से पूरी योजना में आय की ऊपरी सीमा लगभग 4,800,000 येन होगी, और बच्चों वाले लोगों के लिए बढ़ेगी (दो बच्चों के साथ पहले चरण में 5,600,000 और पूरी योजना में 6,400,000 येन); लगभग 34,000,000 लोग, यानी कामगारों का लगभग 60%, इसके दायरे में होंगे।[31][32]",
               "25 दिसंबर: वित्त मंत्रालय के दस्तावेज़ों में वित्त वर्ष 2027 की सीमाएँ: न्यूनतम 560,000 येन, 1.19 मिलियन से बढ़त, 1.69 मिलियन से पूरी रक़म, 2.8 मिलियन से घटत और ऊपरी सीमा 4.8 मिलियन येन (दो बच्चों पर 5.54 मिलियन येन)।[43]"
             ],
+            "वित्त मंत्रालय के अनुसार वित्त वर्ष 2027 में लगभग 3.4 करोड़ लोग, यानी काम करने वालों का क़रीब 60%, और 16 साल से कम के लगभग 65 लाख आश्रित बच्चे इसके दायरे में आएँगे।[43]",
             "जिन्होंने पिछले साल काम नहीं किया, वे इसमें शामिल नहीं हैं। बीमारी, विकलांगता या देखभाल की ज़िम्मेदारियों के कारण काम न कर सकने वाले लोगों के लिए क्या किया जाए, इस पर वित्त वर्ष 2028 के दौरान विचार करके फ़ैसला होगा। सार्वजनिक सहायता पाने वालों के लिए यह भुगतान आय माना जाता है।[2][3]"
           ]
         ],
@@ -63349,24 +63367,24 @@ module.exports = {
       "answerH": "La respuesta: cuándo, cuánto, quién y cómo",
       "answer": [
         [
-          "Cuándo",
-          "El sistema empieza en abril de 2027 (la ley se aprobó el 14 de diciembre y se promulgó el 18). En los años fiscales 2027 y 2028 se paga, en principio, una vez al año. No se ha fijado la fecha del primer pago; según la prensa sería en otoño de 2027.[3][6][13][42]",
+          "Solicitud",
+          "En principio no hace falta si tienes registrada una cuenta para recibir fondos públicos.[3]",
           "decided"
         ],
         [
-          "Cuánto",
-          "Año fiscal 2027: hasta 27.000 yenes al año por persona, 5.000 más por hijo menor de 16 años y una cantidad fija de 5.000 para ingresos bajos (Ministerio de Finanzas, 25 de diciembre). Son 2.000 más que los cerca de 25.000 citados en noviembre en el Parlamento. El sistema completo desde el año fiscal 2029 se cifra en unos 100.000 yenes por persona y unos 40.000 por hijo.[43][45]",
+          "Frecuencia e impuestos",
+          "Una vez al año, en principio, en los años fiscales 2027 y 2028. No tributa.[2][3]",
           "decided"
         ],
         [
-          "Quién",
-          "Quienes trabajaron y tuvieron ingresos el año anterior, cada persona por separado. En el año fiscal 2027, salarios de 560.000 a 4,8 millones de yenes (5,54 millones con dos hijos a cargo), íntegro de 1,69 a 2,8 millones. El ministerio calcula unos 34 millones de personas, cerca del 60% de quienes trabajan, más unos 6,5 millones de menores de 16 años a cargo.[43]",
+          "Desde el año fiscal 2029",
+          "Se cifra en unos 100.000 yenes por persona y 40.000 por hijo.[43]",
           "decided"
         ],
         [
-          "Cómo",
-          "El municipio donde vives reconoce el derecho y paga en tu cuenta. Si has registrado una cuenta para recibir fondos públicos (kōkin uketori kōza), en principio no hace falta solicitarlo (la ha registrado alrededor del 50% de la población). El pago no tributa y no se puede embargar.[1][2][3]",
-          "decided"
+          "Fecha del primer pago",
+          "Sin fijar. Otoño de 2027 solo aparece en la prensa.[13]",
+          "open"
         ]
       ],
       "openH": "Lo que aún no está decidido",
@@ -63420,6 +63438,7 @@ module.exports = {
               "4 de diciembre: para el sistema completo desde el año fiscal 2029 se informó de un tope de ingresos de unos 4,8 millones de yenes, más alto para quien tiene hijos a cargo (con dos hijos, 5,6 millones en la primera etapa y 6,4 millones en el sistema completo), y de unos 34 millones de perceptores, alrededor del 60% de quienes trabajan.[31][32]",
               "25 de diciembre: los documentos del Ministerio de Finanzas muestran los umbrales del año fiscal 2027: mínimo de 560.000 yenes, subida desde 1,19 millones, importe íntegro desde 1,69 millones, reducción desde 2,8 millones y tope de 4,8 millones (5,54 millones con dos hijos).[43]"
             ],
+            "Para el año fiscal 2027 el ministerio calcula unos 34 millones de personas, cerca del 60% de quienes trabajan, más unos 6,5 millones de menores de 16 años a cargo.[43]",
             "Quien no trabajó el año anterior no está incluido. La respuesta para quienes no pueden trabajar por enfermedad, discapacidad o cuidados se estudiará y decidirá durante el año fiscal 2028. Para quienes reciben la asistencia pública, el pago cuenta como ingreso.[2][3]"
           ]
         ],
@@ -63802,24 +63821,24 @@ module.exports = {
       "answerH": "Die Antwort: wann, wie viel, wer und wie",
       "answer": [
         [
-          "Wann",
-          "Das System startet im April 2027 (das Gesetz wurde am 14. Dezember verabschiedet und am 18. Dezember verkündet). In den Fiskaljahren 2027 und 2028 wird grundsätzlich einmal im Jahr gezahlt. Der Termin der ersten Zahlung steht nicht fest; berichtet wird der Herbst 2027.[3][6][13][42]",
+          "Antrag",
+          "Grundsätzlich nicht nötig, wenn ein Konto für öffentliche Zahlungen registriert ist.[3]",
           "decided"
         ],
         [
-          "Wie viel",
-          "Fiskaljahr 2027: bis zu 27.000 Yen pro Person und Jahr, 5.000 Yen mehr pro Kind unter 16 und ein Festbetrag von 5.000 Yen bei niedrigem Einkommen (Finanzministerium, 25. Dezember). Das sind 2.000 Yen mehr als die im November im Parlament genannten etwa 25.000. Das volle System ab dem Fiskaljahr 2029 wird mit etwa 100.000 Yen pro Person und etwa 40.000 pro Kind angegeben.[43][45]",
+          "Häufigkeit und Steuer",
+          "In den Fiskaljahren 2027 und 2028 grundsätzlich einmal im Jahr, steuerfrei.[2][3]",
           "decided"
         ],
         [
-          "Wer",
-          "Wer im Vorjahr gearbeitet und verdient hat, jede Person für sich. Im Fiskaljahr 2027 sind das Gehälter von 560.000 bis 4,8 Millionen Yen (5,54 Millionen mit zwei unterhaltenen Kindern), voll von 1,69 bis 2,8 Millionen. Das Ministerium rechnet mit etwa 34 Millionen Menschen, rund 60 % der Erwerbstätigen, und etwa 6,5 Millionen unterhaltenen Kindern unter 16.[43]",
+          "Ab Fiskaljahr 2029",
+          "Angegeben sind etwa 100.000 Yen pro Person und 40.000 pro Kind.[43]",
           "decided"
         ],
         [
-          "Wie",
-          "Die Wohngemeinde stellt die Berechtigung fest und überweist auf Ihr Konto. Wer ein Konto für öffentliche Zahlungen (kōkin uketori kōza) registriert hat, muss grundsätzlich keinen Antrag stellen (etwa 50 % haben eines registriert). Die Zahlung ist steuerfrei und unpfändbar.[1][2][3]",
-          "decided"
+          "Erster Zahltag",
+          "Steht nicht fest. Den Herbst 2027 nennt nur die Presse.[13]",
+          "open"
         ]
       ],
       "openH": "Noch nicht entschieden",
@@ -63873,6 +63892,7 @@ module.exports = {
               "4. Dezember: Für das volle System ab dem Fiskaljahr 2029 wurde eine Einkommensobergrenze von etwa 4,8 Millionen Yen gemeldet, höher für Menschen mit unterhaltsberechtigten Kindern (mit zwei Kindern 5,6 Millionen in der ersten Phase und 6,4 Millionen im vollen System), und etwa 34 Millionen Empfänger, rund 60 % der Erwerbstätigen.[31][32]",
               "25. Dezember: Die Unterlagen des Finanzministeriums zeigen die Grenzen für das Fiskaljahr 2027: Untergrenze 560.000 Yen, Anstieg ab 1,19 Millionen, voller Betrag ab 1,69 Millionen, Abschmelzung ab 2,8 Millionen und Obergrenze 4,8 Millionen (5,54 Millionen mit zwei Kindern).[43]"
             ],
+            "Für das Fiskaljahr 2027 rechnet das Ministerium mit etwa 34 Millionen Menschen, rund 60 % der Erwerbstätigen, und etwa 6,5 Millionen unterhaltenen Kindern unter 16.[43]",
             "Wer im Vorjahr nicht gearbeitet hat, ist nicht erfasst. Eine Lösung für Menschen, die wegen Krankheit, Behinderung oder Pflegeaufgaben nicht arbeiten können, soll im Fiskaljahr 2028 geprüft und entschieden werden. Bei Bezug von Sozialhilfe wird die Zahlung als Einkommen angerechnet.[2][3]"
           ]
         ],
@@ -64255,24 +64275,24 @@ module.exports = {
       "answerH": "الجواب: متى، وكم، ومن، وكيف",
       "answer": [
         [
-          "متى",
-          "يبدأ النظام في أبريل 2027 (أُقرّ القانون في 14 ديسمبر وصدر في 18 ديسمبر). وفي السنتين الماليتين 2027 و2028 تُصرف الدفعة مرة واحدة في السنة من حيث المبدأ. ولم يُحدَّد موعد الدفعة الأولى، وأفادت تقارير بأنها في خريف 2027.[3][6][13][42]",
+          "الطلب",
+          "لا حاجة إليه من حيث المبدأ إذا سجّلت حسابًا لاستلام الأموال العامة.[3]",
           "decided"
         ],
         [
-          "كم",
-          "السنة المالية 2027: حتى 27,000 ين سنويًا للفرد، و5,000 ين إضافية لكل طفل دون 16 عامًا، ومبلغ ثابت قدره 5,000 ين لذوي الدخل المنخفض (وزارة المالية، 25 ديسمبر). وهذا أعلى بمقدار 2,000 ين من نحو 25,000 ين ذُكرت في البرلمان في نوفمبر. ويُقدَّر النظام الكامل من السنة المالية 2029 بنحو 100,000 ين للفرد ونحو 40,000 ين لكل طفل.[43][45]",
+          "عدد المرات والضريبة",
+          "مرة في السنة من حيث المبدأ في السنتين الماليتين 2027 و2028، ومن دون ضريبة.[2][3]",
           "decided"
         ],
         [
-          "من",
-          "من عمل وكسب دخلًا في السنة السابقة، كل فرد على حدة. في السنة المالية 2027 تشمل الرواتب من 560,000 إلى 4.8 ملايين ين (5.54 ملايين مع طفلين معالين)، وكاملة من 1.69 إلى 2.8 مليون ين. وتقدّر الوزارة العدد بنحو 34 مليون شخص، أي نحو 60% من العاملين، إضافة إلى نحو 6.5 ملايين طفل معال دون 16 عامًا.[43]",
+          "من السنة المالية 2029",
+          "يُقدَّر بنحو 100,000 ين للفرد و40,000 ين لكل طفل.[43]",
           "decided"
         ],
         [
-          "كيف",
-          "تعتمد البلدية التي تسكن فيها أهليتك وتحوّل المبلغ إلى حسابك. وإذا سجّلت حسابًا لاستلام الأموال العامة فلا حاجة إلى طلب من حيث المبدأ (سجّل نحو 50% من الناس). الدفعة معفاة من الضريبة ولا يجوز الحجز عليها.[1][2][3]",
-          "decided"
+          "موعد الدفعة الأولى",
+          "لم يُحدَّد. خريف 2027 ورد في الصحافة فقط.[13]",
+          "open"
         ]
       ],
       "openH": "ما لم يُحسم بعد",
@@ -64326,6 +64346,7 @@ module.exports = {
               "4 ديسمبر: أفادت التقارير بأن الحد الأعلى للدخل في النظام الكامل ابتداءً من السنة المالية 2029 سيكون نحو 4.8 مليون ين، ويرتفع لمن يعولون أطفالًا (مع طفلين 5.6 مليون في المرحلة الأولى و6.4 مليون في النظام الكامل)، وأن المستفيدين نحو 34 مليون شخص، أي نحو 60% من العاملين.[31][32]",
               "25 ديسمبر: تعرض وثائق وزارة المالية حدود السنة المالية 2027: حد أدنى قدره 560,000 ين، وارتفاع من 1.19 مليون، والمبلغ الكامل من 1.69 مليون، وانخفاض من 2.8 مليون، وسقف قدره 4.8 ملايين ين (5.54 ملايين مع طفلين).[43]"
             ],
+            "تقدّر الوزارة المشمولين في السنة المالية 2027 بنحو 34 مليون شخص، أي نحو 60% من العاملين، إضافة إلى نحو 6.5 ملايين طفل معال دون 16 عامًا.[43]",
             "لا تشمل الدفعة من لم يعملوا في العام السابق. وستُدرس استجابة لمن لا يستطيعون العمل بسبب المرض أو الإعاقة أو واجبات الرعاية، ويُبتّ فيها خلال السنة المالية 2028. ولمن يتلقون المساعدة العامة، تُحتسب الدفعة دخلًا.[2][3]"
           ]
         ],
@@ -65246,24 +65267,24 @@ module.exports = {
       "answerH": "答え：いま、給付金はある？",
       "answer": [
         [
-          "一律の給付金は？",
-          "ありません。2026年12月25日の時点で、国民全員に一律に配る国の現金給付は決まっていません。同じ日に閣議決定された2027年度予算案の「予算のポイント」にも載っていません。2025年に掲げられた1人2万円の給付は、2025年10月20日の自民党と日本維新の会の連立合意で「行わない」とされました。[17][46]",
+          "いま実施中",
+          "電気・都市ガス代とガソリンの補助、年末調整での所得税の減税。[11][12][13][19]",
+          "running"
+        ],
+        [
+          "現金の給付",
+          "いまは市区町村ごとの給付が中心です。[11]",
+          "running"
+        ],
+        [
+          "申請",
+          "値引き・補助・減税は不要。市区町村の給付は、期限つきの申請が必要な場合があります。[15][21]",
+          "running"
+        ],
+        [
+          "まだ未定",
+          "支援金の正式な金額を決める政令と、最初の振込日。[1][48]",
           "none"
-        ],
-        [
-          "いま実施中のものは？",
-          "電気・都市ガス代の値引き（2026年12月使用分から、申請不要）、ガソリン・軽油などの補助、2026年12月の年末調整での所得税の減税（首相は納税者1人あたり3万〜6万円と説明）です。現金の給付は、国の交付金を使った市区町村ごとの給付が中心です。[11][12][13][19]",
-          "running"
-        ],
-        [
-          "次の国の給付は？",
-          "就業者負担軽減支援金です。2027年度は1人あたり年最大2万7,000円、16歳未満の子ども1人につき5,000円の加算です（12月25日の財務省資料）。年収169万〜280万円なら満額。法律は12月14日に成立し、制度は2027年4月に始まります。正式な金額は政令で決まります。[46][7][1]",
-          "bill"
-        ],
-        [
-          "申請は必要？",
-          "電気・ガス代の値引き、ガソリンの補助、年末調整の減税は申請不要です。市区町村の給付は、口座がわかる世帯には申請なしで振り込み、それ以外は申請が必要という形が多く、期限があります（例：熊本県八代市は12月28日消印有効）。[11][15][21]",
-          "running"
         ]
       ],
       "legend": "：このページの札の意味です。",
@@ -65685,24 +65706,24 @@ module.exports = {
       "answerH": "The answer: is there a payment now?",
       "answer": [
         [
-          "A payment for everyone?",
-          "No. As of 25 December 2026 no national cash payment to every resident has been decided, and the Finance Ministry’s overview of the fiscal 2027 budget proposal, approved that day, lists none. The ¥20,000-per-person payment promised in 2025 was dropped in the coalition agreement between the LDP and Nippon Ishin no Kai of 20 October 2025, which says it “will not be carried out”.[17][46]",
+          "Running now",
+          "Discounts on electricity, city gas and petrol, and an income tax cut in the year-end adjustment.[11][12][13][19]",
+          "running"
+        ],
+        [
+          "Cash payments",
+          "For now, mainly from municipalities.[11]",
+          "running"
+        ],
+        [
+          "Applying",
+          "Not needed for the discounts or the tax cut. Some municipal payments need an application by a deadline.[15][21]",
+          "running"
+        ],
+        [
+          "Still open",
+          "The Cabinet order that formally sets the relief payment, and its first payment date.[1][48]",
           "none"
-        ],
-        [
-          "What is running now?",
-          "A discount on electricity and city gas bills (from December 2026 usage, no application), a subsidy on petrol, diesel and other fuels, and an income tax cut settled in the December 2026 year-end adjustment (¥30,000 to ¥60,000 per taxpayer, as the Prime Minister put it). Cash payments come mainly from municipalities, funded by a national grant.[11][12][13][19]",
-          "running"
-        ],
-        [
-          "The next national payment?",
-          "The Worker Burden Relief Payment. For fiscal 2027 it is up to ¥27,000 a year per person, plus ¥5,000 per child under 16 (Finance Ministry, 25 December), in full for salaries of ¥1.69 million to ¥2.8 million. The law passed on 14 December and the scheme starts in April 2027. The amounts are formally set by Cabinet order.[46][7][1]",
-          "bill"
-        ],
-        [
-          "Do I need to apply?",
-          "Not for the power and gas discount, the fuel subsidy or the year-end tax cut. Municipal payments often go without an application to households whose account the city already has, while others must apply by a deadline (Yatsushiro, Kumamoto: postmarked by 28 December).[11][15][21]",
-          "running"
         ]
       ],
       "legend": ": what the labels on this page mean.",
@@ -66124,24 +66145,24 @@ module.exports = {
       "answerH": "答案：现在有给付金吗？",
       "answer": [
         [
-          "有全民统一给付吗？",
-          "没有。截至2026年12月25日，向全体国民统一发放的国家现金给付并未决定，当天内阁通过的2027财年预算案概要中也没有。2025年提出的每人2万日元给付，在2025年10月20日自民党与日本维新会的联合执政协议中被写明“不实施”。[17][46]",
+          "现在实施中",
+          "电费、城市燃气费和汽油的补贴，以及年末调整中的所得税减税。[11][12][13][19]",
+          "running"
+        ],
+        [
+          "现金给付",
+          "目前主要由各市区町村发放。[11]",
+          "running"
+        ],
+        [
+          "申请",
+          "减免、补贴和减税无需申请。市区町村的给付有时需在期限内申请。[15][21]",
+          "running"
+        ],
+        [
+          "尚未决定",
+          "正式决定支援金金额的政令，以及首次到账日。[1][48]",
           "none"
-        ],
-        [
-          "现在实施中的有哪些？",
-          "电费和城市燃气费减免（自2026年12月用量起，无需申请）、汽油和柴油等燃料补贴，以及2026年12月年末调整中结算的所得税减税（首相称每位纳税人3万至6万日元）。现金给付主要是各市区町村利用国家交付金发放的给付。[11][12][13][19]",
-          "running"
-        ],
-        [
-          "下一项国家给付是什么？",
-          "就业者负担减轻支援金。2027财年每人每年最多2万7,000日元，每名未满16岁的孩子加5,000日元（12月25日财务省资料）；年收入169万至280万日元可领满额。法律于12月14日成立，制度2027年4月开始。正式金额由政令决定。[46][7][1]",
-          "bill"
-        ],
-        [
-          "需要申请吗？",
-          "电费燃气费减免、燃料补贴和年末调整减税都不需要申请。市区町村的给付多为：已掌握账户的家庭无需申请即可到账，其余需要在期限内申请（例如熊本县八代市以12月28日邮戳为准）。[11][15][21]",
-          "running"
         ]
       ],
       "legend": "：本页标签的含义。",
@@ -66563,24 +66584,24 @@ module.exports = {
       "answerH": "जवाब: क्या अभी कोई भुगतान है?",
       "answer": [
         [
-          "सबको एक जैसा भुगतान?",
-          "नहीं। 25 दिसंबर 2026 तक हर निवासी को राष्ट्रीय नकद भुगतान देने का कोई फ़ैसला नहीं हुआ है, और उसी दिन मंज़ूर वित्त वर्ष 2027 के बजट प्रस्ताव के सार में भी ऐसा कुछ नहीं है। 2025 में वादा किया गया प्रति व्यक्ति 20,000 येन का भुगतान 20 अक्टूबर 2025 के एलडीपी और निप्पॉन इशिन नो काई के गठबंधन समझौते में छोड़ दिया गया, जिसमें लिखा है कि यह “नहीं किया जाएगा”।[17][46]",
+          "अभी लागू",
+          "बिजली, शहरी गैस और पेट्रोल पर छूट, और साल के अंत के समायोजन में आयकर में कटौती।[11][12][13][19]",
+          "running"
+        ],
+        [
+          "नकद भुगतान",
+          "अभी ज़्यादातर नगरपालिकाएँ देती हैं।[11]",
+          "running"
+        ],
+        [
+          "आवेदन",
+          "छूट और टैक्स कटौती के लिए ज़रूरी नहीं। नगरपालिका के कुछ भुगतानों के लिए समय-सीमा में आवेदन करना होता है।[15][21]",
+          "running"
+        ],
+        [
+          "अभी तय नहीं",
+          "राहत भुगतान की रक़म औपचारिक रूप से तय करने वाला कैबिनेट आदेश, और पहले भुगतान की तारीख़।[1][48]",
           "none"
-        ],
-        [
-          "अभी क्या लागू है?",
-          "बिजली और शहरी गैस के बिलों पर छूट (दिसंबर 2026 की खपत से, आवेदन की ज़रूरत नहीं), पेट्रोल, डीज़ल और दूसरे ईंधनों पर सब्सिडी, और दिसंबर 2026 के साल के अंत के समायोजन में आयकर कटौती (प्रधानमंत्री के अनुसार हर करदाता के लिए 30,000 से 60,000 येन)। नकद भुगतान मुख्य रूप से नगरपालिकाएँ राष्ट्रीय अनुदान से देती हैं।[11][12][13][19]",
-          "running"
-        ],
-        [
-          "अगला राष्ट्रीय भुगतान?",
-          "वर्कर बर्डन रिलीफ़ पेमेंट। वित्त वर्ष 2027 में हर व्यक्ति को सालाना अधिकतम 27,000 येन और 16 साल से कम उम्र के हर बच्चे पर 5,000 येन (वित्त मंत्रालय, 25 दिसंबर); 1.69 से 2.8 मिलियन येन के वेतन पर पूरी रक़म। क़ानून 14 दिसंबर को पारित हुआ और योजना अप्रैल 2027 में शुरू होगी। रक़म औपचारिक रूप से मंत्रिमंडल के आदेश से तय होगी।[46][7][1]",
-          "bill"
-        ],
-        [
-          "क्या आवेदन करना होगा?",
-          "बिजली-गैस छूट, ईंधन सब्सिडी और साल के अंत की कर कटौती के लिए नहीं। नगरपालिकाओं के भुगतान अक्सर उन परिवारों को बिना आवेदन मिल जाते हैं जिनका खाता शहर के पास है, बाक़ी को तय तारीख़ तक आवेदन करना होता है (यात्सुशिरो, कुमामोतो: 28 दिसंबर की डाक मुहर तक)।[11][15][21]",
-          "running"
         ]
       ],
       "legend": ": इस पेज के लेबल का मतलब।",
@@ -67002,24 +67023,24 @@ module.exports = {
       "answerH": "La respuesta: ¿hay algún pago ahora?",
       "answer": [
         [
-          "¿Un pago para todos?",
-          "No. A 25 de diciembre de 2026 no se ha decidido ningún pago estatal en efectivo para todos los residentes, y el resumen del presupuesto del año fiscal 2027, aprobado ese día, no recoge ninguno. El pago de 20.000 yenes por persona prometido en 2025 se descartó en el acuerdo de coalición entre el PLD y Nippon Ishin no Kai del 20 de octubre de 2025, que dice que «no se llevará a cabo».[17][46]",
+          "En vigor",
+          "Descuentos en la luz, el gas ciudad y la gasolina, y una rebaja del impuesto sobre la renta en el ajuste de fin de año.[11][12][13][19]",
+          "running"
+        ],
+        [
+          "Pagos en efectivo",
+          "Por ahora los hacen sobre todo los municipios.[11]",
+          "running"
+        ],
+        [
+          "Solicitud",
+          "No para los descuentos ni la rebaja fiscal. Algunos pagos municipales hay que pedirlos dentro de un plazo.[15][21]",
+          "running"
+        ],
+        [
+          "Sin decidir",
+          "El decreto que fija formalmente el pago de alivio y la fecha del primer pago.[1][48]",
           "none"
-        ],
-        [
-          "¿Qué está en vigor?",
-          "Un descuento en las facturas de electricidad y gas ciudad (desde el consumo de diciembre de 2026, sin solicitud), un subsidio a la gasolina, el gasóleo y otros combustibles y una rebaja del impuesto sobre la renta en el ajuste de fin de año de diciembre de 2026 (de 30.000 a 60.000 yenes por contribuyente, según la primera ministra). Los pagos en efectivo los hacen sobre todo los municipios con una subvención estatal.[11][12][13][19]",
-          "running"
-        ],
-        [
-          "¿El próximo pago estatal?",
-          "El pago de alivio de cargas para trabajadores. En el año fiscal 2027 es de hasta 27.000 yenes al año por persona, más 5.000 por hijo menor de 16 años (Ministerio de Finanzas, 25 de diciembre), íntegro con salarios de 1,69 a 2,8 millones. La ley se aprobó el 14 de diciembre y el sistema empieza en abril de 2027. El importe se fija formalmente por decreto.[46][7][1]",
-          "bill"
-        ],
-        [
-          "¿Hay que solicitarlo?",
-          "No para el descuento de luz y gas, el subsidio a los combustibles ni la rebaja fiscal de fin de año. Los pagos municipales suelen llegar sin solicitud a los hogares cuya cuenta ya conoce el ayuntamiento, y el resto debe pedirlos antes de un plazo (Yatsushiro, Kumamoto: matasellos del 28 de diciembre).[11][15][21]",
-          "running"
         ]
       ],
       "legend": ": qué significan las etiquetas de esta página.",
@@ -67441,24 +67462,24 @@ module.exports = {
       "answerH": "Die Antwort: Gibt es jetzt eine Zahlung?",
       "answer": [
         [
-          "Eine Zahlung für alle?",
-          "Nein. Stand 25. Dezember 2026 ist keine staatliche Geldzahlung an alle Einwohner beschlossen, und auch die Übersicht zum an diesem Tag beschlossenen Haushaltsentwurf 2027 enthält keine. Die 2025 versprochene Zahlung von 20.000 Yen pro Person wurde im Koalitionsvertrag von LDP und Nippon Ishin no Kai vom 20. Oktober 2025 gestrichen: Sie „wird nicht durchgeführt“.[17][46]",
+          "Läuft gerade",
+          "Rabatte auf Strom, Stadtgas und Benzin und eine Einkommensteuersenkung im Jahresausgleich.[11][12][13][19]",
+          "running"
+        ],
+        [
+          "Geldzahlungen",
+          "Derzeit vor allem von den Gemeinden.[11]",
+          "running"
+        ],
+        [
+          "Antrag",
+          "Für Rabatte und Steuersenkung nicht nötig. Manche Zahlungen der Gemeinden müssen fristgerecht beantragt werden.[15][21]",
+          "running"
+        ],
+        [
+          "Noch offen",
+          "Die Verordnung, die die Entlastungszahlung förmlich festlegt, und der erste Zahltag.[1][48]",
           "none"
-        ],
-        [
-          "Was läuft gerade?",
-          "Ein Rabatt auf Strom- und Stadtgasrechnungen (ab dem Verbrauch im Dezember 2026, ohne Antrag), ein Zuschuss auf Benzin, Diesel und andere Kraftstoffe und eine Einkommensteuersenkung im Jahresausgleich im Dezember 2026 (laut Premierministerin 30.000 bis 60.000 Yen pro Steuerzahler). Geld zahlen vor allem die Gemeinden aus einem staatlichen Zuschuss.[11][12][13][19]",
-          "running"
-        ],
-        [
-          "Die nächste staatliche Zahlung?",
-          "Die Entlastungszahlung für Erwerbstätige. Im Fiskaljahr 2027 sind es bis zu 27.000 Yen pro Person und Jahr plus 5.000 Yen pro Kind unter 16 (Finanzministerium, 25. Dezember), voll bei Gehältern von 1,69 bis 2,8 Millionen. Das Gesetz wurde am 14. Dezember verabschiedet, das System startet im April 2027. Förmlich legt eine Kabinettsverordnung die Beträge fest.[46][7][1]",
-          "bill"
-        ],
-        [
-          "Muss ich einen Antrag stellen?",
-          "Nicht für den Strom- und Gasrabatt, den Kraftstoffzuschuss oder die Steuersenkung im Jahresausgleich. Gemeinden zahlen oft ohne Antrag an Haushalte, deren Konto sie kennen; die übrigen müssen fristgerecht beantragen (Yatsushiro, Kumamoto: Poststempel bis 28. Dezember).[11][15][21]",
-          "running"
         ]
       ],
       "legend": ": was die Markierungen auf dieser Seite bedeuten.",
@@ -67880,24 +67901,24 @@ module.exports = {
       "answerH": "الجواب: هل هناك دفعة الآن؟",
       "answer": [
         [
-          "دفعة للجميع؟",
-          "لا. حتى 25 ديسمبر 2026 لم يُتخذ قرار بأي دفعة نقدية حكومية لكل السكان، ولا يرد شيء منها في ملخص مشروع ميزانية السنة المالية 2027 الذي أُقر في ذلك اليوم. والدفعة الموعودة في 2025 بقيمة 20,000 ين للفرد أُلغيت في اتفاق الائتلاف بين الحزب الليبرالي الديمقراطي وحزب نيبون إيشين في 20 أكتوبر 2025، الذي ينص على أنها «لن تُنفَّذ».[17][46]",
+          "المطبَّق الآن",
+          "خصومات على الكهرباء وغاز المدن والبنزين، وخفض لضريبة الدخل في تسوية آخر العام.[11][12][13][19]",
+          "running"
+        ],
+        [
+          "المدفوعات النقدية",
+          "تصرفها حاليًا البلديات أساسًا.[11]",
+          "running"
+        ],
+        [
+          "الطلب",
+          "غير لازم للخصومات وخفض الضريبة. وبعض مدفوعات البلديات تتطلب طلبًا قبل موعد محدد.[15][21]",
+          "running"
+        ],
+        [
+          "لم يُحسم بعد",
+          "المرسوم الذي يحدد رسميًا مبلغ دفعة التخفيف، وموعد أول دفعة.[1][48]",
           "none"
-        ],
-        [
-          "ما المطبَّق الآن؟",
-          "خصم على فواتير الكهرباء وغاز المدن (من استهلاك ديسمبر 2026، دون طلب)، ودعم للبنزين والديزل وأنواع وقود أخرى، وخفض لضريبة الدخل في تسوية آخر العام في ديسمبر 2026 (من 30,000 إلى 60,000 ين لكل دافع ضرائب بحسب رئيسة الوزراء). أما المدفوعات النقدية فتصرفها البلديات أساسًا من منحة حكومية.[11][12][13][19]",
-          "running"
-        ],
-        [
-          "الدفعة الحكومية القادمة؟",
-          "دفعة تخفيف العبء عن العاملين. في السنة المالية 2027 تبلغ حتى 27,000 ين سنويًا للفرد، مع 5,000 ين لكل طفل دون 16 عامًا (وزارة المالية، 25 ديسمبر)، وكاملة للرواتب من 1.69 إلى 2.8 مليون ين. أُقر القانون في 14 ديسمبر ويبدأ النظام في أبريل 2027. وتُحدَّد المبالغ رسميًا بمرسوم حكومي.[46][7][1]",
-          "bill"
-        ],
-        [
-          "هل يلزم تقديم طلب؟",
-          "لا لخصم الكهرباء والغاز ولا لدعم الوقود ولا لخفض الضريبة في آخر العام. وكثيرًا ما تصرف البلديات دون طلب للأسر التي تعرف حساباتها، بينما يتعين على الباقين التقدّم قبل موعد محدد (ياتسوشيرو في كوماموتو: بختم بريد حتى 28 ديسمبر).[11][15][21]",
-          "running"
         ]
       ],
       "legend": ": معنى العلامات في هذه الصفحة.",

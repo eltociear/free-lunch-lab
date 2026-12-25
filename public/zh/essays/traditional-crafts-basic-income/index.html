@@ -277,6 +277,7 @@
 @font-face{font-family:"Noto Sans SC";font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/noto-sans-sc-900-zh-5b65b9ef99.woff2) format("woff2");unicode-range:U+5076,U+517b-517c,U+5316,U+56f4,U+629a,U+7f34,U+8303,U+8fa9}
 @font-face{font-family:"Noto Sans SC";font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/noto-sans-sc-900-zh-8f5fc341d5.woff2) format("woff2");unicode-range:U+4e66,U+5343,U+538b-539f,U+53bf,U+542b,U+57ce,U+5ddd,U+67f1,U+6b62,U+7591,U+7b80,U+843d,U+8bdd,U+8d28,U+9074,U+9551,U+9655-9662}
 @font-face{font-family:"Noto Sans SC";font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/noto-sans-sc-900-zh-4332962de1.woff2) format("woff2");unicode-range:U+51b3,U+8a00}
+@font-face{font-family:"Noto Sans SC";font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/noto-sans-sc-900-zh-af4fd1bf4b.woff2) format("woff2");unicode-range:U+80cc}
 @font-face{font-family:"Dela Gothic One";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/dela-gothic-one-400-zh-7bae6950fd.woff2) format("woff2");unicode-range:U+41-4d,U+4f-62,U+67-11e}
 @font-face{font-family:"Dela Gothic One";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/dela-gothic-one-400-zh-db092fbc2a.woff2) format("woff2");unicode-range:U+65}
 @font-face{font-family:"Dela Gothic One";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/dela-gothic-one-400-zh-11be7147c8.woff2) format("woff2");unicode-range:U+4e}
@@ -862,7 +863,8 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 /* 団体ページ: お金のカードと区別するため、色の帯やボタンのない落ち着いた行で並べる */
 .orgs{max-width:820px;margin-inline:auto}
 .orgs-head{padding-block:24px 8px;display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
-.orgs-head h1{font-size:clamp(1.6rem,5vw,2.4rem)}
+.nb{white-space:nowrap}
+.orgs-head h1{font-family:var(--f-body);font-weight:700;font-size:clamp(1.5rem,4.6vw,2.2rem);line-height:1.4}
 .orgs-intro{color:var(--muted);max-width:44em}
 .org-toc{display:flex;flex-wrap:wrap;gap:6px}
 .org-toc a{font-size:.8125rem;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:2px 14px;min-height:44px;display:inline-flex;align-items:center;background:var(--surface)}
@@ -1292,7 +1294,7 @@ html[lang="zh-Hans"] .qz-t,html[lang="hi"] .qz-t,html[lang="ar"] .qz-t{font-weig
 <nav class="crumbs" aria-label="面包屑导航"><ol><li><a href="/zh/">Free Lunch Lab（免费午餐研究所）</a></li><li><a href="/zh/essays/">随笔</a></li><li aria-current="page">月薪12万日元的招聘与每月7万日元的基本收入：日本传统工艺为何留不住手艺人</li></ol></nav>
 <main class="essay has-toc">
 <article class="es-main">
-<header class="orgs-head"><p class="eyebrow">随笔</p><h1>月薪12万日元的招聘与每月7万日元的基本收入：日本传统工艺为何留不住手艺人</h1><p class="byline">作者：Free Lunch Lab · <time datetime="2026-11-24">发布 2026年11月24日</time> · <span class="es-read">阅读约需 5 分钟</span></p>
+<header class="orgs-head"><p class="eyebrow">随笔</p><h1>月薪<span class="nb">12万日元</span>的招聘与每月<span class="nb">7万日元</span>的基本收入：日本传统工艺为何留不住手艺人</h1><p class="byline">作者：Free Lunch Lab · <time datetime="2026-11-24">发布 2026年11月24日</time> · <span class="es-read">阅读约需 5 分钟</span></p>
 <div class="shr shr-top"><a class="btn shr-o" href="https://x.com/intent/post?text=%E6%9C%88%E8%96%AA12%E4%B8%87%E6%97%A5%E5%85%83%E7%9A%84%E6%8B%9B%E8%81%98%E4%B8%8E%E6%AF%8F%E6%9C%887%E4%B8%87%E6%97%A5%E5%85%83%E7%9A%84%E5%9F%BA%E6%9C%AC%E6%94%B6%E5%85%A5%EF%BC%9A%E6%97%A5%E6%9C%AC%E4%BC%A0%E7%BB%9F%E5%B7%A5%E8%89%BA%E4%B8%BA%E4%BD%95%E7%95%99%E4%B8%8D%E4%BD%8F%E6%89%8B%E8%89%BA%E4%BA%BA%0Ahttps%3A%2F%2Fneteru-nyukin.eltociear.workers.dev%2Fzh%2Fessays%2Ftraditional-crafts-basic-income%2F%3Fs%3Dx%20%23%E5%9F%BA%E6%9C%AC%E6%94%B6%E5%85%A5" target="_blank" rel="noopener"><svg class="xicon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>分享到 X</span></a><button class="btn shr-o" type="button" data-copy="https://neteru-nyukin.eltociear.workers.dev/zh/essays/traditional-crafts-basic-income/?s=copy">复制链接</button><button class="btn shr-o" type="button" data-native="https://neteru-nyukin.eltociear.workers.dev/zh/essays/traditional-crafts-basic-income/?s=native" data-text="月薪12万日元的招聘与每月7万日元的基本收入：日本传统工艺为何留不住手艺人 #基本收入" hidden>分享</button></div></header>
 <details class="es-toc-m"><summary>目录</summary><ol><li><a href="#s1">只剩峰值的六分之一</a></li><li><a href="#s2">留下来的是谁</a></li><li><a href="#s3">12万日元与最低工资</a></li><li><a href="#s4">加上基本收入会怎样</a></li><li><a href="#s5">国家目前在工艺上花多少钱</a></li><li><a href="#s6">爱尔兰：每周给艺术家325欧元</a></li><li><a href="#s7">数据无法告诉我们的</a></li></ol></details><div class="essay-body"><p>2026年11月，一条在X上被浏览约200万次的帖子，为一种常见的抱怨给出了具体数字。在工坊相继倒闭、“应当拯救日本传统工艺”的呼声中，一位工艺学校的毕业生写道：学校收到的招聘几乎都是税前月薪约12万日元，靠这点钱根本无法生活。本文不打算核实这条帖子，而是梳理官方数据：日本传统工艺有多少从业者、他们多大年纪、12万日元与最低工资及其他工资相比如何、国家花了多少钱、每月1万日元或7万日元的基本收入能增加多少，以及爱尔兰每周发给艺术家325欧元后发现了什么。</p>
 <h2 id="s1">只剩峰值的六分之一</h2>

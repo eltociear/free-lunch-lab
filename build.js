@@ -975,7 +975,7 @@ function hatenaLink(head, url, compact) {
 function shareRow(lang, head, url, { compact = false, label = '', id = '', mk = null } = {}) {
   const L = T[lang], u = k => (mk ? mk(k) : url), x = xShare(head, u('x'), lang);
   const native = `${x.head} ${x.tag}`;
-  return `<div class="shr${compact ? ' shr-top' : ''}"${id ? ` id="${id}"` : ''}>${label ? `<p class="shr-h">${esc(label)}</p>` : ''}<a class="btn ${compact ? 'shr-o' : 'shr-x'}" href="${esc(x.intent)}" target="_blank" rel="noopener">${XSVG}<span>${esc(L.calcShareX)}</span></a>${lang === 'ja' ? hatenaLink(head, url, compact) : ''}<button class="btn shr-o" type="button" data-copy="${esc(u('copy'))}">${esc(L.copyLink)}</button><button class="btn shr-o" type="button" data-native="${esc(u('native'))}" data-text="${esc(native)}" hidden>${esc(L.share)}</button></div>`;
+  return `<div class="shr${compact ? ' shr-top' : ''}"${id ? ` id="${id}"` : ''}>${label ? `<p class="shr-h">${esc(label)}</p>` : ''}<a class="btn ${compact ? 'shr-o' : 'shr-x'}" href="${esc(x.intent)}" target="_blank" rel="noopener">${XSVG}<span>${esc(L.calcShareX)}</span></a>${lang === 'ja' ? `<a class="btn shr-o" href="${esc(`https://social-plugins.line.me/lineit/share?url=${encodeURIComponent(u('line'))}`)}" target="_blank" rel="noopener" aria-label="LINEで送る">${compact ? '' : CH_ICON.line}<span>LINE</span></a>${hatenaLink(head, url, compact)}` : ''}<button class="btn shr-o" type="button" data-copy="${esc(u('copy'))}">${esc(L.copyLink)}</button><button class="btn shr-o" type="button" data-native="${esc(u('native'))}" data-text="${esc(native)}" hidden>${esc(L.share)}</button></div>`;
 }
 // ---- 経路別のシェア（エッセイの終わり・診断の結果）。WhatsApp・LINE・Telegram・X・リンクのコピー。
 // 言語ごとに、その国でリンクが回る経路を先頭（金の主ボタン）に。中国語は WeChat にウェブのシェア URL がないので、コピーを先頭に
@@ -1356,7 +1356,8 @@ const DETAIL_CSS = `
 /* 団体ページ: お金のカードと区別するため、色の帯やボタンのない落ち着いた行で並べる */
 .orgs{max-width:820px;margin-inline:auto}
 .orgs-head{padding-block:24px 8px;display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
-.orgs-head h1{font-size:clamp(1.6rem,5vw,2.4rem)}
+.nb{white-space:nowrap}
+.orgs-head h1{font-family:var(--f-body);font-weight:700;font-size:clamp(1.5rem,4.6vw,2.2rem);line-height:1.4}
 .orgs-intro{color:var(--muted);max-width:44em}
 .org-toc{display:flex;flex-wrap:wrap;gap:6px}
 .org-toc a{font-size:.8125rem;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:2px 14px;min-height:44px;display:inline-flex;align-items:center;background:var(--surface)}
@@ -2066,7 +2067,7 @@ function essayPage(e, lang) {
   const body = `<nav class="crumbs" aria-label="${esc(L.crumbLabel)}"><ol><li><a href="${home}">${esc(L.brandPlain)}</a></li><li><a href="${essaysPath(lang)}">${esc(L.essaysTitle)}</a></li><li aria-current="page">${esc(ttl)}</li></ol></nav>
 <main class="essay${tocSide ? ' has-toc' : ''}">
 <article class="es-main">
-<header class="orgs-head"><p class="eyebrow">${esc(L.ebEssay)}${opKind(lang, e)}</p><h1>${esc(ttl)}</h1><p class="byline">${esc(L.essayBy)} · <time datetime="${e.date}">${esc(L.essayPublished)} ${esc(longDate(e.date, lang))}</time>${e.updated ? ` · <time datetime="${e.updated}">${esc(L.essayUpdated)} ${esc(longDate(e.updated, lang))}</time>` : ''} · <span class="es-read">${esc(essayReadLabel(lang, mins))}</span></p>${e.kind === 'opinion' ? `<p class="es-opnote">${esc(L.essayOpNote)}</p>` : ''}
+<header class="orgs-head"><p class="eyebrow">${esc(L.ebEssay)}${opKind(lang, e)}</p><h1>${h1Html(ttl, lang)}</h1><p class="byline">${esc(L.essayBy)} · <time datetime="${e.date}">${esc(L.essayPublished)} ${esc(longDate(e.date, lang))}</time>${e.updated ? ` · <time datetime="${e.updated}">${esc(L.essayUpdated)} ${esc(longDate(e.updated, lang))}</time>` : ''} · <span class="es-read">${esc(essayReadLabel(lang, mins))}</span></p>${e.kind === 'opinion' ? `<p class="es-opnote">${esc(L.essayOpNote)}</p>` : ''}
 ${shareRow(lang, ttl, url, { compact: true, mk: k => `${url}?s=${k}` })}</header>
 ${tocTop}<div class="essay-body">${blocks}</div>
 ${channelShare(lang, ttl, k => `${url}?s=${k}`, { primary: L.calcShareX, tag: T[lang].calcTag, label: L.essayShare, id: 'share' })}
@@ -2470,8 +2471,10 @@ const NEXT_TOOL = {
   jb: l => [jbPath(l), JB[l].title, JB[l].desc, `guide/${l}/${JB.id}.jpg`],
   hh: l => [hhPath(l), T[l].hhH1, T[l].hhDesc, `hh/${l}/index.jpg`],
 };
-function readNext(lang, keys, from, h = T[lang].rnH, max = 3) {
+function readNext(lang, keys, from, h = T[lang].rnH, max = 3, compact = false) {
   const items = [...new Set(keys)].slice(0, max).map(k => { if (NEXT_TOOL[k]) return [k, ...NEXT_TOOL[k](lang)]; const e = ESSAYS.find(x => x.id === k); if (!e) throw new Error(`readNext ${from}: ${k}`); return [k, essayPath(lang, e), e.title[lang] || e.title.en, e.desc[lang] || e.desc.en, `essay/${lang}/${e.id}.jpg`]; });
+  // compact: 長いガイドでは題名だけの行にする（画像と説明は省く）
+  if (compact) return `<section class="es-rel rn-c" aria-labelledby="rn-h"><h2 id="rn-h">${esc(h)}</h2><ul>${items.map(([k, href, t]) => `<li><a href="${href}?s=next-${k.slice(0, 24)}">${esc(t)}</a></li>`).join('')}</ul></section>`;
   return items.length ? `<section class="es-rel" aria-labelledby="rn-h"><h2 id="rn-h">${esc(h)}</h2><ul>${items.map(([k, href, t, d, img]) => `<li><a class="es-card" href="${href}?s=next-${k.slice(0, 24)}">${thumbImg(img)}<span class="es-card-t"><b>${esc(t)}</b><span>${esc(clip(d, lang))}</span></span></a></li>`).join('')}</ul></section>` : '';
 }
 const essayNext = e => { const rel = [].concat(e.related || []); return NEXT_AI.includes(e.id) ? ['ai', 'hub', ...rel] : NEXT_JP.includes(e.id) ? ['wrp', 'hh', ...rel] : rel; };
@@ -2654,6 +2657,8 @@ const wrpAbs = l => SITE_URL + wrpPath(l);
 const WRF = require('./data/worker-relief-2026.json');
 // 検索向けの題: 本文の題（W.title / J.title）のうしろに最終更新日（updated から作る、手で書かない）。ja と en だけ。シェア画像と llms.txt は題だけ
 const UPD_TAG = { ja: d => `【${d.getUTCMonth() + 1}月${d.getUTCDate()}日更新】`, en: d => ` (updated ${d.getUTCDate()} ${['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][d.getUTCMonth()]})` };
+// 見出しの中の「2万7,000円」を行の途中で切らない（日本語・中国語）
+const h1Html = (t, lang) => (CJK_LANGS.has(lang) ? esc(t).replace(/\d[\d,.]*(?:[万億兆京亿]\d[\d,]*)*[万億兆京亿]?(?:円|日元|ドル|美元|月|年|日)?/g, m => (m.length > 3 ? `<span class="nb">${m}</span>` : m)) : esc(t));
 const updTitle = (title, iso, lang) => UPD_TAG[lang] ? title + UPD_TAG[lang](new Date(iso + 'T00:00:00Z')) : title;
 const WR_STATUS = ['decided', 'considering', 'reported', 'open'];
 const WR_DAY = /^\d{4}-\d\d-\d\d$/;
@@ -2743,7 +2748,40 @@ const WR_CSS = `<style>
 .wr .hh-form{margin-top:4px}
 .wr .cx-res{margin-top:4px}
 .wr .wr-ans{padding:0;margin-top:16px}
+.wr-tldr{padding-bottom:12px}
+.wr-go{margin:0;padding:0 16px 16px}.wr-go .btn{width:100%;max-width:24rem;min-height:48px;white-space:normal;text-align:center}
+.wr-go .wr-gob{background:var(--cta);color:var(--cta-ink);border-radius:12px;font-size:1rem}.wr-go .wr-gob:hover{background:var(--cta-hover)}
+.wr .fn li,.wr sup.fnref a{scroll-margin-top:calc(var(--bar-h,56px) + 24px)}
+.wr-ans dd .wr-st{margin-inline-start:0}.wr-ans dd .fnref{margin-inline-end:5px}
+.wr-go+dl{border-top:1px solid var(--line)}
+@media (max-width:520px){.wr .wr-ans dl div{grid-template-columns:6.2em 1fr;padding:9px 16px;gap:4px 10px}.wr .wr-ans dt,.wr .wr-ans dd{font-size:.88rem;line-height:1.6}}
+.wr-ans.wr-un .wr-open{border-top:0}
+.wr-note{margin:0;font-size:.84rem;line-height:1.75;color:var(--muted)}
+.g-fold details{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:0 16px}
+.g-fold details[open]{padding-bottom:16px}
+.g-fold summary,.g-old summary{display:flex;align-items:center;gap:10px;min-height:52px;cursor:pointer;list-style:none}
+.g-fold summary::-webkit-details-marker,.g-old summary::-webkit-details-marker{display:none}
+.g-fold summary::after,.g-old summary::after{content:"";flex:none;width:7px;height:7px;margin-inline-start:auto;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+.g-fold details[open] summary::after,.g-old[open] summary::after{transform:translateY(1px) rotate(-135deg)}
+.g-fold summary h2{font-family:var(--f-body);font-weight:700;font-size:1.05rem;line-height:1.5}
+.g-fold details>*+*{margin-top:10px}
+.g-old{margin-bottom:14px}.g-old summary{min-height:44px;font-size:.92rem;font-weight:700;color:var(--muted)}
+.g-fold .fn{margin:0;padding:0;border:0}
+.rn-c ul{display:grid;gap:0;margin:0;padding:0;list-style:none}.rn-c li+li{border-top:1px solid var(--line)}.rn-c a{display:block;padding:11px 0;font-weight:700;line-height:1.55}
 </style>`;
+// ガイドの共通部品: 閉じておく節（文字は HTML に残る）・目次・年表。脚注や目次から飛んだら FOLD_JS が開く
+const gFold = (id, h, inner) => `<section class="g-sec g-fold" id="${id}"><details><summary><h2>${esc(h)}</h2></summary>${inner}</details></section>`;
+const gToc = (lang, toc) => `<details class="es-toc-m g-toc-m"><summary>${esc(T[lang].essayToc)}</summary><nav aria-label="${esc(T[lang].essayToc)}"><ol>${toc.map(([id, h]) => `<li><a href="#${id}">${esc(h)}</a></li>`).join('')}</ol></nav></details>`;
+// 年表は、更新日までのできごとの新しい5件とこれからの予定だけを開いて見せ、それより前は閉じておく
+const gTimeline = (lang, list, updated, fn, chip) => {
+  const past = list.filter(x => x[0].length === 10 && x[0] <= updated).length, cut = Math.max(0, past - 5);
+  const li = ([iso, when, t, st]) => `<li class="tl-item"><div class="tl-when"><time${/^\d{4}(-\d\d(-\d\d)?)?$/.test(iso) ? ` datetime="${iso}"` : ''}>${esc(when)}</time>${chip(st)}</div><p>${fn(t)}</p></li>`;
+  const old = list.slice(0, cut), now = list.slice(cut);
+  return `${old.length ? `<details class="g-old"><summary>${esc(T[lang].gOlder.replace('{n}', old.length))}</summary><ol class="tl g-tl">${old.map(li).join('')}</ol></details>` : ''}<ol class="tl g-tl">${now.map(li).join('')}</ol>`;
+};
+const FOLD_JS = `<script>(function(){function o(h,s){var t;try{t=h.length>1&&document.getElementById(decodeURIComponent(h.slice(1)))}catch(e){}if(!t)return;var c=0,k=t.classList.contains('g-fold')&&t.firstElementChild;if(k&&!k.open){k.open=true;c=1}for(var p=t.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS'&&!p.open){p.open=true;c=1}if(c&&s)t.scrollIntoView()}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a){o(a.getAttribute('href'));var m=a.closest('.g-toc-m');if(m)m.open=false}});addEventListener('hashchange',function(){o(location.hash,1)});o(location.hash,1);
+addEventListener('beforeprint',function(){[].forEach.call(document.querySelectorAll('.g-fold>details,.g-old'),function(d){d.open=true})})})()</script>`;
 function wrpPage(lang) {
   const L = T[lang], W = WRP[lang], C = W.calc, X = WR_CTX[lang], home = urlPath(lang), url = wrpAbs(lang), rtl = RTL.has(lang), arrow = rtl ? '←' : '→';
   const seen = new Set();
@@ -2761,39 +2799,40 @@ function wrpPage(lang) {
       mainEntityOfPage: url, image: ogImage(`guide/${lang}/${WRP.id}.jpg`), isBasedOn: `${SITE_URL}/worker-relief-2026.json` },
     { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [...W.faq, ...W.sections.flatMap(([, , ps]) => ps.flatMap(p => p.qa || []).slice(1))].map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: plain(a) } })) },
   ];
-  const toc = [W.sections[1].slice(0, 2), ['wr-calc', W.calcH], W.sections[0].slice(0, 2), ...W.sections.slice(2).map(([id, h]) => [id, h]), ['wr-dates', W.timelineH], ['wr-faq', W.faqH], ['wr-log', W.logH]];
+  const toc = [['wr-calc', W.calcH], ['wr-open', W.openH], W.sections[1].slice(0, 2), W.sections[0].slice(0, 2), ...W.sections.slice(2).map(([id, h]) => [id, h]), ['wr-dates', W.timelineH], ['wr-faq', W.faqH], ['wr-about', L.gAboutH], ['wr-log', W.logH], ['wr-src', L.essaySources]];
   const sources = WRP.sources.map(x => `<li id="fn-${x.n}"><a href="${esc(x.url)}" target="_blank" rel="noopener" dir="auto">${esc(typeof x.label === 'string' ? x.label : (x.label[lang] || x.label.en))}</a> <a class="fnback" href="#ref-${x.n}" aria-label="↩">↩</a></li>`).join('');
   const secs = (a, z) => W.sections.slice(a, z).map(([id, h, paras]) => sec(id, h, paras.map(wrBlock(fn)).join(''))).join('\n');
   const body = `<nav class="crumbs" aria-label="${esc(L.crumbLabel)}"><ol><li><a href="${home}">${esc(L.brandPlain)}</a></li><li aria-current="page">${esc(W.short)}</li></ol></nav>
 <main class="guide wr">
 <article>
-<header class="orgs-head"><p class="eyebrow">${esc(W.eb)}</p><h1>${esc(updTitle(W.title, WRP.updated, lang))}</h1><p class="byline">${esc(L.essayBy)} · <time datetime="${WRP.updated}">${esc(W.updatedL)} ${esc(longDate(WRP.updated, lang))}</time></p><p class="wr-asof">${esc(W.asOf)}</p>
+<header class="orgs-head"><p class="eyebrow">${esc(W.eb)}</p><h1>${h1Html(updTitle(W.title, WRP.updated, lang), lang)}</h1><p class="byline">${esc(L.essayBy)} · <time datetime="${WRP.updated}">${esc(W.updatedL)} ${esc(longDate(WRP.updated, lang))}</time></p>
 ${shareRow(lang, W.title, url, { compact: true, mk: k => `${url}?s=${k}` })}</header>
-<section class="wr-ans" id="wr-answer" aria-labelledby="wr-ans-h"><h2 id="wr-ans-h">${esc(W.answerH)}</h2><p class="wr-tldr">${fn(W.tldr)}</p><dl>${W.answer.map(([k, v, st]) => `<div><dt>${esc(k)}</dt><dd>${fn(v)}${chip(st)}</dd></div>`).join('')}</dl>
-<div class="wr-open"><h3>${esc(W.openH)}</h3><ul>${W.open.map(x => `<li>${fn(x)}</li>`).join('')}</ul></div></section>
-<p class="wr-legend">${WR_STATUS.map(k => chip(k)).join(' ')} ${esc(W.legend)}</p>
-${secs(1, 2)}
-<section class="g-sec" id="wr-calc"><h2>${esc(W.calcH)}</h2><p>${fn(W.calcIntro)}</p>
+<section class="wr-ans" id="wr-answer" aria-labelledby="wr-ans-h"><h2 id="wr-ans-h">${esc(W.answerH)}</h2><p class="wr-tldr">${fn(W.tldr)}</p><p class="wr-go"><a class="btn wr-gob" href="#wr-calc">${esc(W.calcH)} ↓</a></p><dl>${W.answer.map(([k, v, st]) => `<div><dt>${esc(k)}</dt><dd>${fn(v)}${chip(st)}</dd></div>`).join('')}</dl></section>
+${gToc(lang, toc)}
+<section class="g-sec" id="wr-calc"><h2>${esc(W.calcH)}</h2>
 <noscript><p class="hh-nojs">${esc(C.noJs)}</p></noscript>
 <form class="cx-form hh-form" id="wr" onsubmit="return false"><div class="hh-ctl" id="wrCtl">${X.controls(s0)}</div></form>
 <p class="hh-sr" id="wrLive" aria-live="polite"></p>
 <section class="cx-res hh-res" id="wrRes">${X.result(s0)}</section>
+<p class="wr-note">${fn(W.calcIntro)}</p>
 ${wrShare(lang, s0)}
 </section>
-${readNext(lang, ['jb', 'hh', 'support-payment-100000-yen-vs-basic-income'], 'wrp')}
-<section class="g-sum" aria-label="${esc(W.short)}">${W.lead.map(p => `<p>${fn(p)}</p>`).join('')}</section>
-<nav class="org-toc g-toc" aria-label="${esc(W.toc)}">${toc.map(([id, h]) => `<a href="#${id}">${esc(h)}</a>`).join('')}</nav>
+${readNext(lang, ['jb', 'hh', 'support-payment-100000-yen-vs-basic-income'], 'wrp', T[lang].rnH, 3, true)}
+<section class="wr-ans wr-un" id="wr-open"><div class="wr-open"><h3>${esc(W.openH)}</h3><ul>${W.open.map(x => `<li>${fn(x)}</li>`).join('')}</ul></div></section>
+${secs(1, 2)}
 ${secs(0, 1)}
-${secs(2)}
-${sec('wr-dates', W.timelineH, `<ol class="tl g-tl">${W.timeline.map(([iso, when, t, st]) => `<li class="tl-item"><div class="tl-when"><time${/^\d{4}(-\d\d(-\d\d)?)?$/.test(iso) ? ` datetime="${iso}"` : ''}>${esc(when)}</time>${chip(st)}</div><p>${fn(t)}</p></li>`).join('')}</ol>`)}
+${secs(2, -2)}
+${W.sections.slice(-2).map(([id, h, paras]) => gFold(id, h, paras.map(wrBlock(fn)).join(''))).join('\n')}
+${sec('wr-dates', W.timelineH, gTimeline(lang, W.timeline, WRP.updated, fn, chip))}
 ${sec('wr-faq', W.faqH, `<div class="faq">${W.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${fn(a)}</p></details>`).join('')}</div>`)}
-${sec('wr-log', W.logH, `<ol class="g-log">${WRP.log.map(x => `<li><time datetime="${x.date}">${esc(longDate(x.date, lang))}</time> ${esc(x[lang] || x.en)}</li>`).join('')}</ol>`)}
-<section class="fn"><h2>${esc(L.essaySources)}</h2><ol>${sources}</ol></section>
+${gFold('wr-about', L.gAboutH, `<p class="wr-asof">${esc(W.asOf)}</p><p class="wr-legend">${WR_STATUS.map(k => chip(k)).join(' ')} ${esc(W.legend)}</p>${W.lead.map(p => `<p>${fn(p)}</p>`).join('')}`)}
+${gFold('wr-log', W.logH, `<ol class="g-log">${WRP.log.map(x => `<li><time datetime="${x.date}">${esc(longDate(x.date, lang))}</time> ${esc(x[lang] || x.en)}</li>`).join('')}</ol>`)}
+${gFold('wr-src', L.essaySources, `<div class="fn"><ol>${sources}</ol></div>`)}
 </article>
 <p class="back"><a class="btn line" href="${home}">${rtl ? '→' : '←'} ${esc(L.backHome)}</a></p>
 </main>`;
   const script = `<script>(function(){var D=${jsonScript(WR_D[lang])},L=${jsonScript(C)},LANG=${JSON.stringify(lang)};${wrJs.CLIENT}${wrJs.BOOT}})()</script>`;
-  return shell(lang, { title: `${updTitle(W.title, WRP.updated, lang)} | ${L.title}`, desc: clip(W.desc, lang), hrefFor: wrpAbs, pathFor: wrpPath, ld, ogType: 'article', body, script: shareScript(L) + script, image: ogImage(`guide/${lang}/${WRP.id}.jpg`), extraHead: HH_CSS + '\n' + WR_CSS + '\n' });
+  return shell(lang, { title: `${updTitle(W.title, WRP.updated, lang)} | ${L.title}`, desc: clip(W.desc, lang), hrefFor: wrpAbs, pathFor: wrpPath, ld, ogType: 'article', body, script: shareScript(L) + FOLD_JS + script, image: ogImage(`guide/${lang}/${WRP.id}.jpg`), extraHead: HH_CSS + '\n' + WR_CSS + '\n' });
 }
 // 照合: データファイルの事実ごとの digits（入れ子の配列はどれか1つ）が、各言語のページの本文（<main>）にあるか。計算式の「7/108」も
 const wrpDrift = () => {
@@ -2890,7 +2929,6 @@ const JB_CSS = `<style>
 .jb-scam{margin-top:16px;padding:14px 16px;border:1px solid color-mix(in srgb,var(--stamp) 45%,var(--line));border-inline-start:4px solid var(--stamp);border-radius:14px;background:var(--surface)}
 .jb-scam h2{margin:0 0 6px;font-family:var(--f-body);font-weight:700;font-size:1.05rem;color:var(--stamp)}
 .jb-scam ul{margin:0;padding-inline-start:1.2em;display:grid;gap:4px;font-size:.92rem;line-height:1.7}
-.wr-asof.jb-asof{font-size:.95rem;font-weight:700;color:var(--ink)}
 </style>`;
 // 一覧のページの計算機は、支援金だけの小さい版（D.mini）
 const JB_D = Object.fromEntries(LANGS.map(l => [l, { ...WR_D[l], mini: 1 }]));
@@ -2913,7 +2951,7 @@ function jbPage(lang) {
     { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: J.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: plain(a) } })) },
   ];
   const X = context2(lang), s0 = X.parse({});
-  const toc = [['wr-calc', J.calcH], ['jb-next', J.nextH], ['jb-list', J.listH], ...J.items.map(it => [`jb-${it.id}`, it.name]), ['jb-local', J.localH], ['jb-scam', J.scamH], ['jb-dates', J.timelineH], ['jb-faq', J.faqH], ['jb-log', J.logH]];
+  const toc = [['wr-calc', J.calcH], ['jb-open', J.openH], ['jb-next', J.nextH], ['jb-list', J.listH], ...J.items.map(it => [`jb-${it.id}`, it.name]), ['jb-local', J.localH], ['jb-scam', J.scamH], ['jb-dates', J.timelineH], ['jb-faq', J.faqH], ['jb-about', L.gAboutH], ['jb-log', J.logH], ['jb-src', L.essaySources]];
   const sources = JB.sources.map(x => `<li id="fn-${x.n}"><a href="${esc(x.url)}" target="_blank" rel="noopener" dir="auto">${esc(x.label[lang] || x.label.en)}</a> <a class="fnback" href="#ref-${x.n}" aria-label="↩">↩</a></li>`).join('');
   const items = J.items.map(it => {
     const m = meta(it.id), F = J.fieldL;
@@ -2926,33 +2964,33 @@ function jbPage(lang) {
   const body = `<nav class="crumbs" aria-label="${esc(L.crumbLabel)}"><ol><li><a href="${home}">${esc(L.brandPlain)}</a></li><li aria-current="page">${esc(J.short)}</li></ol></nav>
 <main class="guide wr jb">
 <article>
-<header class="orgs-head"><p class="eyebrow">${esc(J.eb)}</p><h1>${esc(updTitle(J.title, JB.updated, lang))}</h1><p class="byline">${esc(L.essayBy)} · <time datetime="${JB.updated}">${esc(J.updatedL)} ${esc(longDate(JB.updated, lang))}</time></p><p class="wr-asof jb-asof">${esc(J.asOf)}</p>
+<header class="orgs-head"><p class="eyebrow">${esc(J.eb)}</p><h1>${h1Html(updTitle(J.title, JB.updated, lang), lang)}</h1><p class="byline">${esc(L.essayBy)} · <time datetime="${JB.updated}">${esc(J.updatedL)} ${esc(longDate(JB.updated, lang))}</time></p>
 ${shareRow(lang, J.title, url, { compact: true, mk: k => `${url}?s=${k}` })}</header>
-<section class="wr-ans" id="jb-answer" aria-labelledby="jb-ans-h"><h2 id="jb-ans-h">${esc(J.answerH)}</h2><p class="wr-tldr">${fn(J.tldr)}</p><dl>${J.answer.map(([k, v, st]) => `<div><dt>${esc(k)}</dt><dd>${fn(v)}${chip(st)}</dd></div>`).join('')}</dl>
-<div class="wr-open"><h3>${esc(J.openH)}</h3><ul>${J.open.map(x => `<li>${fn(x)}</li>`).join('')}</ul></div></section>
-<p class="wr-legend">${JB_STATUS.map(k => chip(k)).join(' ')} ${esc(J.legend)}</p>
-<section class="g-sec" id="wr-calc"><h2>${esc(J.calcH)}</h2><p>${esc(J.calcIntro)}</p>
+<section class="wr-ans" id="jb-answer" aria-labelledby="jb-ans-h"><h2 id="jb-ans-h">${esc(J.answerH)}</h2><p class="wr-tldr">${fn(J.tldr)}</p><p class="wr-go"><a class="btn wr-gob" href="#wr-calc">${esc(J.calcH)} ↓</a></p><dl>${J.answer.map(([k, v, st]) => `<div><dt>${esc(k)}</dt><dd>${fn(v)}${chip(st)}</dd></div>`).join('')}</dl></section>
+${gToc(lang, toc)}
+<section class="g-sec" id="wr-calc"><h2>${esc(J.calcH)}</h2>
 <form class="cx-form hh-form" id="wr" onsubmit="return false"><div class="hh-ctl" id="wrCtl">${X.controls(s0)}</div></form>
 <p class="hh-sr" id="wrLive" aria-live="polite"></p>
 <section class="cx-res hh-res" id="wrRes">${X.result(s0)}</section>
+<p class="wr-note">${esc(J.calcIntro)}</p>
 ${wrShare(lang, s0)}
 <p class="cx-idx"><a href="${wrpPath(lang)}?s=jb-calc">${esc(J.calcMore)} ${arrow}</a></p></section>
-${readNext(lang, ['wrp', 'japan-uniform-payment-vs-targeted', 'hh'], 'jb')}
+${readNext(lang, ['wrp', 'japan-uniform-payment-vs-targeted', 'hh'], 'jb', T[lang].rnH, 3, true)}
+<section class="wr-ans wr-un" id="jb-open"><div class="wr-open"><h3>${esc(J.openH)}</h3><ul>${J.open.map(x => `<li>${fn(x)}</li>`).join('')}</ul></div></section>
 ${sec('jb-next', J.nextH, `<dl class="jb-dl">${J.next.map(([w, t, st]) => `<div><dt>${esc(w)}</dt><dd>${fn(t)}${chip(st)}</dd></div>`).join('')}</dl>`)}
-<section class="g-sum" aria-label="${esc(J.short)}">${J.lead.map(p => `<p>${fn(p)}</p>`).join('')}</section>
-<nav class="org-toc g-toc" aria-label="${esc(J.toc)}">${toc.map(([id, h]) => `<a href="#${id}">${esc(h)}</a>`).join('')}</nav>
 ${sec('jb-list', J.listH, `<ul class="jb-ov">${J.items.map(it => `<li><a class="jb-n" href="#jb-${it.id}">${esc(it.name)}</a><span>${chip(meta(it.id).status)}</span><p class="jb-g">${esc(plain(it.gist))}</p></li>`).join('')}</ul>`)}
 ${items}
 ${sec('jb-local', J.localH, J.local.map(p => Array.isArray(p) ? `<ul class="g-list">${p.map(x => `<li>${fn(x)}</li>`).join('')}</ul>` : `<p>${fn(p)}</p>`).join(''))}
 <section class="jb-scam" id="jb-scam"><h2>${esc(J.scamH)}</h2><ul>${J.scam.map(x => `<li>${fn(x)}</li>`).join('')}</ul></section>
-${sec('jb-dates', J.timelineH, `<ol class="tl g-tl">${J.timeline.map(([iso, when, t, st]) => `<li class="tl-item"><div class="tl-when"><time${/^\d{4}(-\d\d(-\d\d)?)?$/.test(iso) ? ` datetime="${iso}"` : ''}>${esc(when)}</time>${chip(st)}</div><p>${fn(t)}</p></li>`).join('')}</ol>`)}
+${sec('jb-dates', J.timelineH, gTimeline(lang, J.timeline, JB.updated, fn, chip))}
 ${sec('jb-faq', J.faqH, `<div class="faq">${J.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${fn(a)}</p></details>`).join('')}</div>`)}
-${sec('jb-log', J.logH, `<ol class="g-log">${JB.log.map(x => `<li><time datetime="${x.date}">${esc(longDate(x.date, lang))}</time> ${esc(x[lang] || x.en)}</li>`).join('')}</ol>`)}
-<section class="fn"><h2>${esc(L.essaySources)}</h2><ol>${sources}</ol></section>
+${gFold('jb-about', L.gAboutH, `<p class="wr-asof">${esc(J.asOf)}</p><p class="wr-legend">${JB_STATUS.map(k => chip(k)).join(' ')} ${esc(J.legend)}</p>${J.lead.map(p => `<p>${fn(p)}</p>`).join('')}`)}
+${gFold('jb-log', J.logH, `<ol class="g-log">${JB.log.map(x => `<li><time datetime="${x.date}">${esc(longDate(x.date, lang))}</time> ${esc(x[lang] || x.en)}</li>`).join('')}</ol>`)}
+${gFold('jb-src', L.essaySources, `<div class="fn"><ol>${sources}</ol></div>`)}
 </article>
 <p class="back"><a class="btn line" href="${home}">${rtl ? '→' : '←'} ${esc(L.backHome)}</a></p>
 </main>`;
-  return shell(lang, { title: `${updTitle(J.title, JB.updated, lang)} | ${L.title}`, desc: clip(J.desc, lang), hrefFor: jbAbs, pathFor: jbPath, ld, ogType: 'article', body, script: shareScript(L) + `<script>(function(){var D=${jsonScript(JB_D[lang])},L=${jsonScript(WRP[lang].calc)},LANG=${JSON.stringify(lang)};${wrJs.CLIENT}${wrJs.BOOT}})()</script>`, image: ogImage(`guide/${lang}/${JB.id}.jpg`), extraHead: HH_CSS + '\n' + WR_CSS + '\n' + JB_CSS + '\n' });
+  return shell(lang, { title: `${updTitle(J.title, JB.updated, lang)} | ${L.title}`, desc: clip(J.desc, lang), hrefFor: jbAbs, pathFor: jbPath, ld, ogType: 'article', body, script: shareScript(L) + FOLD_JS + `<script>(function(){var D=${jsonScript(JB_D[lang])},L=${jsonScript(WRP[lang].calc)},LANG=${JSON.stringify(lang)};${wrJs.CLIENT}${wrJs.BOOT}})()</script>`, image: ogImage(`guide/${lang}/${JB.id}.jpg`), extraHead: HH_CSS + '\n' + WR_CSS + '\n' + JB_CSS + '\n' });
 }
 // 照合: データファイルの事実ごとの digits が、各言語のページの本文（<main>）にあるか（就業者負担軽減支援金のページと同じ読み方）
 const pageNums = file => {

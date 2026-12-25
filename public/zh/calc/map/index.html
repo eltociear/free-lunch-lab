@@ -306,6 +306,7 @@
 @font-face{font-family:"Noto Sans SC";font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/noto-sans-sc-900-zh-5b65b9ef99.woff2) format("woff2");unicode-range:U+5076,U+517b-517c,U+5316,U+56f4,U+629a,U+7f34,U+8303,U+8fa9}
 @font-face{font-family:"Noto Sans SC";font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/noto-sans-sc-900-zh-8f5fc341d5.woff2) format("woff2");unicode-range:U+4e66,U+5343,U+538b-539f,U+53bf,U+542b,U+57ce,U+5ddd,U+67f1,U+6b62,U+7591,U+7b80,U+843d,U+8bdd,U+8d28,U+9074,U+9551,U+9655-9662}
 @font-face{font-family:"Noto Sans SC";font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/noto-sans-sc-900-zh-4332962de1.woff2) format("woff2");unicode-range:U+51b3,U+8a00}
+@font-face{font-family:"Noto Sans SC";font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/noto-sans-sc-900-zh-af4fd1bf4b.woff2) format("woff2");unicode-range:U+80cc}
 @font-face{font-family:"Dela Gothic One";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/dela-gothic-one-400-zh-7bae6950fd.woff2) format("woff2");unicode-range:U+41-4d,U+4f-62,U+67-11e}
 @font-face{font-family:"Dela Gothic One";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/dela-gothic-one-400-zh-db092fbc2a.woff2) format("woff2");unicode-range:U+65}
 @font-face{font-family:"Dela Gothic One";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/dela-gothic-one-400-zh-11be7147c8.woff2) format("woff2");unicode-range:U+4e}
@@ -891,7 +892,8 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 /* 団体ページ: お金のカードと区別するため、色の帯やボタンのない落ち着いた行で並べる */
 .orgs{max-width:820px;margin-inline:auto}
 .orgs-head{padding-block:24px 8px;display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
-.orgs-head h1{font-size:clamp(1.6rem,5vw,2.4rem)}
+.nb{white-space:nowrap}
+.orgs-head h1{font-family:var(--f-body);font-weight:700;font-size:clamp(1.5rem,4.6vw,2.2rem);line-height:1.4}
 .orgs-intro{color:var(--muted);max-width:44em}
 .org-toc{display:flex;flex-wrap:wrap;gap:6px}
 .org-toc a{font-size:.8125rem;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:2px 14px;min-height:44px;display:inline-flex;align-items:center;background:var(--surface)}
