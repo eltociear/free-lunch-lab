@@ -2531,6 +2531,10 @@
    {
     "file": "noto-sans-sc-400-zh-df5b47769e.woff2",
     "chars": "夺"
+   },
+   {
+    "file": "noto-sans-sc-400-zh-0f59b13f6b.woff2",
+    "chars": "药"
    }
   ],
   "zh:body:700": [
@@ -2885,6 +2889,10 @@
    {
     "file": "noto-sans-sc-700-zh-66742cb7ab.woff2",
     "chars": "夺"
+   },
+   {
+    "file": "noto-sans-sc-700-zh-dbf06b8b1c.woff2",
+    "chars": "药"
    }
   ],
   "zh:display": [

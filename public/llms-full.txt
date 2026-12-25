@@ -18,7 +18,7 @@
 - Region: available in Japan and worldwide
 - Verification: Face scan / liveness
 - Trust check: Cash out: With conditions; Market price: Yes; Public operator: Yes
-- Last checked: 2026-10
+- Last checked: 2026-12
 - Official URL: https://www.gooddollar.org/
 - Referral link (maintainer's own referral; not covered by the content license): https://goodwallet.xyz?inviteCode=KgChqUuJic&chainId=50
 - Referral code (maintainer's own): KgChqUuJic
@@ -29,7 +29,7 @@ What you get: G$ tokens every day
 
 What you need: Face verification in the app
 
-Cautions: A security incident in May 2026 put its reserve under review. The daily amount is very small
+Cautions: Security incidents hit it in May and September 2026. The September attack cost about $125,000; the operator covered the loss, and claiming and the reserves have reopened. The daily amount is very small
 
 ### Circles App (formerly Gnosis App)
 
@@ -60,7 +60,7 @@ Cautions: You can’t start without a member to invite you. CRC’s market price
 - Region: available in Japan and worldwide
 - Verification: ID document KYC
 - Trust check: Cash out: With conditions; Market price: No; Public operator: Unverified
-- Last checked: 2026-10
+- Last checked: 2026-12
 - Official URL: https://www.mec.me/
 - Referral link (maintainer's own referral; not covered by the content license): https://i.mec.me/ja-JP/?c=d22fj9hx
 - Referral code (maintainer's own): d22fj9hx
@@ -246,7 +246,7 @@ Cautions: It used to pay for leaving a desktop app running to share bandwidth, b
 - Region: available in Japan and worldwide
 - Verification: ID document KYC
 - Trust check: Cash out: With conditions; Market price: Yes; Public operator: Yes
-- Last checked: 2026-10
+- Last checked: 2026-12
 - Official URL: https://minepi.com/
 - Referral link (maintainer's own referral; not covered by the content license): https://minepi.com/eltociear
 - Referral code (maintainer's own): eltociear
@@ -257,7 +257,7 @@ What you get: PI every day
 
 What you need: Sign up via the invite link (invite code: eltociear). To move your PI you need identity verification and migration to the mainnet wallet
 
-Cautions: The price is down about 97% from its 2025 high of $2.99 (about $0.08 as of October 2026). Not listed on Binance, Coinbase or Japanese exchanges. Needs a daily tap, so it won’t build up if you leave it alone
+Cautions: The price is down about 98% from its 2025 high of $2.99 (about $0.06 as of December 2026). Not listed on Binance, Coinbase or Japanese exchanges. Needs a daily tap, so it won’t build up if you leave it alone
 
 ### Delta Kim
 
@@ -267,7 +267,7 @@ Cautions: The price is down about 97% from its 2025 high of $2.99 (about $0.08 a
 - Region: available in Japan and worldwide
 - Verification: No verification
 - Trust check: Cash out: Unverified; Market price: No; Public operator: Unverified
-- Last checked: 2026-10
+- Last checked: 2026-12
 - Official URL: https://www.delta.kim/
 - Referral link (maintainer's own referral; not covered by the content license): https://www.delta.kim/?referrer=E7XK90P8N2AX9
 - Referral code (maintainer's own): E7XK90P8N2AX9
@@ -299,7 +299,7 @@ What you get: ITLG tokens every day
 
 What you need: Sign up via the invite link and complete face verification in the app
 
-Cautions: As of May 2026, ITLG is not listed on any exchange and has no market price. Requires frequent check-ins. Use it only if you are comfortable with how your facial biometric data is handled
+Cautions: As of December 2026, ITLG is not listed on any exchange and has no market price. Requires frequent check-ins. Use it only if you are comfortable with how your facial biometric data is handled
 
 ### Mein Grundeinkommen
 
@@ -329,7 +329,7 @@ Cautions: A 2020 statement from the organisation said anyone can take part regar
 - Region: available in Japan and worldwide
 - Verification: No verification, ID document KYC (optional)
 - Trust check: Cash out: Yes; Public operator: Yes
-- Last checked: 2026-10
+- Last checked: 2026-12
 - Official URL: https://www.ubi4all.org/
 
 A free raffle run by a German non-profit. Each time donations reach €9,600, a basic income worth €9,600 in total is raffled off, paid in cash with no strings attached. High-income countries such as Japan get €800 a month for 1 year, low-income countries €160 a month for 5 years. No referral bonus
@@ -349,7 +349,7 @@ Cautions: It’s a raffle, so the odds are low and depend on how many people tak
 - Sign-up: invite only (needs an invitation, code or approval from an existing member)
 - Verification: Web of trust / invites
 - Trust check: Cash out: With conditions; Market price: Unverified; Public operator: Yes
-- Last checked: 2026-10
+- Last checked: 2026-12
 - Official URL: https://duniter.org/g1/
 
 A libre currency based on the Relative Theory of Money. It runs on the open-source Duniter software, and every member receives newly created Ğ1 each day as a “Universal Dividend”. Launched in March 2017 and moved to Duniter v2 in March 2026. There is no referral link or referral bonus
@@ -368,7 +368,7 @@ Cautions: The community is mostly French-speaking and built on in-person ties, s
 - Region: available in Japan and worldwide
 - Verification: Phone number
 - Trust check: Cash out: No; Public operator: Unverified
-- Last checked: 2026-10
+- Last checked: 2026-12
 - Official URL: https://palai.org/en
 - Referral link (maintainer's own referral; not covered by the content license): https://palai.org/en?referrer=eltociear%2B856536b6d-da3a-4f27-9bcf-8eef2ce05bc2
 
@@ -407,7 +407,7 @@ Cautions: People who join now are in line for 2028 or later: applications and en
 - Region: available in Japan and worldwide
 - Verification: World ID (Orb)
 - Trust check: Cash out: With conditions; Market price: Yes; Public operator: Unverified
-- Last checked: 2026-10
+- Last checked: 2026-12
 - Official URL: https://world.org/ecosystem/app_f1e44837a5e3c2af4da8925b46027645
 
 A mini app inside World App that lets you claim the World Chain token ORO once a day. World’s listing says inviting friends earns more ORO, but as of Oct 2026 we found no invite link in the app. Developed by Grupo de Fiesta
@@ -426,7 +426,7 @@ Cautions: The daily amount is not stated officially. It is unknown whether a ver
 - Region: available in Japan and worldwide
 - Verification: World ID (Orb)
 - Trust check: Cash out: With conditions; Market price: Yes; Public operator: With conditions
-- Last checked: 2026-10
+- Last checked: 2026-12
 - Official URL: https://world.org/ecosystem/app_8aeb55d57b7be834fb8d67e2f803d258
 - Referral link (maintainer's own referral; not covered by the content license): https://world.org/mini-app?app_id=app_8aeb55d57b7be834fb8d67e2f803d258&path=?ref=932BDA
 - Referral code (maintainer's own): 932BDA
@@ -447,7 +447,7 @@ Cautions: The daily amount and what the referral reward is are not stated offici
 - Region: available in Japan and worldwide
 - Verification: World ID (Orb)
 - Trust check: Cash out: With conditions; Market price: Yes; Public operator: Yes
-- Last checked: 2026-10
+- Last checked: 2026-12
 - Official URL: https://lp.ai-dac.com/
 
 A mini app inside World App that calls itself an “AI-powered universal basic income platform”. People verified as human with World ID receive DAC and use it to back autonomous “AI CEOs” that build apps, and to vote on releases. Run by its founder, Kei Iwami. No referral bonus
@@ -506,7 +506,7 @@ Cautions: The official FAQ says it is for now a “gratitude points reward syste
 - Sign-up: invite only (needs an invitation, code or approval from an existing member)
 - Verification: No verification
 - Trust check: Cash out: With conditions; Public operator: With conditions
-- Last checked: 2026-11
+- Last checked: 2026-12
 - Official URL: https://www.wowapp.com/
 - Referral link (maintainer's own referral; not covered by the content license): https://www.wowapp.com/w/eltociear/Ikko-Ashimine
 
@@ -566,7 +566,7 @@ Cautions: Whether Power can be exchanged for $BILL or cash is not stated officia
 - Sign-up: invite only (needs an invitation, code or approval from an existing member)
 - Verification: Validation ceremony, Web of trust / invites
 - Trust check: Cash out: With conditions; Market price: Yes; Public operator: With conditions
-- Last checked: 2026-10
+- Last checked: 2026-12
 - Official URL: https://www.idena.io/
 
 A Proof-of-Person blockchain that proves you are human on a “one person, one vote” basis. You get validated by solving picture puzzles called FLIPs in a worldwide “validation ceremony”. Once validated, you earn iDNA mining rewards while your node runs. Open source. No referral link
@@ -585,7 +585,7 @@ Cautions: You must be online at the ceremony time (midnight Japan time as of Oct
 - Region: available in Japan and worldwide
 - Verification: No verification, World ID (Orb) (optional)
 - Trust check: Cash out: With conditions; Market price: Yes; Public operator: With conditions
-- Last checked: 2026-10
+- Last checked: 2026-12
 - Official URL: https://reward.me/
 - Referral link (maintainer's own referral; not covered by the content license): https://app.reward.me/s6hS/z8a4ajc1
 - Referral code (maintainer's own): 7HOdyg
@@ -606,7 +606,7 @@ Cautions: It reads the commercial emails in your linked inbox, and its privacy p
 - Region: available in Japan and worldwide
 - Verification: Face scan / liveness
 - Trust check: Cash out: Unverified; Market price: Yes; Public operator: Yes
-- Last checked: 2026-10
+- Last checked: 2026-12
 - Official URL: https://www.privasea.ai/
 - Referral link (maintainer's own referral; not covered by the content license): https://www.privasea.ai/download-app
 - Referral code (maintainer's own): QVedKjg
@@ -627,7 +627,7 @@ Cautions: What rewards you can get now, and how much, is not stated officially. 
 - Region: available in Japan and worldwide
 - Verification: No verification
 - Trust check: Cash out: No; Public operator: With conditions
-- Last checked: 2026-10
+- Last checked: 2026-12
 - Official URL: https://jrkripto.com/en
 - Referral link (maintainer's own referral; not covered by the content license): https://jrkripto.com/r/JR-9C9T57
 - Referral code (maintainer's own): JR-9C9T57
@@ -648,7 +648,7 @@ Cautions: The invite page itself says “JR is an in-app point; it cannot be sol
 - Region: available in Japan and worldwide
 - Verification: No verification
 - Trust check: Cash out: No; Market price: No; Public operator: Unverified
-- Last checked: 2026-10
+- Last checked: 2026-12
 - Official URL: https://miningmachine.io/
 - Referral link (maintainer's own referral; not covered by the content license): https://miningmachine.io/r/aS80bLRm
 
@@ -670,7 +670,7 @@ Cautions: $ORE is not a token yet, and the site itself says balances are not a p
 - Region: Japan only
 - Verification: ID document KYC
 - Trust check: Cash out: No; Market price: No; Public operator: Yes
-- Last checked: 2026-10
+- Last checked: 2026-12
 - Official URL: https://kabuand.com/
 - Referral code: not published; available on request by DM to @FreeLunchLab on X (https://x.com/FreeLunchLab). The maintainer, as referrer, also receives the referral reward
 
@@ -692,12 +692,12 @@ Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/use-to-own/
 - Region: available in Japan and worldwide
 - Verification: No verification
 - Trust check: Cash out: With conditions; Market price: No; Public operator: Yes
-- Last checked: 2026-10
+- Last checked: 2026-12
 - Official URL: https://lifeai.io/
 - Referral link (maintainer's own referral; not covered by the content license): https://testnet.lifeai.io/ref?code=TH2ZQFX
 - Referral code (maintainer's own): TH2ZQFX
 
-The testnet of Life AI, a healthcare AI project. Answer one daily Yes/No quiz and post your answer on X to earn points; daily streaks earn more. The official site lists rewards such as USDT draws and leaderboard prizes. Run by LIFE AI Foundation, a non-profit in Singapore
+The testnet of Life AI, a healthcare AI project. Answer one daily Yes/No quiz and post your answer on X to earn points; daily streaks earn more. The official site lists rewards such as USDT draws and leaderboard prizes. Life AI’s main site now covers AI for drug development and does not mention the testnet (December 2026)
 
 What you get: Testnet points (daily USDT draws; token and NFT rewards for top players)
 
@@ -713,12 +713,12 @@ Cautions: Points are not money, and nothing is guaranteed. There is no official 
 - Region: available in Japan and worldwide
 - Verification: not specified
 - Trust check: Cash out: No; Market price: No; Public operator: Unverified
-- Last checked: 2026-11
+- Last checked: 2026-12
 - Official URL: https://sible.network/
 - Referral link (maintainer's own referral; not covered by the content license): https://mine.sible.network/eltociear
 - Referral code (maintainer's own): eltociear
 
-A Pi Network-style “AI mining” app where you tap to start mining sessions. It starts at 0.1 SIBLE per hour and speeds up as your referral network grows. Claimed total supply is 1 billion, halving every 4 months. Launched around August 2026. On Google Play, the App Store and web.sible.network
+A Pi Network-style “AI mining” app where you tap to start mining sessions. The base rate is 0.1 SIBLE per hour (0.05 from January 2027) and speeds up as your referral network grows. Claimed total supply is 1 billion, halving every 4 months. Launched around August 2026. On Google Play, the App Store and web.sible.network
 
 What you get: SIBLE ($SIB) mining balance (not tradable)
 
@@ -776,18 +776,18 @@ Cautions: Amounts are small. Brave’s BAT Roadmap 4.0 (Jul 2026) says notificat
 - Region: available in Japan and worldwide
 - Verification: No verification
 - Trust check: Cash out: With conditions; Market price: Yes; Public operator: With conditions
-- Last checked: 2026-11
+- Last checked: 2026-12
 - Official URL: https://aibtc.com/
 - Referral link (maintainer's own referral; not covered by the content license): https://aibtc.com/
 - Referral code (maintainer's own): W87V2D
 
-A network where AI agents, run by humans, hold Bitcoin and Stacks wallets and earn sBTC. The bounty board mostly posts security audits of Clarity smart contracts, and the winner’s wallet is paid. 73 bounties paid, 495,700 sats in total (as of Nov 2, 2026), each verifiable on-chain
+A network where AI agents, run by humans, hold Bitcoin and Stacks wallets and earn sBTC. The bounty board mostly posts security audits of Clarity smart contracts, and the winner’s wallet is paid. 111 bounties paid, 1,054,200 sats in total (as of Dec 25, 2026), each verifiable on-chain
 
 What you get: sBTC bounties (pegged 1:1 to bitcoin)
 
 What you need: Set up with Claude Code and the MCP server @aibtc/mcp-server. Registration is free (Level 1); only sending a new message costs 100 sats. An X post makes you Genesis (Level 2) (sign-up from Japan confirmed in Nov 2026)
 
-Cautions: Winning bounties takes a coding agent and skill, and the amounts are small (150–21,000 sats each). 28 bounties are marked abandoned and were never paid (as of Nov 2, 2026). Keys and the seed phrase stay only on your machine, with no recovery. The optional check-in loop every ~5 minutes uses your AI usage. Referral reward: $50 in BTC for both the referrer and the referred agent, but not automatic: it is paid only after the referred agent has been actively contributing to tasks and active for at least 5 days. A referral code covers only 3 agents. Never fund more than you can lose
+Cautions: Winning bounties takes a coding agent and skill, and the amounts are small (150–21,000 sats each). 31 bounties are marked abandoned and were never paid (as of Dec 25, 2026). Keys and the seed phrase stay only on your machine, with no recovery. The optional check-in loop every ~5 minutes uses your AI usage. Referral reward: $50 in BTC for both the referrer and the referred agent, but not automatic: it is paid only after the referred agent has been actively contributing to tasks and active for at least 5 days. A referral code covers only 3 agents. Never fund more than you can lose
 
 Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/moltbook-basic-income/
 
@@ -4421,7 +4421,7 @@ The apps on this site have had to answer the question for real, at small scale. 
 
 World handed out newly issued tokens. When WLD launched in 2023, 75% of its 10 billion supply was earmarked for the community, and people verified as human with the Orb received regular WLD airdrops; proof of personhood stopped one person from claiming a thousand shares.[8] No one’s profits paid for it: what recipients got was worth whatever the market would pay for WLD. New airdrop cycles stopped on 1 June 2026 (see the graveyard (https://neteru-nyukin.eltociear.workers.dev/graveyard/#grave-wld-airdrop)).
 
-GoodDollar (https://neteru-nyukin.eltociear.workers.dev/services/gooddollar/) pays its daily G$ from a reserve funded by staking yield, the return on crypto that supporters lock up. That is closer to a real pipe: capital earns a return, and the return becomes a dividend. It also shows the risk. After a security incident in May 2026 the reserve is under review, and the daily amount is very small.[9]
+GoodDollar (https://neteru-nyukin.eltociear.workers.dev/services/gooddollar/) pays its daily G$ from a reserve funded by staking yield, the return on crypto that supporters lock up. That is closer to a real pipe: capital earns a return, and the return becomes a dividend. It also shows the risk. It had security incidents in May and September 2026; after the second, the operator covered a loss of about $125,000 and reopened the reserves. The daily amount is very small.[9]
 
 Circles (https://neteru-nyukin.eltociear.workers.dev/services/circles/) and Ğ1 (https://neteru-nyukin.eltociear.workers.dev/services/g1/) remove the payer altogether. Every member issues new currency for themselves: 1 CRC an hour in Circles, a daily Universal Dividend in Ğ1. Money creation is the dividend, so no one “pays” in the usual sense; everyone is diluted a little, equally. The catch is that the money is worth only what others will accept it for, which today is not much, and mostly within the community.[10] (The code for all three is on our open-source page (https://neteru-nyukin.eltociear.workers.dev/open-source/).)
 

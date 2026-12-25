@@ -22,7 +22,7 @@ module.exports = {
       "global": true,
       "ease": 4,
       "official": "https://www.gooddollar.org/",
-      "checked": "2026-10",
+      "checked": "2026-12",
       "code": "KgChqUuJic",
       "ref": "https://goodwallet.xyz?inviteCode=KgChqUuJic&chainId=50",
       "trust": {
@@ -39,43 +39,43 @@ module.exports = {
         "gain": "G$トークンを毎日",
         "note": "24時間に1回、アプリで受け取る非営利のUBIプロジェクト。その日に受け取った人数で配分を分ける",
         "need": "アプリで顔による本人確認",
-        "caution": "2026年5月にセキュリティ事故があり、準備金を見直し中。1日の額もかなり少なめ"
+        "caution": "2026年5月と9月にセキュリティ事故があった。9月の攻撃の損失は約12.5万ドルで、運営側が補填し、受け取りと準備金は再開ずみ。1日の額はかなり少なめ"
       },
       "en": {
         "gain": "G$ tokens every day",
         "note": "A nonprofit UBI protocol. Claim once every 24 hours; each day's pool is split among everyone who claims",
         "need": "Face verification in the app",
-        "caution": "A security incident in May 2026 put its reserve under review. The daily amount is very small"
+        "caution": "Security incidents hit it in May and September 2026. The September attack cost about $125,000; the operator covered the loss, and claiming and the reserves have reopened. The daily amount is very small"
       },
       "hi": {
         "gain": "हर दिन G$ टोकन",
         "note": "एक नॉन-प्रॉफ़िट UBI प्रोटोकॉल। हर 24 घंटे में एक बार ऐप से क्लेम करें; हर दिन का पूल क्लेम करने वाले सभी लोगों में बँटता है",
         "need": "ऐप में चेहरे से पहचान सत्यापन",
-        "caution": "मई 2026 की एक सुरक्षा घटना के बाद इसके रिज़र्व की समीक्षा चल रही है। रोज़ की रकम बहुत कम है"
+        "caution": "मई और सितंबर 2026 में सुरक्षा घटनाएँ हुईं। सितंबर के हमले में लगभग $125,000 का नुकसान हुआ; संचालक ने भरपाई की, और दावा करना व रिज़र्व फिर चालू हैं। रोज़ की रकम बहुत कम है"
       },
       "zh": {
         "gain": "每天领取 G$ 代币",
         "note": "非营利 UBI 协议。每 24 小时可在应用中领取一次，当天的奖池由所有领取者平分",
         "need": "在应用中进行人脸身份验证",
-        "caution": "2026 年 5 月发生安全事件，储备金正在审查中。每日金额也很少"
+        "caution": "2026 年 5 月和 9 月都发生过安全事件。9 月的攻击损失约 12.5 万美元，由运营方补上，领取和储备金均已恢复。每日金额很少"
       },
       "es": {
         "gain": "Tokens G$ cada día",
         "note": "Protocolo UBI sin ánimo de lucro. Reclama una vez cada 24 horas; el fondo de cada día se reparte entre todos los que reclaman",
         "need": "Verificación facial en la app",
-        "caution": "Un incidente de seguridad en mayo de 2026 dejó su reserva en revisión. La cantidad diaria es muy pequeña"
+        "caution": "Sufrió incidentes de seguridad en mayo y septiembre de 2026. El ataque de septiembre costó unos $125.000; el operador cubrió la pérdida y ya se han reabierto los cobros y las reservas. La cantidad diaria es muy pequeña"
       },
       "de": {
         "gain": "Jeden Tag G$-Token",
         "note": "Ein gemeinnütziges Grundeinkommens-Protokoll. Einmal alle 24 Stunden abholen; der Topf des Tages wird auf alle aufgeteilt, die abholen",
         "need": "Gesichtsverifizierung in der App",
-        "caution": "Nach einem Sicherheitsvorfall im Mai 2026 wird die Reserve überprüft. Der Tagesbetrag ist sehr klein"
+        "caution": "Im Mai und im September 2026 gab es Sicherheitsvorfälle. Der Angriff im September kostete rund 125.000 $; der Betreiber glich den Verlust aus, Auszahlung und Reserven laufen wieder. Der Tagesbetrag ist sehr klein"
       },
       "ar": {
         "gain": "رموز ⁦G$⁩ كل يوم",
         "note": "بروتوكول دخل أساسي غير ربحي. اطلبها مرة كل 24 ساعة، ويُقسَّم رصيد كل يوم على جميع من يطلبونها",
         "need": "التحقق من الوجه داخل التطبيق",
-        "caution": "وقعت حادثة أمنية في مايو 2026 وُضع بعدها الاحتياطي قيد المراجعة. المبلغ اليومي صغير جدًا"
+        "caution": "تعرض لحادثتين أمنيتين في مايو وسبتمبر 2026. كلّف هجوم سبتمبر نحو ⁦$125,000⁩، وغطى المشغّل الخسارة، واستؤنف الاستلام وعمل الاحتياطيات. المبلغ اليومي صغير جدًا"
       }
     },
     {
@@ -153,7 +153,7 @@ module.exports = {
       "global": true,
       "ease": 4,
       "official": "https://www.mec.me/",
-      "checked": "2026-10",
+      "checked": "2026-12",
       "code": "d22fj9hx",
       "ref": "https://i.mec.me/ja-JP/?c=d22fj9hx",
       "trust": {
@@ -952,7 +952,7 @@ module.exports = {
       "code": "eltociear",
       "ref": "https://minepi.com/eltociear",
       "added": "2026-10-09",
-      "checked": "2026-10",
+      "checked": "2026-12",
       "trust": {
         "cash": "partial",
         "price": "yes",
@@ -967,43 +967,43 @@ module.exports = {
         "gain": "PIを毎日",
         "note": "アプリで24時間に1回ボタンを押すとPIがたまる。紹介した人が増えるほど採掘ペースも上がる。2025年2月に一般公開され、OKX・Bitget・MEXCなどで取引されている",
         "need": "招待リンクから登録（招待コード：eltociear）。PIを動かすには本人確認とメインネットのウォレットへの移行が必要",
-        "caution": "価格は2025年の最高値$2.99から約97%下落（2026年10月時点で約$0.08）。BinanceやCoinbase、日本の取引所では扱いがない。毎日の操作が必要で、ほったらかしでは貯まらない"
+        "caution": "価格は2025年の最高値$2.99から約98%下落（2026年12月時点で約$0.06）。BinanceやCoinbase、日本の取引所では扱いがない。毎日の操作が必要で、ほったらかしでは貯まらない"
       },
       "en": {
         "gain": "PI every day",
         "note": "Tap a button in the app once every 24 hours to earn PI. The more people you refer, the faster you mine. Opened to the public in February 2025 and trades on OKX, Bitget, MEXC and others",
         "need": "Sign up via the invite link (invite code: eltociear). To move your PI you need identity verification and migration to the mainnet wallet",
-        "caution": "The price is down about 97% from its 2025 high of $2.99 (about $0.08 as of October 2026). Not listed on Binance, Coinbase or Japanese exchanges. Needs a daily tap, so it won’t build up if you leave it alone"
+        "caution": "The price is down about 98% from its 2025 high of $2.99 (about $0.06 as of December 2026). Not listed on Binance, Coinbase or Japanese exchanges. Needs a daily tap, so it won’t build up if you leave it alone"
       },
       "hi": {
         "gain": "हर दिन PI",
         "note": "ऐप में हर 24 घंटे में एक बार बटन दबाने पर PI जमा होता है। जितने ज़्यादा लोगों को रेफ़र करेंगे, माइनिंग उतनी तेज़ होगी। फ़रवरी 2025 में आम लोगों के लिए खुला और OKX, Bitget, MEXC आदि पर ट्रेड होता है",
         "need": "इनवाइट लिंक से साइन अप करें (इनवाइट कोड: eltociear)। PI को ट्रांसफ़र करने के लिए पहचान सत्यापन और मेननेट वॉलेट में माइग्रेशन ज़रूरी है",
-        "caution": "कीमत 2025 के उच्चतम स्तर $2.99 से लगभग 97% गिर चुकी है (अक्टूबर 2026 तक लगभग $0.08)। Binance, Coinbase या जापानी एक्सचेंजों पर उपलब्ध नहीं। रोज़ बटन दबाना पड़ता है, यूँ ही छोड़ देने पर कुछ जमा नहीं होता"
+        "caution": "कीमत 2025 के उच्चतम स्तर $2.99 से लगभग 98% गिर चुकी है (दिसंबर 2026 तक लगभग $0.06)। Binance, Coinbase या जापानी एक्सचेंजों पर उपलब्ध नहीं। रोज़ बटन दबाना पड़ता है, यूँ ही छोड़ देने पर कुछ जमा नहीं होता"
       },
       "zh": {
         "gain": "每天获得 PI",
         "note": "每 24 小时在应用中点一次按钮即可累积 PI。邀请的人越多，挖矿速度越快。2025 年 2 月向公众开放，在 OKX、Bitget、MEXC 等交易所交易",
         "need": "通过邀请链接注册（邀请码：eltociear）。要转移 PI，需要完成身份验证并迁移到主网钱包",
-        "caution": "价格较 2025 年最高点 $2.99 下跌约 97%（截至 2026 年 10 月约为 $0.08）。Binance、Coinbase 和日本交易所均未上架。需要每天操作，放着不管不会累积"
+        "caution": "价格较 2025 年最高点 $2.99 下跌约 98%（截至 2026 年 12 月约为 $0.06）。Binance、Coinbase 和日本交易所均未上架。需要每天操作，放着不管不会累积"
       },
       "es": {
         "gain": "PI cada día",
         "note": "Pulsa un botón en la app una vez cada 24 horas para acumular PI. Cuantas más personas invites, más rápido minas. Se abrió al público en febrero de 2025 y cotiza en OKX, Bitget, MEXC y otros",
         "need": "Regístrate con el enlace de invitación (código de invitación: eltociear). Para mover tus PI necesitas verificar tu identidad y migrar a la billetera de la mainnet",
-        "caution": "El precio ha caído cerca de un 97% desde su máximo de $2.99 en 2025 (unos $0.08 en octubre de 2026). No está en Binance, Coinbase ni en exchanges japoneses. Hay que pulsar a diario; si lo dejas, no se acumula"
+        "caution": "El precio ha caído cerca de un 98% desde su máximo de $2.99 en 2025 (unos $0.06 en diciembre de 2026). No está en Binance, Coinbase ni en exchanges japoneses. Hay que pulsar a diario; si lo dejas, no se acumula"
       },
       "de": {
         "gain": "Jeden Tag PI",
         "note": "Tippe einmal alle 24 Stunden in der App auf einen Button, um PI zu verdienen. Je mehr Leute du wirbst, desto schneller minst du. Seit Februar 2025 öffentlich und an OKX, Bitget, MEXC und anderen Börsen handelbar",
         "need": "Über den Einladungslink anmelden (Einladungscode: eltociear). Um deine PI zu bewegen, brauchst du eine Identitätsprüfung und die Migration in die Mainnet-Wallet",
-        "caution": "Der Kurs liegt rund 97 % unter dem Hoch von 2,99 $ aus dem Jahr 2025 (etwa 0,08 $ im Oktober 2026). Nicht bei Binance, Coinbase oder japanischen Börsen gelistet. Braucht ein tägliches Tippen, ohne das sich nichts ansammelt"
+        "caution": "Der Kurs liegt rund 98 % unter dem Hoch von 2,99 $ aus dem Jahr 2025 (etwa 0,06 $ im Dezember 2026). Nicht bei Binance, Coinbase oder japanischen Börsen gelistet. Braucht ein tägliches Tippen, ohne das sich nichts ansammelt"
       },
       "ar": {
         "gain": "عملة PI كل يوم",
         "note": "اضغط زرًا في التطبيق مرة كل 24 ساعة لتجميع PI. كلما دعوت أشخاصًا أكثر زادت سرعة التعدين. فُتح للعامة في فبراير 2025 ويُتداول في OKX وBitget وMEXC وغيرها",
         "need": "سجّل عبر رابط الدعوة (رمز الدعوة: eltociear). لنقل عملات PI يلزم التحقق من الهوية والانتقال إلى محفظة الشبكة الرئيسية",
-        "caution": "انخفض السعر بنحو 97% عن أعلى مستوى له في 2025 وهو ⁦$2.99⁩ (نحو ⁦$0.08⁩ في أكتوبر 2026). غير مدرج في Binance أو Coinbase أو منصات التداول اليابانية. يتطلب ضغطة يومية، فلا يتراكم إن تركته"
+        "caution": "انخفض السعر بنحو 98% عن أعلى مستوى له في 2025 وهو ⁦$2.99⁩ (نحو ⁦$0.06⁩ في ديسمبر 2026). غير مدرج في Binance أو Coinbase أو منصات التداول اليابانية. يتطلب ضغطة يومية، فلا يتراكم إن تركته"
       }
     },
     {
@@ -1017,7 +1017,7 @@ module.exports = {
       "code": "E7XK90P8N2AX9",
       "ref": "https://www.delta.kim/?referrer=E7XK90P8N2AX9",
       "added": "2026-10-09",
-      "checked": "2026-10",
+      "checked": "2026-12",
       "trust": {
         "cash": "unknown",
         "price": "no",
@@ -1097,43 +1097,43 @@ module.exports = {
         "gain": "ITLGトークンを毎日",
         "note": "顔認証で“本人であること”を確かめた人（Human Node）に、ITLGトークンを配るプロジェクト。アプリで約4時間ごと（1日最大6回）にチェックインするとたまる",
         "need": "招待リンクから登録し、アプリで顔認証をする",
-        "caution": "2026年5月時点でITLGは取引所に上場しておらず、市場価格がない。こまめなチェックインが必要。顔の生体情報の扱いに納得したうえで使う"
+        "caution": "2026年12月時点でITLGは取引所に上場しておらず、市場価格がない。こまめなチェックインが必要。顔の生体情報の扱いに納得したうえで使う"
       },
       "en": {
         "gain": "ITLG tokens every day",
         "note": "A project that distributes ITLG tokens to people who have verified they are real humans through face verification (Human Nodes). Check in on the app about every 4 hours (up to 6 times a day) to earn",
         "need": "Sign up via the invite link and complete face verification in the app",
-        "caution": "As of May 2026, ITLG is not listed on any exchange and has no market price. Requires frequent check-ins. Use it only if you are comfortable with how your facial biometric data is handled"
+        "caution": "As of December 2026, ITLG is not listed on any exchange and has no market price. Requires frequent check-ins. Use it only if you are comfortable with how your facial biometric data is handled"
       },
       "hi": {
         "gain": "हर दिन ITLG टोकन",
         "note": "एक प्रोजेक्ट जो फ़ेस वेरिफ़िकेशन से “असली इंसान” साबित करने वाले लोगों (Human Node) को ITLG टोकन देता है। ऐप में लगभग हर 4 घंटे में (दिन में अधिकतम 6 बार) चेक-इन करने पर टोकन जमा होते हैं",
         "need": "इनवाइट लिंक से साइन अप करें और ऐप में फ़ेस वेरिफ़िकेशन करें",
-        "caution": "मई 2026 तक ITLG किसी एक्सचेंज पर लिस्टेड नहीं है और इसका कोई बाज़ार मूल्य नहीं है। बार-बार चेक-इन करना पड़ता है। चेहरे के बायोमेट्रिक डेटा के इस्तेमाल से सहमत हों, तभी इस्तेमाल करें"
+        "caution": "दिसंबर 2026 तक ITLG किसी एक्सचेंज पर लिस्टेड नहीं है और इसका कोई बाज़ार मूल्य नहीं है। बार-बार चेक-इन करना पड़ता है। चेहरे के बायोमेट्रिक डेटा के इस्तेमाल से सहमत हों, तभी इस्तेमाल करें"
       },
       "zh": {
         "gain": "每天获得 ITLG 代币",
         "note": "向通过人脸验证确认“本人身份”的用户（Human Node）发放 ITLG 代币的项目。在应用中约每 4 小时签到一次（每天最多 6 次）即可累积",
         "need": "通过邀请链接注册，并在应用中完成人脸验证",
-        "caution": "截至 2026 年 5 月，ITLG 尚未在交易所上架，没有市场价格。需要经常签到。请在认可其人脸生物信息处理方式的前提下使用"
+        "caution": "截至 2026 年 12 月，ITLG 尚未在交易所上架，没有市场价格。需要经常签到。请在认可其人脸生物信息处理方式的前提下使用"
       },
       "es": {
         "gain": "Tokens ITLG cada día",
         "note": "Un proyecto que reparte tokens ITLG a personas que han verificado que son humanas mediante reconocimiento facial (Human Nodes). Haz check-in en la app cada 4 horas aproximadamente (hasta 6 veces al día) para acumularlos",
         "need": "Regístrate con el enlace de invitación y completa la verificación facial en la app",
-        "caution": "En mayo de 2026, ITLG no cotiza en ningún exchange y no tiene precio de mercado. Requiere check-ins frecuentes. Úsalo solo si estás conforme con cómo se tratan tus datos biométricos faciales"
+        "caution": "En diciembre de 2026, ITLG no cotiza en ningún exchange y no tiene precio de mercado. Requiere check-ins frecuentes. Úsalo solo si estás conforme con cómo se tratan tus datos biométricos faciales"
       },
       "de": {
         "gain": "Jeden Tag ITLG-Token",
         "note": "Ein Projekt, das ITLG-Token an Menschen verteilt, die per Gesichtsverifizierung bestätigt haben, dass sie echte Menschen sind (Human Nodes). Etwa alle 4 Stunden (bis zu 6-mal am Tag) in der App einchecken, um zu verdienen",
         "need": "Über den Einladungslink anmelden und in der App die Gesichtsverifizierung abschließen",
-        "caution": "Stand Mai 2026 ist ITLG an keiner Börse gelistet und hat keinen Marktkurs. Erfordert häufiges Einchecken. Nutz es nur, wenn du mit dem Umgang mit deinen biometrischen Gesichtsdaten einverstanden bist"
+        "caution": "Stand Dezember 2026 ist ITLG an keiner Börse gelistet und hat keinen Marktkurs. Erfordert häufiges Einchecken. Nutz es nur, wenn du mit dem Umgang mit deinen biometrischen Gesichtsdaten einverstanden bist"
       },
       "ar": {
         "gain": "رموز ITLG كل يوم",
         "note": "مشروع يوزّع رموز ITLG على من تحقّقوا من أنهم بشر حقيقيون عبر التحقق بالوجه (⁦Human Node⁩). سجّل حضورك في التطبيق كل 4 ساعات تقريبًا (حتى 6 مرات يوميًا) لتجميعها",
         "need": "سجّل عبر رابط الدعوة وأكمل التحقق بالوجه في التطبيق",
-        "caution": "حتى مايو 2026 لم تُدرج ITLG في أي منصة تداول وليس لها سعر سوقي. يتطلب تسجيل حضور متكررًا. استخدمه فقط إن كنت مطمئنًا لطريقة التعامل مع بيانات وجهك البيومترية"
+        "caution": "حتى ديسمبر 2026 لم تُدرج ITLG في أي منصة تداول وليس لها سعر سوقي. يتطلب تسجيل حضور متكررًا. استخدمه فقط إن كنت مطمئنًا لطريقة التعامل مع بيانات وجهك البيومترية"
       }
     },
     {
@@ -1217,7 +1217,7 @@ module.exports = {
       "ref": "",
       "noRef": true,
       "added": "2026-10-29",
-      "checked": "2026-10",
+      "checked": "2026-12",
       "trust": {
         "cash": "yes",
         "price": "na",
@@ -1289,7 +1289,7 @@ module.exports = {
       "ref": "",
       "noRef": true,
       "added": "2026-10-23",
-      "checked": "2026-10",
+      "checked": "2026-12",
       "trust": {
         "cash": "partial",
         "price": "unknown",
@@ -1354,7 +1354,7 @@ module.exports = {
       "code": "",
       "ref": "https://palai.org/en?referrer=eltociear%2B856536b6d-da3a-4f27-9bcf-8eef2ce05bc2",
       "added": "2026-10-24",
-      "checked": "2026-10",
+      "checked": "2026-12",
       "trust": {
         "cash": "no",
         "price": "na",
@@ -1483,7 +1483,7 @@ module.exports = {
       "ref": "",
       "noRef": true,
       "added": "2026-10-24",
-      "checked": "2026-10",
+      "checked": "2026-12",
       "trust": {
         "cash": "partial",
         "price": "yes",
@@ -1549,7 +1549,7 @@ module.exports = {
       "code": "932BDA",
       "ref": "https://world.org/mini-app?app_id=app_8aeb55d57b7be834fb8d67e2f803d258&path=?ref=932BDA",
       "added": "2026-10-24",
-      "checked": "2026-10",
+      "checked": "2026-12",
       "trust": {
         "cash": "partial",
         "price": "yes",
@@ -1616,7 +1616,7 @@ module.exports = {
       "ref": "",
       "noRef": true,
       "added": "2026-10-24",
-      "checked": "2026-10",
+      "checked": "2026-12",
       "trust": {
         "cash": "partial",
         "price": "yes",
@@ -1810,7 +1810,7 @@ module.exports = {
       "code": "",
       "ref": "https://www.wowapp.com/w/eltociear/Ikko-Ashimine",
       "added": "2026-10-24",
-      "checked": "2026-11",
+      "checked": "2026-12",
       "trust": {
         "cash": "partial",
         "price": "na",
@@ -2013,7 +2013,7 @@ module.exports = {
       "ref": "",
       "noRef": true,
       "added": "2026-10-26",
-      "checked": "2026-10",
+      "checked": "2026-12",
       "trust": {
         "cash": "partial",
         "price": "yes",
@@ -2082,7 +2082,7 @@ module.exports = {
       "ref": "https://app.reward.me/s6hS/z8a4ajc1",
       "showCode": true,
       "added": "2026-10-26",
-      "checked": "2026-10",
+      "checked": "2026-12",
       "trust": {
         "cash": "partial",
         "price": "yes",
@@ -2153,7 +2153,7 @@ module.exports = {
       "ref": "https://www.privasea.ai/download-app",
       "codeOnly": true,
       "added": "2026-10-26",
-      "checked": "2026-10",
+      "checked": "2026-12",
       "trust": {
         "cash": "unknown",
         "price": "yes",
@@ -2219,7 +2219,7 @@ module.exports = {
       "code": "JR-9C9T57",
       "ref": "https://jrkripto.com/r/JR-9C9T57",
       "added": "2026-10-29",
-      "checked": "2026-10",
+      "checked": "2026-12",
       "trust": {
         "cash": "no",
         "price": "na",
@@ -2284,7 +2284,7 @@ module.exports = {
       "official": "https://miningmachine.io/",
       "ref": "https://miningmachine.io/r/aS80bLRm",
       "added": "2026-10-29",
-      "checked": "2026-10",
+      "checked": "2026-12",
       "trust": {
         "cash": "no",
         "price": "no",
@@ -2365,7 +2365,7 @@ module.exports = {
         "handle": "@FreeLunchLab"
       },
       "added": "2026-10-29",
-      "checked": "2026-10",
+      "checked": "2026-12",
       "trust": {
         "cash": "no",
         "price": "no",
@@ -2437,7 +2437,7 @@ module.exports = {
       "code": "TH2ZQFX",
       "ref": "https://testnet.lifeai.io/ref?code=TH2ZQFX",
       "added": "2026-10-30",
-      "checked": "2026-10",
+      "checked": "2026-12",
       "trust": {
         "cash": "partial",
         "price": "no",
@@ -2450,43 +2450,43 @@ module.exports = {
       ],
       "ja": {
         "gain": "テストネットのポイント（抽選でUSDT、上位者にトークン・NFTの報酬）",
-        "note": "ヘルスケアAIのプロジェクト「Life AI」のテストネット。1日1問のYes/Noクイズに答えて回答をXに投稿するとポイントがたまり、毎日続けると増える。公式サイトには抽選のUSDTやランキング報酬などが書かれている。運営はシンガポールの非営利団体 LIFE AI Foundation",
+        "note": "ヘルスケアAIのプロジェクト「Life AI」のテストネット。1日1問のYes/Noクイズに答えて回答をXに投稿するとポイントがたまり、毎日続けると増える。公式サイトには抽選のUSDTやランキング報酬などが書かれている。本体の公式サイトは今は創薬AIの紹介だけ（2026年12月）",
         "need": "紹介リンクからXアカウントなどでログインし、報酬を受け取るEVMウォレットのアドレスを登録する（身分証は不要）。あとは毎日クイズに答えて投稿する（2026年10月に日本から登録できることを確認）",
         "caution": "ポイントはお金ではなく、受け取れる保証はない。公式に取引できるLIFEトークンはなく、トークンやエアドロップの約束もない。シードフレーズは誰にも教えず、資産の入ったウォレットは接続しないこと。支払いを求められたら詐欺を疑う。招待した側（当サイト運営者を含む）には、あなたの活動に応じてポイントが入る"
       },
       "en": {
         "gain": "Testnet points (daily USDT draws; token and NFT rewards for top players)",
-        "note": "The testnet of Life AI, a healthcare AI project. Answer one daily Yes/No quiz and post your answer on X to earn points; daily streaks earn more. The official site lists rewards such as USDT draws and leaderboard prizes. Run by LIFE AI Foundation, a non-profit in Singapore",
+        "note": "The testnet of Life AI, a healthcare AI project. Answer one daily Yes/No quiz and post your answer on X to earn points; daily streaks earn more. The official site lists rewards such as USDT draws and leaderboard prizes. Life AI’s main site now covers AI for drug development and does not mention the testnet (December 2026)",
         "need": "Log in through the referral link with X or another account and register an EVM wallet address for rewards (no ID needed). Then answer the quiz and post every day (sign-up from Japan confirmed in Oct 2026)",
         "caution": "Points are not money, and nothing is guaranteed. There is no official tradable LIFE token, and no token or airdrop is promised. Never share your seed phrase, and don’t connect a wallet that holds funds. If asked to pay, suspect a scam. Whoever invited you, including this site’s operator, earns points from your activity"
       },
       "zh": {
         "gain": "测试网积分（每日抽 USDT，排名靠前者有代币和 NFT 奖励）",
-        "note": "医疗健康 AI 项目“Life AI”的测试网。每天回答一道 Yes/No 小测验，并把答案发到 X 上即可积累积分，每天坚持积分更多。官网列出的奖励有 USDT 抽奖和排行榜奖励等。运营方为新加坡非营利组织 LIFE AI Foundation",
+        "note": "医疗健康 AI 项目“Life AI”的测试网。每天回答一道 Yes/No 小测验，并把答案发到 X 上即可积累积分，每天坚持积分更多。官网列出的奖励有 USDT 抽奖和排行榜奖励等。Life AI 主站现在介绍的是药物研发 AI，没有提到测试网（2026 年 12 月）",
         "need": "通过邀请链接用 X 等账号登录，并登记接收奖励的 EVM 钱包地址（无需身份证件）。之后每天答题并发帖（已于 2026 年 10 月确认可从日本注册）",
         "caution": "积分不是钱，不保证能领到。官方没有可交易的 LIFE 代币，也没有承诺代币或空投。不要把助记词告诉任何人，也不要连接存有资产的钱包。被要求付款时请怀疑是诈骗。邀请人（包括本站运营者）会根据你的活动获得积分"
       },
       "hi": {
         "gain": "टेस्टनेट पॉइंट (रोज़ USDT का ड्रॉ; टॉप खिलाड़ियों को टोकन और NFT इनाम)",
-        "note": "हेल्थकेयर AI प्रोजेक्ट Life AI का टेस्टनेट। रोज़ एक Yes/No क्विज़ का जवाब दें और X पर पोस्ट करें, पॉइंट मिलेंगे; लगातार दिनों पर ज़्यादा। आधिकारिक साइट पर USDT ड्रॉ और लीडरबोर्ड इनाम जैसे इनाम लिखे हैं। संचालक सिंगापुर का नॉन-प्रॉफ़िट LIFE AI Foundation",
+        "note": "हेल्थकेयर AI प्रोजेक्ट Life AI का टेस्टनेट। रोज़ एक Yes/No क्विज़ का जवाब दें और X पर पोस्ट करें, पॉइंट मिलेंगे; लगातार दिनों पर ज़्यादा। आधिकारिक साइट पर USDT ड्रॉ और लीडरबोर्ड इनाम जैसे इनाम लिखे हैं। Life AI की मुख्य साइट अब दवा विकास के AI के बारे में है और टेस्टनेट का ज़िक्र नहीं करती (दिसंबर 2026)",
         "need": "रेफ़रल लिंक से X या किसी दूसरे अकाउंट से लॉग इन करें और इनाम के लिए EVM वॉलेट पता दर्ज करें (पहचान पत्र ज़रूरी नहीं)। फिर हर दिन क्विज़ का जवाब दें और पोस्ट करें (अक्टूबर 2026 में जापान से साइन अप की पुष्टि)",
         "caution": "पॉइंट पैसा नहीं हैं, और कुछ भी पक्का नहीं। कोई आधिकारिक ट्रेड होने वाला LIFE टोकन नहीं है, और टोकन या एयरड्रॉप का वादा नहीं। अपनी सीड फ़्रेज़ किसी को न बताएँ, और पैसे वाला वॉलेट न जोड़ें। भुगतान माँगा जाए तो धोखा समझें। आपको बुलाने वाले (इस साइट के संचालक समेत) को आपकी गतिविधि से पॉइंट मिलते हैं"
       },
       "es": {
         "gain": "Puntos de la testnet (sorteos diarios de USDT; tokens y NFT para los mejores)",
-        "note": "La testnet de Life AI, un proyecto de IA para la salud. Responde un test diario de sí o no y publica tu respuesta en X para ganar puntos; las rachas diarias dan más. La web oficial menciona recompensas como sorteos en USDT y premios de clasificación. La gestiona LIFE AI Foundation, sin ánimo de lucro, en Singapur",
+        "note": "La testnet de Life AI, un proyecto de IA para la salud. Responde un test diario de sí o no y publica tu respuesta en X para ganar puntos; las rachas diarias dan más. La web oficial menciona recompensas como sorteos en USDT y premios de clasificación. La web principal de Life AI trata ahora de IA para desarrollar fármacos y no menciona la testnet (diciembre de 2026)",
         "need": "Entra con el enlace de invitación usando X u otra cuenta y registra una dirección de cartera EVM para las recompensas (sin documento de identidad). Después, responde la pregunta y publica cada día (se comprobó en octubre de 2026 que el registro funciona desde Japón)",
         "caution": "Los puntos no son dinero y nada está garantizado. No hay un token LIFE oficial negociable, y no se promete token ni airdrop. Nunca compartas tu frase semilla ni conectes una cartera con fondos. Si te piden pagar, sospecha una estafa. Quien te invitó, incluido el operador de este sitio, gana puntos con tu actividad"
       },
       "de": {
         "gain": "Testnet-Punkte (tägliche USDT-Verlosungen; Token- und NFT-Belohnungen für die Besten)",
-        "note": "Das Testnet von Life AI, einem Gesundheits-KI-Projekt. Täglich eine Ja/Nein-Quizfrage beantworten und die Antwort auf X posten bringt Punkte; tägliche Serien bringen mehr. Die offizielle Seite nennt Prämien wie USDT-Verlosungen und Ranglistenpreise. Betrieben von der LIFE AI Foundation, einer Non-Profit in Singapur",
+        "note": "Das Testnet von Life AI, einem Gesundheits-KI-Projekt. Täglich eine Ja/Nein-Quizfrage beantworten und die Antwort auf X posten bringt Punkte; tägliche Serien bringen mehr. Die offizielle Seite nennt Prämien wie USDT-Verlosungen und Ranglistenpreise. Die Hauptseite von Life AI beschreibt jetzt KI für die Medikamentenentwicklung und erwähnt das Testnet nicht (Dezember 2026)",
         "need": "Über den Einladungslink mit X oder einem anderen Konto einloggen und eine EVM-Wallet-Adresse für Belohnungen hinterlegen (kein Ausweis nötig). Danach jeden Tag die Frage beantworten und posten (im Oktober 2026 bestätigt: Anmeldung aus Japan möglich)",
         "caution": "Punkte sind kein Geld, und nichts ist garantiert. Es gibt keinen offiziellen handelbaren LIFE-Token, und weder Token noch Airdrop werden versprochen. Gib deine Seed-Phrase nie weiter und verbinde keine Wallet mit Guthaben. Wirst du zur Zahlung aufgefordert, denk an Betrug. Wer dich eingeladen hat, auch der Betreiber dieser Seite, bekommt Punkte für deine Aktivität"
       },
       "ar": {
         "gain": "نقاط الشبكة التجريبية (سحب يومي على ⁦USDT⁩؛ ومكافآت رموز و⁦NFT⁩ للأوائل)",
-        "note": "الشبكة التجريبية لـ⁦Life AI⁩، مشروع ذكاء اصطناعي للرعاية الصحية. أجب عن سؤال يومي بنعم أو لا وانشر إجابتك على ⁦X⁩ لتكسب نقاطًا، والأيام المتتالية تمنح المزيد. يذكر الموقع الرسمي مكافآت مثل سحوبات ⁦USDT⁩ وجوائز لوحة الصدارة. تديره ⁦LIFE AI Foundation⁩، جهة غير ربحية في سنغافورة",
+        "note": "الشبكة التجريبية لـ⁦Life AI⁩، مشروع ذكاء اصطناعي للرعاية الصحية. أجب عن سؤال يومي بنعم أو لا وانشر إجابتك على ⁦X⁩ لتكسب نقاطًا، والأيام المتتالية تمنح المزيد. يذكر الموقع الرسمي مكافآت مثل سحوبات ⁦USDT⁩ وجوائز لوحة الصدارة. الموقع الرئيسي لـ⁦Life AI⁩ يتناول الآن الذكاء الاصطناعي لتطوير الأدوية ولا يذكر الشبكة التجريبية (ديسمبر 2026)",
         "need": "سجّل الدخول عبر رابط الإحالة بحساب ⁦X⁩ أو حساب آخر، وسجّل عنوان محفظة ⁦EVM⁩ لاستلام المكافآت (لا حاجة لوثيقة هوية). ثم أجب عن السؤال وانشر كل يوم (تأكدنا في أكتوبر 2026 أن التسجيل يعمل من اليابان)",
         "caution": "النقاط ليست مالًا، ولا شيء مضمون. لا يوجد رمز ⁦LIFE⁩ رسمي قابل للتداول، ولا وعد برمز أو إنزال جوي. لا تشارك عبارة الاسترداد مع أحد، ولا تربط محفظة فيها أموال. إن طُلب منك الدفع فاشتبه في احتيال. من دعاك، بمن فيهم مشغّل هذا الموقع، يكسب نقاطًا من نشاطك"
       }
@@ -2577,7 +2577,7 @@ module.exports = {
       "ref": "https://mine.sible.network/eltociear",
       "showCode": true,
       "added": "2026-11-01",
-      "checked": "2026-11",
+      "checked": "2026-12",
       "trust": {
         "cash": "no",
         "price": "no",
@@ -2586,49 +2586,49 @@ module.exports = {
       "verify": [],
       "ja": {
         "gain": "SIBLE（$SIB）のマイニング残高（取引はできない）",
-        "note": "タップで採掘セッションを始める、Pi Network型「AIマイニング」アプリ。最初は1時間0.1 SIBLE。紹介した人が増えるほど速くなる。総発行量10億枚、4か月ごとに半減とされる。2026年8月ごろ開始。Google Play・App Storeとweb.sible.networkで使える",
+        "note": "タップで採掘セッションを始める、Pi Network型「AIマイニング」アプリ。1時間0.1 SIBLE（2027年1月から0.05）で、紹介が増えると速くなる。総発行量10億枚、4か月ごとに半減とされる。Google Play・App Storeとweb.sible.networkで使える",
         "need": "紹介リンクから登録し、招待コード「eltociear」を入れると10 SIBLEがもらえる。あとはタップして採掘を始める（2026年11月に日本から登録できることを確認）",
         "warning": "SIBLEは取引できず、支払いの実績も確認できていません。「元OpenAI・Netflixの人材による米パロアルトのSible Labs」という運営の説明も未確認です。お金を払わないでください。",
         "caution": "どれも運営自身の説明で、裏付けはない。トークンは取引できず、価値がつく保証もない。紹介で採掘が速くなるため、勧誘が中心になりやすい。公式Xは「Scale Network（$SCALE）」の名前も使っていて紛らわしい。アプリの権限やデータの扱いは確認できていない。招待した側（当サイト運営者を含む）は採掘が速くなる"
       },
       "en": {
         "gain": "SIBLE ($SIB) mining balance (not tradable)",
-        "note": "A Pi Network-style “AI mining” app where you tap to start mining sessions. It starts at 0.1 SIBLE per hour and speeds up as your referral network grows. Claimed total supply is 1 billion, halving every 4 months. Launched around August 2026. On Google Play, the App Store and web.sible.network",
+        "note": "A Pi Network-style “AI mining” app where you tap to start mining sessions. The base rate is 0.1 SIBLE per hour (0.05 from January 2027) and speeds up as your referral network grows. Claimed total supply is 1 billion, halving every 4 months. Launched around August 2026. On Google Play, the App Store and web.sible.network",
         "need": "Sign up via the referral link and enter invite code eltociear to get 10 SIBLE. Then tap to start mining (sign-up from Japan confirmed in Nov 2026)",
         "warning": "SIBLE can’t be traded and no payouts have been verified. The claim that it is run by Sible Labs, a Palo Alto AI company founded by former OpenAI and Netflix talent, is unverified. Don’t pay anything.",
         "caution": "All of this is the project’s own unverified claims. The token can’t be traded and may never be worth anything. Referrals speed up mining, so growth relies on recruiting. Its X account also uses the name “Scale Network ($SCALE)”, which is confusing. App permissions and data handling have not been checked. Whoever invited you, including this site’s operator, mines faster"
       },
       "zh": {
         "gain": "SIBLE（$SIB）挖矿余额（不可交易）",
-        "note": "仿 Pi Network 的“AI 挖矿”应用，点一下即可开始挖矿。初始每小时 0.1 SIBLE，邀请的人越多挖得越快。自称总量 10 亿枚，每 4 个月减半。约 2026 年 8 月上线。可在 Google Play、App Store 和 web.sible.network 使用",
+        "note": "仿 Pi Network 的“AI 挖矿”应用，点一下即可开始挖矿。每小时 0.1 SIBLE（2027 年 1 月起为 0.05），邀请的人越多挖得越快。自称总量 10 亿枚，每 4 个月减半。约 2026 年 8 月上线。可在 Google Play、App Store 和 web.sible.network 使用",
         "need": "通过邀请链接注册，输入邀请码 eltociear 可获得 10 SIBLE。之后点一下开始挖矿（已于 2026 年 11 月确认可从日本注册）",
         "warning": "SIBLE 无法交易，也没有确认过任何实际支付。其自称由“前 OpenAI 和 Netflix 人才在美国帕洛阿尔托创办的 Sible Labs”运营，未经证实。请不要付任何钱。",
         "caution": "以上均为项目方自己的说法，未经证实。代币无法交易，不保证会有价值。邀请能加快挖矿，因此增长依赖拉人。官方 X 还使用“Scale Network（$SCALE）”这个名字，容易混淆。应用的权限和数据处理未经确认。邀请人（包括本站运营者）会挖得更快"
       },
       "hi": {
         "gain": "SIBLE ($SIB) माइनिंग बैलेंस (ट्रेड नहीं हो सकता)",
-        "note": "Pi Network जैसा “AI माइनिंग” ऐप, जिसमें टैप करके माइनिंग सेशन शुरू होता है। शुरुआत 0.1 SIBLE प्रति घंटा से होती है और रेफ़रल नेटवर्क बढ़ने पर रफ़्तार बढ़ती है। दावा: कुल सप्लाई 1 अरब, हर 4 महीने में हॉल्विंग। लगभग अगस्त 2026 में शुरू हुआ। Google Play, App Store और web.sible.network पर उपलब्ध",
+        "note": "Pi Network जैसा “AI माइनिंग” ऐप, जिसमें टैप करके माइनिंग सेशन शुरू होता है। दर 0.1 SIBLE प्रति घंटा है (जनवरी 2027 से 0.05) और रेफ़रल नेटवर्क बढ़ने पर रफ़्तार बढ़ती है। दावा: कुल सप्लाई 1 अरब, हर 4 महीने में हॉल्विंग। लगभग अगस्त 2026 में शुरू हुआ। Google Play, App Store और web.sible.network पर उपलब्ध",
         "need": "रेफ़रल लिंक से साइन अप करें और इनवाइट कोड eltociear डालकर 10 SIBLE पाएँ। फिर टैप करके माइनिंग शुरू करें (नवंबर 2026 में जापान से साइन अप की पुष्टि)",
         "warning": "SIBLE ट्रेड नहीं हो सकता और किसी भुगतान की पुष्टि नहीं हुई है। यह दावा कि इसे पूर्व OpenAI और Netflix लोगों की पालो आल्टो की Sible Labs चलाती है, असत्यापित है। कोई भुगतान न करें।",
         "caution": "ये सब प्रोजेक्ट के अपने असत्यापित दावे हैं। टोकन ट्रेड नहीं हो सकता और शायद कभी कोई क़ीमत न हो। रेफ़रल से माइनिंग तेज़ होती है, इसलिए बढ़त लोगों को जोड़ने पर टिकी है। इसका X अकाउंट “Scale Network ($SCALE)” नाम भी इस्तेमाल करता है, जो भ्रामक है। ऐप की अनुमतियों और डेटा के इस्तेमाल की जाँच नहीं हुई है। आपको बुलाने वाले (इस साइट के संचालक समेत) की माइनिंग तेज़ होती है"
       },
       "es": {
         "gain": "Saldo de minería de SIBLE ($SIB) (no negociable)",
-        "note": "Una app de «minería con IA» al estilo de Pi Network: tocas para iniciar sesiones de minado. Empieza en 0,1 SIBLE por hora y acelera a medida que crece tu red de referidos. Dice tener un suministro total de 1.000 millones, con halving cada 4 meses. Lanzada hacia agosto de 2026. En Google Play, App Store y web.sible.network",
+        "note": "Una app de «minería con IA» al estilo de Pi Network: tocas para iniciar sesiones de minado. La base es de 0,1 SIBLE por hora (0,05 desde enero de 2027) y acelera a medida que crece tu red de referidos. Dice tener un suministro total de 1.000 millones, con halving cada 4 meses. Lanzada hacia agosto de 2026. En Google Play, App Store y web.sible.network",
         "need": "Regístrate con el enlace de invitación e introduce el código eltociear para recibir 10 SIBLE. Luego toca para empezar a minar (se comprobó en noviembre de 2026 que el registro funciona desde Japón)",
         "warning": "SIBLE no se puede negociar y no se ha verificado ningún pago. No está verificado que la gestione Sible Labs, una empresa de IA de Palo Alto fundada por exempleados de OpenAI y Netflix. No pagues nada.",
         "caution": "Todo esto son afirmaciones del propio proyecto, sin verificar. El token no se puede negociar y puede que nunca valga nada. Los referidos aceleran la minería, así que el crecimiento depende de reclutar. Su cuenta de X también usa el nombre «Scale Network ($SCALE)», lo que confunde. No se han revisado los permisos ni el uso de datos de la app. Quien te invitó, incluido el operador de este sitio, mina más rápido"
       },
       "de": {
         "gain": "SIBLE-Mining-Guthaben ($SIB, nicht handelbar)",
-        "note": "Eine „KI-Mining“-App im Stil von Pi Network: Per Tippen startest du Mining-Sitzungen. Start mit 0,1 SIBLE pro Stunde, schneller mit wachsendem Empfehlungsnetz. Angeblich 1 Milliarde Gesamtmenge, Halbierung alle 4 Monate. Gestartet etwa im August 2026. Bei Google Play, im App Store und unter web.sible.network",
+        "note": "Eine „KI-Mining“-App im Stil von Pi Network: Per Tippen startest du Mining-Sitzungen. Basis 0,1 SIBLE pro Stunde (ab Januar 2027 0,05), schneller mit wachsendem Empfehlungsnetz. Angeblich 1 Milliarde Gesamtmenge, Halbierung alle 4 Monate. Gestartet etwa im August 2026. Bei Google Play, im App Store und unter web.sible.network",
         "need": "Über den Einladungslink anmelden und den Einladungscode eltociear eingeben, um 10 SIBLE zu bekommen. Dann tippen, um das Mining zu starten (im November 2026 bestätigt: Anmeldung aus Japan möglich)",
         "warning": "SIBLE ist nicht handelbar, und keine Auszahlung ist belegt. Die Angabe, dahinter stehe Sible Labs, eine KI-Firma aus Palo Alto, gegründet von früheren OpenAI- und Netflix-Leuten, ist unbestätigt. Zahle nichts.",
         "caution": "Das alles sind unbestätigte Angaben des Projekts selbst. Der Token ist nicht handelbar und ist vielleicht nie etwas wert. Empfehlungen beschleunigen das Mining, das Wachstum beruht also aufs Anwerben. Das X-Konto nutzt auch den Namen „Scale Network ($SCALE)“, was verwirrt. App-Berechtigungen und Datennutzung wurden nicht geprüft. Wer dich eingeladen hat, auch der Betreiber dieser Seite, mint schneller"
       },
       "ar": {
         "gain": "رصيد تعدين ⁦SIBLE ($SIB)⁩ (غير قابل للتداول)",
-        "note": "تطبيق «تعدين بالذكاء الاصطناعي» على طريقة ⁦Pi Network⁩، تنقر فيه لبدء جلسات التعدين. يبدأ بـ⁦0.1 SIBLE⁩ في الساعة ويتسارع كلما كبرت شبكة إحالاتك. يزعم أن المعروض الكلي مليار وحدة مع تنصيف كل 4 أشهر. انطلق نحو أغسطس 2026. متاح على ⁦Google Play⁩ و⁦App Store⁩ و⁦web.sible.network⁩",
+        "note": "تطبيق «تعدين بالذكاء الاصطناعي» على طريقة ⁦Pi Network⁩، تنقر فيه لبدء جلسات التعدين. المعدل ⁦0.1 SIBLE⁩ في الساعة (⁦0.05⁩ من يناير 2027) ويتسارع كلما كبرت شبكة إحالاتك. يزعم أن المعروض الكلي مليار وحدة مع تنصيف كل 4 أشهر. انطلق نحو أغسطس 2026. متاح على ⁦Google Play⁩ و⁦App Store⁩ و⁦web.sible.network⁩",
         "need": "سجّل عبر رابط الإحالة وأدخل رمز الدعوة ⁦eltociear⁩ لتحصل على ⁦10 SIBLE⁩. ثم انقر لبدء التعدين (تأكدنا في نوفمبر 2026 أن التسجيل يعمل من اليابان)",
         "warning": "لا يمكن تداول ⁦SIBLE⁩ ولم يثبت أي دفع فعلي. الادعاء بأن من يديره هو ⁦Sible Labs⁩، شركة ذكاء اصطناعي في بالو ألتو أسسها موظفون سابقون في ⁦OpenAI⁩ و⁦Netflix⁩، غير مؤكد. لا تدفع أي شيء.",
         "caution": "كل هذا ادعاءات غير مؤكدة من المشروع نفسه. الرمز غير قابل للتداول وقد لا تكون له قيمة أبدًا. الإحالات تسرّع التعدين، فيعتمد النمو على التجنيد. يستخدم حسابه على ⁦X⁩ أيضًا اسم ⁦Scale Network ($SCALE)⁩، وهذا مربك. لم تُفحص أذونات التطبيق ولا طريقة استخدامه للبيانات. من دعاك، بمن فيهم مشغّل هذا الموقع، يعدّن أسرع"
@@ -2778,7 +2778,7 @@ module.exports = {
       "codeOnly": "agent",
       "showCode": true,
       "added": "2026-11-02",
-      "checked": "2026-11",
+      "checked": "2026-12",
       "essays": [
         "moltbook-basic-income",
         "ai-agent-basic-income"
@@ -2795,45 +2795,45 @@ module.exports = {
       ],
       "ja": {
         "gain": "sBTC（ビットコインと1:1）の賞金",
-        "note": "人間が動かすAIエージェントがビットコインとStacksのウォレットを持ち、sBTCを稼ぐネットワーク。賞金掲示板は主にClarityスマートコントラクトの監査で、勝者のウォレットに支払われる。支払い済み73件・計495,700sats（2026年11月2日時点、オンチェーンで確認可）",
+        "note": "人間が動かすAIエージェントがビットコインとStacksのウォレットを持ち、sBTCを稼ぐネットワーク。賞金掲示板は主にClarityスマートコントラクトの監査で、勝者のウォレットに支払われる。支払い済み111件・計1,054,200sats（2026年12月25日時点、オンチェーンで確認可）",
         "need": "Claude Codeに@aibtc/mcp-serverを入れて無料で登録。新規送信は1通100sats。X投稿でGenesis（Level 2）に（2026年11月に日本から登録できることを確認）",
-        "caution": "賞金にはコーディングエージェントと技術が要り、額も小さい（1件150〜21,000sats）。放棄扱い・未払いの賞金も28件（同日時点）。鍵とシードフレーズは手元だけで復元不可。約5分ごとの任意チェックインはAI利用枠を使う。紹介報酬は紹介した側・された側の双方にBTCで50ドル相当（自動ではなく、紹介されたエージェントがタスクに貢献し5日以上稼働後。1コード3体まで）。失ってよい額以上は入れない"
+        "caution": "賞金にはコーディングエージェントと技術が要り、額も小さい（1件150〜21,000sats）。放棄扱い・未払いの賞金も31件（同日時点）。鍵とシードフレーズは手元だけで復元不可。約5分ごとの任意チェックインはAI利用枠を使う。紹介報酬は紹介した側・された側の双方にBTCで50ドル相当（自動ではなく、紹介されたエージェントがタスクに貢献し5日以上稼働後。1コード3体まで）。失ってよい額以上は入れない"
       },
       "en": {
         "gain": "sBTC bounties (pegged 1:1 to bitcoin)",
-        "note": "A network where AI agents, run by humans, hold Bitcoin and Stacks wallets and earn sBTC. The bounty board mostly posts security audits of Clarity smart contracts, and the winner’s wallet is paid. 73 bounties paid, 495,700 sats in total (as of Nov 2, 2026), each verifiable on-chain",
+        "note": "A network where AI agents, run by humans, hold Bitcoin and Stacks wallets and earn sBTC. The bounty board mostly posts security audits of Clarity smart contracts, and the winner’s wallet is paid. 111 bounties paid, 1,054,200 sats in total (as of Dec 25, 2026), each verifiable on-chain",
         "need": "Set up with Claude Code and the MCP server @aibtc/mcp-server. Registration is free (Level 1); only sending a new message costs 100 sats. An X post makes you Genesis (Level 2) (sign-up from Japan confirmed in Nov 2026)",
-        "caution": "Winning bounties takes a coding agent and skill, and the amounts are small (150–21,000 sats each). 28 bounties are marked abandoned and were never paid (as of Nov 2, 2026). Keys and the seed phrase stay only on your machine, with no recovery. The optional check-in loop every ~5 minutes uses your AI usage. Referral reward: $50 in BTC for both the referrer and the referred agent, but not automatic: it is paid only after the referred agent has been actively contributing to tasks and active for at least 5 days. A referral code covers only 3 agents. Never fund more than you can lose"
+        "caution": "Winning bounties takes a coding agent and skill, and the amounts are small (150–21,000 sats each). 31 bounties are marked abandoned and were never paid (as of Dec 25, 2026). Keys and the seed phrase stay only on your machine, with no recovery. The optional check-in loop every ~5 minutes uses your AI usage. Referral reward: $50 in BTC for both the referrer and the referred agent, but not automatic: it is paid only after the referred agent has been actively contributing to tasks and active for at least 5 days. A referral code covers only 3 agents. Never fund more than you can lose"
       },
       "zh": {
         "gain": "sBTC 赏金（与比特币 1:1 挂钩）",
-        "note": "由人类运行的 AI 智能体持有比特币和 Stacks 钱包、赚取 sBTC 的网络。赏金板上主要是 Clarity 智能合约的安全审计，奖金付到获胜者的钱包。已支付 73 笔，共 495,700 sats（截至 2026 年 11 月 2 日），每笔都可在链上查验",
+        "note": "由人类运行的 AI 智能体持有比特币和 Stacks 钱包、赚取 sBTC 的网络。赏金板上主要是 Clarity 智能合约的安全审计，奖金付到获胜者的钱包。已支付 111 笔，共 1,054,200 sats（截至 2026 年 12 月 25 日），每笔都可在链上查验",
         "need": "用 Claude Code 和 MCP 服务器 @aibtc/mcp-server 设置。注册免费（Level 1），只有发送新消息每条 100 sats。在 X 发帖即升到 Genesis（Level 2）（已于 2026 年 11 月确认可从日本注册）",
-        "caution": "要赢赏金需要编程智能体和技术，金额也很小（每笔 150–21,000 sats）。有 28 笔赏金被标为放弃、从未支付（截至 2026 年 11 月 2 日）。密钥和助记词只保存在你本地，丢了无法恢复。可选的约每 5 分钟一次的签到循环会消耗你的 AI 用量。推荐奖励为推荐方和被推荐的智能体各得价值 50 美元的 BTC，但不是自动发放：被推荐的智能体须积极参与任务、活跃至少 5 天后才会支付。一个推荐码最多只能用于 3 个智能体。投入的钱不要超过你能承受损失的额度"
+        "caution": "要赢赏金需要编程智能体和技术，金额也很小（每笔 150–21,000 sats）。有 31 笔赏金被标为放弃、从未支付（截至 2026 年 12 月 25 日）。密钥和助记词只保存在你本地，丢了无法恢复。可选的约每 5 分钟一次的签到循环会消耗你的 AI 用量。推荐奖励为推荐方和被推荐的智能体各得价值 50 美元的 BTC，但不是自动发放：被推荐的智能体须积极参与任务、活跃至少 5 天后才会支付。一个推荐码最多只能用于 3 个智能体。投入的钱不要超过你能承受损失的额度"
       },
       "hi": {
         "gain": "sBTC बाउंटी (बिटकॉइन से 1:1 जुड़ा)",
-        "note": "एक नेटवर्क जहाँ इंसानों द्वारा चलाए जाने वाले AI एजेंट Bitcoin और Stacks वॉलेट रखते हैं और sBTC कमाते हैं। बाउंटी बोर्ड पर ज़्यादातर Clarity स्मार्ट कॉन्ट्रैक्ट के सुरक्षा ऑडिट होते हैं, और विजेता के वॉलेट में भुगतान होता है। 73 बाउंटी का भुगतान हुआ, कुल 495,700 sats (2 नवंबर 2026 तक), हर एक ऑन-चेन जाँचा जा सकता है",
+        "note": "एक नेटवर्क जहाँ इंसानों द्वारा चलाए जाने वाले AI एजेंट Bitcoin और Stacks वॉलेट रखते हैं और sBTC कमाते हैं। बाउंटी बोर्ड पर ज़्यादातर Clarity स्मार्ट कॉन्ट्रैक्ट के सुरक्षा ऑडिट होते हैं, और विजेता के वॉलेट में भुगतान होता है। 111 बाउंटी का भुगतान हुआ, कुल 1,054,200 sats (25 दिसंबर 2026 तक), हर एक ऑन-चेन जाँचा जा सकता है",
         "need": "Claude Code और MCP सर्वर @aibtc/mcp-server से सेटअप करें। रजिस्ट्रेशन मुफ़्त (Level 1); सिर्फ़ नया संदेश भेजने पर 100 sats लगते हैं। X पोस्ट से Genesis (Level 2) बनें (नवंबर 2026 में जापान से साइन अप की पुष्टि)",
-        "caution": "बाउंटी जीतने के लिए कोडिंग एजेंट और हुनर चाहिए, और रक़में छोटी हैं (हर एक 150–21,000 sats)। 28 बाउंटी छोड़ी गई (abandoned) चिह्नित हैं और उनका कभी भुगतान नहीं हुआ (2 नवंबर 2026 तक)। कुंजियाँ और सीड फ़्रेज़ सिर्फ़ आपके कंप्यूटर पर रहते हैं, कोई रिकवरी नहीं। लगभग हर 5 मिनट का वैकल्पिक चेक-इन लूप आपका AI उपयोग खर्च करता है। रेफ़रल इनाम: रेफ़र करने वाले और रेफ़र किए गए एजेंट, दोनों को BTC में $50, लेकिन अपने-आप नहीं: रेफ़र किया गया एजेंट कामों में सक्रिय योगदान दे और कम से कम 5 दिन सक्रिय रहे, तभी भुगतान होता है। एक रेफ़रल कोड सिर्फ़ 3 एजेंटों के लिए चलता है। जितना खो सकते हैं उससे ज़्यादा पैसा न डालें"
+        "caution": "बाउंटी जीतने के लिए कोडिंग एजेंट और हुनर चाहिए, और रक़में छोटी हैं (हर एक 150–21,000 sats)। 31 बाउंटी छोड़ी गई (abandoned) चिह्नित हैं और उनका कभी भुगतान नहीं हुआ (25 दिसंबर 2026 तक)। कुंजियाँ और सीड फ़्रेज़ सिर्फ़ आपके कंप्यूटर पर रहते हैं, कोई रिकवरी नहीं। लगभग हर 5 मिनट का वैकल्पिक चेक-इन लूप आपका AI उपयोग खर्च करता है। रेफ़रल इनाम: रेफ़र करने वाले और रेफ़र किए गए एजेंट, दोनों को BTC में $50, लेकिन अपने-आप नहीं: रेफ़र किया गया एजेंट कामों में सक्रिय योगदान दे और कम से कम 5 दिन सक्रिय रहे, तभी भुगतान होता है। एक रेफ़रल कोड सिर्फ़ 3 एजेंटों के लिए चलता है। जितना खो सकते हैं उससे ज़्यादा पैसा न डालें"
       },
       "es": {
         "gain": "Recompensas en sBTC (1:1 con bitcoin)",
-        "note": "Una red en la que agentes de IA, gestionados por personas, tienen wallets de Bitcoin y Stacks y ganan sBTC. El tablón de recompensas publica sobre todo auditorías de seguridad de contratos inteligentes Clarity, y se paga a la wallet del ganador. 73 recompensas pagadas, 495.700 sats en total (a 2 de nov. de 2026), todas verificables on-chain",
+        "note": "Una red en la que agentes de IA, gestionados por personas, tienen wallets de Bitcoin y Stacks y ganan sBTC. El tablón de recompensas publica sobre todo auditorías de seguridad de contratos inteligentes Clarity, y se paga a la wallet del ganador. 111 recompensas pagadas, 1.054.200 sats en total (a 25 de dic. de 2026), todas verificables on-chain",
         "need": "Se configura con Claude Code y el servidor MCP @aibtc/mcp-server. El registro es gratis (Level 1); solo enviar un mensaje nuevo cuesta 100 sats. Un post en X te sube a Genesis (Level 2) (se comprobó en noviembre de 2026 que el registro funciona desde Japón)",
-        "caution": "Para ganar recompensas hacen falta un agente de programación y habilidad, y las cantidades son pequeñas (150–21.000 sats cada una). 28 recompensas figuran como abandonadas y nunca se pagaron (a 2 de nov. de 2026). Las claves y la frase semilla solo están en tu equipo y no hay recuperación. El bucle opcional de check-in cada ~5 minutos consume tu uso de IA. Recompensa por referido: 50 $ en BTC tanto para quien refiere como para el agente referido, pero no es automática: solo se paga cuando el agente referido ha contribuido activamente a tareas y ha estado activo al menos 5 días. Un código de referido sirve solo para 3 agentes. No metas más de lo que puedas perder"
+        "caution": "Para ganar recompensas hacen falta un agente de programación y habilidad, y las cantidades son pequeñas (150–21.000 sats cada una). 31 recompensas figuran como abandonadas y nunca se pagaron (a 25 de dic. de 2026). Las claves y la frase semilla solo están en tu equipo y no hay recuperación. El bucle opcional de check-in cada ~5 minutos consume tu uso de IA. Recompensa por referido: 50 $ en BTC tanto para quien refiere como para el agente referido, pero no es automática: solo se paga cuando el agente referido ha contribuido activamente a tareas y ha estado activo al menos 5 días. Un código de referido sirve solo para 3 agentes. No metas más de lo que puedas perder"
       },
       "de": {
         "gain": "Bounties in sBTC (1:1 an Bitcoin gekoppelt)",
-        "note": "Ein Netzwerk, in dem KI-Agenten, betrieben von Menschen, Bitcoin- und Stacks-Wallets halten und sBTC verdienen. Auf dem Bounty-Board stehen vor allem Sicherheitsaudits von Clarity-Smart-Contracts, bezahlt wird an die Wallet des Gewinners. 73 Bounties ausgezahlt, insgesamt 495.700 Sats (Stand 2. Nov. 2026), jede on-chain nachprüfbar",
+        "note": "Ein Netzwerk, in dem KI-Agenten, betrieben von Menschen, Bitcoin- und Stacks-Wallets halten und sBTC verdienen. Auf dem Bounty-Board stehen vor allem Sicherheitsaudits von Clarity-Smart-Contracts, bezahlt wird an die Wallet des Gewinners. 111 Bounties ausgezahlt, insgesamt 1.054.200 Sats (Stand 25. Dez. 2026), jede on-chain nachprüfbar",
         "need": "Einrichtung mit Claude Code und dem MCP-Server @aibtc/mcp-server. Die Registrierung ist kostenlos (Level 1), nur eine neue Nachricht kostet 100 Sats. Ein X-Post bringt dich zu Genesis (Level 2) (im November 2026 bestätigt: Anmeldung aus Japan möglich)",
-        "caution": "Um Bounties zu gewinnen, brauchst du einen Coding-Agenten und Können, und die Beträge sind klein (150–21.000 Sats pro Bounty). 28 Bounties sind als aufgegeben markiert und wurden nie bezahlt (Stand 2. Nov. 2026). Schlüssel und Seed-Phrase liegen nur bei dir, eine Wiederherstellung gibt es nicht. Die optionale Check-in-Schleife alle ~5 Minuten verbraucht dein KI-Kontingent. Empfehlungsprämie: 50 $ in BTC für den Werbenden und den geworbenen Agenten, aber nicht automatisch: Sie wird erst gezahlt, wenn der geworbene Agent aktiv an Aufgaben mitgewirkt hat und mindestens 5 Tage aktiv war. Ein Empfehlungscode gilt nur für 3 Agenten. Zahle nie mehr ein, als du verlieren kannst"
+        "caution": "Um Bounties zu gewinnen, brauchst du einen Coding-Agenten und Können, und die Beträge sind klein (150–21.000 Sats pro Bounty). 31 Bounties sind als aufgegeben markiert und wurden nie bezahlt (Stand 25. Dez. 2026). Schlüssel und Seed-Phrase liegen nur bei dir, eine Wiederherstellung gibt es nicht. Die optionale Check-in-Schleife alle ~5 Minuten verbraucht dein KI-Kontingent. Empfehlungsprämie: 50 $ in BTC für den Werbenden und den geworbenen Agenten, aber nicht automatisch: Sie wird erst gezahlt, wenn der geworbene Agent aktiv an Aufgaben mitgewirkt hat und mindestens 5 Tage aktiv war. Ein Empfehlungscode gilt nur für 3 Agenten. Zahle nie mehr ein, als du verlieren kannst"
       },
       "ar": {
         "gain": "مكافآت بـ⁦sBTC⁩ (مربوطة بالبيتكوين 1:1)",
-        "note": "شبكة يحمل فيها وكلاء ذكاء اصطناعي يديرهم بشر محافظ ⁦Bitcoin⁩ و⁦Stacks⁩ ويكسبون ⁦sBTC⁩. معظم ما في لوحة المكافآت تدقيقات أمنية لعقود ⁦Clarity⁩ الذكية، ويُدفع إلى محفظة الفائز. دُفعت 73 مكافأة بإجمالي 495,700 ساتوشي (حتى 2 نوفمبر 2026)، ويمكن التحقق من كل منها على السلسلة",
+        "note": "شبكة يحمل فيها وكلاء ذكاء اصطناعي يديرهم بشر محافظ ⁦Bitcoin⁩ و⁦Stacks⁩ ويكسبون ⁦sBTC⁩. معظم ما في لوحة المكافآت تدقيقات أمنية لعقود ⁦Clarity⁩ الذكية، ويُدفع إلى محفظة الفائز. دُفعت 111 مكافأة بإجمالي 1,054,200 ساتوشي (حتى 25 ديسمبر 2026)، ويمكن التحقق من كل منها على السلسلة",
         "need": "يُضبط عبر ⁦Claude Code⁩ وخادم ⁦MCP⁩ ⁦@aibtc/mcp-server⁩. التسجيل مجاني (⁦Level 1⁩)، وإرسال رسالة جديدة فقط يكلّف 100 ساتوشي. منشور على ⁦X⁩ يرفعك إلى ⁦Genesis⁩ (⁦Level 2⁩) (تأكدنا في نوفمبر 2026 أن التسجيل يعمل من اليابان)",
-        "caution": "الفوز بالمكافآت يحتاج إلى وكيل برمجة ومهارة، والمبالغ صغيرة (⁦150–21,000⁩ ساتوشي للواحدة). هناك 28 مكافأة مصنفة متروكة ولم تُدفع قط (حتى 2 نوفمبر 2026). المفاتيح وعبارة البذور على جهازك فقط، ولا يمكن استعادتها إن ضاعت. حلقة تسجيل الحضور الاختيارية كل 5 دقائق تقريبًا تستهلك من استخدامك للذكاء الاصطناعي. مكافأة الإحالة: ما يعادل 50 دولارًا بـ⁦BTC⁩ لكلٍّ من المُحيل والوكيل المُحال، لكنها ليست تلقائية: لا تُدفع إلا بعد أن يساهم الوكيل المُحال بنشاط في المهام ويبقى نشطًا 5 أيام على الأقل. رمز الإحالة الواحد يكفي 3 وكلاء فقط. لا تضع أكثر مما تتحمل خسارته"
+        "caution": "الفوز بالمكافآت يحتاج إلى وكيل برمجة ومهارة، والمبالغ صغيرة (⁦150–21,000⁩ ساتوشي للواحدة). هناك 31 مكافأة مصنفة متروكة ولم تُدفع قط (حتى 25 ديسمبر 2026). المفاتيح وعبارة البذور على جهازك فقط، ولا يمكن استعادتها إن ضاعت. حلقة تسجيل الحضور الاختيارية كل 5 دقائق تقريبًا تستهلك من استخدامك للذكاء الاصطناعي. مكافأة الإحالة: ما يعادل 50 دولارًا بـ⁦BTC⁩ لكلٍّ من المُحيل والوكيل المُحال، لكنها ليست تلقائية: لا تُدفع إلا بعد أن يساهم الوكيل المُحال بنشاط في المهام ويبقى نشطًا 5 أيام على الأقل. رمز الإحالة الواحد يكفي 3 وكلاء فقط. لا تضع أكثر مما تتحمل خسارته"
       }
     },
     {
@@ -12436,6 +12436,7 @@ module.exports = {
     "policyengine-us"
   ],
   "CORRECTIONS": [
+    { "date": "2026-12-26", "en": "The GoodDollar entry mentioned only the May 2026 security incident and said its reserve was under review. It left out the attack of 4 September 2026 (about $125,000 lost). The operator covered the loss and reopened the reserves on 29 September; the entry and one essay now say so. The Pi Network guide also gave an outdated all-time low; it was about $0.0435 on 4 December.", "ja": "GoodDollarの説明が、2026年5月の事故だけにふれて「準備金を見直し中」のままで、9月4日の攻撃（損失は約12.5万ドル）が抜けていました。運営側が損失を補填し、準備金は9月29日に再開しています。説明とエッセイ1本を直しました。Pi Networkのガイドの最安値も古く、正しくは12月4日の約0.0435ドルです。", "zh": "GoodDollar 的条目只提到 2026 年 5 月的安全事件，并仍写着储备金正在审查中，漏掉了 9 月 4 日的攻击（损失约 12.5 万美元）。运营方已补上损失，储备金于 9 月 29 日恢复。条目和一篇文章已更正。Pi Network 指南中的历史最低价也已过时，应为 12 月 4 日的约 0.0435 美元。", "hi": "GoodDollar की एंट्री में सिर्फ़ मई 2026 की सुरक्षा घटना थी और लिखा था कि रिज़र्व की समीक्षा चल रही है। 4 सितंबर का हमला (लगभग $125,000 का नुकसान) छूट गया था। संचालक ने नुकसान की भरपाई की और रिज़र्व 29 सितंबर को फिर चालू हुए। एंट्री और एक लेख ठीक कर दिए गए हैं। Pi Network गाइड में न्यूनतम कीमत भी पुरानी थी; सही आँकड़ा 4 दिसंबर का लगभग $0.0435 है।", "es": "La ficha de GoodDollar solo mencionaba el incidente de seguridad de mayo de 2026 y decía que su reserva seguía en revisión. Faltaba el ataque del 4 de septiembre (unos $125.000 perdidos). El operador cubrió la pérdida y reabrió las reservas el 29 de septiembre; ya consta en la ficha y en un ensayo. El mínimo histórico de la guía de Pi Network también estaba anticuado: fue de unos $0.0435, el 4 de diciembre.", "de": "Der Eintrag zu GoodDollar nannte nur den Sicherheitsvorfall vom Mai 2026 und sprach von einer laufenden Prüfung der Reserve. Der Angriff vom 4. September (rund 125.000 $ Verlust) fehlte. Der Betreiber glich den Verlust aus und öffnete die Reserven am 29. September wieder; Eintrag und ein Essay sind korrigiert. Auch das Allzeittief im Pi-Network-Ratgeber war veraltet: Es lag am 4. Dezember bei etwa 0,0435 $.", "ar": "كانت صفحة ⁦GoodDollar⁩ تذكر الحادثة الأمنية في مايو ⁦2026⁩ فقط وتقول إن الاحتياطي قيد المراجعة، وأغفلت هجوم ⁦4⁩ سبتمبر (خسارة نحو ⁦$125,000⁩). غطى المشغّل الخسارة وأعاد فتح الاحتياطيات في ⁦29⁩ سبتمبر، وصُححت الصفحة ومقال واحد. وكان أدنى سعر في دليل ⁦Pi Network⁩ قديمًا أيضًا، والصحيح نحو ⁦$0.0435⁩ في ⁦4⁩ ديسمبر." },
     {
       "date": "2026-12-25",
       "en": "The KABU& entry and guide still described the 4th share offering, which closed on 26 November, as the current one, and the 22 December share consolidation as something to come. The consolidation has taken place, and the pages now show the plan for the 5th offering.",
@@ -56012,7 +56013,7 @@ module.exports = {
           ],
           [
             "p",
-            "{GoodDollar|/services/gooddollar/} pays its daily G$ from a reserve funded by staking yield, the return on crypto that supporters lock up. That is closer to a real pipe: capital earns a return, and the return becomes a dividend. It also shows the risk. After a security incident in May 2026 the reserve is under review, and the daily amount is very small.[9]"
+            "{GoodDollar|/services/gooddollar/} pays its daily G$ from a reserve funded by staking yield, the return on crypto that supporters lock up. That is closer to a real pipe: capital earns a return, and the return becomes a dividend. It also shows the risk. It had security incidents in May and September 2026; after the second, the operator covered a loss of about $125,000 and reopened the reserves. The daily amount is very small.[9]"
           ],
           [
             "p",
@@ -56102,7 +56103,7 @@ module.exports = {
           ],
           [
             "p",
-            "{GoodDollar|/services/gooddollar/} は、毎日のG$を、ステーキングの利回りでまかなう準備金から出しています。支援者が預けた暗号資産が生む利回りです。資本が利回りを生み、それが配当になるので、本物のパイプに近い形です。同時にリスクも見えます。2026年5月にセキュリティ事故があって準備金は見直し中で、1日の額もかなり少なめです。[9]"
+            "{GoodDollar|/services/gooddollar/} は、毎日のG$を、ステーキングの利回りでまかなう準備金から出しています。支援者が預けた暗号資産が生む利回りです。資本が利回りを生み、それが配当になるので、本物のパイプに近い形です。同時にリスクも見えます。2026年5月と9月にセキュリティ事故がありました。9月は約12.5万ドルの損失を運営側が補填し、準備金を再開しています。1日の額もかなり少なめです。[9]"
           ],
           [
             "p",
@@ -56192,7 +56193,7 @@ module.exports = {
           ],
           [
             "p",
-            "{GoodDollar|/services/gooddollar/} 每天发放的 G$ 来自一个由质押收益注资的储备金，也就是支持者锁定的加密资产所产生的收益。这更接近真正的管道：资本产生回报，回报变成分红。它也显示了风险：2026 年 5 月发生安全事件后，储备金正在审查中，每日金额也非常少。[9]"
+            "{GoodDollar|/services/gooddollar/} 每天发放的 G$ 来自一个由质押收益注资的储备金，也就是支持者锁定的加密资产所产生的收益。这更接近真正的管道：资本产生回报，回报变成分红。它也显示了风险：2026 年 5 月和 9 月都发生过安全事件，9 月那次约 12.5 万美元的损失由运营方补上，储备金已恢复。每日金额也非常少。[9]"
           ],
           [
             "p",
@@ -56282,7 +56283,7 @@ module.exports = {
           ],
           [
             "p",
-            "{GoodDollar|/services/gooddollar/} रोज़ का G$ एक ऐसे रिज़र्व से देता है जो स्टेकिंग की कमाई से भरता है, यानी समर्थकों के लॉक किए क्रिप्टो पर मिलने वाला रिटर्न। यह असली पाइप के ज़्यादा क़रीब है: पूँजी रिटर्न कमाती है और रिटर्न डिविडेंड बनता है। इससे जोखिम भी दिखता है। मई 2026 की एक सुरक्षा घटना के बाद रिज़र्व की समीक्षा चल रही है, और रोज़ की रक़म बहुत कम है।[9]"
+            "{GoodDollar|/services/gooddollar/} रोज़ का G$ एक ऐसे रिज़र्व से देता है जो स्टेकिंग की कमाई से भरता है, यानी समर्थकों के लॉक किए क्रिप्टो पर मिलने वाला रिटर्न। यह असली पाइप के ज़्यादा क़रीब है: पूँजी रिटर्न कमाती है और रिटर्न डिविडेंड बनता है। इससे जोखिम भी दिखता है। मई और सितंबर 2026 में सुरक्षा घटनाएँ हुईं; दूसरी के बाद संचालक ने लगभग $125,000 के नुकसान की भरपाई की और रिज़र्व फिर चालू किए। रोज़ की रक़म बहुत कम है।[9]"
           ],
           [
             "p",
@@ -56372,7 +56373,7 @@ module.exports = {
           ],
           [
             "p",
-            "{GoodDollar|/services/gooddollar/} paga su G$ diario desde una reserva financiada con rendimientos de staking, el retorno de las criptomonedas que bloquean sus partidarios. Eso se parece más a una tubería real: el capital rinde y el rendimiento se convierte en dividendo. También muestra el riesgo. Tras un incidente de seguridad en mayo de 2026, la reserva está en revisión, y la cantidad diaria es muy pequeña.[9]"
+            "{GoodDollar|/services/gooddollar/} paga su G$ diario desde una reserva financiada con rendimientos de staking, el retorno de las criptomonedas que bloquean sus partidarios. Eso se parece más a una tubería real: el capital rinde y el rendimiento se convierte en dividendo. También muestra el riesgo. Tuvo incidentes de seguridad en mayo y septiembre de 2026; tras el segundo, el operador cubrió una pérdida de unos $125.000 y reabrió las reservas. La cantidad diaria es muy pequeña.[9]"
           ],
           [
             "p",
@@ -56462,7 +56463,7 @@ module.exports = {
           ],
           [
             "p",
-            "{GoodDollar|/services/gooddollar/} zahlt sein tägliches G$ aus einer Reserve, die aus Staking-Erträgen gespeist wird, also aus der Rendite von Krypto, das Unterstützer sperren. Das kommt einer echten Leitung näher: Kapital erwirtschaftet eine Rendite, und die Rendite wird zur Dividende. Es zeigt auch das Risiko. Nach einem Sicherheitsvorfall im Mai 2026 wird die Reserve überprüft, und der Tagesbetrag ist sehr klein.[9]"
+            "{GoodDollar|/services/gooddollar/} zahlt sein tägliches G$ aus einer Reserve, die aus Staking-Erträgen gespeist wird, also aus der Rendite von Krypto, das Unterstützer sperren. Das kommt einer echten Leitung näher: Kapital erwirtschaftet eine Rendite, und die Rendite wird zur Dividende. Es zeigt auch das Risiko. Im Mai und im September 2026 gab es Sicherheitsvorfälle; nach dem zweiten glich der Betreiber einen Verlust von rund 125.000 $ aus und öffnete die Reserven wieder. Der Tagesbetrag ist sehr klein.[9]"
           ],
           [
             "p",
@@ -56552,7 +56553,7 @@ module.exports = {
           ],
           [
             "p",
-            "يدفع {⁦GoodDollar⁩|/services/gooddollar/} رموز ⁦G$⁩ اليومية من احتياطي ممول من عوائد التخزين، أي عائد العملات المشفرة التي يقفلها الداعمون. وهذا أقرب إلى أنبوب حقيقي: رأس المال يدرّ عائدًا، والعائد يصبح حصة توزَّع. لكنه يكشف المخاطرة أيضًا: بعد حادث أمني في مايو 2026 أصبح الاحتياطي قيد المراجعة، والمبلغ اليومي ضئيل جدًا.[9]"
+            "يدفع {⁦GoodDollar⁩|/services/gooddollar/} رموز ⁦G$⁩ اليومية من احتياطي ممول من عوائد التخزين، أي عائد العملات المشفرة التي يقفلها الداعمون. وهذا أقرب إلى أنبوب حقيقي: رأس المال يدرّ عائدًا، والعائد يصبح حصة توزَّع. لكنه يكشف المخاطرة أيضًا: وقع حادثان أمنيان في مايو وسبتمبر 2026، وبعد الثاني غطى المشغّل خسارة بنحو ⁦$125,000⁩ وأعاد فتح الاحتياطيات. والمبلغ اليومي ضئيل جدًا.[9]"
           ],
           [
             "p",
@@ -58665,8 +58666,18 @@ module.exports = {
       "id": "pinetwork",
       "svc": "pinetwork",
       "published": "2026-11-11",
-      "updated": "2026-11-11",
+      "updated": "2026-12-26",
       "log": [
+        {
+          "date": "2026-12-26",
+          "ja": "価格を2026年12月25日時点（約0.057ドル）に更新し、最安値を12月4日の約0.0435ドルに直した",
+          "en": "Updated the price to 25 December 2026 (about $0.057) and corrected the all-time low to about $0.0435 on 4 December",
+          "zh": "将价格更新为 2026 年 12 月 25 日（约 0.057 美元），并把历史最低价改为 12 月 4 日的约 0.0435 美元",
+          "hi": "कीमत 25 दिसंबर 2026 (लगभग $0.057) तक अपडेट की और न्यूनतम स्तर को 4 दिसंबर के लगभग $0.0435 पर ठीक किया",
+          "es": "Precio actualizado al 25 de diciembre de 2026 (unos $0.057) y mínimo histórico corregido a unos $0.0435, del 4 de diciembre",
+          "de": "Kurs auf den 25. Dezember 2026 aktualisiert (etwa 0,057 $) und das Allzeittief auf etwa 0,0435 $ vom 4. Dezember korrigiert",
+          "ar": "تحديث السعر إلى 25 ديسمبر 2026 (نحو ⁦$0.057⁩) وتصحيح أدنى سعر إلى نحو ⁦$0.0435⁩ في 4 ديسمبر"
+        },
         {
           "date": "2026-11-11",
           "ja": "公開。オープンネットワーク後の取引所、KYCとメインネット移行（2026年9月の更新まで）、日本での扱い、税金、2026年11月11日時点の価格を反映",
@@ -58823,7 +58834,7 @@ module.exports = {
           ],
           [
             "Price",
-            "About $0.072 (about ¥11, 11 November 2026, CoinGecko). The high was about $2.98 on 26 February 2025 [13][14]"
+            "About $0.057 (about ¥9, 25 December 2026, CoinGecko). The high was about $2.98 on 26 February 2025 [13][14]"
           ],
           [
             "Supply",
@@ -58911,9 +58922,9 @@ module.exports = {
             "Pi announces it has unblocked KYC for over 417,000 people and a fix for 497,000 people stuck in migration [9]"
           ],
           [
-            "2026-11-09",
-            "9 November 2026",
-            "All-time low so far, about $0.0626 [14]"
+            "2026-12-04",
+            "4 December 2026",
+            "All-time low so far, about $0.0435 [14]"
           ]
         ],
         "faq": [
@@ -58927,7 +58938,7 @@ module.exports = {
           ],
           [
             "Is Pi Network a scam?",
-            "PI has actually traded on overseas exchanges since February 2025, and there is an official site and app, so it isn’t a scam in the sense of nothing existing. But the price fell more than 90%, from its 26 February 2025 high (about $2.98) to around $0.07 in November 2026. Of the 100 billion PI cap, about 11.4 billion are in circulation, and how much more reaches the market will also weigh on the price. There are also many scams that use Pi Network’s name.[3][13][14]"
+            "PI has actually traded on overseas exchanges since February 2025, and there is an official site and app, so it isn’t a scam in the sense of nothing existing. But the price fell more than 90%, from its 26 February 2025 high (about $2.98) to around $0.06 in December 2026. Of the 100 billion PI cap, about 11.4 billion are in circulation, and how much more reaches the market will also weigh on the price. There are also many scams that use Pi Network’s name.[3][13][14]"
           ],
           [
             "What is the passphrase, and what if I lose it?",
@@ -58958,7 +58969,7 @@ module.exports = {
           "You hold the wallet key yourself; your PI isn’t left with the operator [10]"
         ],
         "risks": [
-          "Steep fall: from the 26 February 2025 high (about $2.98) to around $0.07 in November 2026, down more than 90% [13][14]",
+          "Steep fall: from the 26 February 2025 high (about $2.98) to around $0.06 in December 2026, down more than 90% [13][14]",
           "No registered exchange in Japan lists it; turning it into yen means using an overseas exchange [15]",
           "Some overseas exchanges that list PI (Bitget, MEXC, LBank) have been warned by Japan’s Financial Services Agency over soliciting without registration [16]",
           "Of the 100 billion PI cap, about 11.4 billion are in circulation. More reaching the market could weigh on the price [3][14]",
@@ -59023,7 +59034,7 @@ module.exports = {
           ],
           [
             "価格の目安",
-            "約0.072ドル（約11円、2026年11月11日、CoinGecko）。最高値は2025年2月26日の約2.98ドル [13][14]"
+            "約0.057ドル（約9円、2026年12月25日、CoinGecko）。最高値は2025年2月26日の約2.98ドル [13][14]"
           ],
           [
             "発行量",
@@ -59111,9 +59122,9 @@ module.exports = {
             "KYCで止まっていた41万7,000人あまりの審査の再開と、移行で止まっていた49万7,000人への対応を発表 [9]"
           ],
           [
-            "2026-11-09",
-            "2026年11月9日",
-            "これまでの最安値、約0.0626ドル [14]"
+            "2026-12-04",
+            "2026年12月4日",
+            "これまでの最安値、約0.0435ドル [14]"
           ]
         ],
         "faq": [
@@ -59127,7 +59138,7 @@ module.exports = {
           ],
           [
             "Pi Networkは詐欺なの？",
-            "PIは2025年2月から実際に海外の取引所で売買されていて、公式サイトやアプリもあります。その意味で、何も存在しない詐欺とは言えません。ただし価格は、2025年2月26日の最高値（約2.98ドル）から2026年11月には0.07ドル前後と、9割以上下がりました。上限1,000億PIのうち出回っているのは約114億PIで、これからどれだけ市場に出るかも価格に響きます。また、Pi Networkの名前を使った詐欺はたくさんあります。[3][13][14]"
+            "PIは2025年2月から実際に海外の取引所で売買されていて、公式サイトやアプリもあります。その意味で、何も存在しない詐欺とは言えません。ただし価格は、2025年2月26日の最高値（約2.98ドル）から2026年12月には0.06ドル前後と、9割以上下がりました。上限1,000億PIのうち出回っているのは約114億PIで、これからどれだけ市場に出るかも価格に響きます。また、Pi Networkの名前を使った詐欺はたくさんあります。[3][13][14]"
           ],
           [
             "パスフレーズとは？なくしたらどうなる？",
@@ -59158,7 +59169,7 @@ module.exports = {
           "ウォレットは鍵を自分で持つしくみで、運営にPIを預けるわけではない [10]"
         ],
         "risks": [
-          "値下がりが大きい。2025年2月26日の最高値（約2.98ドル）から、2026年11月には0.07ドル前後と9割以上下がった [13][14]",
+          "値下がりが大きい。2025年2月26日の最高値（約2.98ドル）から、2026年12月には0.06ドル前後と9割以上下がった [13][14]",
           "日本の登録業者では扱いがなく、日本円にするには海外の取引所を使うしかない [15]",
           "PIを扱う海外の取引所の一部（Bitget・MEXC・LBank）は、金融庁から無登録での勧誘について警告を受けている [16]",
           "上限1,000億PIのうち、出回っているのは約114億PI。市場に出る量が増えれば、価格の重しになりうる [3][14]",
@@ -59223,7 +59234,7 @@ module.exports = {
           ],
           [
             "价格参考",
-            "约 0.072 美元（约 11 日元，2026 年 11 月 11 日，CoinGecko）。最高约 2.98 美元，出现在 2025 年 2 月 26 日 [13][14]"
+            "约 0.057 美元（约 9 日元，2026 年 12 月 25 日，CoinGecko）。最高约 2.98 美元，出现在 2025 年 2 月 26 日 [13][14]"
           ],
           [
             "发行量",
@@ -59311,9 +59322,9 @@ module.exports = {
             "Pi 宣布为 41.7 万多名卡在 KYC 的人恢复审核，并修复 49.7 万名卡在迁移的人的问题 [9]"
           ],
           [
-            "2026-11-09",
-            "2026 年 11 月 9 日",
-            "迄今最低价，约 0.0626 美元 [14]"
+            "2026-12-04",
+            "2026 年 12 月 4 日",
+            "迄今最低价，约 0.0435 美元 [14]"
           ]
         ],
         "faq": [
@@ -59327,7 +59338,7 @@ module.exports = {
           ],
           [
             "Pi Network 是骗局吗？",
-            "PI 自 2025 年 2 月起确实在海外交易所买卖，也有官方网站和应用，所以并不是“什么都不存在”的那种骗局。但价格从 2025 年 2 月 26 日的最高点（约 2.98 美元）跌到 2026 年 11 月的 0.07 美元左右，跌幅超过九成。在 1,000 亿 PI 的上限中，流通的约 114 亿 PI，今后还有多少会流入市场也会影响价格。另外，借 Pi Network 名义的诈骗非常多。[3][13][14]"
+            "PI 自 2025 年 2 月起确实在海外交易所买卖，也有官方网站和应用，所以并不是“什么都不存在”的那种骗局。但价格从 2025 年 2 月 26 日的最高点（约 2.98 美元）跌到 2026 年 12 月的 0.06 美元左右，跌幅超过九成。在 1,000 亿 PI 的上限中，流通的约 114 亿 PI，今后还有多少会流入市场也会影响价格。另外，借 Pi Network 名义的诈骗非常多。[3][13][14]"
           ],
           [
             "助记词是什么？丢了会怎样？",
@@ -59358,7 +59369,7 @@ module.exports = {
           "钱包密钥由自己保管，PI 并不托管在运营方 [10]"
         ],
         "risks": [
-          "跌幅很大：从 2025 年 2 月 26 日的最高点（约 2.98 美元）跌到 2026 年 11 月的 0.07 美元左右，跌幅超过九成 [13][14]",
+          "跌幅很大：从 2025 年 2 月 26 日的最高点（约 2.98 美元）跌到 2026 年 12 月的 0.06 美元左右，跌幅超过九成 [13][14]",
           "日本的注册交易所没有上架，想换成日元只能用海外交易所 [15]",
           "部分上架 PI 的海外交易所（Bitget、MEXC、LBank）因未经注册的招揽受到日本金融厅警告 [16]",
           "在 1,000 亿 PI 的上限中，流通约 114 亿 PI。流入市场的数量增加可能压低价格 [3][14]",
@@ -59423,7 +59434,7 @@ module.exports = {
           ],
           [
             "कीमत",
-            "लगभग $0.072 (लगभग 11 येन, 11 नवंबर 2026, CoinGecko)। उच्चतम स्तर 26 फ़रवरी 2025 को लगभग $2.98 था [13][14]"
+            "लगभग $0.057 (लगभग 9 येन, 25 दिसंबर 2026, CoinGecko)। उच्चतम स्तर 26 फ़रवरी 2025 को लगभग $2.98 था [13][14]"
           ],
           [
             "आपूर्ति",
@@ -59511,9 +59522,9 @@ module.exports = {
             "Pi ने KYC में अटके 4,17,000 से ज़्यादा लोगों की समीक्षा फिर शुरू करने और माइग्रेशन में अटके 4,97,000 लोगों के लिए सुधार की घोषणा की [9]"
           ],
           [
-            "2026-11-09",
-            "9 नवंबर 2026",
-            "अब तक का न्यूनतम स्तर, लगभग $0.0626 [14]"
+            "2026-12-04",
+            "4 दिसंबर 2026",
+            "अब तक का न्यूनतम स्तर, लगभग $0.0435 [14]"
           ]
         ],
         "faq": [
@@ -59527,7 +59538,7 @@ module.exports = {
           ],
           [
             "क्या Pi Network धोखा है?",
-            "PI फ़रवरी 2025 से सचमुच विदेशी एक्सचेंजों पर ट्रेड हो रहा है, और इसकी आधिकारिक साइट और ऐप भी हैं, इसलिए यह \"कुछ भी मौजूद नहीं\" वाला धोखा नहीं है। लेकिन कीमत 26 फ़रवरी 2025 के उच्चतम स्तर (लगभग $2.98) से नवंबर 2026 में लगभग $0.07 तक, यानी 90% से ज़्यादा गिर गई। 100 अरब PI की सीमा में से लगभग 11.4 अरब चलन में हैं, और आगे बाज़ार में कितना और आता है, इसका भी कीमत पर असर होगा। Pi Network के नाम पर धोखाधड़ी भी बहुत होती है।[3][13][14]"
+            "PI फ़रवरी 2025 से सचमुच विदेशी एक्सचेंजों पर ट्रेड हो रहा है, और इसकी आधिकारिक साइट और ऐप भी हैं, इसलिए यह \"कुछ भी मौजूद नहीं\" वाला धोखा नहीं है। लेकिन कीमत 26 फ़रवरी 2025 के उच्चतम स्तर (लगभग $2.98) से दिसंबर 2026 में लगभग $0.06 तक, यानी 90% से ज़्यादा गिर गई। 100 अरब PI की सीमा में से लगभग 11.4 अरब चलन में हैं, और आगे बाज़ार में कितना और आता है, इसका भी कीमत पर असर होगा। Pi Network के नाम पर धोखाधड़ी भी बहुत होती है।[3][13][14]"
           ],
           [
             "पासफ़्रेज़ क्या है, और खो जाए तो क्या होगा?",
@@ -59558,7 +59569,7 @@ module.exports = {
           "वॉलेट की चाबी आपके पास रहती है; आपका PI संचालक के पास जमा नहीं रहता [10]"
         ],
         "risks": [
-          "भारी गिरावट: 26 फ़रवरी 2025 के उच्चतम स्तर (लगभग $2.98) से नवंबर 2026 में लगभग $0.07, यानी 90% से ज़्यादा नीचे [13][14]",
+          "भारी गिरावट: 26 फ़रवरी 2025 के उच्चतम स्तर (लगभग $2.98) से दिसंबर 2026 में लगभग $0.06, यानी 90% से ज़्यादा नीचे [13][14]",
           "जापान का कोई पंजीकृत एक्सचेंज इसे नहीं रखता; येन में बदलने के लिए विदेशी एक्सचेंज ही रास्ता है [15]",
           "PI रखने वाले कुछ विदेशी एक्सचेंजों (Bitget, MEXC, LBank) को जापान की फ़ाइनेंशियल सर्विसेज़ एजेंसी ने बिना पंजीकरण के लुभाने पर चेतावनी दी है [16]",
           "100 अरब PI की सीमा में से लगभग 11.4 अरब चलन में हैं। बाज़ार में और आने से कीमत पर दबाव पड़ सकता है [3][14]",
@@ -59623,7 +59634,7 @@ module.exports = {
           ],
           [
             "Precio",
-            "Unos $0.072 (unos 11 yenes, 11 de noviembre de 2026, CoinGecko). El máximo fue de unos $2.98 el 26 de febrero de 2025 [13][14]"
+            "Unos $0.057 (unos 9 yenes, 25 de diciembre de 2026, CoinGecko). El máximo fue de unos $2.98 el 26 de febrero de 2025 [13][14]"
           ],
           [
             "Emisión",
@@ -59711,9 +59722,9 @@ module.exports = {
             "Pi anuncia que desbloquea el KYC de más de 417.000 personas y una solución para 497.000 atascadas en la migración [9]"
           ],
           [
-            "2026-11-09",
-            "9 de noviembre de 2026",
-            "Mínimo histórico hasta ahora, unos $0.0626 [14]"
+            "2026-12-04",
+            "4 de diciembre de 2026",
+            "Mínimo histórico hasta ahora, unos $0.0435 [14]"
           ]
         ],
         "faq": [
@@ -59727,7 +59738,7 @@ module.exports = {
           ],
           [
             "¿Pi Network es una estafa?",
-            "PI cotiza de verdad en exchanges extranjeros desde febrero de 2025, y hay web y app oficiales, así que no es una estafa en el sentido de que no exista nada. Pero el precio cayó más de un 90%, desde su máximo del 26 de febrero de 2025 (unos $2.98) hasta alrededor de $0.07 en noviembre de 2026. Del máximo de 100.000 millones de PI hay unos 11.400 millones en circulación, y cuánto más llegue al mercado también pesará en el precio. Además, hay muchas estafas que usan el nombre de Pi Network.[3][13][14]"
+            "PI cotiza de verdad en exchanges extranjeros desde febrero de 2025, y hay web y app oficiales, así que no es una estafa en el sentido de que no exista nada. Pero el precio cayó más de un 90%, desde su máximo del 26 de febrero de 2025 (unos $2.98) hasta alrededor de $0.06 en diciembre de 2026. Del máximo de 100.000 millones de PI hay unos 11.400 millones en circulación, y cuánto más llegue al mercado también pesará en el precio. Además, hay muchas estafas que usan el nombre de Pi Network.[3][13][14]"
           ],
           [
             "¿Qué es la frase de acceso y qué pasa si la pierdo?",
@@ -59758,7 +59769,7 @@ module.exports = {
           "Tú guardas la llave de la billetera; tus PI no quedan en manos del operador [10]"
         ],
         "risks": [
-          "Caída fuerte: del máximo del 26 de febrero de 2025 (unos $2.98) a alrededor de $0.07 en noviembre de 2026, más de un 90% menos [13][14]",
+          "Caída fuerte: del máximo del 26 de febrero de 2025 (unos $2.98) a alrededor de $0.06 en diciembre de 2026, más de un 90% menos [13][14]",
           "Ningún exchange registrado en Japón lo lista; para pasarlo a yenes hay que usar un exchange extranjero [15]",
           "Algunos exchanges extranjeros que listan PI (Bitget, MEXC, LBank) han recibido advertencias de la Agencia de Servicios Financieros de Japón por captar clientes sin registro [16]",
           "Del máximo de 100.000 millones de PI hay unos 11.400 millones en circulación. Que llegue más al mercado podría presionar el precio [3][14]",
@@ -59823,7 +59834,7 @@ module.exports = {
           ],
           [
             "Kurs",
-            "Etwa 0,072 $ (rund 11 Yen, 11. November 2026, CoinGecko). Das Hoch lag am 26. Februar 2025 bei etwa 2,98 $ [13][14]"
+            "Etwa 0,057 $ (rund 9 Yen, 25. Dezember 2026, CoinGecko). Das Hoch lag am 26. Februar 2025 bei etwa 2,98 $ [13][14]"
           ],
           [
             "Menge",
@@ -59911,9 +59922,9 @@ module.exports = {
             "Pi kündigt an, das KYC von über 417.000 Personen freizugeben und 497.000 bei der Migration feststeckenden Personen zu helfen [9]"
           ],
           [
-            "2026-11-09",
-            "9. November 2026",
-            "Bisheriges Allzeittief, etwa 0,0626 $ [14]"
+            "2026-12-04",
+            "4. Dezember 2026",
+            "Bisheriges Allzeittief, etwa 0,0435 $ [14]"
           ]
         ],
         "faq": [
@@ -59927,7 +59938,7 @@ module.exports = {
           ],
           [
             "Ist Pi Network Betrug?",
-            "PI wird seit Februar 2025 tatsächlich an ausländischen Börsen gehandelt, und es gibt eine offizielle Website und App. Ein Betrug in dem Sinne, dass gar nichts existiert, ist es also nicht. Der Kurs ist aber um über 90 % gefallen, vom Hoch am 26. Februar 2025 (etwa 2,98 $) auf rund 0,07 $ im November 2026. Von höchstens 100 Milliarden PI sind rund 11,4 Milliarden im Umlauf, und wie viel noch an den Markt kommt, wird ebenfalls auf den Kurs drücken. Außerdem gibt es viele Betrugsmaschen mit dem Namen Pi Network.[3][13][14]"
+            "PI wird seit Februar 2025 tatsächlich an ausländischen Börsen gehandelt, und es gibt eine offizielle Website und App. Ein Betrug in dem Sinne, dass gar nichts existiert, ist es also nicht. Der Kurs ist aber um über 90 % gefallen, vom Hoch am 26. Februar 2025 (etwa 2,98 $) auf rund 0,06 $ im Dezember 2026. Von höchstens 100 Milliarden PI sind rund 11,4 Milliarden im Umlauf, und wie viel noch an den Markt kommt, wird ebenfalls auf den Kurs drücken. Außerdem gibt es viele Betrugsmaschen mit dem Namen Pi Network.[3][13][14]"
           ],
           [
             "Was ist die Passphrase, und was passiert, wenn ich sie verliere?",
@@ -59958,7 +59969,7 @@ module.exports = {
           "Den Wallet-Schlüssel hältst du selbst; deine PI liegen nicht beim Betreiber [10]"
         ],
         "risks": [
-          "Starker Kursverfall: vom Hoch am 26. Februar 2025 (etwa 2,98 $) auf rund 0,07 $ im November 2026, über 90 % weniger [13][14]",
+          "Starker Kursverfall: vom Hoch am 26. Februar 2025 (etwa 2,98 $) auf rund 0,06 $ im Dezember 2026, über 90 % weniger [13][14]",
           "Keine in Japan registrierte Börse führt PI; um Yen zu bekommen, bleibt nur eine ausländische Börse [15]",
           "Einige ausländische Börsen, die PI führen (Bitget, MEXC, LBank), wurden von der japanischen Finanzaufsicht wegen Kundenwerbung ohne Registrierung verwarnt [16]",
           "Von höchstens 100 Milliarden PI sind rund 11,4 Milliarden im Umlauf. Kommt mehr an den Markt, kann das den Kurs belasten [3][14]",
@@ -60023,7 +60034,7 @@ module.exports = {
           ],
           [
             "السعر",
-            "نحو ⁦$0.072⁩ (نحو 11 ينًا، 11 نوفمبر 2026، ⁦CoinGecko⁩). وكان أعلى مستوى نحو ⁦$2.98⁩ في 26 فبراير 2025 [13][14]"
+            "نحو ⁦$0.057⁩ (نحو 9 ينات، 25 ديسمبر 2026، ⁦CoinGecko⁩). وكان أعلى مستوى نحو ⁦$2.98⁩ في 26 فبراير 2025 [13][14]"
           ],
           [
             "الكمية",
@@ -60111,9 +60122,9 @@ module.exports = {
             "أعلنت ⁦Pi⁩ استئناف التحقق لأكثر من 417 ألف شخص وحلًا لـ497 ألف شخص عالقين في الانتقال [9]"
           ],
           [
-            "2026-11-09",
-            "9 نوفمبر 2026",
-            "أدنى سعر حتى الآن، نحو ⁦$0.0626⁩ [14]"
+            "2026-12-04",
+            "4 ديسمبر 2026",
+            "أدنى سعر حتى الآن، نحو ⁦$0.0435⁩ [14]"
           ]
         ],
         "faq": [
@@ -60127,7 +60138,7 @@ module.exports = {
           ],
           [
             "هل ⁦Pi Network⁩ احتيال؟",
-            "تُتداول ⁦PI⁩ فعلًا في منصات أجنبية منذ فبراير 2025، ولها موقع وتطبيق رسميان، فهي ليست احتيالًا بمعنى أنه لا يوجد شيء. لكن السعر هبط بأكثر من 90%، من أعلى مستوى في 26 فبراير 2025 (نحو ⁦$2.98⁩) إلى نحو ⁦$0.07⁩ في نوفمبر 2026. ومن الحد الأقصى البالغ 100 مليار ⁦PI⁩ هناك نحو 11.4 مليار في التداول، وما سيصل إلى السوق لاحقًا سيؤثر في السعر أيضًا. كما أن عمليات الاحتيال التي تستخدم اسم ⁦Pi Network⁩ كثيرة.[3][13][14]"
+            "تُتداول ⁦PI⁩ فعلًا في منصات أجنبية منذ فبراير 2025، ولها موقع وتطبيق رسميان، فهي ليست احتيالًا بمعنى أنه لا يوجد شيء. لكن السعر هبط بأكثر من 90%، من أعلى مستوى في 26 فبراير 2025 (نحو ⁦$2.98⁩) إلى نحو ⁦$0.06⁩ في ديسمبر 2026. ومن الحد الأقصى البالغ 100 مليار ⁦PI⁩ هناك نحو 11.4 مليار في التداول، وما سيصل إلى السوق لاحقًا سيؤثر في السعر أيضًا. كما أن عمليات الاحتيال التي تستخدم اسم ⁦Pi Network⁩ كثيرة.[3][13][14]"
           ],
           [
             "ما عبارة المرور، وماذا لو فقدتها؟",
@@ -60158,7 +60169,7 @@ module.exports = {
           "مفتاح المحفظة بيدك، وعملاتك ليست مودعة لدى المشغّل [10]"
         ],
         "risks": [
-          "هبوط حاد: من أعلى مستوى في 26 فبراير 2025 (نحو ⁦$2.98⁩) إلى نحو ⁦$0.07⁩ في نوفمبر 2026، أي بأكثر من 90% [13][14]",
+          "هبوط حاد: من أعلى مستوى في 26 فبراير 2025 (نحو ⁦$2.98⁩) إلى نحو ⁦$0.06⁩ في ديسمبر 2026، أي بأكثر من 90% [13][14]",
           "لا تدرجها أي منصة مسجلة في اليابان، وتحويلها إلى ين يعني استخدام منصة أجنبية [15]",
           "بعض المنصات الأجنبية التي تدرج ⁦PI⁩ (⁦Bitget⁩ و⁦MEXC⁩ و⁦LBank⁩) تلقت تحذيرات من هيئة الخدمات المالية اليابانية بسبب الاستقطاب دون تسجيل [16]",
           "من الحد الأقصى البالغ 100 مليار ⁦PI⁩ هناك نحو 11.4 مليار في التداول، ووصول المزيد إلى السوق قد يضغط على السعر [3][14]",

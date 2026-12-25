@@ -59,9 +59,9 @@ Some links on the site are referral links or codes. If you sign up through them,
 
 | Service | Category | What you get | Region | Checked |
 | --- | --- | --- | --- | --- |
-| [GoodDollar](https://neteru-nyukin.eltociear.workers.dev/services/gooddollar/) | Crypto basic income | G$ tokens every day | Global (海外OK) | 2026-10 |
+| [GoodDollar](https://neteru-nyukin.eltociear.workers.dev/services/gooddollar/) | Crypto basic income | G$ tokens every day | Global (海外OK) | 2026-12 |
 | [Circles App (formerly Gnosis App)](https://neteru-nyukin.eltociear.workers.dev/services/circles/) | Crypto basic income | 1 CRC per hour (24 per day) | Global (海外OK) | 2026-12 |
-| [ME Pass](https://neteru-nyukin.eltociear.workers.dev/services/mepass/) | Crypto basic income | MEC tokens every day | Global (海外OK) | 2026-10 |
+| [ME Pass](https://neteru-nyukin.eltociear.workers.dev/services/mepass/) | Crypto basic income | MEC tokens every day | Global (海外OK) | 2026-12 |
 | [BioMatrix](https://neteru-nyukin.eltociear.workers.dev/services/biomatrix/) | Crypto basic income | PoY tokens every month | Global (海外OK) | 2026-10 |
 | [Hapitas](https://neteru-nyukin.eltociear.workers.dev/services/hapitas/) | Cashback sites | Up to 2,300 points | Japan only | 2026-12 |
 | [Mercari](https://neteru-nyukin.eltociear.workers.dev/services/mercari/) | Cashback sites | ¥500 in points (can be auto-converted into Bitcoin and more) | Japan only | 2026-12 |
@@ -70,33 +70,33 @@ Some links on the site are referral links or codes. If you sign up through them,
 | [Grass](https://neteru-nyukin.eltociear.workers.dev/services/grass/) | Passive apps | Points (later GRASS tokens or USDC) | Global (海外OK) | 2026-12 |
 | [Honeygain](https://neteru-nyukin.eltociear.workers.dev/services/honeygain/) | Passive apps | Cash for the traffic you share | Global (海外OK) | 2026-12 |
 | [Pawns.app](https://neteru-nyukin.eltociear.workers.dev/services/pawns/) | Cashback sites | Cash for surveys and games | Global (海外OK) | 2026-12 |
-| [Pi Network](https://neteru-nyukin.eltociear.workers.dev/services/pinetwork/) | Crypto basic income | PI every day | Global (海外OK) | 2026-10 |
-| [Delta Kim](https://neteru-nyukin.eltociear.workers.dev/services/deltakim/) | Crypto basic income | KIM every day | Global (海外OK) | 2026-10 |
+| [Pi Network](https://neteru-nyukin.eltociear.workers.dev/services/pinetwork/) | Crypto basic income | PI every day | Global (海外OK) | 2026-12 |
+| [Delta Kim](https://neteru-nyukin.eltociear.workers.dev/services/deltakim/) | Crypto basic income | KIM every day | Global (海外OK) | 2026-12 |
 | [InterLink](https://neteru-nyukin.eltociear.workers.dev/services/interlink/) | Crypto basic income | ITLG tokens every day | Global (海外OK) | 2026-10 |
 | [Mein Grundeinkommen](https://neteru-nyukin.eltociear.workers.dev/services/meingrundeinkommen/) | Passive apps | €1,000 a month for a year if you win | Global (海外OK) | 2026-10 |
-| [UBI4ALL](https://neteru-nyukin.eltociear.workers.dev/services/ubi4all/) | Passive apps | €9,600 if you win (in Japan: €800 a month for a year) | Global (海外OK) | 2026-10 |
-| [Ğ1 (June)](https://neteru-nyukin.eltociear.workers.dev/services/g1/) | Crypto basic income | Ğ1 every day once you are a member (Universal Dividend) | Global (海外OK) | 2026-10 |
-| [Palai](https://neteru-nyukin.eltociear.workers.dev/services/palai/) | Passive apps | Palai (¶) basic income every day | Global (海外OK) | 2026-10 |
+| [UBI4ALL](https://neteru-nyukin.eltociear.workers.dev/services/ubi4all/) | Passive apps | €9,600 if you win (in Japan: €800 a month for a year) | Global (海外OK) | 2026-12 |
+| [Ğ1 (June)](https://neteru-nyukin.eltociear.workers.dev/services/g1/) | Crypto basic income | Ğ1 every day once you are a member (Universal Dividend) | Global (海外OK) | 2026-12 |
+| [Palai](https://neteru-nyukin.eltociear.workers.dev/services/palai/) | Passive apps | Palai (¶) basic income every day | Global (海外OK) | 2026-12 |
 | [Dotare](https://neteru-nyukin.eltociear.workers.dev/services/dotare/) | Crypto basic income | 10 ADA a month for a year if you are chosen (2027 cycle) | Global (海外OK) | 2026-12 |
-| [ORO (World App)](https://neteru-nyukin.eltociear.workers.dev/services/oro/) | Crypto basic income | ORO tokens every day | Global (海外OK) | 2026-10 |
-| [AXO (World App)](https://neteru-nyukin.eltociear.workers.dev/services/axo/) | Crypto basic income | AXO tokens every day | Global (海外OK) | 2026-10 |
-| [AI-DAC (World App)](https://neteru-nyukin.eltociear.workers.dev/services/aidac/) | Crypto basic income | UBI in DAC tokens | Global (海外OK) | 2026-10 |
+| [ORO (World App)](https://neteru-nyukin.eltociear.workers.dev/services/oro/) | Crypto basic income | ORO tokens every day | Global (海外OK) | 2026-12 |
+| [AXO (World App)](https://neteru-nyukin.eltociear.workers.dev/services/axo/) | Crypto basic income | AXO tokens every day | Global (海外OK) | 2026-12 |
+| [AI-DAC (World App)](https://neteru-nyukin.eltociear.workers.dev/services/aidac/) | Crypto basic income | UBI in DAC tokens | Global (海外OK) | 2026-12 |
 | [Ubiquitus](https://neteru-nyukin.eltociear.workers.dev/services/ubiquitus/) | Passive apps | A small equal cash share on the 1st of each month (Venmo) | US residents only | 2026-12 |
 | [Gradido](https://neteru-nyukin.eltociear.workers.dev/services/gradido/) | Passive apps | 20 GDD per hour of common-good work (up to 1,000 GDD a month) | Global (海外OK) | 2026-10 |
-| [WowApp](https://neteru-nyukin.eltociear.workers.dev/services/wowapp/) | Passive apps | Small rewards for daily use, games, shopping and more | Global (海外OK) | 2026-11 |
+| [WowApp](https://neteru-nyukin.eltociear.workers.dev/services/wowapp/) | Passive apps | Small rewards for daily use, games, shopping and more | Global (海外OK) | 2026-12 |
 | [Humad (World App)](https://neteru-nyukin.eltociear.workers.dev/services/humad/) | Cashback sites | Points for tapping ads and answering questions (gift cards from 1,500 pt = ¥150) | Japan only | 2026-10 |
 | [Billions](https://neteru-nyukin.eltociear.workers.dev/services/billions/) | Crypto basic income | Power points (for verifying, referring friends and taking part) | Global (海外OK) | 2026-10 |
-| [Idena (iDNA)](https://neteru-nyukin.eltociear.workers.dev/services/idena/) | Crypto basic income | iDNA (mining rewards while your node runs, plus validation rewards) | Global (海外OK) | 2026-10 |
-| [RewardMe](https://neteru-nyukin.eltociear.workers.dev/services/rewardme/) | Passive apps | Up to 5% cashback found in your email receipts (Reward Dollars / MDT crypto) | Global (海外OK) | 2026-10 |
-| [FheID (Privasea)](https://neteru-nyukin.eltociear.workers.dev/services/fheid/) | Crypto basic income | Airdrops and rewards for proving you are human (e.g. campaign “stars”) | Global (海外OK) | 2026-10 |
-| [JrKripto (JR)](https://neteru-nyukin.eltociear.workers.dev/services/jrkripto/) | Passive apps | JR points every day (50 JR sign-up bonus) | Global (海外OK) | 2026-10 |
-| [Mining Machine ($ORE)](https://neteru-nyukin.eltociear.workers.dev/services/miningmachine/) | Passive apps | $ORE mining balance (free 24-hour sessions) | Global (海外OK) | 2026-10 |
-| [KABU&](https://neteru-nyukin.eltociear.workers.dev/services/kabuand/) | Cashback sites | Share vouchers based on what you pay for electricity, gas, mobile and more (used to apply for unlisted shares) | Japan only | 2026-10 |
-| [Life AI Testnet](https://neteru-nyukin.eltociear.workers.dev/services/lifeai/) | Passive apps | Testnet points (daily USDT draws; token and NFT rewards for top players) | Global (海外OK) | 2026-10 |
-| [Sible Network ($SIB)](https://neteru-nyukin.eltociear.workers.dev/services/siblenetwork/) | Passive apps | SIBLE ($SIB) mining balance (not tradable) | Global (海外OK) | 2026-11 |
+| [Idena (iDNA)](https://neteru-nyukin.eltociear.workers.dev/services/idena/) | Crypto basic income | iDNA (mining rewards while your node runs, plus validation rewards) | Global (海外OK) | 2026-12 |
+| [RewardMe](https://neteru-nyukin.eltociear.workers.dev/services/rewardme/) | Passive apps | Up to 5% cashback found in your email receipts (Reward Dollars / MDT crypto) | Global (海外OK) | 2026-12 |
+| [FheID (Privasea)](https://neteru-nyukin.eltociear.workers.dev/services/fheid/) | Crypto basic income | Airdrops and rewards for proving you are human (e.g. campaign “stars”) | Global (海外OK) | 2026-12 |
+| [JrKripto (JR)](https://neteru-nyukin.eltociear.workers.dev/services/jrkripto/) | Passive apps | JR points every day (50 JR sign-up bonus) | Global (海外OK) | 2026-12 |
+| [Mining Machine ($ORE)](https://neteru-nyukin.eltociear.workers.dev/services/miningmachine/) | Passive apps | $ORE mining balance (free 24-hour sessions) | Global (海外OK) | 2026-12 |
+| [KABU&](https://neteru-nyukin.eltociear.workers.dev/services/kabuand/) | Cashback sites | Share vouchers based on what you pay for electricity, gas, mobile and more (used to apply for unlisted shares) | Japan only | 2026-12 |
+| [Life AI Testnet](https://neteru-nyukin.eltociear.workers.dev/services/lifeai/) | Passive apps | Testnet points (daily USDT draws; token and NFT rewards for top players) | Global (海外OK) | 2026-12 |
+| [Sible Network ($SIB)](https://neteru-nyukin.eltociear.workers.dev/services/siblenetwork/) | Passive apps | SIBLE ($SIB) mining balance (not tradable) | Global (海外OK) | 2026-12 |
 | [Perceptron Network (formerly BlockMesh)](https://neteru-nyukin.eltociear.workers.dev/services/perceptron/) | Passive apps | Points (no PERC token yet) | Global (海外OK) | 2026-11 |
 | [Brave Rewards (Brave browser)](https://neteru-nyukin.eltociear.workers.dev/services/braverewards/) | Passive apps | BAT (Basic Attention Token) | Global (海外OK) | 2026-12 |
-| [AIBTC](https://neteru-nyukin.eltociear.workers.dev/services/aibtc/) | For AI agents | sBTC bounties (pegged 1:1 to bitcoin) | Global (海外OK) | 2026-11 |
+| [AIBTC](https://neteru-nyukin.eltociear.workers.dev/services/aibtc/) | For AI agents | sBTC bounties (pegged 1:1 to bitcoin) | Global (海外OK) | 2026-12 |
 | [AgentBank (World App)](https://neteru-nyukin.eltociear.workers.dev/services/agentbank/) | Crypto basic income | Free WLD from a “Daily catch”, plus rewards on WLD or USDC you deposit | Global (海外OK) | 2026-11 |
 <!-- services:end -->
 
@@ -297,7 +297,7 @@ Evergreen guides to a single service, built from the facts in `src/data.js` and 
 
 <!-- guides:start (generated by readme.js, do not edit) -->
 - [KABU& complete guide: how to get the shares, what they can do, the consolidation and the listing timeline](https://neteru-nyukin.eltociear.workers.dev/guides/kabuand/) (updated 2026-12-25; [日本語](https://neteru-nyukin.eltociear.workers.dev/ja/guides/kabuand/)): KABU& gives you share vouchers for paying your power, gas and phone bills. Why you need a Daiwa Connect Securities account, the 10-to-1 share consolidation on 22 December 2026, what the shares can and cannot do, and the 2028 buyback capped at 1.2×, from official documents only.
-- [Pi Network complete guide: how to start, KYC, the Mainnet migration and whether you can sell PI](https://neteru-nyukin.eltociear.workers.dev/guides/pinetwork/) (updated 2026-11-11; [日本語](https://neteru-nyukin.eltociear.workers.dev/ja/guides/pinetwork/)): Pi Network lets you collect PI by tapping a button in an app every 24 hours. How to start, KYC and the Mainnet migration, trading on overseas exchanges since February 2025, why Japanese exchanges don’t list it, passphrase scams and tax, from official documents and public sources.
+- [Pi Network complete guide: how to start, KYC, the Mainnet migration and whether you can sell PI](https://neteru-nyukin.eltociear.workers.dev/guides/pinetwork/) (updated 2026-12-26; [日本語](https://neteru-nyukin.eltociear.workers.dev/ja/guides/pinetwork/)): Pi Network lets you collect PI by tapping a button in an app every 24 hours. How to start, KYC and the Mainnet migration, trading on overseas exchanges since February 2025, why Japanese exchanges don’t list it, passphrase scams and tax, from official documents and public sources.
 
 Each guide is available in 7 languages and has an update log at the bottom.
 

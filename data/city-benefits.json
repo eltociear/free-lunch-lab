@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "about": "Current benefits in the 20 designated cities of Japan, taken only from each city's own website. kind: city = the city's own scheme (it may use national grants), national = a national scheme run by the city. must = phrases that have to be on the source page (scripts/check-city-benefits.mjs).",
  "cities": [
   {
@@ -1247,7 +1247,7 @@
      "how": "窓口、郵送など（市のページで確認）",
      "contact": "住宅計画課 092-711-4279",
      "url": "https://www.city.fukuoka.lg.jp/jutaku-toshi/jigyochosei/life/sumikaejyosei.html",
-     "checked": "2026-12-25",
+     "checked": "2026-12-26",
      "from": "2026-04-01",
      "until": "2027-02-28",
      "must": [
@@ -1266,7 +1266,7 @@
      "how": "オンライン、学校、教育支援課",
      "contact": "教育支援課 092-711-4693",
      "url": "https://www.city.fukuoka.lg.jp/kyoiku-iinkai/gakkoshien/ed/syugakuenjo_r8.html",
-     "checked": "2026-12-25",
+     "checked": "2026-12-26",
      "until": "2027-03-31",
      "must": [
       "令和9年3月31日(水曜日)まで",
@@ -1283,7 +1283,7 @@
      "how": "オンライン、郵送、窓口（窓口は予約制）",
      "contact": "住宅計画課 092-711-4279",
      "url": "https://www.city.fukuoka.lg.jp/jutaku-toshi/jigyochosei/life/kosodatehikkoshi.html",
-     "checked": "2026-12-25",
+     "checked": "2026-12-26",
      "until": "2026-12-25",
      "must": [
       "令和8年12月25日(金曜日)をもって受付を終了",
@@ -1300,7 +1300,7 @@
      "how": "—",
      "contact": "補助金交付事務局 092-600-7873",
      "url": "https://www.city.fukuoka.lg.jp/kankyo/s-suishin/hp/syoenekaden2026.html",
-     "checked": "2026-12-25",
+     "checked": "2026-12-26",
      "closed": "2026-12-21",
      "must": [
       "申請受付を終了しました",
