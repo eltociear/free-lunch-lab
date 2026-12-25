@@ -431,6 +431,18 @@ The basic income news page (`/news/`) is a data-only change: add one object at t
 
 Rules: check every item against its source; write headlines and summaries in our own words (never copy article text); call proposals proposals; leave out scams, token promotions, NESARA-style claims and unrelated "UBI" (e.g. Linux UBI). In Arabic, wrap Latin names and amounts in U+2066/U+2069 as elsewhere in the data. The build stops on a missing language, unknown region, tag, timeline id or essay, a duplicate id, or out-of-order dates, and warns when a summary runs long (ja 160 / en 360 characters). Then deploy and run `node indexnow.js` as usual.
 
+## City benefits (weekly check)
+
+`/ja/city/` and `/ja/city/{slug}/` (Japanese only, a trial for the 20 designated cities) list benefits taken only from each city's own site. Everything is in `data/city-benefits.json`; the wording and the open / ended rule are in `src/city-benefits.js` (Japan time, the same function in the build and in the browser). A city without a verifiable scheme of its own gets no page, only its official link on the index.
+
+Once a week:
+
+1. `node scripts/check-city-benefits.mjs` fetches every source page again and lists the items whose key phrases (`must`: deadline, amount, phone) are gone, and pages that do not open. It changes nothing.
+2. Open only those pages and correct the item. For the build's "past their deadline" warnings, look whether the city extended or replaced the scheme.
+3. For items that matched, set `checked` (and the file's `updated`) to today, then build and deploy.
+
+The build warns about deadlines passed since the last check, items checked more than 14 days ago, and cities with nothing current left. It stops if a source is not on the city's own domain or if the text does not state the deadline. The script only confirms what is already listed: looking for new schemes is a separate, monthly job.
+
 ## Adding a language
 
 Add the language code to `LANGS` and a key for it in `T`, `CATS`, every service, `NEWS`, `PICKS`, `ORGS` (`desc`/`short`), `ORG_GROUPS` and `ORG_REGIONS` in `src/data.js`, then to `LANG_NAMES`, `LANG_TAG`, `OG_LOCALE`, `BODY_FONT`, `DISPLAY_FONT` and `SHARE_ORDER` in `build.js` and `FONTS` / `FACE` / `BODY` / `DISP` in `og.js`. The build stops if a UI string is missing.

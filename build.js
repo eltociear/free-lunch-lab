@@ -3173,7 +3173,7 @@ ${readNext(lang, ['wrp', 'japan-uniform-payment-vs-targeted', 'hh'], 'jb', T[lan
 ${sec('jb-next', J.nextH, `<dl class="jb-dl">${J.next.map(([w, t, st]) => `<div><dt>${esc(w)}</dt><dd>${fn(t)}${chip(st)}</dd></div>`).join('')}</dl>`)}
 ${sec('jb-list', J.listH, `<ul class="jb-ov">${J.items.map(it => `<li><a class="jb-n" href="#jb-${it.id}">${esc(it.name)}</a><span>${chip(meta(it.id).status)}</span><p class="jb-g">${esc(plain(it.gist))}</p></li>`).join('')}</ul>`)}
 ${items}
-${sec('jb-local', J.localH, J.local.map(p => Array.isArray(p) ? `<ul class="g-list">${p.map(x => `<li>${fn(x)}</li>`).join('')}</ul>` : `<p>${fn(p)}</p>`).join(''))}
+${sec('jb-local', J.localH, J.local.map(p => Array.isArray(p) ? `<ul class="g-list">${p.map(x => `<li>${fn(x)}</li>`).join('')}</ul>` : `<p>${fn(p)}</p>`).join('') + (lang === 'ja' ? `<p class="cx-idx"><a href="${cbIdxPath(lang)}?s=jb-city">${esc(CB.TEXT.h1)} →</a></p>` : ''))}
 <section class="jb-scam" id="jb-scam"><h2>${esc(J.scamH)}</h2><ul>${J.scam.map(x => `<li>${fn(x)}</li>`).join('')}</ul></section>
 ${sec('jb-dates', J.timelineH, gTimeline(lang, J.timeline, JB.updated, fn, chip))}
 ${sec('jb-faq', J.faqH, `<div class="faq">${J.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${fn(a)}</p></details>`).join('')}</div>`)}
@@ -3184,6 +3184,103 @@ ${gFold('jb-src', L.essaySources, `<div class="fn"><ol>${sources}</ol></div>`)}
 <p class="back"><a class="btn line" href="${home}">${rtl ? '→' : '←'} ${esc(L.backHome)}</a></p>
 </main>`;
   return shell(lang, { title: `${updTitle(J.title, JB.updated, lang)} | ${L.title}`, desc: clip(J.desc, lang), hrefFor: jbAbs, pathFor: jbPath, ld, ogType: 'article', body, script: shareScript(L) + FOLD_JS + `<script>(function(){var D=${jsonScript(JB_D[lang])},L=${jsonScript(WRP[lang].calc)},LANG=${JSON.stringify(lang)};${wrJs.CLIENT}${wrJs.BOOT}})()</script>`, image: ogImage(`guide/${lang}/${JB.id}.jpg`), extraHead: HH_CSS + '\n' + WR_CSS + '\n' + JB_CSS + '\n' });
+}
+// ---- 市の給付金・補助（/ja/city/ と /ja/city/{slug}/、ja だけの試験）。中身は data/city-benefits.json、文と締め切りの判定は src/city-benefits.js
+// 毎週の点検: node scripts/check-city-benefits.mjs で公式ページと照合 → 合わない項目だけ直す → checked と updated を更新
+const CB = require('./src/city-benefits.js'), CBD = require('./data/city-benefits.json');
+const CB_TODAY = new Date(Date.now() + 9 * 36e5).toISOString().slice(0, 10);
+const cbIdxPath = only(['ja'], l => `${urlPath(l)}city/`), cbIdxAbs = only(['ja'], l => SITE_URL + cbIdxPath(l));
+const cbPath = c => only(['ja'], l => `${urlPath(l)}city/${c.slug}/`), cbAbs = c => only(['ja'], l => SITE_URL + cbPath(c)(l));
+const cbSt = it => CB.cbState(it.from, it.until, it.closed, CB_TODAY);
+const cbPages = CBD.cities.filter(c => c.items.some(it => it.kind === 'city'));
+{
+  const iso = /^20\d\d-\d\d-\d\d$/, late = [], stale = [];
+  for (const c of CBD.cities) {
+    if (!/^[a-z]+$/.test(c.slug) || !c.name || !/^https:\/\/www\.city\./.test(c.site)) throw new Error(`city-benefits: ${c.slug}`);
+    for (const it of c.items) {
+      const at = `city-benefits ${c.slug}/${it.id}`;
+      for (const k of ['id', 'name', 'amount', 'who', 'when', 'how', 'contact', 'url']) if (!it[k]) throw new Error(`${at}: ${k}`);
+      if (!['city', 'national'].includes(it.kind) || !iso.test(it.checked) || it.checked > CBD.updated || !(it.must || []).length) throw new Error(`${at}: kind, checked or must`);
+      for (const k of ['from', 'until', 'closed']) if (it[k] && !iso.test(it[k])) throw new Error(`${at}: ${k}`);
+      const host = new URL(it.url).hostname, own = new URL(c.site).hostname.replace(/^www\./, '');
+      if (host !== own && !host.endsWith(`.${own}`)) throw new Error(`${at}: the source must be on the city's own site (${host})`);
+      const [y, m, d] = (it.until || '').split('-').map(Number);
+      if (it.goal && (!iso.test(it.goal.date) || !it.when.includes(`${+it.goal.date.slice(5, 7)}月${+it.goal.date.slice(8)}日`))) throw new Error(`${at}: goal`);
+      if (it.until && !it.when.includes(`${m}月${d}日`)) throw new Error(`${at}: the text of "when" does not state ${it.until}`);
+      const days = (Date.parse(CB_TODAY) - Date.parse(it.checked)) / 864e5;
+      if (it.until && it.until < CB_TODAY && it.checked <= it.until) late.push(`${c.slug}/${it.id} (${it.until})`);
+      if (cbSt(it) !== 'ended' && days > 14) stale.push(`${c.slug}/${it.id} (${it.checked})`);
+    }
+    if (!c.items.some(it => cbSt(it) !== 'ended')) console.warn(`WARNING: /ja/city/${c.slug}/: nothing current is left; find new items on ${c.site} or drop the page`);
+  }
+  if (late.length) console.warn(`WARNING: city benefits past their deadline since the last check, look at the city's page (extended? replaced?): ${late.join(', ')}`);
+  if (stale.length) console.warn(`WARNING: city benefits checked more than 14 days ago, run node scripts/check-city-benefits.mjs: ${stale.join(', ')}`);
+}
+const CB_CSS = `<style>
+.cb-i{margin:14px 0 0;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--surface);min-width:0}
+.cb-i h3{margin:0;font-family:var(--f-body);font-size:1.06rem;line-height:1.6;overflow-wrap:anywhere}
+.cb-i .jb-dl{background:none}
+.cb-s{display:block;width:fit-content;margin:0 0 6px;padding:2px 10px;border:1px solid currentColor;border-radius:999px;font-size:.8rem;font-weight:700;color:var(--pos)}
+.cb-s:empty{display:none}.cb-s.soon{color:var(--accent)}.cb-s.ended{color:var(--muted);border-style:dashed}
+.cb-note{margin:10px 0 0;font-size:.9rem;line-height:1.7;color:var(--muted)}
+.cb-g{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.cb-g>li{padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface);min-width:0}
+.cb-g h2,.cb-g h3{margin:0;font-family:var(--f-body);font-size:1.1rem}
+.cb-g h3 a{display:inline-flex;align-items:center;min-height:44px}
+.cb-n{list-style:none;margin:0;padding:0;display:grid;gap:4px;font-size:.88rem;line-height:1.6;color:var(--muted)}
+.cb-o{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:12px 0 0;padding:0}
+.cb-o a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px}
+</style>`;
+const cbScam = () => `<section class="jb-scam"><h2>${esc(CB.TEXT.scamH)}</h2><ul>${CB.TEXT.scam.map(x => `<li>${esc(x)}</li>`).join('')}</ul></section>`;
+const cbScript = L => shareScript(L) + `<script>(function(){${CB.CLIENT}${CB.BOOT}})()</script>`;
+const cbHow = () => `<section class="g-sec"><h2>${esc(CB.TEXT.howH)}</h2><ul class="g-list">${CB.TEXT.how.map(t => `<li>${esc(t)}</li>`).join('')}</ul><p class="cx-idx"><a href="${jbPath('ja')}?s=city">${esc(CB.TEXT.guide)} →</a></p></section>`;
+const cbLd = (crumbs, url, name, desc) => ({ '@context': 'https://schema.org', '@graph': [{ '@type': 'BreadcrumbList', itemListElement: crumbs.map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: u })) }, { '@type': 'WebPage', name, url, description: desc, inLanguage: 'ja', dateModified: CBD.updated }] });
+function cbItem(it) {
+  const F = CB.TEXT.f, day = `<time datetime="${it.checked}">${esc(longDate(it.checked, 'ja'))}</time>`;
+  const data = ['from', 'until', 'closed'].map(k => (it[k] ? ` data-${k}="${it[k]}"` : '')).join('') + (it.untilLabel === '利用期限' ? ' data-use="1"' : '');
+  const tel = t => esc(t).replace(/0\d{1,3}-\d{2,4}-\d{3,4}/g, m => `<a href="tel:${m.replace(/-/g, '')}">${m}</a>`);
+  const rows = [[F.amount, esc(it.amount)], [F.who, esc(it.who)], [F.when, esc(it.when)], ...(it.how === '—' ? [] : [[F.how, esc(it.how)]]), [F.contact, tel(it.contact)], [F.src, `<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(CB.TEXT.srcL)}</a>`], [F.checked, day]];
+  // 受付中かどうかは日で変わるので、JavaScript が無いときは「終了」だけを出し、ほかは期限の文で伝える
+  return `<article class="cb-i" id="${it.id}"${data}><span class="cb-s${cbSt(it) === 'ended' ? ' ended' : ''}">${cbSt(it) === 'ended' ? '終了' : ''}</span><h3>${esc(it.name)}</h3><dl class="jb-dl">${rows.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${v}</dd></div>`).join('')}</dl>${it.note ? `<p class="cb-note">${esc(it.note)}</p>` : ''}</article>`;
+}
+const cbSort = (a, b) => (a.until || '9').localeCompare(b.until || '9');
+function cbCityPage(c) {
+  const lang = 'ja', L = T.ja, M = CB.TEXT, url = cbAbs(c)(lang), live2 = c.items.filter(it => cbSt(it) !== 'ended').sort(cbSort), old = c.items.filter(it => cbSt(it) === 'ended').sort((a, b) => cbSort(b, a));
+  const h1 = `${c.name}の給付金・補助：いま申請できるものと期限`, names = live2.filter(it => it.kind === 'city').map(it => it.name.replace(/（.*?）/g, ''));
+  const desc = `${c.name}の${names.slice(0, 2).join('、')}など、市の公式サイトで確認した${c.items.length}件の金額・対象・期限・問い合わせ先。${longDate(CBD.updated, lang)}に確認。`;
+  const group = (k, h, n) => { const a = live2.filter(it => it.kind === k); return a.length ? `<section class="g-sec"><h2>${esc(h)}</h2><p class="cb-note">${esc(n)}</p>${a.map(cbItem).join('\n')}</section>` : ''; };
+  const body = `<nav class="crumbs" aria-label="${esc(L.crumbLabel)}"><ol><li><a href="${urlPath(lang)}">${esc(L.brandPlain)}</a></li><li><a href="${cbIdxPath(lang)}">${esc(M.short)}</a></li><li aria-current="page">${esc(c.name)}</li></ol></nav>
+<main class="guide wr jb">
+<header class="orgs-head"><p class="eyebrow">${esc(M.eb)}</p><h1>${esc(h1)}</h1><p class="byline"><time datetime="${CBD.updated}">${esc(longDate(CBD.updated, lang))}</time>に市の公式サイトで確認</p>
+<p class="orgs-intro">${c.tel ? `${esc(M.tel)}：${esc(c.telName)} <a href="tel:${c.tel.replace(/-/g, '')}">${esc(c.tel)}</a>／` : ''}<a href="${esc(c.site)}" target="_blank" rel="noopener">${esc(c.name)}の${esc(M.site)}</a></p></header>
+${cbScam()}
+${group('city', M.city, M.cityN)}
+${group('national', M.nat, M.natN)}
+<section class="g-sec"${old.length ? '' : ' hidden'}><h2>${esc(M.ended)}</h2><div id="cbEnded">${old.map(cbItem).join('\n')}</div></section>
+${shareRow(lang, h1, url, { compact: true, mk: k => `${url}?s=${k}` })}
+${cbHow()}
+<section class="g-sec"><h2>${esc(M.otherH)}</h2><ul class="cb-o">${cbPages.filter(x => x !== c).map(x => `<li><a href="${cbPath(x)(lang)}">${esc(x.name)}</a></li>`).join('')}</ul></section>
+</main>`;
+  return shell(lang, { title: `${c.name}の給付金・補助 2026〜2027年 | ${L.title}`, desc: clip(desc, lang), hrefFor: cbAbs(c), pathFor: cbPath(c), ld: cbLd([[L.brandPlain, abs(lang)], [M.short, cbIdxAbs(lang)], [c.name, url]], url, h1, desc), ogType: 'article', body, script: cbScript(L), image: ogImage(`city/ja/${c.slug}.jpg`), extraHead: WR_CSS + '\n' + JB_CSS + '\n' + CB_CSS + '\n' });
+}
+function cbIndexPage() {
+  const lang = 'ja', L = T.ja, M = CB.TEXT, url = cbIdxAbs(lang), none = CBD.cities.filter(c => !cbPages.includes(c));
+  // 一覧の行: 期限の近い順に3件。goal は「この日までが目安」の日付（過ぎても申請できる場合がある）
+  const card = c => { const a = c.items.filter(it => cbSt(it) !== 'ended' && it.untilLabel !== '利用期限'), bare = it => it.name.replace(/（.*?）/g, '');
+    const name = it => (a.filter(x => bare(x) === bare(it)).length > 1 ? it.name : bare(it)), end = it => (it.goal && it.goal.date >= CB_TODAY ? [it.goal.date, it.goal.text] : it.until ? [it.until, `${longDate(it.until, lang)}まで`] : null);
+    const rows = a.map(it => [name(it), end(it)]).sort((x, y) => (x[1] ? x[1][0] : '9').localeCompare(y[1] ? y[1][0] : '9'));
+    return `<li><h3><a href="${cbPath(c)(lang)}">${esc(c.name)}</a></h3><ul class="cb-n">${rows.map(([n, e]) => `<li${e ? ` data-until="${e[0]}"` : ''}>${esc(n)}${e ? `：${esc(e[1])}` : ''}</li>`).join('')}</ul></li>`; };
+  const body = `<nav class="crumbs" aria-label="${esc(L.crumbLabel)}"><ol><li><a href="${urlPath(lang)}">${esc(L.brandPlain)}</a></li><li aria-current="page">${esc(M.short)}</li></ol></nav>
+<main class="guide wr jb">
+<header class="orgs-head"><p class="eyebrow">${esc(M.eb)}</p><h1>${esc(M.h1)}</h1><p class="byline"><time datetime="${CBD.updated}">${esc(longDate(CBD.updated, lang))}</time>に市の公式サイトで確認</p><p class="orgs-intro">${esc(M.intro)}</p></header>
+${cbScam()}
+<section class="g-sec"><h2>市をえらぶ</h2><ul class="cb-g">${cbPages.map(card).join('')}</ul></section>
+${none.length ? `<section class="g-sec"><h2>${esc(M.noCity)}</h2><ul class="g-list">${none.map(c => `<li><a href="${esc(c.site)}" target="_blank" rel="noopener">${esc(c.name)}の${esc(M.site)}</a></li>`).join('')}</ul></section>` : ''}
+${shareRow(lang, M.h1, url, { compact: true, mk: k => `${url}?s=${k}` })}
+${cbHow()}
+${readNext(lang, ['jb', 'wrp', 'hh'], 'city')}
+</main>`;
+  return shell(lang, { title: `${M.h1} | ${L.title}`, desc: clip(M.desc, lang), hrefFor: cbIdxAbs, pathFor: cbIdxPath, ld: cbLd([[L.brandPlain, abs(lang)], [M.short, url]], url, M.h1, M.desc), ogType: 'website', body, script: cbScript(L), image: ogImage('city/ja/index.jpg'), extraHead: WR_CSS + '\n' + JB_CSS + '\n' + CB_CSS + '\n' });
 }
 // 照合: データファイルの事実ごとの digits が、各言語のページの本文（<main>）にあるか（就業者負担軽減支援金のページと同じ読み方）
 const pageNums = file => {
@@ -4317,6 +4414,7 @@ const innerAll = (h, re) => [...h.matchAll(re)].map(m => textOf(m[m.length - 1])
 // CSS の content: で出す記号（::before / ::after）
 const PSEUDO = '!›‹→←↑↓↗↩✓△✗?i+−Q✦…';
 // 一部対応の言語のページを書く。?r= のカードと同じく、src/worker.js が使う行き先と 404 の文も書き出す（src/partial-langs.json）
+for (const [p, html] of [[cbIdxPath('ja'), cbIndexPage()], ...cbPages.map(c => [cbPath(c)('ja'), cbCityPage(c)])]) { const d = path.join(OUT, p); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, 'index.html'), html); }
 for (const l of H27.LANGS) { const d = path.join(OUT, h27Path(l)); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, 'index.html'), h27Page(l)); }
 for (const l of PARTS) for (const [p, html] of [[hubPath(l), hubPage(l)], [aidPath(l), aidPage(l)], [ownPath(l), partPage(l)]]) { const d = path.join(OUT, p); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, 'index.html'), html); }
 {
@@ -4355,6 +4453,7 @@ for (const l of ALL_LANGS) for (const v of Object.values(T[l])) add(roles[l].bod
 // 就業者負担軽減支援金の計算機が JS で出す文言と「万」
 for (const l of LANGS) add(roles[l].body, Object.values(WRP[l].calc).join('') + '万');
 for (const l of H27.LANGS) add(roles[l].body, Object.values(H27.TEXT[l]).flat().join(''));
+add(roles.ja.body, CB.BOOT);
 // BI計算機が JS で出す国名・通貨名と、結果カード（og.js）の文字
 for (const l of LANGS) {
   for (const c of CALC_WORLD) add(roles[l].body, c.name[l] + c.cur[l] + ((c.inName && c.inName[l]) || '') + cfill(T[l].calcCtyLink, { country: c.name[l] }));
@@ -4953,7 +5052,7 @@ ${langs.map(k => `    <xhtml:link rel="alternate" hreflang="${LANG_TAG[k]}" href
   </url>`).join('\n');
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${[sitemapUrls(abs), sitemapUrls(rankAbs), sitemapUrls(orgAbs), sitemapUrls(graveAbs), sitemapUrls(tlAbs), sitemapUrls(usAbs), sitemapUrls(biNewsAbs), sitemapUrls(ossAbs), sitemapUrls(badgeAbs), sitemapUrls(essaysAbs), sitemapUrls(aboutAbs), ...ESSAYS.map(e => sitemapUrls(l => essayAbs(l, e))), ...GUIDES.map(g => sitemapUrls(l => guideAbs(l, g))), sitemapUrls(wrpAbs), sitemapUrls(jbAbs), sitemapUrls(hubAbs), sitemapUrls(qzAbs), sitemapUrls(calcAbs), sitemapUrls(hhAbs), sitemapUrls(aidAbs), sitemapUrls(h27Abs), ...PARTS.map(l => sitemapUrls(ownAbs, [l])), sitemapUrls(calcIdxAbs), sitemapUrls(mapAbs), sitemapUrls(embedAbs), sitemapUrls(dataAbs), ...CALC_WORLD.map(c => sitemapUrls(l => calcCtyAbs(l, c))), sitemapUrls(verifyIdxAbs), ...QUIZ.types.map(t => sitemapUrls(l => qzTypeAbs(l, t))), ...verifyPages.map(m => sitemapUrls(l => verifyAbs(l, m))), ...live.map(s => sitemapUrls(l => svcAbs(l, s)))].join('\n')}
+${[sitemapUrls(abs), sitemapUrls(rankAbs), sitemapUrls(orgAbs), sitemapUrls(graveAbs), sitemapUrls(tlAbs), sitemapUrls(usAbs), sitemapUrls(biNewsAbs), sitemapUrls(ossAbs), sitemapUrls(badgeAbs), sitemapUrls(essaysAbs), sitemapUrls(aboutAbs), ...ESSAYS.map(e => sitemapUrls(l => essayAbs(l, e))), ...GUIDES.map(g => sitemapUrls(l => guideAbs(l, g))), sitemapUrls(wrpAbs), sitemapUrls(jbAbs), sitemapUrls(hubAbs), sitemapUrls(qzAbs), sitemapUrls(calcAbs), sitemapUrls(hhAbs), sitemapUrls(aidAbs), sitemapUrls(h27Abs), sitemapUrls(cbIdxAbs), ...cbPages.map(c => sitemapUrls(cbAbs(c))), ...PARTS.map(l => sitemapUrls(ownAbs, [l])), sitemapUrls(calcIdxAbs), sitemapUrls(mapAbs), sitemapUrls(embedAbs), sitemapUrls(dataAbs), ...CALC_WORLD.map(c => sitemapUrls(l => calcCtyAbs(l, c))), sitemapUrls(verifyIdxAbs), ...QUIZ.types.map(t => sitemapUrls(l => qzTypeAbs(l, t))), ...verifyPages.map(m => sitemapUrls(l => verifyAbs(l, m))), ...live.map(s => sitemapUrls(l => svcAbs(l, s)))].join('\n')}
 </urlset>
 `);
 { const json = JSON.stringify(Object.fromEntries(Object.keys(lastmodNew).sort().map(k => [k, lastmodNew[k]])), null, 1) + '\n'; if (!fs.existsSync(LASTMOD_FILE) || fs.readFileSync(LASTMOD_FILE, 'utf8') !== json) fs.writeFileSync(LASTMOD_FILE, json); }

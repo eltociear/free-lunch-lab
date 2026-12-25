@@ -496,6 +496,13 @@ for (const lang of ONLY) {
   { const html = wrpHtml(lang), rel = `guide/${lang}/${WRP.id}.jpg`, key = hash(html); if (fresh(rel, key)) kept++; else todo.push({ rel, key, mk: () => html, format: 'jpeg' }); }
   { const html = jbHtml(lang), rel = `guide/${lang}/${JB.id}.jpg`, key = hash(html); if (fresh(rel, key)) kept++; else todo.push({ rel, key, mk: () => html, format: 'jpeg' }); }
 }
+// 市の給付金（/ja/city/、ja だけ）: 一覧と市ごと
+if (ONLY.includes('ja')) {
+  const CBD = require('./data/city-benefits.json');
+  const cityHtml = (main, sub) => frame('ja', 'essay', `<div class="mid"><p class="lbl hhc-lead">いま申請できるものと期限</p><p class="hhc-b" data-fit="110,46,260"><bdi>${esc(main)}</bdi></p><p class="desc hhc-s" data-fit="32,22,100">${esc(sub)}</p></div><div class="chips"><span>市の公式サイトで確認</span></div>`)
+    .replace('</style>', `.hhc-lead{letter-spacing:0;font-size:36px;color:#EEF1FF}.hhc-b{font-family:"${BODY.ja}",sans-serif;font-weight:700;line-height:1.25;color:#FFD66B;word-break:auto-phrase;text-wrap:balance}.hhc-s{-webkit-line-clamp:2;color:#C9D0EE}</style>`);
+  for (const [rel, html] of [['city/ja/index.jpg', cityHtml('市の給付金・補助', '20の政令指定都市。金額・対象・期限・問い合わせ先')], ...CBD.cities.map(c => [`city/ja/${c.slug}.jpg`, cityHtml(`${c.name}の給付金・補助`, '金額・対象・期限・問い合わせ先')])]) { const key = hash(html); if (fresh(rel, key)) kept++; else todo.push({ rel, key, mk: () => html, format: 'jpeg' }); }
+}
 // 2027年の家計計算機（/calc/2027/、ja と en）: 入口と、合計だけの結果カード（文字は build.js が書く src/home-2027-cards.json）
 const H27 = require('./src/home-2027.js'), H27_CARDS = JSON.parse(fs.readFileSync(path.join(__dirname, 'src/home-2027-cards.json'), 'utf8'));
 for (const lang of ONLY.filter(l => H27.LANGS.includes(l))) {
