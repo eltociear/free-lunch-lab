@@ -66,6 +66,24 @@ for (const s of live) if (!/^\d{4}-(0[1-9]|1[0-2])$/.test(s.checked || '')) thro
 const TEXT_LIMITS = { note: 150, caution: 200, need: 100, warning: 120 };
 const tooLong = SERVICES.flatMap(s => Object.entries(TEXT_LIMITS).filter(([k, max]) => ((s.ja || {})[k] || '').length > max).map(([k, max]) => `${s.id}.ja.${k} (${s.ja[k].length} > ${max})`));
 if (tooLong.length) console.warn(`WARNING: service text over the length guideline: ${tooLong.join(', ')}`);
+// 終了日を過ぎた特典・募集が残っていないか（日本時間。警告だけ）。サービスとガイドの offerEnds（YYYY-MM-DD）と、ja / en の本文にある「M月D日まで」「by Oct 30」「2026年10月の内容」を見る
+{
+  const jst = new Date(Date.now() + 9 * 36e5).toISOString().slice(0, 10), MON = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
+  const p2 = n => String(n).padStart(2, '0'), old = [];
+  const datesIn = (t, y) => [
+    ...[...t.matchAll(/(?:(20\d\d)年)?(\d{1,2})月(\d{1,2})日まで/g)].map(m => `${m[1] || y}-${p2(m[2])}-${p2(m[3])}`),
+    ...[...t.matchAll(/\b(?:by|until|through|before) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]* (\d{1,2})(?:,? (20\d\d))?/gi)].map(m => `${m[3] || y}-${p2(MON.indexOf(m[1].toLowerCase()) + 1)}-${p2(m[2])}`),
+    ...[...t.matchAll(/\b(?:by|until|through|before) (\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*(?: (20\d\d))?/gi)].map(m => `${m[3] || y}-${p2(MON.indexOf(m[2].toLowerCase()) + 1)}-${p2(m[1])}`),
+    ...[...t.matchAll(/(20\d\d)年(\d{1,2})月(?:の内容|は[^。]*キャンペーン)/g)].map(m => `${m[1]}-${p2(m[2])}-31`),
+  ];
+  for (const s of [...SERVICES, ...GUIDES]) {
+    if (s.offerEnds !== undefined && !/^20\d\d-\d\d-\d\d$/.test(s.offerEnds)) throw new Error(`${s.id}: offerEnds must be YYYY-MM-DD`);
+    if (s.offerEnds && s.offerEnds < jst) old.push(`${s.id} (offerEnds ${s.offerEnds})`);
+    if (s.official === undefined) continue; // 本文の日付を見るのはサービスだけ（ガイドは年表に過去の日付がある）
+    for (const l of ['ja', 'en']) for (const k of ['gain', 'note', 'need']) for (const e of datesIn((s[l] || {})[k] || '', (s.checked || jst).slice(0, 4))) if (e < jst) old.push(`${s.id}.${l}.${k} (${e})`);
+  }
+  if (old.length) console.warn(`WARNING: offers past their end date, check the official page and update or remove them in all languages: ${old.join(', ')}`);
+}
 // 確認月を言語に合わせて表示（en は Oct 2026、ほかは各言語の月名）
 function checkedLine(s, lang) {
   const [y, m] = s.checked.split('-').map(Number);

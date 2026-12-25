@@ -327,14 +327,14 @@ module.exports = {
       "code": "",
       "ref": "",
       "ja": {
-        "gain": "1,000ポイント",
-        "note": "紹介された側。増額キャンペーン中はもっと多い（2026年9月は最大11,000ポイント）",
+        "gain": "新規入会ポイント",
+        "note": "紹介された側。額は時期で変わるので、公式サイトの今の特典を確認",
         "need": "紹介URLを開いてから10日以内に申し込み",
         "caution": "ポイントは期間限定"
       },
       "en": {
-        "gain": "1,000 points",
-        "note": "For the new member. Boost campaigns pay more (up to 11,000 in Sept 2026)",
+        "gain": "Welcome points",
+        "note": "For the new member. The amount changes over time; check the current offer on the official site",
         "need": "Apply within 10 days of opening the referral link",
         "caution": "Points are time-limited"
       }
@@ -351,15 +351,15 @@ module.exports = {
       "code": "",
       "ref": "",
       "ja": {
-        "gain": "最大35,000ポイント",
-        "note": "2026年10月の内容。紹介コードを使うだけで200ポイント。大半は平均残高に応じた特典",
-        "need": "10月30日までに紹介コードで申し込み、11月30日までに6万円以上入金",
+        "gain": "口座開設などの特典ポイント",
+        "note": "額と条件は時期で変わる。紹介リンクを載せるときに公式サイトで確認する",
+        "need": "公式サイトにある今の条件を確認",
         "caution": "最大額には大きな預金残高が必要"
       },
       "en": {
-        "gain": "Up to 35,000 points",
-        "note": "October 2026 offer. Using the code alone gives 200 points; most of the total depends on your average balance",
-        "need": "Apply with the code by Oct 30 and deposit ¥60,000+ by Nov 30",
+        "gain": "Points for new accounts",
+        "note": "The amount and conditions change over time; check the official site before listing",
+        "need": "Check the current conditions on the official site",
         "caution": "The maximum needs a large balance"
       }
     },
@@ -511,14 +511,14 @@ module.exports = {
       "code": "",
       "ref": "",
       "ja": {
-        "gain": "2,000ポイント",
-        "note": "2026年10月の内容（1ポイント＝1円）。3日連続ログインで1万ポイントの抽選にも参加できる",
+        "gain": "紹介経由の登録で特典ポイント",
+        "note": "額と条件は月ごとに変わる（1ポイント＝1円）。公式サイトで確認",
         "need": "紹介経由で入会し、入会月の翌々月末までに5,000ポイント以上ためる",
         "caution": ""
       },
       "en": {
-        "gain": "2,000 points",
-        "note": "October 2026 offer (1 point = ¥1). Logging in 3 days in a row also enters a 10,000-point draw",
+        "gain": "Bonus points for joining via referral",
+        "note": "The amount and conditions change monthly (1 point = ¥1); check the official site",
         "need": "Join via referral and earn 5,000+ points by the end of the second month after joining",
         "caution": ""
       }
@@ -536,13 +536,13 @@ module.exports = {
       "ref": "",
       "ja": {
         "gain": "紹介経由の登録で特典ポイント",
-        "note": "額は公式サイトで確認。2026年10月は20周年キャンペーン中",
+        "note": "額は公式サイトで確認",
         "need": "紹介リンクから新規登録し、条件を達成",
         "caution": ""
       },
       "en": {
         "gain": "Bonus points for joining via referral",
-        "note": "Check the official site for the amount. A 20th-anniversary campaign runs in October 2026",
+        "note": "Check the official site for the amount",
         "need": "Sign up via the link and meet the conditions",
         "caution": ""
       }
@@ -2380,49 +2380,49 @@ module.exports = {
         "gain": "電気・ガス・スマホなどの利用料金に応じた株引換券（未上場株の申込みに使う）",
         "note": "前澤友作氏が社長を務める株式会社カブ＆ピースのサービス。KABU&でんき・ガス・モバイルなどの料金やKABU&カードの利用額に応じて「株引換券」がもらえ、募集期間に申し込むと同社の未上場株に交換できる。1枚1円の割引券にもできる。紹介した人・された人の両方に株引換券が付く",
         "need": "日本在住の成人（外国籍の方は在留資格の条件あり）。会員登録し、サービスを契約して料金を払う。株への交換には、募集期間中の申込み、eKYC、大和コネクト証券の口座開設が必要",
-        "caution": "株は未上場で、今は売ることも現金にすることもできず、将来の価値は不確か。2026年12月22日に10株を1株に併合するので、株数は10分の1になるが持ち分の価値は変わらない。株引換券は基本的に料金を払わないともらえない。公式は紹介コードのSNSでの拡散を特典の対象外としている。電話・SNS・メールでの「株が買える」という勧誘は詐欺の可能性が高い（株は株引換券でしか取得できない）",
+        "caution": "株は未上場で、今は売ることも現金にすることもできず、将来の価値は不確か。2026年12月22日に10株が1株に併合された（株数は10分の1になるが、持ち分の価値は変わらないとされる）。株引換券は基本的に料金を払わないともらえない。公式は紹介コードのSNSでの拡散を特典の対象外としている。電話・SNS・メールでの「株が買える」という勧誘は詐欺の可能性が高い（株は株引換券でしか取得できない）",
         "contactRef": "紹介コードが欲しい方は、Xの @FreeLunchLab にDMしてください（紹介した側である当サイト運営者にも株引換券が入ります）。"
       },
       "en": {
         "gain": "Share vouchers based on what you pay for electricity, gas, mobile and more (used to apply for unlisted shares)",
         "note": "A service from Kabu & Peace Inc., led by Yusaku Maezawa. Paying for KABU& electricity, gas, mobile and other services, or spending with the KABU& Card, earns “share vouchers”, which you can exchange for the company’s unlisted shares during offering periods. They also work as ¥1 discount vouchers. Referrals give vouchers to both sides",
         "need": "Adults living in Japan (foreign nationals must meet residence status conditions). Register as a member, then contract a service and pay for it. To get shares you must apply during the offering period, pass eKYC and open a Daiwa Connect Securities account",
-        "caution": "The shares are unlisted: right now they cannot be sold or cashed, and their future value is uncertain. On 22 December 2026 every 10 shares are consolidated into 1: the share count drops to one-tenth, but the value of the holding stays the same. Vouchers basically come only from paying for services. The official referral notes say rewards may be voided if referral codes are spread on social media. Offers to sell you its shares by phone, social media or email are very likely fraud: the shares can only be obtained with vouchers",
+        "caution": "The shares are unlisted: right now they cannot be sold or cashed, and their future value is uncertain. On 22 December 2026 every 10 shares were consolidated into 1: the share count dropped to one-tenth, but the value of the holding stays the same. Vouchers basically come only from paying for services. The official referral notes say rewards may be voided if referral codes are spread on social media. Offers to sell you its shares by phone, social media or email are very likely fraud: the shares can only be obtained with vouchers",
         "contactRef": "Want a referral code? DM @FreeLunchLab on X (the referrer, this site’s operator, also receives share vouchers)."
       },
       "zh": {
         "gain": "按电费、燃气费、手机费等支付金额获得的股票兑换券（用于申购未上市股票）",
         "note": "由前泽友作担任社长的 Kabu & Peace 株式会社提供的服务。根据 KABU& 电力、燃气、手机等服务的费用或 KABU& 卡消费额获得“股票兑换券”，在募集期内申请即可换成该公司的未上市股票。也可当作每张 1 日元的折扣券。推荐人和被推荐人双方都能获得兑换券",
         "need": "居住在日本的成年人（外国籍人士须满足在留资格条件）。注册会员，签约服务并付费。兑换股票需在募集期内申请、完成 eKYC，并开设大和 Connect 证券账户",
-        "caution": "这些股票未上市：目前无法出售或变现，将来的价值不确定。2026 年 12 月 22 日起每 10 股合并为 1 股，股数变为十分之一，但持股价值不变。兑换券基本上只有付费使用服务才能获得。官方推荐说明写明，在社交媒体上扩散推荐码可能导致奖励无效。通过电话、社交媒体或邮件推销其股票的很可能是诈骗：这些股票只能用兑换券获得",
+        "caution": "这些股票未上市：目前无法出售或变现，将来的价值不确定。2026 年 12 月 22 日已将每 10 股合并为 1 股，股数变为十分之一，但持股价值不变。兑换券基本上只有付费使用服务才能获得。官方推荐说明写明，在社交媒体上扩散推荐码可能导致奖励无效。通过电话、社交媒体或邮件推销其股票的很可能是诈骗：这些股票只能用兑换券获得",
         "contactRef": "想要推荐码的话，请在 X 上私信 @FreeLunchLab（推荐人，即本站运营者，也会获得股票兑换券）。"
       },
       "hi": {
         "gain": "बिजली, गैस, मोबाइल आदि के भुगतान के हिसाब से शेयर वाउचर (बिना लिस्टिंग वाले शेयरों के आवेदन में इस्तेमाल)",
         "note": "Kabu & Peace Inc. की सेवा, जिसके प्रमुख Yusaku Maezawa हैं। KABU& की बिजली, गैस, मोबाइल जैसी सेवाओं के भुगतान या KABU& कार्ड से ख़र्च पर “शेयर वाउचर” मिलते हैं, जिन्हें ऑफ़रिंग अवधि में कंपनी के अनलिस्टेड शेयरों में बदल सकते हैं। ये ¥1 के डिस्काउंट वाउचर की तरह भी चलते हैं। रेफ़रल पर दोनों तरफ़ वाउचर",
         "need": "जापान में रहने वाले वयस्क (विदेशी नागरिकों के लिए निवास स्थिति की शर्तें)। सदस्य बनें, फिर कोई सेवा लेकर भुगतान करें। शेयर पाने के लिए ऑफ़रिंग अवधि में आवेदन, eKYC और Daiwa Connect Securities खाता खोलना ज़रूरी है",
-        "caution": "शेयर अनलिस्टेड हैं: अभी इन्हें बेचा या नकद नहीं किया जा सकता, और भविष्य का मूल्य अनिश्चित है। 22 दिसंबर 2026 को हर 10 शेयर मिलाकर 1 शेयर कर दिए जाएँगे: शेयरों की संख्या दसवाँ हिस्सा रह जाएगी, पर होल्डिंग का मूल्य वही रहेगा। वाउचर मूल रूप से सिर्फ़ सेवाओं के भुगतान से मिलते हैं। आधिकारिक रेफ़रल नोट्स कहते हैं कि सोशल मीडिया पर रेफ़रल कोड फैलाने पर इनाम रद्द हो सकता है। फ़ोन, सोशल मीडिया या ईमेल से इसके शेयर बेचने के प्रस्ताव बहुत संभवतः धोखाधड़ी हैं: शेयर सिर्फ़ वाउचर से ही मिलते हैं",
+        "caution": "शेयर अनलिस्टेड हैं: अभी इन्हें बेचा या नकद नहीं किया जा सकता, और भविष्य का मूल्य अनिश्चित है। 22 दिसंबर 2026 को हर 10 शेयर मिलाकर 1 शेयर कर दिए गए: शेयरों की संख्या दसवाँ हिस्सा रह गई, पर होल्डिंग का मूल्य वही रहता है। वाउचर मूल रूप से सिर्फ़ सेवाओं के भुगतान से मिलते हैं। आधिकारिक रेफ़रल नोट्स कहते हैं कि सोशल मीडिया पर रेफ़रल कोड फैलाने पर इनाम रद्द हो सकता है। फ़ोन, सोशल मीडिया या ईमेल से इसके शेयर बेचने के प्रस्ताव बहुत संभवतः धोखाधड़ी हैं: शेयर सिर्फ़ वाउचर से ही मिलते हैं",
         "contactRef": "रेफ़रल कोड चाहिए? X पर @FreeLunchLab को DM करें (रेफ़र करने वाले, यानी इस साइट के संचालक, को भी शेयर वाउचर मिलते हैं)।"
       },
       "es": {
         "gain": "Vales de acciones según lo que pagas de luz, gas, móvil y más (sirven para solicitar acciones no cotizadas)",
         "note": "Un servicio de Kabu & Peace Inc., dirigida por Yusaku Maezawa. Al pagar la luz, el gas, el móvil y otros servicios de KABU&, o gastar con la tarjeta KABU&, recibes «vales de acciones», que puedes cambiar por acciones no cotizadas de la empresa en los periodos de oferta. También valen como descuentos de 1 ¥. Las invitaciones dan vales a ambas partes",
         "need": "Adultos residentes en Japón (los extranjeros deben cumplir condiciones de residencia). Hazte miembro, contrata un servicio y págalo. Para obtener acciones hay que solicitarlo en el periodo de oferta, pasar el eKYC y abrir una cuenta en Daiwa Connect Securities",
-        "caution": "Las acciones no cotizan: ahora no se pueden vender ni convertir en dinero, y su valor futuro es incierto. El 22 de diciembre de 2026 se agrupan 10 acciones en 1: el número de acciones baja a la décima parte, pero el valor de lo que tienes no cambia. Los vales básicamente solo se obtienen pagando servicios. Las notas oficiales de referidos dicen que la recompensa puede anularse si se difunden códigos en redes sociales. Las ofertas de venta de sus acciones por teléfono, redes o correo son muy probablemente fraudes: las acciones solo se obtienen con vales",
+        "caution": "Las acciones no cotizan: ahora no se pueden vender ni convertir en dinero, y su valor futuro es incierto. El 22 de diciembre de 2026 se agruparon 10 acciones en 1: el número de acciones bajó a la décima parte, pero el valor de lo que tienes no cambia. Los vales básicamente solo se obtienen pagando servicios. Las notas oficiales de referidos dicen que la recompensa puede anularse si se difunden códigos en redes sociales. Las ofertas de venta de sus acciones por teléfono, redes o correo son muy probablemente fraudes: las acciones solo se obtienen con vales",
         "contactRef": "¿Quieres un código de referido? Escribe por DM a @FreeLunchLab en X (quien te invita, el responsable de este sitio, también recibe vales de acciones)."
       },
       "de": {
         "gain": "Aktiengutscheine je nach Ausgaben für Strom, Gas, Mobilfunk und mehr (für die Zeichnung nicht börsennotierter Aktien)",
         "note": "Ein Dienst der Kabu & Peace Inc. unter Yusaku Maezawa. Wer für KABU&-Strom, -Gas, -Mobilfunk und andere Dienste zahlt oder mit der KABU&-Karte bezahlt, bekommt „Aktiengutscheine“, die sich in Angebotszeiträumen gegen nicht börsennotierte Aktien des Unternehmens tauschen lassen. Sie gelten auch als 1-¥-Rabattgutscheine. Empfehlungen bringen beiden Seiten Gutscheine",
         "need": "Erwachsene mit Wohnsitz in Japan (für ausländische Staatsangehörige gelten Aufenthaltsbedingungen). Mitglied werden, einen Dienst abschließen und bezahlen. Für Aktien: Antrag im Angebotszeitraum, eKYC und ein Konto bei Daiwa Connect Securities",
-        "caution": "Die Aktien sind nicht börsennotiert: Derzeit lassen sie sich weder verkaufen noch zu Geld machen, ihr künftiger Wert ist ungewiss. Am 22. Dezember 2026 werden je 10 Aktien zu 1 zusammengelegt: Die Stückzahl sinkt auf ein Zehntel, der Wert des Bestands bleibt gleich. Gutscheine gibt es im Grunde nur gegen bezahlte Dienste. Laut offiziellen Hinweisen kann die Prämie entfallen, wenn Empfehlungscodes in sozialen Medien verbreitet werden. Angebote, Aktien per Telefon, sozialen Medien oder E-Mail zu kaufen, sind sehr wahrscheinlich Betrug: Die Aktien gibt es nur gegen Gutscheine",
+        "caution": "Die Aktien sind nicht börsennotiert: Derzeit lassen sie sich weder verkaufen noch zu Geld machen, ihr künftiger Wert ist ungewiss. Am 22. Dezember 2026 wurden je 10 Aktien zu 1 zusammengelegt: Die Stückzahl sank auf ein Zehntel, der Wert des Bestands bleibt gleich. Gutscheine gibt es im Grunde nur gegen bezahlte Dienste. Laut offiziellen Hinweisen kann die Prämie entfallen, wenn Empfehlungscodes in sozialen Medien verbreitet werden. Angebote, Aktien per Telefon, sozialen Medien oder E-Mail zu kaufen, sind sehr wahrscheinlich Betrug: Die Aktien gibt es nur gegen Gutscheine",
         "contactRef": "Du möchtest einen Empfehlungscode? Schreib @FreeLunchLab auf X per DM (wer dich empfiehlt, also der Betreiber dieser Seite, bekommt ebenfalls Aktiengutscheine)."
       },
       "ar": {
         "gain": "قسائم أسهم بحسب ما تدفعه للكهرباء والغاز والهاتف وغيرها (تُستخدم للاكتتاب في أسهم غير مدرجة)",
         "note": "خدمة من شركة ⁦Kabu & Peace Inc.⁩ التي يقودها ⁦Yusaku Maezawa⁩. عند الدفع مقابل كهرباء وغاز وهاتف ⁦KABU&⁩ وخدمات أخرى، أو الإنفاق ببطاقة ⁦KABU&⁩، تحصل على «قسائم أسهم» يمكن استبدالها بأسهم الشركة غير المدرجة خلال فترات الطرح. وتصلح أيضًا قسائم خصم بقيمة ين واحد. الإحالة تمنح الطرفين قسائم",
         "need": "البالغون المقيمون في اليابان (للأجانب شروط تتعلق بوضع الإقامة). سجّل عضوًا ثم تعاقد على خدمة وادفع مقابلها. للحصول على الأسهم يجب التقديم خلال فترة الطرح واجتياز ⁦eKYC⁩ وفتح حساب في ⁦Daiwa Connect Securities⁩",
-        "caution": "الأسهم غير مدرجة: لا يمكن الآن بيعها أو تحويلها إلى نقود، وقيمتها المستقبلية غير مؤكدة. في 22 ديسمبر 2026 يُدمج كل 10 أسهم في سهم واحد: ينخفض عدد الأسهم إلى العُشر، لكن قيمة ما تملكه تبقى كما هي. القسائم لا تأتي أساسًا إلا من الدفع مقابل الخدمات. تقول الملاحظات الرسمية لبرنامج الإحالة إن المكافأة قد تُلغى إذا نُشرت رموز الإحالة على وسائل التواصل. عروض بيع أسهمها عبر الهاتف أو وسائل التواصل أو البريد هي على الأرجح احتيال: لا يمكن الحصول على الأسهم إلا بالقسائم",
+        "caution": "الأسهم غير مدرجة: لا يمكن الآن بيعها أو تحويلها إلى نقود، وقيمتها المستقبلية غير مؤكدة. في 22 ديسمبر 2026 دُمج كل 10 أسهم في سهم واحد: انخفض عدد الأسهم إلى العُشر، لكن قيمة ما تملكه تبقى كما هي. القسائم لا تأتي أساسًا إلا من الدفع مقابل الخدمات. تقول الملاحظات الرسمية لبرنامج الإحالة إن المكافأة قد تُلغى إذا نُشرت رموز الإحالة على وسائل التواصل. عروض بيع أسهمها عبر الهاتف أو وسائل التواصل أو البريد هي على الأرجح احتيال: لا يمكن الحصول على الأسهم إلا بالقسائم",
         "contactRef": "تريد رمز إحالة؟ راسل ⁦@FreeLunchLab⁩ على ⁦X⁩ برسالة خاصة (المُحيل، أي مشغّل هذا الموقع، يحصل أيضًا على قسائم أسهم)."
       }
     },
@@ -12436,6 +12436,16 @@ module.exports = {
     "policyengine-us"
   ],
   "CORRECTIONS": [
+    {
+      "date": "2026-12-25",
+      "en": "The KABU& entry and guide still described the 4th share offering, which closed on 26 November, as the current one, and the 22 December share consolidation as something to come. The consolidation has taken place, and the pages now show the plan for the 5th offering.",
+      "ja": "カブアンドの説明とガイドに、11月26日に締め切られた第4期募集が「今の募集」として残り、12月22日の株式併合も「これから」と書いたままでした。併合が行われたことと、第5期募集の予定に直しました。",
+      "zh": "KABU& 的条目和指南仍把 11 月 26 日已截止的第 4 期募集写成当前募集，并把 12 月 22 日的股票合并写成尚未发生。现已改为合并已完成，并列出第 5 期募集的计划。",
+      "hi": "KABU& की एंट्री और गाइड में 26 नवंबर को बंद हो चुकी चौथी ऑफ़रिंग अब भी चालू बताई गई थी और 22 दिसंबर का शेयर विलय आगे होने वाला लिखा था। विलय हो चुका है; पन्नों में अब पाँचवीं ऑफ़रिंग की योजना है।",
+      "es": "La ficha y la guía de KABU& seguían dando como vigente la cuarta oferta, cerrada el 26 de noviembre, y como futura la agrupación de acciones del 22 de diciembre. La agrupación ya se hizo y ahora figura el plan de la quinta oferta.",
+      "de": "Eintrag und Guide zu KABU& nannten noch das am 26. November beendete vierte Angebot als aktuell und die Aktienzusammenlegung vom 22. Dezember als bevorstehend. Die Zusammenlegung ist erfolgt; jetzt steht dort der Plan für das fünfte Angebot.",
+      "ar": "كان إدراج ⁦KABU&⁩ ودليله يعرضان الطرح الرابع، الذي أُغلق في ⁦26⁩ نوفمبر، كأنه الطرح الحالي، ودمج الأسهم في ⁦22⁩ ديسمبر كأنه لم يحدث بعد. لقد تم الدمج، وتعرض الصفحتان الآن خطة الطرح الخامس."
+    },
     {
       "date": "2026-12-25",
       "en": "Pawns.app was listed as a passive app that pays for leaving a desktop app running. The official help now lists only the Android and iOS apps, which pay for surveys, games and quests, so the entry, the home page pick and the category were changed. The Hapitas entry also still showed the October offer; it now shows the offer seen in December.",
@@ -57269,8 +57279,18 @@ module.exports = {
       "svc": "kabuand",
       "essay": "use-to-own",
       "published": "2026-11-01",
-      "updated": "2026-11-01",
+      "updated": "2026-12-25",
       "log": [
+        {
+          "date": "2026-12-25",
+          "ja": "12月22日の株式併合が行われたことと、締め切られた第4期に代えて第5期募集の予定を反映",
+          "en": "The 22 December consolidation has taken place; the closed 4th offering is replaced by the plan for the 5th",
+          "zh": "反映 12 月 22 日已完成的股票合并，并以第 5 期募集计划替换已截止的第 4 期",
+          "hi": "22 दिसंबर का विलय हो चुका है; बंद हो चुकी चौथी ऑफ़रिंग की जगह पाँचवीं की योजना दी गई",
+          "es": "La agrupación del 22 de diciembre ya se hizo; en lugar de la cuarta oferta, ya cerrada, figura el plan de la quinta",
+          "de": "Die Zusammenlegung vom 22. Dezember ist erfolgt; statt des beendeten vierten Angebots steht nun der Plan für das fünfte",
+          "ar": "تم دمج الأسهم في 22 ديسمبر؛ وحلّت خطة الطرح الخامس محل الطرح الرابع المغلق"
+        },
         {
           "date": "2026-11-01",
           "ja": "公開。第4期募集、2026年12月22日の株式併合、上場の見通し、2028年の買取りまでを反映",
@@ -57302,6 +57322,11 @@ module.exports = {
           "n": 4,
           "label": "Yusaku Maezawa — An important request ahead of the listing (KABU&, 29 Oct 2026, in Japanese)",
           "url": "https://kabuand.com/mz/articles/astvmrb0c68r7xzz06gqrdz0m4"
+        },
+        {
+          "n": 5,
+          "label": "Kabu & Peace — Prospectus for the 5th offering of KABU& class shares (in Japanese)",
+          "url": "https://kabuand.com/documents/prospectus5.pdf"
         }
       ],
       "en": {
@@ -57344,8 +57369,8 @@ module.exports = {
             "1% of the bill for electricity and gas, 5% for mobile; more for paying members [1]"
           ],
           [
-            "4th offering",
-            "¥8 a share; applications from 6 to 26 November 2026 [2]"
+            "Next offering (5th)",
+            "Applications planned for 11 to 31 May 2027, at an expected ¥80 to ¥110 a share. The 4th offering closed on 26 November 2026 [5]"
           ],
           [
             "Needed for shares",
@@ -57375,8 +57400,8 @@ module.exports = {
         "steps": [
           "Register as a member. Only adults living in Japan can join; foreign nationals must meet residence status conditions",
           "Sign up for KABU& electricity, gas, mobile or other services and pay for them (spending with the KABU& Card also counts). Regular members get vouchers worth 1% of the bill for electricity and gas and 5% for mobile; paying members get more [1]",
-          "Apply during an offering period. The 4th offering is priced at ¥8 a share and takes applications from 6 to 26 November 2026 [2]",
-          "Pass eKYC, open a Daiwa Connect Securities account and link it to KABU& by 6 December. Without the link, no shares are allotted [2]",
+          "Apply during an offering period. The next one, the 5th, is planned for 11 to 31 May 2027 at an expected ¥80 to ¥110 a share; the price is set later and the dates can shift [5]",
+          "Pass eKYC, open a Daiwa Connect Securities account and link it to KABU& by the deadline set for the offering (6 December for the 4th). Without the link, no shares are allotted [2]",
           "Receive your allotment. In the 4th offering the number of shares is rounded down to a multiple of 10, and unused vouchers (up to 79) are returned [2]"
         ],
         "howAfter": [
@@ -57430,6 +57455,11 @@ module.exports = {
             "Earliest target for a listing (not guaranteed) [4]"
           ],
           [
+            "2027-05-11",
+            "11–31 May 2027",
+            "Planned application period of the 5th offering (expected ¥80 to ¥110 a share; the dates can shift). For these shares the buyback date is 31 December 2029 [5]"
+          ],
+          [
             "2028-12-31",
             "31 Dec 2028",
             "If not listed by this date, holders from the 3rd and 4th offerings can ask for a buyback at appraised value, capped at 1.2 times the amount paid [3]"
@@ -57438,11 +57468,11 @@ module.exports = {
         "faq": [
           [
             "What is the KABU& share consolidation? Do I lose shares?",
-            "On 22 December 2026 every 10 shares are combined into 1. The share count drops to one-tenth, but the company says the consolidation itself does not change the value of a holding: 150 shares become 15. To prepare, the 4th offering rounds allotments down to multiples of 10 and returns unused vouchers (up to 79).[2][4]"
+            "On 22 December 2026 every 10 shares were combined into 1. The share count dropped to one-tenth, but the company says the consolidation itself does not change the value of a holding: 150 shares become 15. To prepare, the 4th offering rounds allotments down to multiples of 10 and returns unused vouchers (up to 79).[2][4]"
           ],
           [
             "Do I need a Daiwa Connect Securities account?",
-            "Yes, to receive shares. You must pass eKYC, open a Daiwa Connect Securities account and link it to KABU&. For the 4th offering the deadline is 6 December, and without the link no shares are allotted. The account is needed for the exchange; collecting vouchers starts with membership and paying for services.[2]"
+            "Yes, to receive shares. You must pass eKYC, open a Daiwa Connect Securities account and link it to KABU&. For the 4th offering the deadline was 6 December, and without the link no shares are allotted. The account is needed for the exchange; collecting vouchers starts with membership and paying for services.[2]"
           ],
           [
             "What happens if KABU& never lists?",
@@ -57529,8 +57559,8 @@ module.exports = {
             "電気・ガスは料金の1%、モバイルは5%。有料会員はもっと多い [1]"
           ],
           [
-            "第4期募集",
-            "1株8円。申込期間は2026年11月6日〜26日 [2]"
+            "次の募集（第5期）",
+            "申込期間は2027年5月11日〜31日の予定、想定価格は1株80〜110円。第4期は2026年11月26日に締め切り [5]"
           ],
           [
             "株に必要なもの",
@@ -57560,8 +57590,8 @@ module.exports = {
         "steps": [
           "会員登録する。対象は日本在住の成人で、外国籍の方は在留資格の条件がある",
           "KABU&でんき・ガス・モバイルなどを契約して料金を払う（KABU&カードの利用でもたまる）。通常会員なら電気・ガスは料金の1%、モバイルは5%の株引換券がもらえ、有料会員はもっと多い [1]",
-          "募集期間に申し込む。第4期は発行価格1株8円、申込期間は2026年11月6日〜26日 [2]",
-          "eKYC（本人確認）を済ませ、大和コネクト証券で口座を開いて、12月6日までにカブアンドと連携する。連携しないと株は割り当てられない [2]",
+          "募集期間に申し込む。次の第5期は2027年5月11日〜31日の予定で、想定価格は1株80〜110円。正式な価格は後日決まり、日程も変わることがある [5]",
+          "eKYC（本人確認）を済ませ、大和コネクト証券で口座を開いて、募集ごとの期限（第4期は12月6日だった）までにカブアンドと連携する。連携しないと株は割り当てられない [2]",
           "株の割り当てを受ける。第4期では株数を10株単位に切り下げ、使われなかった株引換券（最大79枚）は返される [2]"
         ],
         "howAfter": [
@@ -57615,6 +57645,11 @@ module.exports = {
             "上場の最短の目安（保証なし）[4]"
           ],
           [
+            "2027-05-11",
+            "2027年5月11日〜31日",
+            "第5期募集の申込期間の予定（想定価格1株80〜110円、日程は変わることがある）。第5期の株の買取りの基準日は2029年12月31日 [5]"
+          ],
+          [
             "2028-12-31",
             "2028年12月31日",
             "この日までに上場しなければ、第3期・第4期の株主は評価額での買取りを希望できる（上限は払込金額の1.2倍）[3]"
@@ -57623,11 +57658,11 @@ module.exports = {
         "faq": [
           [
             "カブアンドの株式併合とは？株は減るの？",
-            "2026年12月22日に、10株が1株にまとめられます。株数は10分の1になりますが、会社は併合そのもので持ち分の価値は変わらないと説明しています。たとえば150株なら15株になります。これに備えて第4期では、割り当てる株数を10株単位に切り下げ、使われなかった株引換券（最大79枚）を返します。[2][4]"
+            "2026年12月22日に、10株が1株にまとめられました（手続きは不要）。株数は10分の1になりますが、会社は併合そのもので持ち分の価値は変わらないと説明しています。たとえば150株なら15株になります。これに備えて第4期では、割り当てる株数を10株単位に切り下げ、使われなかった株引換券（最大79枚）を返します。[2][4]"
           ],
           [
             "大和コネクト証券の口座は必要？",
-            "株を受け取るなら必要です。本人確認（eKYC）のうえ大和コネクト証券で口座を開き、カブアンドと連携しなければなりません。第4期の連携の期限は12月6日で、連携しないと株は割り当てられません。口座が要るのは株に交換するときで、株引換券をためるのは会員登録とサービスの利用から始まります。[2]"
+            "株を受け取るなら必要です。本人確認（eKYC）のうえ大和コネクト証券で口座を開き、カブアンドと連携しなければなりません。連携には募集ごとの期限があり（第4期は12月6日だった）、連携しないと株は割り当てられません。口座が要るのは株に交換するときで、株引換券をためるのは会員登録とサービスの利用から始まります。[2]"
           ],
           [
             "カブアンドが上場しなかったらどうなる？",
@@ -57714,8 +57749,8 @@ module.exports = {
             "电费和燃气费为账单的 1%，手机费为 5%；付费会员更多 [1]"
           ],
           [
-            "第 4 期募集",
-            "每股 8 日元；申请期为 2026 年 11 月 6 日至 26 日 [2]"
+            "下一次募集（第 5 期）",
+            "申请期预定为 2027 年 5 月 11 日至 31 日，预计每股 80 至 110 日元。第 4 期已于 2026 年 11 月 26 日截止 [5]"
           ],
           [
             "换股所需",
@@ -57745,8 +57780,8 @@ module.exports = {
         "steps": [
           "注册会员。只有居住在日本的成年人才能参加；外国籍人士须满足在留资格条件",
           "签约 KABU& 的电力、燃气、手机等服务并付费（用 KABU& 卡消费也算）。普通会员的电费和燃气费可获得账单 1% 的兑换券，手机费为 5%；付费会员更多 [1]",
-          "在募集期内申请。第 4 期募集的发行价为每股 8 日元，申请期为 2026 年 11 月 6 日至 26 日 [2]",
-          "完成 eKYC，开设大和 Connect 证券账户，并在 12 月 6 日前与 KABU& 关联。未关联则不予配售 [2]",
+          "在募集期内申请。下一次是第 5 期，预定 2027 年 5 月 11 日至 31 日，预计每股 80 至 110 日元；正式价格之后决定，日程也可能变动 [5]",
+          "完成 eKYC，开设大和 Connect 证券账户，并在该期规定的截止日前与 KABU& 关联（第 4 期为 12 月 6 日）。未关联则不予配售 [2]",
           "获得配售。第 4 期的配售股数向下取整到 10 股的倍数，未用的兑换券（最多 79 张）会退回 [2]"
         ],
         "howAfter": [
@@ -57800,6 +57835,11 @@ module.exports = {
             "上市的最早目标（不保证）[4]"
           ],
           [
+            "2027-05-11",
+            "2027 年 5 月 11 日至 31 日",
+            "第 5 期募集的预定申请期（预计每股 80 至 110 日元，日程可能变动）。这一期股票的回购基准日为 2029 年 12 月 31 日 [5]"
+          ],
+          [
             "2028-12-31",
             "2028 年 12 月 31 日",
             "如到此日仍未上市，第 3、4 期的股东可要求按评估价值回购，上限为缴款金额的 1.2 倍 [3]"
@@ -57808,11 +57848,11 @@ module.exports = {
         "faq": [
           [
             "KABU& 股票合并是什么？股票会变少吗？",
-            "2026 年 12 月 22 日起，每 10 股合并为 1 股。股数变为十分之一，但公司说明合并本身不改变持股价值：150 股变成 15 股。为此，第 4 期把配售股数向下取整到 10 股的倍数，并退回未用的兑换券（最多 79 张）。[2][4]"
+            "2026 年 12 月 22 日，每 10 股已合并为 1 股。股数变为十分之一，但公司说明合并本身不改变持股价值：150 股变成 15 股。为此，第 4 期把配售股数向下取整到 10 股的倍数，并退回未用的兑换券（最多 79 张）。[2][4]"
           ],
           [
             "必须开大和 Connect 证券账户吗？",
-            "要拿到股票就必须开。你需要完成 eKYC，开设大和 Connect 证券账户并与 KABU& 关联。第 4 期的截止日是 12 月 6 日，未关联则不予配售。账户是换股时才需要的；攒兑换券只需注册会员并付费使用服务。[2]"
+            "要拿到股票就必须开。你需要完成 eKYC，开设大和 Connect 证券账户并与 KABU& 关联。每期都有关联截止日（第 4 期为 12 月 6 日），未关联则不予配售。账户是换股时才需要的；攒兑换券只需注册会员并付费使用服务。[2]"
           ],
           [
             "KABU& 一直不上市怎么办？",
@@ -57899,8 +57939,8 @@ module.exports = {
             "बिजली और गैस पर बिल का 1%, मोबाइल पर 5%; पेड सदस्यों को ज़्यादा [1]"
           ],
           [
-            "चौथी ऑफ़रिंग",
-            "¥8 प्रति शेयर; आवेदन 6 से 26 नवंबर 2026 तक [2]"
+            "अगली ऑफ़रिंग (पाँचवीं)",
+            "आवेदन 11 से 31 मई 2027 तक तय हैं, अनुमानित क़ीमत ¥80 से ¥110 प्रति शेयर। चौथी ऑफ़रिंग 26 नवंबर 2026 को बंद हो गई [5]"
           ],
           [
             "शेयर के लिए ज़रूरी",
@@ -57930,8 +57970,8 @@ module.exports = {
         "steps": [
           "सदस्य के रूप में रजिस्टर करें। सिर्फ़ जापान में रहने वाले वयस्क जुड़ सकते हैं; विदेशी नागरिकों को निवास स्थिति की शर्तें पूरी करनी होती हैं",
           "KABU& की बिजली, गैस, मोबाइल या दूसरी सेवाएँ लें और उनका भुगतान करें (KABU& कार्ड से ख़र्च भी गिना जाता है)। सामान्य सदस्यों को बिजली और गैस पर बिल के 1% और मोबाइल पर 5% के वाउचर मिलते हैं; पेड सदस्यों को ज़्यादा [1]",
-          "ऑफ़रिंग अवधि में आवेदन करें। चौथी ऑफ़रिंग की क़ीमत ¥8 प्रति शेयर है और आवेदन 6 से 26 नवंबर 2026 तक लिए जाते हैं [2]",
-          "eKYC पास करें, Daiwa Connect Securities में खाता खोलें और 6 दिसंबर तक उसे KABU& से लिंक करें। लिंक न होने पर कोई शेयर आवंटित नहीं होता [2]",
+          "ऑफ़रिंग अवधि में आवेदन करें। अगली, यानी पाँचवीं ऑफ़रिंग 11 से 31 मई 2027 तक तय है, अनुमानित क़ीमत ¥80 से ¥110 प्रति शेयर; पक्की क़ीमत बाद में तय होगी और तारीख़ें बदल सकती हैं [5]",
+          "eKYC पास करें, Daiwa Connect Securities में खाता खोलें और उस ऑफ़रिंग की आख़िरी तारीख़ तक उसे KABU& से लिंक करें (चौथी के लिए 6 दिसंबर थी)। लिंक न होने पर कोई शेयर आवंटित नहीं होता [2]",
           "आवंटन पाएँ। चौथी ऑफ़रिंग में शेयरों की संख्या नीचे की ओर 10 के गुणज तक घटाई जाती है, और बचे हुए वाउचर (79 तक) लौटा दिए जाते हैं [2]"
         ],
         "howAfter": [
@@ -57985,6 +58025,11 @@ module.exports = {
             "लिस्टिंग का सबसे जल्दी लक्ष्य (गारंटी नहीं) [4]"
           ],
           [
+            "2027-05-11",
+            "11–31 मई 2027",
+            "पाँचवीं ऑफ़रिंग की तय आवेदन अवधि (अनुमानित ¥80 से ¥110 प्रति शेयर; तारीख़ें बदल सकती हैं)। इन शेयरों के बायबैक की तारीख़ 31 दिसंबर 2029 है [5]"
+          ],
+          [
             "2028-12-31",
             "31 दिसंबर 2028",
             "इस तारीख़ तक लिस्टिंग न हो, तो तीसरी और चौथी ऑफ़रिंग के शेयरधारक मूल्यांकित क़ीमत पर बायबैक माँग सकते हैं, अधिकतम चुकाई गई रक़म के 1.2 गुना तक [3]"
@@ -57993,11 +58038,11 @@ module.exports = {
         "faq": [
           [
             "KABU& शेयरों का विलय क्या है? क्या मेरे शेयर कम हो जाएँगे?",
-            "22 दिसंबर 2026 को हर 10 शेयर मिलाकर 1 कर दिए जाएँगे। शेयरों की संख्या दसवाँ हिस्सा रह जाएगी, पर कंपनी कहती है कि विलय अपने-आप में होल्डिंग का मूल्य नहीं बदलता: 150 शेयर 15 बन जाते हैं। इसकी तैयारी में चौथी ऑफ़रिंग आवंटन को नीचे की ओर 10 के गुणज तक घटाती है और बचे हुए वाउचर (79 तक) लौटा देती है।[2][4]"
+            "22 दिसंबर 2026 को हर 10 शेयर मिलाकर 1 कर दिए गए। शेयरों की संख्या दसवाँ हिस्सा रह गई, पर कंपनी कहती है कि विलय अपने-आप में होल्डिंग का मूल्य नहीं बदलता: 150 शेयर 15 बन जाते हैं। इसकी तैयारी में चौथी ऑफ़रिंग आवंटन को नीचे की ओर 10 के गुणज तक घटाती है और बचे हुए वाउचर (79 तक) लौटा देती है।[2][4]"
           ],
           [
             "क्या Daiwa Connect Securities खाता ज़रूरी है?",
-            "हाँ, शेयर पाने के लिए। आपको eKYC पास करना होगा, Daiwa Connect Securities में खाता खोलना होगा और उसे KABU& से लिंक करना होगा। चौथी ऑफ़रिंग के लिए आख़िरी तारीख़ 6 दिसंबर है, और लिंक न होने पर कोई शेयर आवंटित नहीं होता। खाता शेयरों में बदलने के लिए चाहिए; वाउचर जमा करना सदस्यता और सेवाओं के भुगतान से शुरू होता है।[2]"
+            "हाँ, शेयर पाने के लिए। आपको eKYC पास करना होगा, Daiwa Connect Securities में खाता खोलना होगा और उसे KABU& से लिंक करना होगा। चौथी ऑफ़रिंग के लिए आख़िरी तारीख़ 6 दिसंबर थी, और लिंक न होने पर कोई शेयर आवंटित नहीं होता। खाता शेयरों में बदलने के लिए चाहिए; वाउचर जमा करना सदस्यता और सेवाओं के भुगतान से शुरू होता है।[2]"
           ],
           [
             "अगर KABU& कभी लिस्ट न हो तो क्या होगा?",
@@ -58084,8 +58129,8 @@ module.exports = {
             "1% de la factura en luz y gas, 5% en móvil; más para los miembros de pago [1]"
           ],
           [
-            "Cuarta oferta",
-            "8 ¥ por acción; solicitudes del 6 al 26 de noviembre de 2026 [2]"
+            "Próxima oferta (quinta)",
+            "Solicitudes previstas del 11 al 31 de mayo de 2027, a un precio estimado de 80 a 110 ¥ por acción. La cuarta oferta cerró el 26 de noviembre de 2026 [5]"
           ],
           [
             "Requisitos para las acciones",
@@ -58115,8 +58160,8 @@ module.exports = {
         "steps": [
           "Hazte miembro. Solo pueden unirse adultos residentes en Japón; los extranjeros deben cumplir condiciones de residencia",
           "Contrata la luz, el gas, el móvil u otros servicios de KABU& y págalos (gastar con la tarjeta KABU& también cuenta). Los miembros normales reciben vales por el 1% de la factura en luz y gas y el 5% en móvil; los de pago, más [1]",
-          "Solicítalo en un periodo de oferta. La cuarta oferta tiene un precio de 8 ¥ por acción y acepta solicitudes del 6 al 26 de noviembre de 2026 [2]",
-          "Pasa el eKYC, abre una cuenta en Daiwa Connect Securities y vincúlala a KABU& antes del 6 de diciembre. Sin el vínculo no se asignan acciones [2]",
+          "Solicítalo en un periodo de oferta. La próxima, la quinta, está prevista del 11 al 31 de mayo de 2027, a un precio estimado de 80 a 110 ¥ por acción; el precio se fija más tarde y las fechas pueden cambiar [5]",
+          "Pasa el eKYC, abre una cuenta en Daiwa Connect Securities y vincúlala a KABU& antes de la fecha límite de esa oferta (en la cuarta fue el 6 de diciembre). Sin el vínculo no se asignan acciones [2]",
           "Recibe tu asignación. En la cuarta oferta el número de acciones se redondea hacia abajo a un múltiplo de 10 y se devuelven los vales sin usar (hasta 79) [2]"
         ],
         "howAfter": [
@@ -58170,6 +58215,11 @@ module.exports = {
             "Fecha más temprana prevista para la salida a bolsa (sin garantía) [4]"
           ],
           [
+            "2027-05-11",
+            "11–31 may 2027",
+            "Periodo de solicitud previsto de la quinta oferta (precio estimado de 80 a 110 ¥; las fechas pueden cambiar). Para estas acciones, la fecha de la recompra es el 31 de diciembre de 2029 [5]"
+          ],
+          [
             "2028-12-31",
             "31 dic 2028",
             "Si no cotiza antes de esta fecha, los accionistas de la tercera y cuarta oferta pueden pedir una recompra a valor tasado, con un tope de 1,2 veces lo desembolsado [3]"
@@ -58178,11 +58228,11 @@ module.exports = {
         "faq": [
           [
             "¿Qué es la agrupación de acciones de KABU&? ¿Pierdo acciones?",
-            "El 22 de diciembre de 2026 cada 10 acciones se agrupan en 1. El número de acciones baja a la décima parte, pero la empresa dice que la agrupación por sí misma no cambia el valor de lo que tienes: 150 acciones pasan a ser 15. Para prepararla, la cuarta oferta redondea las asignaciones hacia abajo a múltiplos de 10 y devuelve los vales sin usar (hasta 79).[2][4]"
+            "El 22 de diciembre de 2026 cada 10 acciones se agruparon en 1. El número de acciones bajó a la décima parte, pero la empresa dice que la agrupación por sí misma no cambia el valor de lo que tienes: 150 acciones pasan a ser 15. Para prepararla, la cuarta oferta redondea las asignaciones hacia abajo a múltiplos de 10 y devuelve los vales sin usar (hasta 79).[2][4]"
           ],
           [
             "¿Necesito una cuenta en Daiwa Connect Securities para KABU&?",
-            "Sí, para recibir acciones. Tienes que pasar el eKYC, abrir una cuenta en Daiwa Connect Securities y vincularla a KABU&. En la cuarta oferta el plazo acaba el 6 de diciembre, y sin el vínculo no se asignan acciones. La cuenta hace falta para el canje; juntar vales empieza al hacerte miembro y pagar los servicios.[2]"
+            "Sí, para recibir acciones. Tienes que pasar el eKYC, abrir una cuenta en Daiwa Connect Securities y vincularla a KABU&. En la cuarta oferta el plazo acabó el 6 de diciembre, y sin el vínculo no se asignan acciones. La cuenta hace falta para el canje; juntar vales empieza al hacerte miembro y pagar los servicios.[2]"
           ],
           [
             "¿Qué pasa si KABU& no sale a bolsa?",
@@ -58269,8 +58319,8 @@ module.exports = {
             "1 % der Rechnung bei Strom und Gas, 5 % beim Mobilfunk; mehr für zahlende Mitglieder [1]"
           ],
           [
-            "Viertes Angebot",
-            "8 ¥ je Aktie; Anträge vom 6. bis 26. November 2026 [2]"
+            "Nächstes Angebot (das fünfte)",
+            "Anträge voraussichtlich vom 11. bis 31. Mai 2027, erwarteter Preis 80 bis 110 ¥ je Aktie. Das vierte Angebot endete am 26. November 2026 [5]"
           ],
           [
             "Nötig für Aktien",
@@ -58300,8 +58350,8 @@ module.exports = {
         "steps": [
           "Werde Mitglied. Mitmachen können nur Erwachsene mit Wohnsitz in Japan; für ausländische Staatsangehörige gelten Aufenthaltsbedingungen",
           "Schließ KABU&-Strom, -Gas, -Mobilfunk oder andere Dienste ab und bezahle sie (Zahlungen mit der KABU&-Karte zählen auch). Normale Mitglieder bekommen Gutscheine über 1 % der Rechnung bei Strom und Gas und 5 % beim Mobilfunk; zahlende Mitglieder mehr [1]",
-          "Stell im Angebotszeitraum einen Antrag. Das vierte Angebot kostet 8 ¥ je Aktie und nimmt Anträge vom 6. bis 26. November 2026 an [2]",
-          "Durchlaufe das eKYC, eröffne ein Konto bei Daiwa Connect Securities und verknüpfe es bis zum 6. Dezember mit KABU&. Ohne Verknüpfung werden keine Aktien zugeteilt [2]",
+          "Stell im Angebotszeitraum einen Antrag. Das nächste, das fünfte Angebot, ist für den 11. bis 31. Mai 2027 geplant, erwarteter Preis 80 bis 110 ¥ je Aktie; der Preis wird später festgelegt, die Termine können sich verschieben [5]",
+          "Durchlaufe das eKYC, eröffne ein Konto bei Daiwa Connect Securities und verknüpfe es bis zur Frist des jeweiligen Angebots mit KABU& (beim vierten war es der 6. Dezember). Ohne Verknüpfung werden keine Aktien zugeteilt [2]",
           "Erhalte deine Zuteilung. Im vierten Angebot wird die Aktienzahl auf ein Vielfaches von 10 abgerundet, ungenutzte Gutscheine (bis zu 79) gehen zurück [2]"
         ],
         "howAfter": [
@@ -58355,6 +58405,11 @@ module.exports = {
             "Frühestes Ziel für einen Börsengang (nicht garantiert) [4]"
           ],
           [
+            "2027-05-11",
+            "11.–31. Mai 2027",
+            "Geplanter Antragszeitraum des fünften Angebots (erwartet 80 bis 110 ¥ je Aktie; Termine können sich verschieben). Für diese Aktien gilt beim Rückkauf der 31. Dezember 2029 [5]"
+          ],
+          [
             "2028-12-31",
             "31. Dez. 2028",
             "Ist das Unternehmen bis dahin nicht notiert, können Halter aus dem dritten und vierten Angebot einen Rückkauf zum Schätzwert verlangen, höchstens zum 1,2-Fachen des eingezahlten Betrags [3]"
@@ -58363,11 +58418,11 @@ module.exports = {
         "faq": [
           [
             "KABU& Aktienzusammenlegung: Verliere ich Aktien?",
-            "Am 22. Dezember 2026 werden je 10 Aktien zu 1 zusammengelegt. Die Stückzahl sinkt auf ein Zehntel, laut Unternehmen ändert die Zusammenlegung selbst aber nichts am Wert des Bestands: Aus 150 Aktien werden 15. Zur Vorbereitung rundet das vierte Angebot Zuteilungen auf Vielfache von 10 ab und gibt ungenutzte Gutscheine (bis zu 79) zurück.[2][4]"
+            "Am 22. Dezember 2026 wurden je 10 Aktien zu 1 zusammengelegt. Die Stückzahl sank auf ein Zehntel, laut Unternehmen ändert die Zusammenlegung selbst aber nichts am Wert des Bestands: Aus 150 Aktien werden 15. Zur Vorbereitung rundet das vierte Angebot Zuteilungen auf Vielfache von 10 ab und gibt ungenutzte Gutscheine (bis zu 79) zurück.[2][4]"
           ],
           [
             "Brauche ich für KABU& ein Konto bei Daiwa Connect Securities?",
-            "Ja, um Aktien zu erhalten. Du musst das eKYC durchlaufen, ein Konto bei Daiwa Connect Securities eröffnen und es mit KABU& verknüpfen. Im vierten Angebot ist die Frist der 6. Dezember, und ohne Verknüpfung werden keine Aktien zugeteilt. Das Konto brauchst du für den Tausch; Gutscheine sammelst du schon ab der Mitgliedschaft und mit bezahlten Diensten.[2]"
+            "Ja, um Aktien zu erhalten. Du musst das eKYC durchlaufen, ein Konto bei Daiwa Connect Securities eröffnen und es mit KABU& verknüpfen. Im vierten Angebot war die Frist der 6. Dezember, und ohne Verknüpfung werden keine Aktien zugeteilt. Das Konto brauchst du für den Tausch; Gutscheine sammelst du schon ab der Mitgliedschaft und mit bezahlten Diensten.[2]"
           ],
           [
             "Was passiert, wenn KABU& nicht an die Börse geht?",
@@ -58454,8 +58509,8 @@ module.exports = {
             "1% من الفاتورة للكهرباء والغاز، و5% للهاتف؛ وأكثر للأعضاء باشتراك مدفوع [1]"
           ],
           [
-            "الطرح الرابع",
-            "8 ينات للسهم؛ الطلبات من 6 إلى 26 نوفمبر 2026 [2]"
+            "الطرح التالي (الخامس)",
+            "الطلبات من 11 إلى 31 مايو 2027 حسب الخطة، بسعر متوقع بين 80 و110 ينات للسهم. أُغلق الطرح الرابع في 26 نوفمبر 2026 [5]"
           ],
           [
             "المطلوب للأسهم",
@@ -58485,8 +58540,8 @@ module.exports = {
         "steps": [
           "سجّل عضوًا. الانضمام متاح فقط للبالغين المقيمين في اليابان، وللأجانب شروط تتعلق بوضع الإقامة",
           "اشترك في خدمات الكهرباء أو الغاز أو الهاتف أو غيرها من ⁦KABU&⁩ وادفع مقابلها (الإنفاق ببطاقة ⁦KABU&⁩ يُحتسب أيضًا). يحصل الأعضاء العاديون على قسائم بقيمة 1% من الفاتورة للكهرباء والغاز و5% للهاتف، والأعضاء باشتراك مدفوع على أكثر [1]",
-          "قدّم طلبك خلال فترة الطرح. سعر الطرح الرابع 8 ينات للسهم، وتُقبل الطلبات من 6 إلى 26 نوفمبر 2026 [2]",
-          "اجتز ⁦eKYC⁩، وافتح حسابًا في ⁦Daiwa Connect Securities⁩، واربطه بـ⁦KABU&⁩ قبل 6 ديسمبر. من دون الربط لا تُخصَّص لك أسهم [2]",
+          "قدّم طلبك خلال فترة الطرح. الطرح التالي، وهو الخامس، مقرر من 11 إلى 31 مايو 2027 بسعر متوقع بين 80 و110 ينات للسهم؛ يُحدَّد السعر لاحقًا وقد تتغير المواعيد [5]",
+          "اجتز ⁦eKYC⁩، وافتح حسابًا في ⁦Daiwa Connect Securities⁩، واربطه بـ⁦KABU&⁩ قبل الموعد المحدد لكل طرح (كان 6 ديسمبر للطرح الرابع). من دون الربط لا تُخصَّص لك أسهم [2]",
           "تسلّم تخصيصك. في الطرح الرابع يُقرَّب عدد الأسهم نزولًا إلى مضاعف 10، وتُعاد القسائم غير المستخدمة (حتى 79 قسيمة) [2]"
         ],
         "howAfter": [
@@ -58540,6 +58595,11 @@ module.exports = {
             "أبكر موعد مستهدف للإدراج (غير مضمون) [4]"
           ],
           [
+            "2027-05-11",
+            "11–31 مايو 2027",
+            "فترة الطلبات المقررة للطرح الخامس (بسعر متوقع بين 80 و110 ينات للسهم؛ وقد تتغير المواعيد). وموعد إعادة الشراء لهذه الأسهم هو 31 ديسمبر 2029 [5]"
+          ],
+          [
             "2028-12-31",
             "31 ديسمبر 2028",
             "إذا لم تُدرج الشركة بحلول هذا التاريخ، يمكن لحاملي أسهم الطرحين الثالث والرابع طلب إعادة الشراء بقيمة تقديرية، بحد أقصى 1.2 ضعف المبلغ المدفوع [3]"
@@ -58548,11 +58608,11 @@ module.exports = {
         "faq": [
           [
             "ما هو دمج أسهم ⁦KABU&⁩؟ هل سأخسر أسهمًا؟",
-            "في 22 ديسمبر 2026 يُدمج كل 10 أسهم في سهم واحد. ينخفض عدد الأسهم إلى العُشر، لكن الشركة تقول إن الدمج في حد ذاته لا يغير قيمة الحصة: 150 سهمًا تصبح 15. واستعدادًا لذلك يقرّب الطرح الرابع التخصيصات نزولًا إلى مضاعفات 10، ويعيد القسائم غير المستخدمة (حتى 79 قسيمة).[2][4]"
+            "في 22 ديسمبر 2026 دُمج كل 10 أسهم في سهم واحد. انخفض عدد الأسهم إلى العُشر، لكن الشركة تقول إن الدمج في حد ذاته لا يغير قيمة الحصة: 150 سهمًا تصبح 15. واستعدادًا لذلك يقرّب الطرح الرابع التخصيصات نزولًا إلى مضاعفات 10، ويعيد القسائم غير المستخدمة (حتى 79 قسيمة).[2][4]"
           ],
           [
             "هل أحتاج إلى حساب في ⁦Daiwa Connect Securities⁩؟",
-            "نعم، لتسلّم الأسهم. عليك اجتياز ⁦eKYC⁩، وفتح حساب في ⁦Daiwa Connect Securities⁩، وربطه بـ⁦KABU&⁩. آخر موعد للطرح الرابع هو 6 ديسمبر، ومن دون الربط لا تُخصَّص أسهم. الحساب مطلوب للاستبدال؛ أما جمع القسائم فيبدأ بالعضوية والدفع مقابل الخدمات.[2]"
+            "نعم، لتسلّم الأسهم. عليك اجتياز ⁦eKYC⁩، وفتح حساب في ⁦Daiwa Connect Securities⁩، وربطه بـ⁦KABU&⁩. كان آخر موعد للطرح الرابع 6 ديسمبر، ومن دون الربط لا تُخصَّص أسهم. الحساب مطلوب للاستبدال؛ أما جمع القسائم فيبدأ بالعضوية والدفع مقابل الخدمات.[2]"
           ],
           [
             "ماذا يحدث إذا لم تُدرج ⁦KABU&⁩ أبدًا؟",
@@ -58598,7 +58658,8 @@ module.exports = {
           "عروض بيع الأسهم عبر الهاتف أو وسائل التواصل أو البريد الإلكتروني هي على الأرجح احتيال"
         ],
         "ctaText": "تحقق أولًا من الموقع الرسمي أن أسعار ⁦KABU&⁩ ليست أعلى مما تدفعه الآن، ثم قرّر هل تشترك."
-      }
+      },
+      "offerEnds": "2027-05-31"
     },
     {
       "id": "pinetwork",
