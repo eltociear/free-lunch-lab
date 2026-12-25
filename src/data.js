@@ -4264,6 +4264,142 @@ module.exports = {
   },
   "BI_NEWS": [
     {
+      "updated": "2026-12-21",
+      "items": [
+        {
+          "id": "uk-ubi-health-modelling-study",
+          "date": "2026-12-18",
+          "region": "uk",
+          "tag": "research",
+          "sources": [
+            {
+              "name": "Northumbria University",
+              "url": "https://newsroom.northumbria.ac.uk/pressreleases/basic-income-could-prevent-or-delay-215000-health-problems-a-year-report-finds-3488467"
+            },
+            {
+              "name": "Morning Star",
+              "url": "https://www.morningstaronline.co.uk/article/universal-basic-income-could-prevent-100000s-health-problems-no-cost-taxpayer-study"
+            }
+          ],
+          "title": {
+            "en": "UK modelling: a £96-a-week basic income could prevent or delay 215,000 health problems a year",
+            "ja": "英国の試算：週96ポンドの基本所得で、年21.5万件の健康問題を防ぐか遅らせる可能性",
+            "zh": "英国模型估算：每周96英镑的基本收入每年或可预防或推迟21.5万例健康问题",
+            "hi": "ब्रिटेन का मॉडल: हफ़्ते में £96 की बेसिक इनकम साल में 2,15,000 स्वास्थ्य समस्याएँ रोक या टाल सकती है",
+            "es": "Modelo del Reino Unido: una renta básica de 96 £ a la semana evitaría o retrasaría 215.000 problemas de salud al año",
+            "de": "Britisches Modell: 96 £ Grundeinkommen pro Woche könnten 215.000 Gesundheitsprobleme im Jahr verhindern oder verzögern",
+            "ar": "نموذج بريطاني: دخل أساسي قدره ⁦£96⁩ أسبوعيًا قد يمنع أو يؤخر 215,000 مشكلة صحية سنويًا"
+          },
+          "summary": {
+            "en": "A Northumbria University-led report funded by the NIHR (18 December) modelled £96 a week for working-age adults, £242 for pensioners and £56 per child. It estimates 110,000 fewer adults with depressive disorder and 105,000 fewer with physical health problems each year. These are modelled estimates, not results observed in a pilot.",
+            "ja": "ノーサンブリア大学が主導し、NIHRが資金を出した12月18日の報告書です。週96ポンド（現役世代）、242ポンド（年金受給者）、56ポンド（子ども）を配ると、毎年、抑うつ性障害の成人が11万人、身体の健康問題のある成人が10.5万人減ると推計しました。モデルによる試算で、実験で観察された結果ではありません。",
+            "zh": "诺森比亚大学牵头、NIHR资助的报告（12月18日）模拟了每周向劳动年龄成人发放96英镑、养老金领取者242英镑、每个孩子56英镑。估计每年患抑郁障碍的成人减少11万，有身体健康问题的成人减少10.5万。这是模型估算，不是试点中观察到的结果。",
+            "hi": "नॉर्थम्ब्रिया यूनिवर्सिटी की अगुवाई और NIHR के पैसे से बनी 18 दिसंबर की रिपोर्ट ने कामकाजी उम्र के वयस्कों को हफ़्ते में £96, पेंशनभोगियों को £242 और हर बच्चे पर £56 का मॉडल बनाया। अनुमान: हर साल अवसाद वाले 1,10,000 और शारीरिक समस्या वाले 1,05,000 वयस्क कम। ये मॉडल के अनुमान हैं, किसी पायलट के नतीजे नहीं।",
+            "es": "Un informe dirigido por la Universidad de Northumbria y financiado por el NIHR (18 de diciembre) simuló 96 £ a la semana para adultos en edad de trabajar, 242 £ para pensionistas y 56 £ por hijo. Estima cada año 110.000 adultos menos con trastorno depresivo y 105.000 menos con problemas físicos. Son estimaciones de un modelo, no resultados de un piloto.",
+            "de": "Ein vom NIHR finanzierter Bericht unter Leitung der Northumbria University (18. Dezember) modelliert 96 £ pro Woche für Erwachsene im Erwerbsalter, 242 £ für Rentner und 56 £ pro Kind. Geschätzt werden jährlich 110.000 Erwachsene weniger mit Depression und 105.000 weniger mit körperlichen Problemen. Das sind Modellschätzungen, keine Pilotergebnisse.",
+            "ar": "حاكى تقرير بقيادة جامعة نورثمبريا وبتمويل من المعهد الوطني لأبحاث الصحة والرعاية (18 ديسمبر) دفع ⁦£96⁩ أسبوعيًا للبالغين في سن العمل و⁦£242⁩ للمتقاعدين و⁦£56⁩ لكل طفل. ويقدّر أن يقل سنويًا عدد البالغين المصابين بالاكتئاب 110,000 وعدد من لديهم مشكلات جسدية 105,000. هذه تقديرات نموذج لا نتائج تجربة."
+          }
+        },
+        {
+          "id": "us-denver-shared-wealth-fund",
+          "date": "2026-12-18",
+          "region": "us",
+          "tag": "pilot",
+          "timeline": [
+            "us-denver-dbip"
+          ],
+          "sources": [
+            {
+              "name": "Invisible People",
+              "url": "https://invisiblepeople.tv/denvers-guaranteed-income-pilot-becomes-a-permanent-wealth-fund/"
+            }
+          ],
+          "title": {
+            "en": "Denver Basic Income Project builds a permanent Shared Wealth Fund after the city stopped funding",
+            "ja": "デンバー基本所得プロジェクト、市の資金打ち切り後に恒久的「共有資産基金」を設立へ",
+            "zh": "丹佛基本收入项目在市政府停止出资后设立长期“共享财富基金”",
+            "hi": "डेनवर बेसिक इनकम प्रोजेक्ट ने शहर की फंडिंग रुकने के बाद स्थायी ‘शेयर्ड वेल्थ फंड’ बनाना शुरू किया",
+            "es": "El Denver Basic Income Project crea un fondo permanente tras el fin de la financiación municipal",
+            "de": "Denver Basic Income Project baut nach dem Ende der städtischen Förderung einen dauerhaften Gemeinschaftsfonds auf",
+            "ar": "مشروع ⁦Denver Basic Income⁩ ينشئ صندوق ثروة مشتركة دائمًا بعد توقف تمويل المدينة"
+          },
+          "summary": {
+            "en": "After Denver declined to keep funding its pilot, the project is raising an endowment designed by 11 former participants. At a 4% payout, every $7,500 sustains $25 a month for one person. About $70,000 is raised so far, with first payments expected in 2027.",
+            "ja": "デンバー市が試験事業への資金提供を続けなかったため、同プロジェクトは元参加者11人が設計した基金を積み立てています。分配率4％で、7,500ドルにつき1人に月25ドルを継続して支給できます。現在約7万ドルで、初回支給は2027年の予定です。",
+            "zh": "丹佛市不再为试点出资后，该项目正在筹集一笔由11名前参与者设计的基金。按4%的分配率，每7500美元可为一人长期支撑每月25美元。目前已筹集约7万美元，首批发放预计在2027年。",
+            "hi": "डेनवर शहर ने पायलट की फंडिंग जारी रखने से मना किया, तो प्रोजेक्ट 11 पूर्व प्रतिभागियों द्वारा डिज़ाइन किया गया स्थायी कोष जुटा रहा है। 4% वितरण दर पर हर $7,500 से एक व्यक्ति को हमेशा $25 मासिक मिल सकता है। अब तक लगभग $70,000 जुटे हैं; पहला भुगतान 2027 में अपेक्षित है।",
+            "es": "Tras negarse Denver a seguir financiando el piloto, el proyecto reúne un fondo diseñado por 11 antiguos participantes. Con una distribución del 4 %, cada 7.500 dólares sostienen 25 dólares al mes para una persona. Lleva unos 70.000 dólares y los primeros pagos se esperan en 2027.",
+            "de": "Nachdem Denver die Förderung des Pilotprojekts nicht fortsetzte, sammelt das Projekt ein Kapital, das elf frühere Teilnehmende entworfen haben. Bei 4 % Ausschüttung sichern je 7.500 Dollar dauerhaft 25 Dollar im Monat für eine Person. Bisher kamen rund 70.000 Dollar zusammen, erste Zahlungen sind für 2027 geplant.",
+            "ar": "بعد أن رفضت مدينة ⁦Denver⁩ مواصلة تمويل التجربة، يجمع المشروع صندوقًا صمّمه 11 مشاركًا سابقًا. وبمعدل توزيع ⁦4%⁩ يكفل كل ⁦$7,500⁩ مبلغ ⁦$25⁩ شهريًا لشخص واحد بصورة مستمرة. جُمع حتى الآن نحو ⁦$70,000⁩، ومن المتوقع أن تبدأ أولى الدفعات في 2027."
+          }
+        },
+        {
+          "id": "kr-hapcheon-resident-basic-income",
+          "date": "2026-12-17",
+          "region": "kr",
+          "tag": "policy",
+          "sources": [
+            {
+              "name": "Newsfreezone",
+              "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724973"
+            },
+            {
+              "name": "Asia Economy",
+              "url": "https://view.asiae.co.kr/article/2026120715064036866"
+            }
+          ],
+          "title": {
+            "en": "Hapcheon County council approves a ₩400,000-a-year basic income for every resident",
+            "ja": "韓国・陜川郡議会、全住民に年40万ウォンの基本所得の予算を可決",
+            "zh": "韩国陕川郡议会通过面向全体居民、每人每年40万韩元基本收入的预算",
+            "hi": "दक्षिण कोरिया की हापचेन काउंटी परिषद ने हर निवासी को सालाना ₩4,00,000 की बेसिक इनकम का बजट पास किया",
+            "es": "El consejo del condado de Hapcheon aprueba una renta básica de 400.000 wones al año para todos los residentes",
+            "de": "Kreisrat von Hapcheon beschließt 400.000 Won Grundeinkommen im Jahr für alle Einwohner",
+            "ar": "مجلس مقاطعة ⁦Hapcheon⁩ يقر دخلًا أساسيًا قدره ⁦400,000⁩ وون سنويًا لكل مقيم"
+          },
+          "summary": {
+            "en": "On 17 December the council passed the 2027 budget with ₩16.1 billion for the scheme, which pays about 39,000 residents ₩100,000 a quarter regardless of age or income. The ordinance, from a residents’ petition, passed on 7 December. Payment method and start date are still being set.",
+            "ja": "郡議会は12月17日、2027年度予算を可決し、年齢・所得を問わず約3万9千人に四半期ごと10万ウォンを払う事業に161億ウォンを計上しました。住民請求の条例は12月7日に成立。支給方法と開始時期は準備中です。",
+            "zh": "12月17日，郡议会通过2027年预算，其中161亿韩元用于该项目：不论年龄和收入，约3.9万名居民每季度领取10万韩元。居民联名提案的条例已于12月7日通过。发放方式和开始时间仍在确定中。",
+            "hi": "17 दिसंबर को परिषद ने 2027 का बजट पास किया, जिसमें इस योजना के लिए ₩16.1 अरब हैं; उम्र या आय की परवाह किए बिना लगभग 39,000 निवासियों को हर तिमाही ₩1,00,000 मिलेंगे। निवासियों की याचिका से आया अध्यादेश 7 दिसंबर को पारित हुआ। भुगतान का तरीका और शुरुआत अभी तय हो रहे हैं।",
+            "es": "El 17 de diciembre el consejo aprobó el presupuesto de 2027 con 16.100 millones de wones para el programa, que paga a unos 39.000 residentes 100.000 wones al trimestre sin importar edad ni ingresos. La ordenanza, de iniciativa popular, se aprobó el 7 de diciembre. Aún se definen la forma de pago y el inicio.",
+            "de": "Am 17. Dezember verabschiedete der Rat den Haushalt 2027 mit 16,1 Mrd. Won für das Programm: rund 39.000 Einwohner erhalten unabhängig von Alter und Einkommen 100.000 Won pro Quartal. Die per Bürgerbegehren eingebrachte Satzung wurde am 7. Dezember beschlossen. Zahlweg und Start stehen noch aus.",
+            "ar": "أقر المجلس في 17 ديسمبر ميزانية 2027 متضمنة ⁦16.1⁩ مليار وون للبرنامج، الذي يدفع لنحو ⁦39,000⁩ مقيم ⁦100,000⁩ وون كل ربع سنة بصرف النظر عن العمر والدخل. وأُقرّت اللائحة المقدمة بعريضة من السكان في 7 ديسمبر. ولا تزال طريقة الدفع وموعد البدء قيد التحديد."
+          }
+        },
+        {
+          "id": "us-contra-costa-pilot-report",
+          "date": "2026-12-15",
+          "region": "us",
+          "tag": "pilot",
+          "sources": [
+            {
+              "name": "Contra Costa News",
+              "url": "https://contracosta.news/2026/12/15/board-of-supervisors-to-receive-report-on-guaranteed-basic-income-pilot-program/amp/"
+            }
+          ],
+          "title": {
+            "en": "Contra Costa County, California, reviews its guaranteed income pilot with baseline survey findings",
+            "ja": "米カリフォルニア州コントラコスタ郡、保証所得パイロットの報告を審議（事前調査の結果）",
+            "zh": "美国加州康特拉科斯塔县审议保障收入试点报告（含基线调查结果）",
+            "hi": "कैलिफ़ोर्निया की कॉन्ट्रा कोस्टा काउंटी ने गारंटीड इनकम पायलट की रिपोर्ट पर विचार किया (शुरुआती सर्वे)",
+            "es": "El condado de Contra Costa (California) revisa su piloto de ingreso garantizado con datos de una encuesta inicial",
+            "de": "Contra Costa County in Kalifornien befasst sich mit dem Bericht zum Pilotprojekt für garantiertes Einkommen",
+            "ar": "مقاطعة ⁦Contra Costa⁩ في كاليفورنيا تراجع تقرير تجربة الدخل المضمون وفيه نتائج مسح أولي"
+          },
+          "summary": {
+            "en": "The board was due on 15 December to receive its annual report on the 18-month pilot, which gives each of 433 participants $18,000 (foster youth, welfare-to-work families, people on probation, older adults). A baseline survey of 374 shows most could not cover a $400 emergency. These are starting conditions, not outcomes.",
+            "ja": "郡の監督委員会は12月15日、18か月のパイロットの年次報告を受ける予定でした。参加者4グループ（里親出身の若者、就労支援家庭、保護観察中の人、高齢者）に1人1万8千ドルを支給し、最終登録は433人。事前調査（374人）では大半が400ドルの急な出費を賄えません。成果ではなく開始時の状況です。",
+            "zh": "县监事会原定12月15日听取这项为期18个月的试点的年度报告：四类参与者（寄养青年、福利转就业家庭、缓刑人员、老年人）每人共获1.8万美元，最终登记433人。对374人的基线调查显示，多数人无法应对400美元的突发开支。这是起点状况，不是成效。",
+            "hi": "काउंटी बोर्ड को 15 दिसंबर को इस 18 महीने के पायलट की वार्षिक रिपोर्ट मिलनी थी: चार समूहों (फ़ोस्टर केयर के युवा, वेलफ़ेयर-टू-वर्क परिवार, प्रोबेशन वाले, बुज़ुर्ग) में हर प्रतिभागी को $18,000 मिलते हैं; अंतिम नामांकन 433 रहा। 374 लोगों के शुरुआती सर्वे में अधिकतर $400 की आपात ज़रूरत नहीं निपटा सकते थे। ये शुरुआती हालात हैं, नतीजे नहीं।",
+            "es": "La junta de supervisores debía recibir el 15 de diciembre el informe anual del piloto de 18 meses, que da 18.000 dólares a cada participante de cuatro grupos: jóvenes tutelados, familias en programas de empleo, personas en libertad condicional y mayores. Se inscribieron 433. Una encuesta inicial a 374 muestra que la mayoría no cubriría una emergencia de 400 dólares. Son condiciones de partida, no resultados.",
+            "de": "Der Aufsichtsrat des Countys sollte am 15. Dezember den Jahresbericht zum 18-monatigen Pilotprojekt erhalten: Je 18.000 Dollar für Teilnehmende aus vier Gruppen (Pflegekinder-Ehemalige, Familien im Wohlfahrt-zu-Arbeit-Programm, Bewährungsfälle, Ältere), final 433 Eingeschriebene. Eine Basisbefragung von 374 Personen zeigt: Die meisten könnten keine 400-Dollar-Notlage decken. Das ist die Ausgangslage, kein Ergebnis.",
+            "ar": "كان من المقرر أن يتلقى مجلس المشرفين في 15 ديسمبر التقرير السنوي للتجربة التي تمتد 18 شهرًا وتمنح كل مشارك ⁦$18,000⁩ في أربع فئات: شباب الرعاية البديلة وأسر برنامج الانتقال من الرعاية إلى العمل ومن هم تحت المراقبة وكبار السن. بلغ التسجيل النهائي ⁦433⁩. ويظهر مسح أولي شمل ⁦374⁩ أن معظمهم لا يستطيع تغطية طارئ بقيمة ⁦$400⁩. هذه أوضاع البداية وليست نتائج."
+          }
+        }
+      ]
+    },
+    {
       "updated": "2026-12-14",
       "items": [
         {
@@ -4379,11 +4515,15 @@ module.exports = {
           "id": "kr-rural-2027-19-counties-selected",
           "date": "2026-12-03",
           "region": "kr",
-          "tag": "pilot",
+          "tag": "policy",
           "timeline": [
             "korea-rural"
           ],
           "sources": [
+            {
+              "name": "Business Post",
+              "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453663"
+            },
             {
               "name": "Yonhap News (via Korean Center)",
               "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1449126"
@@ -4394,22 +4534,22 @@ module.exports = {
             }
           ],
           "title": {
-            "en": "South Korea picks 19 more counties for the 2027 rural basic income pilot, 36 in all",
-            "ja": "韓国、農漁村基本所得の2027年新規対象に19郡を選定、計36郡に",
-            "zh": "韩国为2027年农渔村基本收入新选19个郡，试点共36个郡",
-            "hi": "दक्षिण कोरिया ने 2027 के ग्रामीण बेसिक इनकम पायलट के लिए 19 और काउंटियाँ चुनीं, कुल 36",
-            "es": "Corea del Sur elige 19 condados más para el piloto de renta básica rural de 2027, 36 en total",
-            "de": "Südkorea wählt 19 weitere Landkreise für den Pilot zum ländlichen Grundeinkommen 2027, insgesamt 36",
-            "ar": "كوريا الجنوبية تختار 19 مقاطعة إضافية لتجربة الدخل الأساسي الريفي لعام 2027، بإجمالي 36"
+            "en": "South Korea names 19 new counties for its rural basic income pilot, taking it to 36 in 2027",
+            "ja": "韓国、農漁村基本所得の2027年新規対象に19郡を選定、計36郡へ",
+            "zh": "韩国公布农渔村基本收入2027年新增19个郡，试点扩至36个郡",
+            "hi": "दक्षिण कोरिया ने ग्रामीण बेसिक इनकम पायलट के लिए 19 नई काउंटियाँ चुनीं; 2027 में कुल 36",
+            "es": "Corea del Sur elige 19 nuevos condados para su piloto de renta básica rural y llega a 36 en 2027",
+            "de": "Südkorea wählt 19 neue Landkreise für das ländliche Grundeinkommen aus, 2027 sind es 36",
+            "ar": "كوريا الجنوبية تختار 19 مقاطعة جديدة لتجربة الدخل الأساسي الريفي لتصل إلى 36 في 2027"
           },
           "summary": {
-            "en": "On 3 December the agriculture ministry named 19 new counties for the 2027 rural basic income pilot, bringing the total from 17 to 36, Yonhap reported. Of 34 applicants, 19 were chosen in ranking order within the 2027 budget; residents are to get 150,000 won a month in local vouchers, with applications from January.",
-            "ja": "農林畜産食品部は12月3日、2027年の農漁村基本所得の新規対象として19郡を選び、対象は17郡から計36郡に増えたと聯合ニュースが報じました。応募34郡のうち、2027年度予算の範囲で評価順に選定。住民には月15万ウォンが地域商品券で支給され、申請は1月から始まる予定です。",
-            "zh": "据韩联社报道，韩国农林畜产食品部12月3日为2027年农渔村基本收入试点新选出19个郡，试点郡由17个增至36个。34个申请郡中，按评审排名在2027年预算范围内入选；居民每月可获15万韩元地区商品券，计划1月起受理申请。",
-            "hi": "योनहाप के अनुसार, कृषि मंत्रालय ने 3 दिसंबर को 2027 के ग्रामीण बेसिक इनकम पायलट के लिए 19 नई काउंटियाँ चुनीं, जिससे कुल संख्या 17 से बढ़कर 36 हो गई। 34 आवेदकों में से 2027 के बजट के भीतर रैंकिंग के क्रम में 19 चुनी गईं; निवासियों को हर महीने 1,50,000 वॉन स्थानीय वाउचर में मिलेंगे और आवेदन जनवरी से शुरू होंगे।",
-            "es": "Según Yonhap, el 3 de diciembre el ministerio de agricultura eligió 19 condados nuevos para el piloto de renta básica rural de 2027, con lo que el total pasa de 17 a 36. De 34 solicitantes se escogieron 19 por orden de puntuación dentro del presupuesto de 2027; los residentes recibirán 150.000 wones al mes en vales locales y las solicitudes empezarán en enero.",
-            "de": "Laut Yonhap hat das Landwirtschaftsministerium am 3. Dezember 19 neue Landkreise für den Pilot zum ländlichen Grundeinkommen 2027 benannt; damit steigt die Zahl von 17 auf 36. Von 34 Bewerbern wurden 19 nach Rangfolge im Rahmen des Haushalts 2027 ausgewählt; Einwohner sollen 150.000 Won im Monat als lokale Gutscheine erhalten, Anträge ab Januar.",
-            "ar": "أفادت وكالة ⁦Yonhap⁩ بأن وزارة الزراعة سمّت في 3 ديسمبر 19 مقاطعة جديدة لتجربة الدخل الأساسي الريفي لعام 2027، فارتفع العدد من 17 إلى 36. اختيرت 19 من أصل 34 متقدمة بحسب الترتيب ضمن موازنة 2027؛ ويُنتظر أن يحصل السكان على ⁦150,000⁩ وون شهريًا بقسائم محلية، وتبدأ الطلبات في يناير."
+            "en": "The agriculture ministry picked 19 of 34 applicant counties, so the pilot grows from 17 to 36 counties in 2027. Residents get ₩150,000 a month in local vouchers, and applications open in January. Central funding rises from ₩304.7 billion to ₩1.17 trillion. The ministry says population grew 5.0% in the first 10 counties.",
+            "ja": "農林畜産食品部は応募34郡から19郡を選び、2027年に対象は17郡から36郡へ広がります。住民には月15万ウォンが地域商品券で支給され、申請は1月開始。国費は3,047億ウォンから1兆1,658億ウォンへ。同部は先行10郡の人口が5.0％増えたとしています。",
+            "zh": "农林畜产食品部从34个申请郡中选出19个，试点在2027年由17个郡扩至36个郡。居民每月领取15万韩元地区商品券，1月开始受理申请。中央财政从3047亿韩元增至1.1658万亿韩元。该部称首批10个郡的人口增长了5.0%。",
+            "hi": "कृषि मंत्रालय ने 34 आवेदक काउंटियों में से 19 चुनीं, इसलिए पायलट 2027 में 17 से बढ़कर 36 काउंटियों में होगा। निवासियों को हर महीने ₩1,50,000 स्थानीय वाउचर में मिलते हैं; आवेदन जनवरी में खुलेंगे। केंद्रीय निधि ₩304.7 अरब से बढ़कर ₩1.17 ट्रिलियन होगी। मंत्रालय के अनुसार पहली 10 काउंटियों की आबादी 5.0% बढ़ी।",
+            "es": "El ministerio de agricultura eligió 19 de 34 condados solicitantes, así que el piloto pasa de 17 a 36 condados en 2027. Los residentes reciben 150.000 wones al mes en vales locales y las solicitudes abren en enero. La financiación central sube de 304.700 millones a 1,17 billones de wones. El ministerio dice que la población creció un 5,0 % en los primeros 10 condados.",
+            "de": "Das Landwirtschaftsministerium wählte 19 von 34 bewerbenden Landkreisen aus; das Pilotprojekt wächst 2027 von 17 auf 36 Kreise. Einwohner erhalten 150.000 Won im Monat als lokale Gutscheine, Anträge starten im Januar. Die Bundesmittel steigen von 304,7 Mrd. auf 1,17 Billionen Won. Laut Ministerium wuchs die Bevölkerung in den ersten 10 Kreisen um 5,0 %.",
+            "ar": "اختارت وزارة الزراعة 19 مقاطعة من أصل 34 متقدمة، فتتوسع التجربة من 17 إلى 36 مقاطعة في 2027. يحصل السكان على ⁦150,000⁩ وون شهريًا في صورة قسائم محلية، وتُفتح الطلبات في يناير. ترتفع الأموال المركزية من ⁦304.7⁩ مليار إلى ⁦1.17⁩ تريليون وون. وتقول الوزارة إن عدد السكان نما ⁦5.0%⁩ في أول 10 مقاطعات."
           }
         },
         {
