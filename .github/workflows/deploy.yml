@@ -1,0 +1,126 @@
+name: Deploy
+
+# main のソースが変わったら、ビルド → デプロイ → 確認 → IndexNow → 生成物のコミット。くわしくは README の「Build and deploy」
+on:
+  push:
+    branches: [main]
+    paths:
+      - '*.js'
+      - 'src/**'
+      - 'data/**'
+      - 'scripts/smoke.js'
+      - 'wrangler.jsonc'
+      - '.github/workflows/deploy.yml'
+      # ビルドが書き出すもの
+      - '!src/og/**'
+      - '!src/fonts/**'
+      - '!src/*-cards.json'
+      - '!data/indexnow-cache.json'
+      - '!data/lastmod.json'
+      - '!data/dataset-dates.json'
+      - '!data/liveness-cache.json'
+      - '!data/open-source-cache.json'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+env:
+  WRANGLER_VERSION: 4.177.0
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    env:
+      # 値は渡さず、あるかどうかだけ
+      CAN_DEPLOY: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && vars.CLOUDFLARE_ACCOUNT_ID != '' }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26
+          package-manager-cache: false
+
+      - name: Compare share images made here with the committed ones
+        run: |
+          chrome="$(command -v google-chrome || command -v chromium || true)"
+          echo "CHROME=${chrome:-/nonexistent}" >> "$GITHUB_ENV"
+          if [ -n "$chrome" ] && CHROME="$chrome" OG_COMPARE="$RUNNER_TEMP/og-compare" node og.js; then
+            echo "Share images match; missing or changed ones will be made here."
+          else
+            echo "OG_SKIP=1" >> "$GITHUB_ENV"
+            echo "::warning title=Share images::Images made on this runner look different from the committed ones (or Chrome is missing). Existing images are kept; run node build.js on the Mac to make missing or changed ones."
+          fi
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: og-compare
+          path: ${{ runner.temp }}/og-compare
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: Build
+        env:
+          # 毎回の push で星の数などが変わってコミットが増えないように、取り直すのは手動の実行だけ
+          OSS_OFFLINE: ${{ github.event_name == 'push' && '1' || '' }}
+        run: |
+          node build.js
+          git status --short | wc -l | xargs echo "files changed by the build:"
+
+      - name: No deploy without the Cloudflare secret
+        if: env.CAN_DEPLOY != 'true'
+        run: |
+          echo "::notice title=Deploy skipped::CLOUDFLARE_API_TOKEN (secret) or CLOUDFLARE_ACCOUNT_ID (variable) is not set. The build passed; nothing was deployed, committed or sent to IndexNow."
+          echo "Build passed. **Deploy skipped**: the secret \`CLOUDFLARE_API_TOKEN\` or the variable \`CLOUDFLARE_ACCOUNT_ID\` is not set." >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Deploy
+        if: env.CAN_DEPLOY == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_SEND_METRICS: 'false'
+        run: npx --yes "wrangler@$WRANGLER_VERSION" deploy
+
+      - name: Check the live pages
+        if: env.CAN_DEPLOY == 'true'
+        run: node scripts/smoke.js
+
+      - name: IndexNow
+        if: env.CAN_DEPLOY == 'true'
+        run: node indexnow.js
+
+      # GITHUB_TOKEN での push は新しい実行を起こさないので、ループしない
+      - name: Commit the generated output
+        if: env.CAN_DEPLOY == 'true'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          git add -A -- public data src README.md
+          if git diff --cached --quiet; then echo "Nothing to commit."; exit 0; fi
+          git -c user.name=eltociear -c user.email=22633385+eltociear@users.noreply.github.com commit -q -m "build: generated output for $(git rev-parse --short HEAD) (deployed by GitHub Actions)"
+          auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 -w0)"
+          echo "::add-mask::${auth##* }"
+          g() { git -c "http.https://github.com/.extraheader=$auth" -c user.name=eltociear -c user.email=22633385+eltociear@users.noreply.github.com "$@"; }
+          for i in 1 2 3; do
+            if g push -q origin HEAD:main; then echo "Pushed."; exit 0; fi
+            g fetch -q origin main
+            if ! g rebase -q origin/main; then
+              git rebase --abort || true
+              echo "::error title=Commit skipped::The site is deployed, but main moved and the generated output conflicts with it. Nothing was pushed. Run node build.js locally or run this workflow again."
+              exit 1
+            fi
+          done
+          echo "::error title=Commit skipped::The site is deployed, but main kept moving. Run this workflow again."
+          exit 1

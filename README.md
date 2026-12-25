@@ -340,6 +340,8 @@ node indexnow.js    # submits new or changed pages to IndexNow
 
 In one line: `node build.js && npx wrangler deploy && node indexnow.js`.
 
+**Automatic deploy.** `.github/workflows/deploy.yml` does the same on GitHub Actions when source files change on `main` (or by hand from the Actions tab): build, deploy with a pinned wrangler, check the live pages (`scripts/smoke.js`), IndexNow, then commit the generated output back to `main`. It needs a repository secret `CLOUDFLARE_API_TOKEN` and a repository variable `CLOUDFLARE_ACCOUNT_ID`; without them it only builds and says that the deploy was skipped. A failed build stops before the deploy. Share images are made on the runner only if a sample matches the committed images (`OG_COMPARE=dir node og.js`); otherwise the existing ones stay and the run shows a warning. Local deploys still work: pushing source together with its generated output just redeploys the same files. After an automatic deploy, run `git pull --rebase` before the next local commit.
+
 Bing Webmaster Tools can additionally be connected by importing the site from Google Search Console (a one-time manual step for the owner); IndexNow submissions then show up there too.
 
 Maintenance: `node liveness.js` re-checks that every listed service still resolves and that no "checked" date has gone stale (run it periodically; it never blocks a build or deploy).

@@ -91,8 +91,11 @@ const MANIFEST = path.join(OUT, 'manifest.json');
 let manifest = {};
 try { manifest = JSON.parse(fs.readFileSync(MANIFEST, 'utf8')); } catch {}
 const FORCE = !!process.env.OG_FORCE;
+// OG_COMPARE=フォルダ: 別の環境（GitHub Actions の Linux）の Chrome で見本の画像を作り、src/og の画像と見た目が同じか調べるだけ（src/og は変えない）。違えば終了コード 3
+const COMPARE = process.env.OG_COMPARE || '';
 const hash = s => crypto.createHash('sha1').update(s).digest('hex').slice(0, 16);
-const fresh = (rel, key) => !FORCE && manifest[rel] === key && fs.existsSync(path.join(OUT, rel));
+const same = (rel, key) => manifest[rel] === key && fs.existsSync(path.join(OUT, rel));
+const fresh = (rel, key) => !FORCE && !COMPARE && manifest[rel] === key && fs.existsSync(path.join(OUT, rel));
 
 // ---- 個別ページ用: サイトと同じ自前のサブセット（src/fonts）を data: URI で埋め込む
 const FDIR = path.join(__dirname, 'src/fonts');
@@ -385,7 +388,7 @@ function hhBucketHtml(lang, b, k) {
 async function launch() {
   const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'og-prof-'));
   const { spawn } = require('child_process');
-  const proc = spawn(CHROME, ['--headless=new', '--hide-scrollbars', '--disable-gpu', '--remote-debugging-port=0', `--user-data-dir=${profile}`, 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
+  const proc = spawn(CHROME, ['--headless=new', ...(process.env.CI ? ['--no-sandbox'] : []), '--hide-scrollbars', '--disable-gpu', '--remote-debugging-port=0', `--user-data-dir=${profile}`, 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
   const wsUrl = await new Promise((ok, ng) => { let b = ''; const t = setTimeout(() => ng(new Error('Chrome did not start')), 30000); proc.on('exit', c => { clearTimeout(t); ng(new Error(`Chrome exited (${c})`)); }); proc.on('error', e => { clearTimeout(t); ng(e); }); proc.stderr.on('data', d => { b += d; const m = b.match(/DevTools listening on (ws:\/\/\S+)/); if (m) { clearTimeout(t); ok(m[1]); } }); });
   const port = new URL(wsUrl).port;
   const target = (await (await fetch(`http://127.0.0.1:${port}/json/list`)).json()).find(t => t.type === 'page');
@@ -475,14 +478,37 @@ for (const lang of ONLY) {
   { const html = wrpHtml(lang), rel = `guide/${lang}/${WRP.id}.jpg`, key = hash(html); if (fresh(rel, key)) kept++; else todo.push({ rel, key, mk: () => html, format: 'jpeg' }); }
   { const html = jbHtml(lang), rel = `guide/${lang}/${JB.id}.jpg`, key = hash(html); if (fresh(rel, key)) kept++; else todo.push({ rel, key, mk: () => html, format: 'jpeg' }); }
 }
+// 見本: 書体と文字の向きがちがう言語・種類から。中身が src/og と同じ版（指紋が一致）のものだけくらべる
+async function compare() {
+  const pick = [/^guide\/ja\/worker-relief/, /^guide\/ar\/worker-relief/, /^essay\/en\//, /^svc\/hi\//, /^calc\/zh\/index/, /^calc\/ja\/(?!index|map)/, /^shindan\/ja\/index/];
+  const items = pick.map(re => todo.find(t => re.test(t.rel) && same(t.rel, t.key))).filter(Boolean);
+  if (items.length < 4) { console.warn(`og compare: only ${items.length} comparable image(s)`); process.exit(3); }
+  const cdp = await launch(); let bad = 0;
+  try {
+    for (const { rel, mk, format, quality } of items) {
+      const file = path.join(COMPARE, rel.replace(/\//g, '-'));
+      await shoot(cdp, mk(), file, format, quality);
+      fs.copyFileSync(path.join(OUT, rel), file.replace(/(\.\w+)$/, '-committed$1'));
+      const uri = f => `data:image/jpeg;base64,${fs.readFileSync(f).toString('base64')}`;
+      // 画素ごとの明るさの差が 40/255 をこえる割合（文字のふちのにじみでは小さく、書体・折り返し・位置が違えば大きい）
+      const expression = `Promise.all(${JSON.stringify([uri(file), uri(path.join(OUT, rel))])}.map(u=>new Promise((ok,ng)=>{const i=new Image();i.onload=()=>{const c=document.createElement('canvas');c.width=i.width;c.height=i.height;const x=c.getContext('2d');x.drawImage(i,0,0);ok([i.width,i.height,x.getImageData(0,0,i.width,i.height).data])};i.onerror=ng;i.src=u}))).then(([a,b])=>{if(a[0]!==b[0]||a[1]!==b[1])return 1;let n=0;const A=a[2],B=b[2];for(let k=0;k<A.length;k+=4)if(Math.abs((A[k]+A[k+1]+A[k+2])-(B[k]+B[k+1]+B[k+2]))>120)n++;return n/(A.length/4)})`;
+      const { result } = await cdp.send('Runtime.evaluate', { awaitPromise: true, returnByValue: true, expression });
+      const off = typeof result.value === 'number' ? result.value : 1, ok = off <= 0.01;
+      if (!ok) bad++;
+      console.log(`og compare: ${rel} ${(off * 100).toFixed(2)}% of pixels differ${ok ? '' : ' (visibly different)'}`);
+    }
+  } finally { cdp.close(); fs.rmSync(tmp, { recursive: true, force: true }); }
+  process.exit(bad ? 3 : 0);
+}
 const iconsFresh = () => !FORCE && manifest['static/icons'] === hash(fs.readFileSync(path.join(STATIC, 'favicon.svg'), 'utf8')) && fs.existsSync(path.join(STATIC, 'favicon.ico'));
-if (!todo.length && iconsFresh()) { console.log(`og: 0 made, ${kept} unchanged`); process.exit(0); }
+if (!COMPARE && !todo.length && iconsFresh()) { console.log(`og: 0 made, ${kept} unchanged`); process.exit(0); }
 // Chrome が無い環境（寄稿者など）では作らずに終わる。build.js はこの終了コード 2 ではやり直さない
 if (!fs.existsSync(CHROME)) { console.warn(`og: ${todo.length} image(s) to make, but Chrome was not found at ${CHROME} (set CHROME=...)`); process.exit(2); }
 
 fs.mkdirSync(OUT, { recursive: true });
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'og-'));
 (async () => {
+  if (COMPARE) return compare();
   const cdp = await launch();
   let made = 0;
   try {

@@ -3988,16 +3988,21 @@ else for (let i = 1; i <= 3; i++) {
   const file = path.join(__dirname, 'src/household-cards.json'), json = JSON.stringify(list) + '\n';
   if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== json) fs.writeFileSync(file, json);
 }
-// エッセイのカード用の小さな画像（src/og/thumb/…、360x189）。OG 画像より古ければ macOS の sips で作り直す。作れないときは元の OG 画像を使う
-const THUMB_DIR = path.join(OG_DIR, 'thumb');
+// エッセイのカード用の小さな画像（src/og/thumb/…、360x189）。元の OG 画像の中身（src/og/thumb/manifest.json のハッシュ）が変わったものだけ、
+// macOS の sips か ImageMagick で作り直す（ファイルの日時は git で取り出すと変わるので使わない）。作れないときは元の OG 画像を使う
+const THUMB_DIR = path.join(OG_DIR, 'thumb'), THUMB_MAN = path.join(THUMB_DIR, 'manifest.json');
+const thumbMan = (() => { try { return JSON.parse(fs.readFileSync(THUMB_MAN, 'utf8')); } catch { return {}; } })();
+const thumbSeen = {};
+const mkThumb = (src, dst) => [['sips', ['-s', 'format', 'jpeg', '-s', 'formatOptions', '60', '-Z', '360', src, '--out', dst]], ['magick', [src, '-resize', '360x', '-quality', '60', dst]], ['convert', [src, '-resize', '360x', '-quality', '60', dst]]].some(([c, a]) => { try { execFileSync(c, a, { stdio: 'ignore' }); return fs.existsSync(dst); } catch { return false; } });
 const thumbResolve = html => html.replace(/@@thumb:([^@]+)@@/g, (m, rel) => {
   const src = path.join(OG_DIR, rel), dst = path.join(THUMB_DIR, rel);
   if (!fs.existsSync(src)) { ogMissing.push(rel); return `/og/${rel.split('/')[1]}.png`; }
-  if (!fs.existsSync(dst) || fs.statSync(dst).mtimeMs < fs.statSync(src).mtimeMs) {
-    fs.mkdirSync(path.dirname(dst), { recursive: true });
-    try { execFileSync('sips', ['-s', 'format', 'jpeg', '-s', 'formatOptions', '60', '-Z', '360', src, '--out', dst], { stdio: 'ignore' }); } catch { return `/og/${rel}`; }
+  if (!(rel in thumbSeen)) {
+    const h = crypto.createHash('sha1').update(fs.readFileSync(src)).digest('hex').slice(0, 16);
+    thumbSeen[rel] = fs.existsSync(dst) && thumbMan[rel] === h;
+    if (!thumbSeen[rel]) { fs.mkdirSync(path.dirname(dst), { recursive: true }); if (mkThumb(src, dst)) { thumbMan[rel] = h; thumbSeen[rel] = true; } }
   }
-  return `/og/thumb/${rel}`;
+  return thumbSeen[rel] ? `/og/thumb/${rel}` : `/og/${rel}`;
 });
 // 人の閲覧を数える小さなビーコン（src/worker.js の /b）。ページが見えている状態で、本物の操作（ポインタ・キー・スクロール・タッチ）が
 // あったときに1回だけ送る。操作が読み込みから1秒未満なら1秒まで待つ。navigator.webdriver（自動操作のブラウザ）では送らない。
@@ -4006,6 +4011,7 @@ const beacon = lang => `<script>(function(){var d=document,n=navigator,w=window,
 for (const l of LANGS) if (Buffer.byteLength(beacon(l)) > 1024) throw new Error('beacon script over 1 KB');
 const withBeacon = (html, lang) => { const i = html.lastIndexOf('</body>'); return i < 0 ? html : html.slice(0, i) + beacon(lang) + '\n' + html.slice(i); };
 for (const { file, html, lang } of pages) fs.writeFileSync(file, withBeacon(thumbResolve(ogResolve(html.replace('<!--@fonts@-->', fontHead[lang]))), lang));
+if (Object.keys(thumbSeen).length) fs.writeFileSync(THUMB_MAN, JSON.stringify(Object.fromEntries(Object.keys(thumbMan).sort().map(k => [k, thumbMan[k]])), null, 1) + '\n');
 fs.mkdirSync(path.join(OUT, 'fonts'), { recursive: true });
 for (const f of fs.readdirSync(FONT_DIR)) if (f.endsWith('.woff2')) fs.copyFileSync(path.join(FONT_DIR, f), path.join(OUT, 'fonts', f));
 
