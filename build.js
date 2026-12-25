@@ -2495,7 +2495,7 @@ function hubPage(lang) {
   const V = { net: X.dol(AID_R.net), wm: X.loc(w.month, w.cur.id), ...(P ? partVars(lang) : { jpCost: isoRtl(lang, CALC_CTX[lang].money(cost, 'jp')), jpCostShare: CALC_CTX[lang].pct(cost / jp.budget.tax) }) };
   const seen = new Set();
   const raw = t => String(t).replace(/\{(\w+)\}/g, (m, k) => { if (!(k in V)) throw new Error(`ai-hub: unknown {${k}}`); return V[k]; });
-  const fn = t => esc(raw(t)).replace(ESSAY_LINK, (_, txt, href) => `<a href="${home}${href.slice(1)}">${txt}</a>`).replace(/\[(\d+)\]/g, (_, n) => { const first = !seen.has(n); seen.add(n); return `<sup class="fnref"><a href="#fn-${n}"${first ? ` id="ref-${n}"` : ''}>${n}</a></sup>`; });
+  const fn = t => esc(raw(t)).replace(ESSAY_LINK, (_, txt, href) => `<a href="${home}${href.slice(1)}">${txt}</a>`).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\[(\d+)\]/g, (_, n) => { const first = !seen.has(n); seen.add(n); return `<sup class="fnref"><a href="#fn-${n}"${first ? ` id="ref-${n}"` : ''}>${n}</a></sup>`; });
   const plain = t => raw(t).replace(ESSAY_LINK, '$1').replace(/\s*\[\d+\]/g, '').trim();
   const ld = [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: L.brandPlain, item: abs(lang) }, { '@type': 'ListItem', position: 2, name: H.short, item: url }] },
     { '@context': 'https://schema.org', '@type': 'Article', headline: H.title, description: H.desc, inLanguage: LANG_TAG[lang], datePublished: '2026-12-25', dateModified: HUB.UPDATED, author: { '@type': 'Organization', name: 'Free Lunch Lab', url: abs(DEFAULT_LANG) }, publisher: { '@type': 'Organization', name: 'Free Lunch Lab', url: abs(DEFAULT_LANG) }, mainEntityOfPage: url, image: ogImage(`hub/${lang}/ai.jpg`) },
@@ -2533,8 +2533,8 @@ const PART_CSS = '<style>.pt-sec{display:grid;gap:12px}.pt-sec p,.pt-sec ul{marg
 function partPage(lang) {
   const L = T[lang], P = PART[lang], G = P.page, url = ownAbs(lang), V = partVars(lang), seen = new Set();
   const raw = t => String(t).replace(/\{(\w+)\}/g, (m, k) => { if (!(k in V)) throw new Error(`partial ${lang}: unknown {${k}}`); return V[k]; });
-  const fn = t => esc(raw(t)).replace(ESSAY_LINK, (_, txt, href) => `<a href="/${lang}${href}">${txt}</a>`).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\[(\d+)\]/g, (_, n) => { const first = !seen.has(n); seen.add(n); return `<sup class="fnref"><a href="#fn-${n}"${first ? ` id="ref-${n}"` : ''}>${n}</a></sup>`; });
-  const plain = t => raw(t).replace(ESSAY_LINK, '$1').replace(/\*\*/g, '').replace(/\s*\[\d+\]/g, '').trim();
+  const fn = t => esc(raw(t)).replace(/\{([^{}|]+)\|(https:[^{}\s]+)\}/g, '<a href="$2" target="_blank" rel="noopener">$1</a>').replace(ESSAY_LINK, (_, txt, href) => `<a href="/${lang}${href}">${txt}</a>`).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\[(\d+)\]/g, (_, n) => { const first = !seen.has(n); seen.add(n); return `<sup class="fnref"><a href="#fn-${n}"${first ? ` id="ref-${n}"` : ''}>${n}</a></sup>`; });
+  const plain = t => raw(t).replace(/\{([^{}|]+)\|[^{}\s]+\}/g, '$1').replace(/\*\*/g, '').replace(/\s*\[\d+\]/g, '').trim();
   const block = ([k, v]) => k === 'ul' ? `<ul>${v.map(x => `<li>${fn(x)}</li>`).join('')}</ul>` : k === 'tab' ? `<div class="wr-tab"><table><thead><tr>${v[0].map(c => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${v.slice(1).map(r => `<tr>${r.map((c, i) => (i ? `<td>${fn(c)}</td>` : `<th scope="row">${fn(c)}</th>`)).join('')}</tr>`).join('')}</tbody></table></div>` : `<p>${fn(v)}</p>`;
   const ld = [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: L.brandPlain, item: abs(lang) }, { '@type': 'ListItem', position: 2, name: G.short, item: url }] },
     { '@context': 'https://schema.org', '@type': 'Article', headline: G.title, description: G.desc, inLanguage: P.tag, datePublished: G.published, dateModified: G.updated, author: { '@type': 'Organization', name: 'Free Lunch Lab', url: abs(DEFAULT_LANG) }, publisher: { '@type': 'Organization', name: 'Free Lunch Lab', url: abs(DEFAULT_LANG) }, mainEntityOfPage: url, image: ogImage(`own/${lang}/index.jpg`) },
@@ -4193,7 +4193,7 @@ const ASCII = Array.from({ length: 95 }, (_, i) => String.fromCharCode(32 + i)).
 // 一部対応の言語の名前（メニューの Português・한국어）は、ほかの言語のフォントに足さない（端末のフォントで出す）
 const partLabel = PARTS.length ? new RegExp(`<a [^>]*hreflang="(?:${PARTS.map(l => LANG_TAG[l]).join('|')})"[^>]*>[^<]*</a>`, 'g') : /(?!)/g;
 for (const { html: page, lang, file } of pages) {
-  const r = roles[lang], html = PART[lang] ? page : page.replace(partLabel, '');
+  const r = roles[lang], html = page.replace(partLabel, m => (m.includes(`hreflang="${LANG_TAG[lang]}"`) ? m : ''));
   const body = textOf(html) + PSEUDO;
   const display = innerAll(html, /<(h1|h2|h3)\b[^>]*>([\s\S]*?)<\/\1>/g) + innerAll(html, /<div class="hanko">([\s\S]*?)<\/div>/g) + innerAll(html, /<div class="book-head"><b>([\s\S]*?)<\/b>/g) + innerAll(html, /<div class="tape-in">([\s\S]*?)<\/div>/g);
   const dotRe = lang === 'ja' || lang === 'en' ? /<(\w+)\b[^>]*\bclass="[^"]*\b(?:dot|gain)\b[^"]*"[^>]*>([\s\S]*?)<\/\1>/g : /<(\w+)\b[^>]*\bclass="[^"]*\bdot\b[^"]*"[^>]*>([\s\S]*?)<\/\1>/g;

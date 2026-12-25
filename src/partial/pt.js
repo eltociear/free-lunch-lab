@@ -9,7 +9,7 @@ module.exports = {
   foot: [['/pt/calc/ai-dividend/', 'Calculadora da IA'], ['/pt/ai/', 'IA e renda básica'], ['/pt/renda-basica-brasil/', 'Renda básica no Brasil'], ['/calc/countries/', 'Custo em outros países'], ['/about/', 'Sobre o site']],
   nf: ['Página não encontrada', 'Este endereço não existe. Em português, o site tem estas páginas; o resto está em inglês e em outras seis línguas.'],
   curName: n => n.charAt(0).toLowerCase() + n.slice(1),
-  names: { jg: 'Ilhas do Canal', cd: 'República Democrática do Congo' },
+  names: { jg: 'Ilhas do Canal', hk: 'Hong Kong', mo: 'Macau', cd: 'República Democrática do Congo' },
   // R$ と US$ は記号で書く。2 未満は単数形（1,9 bilhão）
   client: String.raw`
 function withUnit(n) { var u = units(); for (var i = 0; i < u.length; i++) if (n >= u[i][0]) { var v = Number((n / u[i][0]).toPrecision(3)); return { n: nf(v, { maximumSignificantDigits: 3 }), unit: v < 2 ? u[i][1].replace('ões', 'ão') : u[i][1] }; } return null; }

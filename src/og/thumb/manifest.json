@@ -5,6 +5,7 @@
  "aid/es/world.jpg": "d7a0be968b791c80",
  "aid/hi/world.jpg": "3ed7d66cddeb1c6b",
  "aid/ja/world.jpg": "01de564bb67da331",
+ "aid/ko/world.jpg": "9f920c4b7f4ca7a6",
  "aid/pt/world.jpg": "c77da7c9a4abdd1f",
  "aid/zh/world.jpg": "02f91a70699febec",
  "calc/ar/map.jpg": "ca55d2c971f91085",
@@ -272,7 +273,9 @@
  "hub/es/ai.jpg": "e6f9862be478894d",
  "hub/hi/ai.jpg": "97a7c29a225744bb",
  "hub/ja/ai.jpg": "26f0afbe28b777e8",
+ "hub/ko/ai.jpg": "fcca5955fec11852",
  "hub/pt/ai.jpg": "2060f5a72e5535fc",
  "hub/zh/ai.jpg": "e64027b92489d4fd",
+ "own/ko/index.jpg": "e6cb149cc456e79b",
  "own/pt/index.jpg": "395bb48d86bd8845"
 }

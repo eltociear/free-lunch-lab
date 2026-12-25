@@ -4,7 +4,7 @@
 // ・文言が足りないときは英語で補い、ビルドの最後に「missing strings」と警告する（ビルドは止めない。週次の更新でここを直す必要はない）
 // 言語を足すときは src/partial/{lang}.js を作り、下の PART に1行足す。フォントは fonts と css に書く
 const { T } = require('../data.js');
-const PART = { pt: require('./pt.js') };
+const PART = { pt: require('./pt.js'), ko: require('./ko.js') };
 const missing = new Set();
 for (const [l, P] of Object.entries(PART)) {
   if (T[l]) throw new Error(`partial language ${l} is already a full language`);
