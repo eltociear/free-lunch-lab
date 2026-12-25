@@ -1768,6 +1768,7 @@ html[lang="zh-Hans"] .qz-t,html[lang="hi"] .qz-t,html[lang="ar"] .qz-t{font-weig
 .od-cl{display:block;font-weight:700;font-size:.875rem}.od-ct{min-height:72px;margin-top:6px}
 .od-fl{margin:0;padding-inline-start:1.2em;line-height:1.7}.od-fl a{display:inline-flex;align-items:center;min-height:44px}.od-fl code{font-size:.8125rem;color:var(--muted);overflow-wrap:anywhere}
 .ec-pv-l{font-size:.8125rem;color:var(--muted);margin-top:4px}
+.emc-d{margin-top:8px}.emc-d summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700}.emc-d .ec-pv{margin-top:4px}
 .ec-pv{display:block;width:100%;max-width:600px;border:0;border-radius:14px;color-scheme:normal}
 .em-params{margin:0 0 10px;padding-inline-start:1.2em;font-size:.95rem;line-height:1.9}
 .cx-note code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.85em;padding:1px 6px;border-radius:6px;border:1px solid var(--line);background:var(--paper);overflow-wrap:anywhere}
@@ -2483,9 +2484,10 @@ ${readNext(lang, PART[lang] ? ['own', 'hub', 'altman-trillion-ai-tokens'] : ['al
 <section class="g-sec"><h2>${esc(A.tabH)}</h2><div class="cx-tw"><table class="cx-tbl"><thead><tr>${A.tab.split(' | ').map(c => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div></section>
 <section class="g-sec cx-note"><h2>${esc(A.noteH)}</h2><ul class="g-list">${A.notes.map(t => `<li>${esc(cfill(t, { ex: X.dol(AID_R.exPaper) }))}</li>`).join('')}</ul></section>
 <section class="g-sec cx-src"><h2>${esc(A.srcH)}</h2><dl><div>${A.srcs.map((t, i) => `<dd><a href="${esc(srcs[i])}"${srcs[i].startsWith('http') ? ' target="_blank" rel="noopener"' : ''}>${esc(t)}</a></dd>`).join('')}</div></dl></section>
+${PART[lang] ? '' : emcSection(lang, 'ai')}
 <p class="back"><a class="btn line" href="${calcPath(lang)}">${rtl ? '→' : '←'} ${esc(L.calcTitle)}</a></p>
 </main>`;
-  const script = `<script>(function(){var D=${jsonScript(AID_D[lang])},L=${jsonScript({ ...Object.fromEntries(AID_KEYS.map(k => [k, L[k]])), aid: A })},LANG=${JSON.stringify(lang)},LOC=${JSON.stringify(calcJs.LOCALE[lang])},PAGE_C=null;${calcJs.CLIENT}${aidJs.CLIENT}${PART[lang] ? partClient(lang) : ''}${aidJs.BOOT}})()</script>${shareScript(L)}`;
+  const script = `<script>(function(){var D=${jsonScript(AID_D[lang])},L=${jsonScript({ ...Object.fromEntries(AID_KEYS.map(k => [k, L[k]])), aid: A })},LANG=${JSON.stringify(lang)},LOC=${JSON.stringify(calcJs.LOCALE[lang])},PAGE_C=null;${calcJs.CLIENT}${aidJs.CLIENT}${PART[lang] ? partClient(lang) : ''}${aidJs.BOOT}})()</script>${shareScript(L)}${PART[lang] ? '' : ecCopyScript(L)}`;
   return shell(lang, { title: `${A.h1} | ${L.title}`, desc: clip(A.desc, lang), hrefFor: aidAbs, pathFor: aidPath, ld, ogType: 'website', body, script, image: ogImage(`aid/${lang}/world.jpg`), extraHead: AID_CSS + '\n' });
 }
 
@@ -2936,13 +2938,14 @@ ${W.sections.slice(-2).map(([id, h, paras]) => gFold(id, h, paras.map(wrBlock(fn
 ${sec('wr-dates', W.timelineH, gTimeline(lang, W.timeline, WRP.updated, fn, chip))}
 ${sec('wr-faq', W.faqH, `<div class="faq">${W.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${fn(a)}</p></details>`).join('')}</div>`)}
 ${gFold('wr-about', L.gAboutH, `<p class="wr-asof">${esc(W.asOf)}</p><p class="wr-legend">${WR_STATUS.map(k => chip(k)).join(' ')} ${esc(W.legend)}</p>${W.lead.map(p => `<p>${fn(p)}</p>`).join('')}`)}
+${emcSection(lang, 'wrp')}
 ${gFold('wr-log', W.logH, `<ol class="g-log">${WRP.log.map(x => `<li><time datetime="${x.date}">${esc(longDate(x.date, lang))}</time> ${esc(x[lang] || x.en)}</li>`).join('')}</ol>`)}
 ${gFold('wr-src', L.essaySources, `<div class="fn"><ol>${sources}</ol></div>`)}
 </article>
 <p class="back"><a class="btn line" href="${home}">${rtl ? '→' : '←'} ${esc(L.backHome)}</a></p>
 </main>`;
   const script = `<script>(function(){var D=${jsonScript(WR_D[lang])},L=${jsonScript(C)},LANG=${JSON.stringify(lang)};${wrJs.CLIENT}${wrJs.BOOT}})()</script>`;
-  return shell(lang, { title: `${updTitle(W.title, WRP.updated, lang)} | ${L.title}`, desc: clip(W.desc, lang), hrefFor: wrpAbs, pathFor: wrpPath, ld, ogType: 'article', body, script: shareScript(L) + FOLD_JS + script, image: ogImage(`guide/${lang}/${WRP.id}.jpg`), extraHead: HH_CSS + '\n' + WR_CSS + '\n' });
+  return shell(lang, { title: `${updTitle(W.title, WRP.updated, lang)} | ${L.title}`, desc: clip(W.desc, lang), hrefFor: wrpAbs, pathFor: wrpPath, ld, ogType: 'article', body, script: shareScript(L) + FOLD_JS + script + ecCopyScript(L), image: ogImage(`guide/${lang}/${WRP.id}.jpg`), extraHead: HH_CSS + '\n' + WR_CSS + '\n' });
 }
 // 照合: データファイルの事実ごとの digits（入れ子の配列はどれか1つ）が、各言語のページの本文（<main>）にあるか。計算式の「7/108」も
 const wrpDrift = () => {
@@ -3278,6 +3281,56 @@ const EMBED_CSS = () => [
   '.em-gdp{margin-top:6px}.em .cx-formula{font-size:.84rem;line-height:1.6}',
   '.em-by{margin-top:6px;padding-top:6px;border-top:1px solid var(--line);font-size:.8125rem}.em-by a{display:inline-block;padding-block:6px;text-decoration:none}.em-by a:hover{text-decoration:underline}',
 ].join('\n');
+// ---- 埋め込みカード2種: AIの利益の山分け（/embed/ai-dividend/）と、支援金の年収別の早見表（/embed/support-payment-2027/）。スクリプトなし、明るさは読む人の設定に合わせる
+const EMC = require('./src/embed-cards.js');
+const EMC_ID = { ai: 'ai-dividend', wrp: 'support-payment-2027' };
+// 高さ: 幅320ピクセルで切れない高さ（言語ごとに測った値＋余白）
+const EMC_H = { ja: [325, 590], en: [350, 755], zh: [340, 650], hi: [360, 680], es: [400, 780], de: [380, 855], ar: [360, 680] };
+const emcH = (l, k) => EMC_H[l][k === 'ai' ? 0 : 1];
+const emcPath = (l, k) => `${embedPath(l)}${EMC_ID[k]}/`;
+const emcTitle = (l, k) => k === 'ai' ? T[l].aid.h1 : `${WRP[l].short}: ${WRP[l].sections[1][1]}`;
+const emcCode = (l, k) => `<iframe src="${SITE_URL}${emcPath(l, k)}" title="${emcTitle(l, k).replace(/[\u2066-\u2069"]/g, '')} – Free Lunch Lab" width="100%" height="${emcH(l, k)}" style="border:0;max-width:600px" loading="lazy"></iframe>`;
+function emcPage(lang, k) {
+  const L = T[lang], E = EMC[k][lang], url = k === 'ai' ? aidAbs(lang) : wrpAbs(lang);
+  let rows, head, date;
+  if (k === 'ai') {
+    const X = AID_CTX[lang], A = L.aid;
+    head = [A.tab.split(' | ')[0], A.tab.split(' | ')[2]]; date = require('./data/ai-profits-2026.json').retrieved;
+    rows = ['world', ...new Set([CALC.defaults[lang], 'us', 'jp'])].map(id => { const st = X.parse({ w: id }), v = X.calc(st); return [X.who(st), X.loc(v.month, v.cur.id), id === 'world']; });
+  } else {
+    const t = WRP[lang].sections[1][2].find(p => p && p.t).t.split('\n').map(x => x.split(' | ')), est = t[3][2];
+    head = [t[0][0], t[0][1]]; date = WRP.updated;
+    rows = t.slice(1).map(x => [x[0], x[1] + (x[2] === est ? (lang === 'ja' ? '＊' : '*') : ''), /27[,.]000|2万7/.test(x[1])]);
+  }
+  const plain = x => esc(String(x).replace(/\s*\[\d+\]/g, ''));
+  return `<!doctype html>
+<html lang="${LANG_TAG[lang]}"${RTL.has(lang) ? ' dir="rtl"' : ''}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(emcTitle(lang, k))} | ${esc(L.brandPlain)}</title>
+<meta name="robots" content="noindex, follow">
+<style>${EC_CSS}
+table{width:100%;border-collapse:collapse;margin-top:4px;font-size:.92rem;line-height:1.4}th,td{padding:5px 0;border-bottom:1px solid var(--line);text-align:start;vertical-align:top;font-weight:400}td{padding-inline-start:12px;font-weight:700}thead th{font-size:.8125rem;color:var(--mut)}thead th+th{padding-inline-start:12px}.m td{color:var(--num);font-size:1.15em}.b{font-size:.8125rem;margin-top:4px}</style>
+</head>
+<body>
+<main class="c emc">
+<p class="h">${esc(emcTitle(lang, k))}</p>
+<table><thead><tr>${head.map(h => `<th scope="col">${plain(h)}</th>`).join('')}</tr></thead><tbody>${rows.map(x => `<tr${x[2] ? ' class="m"' : ''}><th scope="row">${plain(x[0])}</th><td>${plain(x[1])}</td></tr>`).join('')}</tbody></table>
+<p class="b">${E.est ? `${esc(E.est)}${lang === 'ja' || lang === 'zh' ? '。' : '. '}` : ''}${esc(E.by.replace('{date}', longDate(date, lang)))}</p>
+<a class="l" href="${url}?s=embed-${k}" target="_blank" rel="noopener">${esc(E.link)} ${RTL.has(lang) ? '←' : '→'}</a>
+</main>
+</body>
+</html>
+`;
+}
+function emcSection(lang, k) {
+  const L = T[lang];
+  return `<section class="g-sec cx-emb" id="embed-card"><h2>${esc(L.ecH)}</h2><p>${esc(EMC[k][lang].p)}</p>
+<details class="emc-d"><summary>${esc(L.ecPreview)}</summary><iframe class="ec-pv" src="${emcPath(lang, k)}" title="${esc(emcTitle(lang, k))}" height="${emcH(lang, k)}" loading="lazy"></iframe></details>
+<textarea class="cx-emb-code" id="ecCode" readonly rows="4" dir="ltr" spellcheck="false" aria-label="${esc(L.ecH)}">${esc(emcCode(lang, k))}</textarea>
+<div class="cx-emb-act"><button class="btn line cx-copy ec-copy" type="button" data-for="ecCode">${esc(L.ecCopy)}</button><span class="cx-copied" role="status" aria-live="polite"></span></div></section>`;
+}
 // /embed/calc/: iframe に入れる小さな計算機（noindex, follow）。データと計算は /calc/app-{lang}.js をそのまま使う
 function embedCalcPage(lang) {
   const L = T[lang], ini = CALC_CTX[lang].embed(SITE_URL);
@@ -4119,6 +4172,7 @@ for (const lang of LANGS) {
   fs.mkdirSync(path.join(emdir, 'calc'), { recursive: true });
   fs.writeFileSync(path.join(emdir, 'index.html'), embedInfoPage(lang));
   fs.writeFileSync(path.join(emdir, 'calc', 'index.html'), embedCalcPage(lang));
+  for (const k of Object.keys(EMC_ID)) { fs.mkdirSync(path.join(emdir, EMC_ID[k]), { recursive: true }); fs.writeFileSync(path.join(emdir, EMC_ID[k], 'index.html'), emcPage(lang, k)); }
   for (const c of CALC_WORLD) { fs.mkdirSync(path.join(emdir, c.id), { recursive: true }); const html = ecPage(lang, c); if (Buffer.byteLength(html) > 20000) throw new Error(`embed card ${lang}/${c.id}: ${Buffer.byteLength(html)} bytes, over 20 KB`); fs.writeFileSync(path.join(emdir, c.id, 'index.html'), html); }
   const osdir = path.join(OUT, lang === DEFAULT_LANG ? '' : lang, 'open-source');
   fs.mkdirSync(osdir, { recursive: true });
@@ -4206,6 +4260,7 @@ const ASCII = Array.from({ length: 95 }, (_, i) => String.fromCharCode(32 + i)).
 // 一部対応の言語の名前（メニューの Português・한국어）は、ほかの言語のフォントに足さない（端末のフォントで出す）
 const partLabel = PARTS.length ? new RegExp(`<a [^>]*hreflang="(?:${PARTS.map(l => LANG_TAG[l]).join('|')})"[^>]*>[^<]*</a>`, 'g') : /(?!)/g;
 for (const { html: page, lang, file } of pages) {
+  if (page.includes('<main class="c emc">')) continue; // 埋め込みカードは端末の書体
   const r = roles[lang], html = page.replace(partLabel, m => (m.includes(`hreflang="${LANG_TAG[lang]}"`) ? m : ''));
   const body = textOf(html) + PSEUDO;
   const display = innerAll(html, /<(h1|h2|h3)\b[^>]*>([\s\S]*?)<\/\1>/g) + innerAll(html, /<div class="hanko">([\s\S]*?)<\/div>/g) + innerAll(html, /<div class="book-head"><b>([\s\S]*?)<\/b>/g) + innerAll(html, /<div class="tape-in">([\s\S]*?)<\/div>/g);
@@ -4299,7 +4354,7 @@ const thumbResolve = html => html.replace(/@@thumb:([^@]+)@@/g, (m, rel) => {
 // Cookie・localStorage・端末を見分ける ID は使わない。送るのはパス・言語・?s=・参照元のホスト名だけ。JS がなければ何も起きない
 const beacon = lang => `<script>(function(){var d=document,n=navigator,w=window,L=location,t0=Date.now(),k=0,E=['pointerdown','pointermove','keydown','scroll','wheel','touchstart'];if(n.webdriver)return;function go(){if(d.visibilityState!=='visible'){k=0;return}var r='',q='';try{var u=new URL(d.referrer);r=u.host===L.host?'self':u.host}catch(x){}try{q=new URLSearchParams(L.search).get('s')||''}catch(x){}var b=JSON.stringify({p:L.pathname,l:${JSON.stringify(lang)},s:q.slice(0,32),r:r.slice(0,100)});E.forEach(function(e){w.removeEventListener(e,f,true)});try{if(n.sendBeacon&&n.sendBeacon('/b',b))return}catch(x){}try{fetch('/b',{method:'POST',body:b,keepalive:true,credentials:'omit'})}catch(x){}}function f(e){if(k||!e.isTrusted||d.visibilityState!=='visible')return;k=1;setTimeout(go,Math.max(0,1000-(Date.now()-t0)))}E.forEach(function(e){w.addEventListener(e,f,{capture:true,passive:true})})})()</script>`;
 for (const l of ALL_LANGS) if (Buffer.byteLength(beacon(l)) > 1024) throw new Error('beacon script over 1 KB');
-const withBeacon = (html, lang) => { const i = html.lastIndexOf('</body>'); return i < 0 ? html : html.slice(0, i) + beacon(lang) + '\n' + html.slice(i); };
+const withBeacon = (html, lang) => { if (html.includes('<main class="c emc">')) return html; const i = html.lastIndexOf('</body>'); return i < 0 ? html : html.slice(0, i) + beacon(lang) + '\n' + html.slice(i); };
 for (const { file, html, lang } of pages) fs.writeFileSync(file, withBeacon(thumbResolve(ogResolve(html.replace('<!--@fonts@-->', fontHead[lang]))), lang));
 if (Object.keys(thumbSeen).length) fs.writeFileSync(THUMB_MAN, JSON.stringify(Object.fromEntries(Object.keys(thumbMan).sort().map(k => [k, thumbMan[k]])), null, 1) + '\n');
 fs.mkdirSync(path.join(OUT, 'fonts'), { recursive: true });
