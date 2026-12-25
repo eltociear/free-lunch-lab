@@ -2035,6 +2035,10 @@
    {
     "file": "dela-gothic-one-400-ja-e3d3ed27f9.woff2",
     "chars": "三刊単可展柱疑簡能英落設遅防降陜院題"
+   },
+   {
+    "file": "dela-gothic-one-400-ja-7669b17e08.woff2",
+    "chars": "次"
    }
   ],
   "ja:dot": [
@@ -2439,6 +2443,10 @@
    {
     "file": "noto-sans-sc-400-zh-61b0813b94.woff2",
     "chars": "患狂番疯癌遴陕"
+   },
+   {
+    "file": "noto-sans-sc-400-zh-df5b47769e.woff2",
+    "chars": "夺"
    }
   ],
   "zh:body:700": [
@@ -2789,6 +2797,10 @@
    {
     "file": "noto-sans-sc-700-zh-78109fdb6b.woff2",
     "chars": "患狂番疯癌遴陕"
+   },
+   {
+    "file": "noto-sans-sc-700-zh-66742cb7ab.woff2",
+    "chars": "夺"
    }
   ],
   "zh:display": [
@@ -3019,6 +3031,10 @@
    {
     "file": "noto-sans-sc-900-zh-8f5fc341d5.woff2",
     "chars": "书千压原县含城川柱止疑简落话质遴镑陕院"
+   },
+   {
+    "file": "noto-sans-sc-900-zh-4332962de1.woff2",
+    "chars": "决言"
    }
   ],
   "zh:dot": [

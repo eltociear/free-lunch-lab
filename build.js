@@ -1219,8 +1219,8 @@ function clientScript(lang) {
 }
 
 // トップのいちばん上の「いま」の2行（?s=home-now-…）。ja は給付金、ほかの言語はエッセイが先。話題が変わったら NOW と文言を入れ替える
-const NOW = { wrp: `guides/${WRP.id}/`, essay: 'essays/altman-trillion-ai-tokens/' };
-const homeNow = lang => { const L = T[lang], O = L.homeNow; return `<nav class="now" aria-label="${esc(O.label)}"><b>${esc(O.label)}</b><ul>${(lang === 'ja' ? ['wrp', 'essay'] : ['essay', 'wrp']).map(k => `<li><a href="${NOW[k]}?s=home-now-${k}">${esc(O[k])}</a></li>`).join('')}</ul></nav>`; };
+const NOW = { ai: 'calc/ai-dividend/', wrp: `guides/${WRP.id}/`, essay: 'essays/altman-trillion-ai-tokens/' };
+const homeNow = lang => { const L = T[lang], O = L.homeNow; return `<nav class="now" aria-label="${esc(O.label)}"><b>${esc(O.label)}</b><ul>${(lang === 'ja' ? ['wrp', 'ai'] : ['ai', 'essay']).map(k => `<li><a href="${NOW[k]}?s=home-now-${k}">${esc(O[k])}</a></li>`).join('')}</ul></nav>`; };
 
 // トップのヒーローの下の入口（相対パス。?s=home-country / home-hh / home-essay で押された数を数える）。
 // 国のカードは言語の既定の国（en はアメリカの数字を見せて、主ボタンは全部の国の一覧）。エッセイは新しい順に3本
@@ -1242,7 +1242,7 @@ function homeEntry(lang) {
   return `<section class="he" aria-label="${esc(L.calcTitle)}">
 <div class="he-c"><h2>${esc(L.homeCtyH)}</h2><p>${esc(A.ans)}</p><p class="he-n">${esc(cfill(L.homeCtyN, { n }))}</p><p class="he-a"><a class="btn solid" href="${main[0]}">${esc(main[1])} ${arrow}</a><a href="${sub[0]}">${esc(sub[1])} ${arrow}</a></p></div>
 <div class="he-c"><h2>${esc(L.homeHhH)}</h2><p>${esc(L.homeHhP)}</p>${lang === 'ja' ? '' : `<p class="he-n">${esc(L.hhJapan)}</p>`}<p class="he-a"><a class="btn solid" href="calc/household/?s=home-hh">${esc(L.hhBoxBtn)} ${arrow}</a></p></div>
-<nav class="he-es" aria-label="${esc(L.homeEsH)}"><b>${esc(L.homeEsH)}</b><ul>${essays.map(e => `<li>${kindTag(e) ? `<span class="he-k">${esc(kindTag(e))}</span>` : ''}<a href="essays/${e.id}/?s=home-essay">${esc(e.title[lang] || e.title.en)}</a></li>`).join('')}</ul><a class="he-all" href="essays/">${esc(L.homeEsAll)} ${arrow}</a></nav>
+<nav class="he-es" aria-label="${esc(L.homeEsH)}"><b>${esc(L.homeEsH)}</b><ul>${essays.map(e => `<li>${kindTag(e) ? `<span class="he-k">${esc(kindTag(e))}</span>` : ''}<a href="essays/${e.id}/?s=home-essay">${esc(e.title[lang] || e.title.en)}</a></li>`).join('')}</ul><a class="he-all" href="essays/">${esc(L.homeEsAll)} ${arrow}</a> <a class="he-all" href="ai/?s=home-hub">${esc(HUB.TEXT[lang].short)} ${arrow}</a></nav>
 <p class="he-r"><span>${esc(L.homeRes)}</span><a href="about/?s=home-about">${esc(L.abLink)}</a><a href="data/?s=home-data">${esc(cfill(L.odLink, { n: DATASETS.length }))}</a></p>
 </section>`;
 }
@@ -2018,11 +2018,6 @@ const essayReadLabel = (lang, n) => cfill(T[lang].essayRead, { n, min: n === 1 ?
 // 関連エッセイのカードと「数字で確かめる」の地図に使う小さな画像（OG 画像 1200x630 を 360x189 に縮めたもの）。
 // ページにはいったん印（@@thumb:…@@）を入れ、og.js のあとで src/og/thumb/ に作って URL にする
 const thumbImg = (rel, cls = '') => `<img${cls ? ` class="${cls}"` : ''} src="@@thumb:${rel}@@" width="360" height="189" loading="lazy" decoding="async" alt="">`;
-function essayRelatedCards(lang, list) {
-  if (!list.length) return '';
-  const L = T[lang];
-  return `<section class="es-rel" aria-labelledby="es-rel-h"><h2 id="es-rel-h">${esc(L.essayRelatedH)}</h2><ul>${list.map(x => `<li><a class="es-card" href="${essayPath(lang, x)}">${thumbImg(`essay/${lang}/${x.id}.jpg`)}<span class="es-card-t"><b>${esc(x.title[lang] || x.title.en)}</b><span>${esc(clip(x.desc[lang] || x.desc.en, lang))}</span></span></a></li>`).join('')}</ul></section>`;
-}
 
 // ---- エッセイ（/essays/{id}/）。[n] は脚注、o は「意見」の段落
 // 幅は文字数で決める（日本語・中国語は1行およそ44字、それ以外はおよそ72字）。文字の大きさを変えると幅も一緒に変わる。
@@ -2075,9 +2070,8 @@ ${shareRow(lang, ttl, url, { compact: true, mk: k => `${url}?s=${k}` })}</header
 ${tocTop}<div class="essay-body">${blocks}</div>
 ${channelShare(lang, ttl, k => `${url}?s=${k}`, { primary: L.calcShareX, tag: T[lang].calcTag, label: L.essayShare, id: 'share' })}
 ${essayDataLinks(lang, e)}
-${essayRelatedCards(lang, essayList(e.related))}
+${readNext(lang, essayNext(e), 'essay')}
 ${GUIDES.filter(g => g.essay === e.id).map(g => guideLink(lang, g, 'related g-rel')).join('')}
-${(WRP.essays || []).includes(e.id) ? `<p class="related g-rel"><a href="${wrpPath(lang)}?s=essay-wrp">${esc(WRP[lang].essayLink)} ${RTL.has(lang) ? '←' : '→'}</a></p>` : ''}
 ${qzCard(lang, 'essay-quiz')}
 <section class="fn"><h2>${esc(L.essaySources)}</h2><ol>${sources}</ol></section>
 </article>
@@ -2189,6 +2183,7 @@ function aboutPage(lang) {
     [tlPath(lang), L.tlTitle, cfill(L.abTl, { n: TIMELINE.length })],
     [calcPath(lang), L.calcTitle, cfill(L.abCalc, { n: CALC_WORLD.length }), [calcIdxPath(lang), cfill(L.calcIdxLink, { n: CALC_WORLD.length })]],
     [hhPath(lang), L.hhTitle, L.abHh],
+    [aidPath(lang), L.aid.short, L.aid.h1],
     [wrpPath(lang), WRP[lang].short, WRP[lang].about],
     [jbPath(lang), JB[lang].short, JB[lang].about],
     [embedPath(lang), L.abEmbedL, L.abEmbed],
@@ -2367,6 +2362,119 @@ const calcDate = lang => new Intl.DateTimeFormat(calcJs.LOCALE[lang], { year: 'n
 const calcSrcA = (url, text) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>`;
 // 貧困ライン（1日3.00ドル）を全員に1年配ったときの GDP 比
 const calcLinePct = c => (c.pop.all * c.line.monthly * 12) / c.gdp.value;
+
+// ---- AIの利益の山分け計算機（/calc/ai-dividend/）。計算と描画は src/ai-dividend.js、文言は T[lang].aid、数字は data/ai-profits-2026.json・data/ai-tokens-2026.json・CALC_WORLD
+const aidJs = require('./src/ai-dividend.js');
+const aidPath = l => `${calcPath(l)}ai-dividend/`;
+const aidAbs = l => SITE_URL + aidPath(l);
+const AID_R = require('./src/ai-profits.js').compute(require('./src/data.js')).v;
+const AID_TOK = Object.fromEntries(require('./data/ai-tokens-2026.json').facts.map(f => [f.id, f]));
+const AID_D = Object.fromEntries(LANGS.map(l => [l, { defaults: CALC.defaults, groups: CALC_DATA[l].groups,
+  countries: CALC_WORLD.map(c => ({ id: c.id, currency: c.currency, name: { [l]: c.name[l] }, cur: { [l]: c.cur[l] }, ...(c.plain ? { plain: true } : {}), def: c.def, pop: { all: c.pop.all }, usd: sig(c.usd) })),
+  aid: { n: AID_R.n, net: AID_R.net, world: AID_R.pop, worldRef: AID_R.yard / AID_R.yardPeople / 12, tokens: AID_TOK.sharedTokens.value,
+    models: ['priceLuna', 'priceTerra', 'priceSol', 'priceAstra'].map(k => [AID_TOK[k].unit.split(', ').pop(), AID_TOK[k].value]), chips: [...new Set(['world', CALC.defaults[l], 'us', 'jp'])] } }]));
+const AID_KEYS = ['calcUnits', 'calcMoney', 'calcMoneyPlain', 'calcUsdCur', 'calcPeople'];
+const AID_CTX = Object.fromEntries(LANGS.map(l => [l, aidJs.context(l, AID_D[l], T[l])]));
+for (const l of LANGS) {
+  for (const k of Object.keys(T.ja.aid)) if (!T[l].aid[k] || (Array.isArray(T.ja.aid[k]) && T[l].aid[k].length !== T.ja.aid[k].length)) throw new Error(`missing or different length: ${l}.aid.${k}`);
+  const strs = Object.values(T[l].aid).flat();
+  if (l === 'hi') for (const t of strs) if (/[\u3000-\u9fff\u2066-\u2069]/.test(t)) throw new Error(`hi.aid: CJK or isolate characters: ${t.slice(0, 40)}`);
+  if (l === 'ar') for (const t of strs) if (/[A-Za-z$]/.test(t.replace(/\{\w+\}/g, '').replace(/\u2066[^\u2069]*\u2069/g, ''))) throw new Error(`ar.aid: Latin outside LRI/PDI: ${t.slice(0, 40)}`);
+}
+// 照合: vm の計算を、データファイルの数字から別に計算した値とくらべる
+for (const [w, n] of [['world', AID_R.pop], ['jp', CALC_WORLD.find(c => c.id === 'jp').pop.all], ['us', CALC_WORLD.find(c => c.id === 'us').pop.all]]) for (const p of [1, 25, 100]) {
+  const X = AID_CTX.en, near = (a, b) => Math.abs(a / b - 1) < 1e-9;
+  if (!near(X.calc({ w, b: 'p', p, g: 5, x: 0 }).year, AID_R.net * 5 * p / 100 / n) || !near(X.calc({ w, b: 't', p, g: 1, x: 2 }).year, AID_TOK.sharedTokens.value * p / 100 / n * AID_TOK.priceSol.value / 1e6)) throw new Error(`ai-dividend: ${w} ${p}% differs from the data files`);
+}
+// 結果カードの文字（og.js と src/worker.js 用の一覧が使う）
+const aidCard = (l, k) => { const X = AID_CTX[l], s = X.presets[k], r = X.calc(s), A = T[l].aid, o = { who: X.who(s), n: AID_R.n, m: X.loc(r.month, r.cur.id) }; return (k === 'tokens' ? A.ogT : A.og).map(t => cfill(t, o)); };
+// カードの一覧（src/ai-dividend-cards.json: 題, 説明, カードの3行）。og.js が画像に、src/worker.js が /calc/ai-dividend/?r={world|us|jp|tokens} の og:title などに使う
+{
+  const list = Object.fromEntries(LANGS.map(l => [l, Object.fromEntries(Object.keys(AID_CTX[l].presets).map(k => { const c = aidCard(l, k); return [k, [`${c[0]}: ${c[1]}`, `${c[2]} | ${T[l].aid.h1}`, ...c]]; }))]));
+  const file = path.join(__dirname, 'src/ai-dividend-cards.json'), json = JSON.stringify(list) + '\n';
+  if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== json) fs.writeFileSync(file, json);
+}
+const AID_CSS = `<style>.hh-note{margin:8px 0 0;font-size:.8125rem;line-height:1.7;color:var(--muted)}.hh-bk{justify-self:start;margin:0;padding:4px 14px;border-radius:999px;font-weight:700;font-size:.92rem;background:var(--accent-soft);color:var(--ink)}.cx-tbl small{color:var(--muted)}.aid-r{display:flex;align-items:center;gap:14px;max-width:28rem}.aid-r input{flex:1;min-width:0;height:44px;accent-color:var(--gold);cursor:pointer}.aid-r output{min-width:3.4em;font-weight:700;font-size:1.3rem;text-align:end;font-variant-numeric:tabular-nums}.aid-hy{display:inline-block;margin-inline-start:6px;padding:0 9px;border-radius:999px;border:1px solid var(--muted);font-size:.75rem;color:var(--muted)}.aid-cmp{margin:0;font-size:.95rem;line-height:1.7}.aid-share{margin-top:16px}</style>`;
+function aidPage(lang) {
+  const L = T[lang], A = L.aid, X = AID_CTX[lang], home = urlPath(lang), url = aidAbs(lang), rtl = RTL.has(lang), arrow = rtl ? '←' : '→';
+  const s0 = X.parse({}), w = X.calc(s0), head = X.text(s0), q0 = X.query(s0);
+  const ans = cfill(A.ans, { net: X.dol(AID_R.net), wm: X.loc(w.month, w.cur.id), wy: X.loc(w.year, w.cur.id), wp: X.pct(w.ratio) });
+  const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: L.brandPlain, item: abs(lang) }, { '@type': 'ListItem', position: 2, name: L.calcTitle, item: calcAbs(lang) }, { '@type': 'ListItem', position: 3, name: A.short, item: url } ] },
+    { '@type': 'WebApplication', name: A.short, url, description: A.desc, applicationCategory: 'FinanceApplication', operatingSystem: 'Any', inLanguage: LANG_TAG[lang], isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } }] };
+  const rows = ['world', ...new Set([CALC.defaults[lang], 'us', 'jp'])].map(id => { const s = X.parse({ w: id }), r = X.calc(s), usd = r.cur.currency === 'USD'; return `<tr><th scope="row"><a href="?${esc(X.query(s))}">${esc(X.who(s))}</a></th><td>${esc(X.num(r.n))}</td><td><b>${esc(X.loc(r.month, r.cur.id))}</b>${usd ? '' : `<br><small>${esc(X.dol(r.month))}</small>`}</td><td>${esc(X.loc(r.year, r.cur.id))}</td></tr>`; }).join('');
+  const srcs = [essayPath(lang, ESSAYS.find(e => e.id === 'ai-company-profits-per-person')), 'https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W', essayPath(lang, ESSAYS.find(e => e.id === 'altman-trillion-ai-tokens')), calcIdxPath(lang)];
+  const body = `<nav class="crumbs" aria-label="${esc(L.crumbLabel)}"><ol><li><a href="${home}">${esc(L.brandPlain)}</a></li><li><a href="${calcPath(lang)}">${esc(L.calcTitle)}</a></li><li aria-current="page">${esc(A.short)}</li></ol></nav>
+<main class="cx">
+<header class="orgs-head"><p class="eyebrow">${esc(A.short)}</p><h1>${esc(A.h1)}</h1><p class="orgs-intro">${esc(ans)}</p></header>
+<form class="cx-form" id="aid" onsubmit="return false"><div id="aidCtl" style="display:grid;gap:20px">${X.controls(s0)}</div></form>
+<section class="cx-res" id="aidRes" aria-live="polite">${X.result(s0)}</section>
+<div class="aid-share">${channelShare(lang, head, k => `${url}?${q0}&s=aid-${k}`, { primary: L.calcShareX, label: A.shareH, id: 'aidShare', order: CH_ORDER[lang].filter(k => k !== 'hb') }).replace('id="aidShare"', `id="aidShare" data-head="${esc(head)}" data-q="${esc(q0)}"`)}</div>
+${readNext(lang, ['altman-trillion-ai-tokens', 'hub', 'ai-company-profits-per-person'], 'aid')}
+<section class="g-sec"><h2>${esc(A.tabH)}</h2><div class="cx-tw"><table class="cx-tbl"><thead><tr>${A.tab.split(' | ').map(c => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div></section>
+<section class="g-sec cx-note"><h2>${esc(A.noteH)}</h2><ul class="g-list">${A.notes.map(t => `<li>${esc(cfill(t, { ex: X.dol(AID_R.exPaper) }))}</li>`).join('')}</ul></section>
+<section class="g-sec cx-src"><h2>${esc(A.srcH)}</h2><dl><div>${A.srcs.map((t, i) => `<dd><a href="${esc(srcs[i])}"${srcs[i].startsWith('http') ? ' target="_blank" rel="noopener"' : ''}>${esc(t)}</a></dd>`).join('')}</div></dl></section>
+<p class="back"><a class="btn line" href="${calcPath(lang)}">${rtl ? '→' : '←'} ${esc(L.calcTitle)}</a></p>
+</main>`;
+  const script = `<script>(function(){var D=${jsonScript(AID_D[lang])},L=${jsonScript({ ...Object.fromEntries(AID_KEYS.map(k => [k, L[k]])), aid: A })},LANG=${JSON.stringify(lang)},LOC=${JSON.stringify(calcJs.LOCALE[lang])},PAGE_C=null;${calcJs.CLIENT}${aidJs.CLIENT}${aidJs.BOOT}})()</script>`;
+  return shell(lang, { title: `${A.h1} | ${L.title}`, desc: clip(A.desc, lang), hrefFor: aidAbs, pathFor: aidPath, ld, ogType: 'website', body, script, image: ogImage(`aid/${lang}/world.jpg`), extraHead: AID_CSS + '\n' });
+}
+
+// ---- 「AIとベーシックインカム」の入口（/ai/）。中身は src/ai-hub.js
+const HUB = require('./src/ai-hub.js');
+const hubPath = l => `${urlPath(l)}ai/`;
+const hubAbs = l => SITE_URL + hubPath(l);
+for (const l of LANGS) {
+  const H = HUB.TEXT[l], J = HUB.TEXT.ja;
+  for (const k of Object.keys(J)) if (!H[k] || (Array.isArray(J[k]) && H[k].length !== J[k].length)) throw new Error(`ai-hub: ${l}.${k} missing or a different length`);
+  if (H.said.length !== HUB.DATES.length) throw new Error(`ai-hub: ${l}.said and DATES differ`);
+  const s = JSON.stringify(H);
+  if (HUB.SOURCES.some(([n]) => !s.includes(`[${n}]`)) || (s.match(/\[\d+\]/g) || []).some(x => !HUB.SOURCES.some(([n]) => x === `[${n}]`))) throw new Error(`ai-hub: ${l}: footnotes do not match SOURCES`);
+  if (l === 'hi' && /[\u3000-\u9fff\u2066-\u2069]/.test(s)) throw new Error('ai-hub: hi has CJK or isolate characters');
+  if (l === 'ar') for (const t of Object.values(H).flat(2)) if (/[A-Za-z$]/.test(t.replace(ESSAY_LINK, '$1').replace(/\{\w+\}/g, '').replace(/\u2066[^\u2069]*\u2069/g, ''))) throw new Error(`ai-hub: ar Latin outside LRI/PDI: ${t.slice(0, 50)}`);
+}
+function hubPage(lang) {
+  const L = T[lang], H = HUB.TEXT[lang], X = AID_CTX[lang], home = urlPath(lang), url = hubAbs(lang), w = X.calc(X.parse({}));
+  const jp = CALC_WORLD.find(c => c.id === 'jp'), cost = jp.pop.all * 10000 * 12;
+  const V = { net: X.dol(AID_R.net), wm: X.loc(w.month, w.cur.id), jpCost: isoRtl(lang, CALC_CTX[lang].money(cost, 'jp')), jpCostShare: CALC_CTX[lang].pct(cost / jp.budget.tax) };
+  const seen = new Set();
+  const raw = t => String(t).replace(/\{(\w+)\}/g, (m, k) => { if (!(k in V)) throw new Error(`ai-hub: unknown {${k}}`); return V[k]; });
+  const fn = t => esc(raw(t)).replace(ESSAY_LINK, (_, txt, href) => `<a href="${home}${href.slice(1)}">${txt}</a>`).replace(/\[(\d+)\]/g, (_, n) => { const first = !seen.has(n); seen.add(n); return `<sup class="fnref"><a href="#fn-${n}"${first ? ` id="ref-${n}"` : ''}>${n}</a></sup>`; });
+  const plain = t => raw(t).replace(ESSAY_LINK, '$1').replace(/\s*\[\d+\]/g, '').trim();
+  const ld = [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: L.brandPlain, item: abs(lang) }, { '@type': 'ListItem', position: 2, name: H.short, item: url }] },
+    { '@context': 'https://schema.org', '@type': 'Article', headline: H.title, description: H.desc, inLanguage: LANG_TAG[lang], datePublished: '2026-12-25', dateModified: HUB.UPDATED, author: { '@type': 'Organization', name: 'Free Lunch Lab', url: abs(DEFAULT_LANG) }, publisher: { '@type': 'Organization', name: 'Free Lunch Lab', url: abs(DEFAULT_LANG) }, mainEntityOfPage: url, image: ogImage(`hub/${lang}/ai.jpg`) },
+    { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: H.facts.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: plain(a) } })) }];
+  const when = d => (d.length === 7 ? new Intl.DateTimeFormat(calcJs.LOCALE[lang], { year: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(d + '-01')) : longDate(d, lang));
+  const body = `<nav class="crumbs" aria-label="${esc(L.crumbLabel)}"><ol><li><a href="${home}">${esc(L.brandPlain)}</a></li><li aria-current="page">${esc(H.short)}</li></ol></nav>
+<main class="guide wr">
+<article>
+<header class="orgs-head"><p class="eyebrow">${esc(H.eb)}</p><h1>${esc(H.title)}</h1><p class="byline">${esc(L.essayBy)} · <time datetime="${HUB.UPDATED}">${esc(H.upd)} ${esc(longDate(HUB.UPDATED, lang))}</time></p></header>
+<section class="wr-ans" aria-labelledby="hub-a"><h2 id="hub-a">${esc(H.ansH)}</h2>${H.ans.map(p => `<p class="wr-tldr">${fn(p)}</p>`).join('')}</section>
+<section class="g-sec"><h2>${esc(H.factsH)}</h2><div class="wr-qa">${H.facts.map(([q, a]) => `<h3>${esc(q)}</h3><p>${fn(a)}</p>`).join('')}</div></section>
+<section class="g-sec"><h2>${esc(H.saidH)}</h2><p>${esc(H.saidN)}</p><ol class="tl g-tl">${H.said.map((t, i) => `<li class="tl-item"><div class="tl-when"><time datetime="${HUB.DATES[i]}">${esc(when(HUB.DATES[i]))}</time></div><p>${fn(t)}</p></li>`).join('')}</ol></section>
+${readNext(lang, HUB.NEXT, 'hub', H.moreH, 6)}
+<section class="fn"><h2>${esc(H.srcH)}</h2><ol>${HUB.SOURCES.map(([n, t, u]) => `<li id="fn-${n}"><a href="${esc(u)}" target="_blank" rel="noopener" dir="auto">${esc(t)}</a> <a class="fnback" href="#ref-${n}" aria-label="↩">↩</a></li>`).join('')}</ol></section>
+</article>
+<p class="back"><a class="btn line" href="${home}">${RTL.has(lang) ? '→' : '←'} ${esc(L.backHome)}</a></p>
+</main>`;
+  return shell(lang, { title: `${H.title} | ${L.title}`, desc: clip(H.desc, lang), hrefFor: hubAbs, pathFor: hubPath, ld, ogType: 'article', body, script: '', image: ogImage(`hub/${lang}/ai.jpg`), extraHead: WR_CSS + '\n' });
+}
+// ---- 「次に読む」: ガイドの計算機のあと・エッセイの終わり・計算機に、話題に合うものを3つまで（?s=next-{行き先} で数える）
+const NEXT_AI = ['altman-trillion-ai-tokens', 'ai-company-profits-per-person', 'ai-unemployment-basic-income', 'generative-ai-jobs-basic-income', 'generative-ai-creative-work-basic-income', 'universal-high-income', 'ai-agent-basic-income', 'public-benefit-fund', 'moltbook-basic-income'];
+const NEXT_JP = ['support-payment-100000-yen-vs-basic-income', 'japan-uniform-payment-vs-targeted', 'refundable-tax-credit-vs-basic-income', 'japan-special-cash-payment', 'japan-basic-income-cost', 'takenaka-70000-yen-basic-income'];
+for (const id of [...NEXT_AI, ...NEXT_JP]) if (!ESSAYS.some(e => e.id === id)) throw new Error(`NEXT: unknown essay ${id}`);
+const NEXT_TOOL = {
+  ai: l => [aidPath(l), T[l].aid.h1, T[l].aid.desc, `aid/${l}/world.jpg`],
+  hub: l => [hubPath(l), HUB.TEXT[l].title, HUB.TEXT[l].desc, `hub/${l}/ai.jpg`],
+  wrp: l => [wrpPath(l), WRP[l].title, WRP[l].desc, `guide/${l}/${WRP.id}.jpg`],
+  jb: l => [jbPath(l), JB[l].title, JB[l].desc, `guide/${l}/${JB.id}.jpg`],
+  hh: l => [hhPath(l), T[l].hhH1, T[l].hhDesc, `hh/${l}/index.jpg`],
+};
+function readNext(lang, keys, from, h = T[lang].rnH, max = 3) {
+  const items = [...new Set(keys)].slice(0, max).map(k => { if (NEXT_TOOL[k]) return [k, ...NEXT_TOOL[k](lang)]; const e = ESSAYS.find(x => x.id === k); if (!e) throw new Error(`readNext ${from}: ${k}`); return [k, essayPath(lang, e), e.title[lang] || e.title.en, e.desc[lang] || e.desc.en, `essay/${lang}/${e.id}.jpg`]; });
+  return items.length ? `<section class="es-rel" aria-labelledby="rn-h"><h2 id="rn-h">${esc(h)}</h2><ul>${items.map(([k, href, t, d, img]) => `<li><a class="es-card" href="${href}?s=next-${k.slice(0, 24)}">${thumbImg(img)}<span class="es-card-t"><b>${esc(t)}</b><span>${esc(clip(d, lang))}</span></span></a></li>`).join('')}</ul></section>` : '';
+}
+const essayNext = e => { const rel = [].concat(e.related || []); return NEXT_AI.includes(e.id) ? ['ai', 'hub', ...rel] : NEXT_JP.includes(e.id) ? ['wrp', 'hh', ...rel] : rel; };
 
 // ---- わが家のBI計算機（/calc/household/）。家族・年収・年金・生活保護を選ぶと、竹中案（全員に月7万円）で家計が月いくら変わるかを、
 // エッセイ（HOUSEHOLD.essay）と同じ前提で計算する（JS）。?a=&c=&i=&m=… で結果を再現でき、シェアの URL は ?r={区分}&s=hh-share 付き。
@@ -2644,7 +2752,6 @@ function wrpPage(lang) {
   const chip = k => k ? `<span class="wr-st ${k}">${esc(W.statusL[k])}</span>` : '';
   const sec = (id, h, inner) => `<section class="g-sec" id="${id}"><h2>${esc(h)}</h2>${inner}</section>`;
   const s0 = X.parse({});
-  const essays = (WRP.essays || []).map(id => ESSAYS.find(e => e.id === id));
   const ld = [
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: L.brandPlain, item: abs(lang) },
@@ -2656,11 +2763,6 @@ function wrpPage(lang) {
   ];
   const toc = [W.sections[1].slice(0, 2), ['wr-calc', W.calcH], W.sections[0].slice(0, 2), ...W.sections.slice(2).map(([id, h]) => [id, h]), ['wr-dates', W.timelineH], ['wr-faq', W.faqH], ['wr-log', W.logH]];
   const sources = WRP.sources.map(x => `<li id="fn-${x.n}"><a href="${esc(x.url)}" target="_blank" rel="noopener" dir="auto">${esc(typeof x.label === 'string' ? x.label : (x.label[lang] || x.label.en))}</a> <a class="fnback" href="#ref-${x.n}" aria-label="↩">↩</a></li>`).join('');
-  const related = [
-    ...essays.map(e => [essayPath(lang, e) + '?s=wrp', e.title[lang] || e.title.en]),
-    ...W.related.map(([href, text]) => [`${urlPath(lang)}${href.slice(1)}`, text]),
-    [`${jbPath(lang)}?s=wrp`, JB[lang].short],
-  ];
   const secs = (a, z) => W.sections.slice(a, z).map(([id, h, paras]) => sec(id, h, paras.map(wrBlock(fn)).join(''))).join('\n');
   const body = `<nav class="crumbs" aria-label="${esc(L.crumbLabel)}"><ol><li><a href="${home}">${esc(L.brandPlain)}</a></li><li aria-current="page">${esc(W.short)}</li></ol></nav>
 <main class="guide wr">
@@ -2677,15 +2779,14 @@ ${secs(1, 2)}
 <p class="hh-sr" id="wrLive" aria-live="polite"></p>
 <section class="cx-res hh-res" id="wrRes">${X.result(s0)}</section>
 ${wrShare(lang, s0)}
-<p class="cx-idx"><a href="${hhPath(lang)}?s=wrp-calc">${esc(W.hhLink)} ${arrow}</a></p></section>
-<p class="cx-idx"><a href="${jbPath(lang)}?s=wrp-top">${esc(JB[lang].wrpLink)} ${arrow}</a></p>
+</section>
+${readNext(lang, ['jb', 'hh', 'support-payment-100000-yen-vs-basic-income'], 'wrp')}
 <section class="g-sum" aria-label="${esc(W.short)}">${W.lead.map(p => `<p>${fn(p)}</p>`).join('')}</section>
 <nav class="org-toc g-toc" aria-label="${esc(W.toc)}">${toc.map(([id, h]) => `<a href="#${id}">${esc(h)}</a>`).join('')}</nav>
 ${secs(0, 1)}
 ${secs(2)}
 ${sec('wr-dates', W.timelineH, `<ol class="tl g-tl">${W.timeline.map(([iso, when, t, st]) => `<li class="tl-item"><div class="tl-when"><time${/^\d{4}(-\d\d(-\d\d)?)?$/.test(iso) ? ` datetime="${iso}"` : ''}>${esc(when)}</time>${chip(st)}</div><p>${fn(t)}</p></li>`).join('')}</ol>`)}
 ${sec('wr-faq', W.faqH, `<div class="faq">${W.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${fn(a)}</p></details>`).join('')}</div>`)}
-<section class="g-sec" id="wr-related"><h2>${esc(W.relatedH)}</h2><ul class="g-list">${related.map(([href, t]) => `<li><a href="${href}">${esc(t)}</a></li>`).join('')}</ul></section>
 ${sec('wr-log', W.logH, `<ol class="g-log">${WRP.log.map(x => `<li><time datetime="${x.date}">${esc(longDate(x.date, lang))}</time> ${esc(x[lang] || x.en)}</li>`).join('')}</ol>`)}
 <section class="fn"><h2>${esc(L.essaySources)}</h2><ol>${sources}</ol></section>
 </article>
@@ -2814,7 +2915,6 @@ function jbPage(lang) {
   const X = context2(lang), s0 = X.parse({});
   const toc = [['wr-calc', J.calcH], ['jb-next', J.nextH], ['jb-list', J.listH], ...J.items.map(it => [`jb-${it.id}`, it.name]), ['jb-local', J.localH], ['jb-scam', J.scamH], ['jb-dates', J.timelineH], ['jb-faq', J.faqH], ['jb-log', J.logH]];
   const sources = JB.sources.map(x => `<li id="fn-${x.n}"><a href="${esc(x.url)}" target="_blank" rel="noopener" dir="auto">${esc(x.label[lang] || x.label.en)}</a> <a class="fnback" href="#ref-${x.n}" aria-label="↩">↩</a></li>`).join('');
-  const related = [[`${wrpPath(lang)}?s=jb`, WRP[lang].short], ...J.related.map(([href, text]) => [`${urlPath(lang)}${href.slice(1)}`, text])];
   const items = J.items.map(it => {
     const m = meta(it.id), F = J.fieldL;
     const rows = [[F.amount, it.amount], [F.who, it.who], [F.when, it.when], [F.how, it.how]].map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${fn(v)}</dd></div>`).join('');
@@ -2837,6 +2937,7 @@ ${shareRow(lang, J.title, url, { compact: true, mk: k => `${url}?s=${k}` })}</he
 <section class="cx-res hh-res" id="wrRes">${X.result(s0)}</section>
 ${wrShare(lang, s0)}
 <p class="cx-idx"><a href="${wrpPath(lang)}?s=jb-calc">${esc(J.calcMore)} ${arrow}</a></p></section>
+${readNext(lang, ['wrp', 'japan-uniform-payment-vs-targeted', 'hh'], 'jb')}
 ${sec('jb-next', J.nextH, `<dl class="jb-dl">${J.next.map(([w, t, st]) => `<div><dt>${esc(w)}</dt><dd>${fn(t)}${chip(st)}</dd></div>`).join('')}</dl>`)}
 <section class="g-sum" aria-label="${esc(J.short)}">${J.lead.map(p => `<p>${fn(p)}</p>`).join('')}</section>
 <nav class="org-toc g-toc" aria-label="${esc(J.toc)}">${toc.map(([id, h]) => `<a href="#${id}">${esc(h)}</a>`).join('')}</nav>
@@ -2846,7 +2947,6 @@ ${sec('jb-local', J.localH, J.local.map(p => Array.isArray(p) ? `<ul class="g-li
 <section class="jb-scam" id="jb-scam"><h2>${esc(J.scamH)}</h2><ul>${J.scam.map(x => `<li>${fn(x)}</li>`).join('')}</ul></section>
 ${sec('jb-dates', J.timelineH, `<ol class="tl g-tl">${J.timeline.map(([iso, when, t, st]) => `<li class="tl-item"><div class="tl-when"><time${/^\d{4}(-\d\d(-\d\d)?)?$/.test(iso) ? ` datetime="${iso}"` : ''}>${esc(when)}</time>${chip(st)}</div><p>${fn(t)}</p></li>`).join('')}</ol>`)}
 ${sec('jb-faq', J.faqH, `<div class="faq">${J.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${fn(a)}</p></details>`).join('')}</div>`)}
-<section class="g-sec" id="jb-related"><h2>${esc(J.relatedH)}</h2><ul class="g-list">${related.map(([href, t]) => `<li><a href="${href}">${esc(t)}</a></li>`).join('')}</ul></section>
 ${sec('jb-log', J.logH, `<ol class="g-log">${JB.log.map(x => `<li><time datetime="${x.date}">${esc(longDate(x.date, lang))}</time> ${esc(x[lang] || x.en)}</li>`).join('')}</ol>`)}
 <section class="fn"><h2>${esc(L.essaySources)}</h2><ol>${sources}</ol></section>
 </article>
@@ -2893,6 +2993,7 @@ function calcPage(lang) {
 <p class="cx-idx"><a href="${calcIdxPath(lang)}">${esc(cfill(L.calcIdxLink, { n: CALC_WORLD.length }))}</a></p>
 <p class="cx-idx"><a href="${mapPath(lang)}">${esc(L.mapLink)}</a></p>
 <p class="cx-idx"><a href="${hhPath(lang)}?s=hh-calc">${esc(L.hhHome)}</a></p>
+<p class="cx-idx"><a href="${aidPath(lang)}?s=aid-calc">${esc(L.aid.homeP)}</a></p>
 <section class="cx-res" id="cxRes" aria-live="polite">${ini.result}</section>
 <section class="g-sec cx-note"><h2>${esc(L.calcNoteH)}</h2><p>${esc(L.calcNote)}</p><p>${more}</p></section>
 ${embedSection(lang, null)}
@@ -3842,6 +3943,7 @@ for (const lang of LANGS) {
   }
   { const wdir = path.join(OUT, lang === DEFAULT_LANG ? '' : lang, 'guides', WRP.id); fs.mkdirSync(wdir, { recursive: true }); fs.writeFileSync(path.join(wdir, 'index.html'), wrpPage(lang)); }
   { const jdir = path.join(OUT, lang === DEFAULT_LANG ? '' : lang, 'guides', JB.id); fs.mkdirSync(jdir, { recursive: true }); fs.writeFileSync(path.join(jdir, 'index.html'), jbPage(lang)); }
+  { const hdir = path.join(OUT, lang === DEFAULT_LANG ? '' : lang, 'ai'); fs.mkdirSync(hdir, { recursive: true }); fs.writeFileSync(path.join(hdir, 'index.html'), hubPage(lang)); }
   const qdir = path.join(OUT, lang === DEFAULT_LANG ? '' : lang, 'shindan');
   fs.mkdirSync(qdir, { recursive: true });
   fs.writeFileSync(path.join(qdir, 'index.html'), quizPage(lang));
@@ -3862,6 +3964,8 @@ for (const lang of LANGS) {
   fs.writeFileSync(path.join(cdir, 'map', 'index.html'), mapPage(lang));
   fs.mkdirSync(path.join(cdir, 'household'), { recursive: true });
   fs.writeFileSync(path.join(cdir, 'household', 'index.html'), hhPage(lang));
+  fs.mkdirSync(path.join(cdir, 'ai-dividend'), { recursive: true });
+  fs.writeFileSync(path.join(cdir, 'ai-dividend', 'index.html'), aidPage(lang));
   if (lang === DEFAULT_LANG) for (const l of LANGS) fs.writeFileSync(path.join(cdir, `app-${l}.js`), CALC_APP[l].js);
   const emdir = path.join(OUT, lang === DEFAULT_LANG ? '' : lang, 'embed');
   fs.mkdirSync(path.join(emdir, 'calc'), { recursive: true });
@@ -3908,6 +4012,16 @@ if (biaDrift) console.warn(biaDrift);
 if (payDrift) console.warn(payDrift);
 if (spDrift) console.warn(spDrift);
 if (atDrift) console.warn(atDrift);
+// ガイドが古くなっていないか（警告だけ。none の項目は「いまはない」という意味なので状態は比べない）: 更新日が7日より前、データファイルに更新日より新しい確認日がある、項目の状態がデータの状態と合わない
+{
+  const today = new Date().toISOString().slice(0, 10), DAY7 = 7 * 864e5;
+  for (const [name, G, facts] of [['WRP', WRP, WRF.facts], ['JB', JB, require('./data/japan-benefits-2026.json').facts]]) {
+    if (new Date(today) - new Date(G.updated) > DAY7) console.warn(`WARNING: ${name} (${G.id}) was last updated ${G.updated}, more than 7 days ago; check the news and update it`);
+    const last = facts.map(f => f.asOf).sort().pop();
+    if (last > G.updated) console.warn(`WARNING: ${name} (${G.id}): the data file was checked on ${last}, after the page's updated date ${G.updated}`);
+  }
+  for (const it of JB.items) { const st = require('./data/japan-benefits-2026.json').facts.filter(f => f.item === it.id).map(f => f.status); if (it.status !== 'none' && st.length && !st.includes(it.status)) console.warn(`WARNING: JB item ${it.id} is "${it.status}" but its facts are ${[...new Set(st)].join(', ')} in data/japan-benefits-2026.json`); }
+}
 { const w = wrpDrift(); if (w) console.warn(w); else console.log(`worker relief payment: the page carries every figure of data/worker-relief-2026.json in ${LANGS.length} languages`); }
 { const w = jbDrift(); if (w) console.warn(w); else console.log(`japan benefits: the page carries every figure of data/japan-benefits-2026.json in ${LANGS.length} languages`); }
 if (workDrift) console.warn(workDrift);
@@ -3949,6 +4063,8 @@ for (const l of LANGS) add(roles[l].body, Object.values(WRP[l].calc).join('') + 
 for (const l of LANGS) {
   for (const c of CALC_WORLD) add(roles[l].body, c.name[l] + c.cur[l] + ((c.inName && c.inName[l]) || '') + cfill(T[l].calcCtyLink, { country: c.name[l] }));
   // ₹ はサイトの本文フォントに無い（Google Fonts が 400 を返す）ので、端末のフォントに任せる
+  // 山分け計算機が JS で出す文と、結果カード・シェアの文の文字
+  add(roles[l].body, [...Object.values(T[l].aid).flat(), ...Object.keys(AID_CTX[l].presets).flatMap(k => aidCard(l, k)), '×%()¥$€'].join('').replace(/₹|\{\w+\}/g, ''));
   for (const k of CALC_CARDS[l]) add(roles[l].body, [k.total, k.formula, k.place, k.who, k.text, ...k.rows.flat()].join('').replace(/₹/g, ''));
 }
 // 本文フォントに字がない記号（Google Fonts が取れない）は、端末のフォントに任せる: Noto Sans Arabic に ₹ がない（ar の一覧・インドのページ）
@@ -4539,7 +4655,7 @@ ${LANGS.map(k => `    <xhtml:link rel="alternate" hreflang="${LANG_TAG[k]}" href
   </url>`).join('\n');
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${[sitemapUrls(abs), sitemapUrls(rankAbs), sitemapUrls(orgAbs), sitemapUrls(graveAbs), sitemapUrls(tlAbs), sitemapUrls(usAbs), sitemapUrls(biNewsAbs), sitemapUrls(ossAbs), sitemapUrls(badgeAbs), sitemapUrls(essaysAbs), sitemapUrls(aboutAbs), ...ESSAYS.map(e => sitemapUrls(l => essayAbs(l, e))), ...GUIDES.map(g => sitemapUrls(l => guideAbs(l, g))), sitemapUrls(wrpAbs), sitemapUrls(jbAbs), sitemapUrls(qzAbs), sitemapUrls(calcAbs), sitemapUrls(hhAbs), sitemapUrls(calcIdxAbs), sitemapUrls(mapAbs), sitemapUrls(embedAbs), sitemapUrls(dataAbs), ...CALC_WORLD.map(c => sitemapUrls(l => calcCtyAbs(l, c))), sitemapUrls(verifyIdxAbs), ...QUIZ.types.map(t => sitemapUrls(l => qzTypeAbs(l, t))), ...verifyPages.map(m => sitemapUrls(l => verifyAbs(l, m))), ...live.map(s => sitemapUrls(l => svcAbs(l, s)))].join('\n')}
+${[sitemapUrls(abs), sitemapUrls(rankAbs), sitemapUrls(orgAbs), sitemapUrls(graveAbs), sitemapUrls(tlAbs), sitemapUrls(usAbs), sitemapUrls(biNewsAbs), sitemapUrls(ossAbs), sitemapUrls(badgeAbs), sitemapUrls(essaysAbs), sitemapUrls(aboutAbs), ...ESSAYS.map(e => sitemapUrls(l => essayAbs(l, e))), ...GUIDES.map(g => sitemapUrls(l => guideAbs(l, g))), sitemapUrls(wrpAbs), sitemapUrls(jbAbs), sitemapUrls(hubAbs), sitemapUrls(qzAbs), sitemapUrls(calcAbs), sitemapUrls(hhAbs), sitemapUrls(aidAbs), sitemapUrls(calcIdxAbs), sitemapUrls(mapAbs), sitemapUrls(embedAbs), sitemapUrls(dataAbs), ...CALC_WORLD.map(c => sitemapUrls(l => calcCtyAbs(l, c))), sitemapUrls(verifyIdxAbs), ...QUIZ.types.map(t => sitemapUrls(l => qzTypeAbs(l, t))), ...verifyPages.map(m => sitemapUrls(l => verifyAbs(l, m))), ...live.map(s => sitemapUrls(l => svcAbs(l, s)))].join('\n')}
 </urlset>
 `);
 { const json = JSON.stringify(Object.fromEntries(Object.keys(lastmodNew).sort().map(k => [k, lastmodNew[k]])), null, 1) + '\n'; if (!fs.existsSync(LASTMOD_FILE) || fs.readFileSync(LASTMOD_FILE, 'utf8') !== json) fs.writeFileSync(LASTMOD_FILE, json); }
@@ -4600,6 +4716,8 @@ ${GUIDES.map(g => `- [${mdLink(g.en.title)}](${guideAbs(DEFAULT_LANG, g)}): ${md
 - [${md(T.en.shindanH1)}](${qzAbs(DEFAULT_LANG)}): ${md(T.en.shindanDesc)} Result types: ${QUIZ.types.map(t => `[${mdLink(t.name.en)}](${qzTypeAbs(DEFAULT_LANG, t)}) (${servicesFor(t, live).length} services)`).join(', ')}.
 - [${md(T.en.calcH1)}](${calcAbs(DEFAULT_LANG)}): ${md(T.en.calcDesc)} ${CALC_WORLD.length} countries and territories (${CALC.countries.map(c => `${c.name.en} (${c.id})`).join(', ')} with national figures; the rest from World Bank data). Inputs are reproducible from the URL: \`?c={country id}&w=all|adults|kids&m={monthly amount in local currency}\`. Each country also has its own page at \`/calc/{country id}/\` (e.g. ${calcCtyAbs(DEFAULT_LANG, CALC_WORLD.find(c => c.id === 'br'))}), and [all countries are compared](${calcIdxAbs(DEFAULT_LANG)}) by the yearly cost of paying everyone the World Bank's $3.00-a-day poverty line, as a share of GDP. Figures: ${Object.values(CALC.sources).map(x => `[${mdLink(x.en.split('. ')[0])}](${x.url}) (${x.year})`).join('; ')}.
 - [${md(T.en.hhH1)}](${hhAbs(DEFAULT_LANG)}): ${md(T.en.hhDesc)} For households in Japan, monthly, before any tax rise to fund it, with the assumptions of the essay [${mdLink(HH_ESSAY.title.en)}](${essayAbs(DEFAULT_LANG, HH_ESSAY)}) (child allowance under the FY2026 rules, pensions kept / only the basic pension replaced / replaced entirely, public assistance topping up or abolished, clawback from households earning ¥10 million or more). Inputs are reproducible from the URL: \`?a={adults}&u={of whom university-age children}&k={children 0-2}&c={children 3 to high-school age}&i={income band 0-${HOUSEHOLD.income.length - 1}: ${HOUSEHOLD.income.map(x => `¥${x / 100}m`).join(', ')}}&p={pension: 0 none, 1 one National Pension, 2 two, 3 model couple, 4 custom with pb= and pu=}&h=1&hs={monthly public assistance}&m={${HOUSEHOLD.amounts.join('|')}}\`, with optional assumptions \`sp=A|B|C\`, \`sh=A|B\`, \`sc=0|1\`, \`sk=0|1\`. The essay's five households: ${hhEssayRows('en').map((r, i) => { const X = HH_CTX.en, sm = X.summary(X.parse(HOUSEHOLD.check[i].q)); return `${md(r[0])}: ${md(X.sgn(sm.r.net))} a month by default (${md(sm.g.min === sm.g.max ? X.sgn(sm.g.min) : X.rangeText(sm.g))})`; }).join('; ')}.
+- [${md(HUB.TEXT.en.title)}](${hubAbs(DEFAULT_LANG)}): ${md(HUB.TEXT.en.desc)} Last updated ${HUB.UPDATED}.
+- [${md(T.en.aid.h1)}](${aidAbs(DEFAULT_LANG)}): ${md(T.en.aid.desc)} Inputs are reproducible from the URL: \`?w=world|{country id}&b=p|t&p={share paid out, 1-100}&g=1|2|5|10|100\` (\`b=p\`: profits, \`g\`: a hypothetical multiple; \`b=t\`: 8 quintillion AI tokens at list price, with \`x=0..3\` for the model). Company figures are in [ai-profits-2026.json](${SITE_URL}/ai-profits-2026.json).
 - [${md(T.en.mapH1)}](${mapAbs(DEFAULT_LANG)}): ${md(cfill(T.en.mapDesc, { n: CALC_WORLD.length }))} Bands by cost as a share of central government tax revenue: ${MAP_COUNTS.slice(0, 5).map((k, b) => `${md(T.en['mapBin' + b])}: ${k}`).join('; ')}; no recent data: ${MAP_COUNTS[5]}.
 
 ## Open-source projects

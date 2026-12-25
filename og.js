@@ -9,6 +9,7 @@
 //   src/og/calc/{lang}/{国}-{all|adults|kids}-{金額}.jpg   BI計算機の結果カード（国 × 配る相手 × プリセット金額。src/worker.js が差し替える）
 //   src/og/news/{lang}/index.jpg   ベーシックインカム・ニュース（題・説明・最新の週の更新日と国）
 //   src/og/pilots/{lang}/us.jpg    アメリカの保証所得パイロットの一覧（題・説明・件数・州の数・評価のある件数）
+//   src/og/aid/{lang}/{world|us|jp|tokens}.jpg   AIの利益の山分け計算機（結果のカード。world は入口のページにも使う）
 //   src/og/hh/{lang}/index.jpg, {big-gain|gain|even|loss|big-loss}.jpg   わが家のBI計算機（入口と、結果の区分ごとのカード。src/worker.js が ?r= で差し替える）
 //   src/og/rank/{lang}/index.jpg   換金しやすさランキング（題と、いちばん上のグループの上位5つ）
 //   src/static/apple-touch-icon.png, favicon.ico, favicon-32.png   src/static/favicon.svg から
@@ -384,6 +385,19 @@ function hhBucketHtml(lang, b, k) {
     .replace('</style>', `.hhc-lead{letter-spacing:0;font-size:34px;color:#EEF1FF}.hhc-b{font-family:"${BODY[lang]}",sans-serif;font-weight:700;line-height:1.2;color:${neg ? '#FF8A7A' : b === 'even' ? '#EEF1FF' : '#FFD66B'};word-break:auto-phrase;text-wrap:balance}.hhc-s{-webkit-line-clamp:2;color:#C9D0EE}.chips .site{font-size:26px;color:#FFD66B}</style>`);
 }
 
+// AIの利益の山分け計算機の結果カード（文字は build.js が書く src/ai-dividend-cards.json）
+const AID_CARDS = JSON.parse(fs.readFileSync(path.join(__dirname, 'src/ai-dividend-cards.json'), 'utf8'));
+function aidHtml(lang, k) {
+  const [, , lead, main, sub] = AID_CARDS[lang][k].map(t => t.replace(/\u00a0/g, ' ')), A = T[lang].aid;
+  return frame(lang, 'essay', `<div class="mid">
+<p class="lbl hhc-lead">${esc(lead)}</p>
+<p class="hhc-b" data-fit="${lang === 'ar' || lang === 'hi' ? '104,44,170' : '122,46,180'}"><bdi>${esc(main)}</bdi></p>
+<p class="desc hhc-s" data-fit="32,22,100">${esc(sub)}</p>
+</div>
+<div class="chips"><span>${esc(A.short)}</span><span class="site">${esc(A.yours)}</span></div>`)
+    .replace('</style>', `.hhc-lead{letter-spacing:0;font-size:36px;color:#EEF1FF}.hhc-b{font-family:"${BODY[lang]}",sans-serif;font-weight:700;line-height:1.2;color:#FFD66B;word-break:auto-phrase;text-wrap:balance}.hhc-s{-webkit-line-clamp:2;color:#C9D0EE}.chips .site{font-size:26px;color:#FFD66B}</style>`);
+}
+
 // ---- Chrome（DevTools プロトコル）を1回だけ起動して全部撮る
 async function launch() {
   const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'og-prof-'));
@@ -470,6 +484,8 @@ for (const lang of ONLY) {
   { const html = newsHtml(lang), rel = `news/${lang}/index.jpg`, key = hash(html); if (fresh(rel, key)) kept++; else todo.push({ rel, key, mk: () => html, format: 'jpeg' }); }
   { const html = usPilotsHtml(lang), rel = `pilots/${lang}/us.jpg`, key = hash(html); if (fresh(rel, key)) kept++; else todo.push({ rel, key, mk: () => html, format: 'jpeg' }); }
   for (const [rel, html] of [[`hh/${lang}/index.jpg`, hhIndexHtml(lang)], ...HH_BUCKETS.map(([b, k]) => [`hh/${lang}/${b}.jpg`, hhBucketHtml(lang, b, k)])]) { const key = hash(html); if (fresh(rel, key)) kept++; else todo.push({ rel, key, mk: () => html, format: 'jpeg' }); }
+  { const H = require('./src/ai-hub.js').TEXT[lang], html = essayHtml({ title: { [lang]: H.title }, desc: { [lang]: H.desc } }, lang).replace(`>${esc(T[lang].ebEssay)}</p>`, `>${esc(H.eb)}</p>`), rel = `hub/${lang}/ai.jpg`, key = hash(html); if (fresh(rel, key)) kept++; else todo.push({ rel, key, mk: () => html, format: 'jpeg' }); }
+  for (const k of Object.keys(AID_CARDS[lang])) { const html = aidHtml(lang, k), rel = `aid/${lang}/${k}.jpg`, key = hash(html); if (fresh(rel, key)) kept++; else todo.push({ rel, key, mk: () => html, format: 'jpeg' }); }
   { const html = rankHtml(lang), rel = `rank/${lang}/index.jpg`, key = hash(html); if (fresh(rel, key)) kept++; else todo.push({ rel, key, mk: () => html, format: 'jpeg' }); }
   { const html = calcHtml(lang), rel = `calc/${lang}/index.jpg`, key = hash(html); if (fresh(rel, key)) kept++; else todo.push({ rel, key, mk: () => html, format: 'jpeg' }); }
   { const html = mapHtml(lang, T[lang].calcTitle, T[lang].mapH1), rel = `calc/${lang}/map.jpg`, key = hash(html); if (fresh(rel, key)) kept++; else todo.push({ rel, key, mk: () => html, format: 'jpeg' }); }

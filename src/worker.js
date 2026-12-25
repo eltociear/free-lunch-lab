@@ -7,6 +7,7 @@
 import CARDS from './calc-cards.json';
 import QZ_CARDS from './shindan-cards.json';
 import HH_CARDS from './household-cards.json';
+import AID_CARDS from './ai-dividend-cards.json';
 const LANGS = new Set(['ja', 'zh', 'hi', 'es', 'de', 'ar']);
 const BOT = /bot|crawl|spider|slurp|preview|fetch|monitor|headless|lighthouse|curl|wget|python|httpclient|java\/|go-http|node/i;
 
@@ -44,7 +45,7 @@ export default {
       }
     } catch {}
     if (EMBED_PATH.test(url.pathname)) return framable(res);
-    return calcCard(request, url, res) || shindanCard(request, url, res) || householdCard(request, url, res) || res;
+    return calcCard(request, url, res) || shindanCard(request, url, res) || householdCard(request, url, res) || aidCard(request, url, res) || res;
   },
 };
 
@@ -136,6 +137,17 @@ function householdCard(request, url, res) {
   const hit = Object.prototype.hasOwnProperty.call(HH_CARDS[lang] || {}, id) ? HH_CARDS[lang][id] : null;
   if (!hit) return res;
   return swapMeta(res, `${SITE}/og/hh/${lang}/${id}.jpg`, hit[0], hit[1]);
+}
+
+// AIの利益の山分け計算機のシェア: /calc/ai-dividend/?…&r={world|us|jp|tokens} なら、その結果のカード（/og/aid/{lang}/{r}.jpg）に差し替える
+const AID_PATH = /^\/(?:(ja|zh|hi|es|de|ar)\/)?calc\/ai-dividend\/$/;
+function aidCard(request, url, res) {
+  const m = request.method === 'GET' && res.status === 200 && url.search ? url.pathname.match(AID_PATH) : null;
+  if (!m) return null;
+  const lang = m[1] || 'en', id = url.searchParams.get('r') || '';
+  const hit = Object.prototype.hasOwnProperty.call(AID_CARDS[lang] || {}, id) ? AID_CARDS[lang][id] : null;
+  if (!hit) return res;
+  return swapMeta(res, `${SITE}/og/aid/${lang}/${id}.jpg`, hit[0], hit[1]);
 }
 
 function swapMeta(res, image, title, desc) {

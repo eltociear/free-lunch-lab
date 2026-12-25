@@ -2939,6 +2939,16 @@ module.exports = {
   "NEWS": [
     {
       "date": "2026-12-25",
+      "ja": "「AIの利益をみんなで分けたら、あなたはいくら？」計算機と、「AIとベーシックインカム」のまとめページを追加しました。",
+      "en": "Added a calculator that shares AI companies’ profits among everyone, and a page on AI and basic income.",
+      "zh": "新增“把AI的利润分给所有人”计算器和“AI与基本收入”专题页。",
+      "hi": "एआई कंपनियों का मुनाफ़ा सबमें बाँटने वाला कैलकुलेटर और “एआई और बेसिक इनकम” पेज जोड़ा।",
+      "es": "Nueva calculadora que reparte los beneficios de las empresas de IA entre todos, y una página sobre IA y renta básica.",
+      "de": "Neu: ein Rechner, der die Gewinne von KI-Firmen auf alle verteilt, und eine Seite über KI und Grundeinkommen.",
+      "ar": "أضفنا حاسبة توزع أرباح شركات الذكاء الاصطناعي على الجميع، وصفحة عن الذكاء الاصطناعي والدخل الأساسي."
+    },
+    {
+      "date": "2026-12-25",
       "ja": "エッセイ「現金の代わりに1人1兆AIトークン？」とそのデータ、12月のベーシックインカムのニュース3週分を追加しました。",
       "en": "Added an essay on “a trillion AI tokens for everyone” with its data, and three weeks of December basic income news.",
       "zh": "新增文章“每人1万亿AI代币？”及其数据，并补充12月三周的基本收入新闻。",
@@ -5420,8 +5430,8 @@ module.exports = {
       "title": "不労所得研究所",
       "region": "地域",
       "filterLabel": "カテゴリで絞り込む",
-      "metaDesc": "存在するだけでお金がもらえる、ベーシックインカム型のアプリやプロジェクト（Ğ1、Circles、Gradido、Idena など）の一覧。リスクや換金のしやすさもあわせて紹介。一部は紹介リンクです。",
-      "homeTitle": "寝てるだけでもらえるアプリとベーシックインカム",
+      "metaDesc": "国の給付金がいつ・いくらかの最新まとめ、わが家や211の国・地域のベーシックインカム計算機、登録するだけでお金やトークンがもらえるアプリの一覧。出典とリスクつき。一部は紹介リンクです。",
+      "homeTitle": "給付金はいつ？・ベーシックインカム計算機・もらえるアプリ",
       "essaysDesc": "ベーシックインカムとお金の配り方をめぐるエッセイ。AIエージェントとベーシックインカム、ユニバーサルハイインカム、「使えば株主」のカブアンド、タイの1万バーツなどを、出典つきで考えます。",
       "navLabel": "セクション",
       "langLabel": "言語",
@@ -6072,8 +6082,77 @@ module.exports = {
       "homeNow": {
         "label": "いまの話題",
         "wrp": "2027年度の支援金は最大2万7,000円。あなたはいくら？",
-        "essay": "AIトークンを「1人1兆」配る案、計算すると10億だった"
-      }
+        "essay": "AIトークンを「1人1兆」配る案、計算すると10億だった",
+        "ai": "AI関連9社の利益をみんなで分けたら、あなたはいくら？"
+      },
+      "aid": {
+        "short": "AIの利益の山分け計算機",
+        "h1": "AIの利益をみんなで分けたら、あなたはいくら？",
+        "desc": "NVIDIAやMicrosoftなどAI関連9社の直近1年の利益を、世界の全員、日本、アメリカなど211の国・地域で等しく分けると、1人月いくら？ 配る割合を動かして計算し、ベーシックインカムの基準額とくらべられます。数字は会社の決算から。",
+        "ans": "AI関連9社の直近4四半期の純利益は、合わせて{net}です。全部を世界の全員で等しく分けると、1人あたり月{wm}（年{wy}）。1日3ドルの貧困ラインを全員に配る費用の{wp}で、暮らせる額には届きません。",
+        "whoL": "だれで分ける？",
+        "world": "世界の全員",
+        "other": "ほかの国・地域を選ぶ",
+        "basisL": "何を分ける？",
+        "bProfit": "AI関連{n}社の利益",
+        "bTok": "AIトークン800京",
+        "pctL": "配る割合",
+        "growL": "利益が何倍になったら？",
+        "hypo": "仮定",
+        "now": "いまの利益",
+        "growN": "予測ではありません。倍率を変えると金額がどう動くかを見るためのものです。",
+        "modelL": "どのモデルの定価で？（出力100万トークンの値段）",
+        "modelN": "サム・アルトマンがポッドキャストで挙げた、世界の全員で分ける年800京トークンという仮の数字です。発言の80億人ではなく、いまの人口82.2億人で割ります。",
+        "resEb": "{who}で分けると、1人あたり",
+        "hypoRes": "仮定：利益がいまの{g}倍",
+        "month": "月{n}",
+        "year": "年{n}",
+        "fProfit": "{t}（9社の純利益、直近4四半期）{g} × {p}% ÷ {n}人",
+        "fTok": "1人あたり年{t}トークン × {m}の定価（100万あたり{pr}）",
+        "refCty": "くらべる額：この計算機の基準の月額 {n}（サイトが置いた目安で、国の案ではありません）",
+        "refWorld": "くらべる額：1日3ドルの貧困ラインを世界の全員に配るときの平均、1人月{n}",
+        "under": "その{p}。届くには{x}倍が必要です",
+        "over": "その{x}倍にあたります",
+        "warnTok": "定価は買うときの値段です。個人がトークンを売る市場は見当たらず、この額の現金になるわけではありません。",
+        "warnCty": "9社のうち8社はアメリカ、1社は台湾の会社です。{who}だけで全部を分けるのは、大きさをつかむための仮の計算です。",
+        "shareProfit": "AI関連{n}社の利益の{p}%を「{who}」で等しく分けると、1人あたり月{m}（年{y}）。",
+        "shareGrow": "【仮定】AI関連{n}社の利益が{g}倍になり、その{p}%を「{who}」で分けると、1人あたり月{m}（年{y}）。",
+        "shareTok": "アルトマンの「AIトークンを全員に」案の{p}%を「{who}」で分けると、定価で1人あたり月{m}分。ただし現金ではありません。",
+        "shareH": "この結果をシェア",
+        "tabH": "全部を分けると、1人いくら？",
+        "tab": "分ける人 | 人数 | 1人あたり月 | 1人あたり年",
+        "noteH": "この計算の前提",
+        "notes": [
+          "9社はNVIDIA、Microsoft、Alphabet、Amazon、Meta、Apple、Broadcom、Oracle、TSMCです。純利益は税引き後で、2026年11月までに発表された直近4四半期の合計です。",
+          "利益の全部がAIから出たものではありません。Appleの利益のほとんど、Amazonの通販、Metaの広告なども含みます。OpenAIやAnthropicなど、赤字のAI企業は入れていません。",
+          "AI企業の株の値上がりによる帳簿上の利益も含みます。それを除くと、合計はおよそ{ex}です。",
+          "利益の多くは設備投資などに使われています。全部を配れば投資や株主への配当はできません。配る制度が決まった国はありません。",
+          "子どもを含む全員で割り、事務費は入れていません。円などへの換算は世界銀行の2025年の平均レートで、いまの相場とは違います。"
+        ],
+        "srcH": "数字の出典",
+        "srcs": [
+          "9社の決算（会社ごとの出典つきデータ）",
+          "世界の人口（世界銀行、2025年）",
+          "トークンの量と定価（出典つきデータ）",
+          "国ごとの人口・為替・基準額（国の計算機）"
+        ],
+        "moreH": "もっと読む",
+        "ogEb": "計算してみた",
+        "og": [
+          "{who}で全部を分けると",
+          "1人 月{m}",
+          "AI関連{n}社の直近1年の利益を等しく分けた場合"
+        ],
+        "ogT": [
+          "1人1兆ではなく10億トークン",
+          "定価で月{m}分",
+          "現金ではなく、売る市場もありません"
+        ],
+        "yours": "あなたの条件で計算 →",
+        "homeP": "AI関連9社の利益をみんなで分けたら、あなたはいくら？",
+        "same": "ほぼ同じ額です"
+      },
+      "rnH": "次に読む"
     },
     "en": {
       "brand": "Free Lunch <span>Lab</span>",
@@ -6156,8 +6235,8 @@ module.exports = {
       "title": "Free Lunch Lab",
       "region": "Region",
       "filterLabel": "Filter by category",
-      "metaDesc": "Apps and projects that pay you just for existing, basic-income style, like Ğ1, Circles, Gradido and Idena. Risks and cash-out noted. Some referral links.",
-      "homeTitle": "Apps That Pay You While You Sleep & Basic Income",
+      "metaDesc": "Basic income calculators for 211 countries and territories, sourced news and essays, and apps that pay you for signing up, risks noted. Some referral links.",
+      "homeTitle": "Basic Income Calculators, News & Apps That Pay You",
       "essaysDesc": "Essays on basic income and handing out money: AI agents and UBI, universal high income, use-to-own and KABU&, Thailand’s 10,000 baht and more, with sources.",
       "navLabel": "Sections",
       "langLabel": "Language",
@@ -6808,8 +6887,77 @@ module.exports = {
       "homeNow": {
         "label": "Right now",
         "essay": "A trillion AI tokens for everyone? The math says a billion",
-        "wrp": "Japan’s 2027 support payment: up to ¥27,000, by income"
-      }
+        "wrp": "Japan’s 2027 support payment: up to ¥27,000, by income",
+        "ai": "If AI profits were shared with everyone, how much would you get?"
+      },
+      "aid": {
+        "short": "AI dividend calculator",
+        "h1": "If AI profits were shared with everyone, how much would you get?",
+        "desc": "Split the latest year of profits at nine AI-related companies, from NVIDIA to Microsoft, among everyone on Earth, Americans, or any of 211 countries and territories. Set the share paid out and compare the result with a basic income. Figures come from company reports.",
+        "ans": "Nine AI-related companies made {net} in net income over their latest four quarters. Shared equally with everyone on Earth, all of it comes to {wm} a month each ({wy} a year). That is {wp} of the cost of paying everyone the $3-a-day poverty line, so not enough to live on.",
+        "whoL": "Who shares it?",
+        "world": "Everyone on Earth",
+        "other": "Pick another country or territory",
+        "basisL": "What is shared?",
+        "bProfit": "Profits of {n} AI-related companies",
+        "bTok": "8 quintillion AI tokens",
+        "pctL": "Share paid out",
+        "growL": "What if profits grew?",
+        "hypo": "Hypothetical",
+        "now": "Today’s profits",
+        "growN": "Not a forecast. It only shows how the amount moves with the multiple.",
+        "modelL": "At which model’s list price? (per 1 million output tokens)",
+        "modelN": "The 8 quintillion tokens a year for everyone is a made-up figure Sam Altman used on a podcast. We divide by today’s 8.22 billion people, not the 8 billion in the podcast.",
+        "resEb": "Shared by: {who}. Each person gets",
+        "hypoRes": "Hypothetical: profits {g} times today’s",
+        "month": "{n} a month",
+        "year": "{n} a year",
+        "fProfit": "{t} (net income of the nine companies, latest four quarters){g} × {p}% ÷ {n} people",
+        "fTok": "{t} tokens each a year at the list price of {m} ({pr} per million)",
+        "refCty": "Compared with this calculator’s reference amount: {n} a month (our yardstick, not a government plan)",
+        "refWorld": "Compared with paying everyone on Earth the $3-a-day poverty line: {n} a month each on average",
+        "under": "That is {p} of it. Reaching it would take {x} times as much",
+        "over": "That is {x} times as much",
+        "warnTok": "List price is what you pay to buy. We found no market where individuals sell tokens, so this is not cash in hand.",
+        "warnCty": "Eight of the nine companies are American and one is Taiwanese. Giving everything to one place ({who}) is only a way to see the scale.",
+        "shareProfit": "Share {p}% of the profits of {n} AI-related companies equally ({who}) and each person gets {m} a month, {y} a year.",
+        "shareGrow": "Hypothetical: if the profits of {n} AI-related companies grew {g} times and {p}% were shared ({who}), each person would get {m} a month, {y} a year.",
+        "shareTok": "Share {p}% of Altman’s “AI tokens for everyone” ({who}) and each person gets tokens worth {m} a month at list price. It is not cash.",
+        "shareH": "Share this result",
+        "tabH": "All of it shared out: how much each?",
+        "tab": "Shared by | People | Each per month | Each per year",
+        "noteH": "What this assumes",
+        "notes": [
+          "The nine companies are NVIDIA, Microsoft, Alphabet, Amazon, Meta, Apple, Broadcom, Oracle and TSMC. Net income is after tax, summed over the latest four quarters reported by November 2026.",
+          "Not all of this profit comes from AI. It includes nearly all of Apple’s business, Amazon’s stores and Meta’s ads. AI companies that lose money, such as OpenAI and Anthropic, are not included.",
+          "It also includes paper gains on stakes in AI companies. Without them the total is roughly {ex}.",
+          "Much of the profit is already spent on data centers and equipment. Paying all of it out would leave nothing for investment or shareholders. No country has decided to do this.",
+          "Everyone counts, children included, and running costs are left out. Currencies use World Bank average rates for 2025, not today’s rate."
+        ],
+        "srcH": "Sources for the figures",
+        "srcs": [
+          "Results of the nine companies (data with a source for each)",
+          "World population (World Bank, 2025)",
+          "Token amounts and list prices (data with sources)",
+          "Population, exchange rate and reference amount by country (country calculators)"
+        ],
+        "moreH": "Read more",
+        "ogEb": "We did the math",
+        "og": [
+          "All of it shared by: {who}",
+          "{m} a month each",
+          "The latest year of profits at {n} AI-related companies, split equally"
+        ],
+        "ogT": [
+          "A billion tokens each, not a trillion",
+          "{m} a month at list price",
+          "Not cash, and no market to sell them"
+        ],
+        "yours": "Try your own →",
+        "homeP": "If AI profits were shared with everyone, how much would you get?",
+        "same": "That is about the same amount"
+      },
+      "rnH": "Read next"
     },
     "hi": {
       "brand": "Free Lunch <span>Lab</span>",
@@ -7544,8 +7692,77 @@ module.exports = {
       "homeNow": {
         "label": "अभी की बात",
         "essay": "सबको 1 ट्रिलियन एआई टोकन? हिसाब कहता है 1 अरब",
-        "wrp": "जापान का 2027 का सहायता भुगतान: आय के हिसाब से 27,000 येन तक"
-      }
+        "wrp": "जापान का 2027 का सहायता भुगतान: आय के हिसाब से 27,000 येन तक",
+        "ai": "एआई का मुनाफ़ा सबमें बँटे, तो आपको कितना मिलेगा?"
+      },
+      "aid": {
+        "short": "एआई मुनाफ़ा बँटवारा कैलकुलेटर",
+        "h1": "एआई का मुनाफ़ा सबमें बँटे, तो आपको कितना मिलेगा?",
+        "desc": "NVIDIA और Microsoft जैसी 9 एआई से जुड़ी कंपनियों का पिछले एक साल का मुनाफ़ा दुनिया के हर व्यक्ति, भारत या 211 देशों और इलाक़ों में से किसी एक में बराबर बाँटें, तो हर महीने कितना? बाँटने का हिस्सा बदलें और बेसिक इनकम से तुलना करें। आँकड़े कंपनियों की रिपोर्ट से।",
+        "ans": "एआई से जुड़ी 9 कंपनियों का पिछली चार तिमाहियों का शुद्ध मुनाफ़ा कुल {net} है। पूरा का पूरा दुनिया के हर व्यक्ति में बराबर बाँटें, तो हर एक को महीने में {wm} मिलते हैं (साल में {wy})। यह सबको $3 रोज़ की ग़रीबी रेखा देने के ख़र्च का {wp} है, यानी गुज़ारे लायक़ नहीं।",
+        "whoL": "किनमें बँटे?",
+        "world": "दुनिया के सब लोग",
+        "other": "कोई और देश या इलाक़ा चुनें",
+        "basisL": "क्या बँटे?",
+        "bProfit": "एआई से जुड़ी {n} कंपनियों का मुनाफ़ा",
+        "bTok": "8 क्विंटिलियन एआई टोकन",
+        "pctL": "कितना हिस्सा बँटे",
+        "growL": "अगर मुनाफ़ा बढ़ जाए तो?",
+        "hypo": "काल्पनिक",
+        "now": "आज का मुनाफ़ा",
+        "growN": "यह अनुमान नहीं है। सिर्फ़ दिखाता है कि गुना बदलने पर रक़म कैसे बदलती है।",
+        "modelL": "किस मॉडल की सूची क़ीमत पर? (10 लाख आउटपुट टोकन)",
+        "modelN": "सबके लिए साल में 8 क्विंटिलियन टोकन एक मन से बनाई संख्या है, जो सैम ऑल्टमैन ने पॉडकास्ट में कही थी। यहाँ पॉडकास्ट के 8 अरब की जगह आज की 8.22 अरब आबादी से भाग दिया गया है।",
+        "resEb": "किनमें बँटा: {who}। हर व्यक्ति को",
+        "hypoRes": "काल्पनिक: मुनाफ़ा आज का {g} गुना",
+        "month": "हर महीने {n}",
+        "year": "हर साल {n}",
+        "fProfit": "{t} (9 कंपनियों का शुद्ध मुनाफ़ा, पिछली चार तिमाहियाँ){g} × {p}% ÷ {n} लोग",
+        "fTok": "हर व्यक्ति को साल में {t} टोकन × {m} की सूची क़ीमत (10 लाख पर {pr})",
+        "refCty": "तुलना: इस कैलकुलेटर की संदर्भ रक़म, {n} महीना (हमारा पैमाना, सरकारी योजना नहीं)",
+        "refWorld": "तुलना: दुनिया में सबको $3 रोज़ की ग़रीबी रेखा देने पर औसतन {n} महीना प्रति व्यक्ति",
+        "under": "यह उसका {p} है। वहाँ पहुँचने के लिए {x} गुना चाहिए",
+        "over": "यह उसका {x} गुना है",
+        "warnTok": "सूची क़ीमत ख़रीदने की क़ीमत है। हमें ऐसा बाज़ार नहीं मिला जहाँ आम लोग टोकन बेचते हों, इसलिए यह हाथ में आया नकद नहीं है।",
+        "warnCty": "9 में से 8 कंपनियाँ अमेरिकी हैं और 1 ताइवान की। पूरा मुनाफ़ा सिर्फ़ एक जगह ({who}) में बाँटना बस पैमाना समझने का काल्पनिक हिसाब है।",
+        "shareProfit": "एआई से जुड़ी {n} कंपनियों के मुनाफ़े का {p}% बराबर बँटे ({who}), तो हर व्यक्ति को महीने में {m}, साल में {y}।",
+        "shareGrow": "काल्पनिक: एआई से जुड़ी {n} कंपनियों का मुनाफ़ा {g} गुना हो और {p}% बँटे ({who}), तो हर व्यक्ति को महीने में {m}, साल में {y}।",
+        "shareTok": "ऑल्टमैन के “सबको एआई टोकन” वाले ख़याल का {p}% बँटे ({who}), तो सूची क़ीमत पर हर व्यक्ति को महीने में {m} के टोकन। पर यह नकद नहीं है।",
+        "shareH": "यह नतीजा शेयर करें",
+        "tabH": "पूरा मुनाफ़ा बँटे, तो हर एक को कितना?",
+        "tab": "किनमें बँटा | लोग | हर महीने | हर साल",
+        "noteH": "यह हिसाब क्या मानकर चलता है",
+        "notes": [
+          "9 कंपनियाँ: NVIDIA, Microsoft, Alphabet, Amazon, Meta, Apple, Broadcom, Oracle और TSMC। शुद्ध मुनाफ़ा टैक्स के बाद का है, नवंबर 2026 तक घोषित पिछली चार तिमाहियों का जोड़।",
+          "यह सारा मुनाफ़ा एआई से नहीं आया। इसमें Apple का लगभग पूरा कारोबार, Amazon की दुकान और Meta के विज्ञापन भी हैं। OpenAI और Anthropic जैसी घाटे वाली एआई कंपनियाँ शामिल नहीं हैं।",
+          "इसमें एआई कंपनियों की हिस्सेदारी पर काग़ज़ी मुनाफ़ा भी है। उसे हटाएँ तो कुल लगभग {ex} है।",
+          "ज़्यादातर मुनाफ़ा पहले ही डेटा सेंटर और मशीनों पर ख़र्च हो रहा है। सब बाँट दें तो निवेश या शेयरधारकों के लिए कुछ नहीं बचेगा। किसी देश ने ऐसा तय नहीं किया है।",
+          "बच्चों समेत सबको गिना गया है और चलाने का ख़र्च शामिल नहीं है। मुद्रा विश्व बैंक की 2025 की औसत दर से बदली गई है, आज की दर से नहीं।"
+        ],
+        "srcH": "आँकड़ों के स्रोत",
+        "srcs": [
+          "9 कंपनियों के नतीजे (हर एक के स्रोत वाला डेटा)",
+          "दुनिया की आबादी (विश्व बैंक, 2025)",
+          "टोकन की मात्रा और सूची क़ीमत (स्रोत वाला डेटा)",
+          "देशवार आबादी, विनिमय दर और संदर्भ रक़म (देशों के कैलकुलेटर)"
+        ],
+        "moreH": "और पढ़ें",
+        "ogEb": "हमने हिसाब लगाया",
+        "og": [
+          "पूरा बँटे: {who}",
+          "हर महीने {m}",
+          "एआई से जुड़ी {n} कंपनियों का पिछले साल का मुनाफ़ा, बराबर बाँटकर"
+        ],
+        "ogT": [
+          "हर एक को 1 अरब टोकन, 1 ट्रिलियन नहीं",
+          "सूची क़ीमत पर महीने में {m}",
+          "नकद नहीं, और बेचने का बाज़ार भी नहीं"
+        ],
+        "yours": "अपना हिसाब लगाएँ →",
+        "homeP": "एआई का मुनाफ़ा सबमें बँटे, तो आपको कितना मिलेगा?",
+        "same": "दोनों लगभग बराबर हैं"
+      },
+      "rnH": "आगे पढ़ें"
     },
     "zh": {
       "brand": "Free Lunch <span>Lab</span>",
@@ -8282,8 +8499,77 @@ module.exports = {
       "homeNow": {
         "label": "最新话题",
         "essay": "给每人发1万亿AI代币？算下来是10亿",
-        "wrp": "日本2027财年的支援金：最多2.7万日元，看收入"
-      }
+        "wrp": "日本2027财年的支援金：最多2.7万日元，看收入",
+        "ai": "如果把AI的利润分给所有人，你能拿到多少？"
+      },
+      "aid": {
+        "short": "AI利润分配计算器",
+        "h1": "如果把AI的利润分给所有人，你能拿到多少？",
+        "desc": "把英伟达、微软等9家AI相关公司最近一年的利润，平均分给全世界所有人、美国人或211个国家和地区中的任意一个，每人每月是多少？可调整分配比例，并与基本收入的参考金额比较。数字来自公司财报。",
+        "ans": "9家AI相关公司最近四个季度的净利润合计{net}。全部平均分给全世界所有人，每人每月{wm}（每年{wy}），相当于向所有人发放每天3美元贫困线费用的{wp}，不够维持生活。",
+        "whoL": "由谁来分？",
+        "world": "全世界所有人",
+        "other": "选择其他国家或地区",
+        "basisL": "分什么？",
+        "bProfit": "{n}家AI相关公司的利润",
+        "bTok": "800亿亿个AI代币",
+        "pctL": "分配比例",
+        "growL": "如果利润增长呢？",
+        "hypo": "假设",
+        "now": "现在的利润",
+        "growN": "这不是预测，只用来观察倍数变化时金额如何变动。",
+        "modelL": "按哪个模型的标价？（每100万个输出代币）",
+        "modelN": "每年800亿亿个代币分给所有人，是萨姆·奥尔特曼在播客中随口编的数字。这里按现在的82.2亿人计算，而不是播客中的80亿人。",
+        "resEb": "由{who}平分，每人",
+        "hypoRes": "假设：利润是现在的{g}倍",
+        "month": "每月{n}",
+        "year": "每年{n}",
+        "fProfit": "{t}（9家公司最近四个季度的净利润）{g} × {p}% ÷ {n}人",
+        "fTok": "每人每年{t}个代币 × {m}的标价（每100万个{pr}）",
+        "refCty": "对比：本计算器的参考月额{n}（本站设定的尺度，并非政府方案）",
+        "refWorld": "对比：向全世界所有人发放每天3美元贫困线，平均每人每月{n}",
+        "under": "相当于它的{p}，要达到需要{x}倍",
+        "over": "相当于它的{x}倍",
+        "warnTok": "标价是购买时的价格。我们没有找到个人出售代币的市场，这并不是到手的现金。",
+        "warnCty": "9家公司中8家是美国公司，1家是台湾公司。只由{who}来分全部利润，仅是为了感受规模的假设计算。",
+        "shareProfit": "把{n}家AI相关公司利润的{p}%由“{who}”平分，每人每月{m}（每年{y}）。",
+        "shareGrow": "【假设】{n}家AI相关公司的利润增至{g}倍，把其中{p}%由“{who}”平分，每人每月{m}（每年{y}）。",
+        "shareTok": "把奥尔特曼“人人有AI代币”设想的{p}%由“{who}”平分，按标价每人每月值{m}。但这不是现金。",
+        "shareH": "分享这个结果",
+        "tabH": "全部分掉，每人多少？",
+        "tab": "由谁平分 | 人数 | 每人每月 | 每人每年",
+        "noteH": "计算的前提",
+        "notes": [
+          "9家公司是英伟达、微软、Alphabet、亚马逊、Meta、苹果、博通、甲骨文和台积电。净利润为税后，是截至2026年11月已公布的最近四个季度之和。",
+          "这些利润并非全部来自AI，其中包括苹果的几乎全部业务、亚马逊的零售和Meta的广告。OpenAI、Anthropic等亏损的AI公司没有计入。",
+          "其中也包括持有AI公司股份的账面收益。扣除后合计约为{ex}。",
+          "大部分利润已经用于数据中心等投资。全部分掉，就没有钱用于投资或回报股东。没有任何国家决定这样做。",
+          "按包括儿童在内的所有人计算，不含行政费用。汇率采用世界银行2025年平均值，与当前汇率不同。"
+        ],
+        "srcH": "数字出处",
+        "srcs": [
+          "9家公司的财报（附各项出处的数据）",
+          "世界人口（世界银行，2025年）",
+          "代币数量与标价（附出处的数据）",
+          "各国人口、汇率与参考金额（各国计算器）"
+        ],
+        "moreH": "延伸阅读",
+        "ogEb": "算了一下",
+        "og": [
+          "由{who}平分全部利润",
+          "每人每月{m}",
+          "{n}家AI相关公司最近一年的利润平均分配"
+        ],
+        "ogT": [
+          "每人10亿个代币，不是1万亿",
+          "按标价每月值{m}",
+          "不是现金，也没有出售的市场"
+        ],
+        "yours": "按你的条件计算 →",
+        "homeP": "如果把AI的利润分给所有人，你能拿到多少？",
+        "same": "两者大致相同"
+      },
+      "rnH": "接着读"
     },
     "es": {
       "brand": "Free Lunch <span>Lab</span>",
@@ -9018,8 +9304,77 @@ module.exports = {
       "homeNow": {
         "label": "Ahora mismo",
         "essay": "¿Un billón de tokens de IA para cada uno? La cuenta da mil millones",
-        "wrp": "El pago de apoyo de Japón en 2027: hasta 27.000 yenes según ingresos"
-      }
+        "wrp": "El pago de apoyo de Japón en 2027: hasta 27.000 yenes según ingresos",
+        "ai": "Si los beneficios de la IA se repartieran entre todos, ¿cuánto te tocaría?"
+      },
+      "aid": {
+        "short": "Calculadora del dividendo de la IA",
+        "h1": "Si los beneficios de la IA se repartieran entre todos, ¿cuánto te tocaría?",
+        "desc": "Reparte el último año de beneficios de nueve empresas ligadas a la IA, de NVIDIA a Microsoft, entre toda la humanidad, España o cualquiera de 211 países y territorios. Elige qué parte se reparte y compárala con una renta básica. Cifras de los informes de las empresas.",
+        "ans": "Nueve empresas ligadas a la IA ganaron {net} netos en sus últimos cuatro trimestres. Repartido todo por igual entre toda la humanidad, son {wm} al mes por persona ({wy} al año). Es el {wp} de lo que costaría dar a todos el umbral de pobreza de 3 dólares al día: no alcanza para vivir.",
+        "whoL": "¿Entre quiénes?",
+        "world": "Toda la humanidad",
+        "other": "Elige otro país o territorio",
+        "basisL": "¿Qué se reparte?",
+        "bProfit": "Beneficios de {n} empresas ligadas a la IA",
+        "bTok": "8 trillones de tokens de IA",
+        "pctL": "Parte que se reparte",
+        "growL": "¿Y si los beneficios crecieran?",
+        "hypo": "Hipotético",
+        "now": "Los de hoy",
+        "growN": "No es una previsión. Solo muestra cómo cambia la cantidad con el múltiplo.",
+        "modelL": "¿A qué precio de lista? (por millón de tokens de salida)",
+        "modelN": "Los 8 trillones de tokens al año para todos son una cifra inventada que Sam Altman usó en un pódcast. Dividimos entre los 8.220 millones de personas de hoy, no los 8.000 del pódcast.",
+        "resEb": "Se reparte entre: {who}. A cada persona le tocan",
+        "hypoRes": "Hipotético: beneficios {g} veces los de hoy",
+        "month": "{n} al mes",
+        "year": "{n} al año",
+        "fProfit": "{t} (beneficio neto de las nueve empresas, últimos cuatro trimestres){g} × {p}% ÷ {n} personas",
+        "fTok": "{t} tokens por persona al año al precio de lista de {m} ({pr} por millón)",
+        "refCty": "Comparado con la cantidad de referencia de esta calculadora: {n} al mes (es nuestra vara de medir, no un plan del Gobierno)",
+        "refWorld": "Comparado con dar a toda la humanidad el umbral de pobreza de 3 dólares al día: {n} al mes por persona de media",
+        "under": "Es el {p}. Para llegar haría falta {x} veces más dinero",
+        "over": "Es {x} veces esa cantidad",
+        "warnTok": "El precio de lista es lo que se paga al comprar. No encontramos ningún mercado donde los particulares vendan tokens, así que no es dinero en mano.",
+        "warnCty": "Ocho de las nueve empresas son estadounidenses y una es taiwanesa. Repartirlo todo en un solo lugar ({who}) solo sirve para ver la escala.",
+        "shareProfit": "Si se reparte el {p}% de los beneficios de {n} empresas ligadas a la IA ({who}), a cada persona le tocan {m} al mes, {y} al año.",
+        "shareGrow": "Hipotético: si los beneficios de {n} empresas ligadas a la IA fueran {g} veces mayores y se repartiera el {p}% ({who}), a cada persona le tocarían {m} al mes, {y} al año.",
+        "shareTok": "Si se reparte el {p}% de los «tokens de IA para todos» de Altman ({who}), a cada persona le tocan tokens por valor de {m} al mes a precio de lista. No es dinero.",
+        "shareH": "Compartir este resultado",
+        "tabH": "Si se repartiera todo, ¿cuánto por persona?",
+        "tab": "Entre | Personas | Al mes | Al año",
+        "noteH": "Qué supone este cálculo",
+        "notes": [
+          "Las nueve empresas son NVIDIA, Microsoft, Alphabet, Amazon, Meta, Apple, Broadcom, Oracle y TSMC. El beneficio neto es después de impuestos y suma los últimos cuatro trimestres publicados hasta noviembre de 2026.",
+          "No todo este beneficio viene de la IA. Incluye casi todo el negocio de Apple, las tiendas de Amazon y la publicidad de Meta. No están las empresas de IA con pérdidas, como OpenAI y Anthropic.",
+          "También incluye ganancias contables por participaciones en empresas de IA. Sin ellas, el total ronda {ex}.",
+          "Gran parte del beneficio ya se gasta en centros de datos y equipos. Si se repartiera todo, no quedaría nada para invertir ni para los accionistas. Ningún país ha decidido hacerlo.",
+          "Se cuenta a todos, incluidos los niños, y no se incluyen gastos de gestión. Las monedas usan el tipo medio de 2025 del Banco Mundial, no el de hoy."
+        ],
+        "srcH": "Fuentes de las cifras",
+        "srcs": [
+          "Resultados de las nueve empresas (datos con la fuente de cada uno)",
+          "Población mundial (Banco Mundial, 2025)",
+          "Cantidad de tokens y precios de lista (datos con fuentes)",
+          "Población, tipo de cambio y referencia por país (calculadoras por país)"
+        ],
+        "moreH": "Para leer más",
+        "ogEb": "Hicimos la cuenta",
+        "og": [
+          "Todo repartido entre: {who}",
+          "{m} al mes por persona",
+          "El último año de beneficios de {n} empresas ligadas a la IA, a partes iguales"
+        ],
+        "ogT": [
+          "Mil millones de tokens por persona, no un billón",
+          "{m} al mes a precio de lista",
+          "No es dinero, ni hay mercado para venderlos"
+        ],
+        "yours": "Haz tu cálculo →",
+        "homeP": "Si los beneficios de la IA se repartieran entre todos, ¿cuánto te tocaría?",
+        "same": "Es más o menos la misma cantidad"
+      },
+      "rnH": "Sigue leyendo"
     },
     "ar": {
       "brand": "Free Lunch <span>Lab</span>",
@@ -9754,8 +10109,77 @@ module.exports = {
       "homeNow": {
         "label": "الآن",
         "essay": "تريليون رمز ذكاء اصطناعي لكل فرد؟ الحساب يقول مليارًا",
-        "wrp": "دفعة الدعم اليابانية 2027: حتى 27,000 ين حسب الدخل"
-      }
+        "wrp": "دفعة الدعم اليابانية 2027: حتى 27,000 ين حسب الدخل",
+        "ai": "لو وُزعت أرباح الذكاء الاصطناعي على الجميع، كم سيكون نصيبك؟"
+      },
+      "aid": {
+        "short": "حاسبة توزيع أرباح الذكاء الاصطناعي",
+        "h1": "لو وُزعت أرباح الذكاء الاصطناعي على الجميع، كم سيكون نصيبك؟",
+        "desc": "وزّع أرباح آخر سنة لتسع شركات مرتبطة بالذكاء الاصطناعي، من ⁦NVIDIA⁩ إلى ⁦Microsoft⁩، على كل البشر أو مصر أو أي من 211 بلدًا وإقليمًا. اختر النسبة الموزعة وقارن الناتج بدخل أساسي. الأرقام من تقارير الشركات.",
+        "ans": "حققت تسع شركات مرتبطة بالذكاء الاصطناعي صافي ربح قدره {net} في آخر أربعة أرباع سنوية. لو وُزع كله بالتساوي على كل البشر لكان نصيب الفرد {wm} شهريًا ({wy} سنويًا). وهذا {wp} من كلفة دفع خط الفقر البالغ 3 دولارات يوميًا للجميع، أي لا يكفي للعيش.",
+        "whoL": "على من تُوزع؟",
+        "world": "كل البشر",
+        "other": "اختر بلدًا أو إقليمًا آخر",
+        "basisL": "ماذا يُوزع؟",
+        "bProfit": "أرباح {n} شركات مرتبطة بالذكاء الاصطناعي",
+        "bTok": "8 كوينتليونات رمز",
+        "pctL": "النسبة الموزعة",
+        "growL": "ماذا لو زادت الأرباح؟",
+        "hypo": "افتراضي",
+        "now": "أرباح اليوم",
+        "growN": "ليس توقعًا، بل يبيّن فقط كيف يتغير المبلغ مع المضاعف.",
+        "modelL": "بسعر أي نموذج؟ (لكل مليون رمز مخرجات)",
+        "modelN": "8 كوينتليونات رمز سنويًا للجميع رقم مختلق ذكره سام ألتمان في بودكاست. نقسم على عدد السكان الحالي 8.22 مليار، لا على 8 مليارات كما في البودكاست.",
+        "resEb": "التوزيع على: {who}. نصيب الفرد",
+        "hypoRes": "افتراضي: الأرباح {g} أضعاف اليوم",
+        "month": "{n} شهريًا",
+        "year": "{n} سنويًا",
+        "fProfit": "{t} (صافي ربح الشركات التسع في آخر أربعة أرباع){g} × {p}% ÷ {n} نسمة",
+        "fTok": "{t} رمز للفرد سنويًا بسعر قائمة {m} ({pr} للمليون)",
+        "refCty": "مقارنة بالمبلغ المرجعي لهذه الحاسبة: {n} شهريًا (مقياس من عندنا، لا خطة حكومية)",
+        "refWorld": "مقارنة بدفع خط الفقر البالغ 3 دولارات يوميًا لكل البشر: {n} شهريًا للفرد في المتوسط",
+        "under": "هذا {p} منه. وللوصول إليه يلزم {x} ضعفًا",
+        "over": "هذا {x} ضعفًا له",
+        "warnTok": "سعر القائمة هو سعر الشراء. لم نجد سوقًا يبيع فيها الأفراد الرموز، فهذا ليس نقدًا في اليد.",
+        "warnCty": "ثمان من الشركات التسع أمريكية وواحدة تايوانية. توزيع كل شيء على مكان واحد ({who}) مجرد حساب افتراضي لإظهار الحجم.",
+        "shareProfit": "لو وُزع {p}% من أرباح {n} شركات مرتبطة بالذكاء الاصطناعي ({who}) لكان نصيب الفرد {m} شهريًا، {y} سنويًا.",
+        "shareGrow": "افتراضي: لو تضاعفت أرباح {n} شركات مرتبطة بالذكاء الاصطناعي {g} مرات ووُزع {p}% منها ({who}) لكان نصيب الفرد {m} شهريًا، {y} سنويًا.",
+        "shareTok": "لو وُزع {p}% من فكرة ألتمان «رموز للجميع» ({who}) لحصل كل فرد على رموز قيمتها {m} شهريًا بسعر القائمة. لكنها ليست نقدًا.",
+        "shareH": "شارك هذه النتيجة",
+        "tabH": "لو وُزع كل شيء، كم للفرد؟",
+        "tab": "التوزيع على | عدد السكان | شهريًا | سنويًا",
+        "noteH": "ما يفترضه هذا الحساب",
+        "notes": [
+          "الشركات التسع هي ⁦NVIDIA⁩ و⁦Microsoft⁩ و⁦Alphabet⁩ و⁦Amazon⁩ و⁦Meta⁩ و⁦Apple⁩ و⁦Broadcom⁩ و⁦Oracle⁩ و⁦TSMC⁩. صافي الربح بعد الضريبة، وهو مجموع آخر أربعة أرباع أُعلنت حتى نوفمبر 2026.",
+          "ليست كل هذه الأرباح من الذكاء الاصطناعي، فهي تشمل معظم أعمال ⁦Apple⁩ ومتاجر ⁦Amazon⁩ وإعلانات ⁦Meta⁩. ولا تشمل شركات الذكاء الاصطناعي الخاسرة مثل ⁦OpenAI⁩ و⁦Anthropic⁩.",
+          "وتشمل أيضًا مكاسب دفترية من حصص في شركات الذكاء الاصطناعي. ومن دونها يكون المجموع نحو {ex}.",
+          "يُنفق جزء كبير من الأرباح بالفعل على مراكز البيانات والمعدات. ولو وُزع كله لما بقي شيء للاستثمار أو للمساهمين. ولم يقرر أي بلد ذلك.",
+          "يشمل الحساب الجميع بمن فيهم الأطفال، ولا يشمل تكاليف الإدارة. وتُحوّل العملات بمتوسط سعر البنك الدولي لعام 2025 لا بسعر اليوم."
+        ],
+        "srcH": "مصادر الأرقام",
+        "srcs": [
+          "نتائج الشركات التسع (بيانات مع مصدر لكل رقم)",
+          "سكان العالم (البنك الدولي، 2025)",
+          "كميات الرموز وأسعار القائمة (بيانات مع المصادر)",
+          "السكان وسعر الصرف والمبلغ المرجعي لكل بلد (حاسبات البلدان)"
+        ],
+        "moreH": "اقرأ المزيد",
+        "ogEb": "أجرينا الحساب",
+        "og": [
+          "كل الأرباح على: {who}",
+          "{m} شهريًا للفرد",
+          "أرباح آخر سنة لـ{n} شركات مرتبطة بالذكاء الاصطناعي، بالتساوي"
+        ],
+        "ogT": [
+          "مليار رمز لكل فرد لا تريليون",
+          "{m} شهريًا بسعر القائمة",
+          "ليست نقدًا ولا سوق لبيعها"
+        ],
+        "yours": "احسب بشروطك ←",
+        "homeP": "لو وُزعت أرباح الذكاء الاصطناعي على الجميع، كم سيكون نصيبك؟",
+        "same": "المبلغان متقاربان"
+      },
+      "rnH": "اقرأ بعد ذلك"
     },
     "de": {
       "brand": "Free Lunch <span>Lab</span>",
@@ -10490,8 +10914,77 @@ module.exports = {
       "homeNow": {
         "label": "Gerade aktuell",
         "essay": "Eine Billion KI-Token für jeden? Die Rechnung ergibt eine Milliarde",
-        "wrp": "Japans Unterstützungszahlung 2027: bis zu 27.000 Yen je nach Einkommen"
-      }
+        "wrp": "Japans Unterstützungszahlung 2027: bis zu 27.000 Yen je nach Einkommen",
+        "ai": "Wenn KI-Gewinne an alle verteilt würden: Wie viel bekämst du?"
+      },
+      "aid": {
+        "short": "KI-Dividende-Rechner",
+        "h1": "Wenn KI-Gewinne an alle verteilt würden: Wie viel bekämst du?",
+        "desc": "Verteile den Gewinn von neun KI-nahen Firmen aus dem letzten Jahr, von NVIDIA bis Microsoft, auf alle Menschen, Deutschland oder eines von 211 Ländern und Gebieten. Wähle den verteilten Anteil und vergleiche mit einem Grundeinkommen. Zahlen aus den Firmenberichten.",
+        "ans": "Neun KI-nahe Firmen haben in ihren letzten vier Quartalen netto {net} verdient. Gleichmäßig auf alle Menschen der Erde verteilt, sind das {wm} im Monat pro Kopf ({wy} im Jahr). Das sind {wp} der Kosten, allen die Armutsgrenze von 3 Dollar am Tag zu zahlen: zum Leben reicht es nicht.",
+        "whoL": "Wer teilt?",
+        "world": "Alle Menschen der Erde",
+        "other": "Anderes Land oder Gebiet wählen",
+        "basisL": "Was wird geteilt?",
+        "bProfit": "Gewinne von {n} KI-nahen Firmen",
+        "bTok": "8 Trillionen KI-Token",
+        "pctL": "Verteilter Anteil",
+        "growL": "Und wenn die Gewinne wachsen?",
+        "hypo": "Hypothetisch",
+        "now": "Heutige Gewinne",
+        "growN": "Keine Prognose. Es zeigt nur, wie sich der Betrag mit dem Faktor ändert.",
+        "modelL": "Zu welchem Listenpreis? (pro 1 Million Ausgabe-Token)",
+        "modelN": "Die 8 Trillionen Token im Jahr für alle sind eine erfundene Zahl, die Sam Altman in einem Podcast nannte. Geteilt wird durch die heutigen 8,22 Milliarden Menschen, nicht durch die 8 Milliarden aus dem Podcast.",
+        "resEb": "Geteilt durch: {who}. Pro Kopf",
+        "hypoRes": "Hypothetisch: Gewinne {g}-mal so hoch wie heute",
+        "month": "{n} im Monat",
+        "year": "{n} im Jahr",
+        "fProfit": "{t} (Nettogewinn der neun Firmen, letzte vier Quartale){g} × {p} % ÷ {n} Menschen",
+        "fTok": "{t} Token pro Kopf und Jahr zum Listenpreis von {m} ({pr} pro Million)",
+        "refCty": "Verglichen mit dem Richtwert dieses Rechners: {n} im Monat (unser Maßstab, kein Regierungsplan)",
+        "refWorld": "Verglichen mit der Armutsgrenze von 3 Dollar am Tag für alle Menschen: im Schnitt {n} im Monat pro Kopf",
+        "under": "Das sind {p} davon. Nötig wäre das {x}-Fache",
+        "over": "Das ist das {x}-Fache",
+        "warnTok": "Der Listenpreis ist der Kaufpreis. Einen Markt, auf dem Privatleute Token verkaufen, haben wir nicht gefunden. Es ist also kein Geld auf der Hand.",
+        "warnCty": "Acht der neun Firmen sind amerikanisch, eine ist taiwanisch. Alles nur an einem Ort ({who}) zu verteilen, dient allein dazu, die Größenordnung zu zeigen.",
+        "shareProfit": "Verteilt man {p} % der Gewinne von {n} KI-nahen Firmen ({who}), bekommt jeder {m} im Monat, {y} im Jahr.",
+        "shareGrow": "Hypothetisch: Wären die Gewinne von {n} KI-nahen Firmen {g}-mal so hoch und würden {p} % verteilt ({who}), bekäme jeder {m} im Monat, {y} im Jahr.",
+        "shareTok": "Verteilt man {p} % von Altmans „KI-Token für alle“ ({who}), bekommt jeder Token im Listenwert von {m} im Monat. Geld ist das nicht.",
+        "shareH": "Ergebnis teilen",
+        "tabH": "Alles verteilt: Wie viel pro Kopf?",
+        "tab": "Geteilt durch | Menschen | Pro Monat | Pro Jahr",
+        "noteH": "Was der Rechner annimmt",
+        "notes": [
+          "Die neun Firmen sind NVIDIA, Microsoft, Alphabet, Amazon, Meta, Apple, Broadcom, Oracle und TSMC. Der Nettogewinn ist nach Steuern, als Summe der letzten vier bis November 2026 gemeldeten Quartale.",
+          "Nicht der ganze Gewinn stammt aus KI. Enthalten sind fast das gesamte Geschäft von Apple, die Läden von Amazon und die Werbung von Meta. KI-Firmen mit Verlust wie OpenAI und Anthropic fehlen.",
+          "Enthalten sind auch Buchgewinne aus Anteilen an KI-Firmen. Ohne sie sind es insgesamt rund {ex}.",
+          "Ein großer Teil des Gewinns fließt bereits in Rechenzentren und Technik. Würde alles verteilt, bliebe nichts für Investitionen oder Aktionäre. Kein Land hat das beschlossen.",
+          "Gezählt werden alle, auch Kinder; Verwaltungskosten fehlen. Umgerechnet wird zum Durchschnittskurs 2025 der Weltbank, nicht zum heutigen Kurs."
+        ],
+        "srcH": "Quellen der Zahlen",
+        "srcs": [
+          "Ergebnisse der neun Firmen (Daten mit Quelle je Wert)",
+          "Weltbevölkerung (Weltbank, 2025)",
+          "Token-Mengen und Listenpreise (Daten mit Quellen)",
+          "Bevölkerung, Kurs und Richtwert je Land (Länderrechner)"
+        ],
+        "moreH": "Weiterlesen",
+        "ogEb": "Nachgerechnet",
+        "og": [
+          "Alles geteilt durch: {who}",
+          "{m} im Monat pro Kopf",
+          "Der Gewinn von {n} KI-nahen Firmen im letzten Jahr, gleich verteilt"
+        ],
+        "ogT": [
+          "Eine Milliarde Token pro Kopf, keine Billion",
+          "{m} im Monat zum Listenpreis",
+          "Kein Geld, und kein Markt zum Verkaufen"
+        ],
+        "yours": "Selbst rechnen →",
+        "homeP": "Wenn KI-Gewinne an alle verteilt würden: Wie viel bekämst du?",
+        "same": "Das ist ungefähr gleich viel"
+      },
+      "rnH": "Als Nächstes lesen"
     }
   },
   "ORG_REGIONS": {
