@@ -2073,6 +2073,10 @@
    {
     "file": "dotgothic16-400-ja-52656ca052.woff2",
     "chars": "くラ万以"
+   },
+   {
+    "file": "dotgothic16-400-ja-6bfe0cdeb6.woff2",
+    "chars": "ケ"
    }
   ],
   "ko:ava": [
@@ -3107,6 +3111,10 @@
    {
     "file": "noto-sans-sc-900-zh-af4fd1bf4b.woff2",
     "chars": "背"
+   },
+   {
+    "file": "noto-sans-sc-900-zh-51cd260ce4.woff2",
+    "chars": "卷玩"
    }
   ],
   "zh:dot": [

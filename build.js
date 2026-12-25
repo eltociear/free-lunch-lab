@@ -1293,6 +1293,7 @@ for (const lang of LANGS) {
     statAll: live.length,
     statLoop: live.filter(s => s.type === 'loop').length,
     statGlobal: live.filter(s => s.global).length,
+    statDate: live.map(s => s.checked).sort().pop().replace('-', '.'),
     tape: tape(lang),
     picks: picks(lang),
     trustLegend: trustLegend(lang),

@@ -803,7 +803,7 @@
       <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/pawns/</link>
       <guid isPermaLink="false">news-2026-10-09-70ce222eb78d</guid>
       <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Pawns.appを追加: 共有した通信量に応じて現金</description>
+      <description>Pawns.appを追加: アンケートやゲームで現金</description>
     </item>
     <item>
       <title>Sweatcoinを追加</title>
@@ -831,7 +831,7 @@
       <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/grass/</link>
       <guid isPermaLink="false">news-2026-10-08-af7e925cfb34</guid>
       <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Grassを追加: ポイント（のちにGRASSトークン）</description>
+      <description>Grassを追加: ポイント（のちにGRASSトークンかUSDC）</description>
     </item>
   </channel>
 </rss>

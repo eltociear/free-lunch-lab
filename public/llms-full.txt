@@ -102,15 +102,15 @@ Cautions: We could not confirm a market price for PoY. Make sure you are comfort
 - Region: Japan only
 - Verification: No verification
 - Trust check: Cash out: Yes; Public operator: Yes
-- Last checked: 2026-10
+- Last checked: 2026-12
 - Official URL: https://hapitas.jp/
 - Referral link (maintainer's own referral; not covered by the content license): https://hapitas.jp/appinvite/?i=25819964
 
-October 2026 offer (1 point = ¥1). 100 for logging in 3 days in a row, 1,000 once you earn 3,000 through offers, and more
+Referral offer as shown in December 2026 (1 point = ¥1). 100 for logging in 3 days in a row, 1,400 for using offers worth 5,000 points, 300 for setting up Hapitas Smart (iOS only) and 500 for a stamp rally
 
 What you get: Up to 2,300 points
 
-What you need: Join via referral by Oct 31 and meet the conditions by Nov 30
+What you need: Join via referral. For the 1,400 points, use the offers by the end of the month you join and have them validated by the end of the next month. You get the full amount only if you meet all four conditions
 
 ### Mercari
 
@@ -120,7 +120,7 @@ What you need: Join via referral by Oct 31 and meet the conditions by Nov 30
 - Region: Japan only
 - Verification: Phone number, ID document KYC (optional)
 - Trust check: Cash out: Yes; Market price: Yes; Public operator: Yes
-- Last checked: 2026-10
+- Last checked: 2026-12
 - Official URL: https://jp.mercari.com/
 - Referral link (maintainer's own referral; not covered by the content license): https://link.jp.mercari.com/70tO/lpthbfqe
 - Referral code (maintainer's own): AJVWZX
@@ -183,14 +183,14 @@ Cautions: There is no fixed cash conversion rate. The free plan caps how many st
 - Region: available in Japan and worldwide
 - Verification: No verification
 - Trust check: Cash out: With conditions; Market price: Yes; Public operator: Yes
-- Last checked: 2026-10
+- Last checked: 2026-12
 - Official URL: https://www.grass.io/
 - Referral link (maintainer's own referral; not covered by the content license): https://app.grass.io/register?referralCode=97_MD5PEysoBbJ7
 - Referral code (maintainer's own): 97_MD5PEysoBbJ7
 
 A DePIN that rents out your unused bandwidth for AI web scraping. Keep the browser extension or app running and earn points for uptime and bandwidth actually used, paid out through seasonal airdrops
 
-What you get: Points (later GRASS tokens)
+What you get: Points (later GRASS tokens or USDC)
 
 What you need: Sign up with email, install the extension or app, and stay connected
 
@@ -204,39 +204,39 @@ Cautions: Your IP address is used by others for data collection. Rewards depend 
 - Region: available in Japan and worldwide
 - Verification: No verification
 - Trust check: Cash out: Yes; Public operator: Yes
-- Last checked: 2026-10
+- Last checked: 2026-12
 - Official URL: https://www.honeygain.com/
 - Referral link (maintainer's own referral; not covered by the content license): https://join.honeygain.com/ELTOCD89E5
 - Referral code (maintainer's own): ELTOCD89E5
 
-The best-known bandwidth-sharing app: it rents your unused connection to businesses for web data collection. Signing up via a referral gives a $3 welcome bonus (per the official blog). Cash out via PayPal and more once you reach $20
+The best-known bandwidth-sharing app: it rents your unused connection to businesses for web data collection. Signing up via a referral gives a $3 welcome bonus. Cash out via PayPal once you reach $20
 
 What you get: Cash for the traffic you share
 
-What you need: Sign up with email, install the app on your PC or phone, and leave it running
+What you need: Sign up with email, install the app on Windows, macOS, Linux or Android, and leave it running (there is no iOS version)
 
 Cautions: Your IP address is used by others for data collection. Earnings depend on demand in your region and can be very low in some areas
 
 ### Pawns.app
 
 - Page: https://neteru-nyukin.eltociear.workers.dev/services/pawns/
-- Category: Passive apps
+- Category: Cashback sites
 - Payout: recurring
 - Region: available in Japan and worldwide
 - Verification: No verification
 - Trust check: Cash out: Yes; Public operator: Yes
-- Last checked: 2026-10
+- Last checked: 2026-12
 - Official URL: https://pawns.app/
 - Referral link (maintainer's own referral; not covered by the content license): https://pawns.app/?r=20659471
 - Referral code (maintainer's own): 20659471
 
-IPRoyal’s bandwidth-sharing app. Leave the desktop app running and your spare connection earns money. Surveys and games pay too. Cash out from $5 via PayPal, Bitcoin and more
+A phone app that pays for answering surveys and completing tasks in mobile games. Cash out from $5. Signing up with a referral code adds up to $3: $1 with each of your first three payouts
 
-What you get: Cash for the traffic you share
+What you get: Cash for surveys and games
 
-What you need: Sign up with email, install the desktop app and leave it running
+What you need: Install the app on Android or iOS and sign up with an email address. On a computer you can only log in to the dashboard
 
-Cautions: Mobile bandwidth sharing ended in April 2026, so passive earning is desktop only. Your IP address is used by others for data collection, and payouts are small
+Cautions: It used to pay for leaving a desktop app running to share bandwidth, but as of December 2026 the official help lists only the Android and iOS apps, with surveys, games and quests. You have to spend time to earn, and how much is on offer depends on your country
 
 ### Pi Network
 
@@ -388,7 +388,7 @@ Cautions: As of Oct 2026 there is no way to cash Palai out into euros or other m
 - Region: available in Japan and worldwide
 - Verification: not specified
 - Trust check: Cash out: Yes; Market price: Yes; Public operator: Yes
-- Last checked: 2026-10
+- Last checked: 2026-12
 - Official URL: https://dotare.io/
 
 A global basic income fund on Cardano. Donated ADA is put to work through staking and similar, and the earnings are paid to recipients in ADA each month. For 2027 that is 10 ADA a month for 12 months. No income test. Run by Dotare, LLC in the US. No referral bonus
@@ -397,7 +397,7 @@ What you get: 10 ADA a month for a year if you are chosen (2027 cycle)
 
 What you need: Be 18 or older. Sign up on the official site and apply for each year you want to take part. When your turn comes, pass a quick identity check (to show you are human) and set up a Cardano wallet to receive payments
 
-Cautions: For the 2027 cycle, applications closed on 31 Aug 2026 and enrollment closes on 30 Nov 2026; when someone signing up now would start receiving is not confirmed. Payouts go in line order, and as of 24 Oct 2026 the site showed 147 citizens and 2 beneficiaries. ADA’s price swings a lot
+Cautions: People who join now are in line for 2028 or later: applications and enrollment for 2027 have closed. Payouts go in line order. On 25 Dec 2026 the site showed 194 citizens, 7 people paid so far and 8 funded seats, and gave 10 ADA as about $1.31. ADA’s price swings a lot
 
 ### ORO (World App)
 
@@ -466,7 +466,7 @@ Cautions: The amount, frequency and how to cash out are not stated officially. I
 - Region: US residents only, not available from Japan
 - Verification: not specified
 - Trust check: Cash out: Yes; Public operator: Yes
-- Last checked: 2026-10
+- Last checked: 2026-12
 - Official URL: https://www.ubiquitus.org/
 
 A US social experiment in a “basic income anyone can join”. Donations go into an invested fund, and each month 0.5% of it is split equally among all participants and paid via Venmo. Donating does not increase what you get. Founded by Ryan Frigo. No referral bonus
@@ -475,7 +475,7 @@ What you get: A small equal cash share on the 1st of each month (Venmo)
 
 What you need: US residents aged 18+. Verify with a 1¢ Venmo transaction (no ID upload, no means test)
 
-Cautions: As of Oct 2026 it cannot be used from Japan (the terms limit it to US residents; not working from Japan was confirmed first-hand). The per-person amount is tiny, falls with the pool, and payouts are stated to be not guaranteed and able to stop at any time. It describes itself as an informal social experiment, not a company. Recipients must report payments as income
+Cautions: As of Oct 2026 it cannot be used from Japan (the terms limit it to US residents; not working from Japan was confirmed first-hand). The per-person amount is tiny (about $0.10 a month among 278 people in Dec 2026), falls with the pool, and payouts are stated to be not guaranteed and able to stop at any time. It describes itself as an informal social experiment, not a company. Recipients must report payments as income
 
 ### Gradido
 
@@ -757,7 +757,7 @@ Cautions: Rewards are only points for now. No token (ticker PERC) launch or aird
 - Region: available in Japan and worldwide
 - Verification: ID document KYC
 - Trust check: Cash out: Yes; Market price: Yes; Public operator: Yes
-- Last checked: 2026-11
+- Last checked: 2026-12
 - Official URL: https://brave.com/brave-rewards/
 
 Opt in to privacy-preserving Brave Ads in the Brave browser to earn BAT. Ads are off by default. Works on desktop and Android; on iOS it only supports creators. Officially supported in Japan via bitFlyer, with BAT usually paid to your bitFlyer account early the next month
@@ -5501,9 +5501,9 @@ Scoring (out of 100): Cash-out (can it become cash, e-money or gift cards?): yes
 1. [Trima](https://neteru-nyukin.eltociear.workers.dev/services/trima/): 100/100
 2. [Honeygain](https://neteru-nyukin.eltociear.workers.dev/services/honeygain/): 100/100
 3. [Mercari](https://neteru-nyukin.eltociear.workers.dev/services/mercari/): 97/100
-4. [Pawns.app](https://neteru-nyukin.eltociear.workers.dev/services/pawns/): 97/100
-5. [Ubiquitus](https://neteru-nyukin.eltociear.workers.dev/services/ubiquitus/): 97/100
-6. [Hapitas](https://neteru-nyukin.eltociear.workers.dev/services/hapitas/): 94/100
+4. [Ubiquitus](https://neteru-nyukin.eltociear.workers.dev/services/ubiquitus/): 97/100
+5. [Hapitas](https://neteru-nyukin.eltociear.workers.dev/services/hapitas/): 94/100
+6. [Pawns.app](https://neteru-nyukin.eltociear.workers.dev/services/pawns/): 94/100
 7. [Brave Rewards (Brave browser)](https://neteru-nyukin.eltociear.workers.dev/services/braverewards/): 94/100
 
 ### With conditions

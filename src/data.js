@@ -372,7 +372,7 @@ module.exports = {
       "global": false,
       "ease": 3,
       "official": "https://hapitas.jp/",
-      "checked": "2026-10",
+      "checked": "2026-12",
       "code": "",
       "ref": "https://hapitas.jp/appinvite/?i=25819964",
       "trust": {
@@ -387,44 +387,44 @@ module.exports = {
       ],
       "ja": {
         "gain": "最大2,300ポイント",
-        "note": "2026年10月の内容（1ポイント＝1円）。3日連続ログインで100ポイント、広告利用で合計3,000ポイントたまると1,000ポイントなど",
-        "need": "10月31日までに紹介経由で登録し、11月30日までに条件を達成",
+        "note": "2026年12月に確認した紹介特典（1ポイント＝1円）。3日連続ログインで100ポイント、広告利用で5,000ポイント以上が有効になると1,400ポイント、ハピタススマートの設定（iOS限定）で300ポイント、スタンプラリーで500ポイント",
+        "need": "紹介経由で登録する。1,400ポイントは、登録した月の末日までに広告を利用し、翌月末までに「有効」になることが条件。最大額は4つの条件をすべて満たした場合",
         "caution": ""
       },
       "en": {
         "gain": "Up to 2,300 points",
-        "note": "October 2026 offer (1 point = ¥1). 100 for logging in 3 days in a row, 1,000 once you earn 3,000 through offers, and more",
-        "need": "Join via referral by Oct 31 and meet the conditions by Nov 30",
+        "note": "Referral offer as shown in December 2026 (1 point = ¥1). 100 for logging in 3 days in a row, 1,400 for using offers worth 5,000 points, 300 for setting up Hapitas Smart (iOS only) and 500 for a stamp rally",
+        "need": "Join via referral. For the 1,400 points, use the offers by the end of the month you join and have them validated by the end of the next month. You get the full amount only if you meet all four conditions",
         "caution": ""
       },
       "hi": {
         "gain": "2,300 पॉइंट तक",
-        "note": "अक्टूबर 2026 का ऑफ़र (1 पॉइंट = ¥1)। लगातार 3 दिन लॉग इन पर 100, ऑफ़र से कुल 3,000 कमाने पर 1,000, और भी",
-        "need": "31 अक्टूबर तक रेफ़रल से जुड़ें और 30 नवंबर तक शर्तें पूरी करें",
+        "note": "दिसंबर 2026 में देखा गया रेफ़रल ऑफ़र (1 पॉइंट = ¥1)। लगातार 3 दिन लॉग इन पर 100, ऑफ़र से 5,000 या ज़्यादा पॉइंट मान्य होने पर 1,400, Hapitas Smart सेट करने पर 300 (सिर्फ़ iOS) और स्टैंप रैली पर 500",
+        "need": "रेफ़रल से जुड़ें। 1,400 पॉइंट के लिए, जुड़ने वाले महीने के अंत तक ऑफ़र इस्तेमाल करें और वे अगले महीने के अंत तक मान्य हो जाएँ। पूरी रकम चारों शर्तें पूरी करने पर ही मिलती है",
         "caution": ""
       },
       "zh": {
         "gain": "最高 2,300 积分",
-        "note": "2026 年 10 月活动（1 积分 = 1 日元）。连续登录 3 天得 100 积分，通过广告累计获得 3,000 积分再得 1,000 积分等",
-        "need": "10 月 31 日前通过推荐注册，并于 11 月 30 日前达成条件",
+        "note": "2026 年 12 月确认的推荐优惠（1 积分 = 1 日元）。连续登录 3 天得 100，使用广告并有 5,000 积分以上生效得 1,400，设置 Hapitas Smart（仅限 iOS）得 300，集章活动得 500",
+        "need": "通过推荐注册。1,400 积分的条件是：在注册当月月底前使用广告，并在次月月底前生效。满足全部四项条件才能拿到最高金额",
         "caution": ""
       },
       "es": {
         "gain": "Hasta 2.300 puntos",
-        "note": "Oferta de octubre de 2026 (1 punto = 1 ¥). 100 por entrar 3 días seguidos, 1.000 al ganar 3.000 con ofertas, y más",
-        "need": "Únete con referido antes del 31 de octubre y cumple las condiciones antes del 30 de noviembre",
+        "note": "Oferta por referido vista en diciembre de 2026 (1 punto = 1 ¥). 100 por entrar 3 días seguidos, 1.400 al validar 5.000 puntos o más con ofertas, 300 por configurar Hapitas Smart (solo iOS) y 500 por la colección de sellos",
+        "need": "Únete con referido. Para los 1.400 puntos, usa las ofertas antes de que acabe el mes de registro y que se validen antes de que acabe el siguiente. El máximo exige cumplir las cuatro condiciones",
         "caution": ""
       },
       "de": {
         "gain": "Bis zu 2.300 Punkte",
-        "note": "Aktion im Oktober 2026 (1 Punkt = 1 Yen). 100 für 3 Tage Login in Folge, 1.000, sobald du über Angebote 3.000 verdienst, und mehr",
-        "need": "Bis 31. Oktober über Empfehlung beitreten und die Bedingungen bis 30. November erfüllen",
+        "note": "Empfehlungsaktion, Stand Dezember 2026 (1 Punkt = 1 Yen). 100 für 3 Tage Login in Folge, 1.400, wenn über Angebote mindestens 5.000 Punkte gültig werden, 300 für das Einrichten von Hapitas Smart (nur iOS) und 500 für die Stempelaktion",
+        "need": "Über Empfehlung beitreten. Für die 1.400 Punkte die Angebote bis Ende des Anmeldemonats nutzen; sie müssen bis Ende des Folgemonats gültig sein. Den Höchstbetrag gibt es nur, wenn alle vier Bedingungen erfüllt sind",
         "caution": ""
       },
       "ar": {
         "gain": "حتى 2,300 نقطة",
-        "note": "عرض أكتوبر 2026 (النقطة = 1 ين). 100 نقطة لتسجيل الدخول 3 أيام متتالية، و1,000 عند جمع 3,000 نقطة من العروض، وغير ذلك",
-        "need": "انضم عبر الإحالة قبل 31 أكتوبر واستوفِ الشروط قبل 30 نوفمبر",
+        "note": "عرض الإحالة كما ظهر في ديسمبر 2026 (النقطة = 1 ين). 100 نقطة لتسجيل الدخول 3 أيام متتالية، و1,400 عند اعتماد 5,000 نقطة أو أكثر من العروض، و300 لإعداد ⁦Hapitas Smart⁩ (على ⁦iOS⁩ فقط)، و500 لجمع الأختام",
+        "need": "انضم عبر الإحالة. للحصول على 1,400 نقطة استخدم العروض قبل نهاية شهر التسجيل، على أن تُعتمد قبل نهاية الشهر التالي. ولا تحصل على الحد الأقصى إلا باستيفاء الشروط الأربعة",
         "caution": ""
       }
     },
@@ -441,7 +441,7 @@ module.exports = {
       "ref": "https://link.jp.mercari.com/70tO/lpthbfqe",
       "showCode": true,
       "added": "2026-10-31",
-      "checked": "2026-10",
+      "checked": "2026-12",
       "trust": {
         "cash": "yes",
         "price": "yes",
@@ -757,7 +757,7 @@ module.exports = {
       "code": "97_MD5PEysoBbJ7",
       "ref": "https://app.grass.io/register?referralCode=97_MD5PEysoBbJ7",
       "added": "2026-10-08",
-      "checked": "2026-10",
+      "checked": "2026-12",
       "trust": {
         "cash": "partial",
         "price": "yes",
@@ -769,43 +769,43 @@ module.exports = {
         }
       ],
       "ja": {
-        "gain": "ポイント（のちにGRASSトークン）",
+        "gain": "ポイント（のちにGRASSトークンかUSDC）",
         "note": "使っていない回線の帯域をAIのWebデータ収集に貸し出すDePIN。PCのブラウザ拡張やアプリを入れておくだけで、接続時間と実際に使われた帯域に応じてポイントがたまり、シーズンごとのエアドロップで配られる",
         "need": "メールで登録し、ブラウザ拡張またはアプリを入れて接続したままにする",
         "caution": "自分のIPアドレスを他社のデータ収集に使わせるしくみ。報酬はエアドロップ次第で、額も時期も読めない"
       },
       "en": {
-        "gain": "Points (later GRASS tokens)",
+        "gain": "Points (later GRASS tokens or USDC)",
         "note": "A DePIN that rents out your unused bandwidth for AI web scraping. Keep the browser extension or app running and earn points for uptime and bandwidth actually used, paid out through seasonal airdrops",
         "need": "Sign up with email, install the extension or app, and stay connected",
         "caution": "Your IP address is used by others for data collection. Rewards depend on airdrops, so amount and timing are unpredictable"
       },
       "hi": {
-        "gain": "पॉइंट (बाद में GRASS टोकन)",
+        "gain": "पॉइंट (बाद में GRASS टोकन या USDC)",
         "note": "एक DePIN जो आपकी बिना इस्तेमाल हुई बैंडविड्थ को AI वेब स्क्रैपिंग के लिए किराए पर देता है। ब्राउज़र एक्सटेंशन या ऐप चालू रखें; अपटाइम और असल में इस्तेमाल हुई बैंडविड्थ के हिसाब से पॉइंट मिलते हैं, जो सीज़न वाले एयरड्रॉप में बँटते हैं",
         "need": "ईमेल से साइन अप करें, एक्सटेंशन या ऐप इंस्टॉल करें और कनेक्ट रहें",
         "caution": "आपका IP पता दूसरे लोग डेटा जुटाने के लिए इस्तेमाल करते हैं। इनाम एयरड्रॉप पर निर्भर है, इसलिए रकम और समय तय नहीं"
       },
       "zh": {
-        "gain": "积分（之后换成 GRASS 代币）",
+        "gain": "积分（之后换成 GRASS 代币或 USDC）",
         "note": "把闲置带宽出租给 AI 网页数据采集的 DePIN 项目。保持浏览器扩展或应用在线，即可按在线时长和实际被使用的带宽累积积分，并通过每季空投发放",
         "need": "用邮箱注册，安装扩展或应用并保持连接",
         "caution": "你的 IP 地址会被他人用于数据采集。收益取决于空投，金额和时间都无法预估"
       },
       "es": {
-        "gain": "Puntos (luego tokens GRASS)",
+        "gain": "Puntos (luego tokens GRASS o USDC)",
         "note": "Un DePIN que alquila tu ancho de banda sin usar para el rastreo web de IA. Deja la extensión o la app activa y gana puntos por tiempo conectado y ancho de banda usado, que se reparten en airdrops por temporadas",
         "need": "Regístrate con tu email, instala la extensión o la app y mantente conectado",
         "caution": "Otros usan tu dirección IP para recopilar datos. Las recompensas dependen de airdrops, así que el importe y el momento son impredecibles"
       },
       "de": {
-        "gain": "Punkte (später GRASS-Token)",
+        "gain": "Punkte (später GRASS-Token oder USDC)",
         "note": "Ein DePIN, das deine ungenutzte Bandbreite für KI-Web-Scraping vermietet. Lass die Browser-Erweiterung oder App laufen und sammle Punkte für Laufzeit und tatsächlich genutzte Bandbreite, ausgezahlt über saisonale Airdrops",
         "need": "Mit E-Mail anmelden, Erweiterung oder App installieren und verbunden bleiben",
         "caution": "Deine IP-Adresse wird von anderen zur Datensammlung genutzt. Die Belohnungen hängen von Airdrops ab, Höhe und Zeitpunkt sind also nicht vorhersehbar"
       },
       "ar": {
-        "gain": "نقاط (ثم رموز GRASS لاحقًا)",
+        "gain": "نقاط (ثم رموز GRASS أو USDC لاحقًا)",
         "note": "شبكة DePIN تؤجّر عرض النطاق غير المستخدم لديك لجمع بيانات الويب للذكاء الاصطناعي. أبقِ الإضافة أو التطبيق قيد التشغيل لتجمع نقاطًا حسب مدة الاتصال وعرض النطاق المستخدم فعلًا، وتُوزَّع عبر إسقاطات جوية موسمية",
         "need": "سجّل بالبريد الإلكتروني، وثبّت الإضافة أو التطبيق وابقَ متصلًا",
         "caution": "يستخدم آخرون عنوان IP الخاص بك لجمع البيانات. المكافآت تعتمد على الإسقاطات الجوية، فلا يمكن توقّع قيمتها أو موعدها"
@@ -822,7 +822,7 @@ module.exports = {
       "code": "ELTOCD89E5",
       "ref": "https://join.honeygain.com/ELTOCD89E5",
       "added": "2026-10-08",
-      "checked": "2026-10",
+      "checked": "2026-12",
       "trust": {
         "cash": "yes",
         "price": "na",
@@ -835,59 +835,59 @@ module.exports = {
       ],
       "ja": {
         "gain": "共有した通信量に応じて現金",
-        "note": "使っていない回線を企業のWebデータ収集に貸し出す、通信量シェアの定番アプリ。紹介経由の登録で$3のウェルカムボーナス（公式ブログより）。$20たまるとPayPalなどで出金できる",
-        "need": "メールで登録し、PCやスマホにアプリを入れて動かしたままにする",
+        "note": "使っていない回線を企業のWebデータ収集に貸し出す、通信量シェアの定番アプリ。紹介経由の登録で$3のウェルカムボーナス。$20たまるとPayPalで出金できる",
+        "need": "メールで登録し、WindowsやMac、Linux、Androidにアプリを入れて動かしたままにする（iOS版はない）",
         "caution": "自分のIPアドレスを他社のデータ収集に使わせるしくみ。稼げる額は地域の需要次第で、地域によってはかなり少ない"
       },
       "en": {
         "gain": "Cash for the traffic you share",
-        "note": "The best-known bandwidth-sharing app: it rents your unused connection to businesses for web data collection. Signing up via a referral gives a $3 welcome bonus (per the official blog). Cash out via PayPal and more once you reach $20",
-        "need": "Sign up with email, install the app on your PC or phone, and leave it running",
+        "note": "The best-known bandwidth-sharing app: it rents your unused connection to businesses for web data collection. Signing up via a referral gives a $3 welcome bonus. Cash out via PayPal once you reach $20",
+        "need": "Sign up with email, install the app on Windows, macOS, Linux or Android, and leave it running (there is no iOS version)",
         "caution": "Your IP address is used by others for data collection. Earnings depend on demand in your region and can be very low in some areas"
       },
       "hi": {
         "gain": "शेयर किए गए ट्रैफ़िक के बदले नकद",
-        "note": "बैंडविड्थ शेयर करने वाला सबसे जाना-माना ऐप: यह आपके खाली इंटरनेट कनेक्शन को कंपनियों को वेब डेटा जुटाने के लिए किराए पर देता है। रेफ़रल से साइन अप करने पर $3 वेलकम बोनस (आधिकारिक ब्लॉग के अनुसार)। $20 होने पर PayPal आदि से निकाल सकते हैं",
-        "need": "ईमेल से साइन अप करें, PC या फ़ोन पर ऐप इंस्टॉल करें और चालू छोड़ दें",
+        "note": "बैंडविड्थ शेयर करने वाला सबसे जाना-माना ऐप: यह आपके खाली इंटरनेट कनेक्शन को कंपनियों को वेब डेटा जुटाने के लिए किराए पर देता है। रेफ़रल से साइन अप करने पर $3 वेलकम बोनस। $20 होने पर PayPal से निकाल सकते हैं",
+        "need": "ईमेल से साइन अप करें, Windows, macOS, Linux या Android पर ऐप इंस्टॉल करें और चालू छोड़ दें (iOS ऐप नहीं है)",
         "caution": "आपका IP पता दूसरे लोग डेटा जुटाने के लिए इस्तेमाल करते हैं। कमाई आपके इलाक़े की माँग पर निर्भर है और कुछ जगहों पर बहुत कम होती है"
       },
       "zh": {
         "gain": "按共享流量获得现金",
-        "note": "最知名的带宽共享应用：把闲置网络出租给企业做网页数据采集。通过推荐注册可获得 $3 欢迎奖励（据官方博客）。满 $20 可通过 PayPal 等提现",
-        "need": "用邮箱注册，在电脑或手机上安装应用并保持运行",
+        "note": "最知名的带宽共享应用：把闲置网络出租给企业做网页数据采集。通过推荐注册可获得 $3 欢迎奖励。满 $20 可通过 PayPal 提现",
+        "need": "用邮箱注册，在 Windows、macOS、Linux 或 Android 上安装应用并保持运行（没有 iOS 版）",
         "caution": "你的 IP 地址会被他人用于数据采集。收益取决于所在地区的需求，有些地区非常少"
       },
       "es": {
         "gain": "Dinero por el tráfico que compartes",
-        "note": "La app de compartir ancho de banda más conocida: alquila tu conexión sin usar a empresas para recopilar datos web. Registrarte con un referido da un bono de bienvenida de $3 (según su blog oficial). Cobra por PayPal y otros al llegar a $20",
-        "need": "Regístrate con tu email, instala la app en tu PC o móvil y déjala funcionando",
+        "note": "La app de compartir ancho de banda más conocida: alquila tu conexión sin usar a empresas para recopilar datos web. Registrarte con un referido da un bono de bienvenida de $3. Cobra por PayPal al llegar a $20",
+        "need": "Regístrate con tu email, instala la app en Windows, macOS, Linux o Android y déjala funcionando (no hay versión para iOS)",
         "caution": "Otros usan tu dirección IP para recopilar datos. Lo que ganas depende de la demanda en tu región y puede ser muy poco en algunas zonas"
       },
       "de": {
         "gain": "Geld für den geteilten Datenverkehr",
-        "note": "Die bekannteste App zum Teilen von Bandbreite: Sie vermietet deine ungenutzte Verbindung an Unternehmen zur Web-Datensammlung. Bei Anmeldung über eine Empfehlung gibt es 3 $ Willkommensbonus (laut offiziellem Blog). Auszahlung per PayPal und mehr ab 20 $",
-        "need": "Mit E-Mail anmelden, App auf PC oder Handy installieren und laufen lassen",
+        "note": "Die bekannteste App zum Teilen von Bandbreite: Sie vermietet deine ungenutzte Verbindung an Unternehmen zur Web-Datensammlung. Bei Anmeldung über eine Empfehlung gibt es 3 $ Willkommensbonus. Auszahlung per PayPal ab 20 $",
+        "need": "Mit E-Mail anmelden, App auf Windows, macOS, Linux oder Android installieren und laufen lassen (keine iOS-Version)",
         "caution": "Deine IP-Adresse wird von anderen zur Datensammlung genutzt. Die Einnahmen hängen von der Nachfrage in deiner Region ab und können mancherorts sehr gering sein"
       },
       "ar": {
         "gain": "نقود مقابل حركة البيانات التي تشاركها",
         "note": "أشهر تطبيق لمشاركة عرض النطاق: يؤجّر اتصالك غير المستخدم للشركات لجمع بيانات الويب. التسجيل عبر رابط إحالة يمنح مكافأة ترحيبية قدرها ⁦$3⁩ (حسب المدونة الرسمية). اسحب أرباحك عبر PayPal وغيره عند بلوغ ⁦$20⁩",
-        "need": "سجّل بالبريد الإلكتروني، وثبّت التطبيق على حاسوبك أو هاتفك واتركه يعمل",
+        "need": "سجّل بالبريد الإلكتروني، وثبّت التطبيق على ⁦Windows⁩ أو ⁦macOS⁩ أو ⁦Linux⁩ أو ⁦Android⁩ واتركه يعمل (لا يوجد إصدار ⁦iOS⁩)",
         "caution": "يستخدم آخرون عنوان IP الخاص بك لجمع البيانات. الأرباح تعتمد على الطلب في منطقتك وقد تكون ضئيلة جدًا في بعض المناطق"
       }
     },
     {
       "id": "pawns",
       "name": "Pawns.app",
-      "cat": "app",
+      "cat": "pointsite",
       "type": "loop",
       "global": true,
-      "ease": 4,
+      "ease": 3,
       "official": "https://pawns.app/",
       "code": "20659471",
       "ref": "https://pawns.app/?r=20659471",
       "added": "2026-10-09",
-      "checked": "2026-10",
+      "checked": "2026-12",
       "trust": {
         "cash": "yes",
         "price": "na",
@@ -899,46 +899,46 @@ module.exports = {
         }
       ],
       "ja": {
-        "gain": "共有した通信量に応じて現金",
-        "note": "IPRoyal社の通信量シェアアプリ。PCアプリを入れておくと回線の空きが報酬になる。アンケートやゲームでも稼げる。$5からPayPal・ビットコインなどで出金できる",
-        "need": "メールで登録し、PCにアプリを入れて動かしたままにする",
-        "caution": "スマホでの通信量シェアは2026年4月に終了し、ほったらかしで稼げるのはPCだけ。自分のIPアドレスを他社のデータ収集に使わせるしくみで、額も少なめ"
+        "gain": "アンケートやゲームで現金",
+        "note": "アンケートに答えたり、スマホゲームの課題をこなしたりすると報酬がもらえるスマホアプリ。$5から出金できる。紹介コードで登録すると、最初の3回の出金のたびに$1ずつ、合計で最大$3のボーナスがつく",
+        "need": "AndroidかiOSのスマホにアプリを入れ、メールで登録する。PCではブラウザの管理画面にログインできる",
+        "caution": "以前はPCアプリを動かしたままにして通信量を共有すると稼げたが、2026年12月時点の公式ヘルプにあるのはAndroidとiOSのアプリだけで、稼ぎ方はアンケート・ゲーム・クエストになっている。手を動かす時間が必要で、案件の数は国によって違う"
       },
       "en": {
-        "gain": "Cash for the traffic you share",
-        "note": "IPRoyal’s bandwidth-sharing app. Leave the desktop app running and your spare connection earns money. Surveys and games pay too. Cash out from $5 via PayPal, Bitcoin and more",
-        "need": "Sign up with email, install the desktop app and leave it running",
-        "caution": "Mobile bandwidth sharing ended in April 2026, so passive earning is desktop only. Your IP address is used by others for data collection, and payouts are small"
+        "gain": "Cash for surveys and games",
+        "note": "A phone app that pays for answering surveys and completing tasks in mobile games. Cash out from $5. Signing up with a referral code adds up to $3: $1 with each of your first three payouts",
+        "need": "Install the app on Android or iOS and sign up with an email address. On a computer you can only log in to the dashboard",
+        "caution": "It used to pay for leaving a desktop app running to share bandwidth, but as of December 2026 the official help lists only the Android and iOS apps, with surveys, games and quests. You have to spend time to earn, and how much is on offer depends on your country"
       },
       "hi": {
-        "gain": "शेयर किए गए ट्रैफ़िक के बदले नकद",
-        "note": "IPRoyal का बैंडविड्थ शेयर करने वाला ऐप। डेस्कटॉप ऐप चालू छोड़ दें, आपका खाली कनेक्शन कमाई करता है। सर्वे और गेम से भी कमाई होती है। $5 से PayPal, Bitcoin आदि से निकालें",
-        "need": "ईमेल से साइन अप करें, डेस्कटॉप ऐप इंस्टॉल करें और चालू छोड़ दें",
-        "caution": "मोबाइल पर बैंडविड्थ शेयरिंग अप्रैल 2026 में बंद हो गई, इसलिए पैसिव कमाई सिर्फ़ डेस्कटॉप पर है। आपका IP पता दूसरे लोग डेटा जुटाने के लिए इस्तेमाल करते हैं, और कमाई कम होती है"
+        "gain": "सर्वे और गेम के बदले नकद",
+        "note": "एक मोबाइल ऐप, जिसमें सर्वे के जवाब देने और मोबाइल गेम के काम पूरे करने पर पैसे मिलते हैं। $5 से निकाल सकते हैं। रेफ़रल कोड से साइन अप करने पर पहली तीन निकासी पर $1-$1, यानी कुल $3 तक का बोनस मिलता है",
+        "need": "Android या iOS फ़ोन पर ऐप इंस्टॉल करें और ईमेल से साइन अप करें। कंप्यूटर पर डैशबोर्ड में लॉग इन कर सकते हैं",
+        "caution": "पहले कंप्यूटर पर ऐप चालू छोड़कर बैंडविड्थ शेयर करने पर पैसे मिलते थे, पर दिसंबर 2026 में आधिकारिक हेल्प में सिर्फ़ Android और iOS ऐप हैं, और कमाई सर्वे, गेम और क्वेस्ट से होती है। इसमें समय देना पड़ता है, और कितने काम मिलेंगे यह देश पर निर्भर है"
       },
       "zh": {
-        "gain": "按共享流量获得现金",
-        "note": "IPRoyal 旗下的带宽共享应用。让电脑端应用保持运行，闲置网络就能赚钱。问卷和游戏也能赚。满 $5 可通过 PayPal、比特币等提现",
-        "need": "用邮箱注册，在电脑上安装应用并保持运行",
-        "caution": "手机端带宽共享已于 2026 年 4 月停止，躺赚只能用电脑。你的 IP 地址会被他人用于数据采集，收益也不多"
+        "gain": "做问卷、玩游戏得现金",
+        "note": "一款手机应用：回答问卷、完成手机游戏里的任务即可获得报酬。满 $5 可提现。用推荐码注册，前三次提现每次加 $1，最多 $3",
+        "need": "在 Android 或 iOS 手机上安装应用，并用邮箱注册。在电脑上可以登录网页后台",
+        "caution": "过去让电脑端应用保持运行、共享带宽就能赚钱，但截至 2026 年 12 月，官方帮助只列出 Android 和 iOS 应用，赚钱方式是问卷、游戏和任务。需要花时间操作，任务多少因国家而异"
       },
       "es": {
-        "gain": "Dinero por el tráfico que compartes",
-        "note": "La app de compartir ancho de banda de IPRoyal. Deja la app de escritorio funcionando y tu conexión sobrante genera dinero. También paga por encuestas y juegos. Cobra desde $5 por PayPal, Bitcoin y más",
-        "need": "Regístrate con tu email, instala la app de escritorio y déjala funcionando",
-        "caution": "Compartir ancho de banda en el móvil terminó en abril de 2026, así que lo pasivo solo funciona en PC. Otros usan tu dirección IP para recopilar datos, y se gana poco"
+        "gain": "Dinero por encuestas y juegos",
+        "note": "Una app móvil que paga por responder encuestas y completar tareas en juegos. Se cobra desde $5. Con un código de referido se suman hasta $3: $1 en cada uno de los tres primeros cobros",
+        "need": "Instala la app en Android o iOS y regístrate con tu email. En el ordenador puedes entrar en el panel web",
+        "caution": "Antes pagaba por dejar la app de escritorio compartiendo ancho de banda, pero en diciembre de 2026 la ayuda oficial solo menciona las apps para Android e iOS, con encuestas, juegos y misiones. Hay que dedicarle tiempo, y la oferta depende del país"
       },
       "de": {
-        "gain": "Geld für den geteilten Datenverkehr",
-        "note": "Die Bandbreiten-App von IPRoyal. Lass die Desktop-App laufen, und deine freie Verbindung bringt Geld. Umfragen und Spiele zahlen ebenfalls. Auszahlung ab 5 $ per PayPal, Bitcoin und mehr",
-        "need": "Mit E-Mail anmelden, Desktop-App installieren und laufen lassen",
-        "caution": "Das Teilen mobiler Bandbreite wurde im April 2026 eingestellt, passives Verdienen geht also nur noch am Desktop. Deine IP-Adresse wird von anderen zur Datensammlung genutzt, und die Auszahlungen sind klein"
+        "gain": "Geld für Umfragen und Spiele",
+        "note": "Eine Handy-App, die für Umfragen und Aufgaben in Handyspielen zahlt. Auszahlung ab 5 $. Mit Empfehlungscode gibt es bis zu 3 $ extra: je 1 $ bei den ersten drei Auszahlungen",
+        "need": "App auf Android oder iOS installieren und mit E-Mail anmelden. Am Computer kann man sich im Web-Dashboard anmelden",
+        "caution": "Früher brachte es Geld, die Desktop-App laufen zu lassen und Bandbreite zu teilen. Stand Dezember 2026 nennt die offizielle Hilfe nur noch die Apps für Android und iOS mit Umfragen, Spielen und Quests. Man muss Zeit investieren, und das Angebot hängt vom Land ab"
       },
       "ar": {
-        "gain": "نقود مقابل حركة البيانات التي تشاركها",
-        "note": "تطبيق مشاركة عرض النطاق من IPRoyal. اترك تطبيق الحاسوب يعمل ليكسب اتصالك غير المستخدم مالًا. الاستبيانات والألعاب تدفع أيضًا. اسحب أرباحك من ⁦$5⁩ عبر PayPal وبيتكوين وغيرها",
-        "need": "سجّل بالبريد الإلكتروني، وثبّت تطبيق الحاسوب واتركه يعمل",
-        "caution": "توقفت مشاركة عرض النطاق على الهاتف في أبريل 2026، فالكسب السلبي على الحاسوب فقط. يستخدم آخرون عنوان IP الخاص بك لجمع البيانات، والأرباح قليلة"
+        "gain": "نقود مقابل الاستبيانات والألعاب",
+        "note": "تطبيق للهاتف يدفع مقابل الإجابة عن الاستبيانات وإكمال مهام في ألعاب الهاتف. يمكن السحب من ⁦$5⁩. التسجيل برمز إحالة يضيف حتى ⁦$3⁩: دولار واحد مع كل سحب من أول ثلاثة",
+        "need": "ثبّت التطبيق على هاتف ⁦Android⁩ أو ⁦iOS⁩ وسجّل بالبريد الإلكتروني. وعلى الحاسوب يمكن الدخول إلى لوحة التحكم",
+        "caution": "كان يدفع سابقًا مقابل ترك تطبيق الحاسوب يعمل لمشاركة عرض النطاق، لكن المساعدة الرسمية في ديسمبر 2026 لا تذكر سوى تطبيقي ⁦Android⁩ و⁦iOS⁩ مع الاستبيانات والألعاب والمهام. يحتاج الكسب إلى وقتك، ويختلف المتاح حسب بلدك"
       }
     },
     {
@@ -1420,7 +1420,7 @@ module.exports = {
       "ref": "",
       "noRef": true,
       "added": "2026-10-24",
-      "checked": "2026-10",
+      "checked": "2026-12",
       "trust": {
         "cash": "yes",
         "price": "yes",
@@ -1431,43 +1431,43 @@ module.exports = {
         "gain": "受給者に選ばれると月10 ADAを1年間（2027年分）",
         "note": "Cardano上の世界向けベーシックインカム基金。寄付されたADAをステーキングなどで運用し、その収益を受給者に毎月ADAで配る。2027年分は月10 ADAを12か月。所得の審査はない。運営はアメリカのDotare, LLC。紹介特典はない",
         "need": "18歳以上。公式サイトから登録し、受け取りたい年ごとに申し込む。順番が回ってきたら簡単な本人確認（人間であることの確認）をして、受け取り用のCardanoウォレットを用意する",
-        "caution": "2027年分は申し込みが2026年8月31日、登録が11月30日で締め切りと案内されていて、今から登録した場合にいつから受け取れるかは確認できていない。配布は順番待ちで、2026年10月24日時点のサイト表示では登録者147人に対し受給者は2人。ADAは価格が大きく上下する"
+        "caution": "2027年分の申し込みと登録は締め切られていて、今から登録すると2028年分以降の順番待ちになる。配布は順番どおり。2026年12月25日時点のサイト表示は、登録者194人、これまでに受け取った人7人、資金のついた枠8つで、10 ADAは約1.31ドル。ADAは価格が大きく上下する"
       },
       "en": {
         "gain": "10 ADA a month for a year if you are chosen (2027 cycle)",
         "note": "A global basic income fund on Cardano. Donated ADA is put to work through staking and similar, and the earnings are paid to recipients in ADA each month. For 2027 that is 10 ADA a month for 12 months. No income test. Run by Dotare, LLC in the US. No referral bonus",
         "need": "Be 18 or older. Sign up on the official site and apply for each year you want to take part. When your turn comes, pass a quick identity check (to show you are human) and set up a Cardano wallet to receive payments",
-        "caution": "For the 2027 cycle, applications closed on 31 Aug 2026 and enrollment closes on 30 Nov 2026; when someone signing up now would start receiving is not confirmed. Payouts go in line order, and as of 24 Oct 2026 the site showed 147 citizens and 2 beneficiaries. ADA’s price swings a lot"
+        "caution": "People who join now are in line for 2028 or later: applications and enrollment for 2027 have closed. Payouts go in line order. On 25 Dec 2026 the site showed 194 citizens, 7 people paid so far and 8 funded seats, and gave 10 ADA as about $1.31. ADA’s price swings a lot"
       },
       "zh": {
         "gain": "入选受益人后每月 10 ADA，持续一年（2027 年度）",
         "note": "Cardano 上面向全球的基本收入基金。把捐赠的 ADA 通过质押等方式运作，收益每月以 ADA 发给领取者。2027 年度为每月 10 ADA，共 12 个月。没有收入审查。运营方为美国的 Dotare, LLC。没有推荐奖励",
         "need": "须年满 18 岁。在官网注册，并为想参加的每一年分别申请。轮到你时完成简单的身份验证（确认你是真人），并准备用于收款的 Cardano 钱包",
-        "caution": "2027 年度的申请已于 2026 年 8 月 31 日截止，登记将于 11 月 30 日截止；现在注册的人从何时开始领取尚未确认。按排队顺序发放，截至 2026 年 10 月 24 日网站显示登记 147 人、受益人 2 人。ADA 价格波动很大"
+        "caution": "2027 年度的申请和登记均已截止，现在注册要排队等 2028 年度或之后。按排队顺序发放。截至 2026 年 12 月 25 日，网站显示登记 194 人、至今领取过的有 7 人、已有资金的名额 8 个，10 ADA 约合 1.31 美元。ADA 价格波动很大"
       },
       "hi": {
         "gain": "चुने जाने पर एक साल तक हर महीने 10 ADA (2027 साइकिल)",
         "note": "Cardano पर एक वैश्विक बेसिक इनकम फ़ंड। दान में मिले ADA को स्टेकिंग आदि से लगाया जाता है और कमाई हर महीने ADA में पाने वालों को दी जाती है। 2027 के लिए 12 महीने तक 10 ADA महीना। आय की कोई जाँच नहीं। संचालक अमेरिका की Dotare, LLC। कोई रेफ़रल बोनस नहीं",
         "need": "उम्र 18 साल या ज़्यादा होनी चाहिए। आधिकारिक साइट पर साइन अप करें और जिस साल हिस्सा लेना हो उसके लिए आवेदन करें। आपकी बारी आने पर छोटी-सी पहचान जाँच (कि आप इंसान हैं) पूरी करें और भुगतान पाने के लिए Cardano वॉलेट बनाएँ",
-        "caution": "2027 साइकिल के लिए आवेदन 31 अगस्त 2026 को बंद हो गए और नामांकन 30 नवंबर 2026 को बंद होगा; अभी साइन अप करने वालों को कब से पैसे मिलेंगे, इसकी पुष्टि नहीं हुई है। भुगतान कतार के क्रम में होता है, और 24 अक्टूबर 2026 को साइट पर 147 नागरिक और 2 लाभार्थी दिख रहे थे। ADA की कीमत बहुत ऊपर-नीचे होती है"
+        "caution": "2027 के लिए आवेदन और नामांकन बंद हो चुके हैं; अभी जुड़ने वाले 2028 या उसके बाद की कतार में होंगे। भुगतान कतार के क्रम में होता है। 25 दिसंबर 2026 को साइट पर 194 नागरिक, अब तक पैसे पाने वाले 7 लोग और फ़ंड वाली 8 सीटें दिख रही थीं, और 10 ADA लगभग $1.31 के बराबर थे। ADA की कीमत बहुत ऊपर-नीचे होती है"
       },
       "es": {
         "gain": "10 ADA al mes durante un año si te eligen (ciclo 2027)",
         "note": "Un fondo de renta básica global en Cardano. Los ADA donados se invierten con staking y similares, y los rendimientos se pagan cada mes en ADA a los beneficiarios. Para 2027 son 10 ADA al mes durante 12 meses. Sin control de ingresos. Lo gestiona Dotare, LLC (EE. UU.). Sin bono por referidos",
         "need": "Ser mayor de 18 años. Regístrate en la web oficial y solicita cada año en que quieras participar. Cuando te toque, pasa una breve verificación de identidad (para comprobar que eres humano) y crea un monedero de Cardano para recibir los pagos",
-        "caution": "Para el ciclo 2027, las solicitudes cerraron el 31 de agosto de 2026 y la inscripción cierra el 30 de noviembre de 2026; no está confirmado desde cuándo cobraría quien se registre ahora. Se paga por orden de fila, y a 24 de octubre de 2026 la web mostraba 147 ciudadanos y 2 beneficiarios. El precio del ADA sube y baja mucho"
+        "caution": "Las solicitudes y la inscripción para 2027 ya cerraron: quien se registre ahora espera turno para 2028 o después. Se paga por orden de fila. El 25 de diciembre de 2026 la web mostraba 194 ciudadanos, 7 personas que ya han cobrado y 8 plazas financiadas, y cifraba 10 ADA en unos $1,31. El precio del ADA sube y baja mucho"
       },
       "de": {
         "gain": "10 ADA im Monat ein Jahr lang, wenn du ausgewählt wirst (Zyklus 2027)",
         "note": "Ein globaler Grundeinkommensfonds auf Cardano. Gespendete ADA werden u. a. per Staking angelegt, die Erträge gehen jeden Monat in ADA an die Empfänger. Für 2027 sind das 10 ADA im Monat für 12 Monate. Keine Einkommensprüfung. Betreiber ist Dotare, LLC (USA). Kein Empfehlungsbonus",
         "need": "Mindestens 18 Jahre alt sein. Auf der offiziellen Seite anmelden und dich für jedes Jahr bewerben, in dem du teilnehmen willst. Wenn du an der Reihe bist, eine kurze Identitätsprüfung bestehen (um zu zeigen, dass du ein Mensch bist) und eine Cardano-Wallet für die Auszahlungen einrichten",
-        "caution": "Für den Zyklus 2027 endete die Bewerbung am 31. August 2026, die Einschreibung endet am 30. November 2026; ab wann jemand, der sich jetzt anmeldet, etwas bekommt, ist nicht bestätigt. Ausgezahlt wird in der Reihenfolge der Warteschlange, und am 24. Oktober 2026 zeigte die Seite 147 Bürger und 2 Empfänger. Der ADA-Kurs schwankt stark"
+        "caution": "Bewerbung und Einschreibung für 2027 sind beendet; wer sich jetzt anmeldet, wartet auf 2028 oder später. Ausgezahlt wird in der Reihenfolge der Warteschlange. Am 25. Dezember 2026 zeigte die Seite 194 Bürger, 7 bisherige Empfänger und 8 finanzierte Plätze; 10 ADA waren rund 1,31 $ wert. Der ADA-Kurs schwankt stark"
       },
       "ar": {
         "gain": "⁦10 ADA⁩ شهريًا لمدة سنة إن اختِرت (دورة 2027)",
         "note": "صندوق دخل أساسي عالمي على ⁦Cardano⁩. تُستثمر تبرعات ⁦ADA⁩ عبر التخزين (⁦staking⁩) ونحوه، وتُدفع العوائد للمستفيدين شهريًا بعملة ⁦ADA⁩. في 2027 يحصل المستفيد على ⁦10 ADA⁩ شهريًا لمدة 12 شهرًا. لا يوجد فحص للدخل. تديره ⁦Dotare, LLC⁩ في الولايات المتحدة. لا توجد مكافأة إحالة",
         "need": "أن يكون عمرك 18 عامًا أو أكثر. سجّل في الموقع الرسمي وقدّم طلبًا لكل سنة تريد المشاركة فيها. عندما يحين دورك، اجتز تحققًا سريعًا من الهوية (للتأكد أنك إنسان) وأنشئ محفظة ⁦Cardano⁩ لاستلام الدفعات",
-        "caution": "في دورة 2027 أُغلق باب الطلبات في 31 أغسطس 2026 ويُغلق التسجيل في 30 نوفمبر 2026، ولم يتأكد متى يبدأ من يسجّل الآن في الاستلام. يُصرف حسب ترتيب الطابور، وفي 24 أكتوبر 2026 أظهر الموقع 147 مواطنًا ومستفيدَين اثنين. سعر ⁦ADA⁩ يتقلب كثيرًا"
+        "caution": "أُغلق باب الطلبات والتسجيل لدورة 2027، ومن يسجّل الآن ينتظر دوره لسنة 2028 أو ما بعدها. يُصرف حسب ترتيب الطابور. في 25 ديسمبر 2026 أظهر الموقع 194 مواطنًا، و7 أشخاص استلموا حتى الآن، و8 مقاعد ممولة، وقدّر ⁦10 ADA⁩ بنحو ⁦$1.31⁩. سعر ⁦ADA⁩ يتقلب كثيرًا"
       }
     },
     {
@@ -1683,7 +1683,7 @@ module.exports = {
       "ref": "",
       "noRef": true,
       "added": "2026-10-24",
-      "checked": "2026-10",
+      "checked": "2026-12",
       "trust": {
         "cash": "yes",
         "price": "na",
@@ -1694,43 +1694,43 @@ module.exports = {
         "gain": "毎月1日に、参加者で等分した少額の現金（Venmo）",
         "note": "アメリカの「誰でも参加できるベーシックインカム」の社会実験。寄付を基金にして運用し、毎月その0.5%を参加者全員で等分してVenmoで配る。寄付しても受け取る額は増えない。創設者は Ryan Frigo 氏。紹介特典はない",
         "need": "18歳以上のアメリカ居住者。Venmoのアカウントで1セントの送金をして本人確認する（身分証の提出や所得の審査はない）",
-        "caution": "2026年10月時点で日本からは利用できない（利用規約ではアメリカ居住者のみ対象。日本から使えないことは実際に試して確認）。1人あたりの額はごくわずかで、基金の運用成績しだいで減り、配分は保証されず、いつ止まってもおかしくないと明記されている。運営は法人ではない「非公式の社会実験」とされている。受け取ったお金は自分で所得として申告する必要がある"
+        "caution": "2026年10月時点で日本からは利用できない（利用規約ではアメリカ居住者のみ対象。日本から使えないことは実際に試して確認）。1人あたりの額はごくわずか（2026年12月は278人で分けて月約0.10ドル）で、基金の運用成績しだいで減り、配分は保証されず、いつ止まってもおかしくないと明記されている。運営は法人ではない「非公式の社会実験」とされている。受け取ったお金は自分で所得として申告する必要がある"
       },
       "en": {
         "gain": "A small equal cash share on the 1st of each month (Venmo)",
         "note": "A US social experiment in a “basic income anyone can join”. Donations go into an invested fund, and each month 0.5% of it is split equally among all participants and paid via Venmo. Donating does not increase what you get. Founded by Ryan Frigo. No referral bonus",
         "need": "US residents aged 18+. Verify with a 1¢ Venmo transaction (no ID upload, no means test)",
-        "caution": "As of Oct 2026 it cannot be used from Japan (the terms limit it to US residents; not working from Japan was confirmed first-hand). The per-person amount is tiny, falls with the pool, and payouts are stated to be not guaranteed and able to stop at any time. It describes itself as an informal social experiment, not a company. Recipients must report payments as income"
+        "caution": "As of Oct 2026 it cannot be used from Japan (the terms limit it to US residents; not working from Japan was confirmed first-hand). The per-person amount is tiny (about $0.10 a month among 278 people in Dec 2026), falls with the pool, and payouts are stated to be not guaranteed and able to stop at any time. It describes itself as an informal social experiment, not a company. Recipients must report payments as income"
       },
       "zh": {
         "gain": "每月 1 日按人数平分的少量现金（Venmo）",
         "note": "美国的“人人可参加的基本收入”社会实验。把捐款作为基金进行投资，每月将其 0.5% 平分给所有参与者，通过 Venmo 发放。捐款不会让你领到更多。创始人为 Ryan Frigo。没有推荐奖励",
         "need": "年满 18 岁的美国居民。用 Venmo 账户转账 1 美分完成验证（无需上传证件，也不审查收入）",
-        "caution": "截至 2026 年 10 月无法在日本使用（使用条款只面向美国居民；已亲自确认在日本无法使用）。每人金额极少，会随基金表现减少，官方明确发放不受保证、随时可能停止。运营方自称“非正式的社会实验”，并非公司。收到的钱需自行申报为收入"
+        "caution": "截至 2026 年 10 月无法在日本使用（使用条款只面向美国居民；已亲自确认在日本无法使用）。每人金额极少（2026 年 12 月由 278 人平分，每月约 0.10 美元），会随基金表现减少，官方明确发放不受保证、随时可能停止。运营方自称“非正式的社会实验”，并非公司。收到的钱需自行申报为收入"
       },
       "hi": {
         "gain": "हर महीने की 1 तारीख़ को बराबर बँटी थोड़ी नकद रकम (Venmo)",
         "note": "अमेरिका का “कोई भी जुड़ सके ऐसी बेसिक इनकम” वाला सामाजिक प्रयोग। दान एक निवेशित फ़ंड में जाते हैं, और हर महीने उसका 0.5% सभी प्रतिभागियों में बराबर बाँटकर Venmo से दिया जाता है। दान करने से आपकी रकम नहीं बढ़ती। संस्थापक Ryan Frigo। कोई रेफ़रल बोनस नहीं",
         "need": "18 साल या ज़्यादा उम्र के अमेरिकी निवासी। Venmo से 1 सेंट का लेन-देन करके सत्यापन करें (ID अपलोड या आय जाँच नहीं)",
-        "caution": "अक्टूबर 2026 तक इसे जापान से इस्तेमाल नहीं किया जा सकता (शर्तों के अनुसार सिर्फ़ अमेरिकी निवासी; जापान से न चलने की पुष्टि खुद आज़माकर की गई)। प्रति व्यक्ति रकम बहुत कम है, फ़ंड के प्रदर्शन के साथ घटती है, और साफ़ लिखा है कि भुगतान की गारंटी नहीं है और कभी भी रुक सकता है। यह खुद को कंपनी नहीं, बल्कि “अनौपचारिक सामाजिक प्रयोग” बताता है। मिली रकम को आय के रूप में खुद घोषित करना होता है"
+        "caution": "अक्टूबर 2026 तक इसे जापान से इस्तेमाल नहीं किया जा सकता (शर्तों के अनुसार सिर्फ़ अमेरिकी निवासी; जापान से न चलने की पुष्टि खुद आज़माकर की गई)। प्रति व्यक्ति रकम बहुत कम है (दिसंबर 2026 में 278 लोगों में बँटकर लगभग $0.10 महीना), फ़ंड के प्रदर्शन के साथ घटती है, और साफ़ लिखा है कि भुगतान की गारंटी नहीं है और कभी भी रुक सकता है। यह खुद को कंपनी नहीं, बल्कि “अनौपचारिक सामाजिक प्रयोग” बताता है। मिली रकम को आय के रूप में खुद घोषित करना होता है"
       },
       "es": {
         "gain": "Una pequeña parte igual en efectivo el día 1 de cada mes (Venmo)",
         "note": "Un experimento social en EE. UU. de «renta básica a la que cualquiera puede unirse». Las donaciones van a un fondo invertido y cada mes el 0,5 % se reparte a partes iguales entre todos los participantes por Venmo. Donar no aumenta lo que recibes. Fundado por Ryan Frigo. Sin bono por referidos",
         "need": "Residentes en EE. UU. mayores de 18 años. Verificación con una transacción de 1 centavo en Venmo (sin subir documentos ni prueba de ingresos)",
-        "caution": "A octubre de 2026 no se puede usar desde Japón (los términos lo limitan a residentes en EE. UU.; se comprobó en persona que no funciona desde Japón). La cantidad por persona es mínima, baja si cae el fondo, y se indica que los pagos no están garantizados y pueden detenerse en cualquier momento. Se describe como un experimento social informal, no como una empresa. Quien cobra debe declarar los pagos como ingresos"
+        "caution": "A octubre de 2026 no se puede usar desde Japón (los términos lo limitan a residentes en EE. UU.; se comprobó en persona que no funciona desde Japón). La cantidad por persona es mínima (unos $0,10 al mes entre 278 personas en diciembre de 2026), baja si cae el fondo, y se indica que los pagos no están garantizados y pueden detenerse en cualquier momento. Se describe como un experimento social informal, no como una empresa. Quien cobra debe declarar los pagos como ingresos"
       },
       "de": {
         "gain": "Am 1. jedes Monats ein kleiner, gleicher Geldanteil (Venmo)",
         "note": "Ein US-Sozialexperiment für ein „Grundeinkommen, bei dem jeder mitmachen kann“. Spenden fließen in einen angelegten Fonds, jeden Monat werden 0,5 % davon gleichmäßig an alle Teilnehmenden per Venmo verteilt. Spenden erhöht deinen Betrag nicht. Gegründet von Ryan Frigo. Kein Empfehlungsbonus",
         "need": "Wohnsitz in den USA und mindestens 18 Jahre. Verifizierung mit einer 1-Cent-Transaktion über Venmo (kein Ausweis-Upload, keine Bedürftigkeitsprüfung)",
-        "caution": "Stand Oktober 2026 nicht aus Japan nutzbar (die Bedingungen beschränken es auf Menschen mit Wohnsitz in den USA; dass es aus Japan nicht funktioniert, wurde selbst getestet). Der Betrag pro Person ist winzig, sinkt mit dem Topf, und laut eigener Angabe sind die Auszahlungen nicht garantiert und können jederzeit enden. Es bezeichnet sich als informelles soziales Experiment, nicht als Unternehmen. Empfänger müssen die Zahlungen als Einkommen angeben"
+        "caution": "Stand Oktober 2026 nicht aus Japan nutzbar (die Bedingungen beschränken es auf Menschen mit Wohnsitz in den USA; dass es aus Japan nicht funktioniert, wurde selbst getestet). Der Betrag pro Person ist winzig (im Dezember 2026 rund 0,10 $ im Monat bei 278 Personen), sinkt mit dem Topf, und laut eigener Angabe sind die Auszahlungen nicht garantiert und können jederzeit enden. Es bezeichnet sich als informelles soziales Experiment, nicht als Unternehmen. Empfänger müssen die Zahlungen als Einkommen angeben"
       },
       "ar": {
         "gain": "حصة نقدية صغيرة متساوية في اليوم الأول من كل شهر (⁦Venmo⁩)",
         "note": "تجربة اجتماعية أمريكية لـ«دخل أساسي يمكن لأي شخص الانضمام إليه». تذهب التبرعات إلى صندوق مستثمَر، وكل شهر يُقسَّم ⁦0.5%⁩ منه بالتساوي على جميع المشاركين ويُدفع عبر ⁦Venmo⁩. التبرع لا يزيد ما تحصل عليه. المؤسس ⁦Ryan Frigo⁩. لا توجد مكافأة إحالة",
         "need": "للمقيمين في الولايات المتحدة بعمر 18 عامًا فأكثر. التحقق بمعاملة قدرها سنت واحد عبر ⁦Venmo⁩ (دون رفع هوية أو فحص للدخل)",
-        "caution": "حتى أكتوبر 2026 لا يمكن استخدامه من اليابان (الشروط تقصره على المقيمين في الولايات المتحدة، وتأكدنا بالتجربة أنه لا يعمل من اليابان). الحصة للفرد ضئيلة جدًا وتنخفض مع أداء الصندوق، ويُذكر صراحةً أن الدفعات غير مضمونة وقد تتوقف في أي وقت. يصف نفسه بأنه تجربة اجتماعية غير رسمية وليس شركة. على المستلم الإبلاغ عن المبالغ بوصفها دخلًا"
+        "caution": "حتى أكتوبر 2026 لا يمكن استخدامه من اليابان (الشروط تقصره على المقيمين في الولايات المتحدة، وتأكدنا بالتجربة أنه لا يعمل من اليابان). الحصة للفرد ضئيلة جدًا (نحو ⁦$0.10⁩ شهريًا بين 278 شخصًا في ديسمبر 2026) وتنخفض مع أداء الصندوق، ويُذكر صراحةً أن الدفعات غير مضمونة وقد تتوقف في أي وقت. يصف نفسه بأنه تجربة اجتماعية غير رسمية وليس شركة. على المستلم الإبلاغ عن المبالغ بوصفها دخلًا"
       }
     },
     {
@@ -2711,7 +2711,7 @@ module.exports = {
       "official": "https://brave.com/brave-rewards/",
       "noRef": true,
       "added": "2026-11-02",
-      "checked": "2026-11",
+      "checked": "2026-12",
       "trust": {
         "cash": "yes",
         "price": "yes",
@@ -2917,13 +2917,13 @@ module.exports = {
     },
     {
       "id": "pawns",
-      "ja": "PCに入れておくだけ。$5から現金で出金できる",
-      "en": "Just leave it running on your PC. Cash out from $5",
-      "zh": "装在电脑上就行。满 $5 即可提现",
-      "hi": "बस PC पर चालू छोड़ दें। $5 से नकद निकालें",
-      "es": "Solo déjala funcionando en tu PC. Cobra en efectivo desde $5",
-      "ar": "اتركه يعمل على الحاسوب فقط. اسحب أرباحك نقدًا من ⁦$5⁩",
-      "de": "Einfach auf dem PC laufen lassen. Auszahlung ab 5 $"
+      "ja": "アンケートやゲームで報酬がもらえるスマホアプリ。$5から現金で出金できる",
+      "en": "A phone app that pays for surveys and games. Cash out from $5",
+      "zh": "做问卷、玩游戏就有报酬的手机应用。满 $5 即可提现",
+      "hi": "सर्वे और गेम के बदले पैसे देने वाला मोबाइल ऐप। $5 से नकद निकालें",
+      "es": "App móvil que paga por encuestas y juegos. Cobra en efectivo desde $5",
+      "ar": "تطبيق للهاتف يدفع مقابل الاستبيانات والألعاب. اسحب أرباحك نقدًا من ⁦$5⁩",
+      "de": "Handy-App, die für Umfragen und Spiele zahlt. Auszahlung ab 5 $"
     },
     {
       "id": "sweatcoin",
@@ -5364,7 +5364,7 @@ module.exports = {
       "statAll": "掲載サービス",
       "statLoop": "継続して入るもの",
       "statGlobal": "海外からも使えるもの",
-      "statDate": "情報の確認月",
+      "statDate": "いちばん新しい確認月",
       "bookTitle": "普通預金 ご入金明細",
       "thDate": "年月日",
       "thMemo": "摘要",
@@ -5408,7 +5408,7 @@ module.exports = {
       "w1": "特典の額や条件はよく変わります。登録前に、必ず公式サイトのキャンペーンページを確認してください。",
       "w2": "暗号資産でもらう特典は価格が上下します。",
       "w4": "「月◯万円が自動で入る」と高額な教材に誘導するものは、ここで紹介しているサービスとは別物です。",
-      "foot": "2026年10月時点の情報です。投資を勧めるものではありません。",
+      "foot": "情報を確認した月は、それぞれの項目に書いています。投資を勧めるものではありません。",
       "brandPlain": "不労所得研究所",
       "count": "{n}件を表示中",
       "none": "条件に合うサービスはありません。",
@@ -6182,7 +6182,7 @@ module.exports = {
       "statAll": "services listed",
       "statLoop": "pay out repeatedly",
       "statGlobal": "work outside Japan",
-      "statDate": "last checked",
+      "statDate": "latest check",
       "bookTitle": "STATEMENT OF DEPOSITS",
       "thDate": "DATE",
       "thMemo": "DESCRIPTION",
@@ -6226,7 +6226,7 @@ module.exports = {
       "w1": "Bonus amounts and conditions change often. Always check the official campaign page before signing up.",
       "w2": "Crypto rewards go up and down in value.",
       "w4": "Courses that promise “¥100,000 a month on autopilot” for a high fee have nothing to do with the services listed here.",
-      "foot": "Information as of October 2026. This is not investment advice.",
+      "foot": "Each entry shows when it was last checked. This is not investment advice.",
       "count": "{n} services shown",
       "none": "No services match these filters.",
       "global": "Global",
@@ -7043,7 +7043,7 @@ module.exports = {
       "w1": "बोनस की रकम और शर्तें अक्सर बदलती हैं। साइन अप से पहले आधिकारिक कैंपेन पेज ज़रूर देखें।",
       "w2": "क्रिप्टो इनाम की कीमत ऊपर-नीचे होती रहती है।",
       "w4": "“हर महीने अपने-आप ¥100,000” का वादा करके महँगे कोर्स बेचने वालों का यहाँ दी गई सेवाओं से कोई लेना-देना नहीं है।",
-      "foot": "जानकारी अक्टूबर 2026 तक की है। यह निवेश सलाह नहीं है।",
+      "foot": "हर एंट्री में लिखा है कि उसकी जाँच आख़िरी बार कब हुई। यह निवेश सलाह नहीं है।",
       "count": "{n} सेवाएँ दिख रही हैं",
       "none": "इन फ़िल्टर से कोई सेवा मेल नहीं खाती।",
       "global": "ग्लोबल",
@@ -7816,7 +7816,7 @@ module.exports = {
       "statAll": "收录服务",
       "statLoop": "持续到账",
       "statGlobal": "日本以外可用",
-      "statDate": "最后核实",
+      "statDate": "最近一次核实",
       "bookTitle": "存款明细",
       "thDate": "日期",
       "thMemo": "摘要",
@@ -7860,7 +7860,7 @@ module.exports = {
       "w1": "奖励金额和条件经常变化。注册前请务必查看官方活动页面。",
       "w2": "以加密货币发放的奖励，价格会上下波动。",
       "w4": "以“每月自动到账 10 万日元”为噱头、推销高价课程的，与本页介绍的服务毫无关系。",
-      "foot": "信息截至 2026 年 10 月。不构成投资建议。",
+      "foot": "每一项都写明最后核实的月份。不构成投资建议。",
       "count": "显示 {n} 项服务",
       "none": "没有符合条件的服务。",
       "global": "全球",
@@ -8679,7 +8679,7 @@ module.exports = {
       "w1": "Los importes y las condiciones de los bonos cambian a menudo. Revisa siempre la página oficial de la campaña antes de registrarte.",
       "w2": "Las recompensas en criptomonedas suben y bajan de valor.",
       "w4": "Los cursos caros que prometen «100.000 ¥ al mes en piloto automático» no tienen nada que ver con los servicios de esta página.",
-      "foot": "Información a octubre de 2026. No es asesoramiento de inversión.",
+      "foot": "Cada ficha indica cuándo se revisó por última vez. No es asesoramiento de inversión.",
       "count": "{n} servicios",
       "none": "Ningún servicio coincide con estos filtros.",
       "global": "Global",
@@ -9496,7 +9496,7 @@ module.exports = {
       "w1": "تتغير قيمة المكافآت وشروطها كثيرًا. راجع دائمًا صفحة الحملة الرسمية قبل التسجيل.",
       "w2": "تتقلب قيمة المكافآت المدفوعة بالعملات المشفرة صعودًا وهبوطًا.",
       "w4": "الدورات الباهظة التي تَعِد بـ«100,000 ين شهريًا تلقائيًا» لا علاقة لها بالخدمات المدرجة هنا.",
-      "foot": "المعلومات محدّثة حتى أكتوبر 2026. هذه ليست نصيحة استثمارية.",
+      "foot": "يذكر كل إدراج متى روجع آخر مرة. هذه ليست نصيحة استثمارية.",
       "count": "عدد الخدمات المعروضة: {n}",
       "none": "لا توجد خدمات مطابقة لهذه الفلاتر.",
       "global": "عالمي",
@@ -10269,7 +10269,7 @@ module.exports = {
       "statAll": "Dienste gelistet",
       "statLoop": "zahlen wiederholt",
       "statGlobal": "auch außerhalb Japans",
-      "statDate": "zuletzt geprüft",
+      "statDate": "letzte Prüfung",
       "bookTitle": "KONTOAUSZUG GUTSCHRIFTEN",
       "thDate": "DATUM",
       "thMemo": "BUCHUNGSTEXT",
@@ -10313,7 +10313,7 @@ module.exports = {
       "w1": "Bonushöhe und Bedingungen ändern sich oft. Prüf vor der Anmeldung immer die offizielle Aktionsseite.",
       "w2": "Belohnungen in Kryptowährung schwanken im Wert.",
       "w4": "Teure Kurse, die „100.000 Yen im Monat ganz automatisch“ versprechen, haben nichts mit den hier gelisteten Diensten zu tun.",
-      "foot": "Stand: Oktober 2026. Keine Anlageberatung.",
+      "foot": "Bei jedem Eintrag steht, wann er zuletzt geprüft wurde. Keine Anlageberatung.",
       "count": "{n} Dienste angezeigt",
       "none": "Keine Dienste passen zu diesen Filtern.",
       "global": "Weltweit",
@@ -12436,6 +12436,16 @@ module.exports = {
     "policyengine-us"
   ],
   "CORRECTIONS": [
+    {
+      "date": "2026-12-25",
+      "en": "Pawns.app was listed as a passive app that pays for leaving a desktop app running. The official help now lists only the Android and iOS apps, which pay for surveys, games and quests, so the entry, the home page pick and the category were changed. The Hapitas entry also still showed the October offer; it now shows the offer seen in December.",
+      "ja": "Pawns.app を「PCアプリを動かしたままにすると稼げるほったらかしアプリ」として載せていました。公式ヘルプにあるのは Android と iOS のアプリだけで、稼ぎ方はアンケート・ゲーム・クエストに変わっていたため、説明とトップのおすすめの文、分類を直しました。ハピタスも10月の特典のままだったので、12月に確認した内容に直しました。",
+      "zh": "Pawns.app 曾被列为“让电脑端应用保持运行就能赚钱”的躺赚应用。官方帮助现在只列出 Android 和 iOS 应用，靠问卷、游戏和任务赚钱，因此修改了说明、首页推荐和分类。Hapitas 仍显示 10 月的优惠，也已改为 12 月确认的内容。",
+      "hi": "Pawns.app को ऐसे पैसिव ऐप के रूप में दिखाया गया था जो कंप्यूटर पर चालू छोड़ने पर पैसे देता है। आधिकारिक हेल्प में अब सिर्फ़ Android और iOS ऐप हैं, जो सर्वे, गेम और क्वेस्ट के पैसे देते हैं, इसलिए विवरण, होम पेज की सिफ़ारिश और श्रेणी बदली गई। Hapitas में भी अक्टूबर का ऑफ़र दिख रहा था; अब दिसंबर में देखा गया ऑफ़र है।",
+      "es": "Pawns.app figuraba como app pasiva que paga por dejar abierta la app de escritorio. La ayuda oficial ya solo menciona las apps para Android e iOS, que pagan por encuestas, juegos y misiones, así que se cambiaron la ficha, la recomendación de la portada y la categoría. La ficha de Hapitas seguía con la oferta de octubre; ahora muestra la vista en diciembre.",
+      "de": "Pawns.app stand als passive App in der Liste, die für das Laufenlassen einer Desktop-App zahlt. Die offizielle Hilfe nennt nur noch die Apps für Android und iOS, die für Umfragen, Spiele und Quests zahlen; Eintrag, Empfehlung auf der Startseite und Kategorie wurden geändert. Bei Hapitas stand noch die Aktion vom Oktober, jetzt die vom Dezember.",
+      "ar": "كان ⁦Pawns.app⁩ مدرجًا كتطبيق سلبي يدفع مقابل ترك تطبيق الحاسوب يعمل. لم تعد المساعدة الرسمية تذكر سوى تطبيقي ⁦Android⁩ و⁦iOS⁩ اللذين يدفعان مقابل الاستبيانات والألعاب والمهام، فغيّرنا الوصف وتوصية الصفحة الرئيسية والفئة. وكان إدراج ⁦Hapitas⁩ يعرض عرض أكتوبر، وصار يعرض ما رأيناه في ديسمبر."
+    },
     {
       "date": "2026-11-19",
       "us": true,
