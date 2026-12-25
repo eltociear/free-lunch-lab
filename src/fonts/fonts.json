@@ -2081,6 +2081,42 @@
     "chars": "FLabcehnru不労得所研究"
    }
   ],
+  "pt:body:400": [
+   {
+    "file": "zen-kaku-gothic-new-400-pt-c8395248b1.woff2",
+    "chars": "!\"#$%()+,-./0123456789:?@ABCDEFGHIJKLMNOPQRSTUVWYabcdefghijklmnopqrstuvwxyz| ·Öàáãçéêíñóõابةرعليदनहिी्—’…‹›←↑→↓↗↩−△✓✗✦中文日本語"
+   },
+   {
+    "file": "zen-kaku-gothic-new-400-pt-4180a2c6f5.woff2",
+    "chars": "';<=>XZ[\\]{}ºÁÉÍ×Úâô÷úʻ€"
+   }
+  ],
+  "pt:body:700": [
+   {
+    "file": "zen-kaku-gothic-new-700-pt-9ffc954a39.woff2",
+    "chars": "';<=>XZ[\\]{}ºÁÉÍ×Úâô÷úʻ€"
+   },
+   {
+    "file": "zen-kaku-gothic-new-700-pt-6fcaf76702.woff2",
+    "chars": "!\"#$%()+,-./0123456789:?@ABCDEFGHIJKLMNOPQRSTUVWYabcdefghijklmnopqrstuvwxyz| ·Öàáãçéêíñóõابةرعليदनहिी्—’…‹›←↑→↓↗↩−△✓✗✦中文日本語"
+   }
+  ],
+  "pt:display": [
+   {
+    "file": "dela-gothic-one-400-pt-ff105f9b62.woff2",
+    "chars": ",:?ABCFIOQZabcdefghijlmnopqrstuvzáãí"
+   },
+   {
+    "file": "dela-gothic-one-400-pt-f890889571.woff2",
+    "chars": "'()+.DHLMPRSxçéêõú"
+   }
+  ],
+  "pt:dot": [
+   {
+    "file": "dotgothic16-400-pt-5945cb9b0f.woff2",
+    "chars": "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~…‹›←↑→↓↗↩−△✓✗✦"
+   }
+  ],
   "zh:ava": [
    {
     "file": "dela-gothic-one-400-zh-7bae6950fd.woff2",

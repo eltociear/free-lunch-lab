@@ -21,6 +21,7 @@ const path = require('path');
 const { execFileSync } = require('child_process');
 const crypto = require('crypto');
 const { LANGS, SERVICES, T, CATS, ESSAYS, GUIDES = [], QUIZ, CALC, BI_NEWS = [], BI_NEWS_REGIONS = {}, TIMELINE = [], WRP, JB } = require('./src/data.js');
+const { PART, PARTS } = require('./src/partial');
 const { servicesFor } = require('./src/shindan.js');
 const { ranking: rankingOf, MAX: RANK_MAX } = require('./src/ranking.js');
 
@@ -103,13 +104,14 @@ const FDIR = path.join(__dirname, 'src/fonts');
 const FMAN = JSON.parse(fs.readFileSync(path.join(FDIR, 'fonts.json'), 'utf8')).faces;
 const BODY = { en: 'Zen Kaku Gothic New', ja: 'Zen Kaku Gothic New', es: 'Zen Kaku Gothic New', de: 'Zen Kaku Gothic New', zh: 'Noto Sans SC', hi: 'Noto Sans Devanagari', ar: 'Noto Sans Arabic' };
 const DISP = { en: ['Dela Gothic One', 400], ja: ['Dela Gothic One', 400], es: ['Dela Gothic One', 400], de: ['Dela Gothic One', 400], zh: ['Noto Sans SC', 900], hi: ['Noto Sans Devanagari', 700], ar: ['Noto Kufi Arabic', 700] };
+for (const l of PARTS) { BODY[l] = PART[l].fonts.body; DISP[l] = PART[l].fonts.og; }
 const b64 = f => fs.readFileSync(path.join(FDIR, f)).toString('base64');
 function siteFonts(lang) {
   const face = (key, fam, w) => (FMAN[key] || []).map(c => `@font-face{font-family:"${fam}";font-weight:${w};font-display:block;src:url(data:font/woff2;base64,${b64(c.file)}) format("woff2");unicode-range:${unicodeRange([...c.chars])}}`).join('\n');
   const [df, dw] = DISP[lang];
   return [
     face(`${lang}:body:700`, BODY[lang], 700),
-    lang === 'hi' ? '' : face(`${lang}:display`, df, dw),
+    lang === 'hi' || (PART[lang] && !PART[lang].fonts.display) ? '' : face(`${lang}:display`, df, dw),
     face(`${lang}:dot`, 'DotGothic16', 400),
     face('logo', 'FLL Logo', 900),
     face(`${lang}:ava`, 'Dela Gothic One', 400),
@@ -493,6 +495,12 @@ for (const lang of ONLY) {
   for (const g of GUIDES) { const html = guideHtml(g, lang); const rel = `guide/${lang}/${g.id}.jpg`, key = hash(html); if (fresh(rel, key)) kept++; else todo.push({ rel, key, mk: () => html, format: 'jpeg' }); }
   { const html = wrpHtml(lang), rel = `guide/${lang}/${WRP.id}.jpg`, key = hash(html); if (fresh(rel, key)) kept++; else todo.push({ rel, key, mk: () => html, format: 'jpeg' }); }
   { const html = jbHtml(lang), rel = `guide/${lang}/${JB.id}.jpg`, key = hash(html); if (fresh(rel, key)) kept++; else todo.push({ rel, key, mk: () => html, format: 'jpeg' }); }
+}
+// 一部のページだけがある言語: 入口・計算機の結果・その言語だけのページ
+for (const lang of PARTS) {
+  const P = PART[lang], card = (t, d, eb) => essayHtml({ title: { [lang]: t }, desc: { [lang]: d } }, lang).replace(/(<p class="cat"[^>]*>)[^<]*/, `$1${esc(eb)}`).replace('</style>', `${P.fonts.ogCss || ''}</style>`).replace('</body>', OP_REFIT + '</body>');
+  const list = [[`hub/${lang}/ai.jpg`, card(P.hub.title, P.hub.desc, P.hub.eb)], [`own/${lang}/index.jpg`, card(P.page.title, P.page.desc, P.page.eb)], ...Object.keys(AID_CARDS[lang]).map(k => [`aid/${lang}/${k}.jpg`, aidHtml(lang, k).replace('</style>', `${P.fonts.ogCss || ''}</style>`)])];
+  for (const [rel, html] of list) { const key = hash(html); if (fresh(rel, key)) kept++; else todo.push({ rel, key, mk: () => html, format: 'jpeg' }); }
 }
 // 見本: 書体と文字の向きがちがう言語・種類から。中身が src/og と同じ版（指紋が一致）のものだけくらべる
 async function compare() {

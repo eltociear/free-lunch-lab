@@ -98,9 +98,10 @@ const BOOT = String.raw`
 })();
 `;
 
-function context(lang, D, L) {
+// extra: 一部対応の言語（src/partial/）の書き方の上書き
+function context(lang, D, L, extra = '') {
   const ctx = vm.createContext({ D, L, LANG: lang, LOC: calcJs.LOCALE[lang], PAGE_C: null });
-  vm.runInContext(calcJs.CLIENT + CLIENT, ctx);
+  vm.runInContext(calcJs.CLIENT + CLIENT + extra, ctx);
   const call = (fn, ...args) => { ctx.__a = JSON.parse(JSON.stringify(args)); const v = vm.runInContext(`${fn}.apply(null, __a)`, ctx); return v === undefined ? v : JSON.parse(JSON.stringify(v)); };
   return { presets: JSON.parse(vm.runInContext('JSON.stringify(PRESETS)', ctx)), parse: q => call('aidParse', q), query: s => call('aidQuery', s), calc: s => call('aidCalc', s), controls: s => call('aidControls', s), result: s => call('aidResult', s), text: s => call('aidText', s), who: s => call('whoName', s),
     loc: (n, id) => { ctx.__n = n; ctx.__i = id; return vm.runInContext('loc(__n, country(__i))', ctx); }, dol: n => call('dol', n), num: n => call('num', n), pct: n => call('pct', n), times: n => call('times', n) };

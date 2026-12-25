@@ -39,6 +39,8 @@
 
 ## About
 
+The site is complete in 7 languages. A few pages also exist in Brazilian Portuguese as a trial: [AI and basic income](https://neteru-nyukin.eltociear.workers.dev/pt/ai/), the [AI dividend calculator](https://neteru-nyukin.eltociear.workers.dev/pt/calc/ai-dividend/) and [basic income in Brazil](https://neteru-nyukin.eltociear.workers.dev/pt/renda-basica-brasil/). Their texts live in `src/partial/`; they are not part of the weekly updates.
+
 Free Lunch Lab is a curated, multilingual list of apps and projects that pay you just for existing: basic-income-style schemes such as Ğ1, Circles, Gradido and Idena, plus a few point and cashback apps. Most of them verify that you are a unique human today; schemes for AI agents are welcome once they exist. Every entry also says whether it has been confirmed to work from Japan. The site is a static site in 7 languages (English, Japanese, Simplified Chinese, Hindi, Spanish, German and Arabic) with a page per service and a list of basic income organizations.
 
 - Live site: https://neteru-nyukin.eltociear.workers.dev

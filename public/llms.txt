@@ -226,6 +226,7 @@
 - [Español](https://neteru-nyukin.eltociear.workers.dev/es/)
 - [Deutsch](https://neteru-nyukin.eltociear.workers.dev/de/)
 - [العربية](https://neteru-nyukin.eltociear.workers.dev/ar/)
+- Português (a few pages only): [Renda básica no Brasil: existe? O que diz a lei, o Bolsa Família e Maricá](https://neteru-nyukin.eltociear.workers.dev/pt/renda-basica-brasil/), [Quando a IA vai trazer uma renda básica? O que está decidido, o que foi dito e o que mostram os dados](https://neteru-nyukin.eltociear.workers.dev/pt/ai/), [Se o lucro da IA fosse dividido entre todos, quanto você receberia?](https://neteru-nyukin.eltociear.workers.dev/pt/calc/ai-dividend/)
 
 ## Optional
 

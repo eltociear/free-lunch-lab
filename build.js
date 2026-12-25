@@ -4,6 +4,8 @@ const crypto = require('crypto');
 const path = require('path');
 const { SITE_URL, LANGS, DEFAULT_LANG, SERVICES, PICKS, NEWS, CATS, T, ORGS, ORG_GROUPS, ORG_REGIONS, ORG_PREVIEW, GRAVE, VERIFY, VERIFY_ORDER, TIMELINE, ESSAYS, OSS_GROUPS, OSS_PREVIEW, OPEN_DATA, DATASETS = [], GUIDES = [], QUIZ, CALC, BI_NEWS = [], BI_NEWS_REGIONS = {}, HOUSEHOLD, CORRECTIONS = [], WRP, JB } = require('./src/data.js');
 const HUB = require('./src/ai-hub.js');
+// 一部のページだけがある言語（src/partial/）。LANGS のループには入らない
+const { PART, PARTS, partMissing } = require('./src/partial');
 const { servicesFor } = require('./src/shindan.js');
 const { ranking: rankingOf, TIERS: RANK_TIERS, POINTS: RANK_POINTS, MAX: RANK_MAX, FRESH_MONTHS: RANK_FRESH_MONTHS } = require('./src/ranking.js');
 const calcJs = require('./src/calc.js');
@@ -31,10 +33,14 @@ const BODY_FONT = { en: 'Zen Kaku Gothic New', ja: 'Zen Kaku Gothic New', es: 'Z
 const DISPLAY_FONT = { en: ['Dela Gothic One', 400, 'block'], ja: ['Dela Gothic One', 400, 'swap'], es: ['Dela Gothic One', 400, 'block'], de: ['Dela Gothic One', 400, 'block'], zh: ['Noto Sans SC', 900, 'swap'], ar: ['Noto Kufi Arabic', 700, 'optional'] };
 // 言語メニュー（🌐 日本語 ▾）。JS がなくても details で開閉できる
 const LANG_LABEL = { ...LANG_NAMES, en: 'English' };
+for (const [l, P] of Object.entries(PART)) { LANG_TAG[l] = P.tag; OG_LOCALE[l] = P.og; LANG_LABEL[l] = P.label; BODY_FONT[l] = P.fonts.body; if (P.fonts.block) BODY_DISPLAY[l] = P.fonts.block; if (P.fonts.display) DISPLAY_FONT[l] = P.fonts.display; }
+// そのページがある言語: 7 言語と、そのパスのページがある一部対応の言語
+const langsOf = pathFor => [...LANGS, ...PARTS.filter(l => PART[l].paths.has(pathFor(l)))];
 const GLOBE = '<svg class="globe" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm-9 9h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z"/></svg>';
-function langMenu(lang, pathFor) {
+function langMenu(lang, pathFor, langs = langsOf(pathFor)) {
+  if (langs.length < 2) return '';
   const L = T[lang];
-  const links = LANGS.map(l => `<a href="${pathFor(l)}" hreflang="${LANG_TAG[l]}" lang="${LANG_TAG[l]}"${RTL.has(l) ? ' dir="rtl"' : ''}${l === lang ? ' aria-current="page"' : ''}>${LANG_LABEL[l]}</a>`).join('');
+  const links = langs.map(l => `<a href="${pathFor(l)}" hreflang="${LANG_TAG[l]}" lang="${LANG_TAG[l]}"${RTL.has(l) ? ' dir="rtl"' : ''}${l === lang ? ' aria-current="page"' : ''}>${LANG_LABEL[l]}</a>`).join('');
   return `<details class="lm"><summary>${GLOBE}<span class="vh">${esc(L.langLabel)}: </span><span class="lm-name">${LANG_LABEL[lang]}</span></summary><div class="lang" role="group" aria-label="${esc(L.langLabel)}">${links}</div></details>`;
 }
 // 言語メニューの外を押すか Esc で閉じる
@@ -43,6 +49,10 @@ const MENU_JS = `<script>(function(){function close(f,k){document.querySelectorA
 // 広い画面は横並び（.nav）、狭い画面はメニュー（details なので JS なしでも開く）。どちらか一方だけが表示される
 const NAV = [['ben', l => `${urlPath(l)}guides/${JB.id}/`], ['calc', l => `${urlPath(l)}calc/`], ['ai', l => `${urlPath(l)}ai/`], ['essays', l => `${urlPath(l)}essays/`], ['apps', l => urlPath(l), '#list'], ['faq', l => urlPath(l), '#faq']];
 function navMenu(lang, here) {
+  if (PART[lang]) {
+    const P = PART[lang], links = P.nav.map(([k, href, t]) => `<a href="${href}?s=nav-${k}"${here === href ? ' aria-current="page"' : ''}>${esc(t)}</a>`).join('');
+    return `<nav class="nav" aria-label="${esc(P.menu)}">${links}</nav><details class="lm hm"><summary>${esc(P.menu)}</summary><nav class="lang" aria-label="${esc(P.menu)}">${links}</nav></details>`;
+  }
   const L = T[lang], [menu, ...names] = L.navM;
   if (names.length !== NAV.length) throw new Error(`${lang}.navM: ${NAV.length + 1} labels needed`);
   const links = NAV.map(([k, f, hash = ''], i) => { const to = f(lang); return `<a href="${hash && here === to ? hash : `${to}?s=nav-${k}${hash}`}"${!hash && (here === to || here.startsWith(to)) ? ` aria-current="${here === to ? 'page' : 'true'}"` : ''}>${esc(names[i])}</a>`; }).join('');
@@ -990,7 +1000,7 @@ function shareRow(lang, head, url, { compact = false, label = '', id = '', mk = 
 // 言語ごとに、その国でリンクが回る経路を先頭（金の主ボタン）に。中国語は WeChat にウェブのシェア URL がないので、コピーを先頭に
 // URL は mk(経路) で作り、経路ごとに ?s=wa / line / tg / x / copy / native を付けて Worker の記録で数える
 // スマホ（指で操作する端末）で navigator.share があれば、端末のシェアを主ボタンにして、ほかは枠線のボタンに下げる
-const CH_ORDER = { ja: ['line', 'x', 'hb', 'wa', 'tg', 'copy'], zh: ['copy', 'x', 'tg', 'wa'], hi: ['wa', 'x', 'tg', 'copy'], ar: ['wa', 'x', 'tg', 'copy'], es: ['wa', 'x', 'tg', 'copy'], en: ['x', 'wa', 'tg', 'copy'], de: ['x', 'wa', 'tg', 'copy'] };
+const CH_ORDER = { ja: ['line', 'x', 'hb', 'wa', 'tg', 'copy'], zh: ['copy', 'x', 'tg', 'wa'], hi: ['wa', 'x', 'tg', 'copy'], ar: ['wa', 'x', 'tg', 'copy'], es: ['wa', 'x', 'tg', 'copy'], en: ['x', 'wa', 'tg', 'copy'], de: ['x', 'wa', 'tg', 'copy'], ...Object.fromEntries(PARTS.map(l => [l, PART[l].share])) };
 const sic = d => `<svg class="sic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">${d}</svg>`;
 const CH_ICON = {
   x: XSVG.replace('width="14" height="14"', 'width="16" height="16"'),
@@ -1787,7 +1797,7 @@ html[lang="zh-Hans"] .qz-t,html[lang="hi"] .qz-t,html[lang="ar"] .qz-t{font-weig
 const sName = (s, l) => (l === 'ja' ? s.name : s.nameEn || s.name);
 // meta description 用に長さをそろえる（日本語・中国語は 80〜120 字、それ以外は 110〜160 字が目安）。
 // 長すぎるときは、目安の下限より後ろに文の区切りがあればそこで切り、なければ途中で切って … を付ける
-const DESC_RANGE = lang => (lang === 'ja' || lang === 'zh' ? [80, 120] : [110, 160]);
+const DESC_RANGE = lang => (lang === 'ja' || lang === 'zh' || (PART[lang] && PART[lang].cjk) ? [80, 120] : [110, 160]);
 function clip(str, lang) {
   const [min, n] = DESC_RANGE(lang);
   const a = [...str];
@@ -1932,13 +1942,28 @@ function copyScript(L) {
 }
 
 // 個別ページ・団体ページで共通の外枠（head、上のバー、フッター）
-function shell(lang, { title, desc, hrefFor, pathFor, ld, ogType, body, script = '', pr = false, image = `${SITE_URL}/og/${lang}.png`, extraHead = '', noindex = false }) {
+// 一部対応の言語のページの仕上げ: その言語にないページへのリンクを英語のページに向けて印を付ける。JSON-LD・link の絶対 URL も同じ
+function partFix(lang, html) {
+  const P = PART[lang], pre = urlPath(lang), mark = ` (${esc(P.inEn)})`;
+  const to = href => { const [, p, rest] = href.match(/^([^?#]*)(.*)$/); if (P.paths.has(p)) return null; return p === pre ? P.home + rest : (p.startsWith(pre) ? '/' + p.slice(pre.length) : p) + rest; };
+  return html
+    .replace(/<a\b([^>]*?) href="(\/[^"]*)"([^>]*)>([\s\S]*?)<\/a>/g, (m, a, href, b, inner) => {
+      if (/hreflang=/.test(a + b)) return m;
+      const t = to(href);
+      if (t === null) return m;
+      if (t.startsWith(P.home)) return `<a${a} href="${t}"${b}>${inner}</a>`;
+      const at = inner.indexOf('</b>');
+      return `<a${a} href="${t}" hreflang="en"${b}>${at < 0 ? inner + mark : inner.slice(0, at) + mark + inner.slice(at)}</a>`;
+    })
+    .replace(new RegExp(`"${SITE_URL}(${pre}[^"]*)"`, 'g'), (m, p) => { const t = to(p); return t === null ? m : `"${SITE_URL}${t}"`; });
+}
+function shell(lang, { title, desc, hrefFor, pathFor, ld, ogType, body, script = '', pr = false, image = `${SITE_URL}/og/${lang}.png`, extraHead = '', noindex = false, langs = langsOf(pathFor) }) {
   const L = T[lang];
   const rtl = RTL.has(lang);
   const home = urlPath(lang);
   const url = hrefFor(lang);
-  const alts = LANGS.map(l => `<link rel="alternate" hreflang="${LANG_TAG[l]}" href="${hrefFor(l)}">`).join('\n');
-  return `<!doctype html>
+  const alts = langs.map(l => `<link rel="alternate" hreflang="${LANG_TAG[l]}" href="${hrefFor(l)}">`).join('\n');
+  const html = `<!doctype html>
 <html lang="${LANG_TAG[lang]}"${rtl ? ' dir="rtl"' : ''}>
 <head>
 <meta charset="utf-8">
@@ -1950,7 +1975,7 @@ function shell(lang, { title, desc, hrefFor, pathFor, ld, ogType, body, script =
 <link rel="alternate" type="application/rss+xml" title="${esc(L.title)} RSS" href="${feedAbs(lang)}">
 ${extraHead}${ICONS}
 ${alts}
-<link rel="alternate" hreflang="x-default" href="${hrefFor(DEFAULT_LANG)}">
+${langs.includes(DEFAULT_LANG) ? `<link rel="alternate" hreflang="x-default" href="${hrefFor(DEFAULT_LANG)}">` : `<link rel="alternate" hreflang="x-default" href="${url}">`}
 <meta property="og:site_name" content="${esc(L.brandPlain)}">
 <meta property="og:type" content="${ogType}">
 <meta property="og:title" content="${esc(title)}">
@@ -1972,18 +1997,19 @@ ${alts}
   <div class="bar-in">
     <a class="brand" href="${home}">${L.brand}${L.brandSub ? `<small dir="auto">${esc(L.brandSub)}</small>` : ''}</a>
     ${navMenu(lang, pathFor(lang))}
-    ${langMenu(lang, pathFor)}${MENU_JS}
+    ${langMenu(lang, pathFor, langs)}${MENU_JS}
   </div>
 </div>
 <div class="wrap">
 ${pr ? `<p class="pr"><b>PR</b><span>${L.pr}</span></p>\n` : ''}${body}
 </div>
-<footer class="foot-band detail-foot"><div class="wrap foot"><span>${esc(L.foot)}</span><a class="xlink" href="https://x.com/FreeLunchLab" target="_blank" rel="me noopener" aria-label="X: @FreeLunchLab"><svg class="xicon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span dir="ltr">@FreeLunchLab</span></a><a class="xlink" href="https://github.com/eltociear/free-lunch-lab" target="_blank" rel="me noopener" aria-label="GitHub: ${esc(L.ghLabel)}"><svg class="xicon" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>${esc(L.ghLabel)}</span></a><a class="xlink" href="${feedPath(lang)}" aria-label="${esc(L.rssLabel)}"><svg class="xicon" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M2 2.5A11.5 11.5 0 0 1 13.5 14h-2A9.5 9.5 0 0 0 2 4.5zm0 4A7.5 7.5 0 0 1 9.5 14h-2A5.5 5.5 0 0 0 2 8.5zM3.5 11a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3z"/></svg><span>RSS</span></a><a href="${essaysPath(lang)}">${esc(L.essaysTitle)}</a><a href="${biNewsPath(lang)}">${esc(L.biNewsTitle)}</a><a href="${qzPath(lang)}">${esc(L.shindanTitle)}</a><a href="${calcPath(lang)}">${esc(L.calcTitle)}</a><a href="${calcIdxPath(lang)}">${esc(cfill(L.footCountries, { n: CALC_WORLD.length }))}</a><a href="${badgePath(lang)}">${esc(L.badgeTitle)}</a><a href="${dataPath(lang)}">${esc(L.odTitle)}</a><a href="${aboutPath(lang)}">${esc(L.abNav)}</a><span class="dot">${esc(L.brandPlain)}</span></div></footer>
+<footer class="foot-band detail-foot"><div class="wrap foot"><span>${esc(L.foot)}</span><a class="xlink" href="https://x.com/FreeLunchLab" target="_blank" rel="me noopener" aria-label="X: @FreeLunchLab"><svg class="xicon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span dir="ltr">@FreeLunchLab</span></a><a class="xlink" href="https://github.com/eltociear/free-lunch-lab" target="_blank" rel="me noopener" aria-label="GitHub: ${esc(L.ghLabel)}"><svg class="xicon" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>${esc(L.ghLabel)}</span></a><a class="xlink" href="${feedPath(lang)}" aria-label="${esc(L.rssLabel)}"><svg class="xicon" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M2 2.5A11.5 11.5 0 0 1 13.5 14h-2A9.5 9.5 0 0 0 2 4.5zm0 4A7.5 7.5 0 0 1 9.5 14h-2A5.5 5.5 0 0 0 2 8.5zM3.5 11a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3z"/></svg><span>RSS</span></a>${PART[lang] ? PART[lang].foot.map(([href, t]) => `<a href="${href}">${esc(t)}</a>`).join('') : `<a href="${essaysPath(lang)}">${esc(L.essaysTitle)}</a><a href="${biNewsPath(lang)}">${esc(L.biNewsTitle)}</a><a href="${qzPath(lang)}">${esc(L.shindanTitle)}</a><a href="${calcPath(lang)}">${esc(L.calcTitle)}</a><a href="${calcIdxPath(lang)}">${esc(cfill(L.footCountries, { n: CALC_WORLD.length }))}</a><a href="${badgePath(lang)}">${esc(L.badgeTitle)}</a><a href="${dataPath(lang)}">${esc(L.odTitle)}</a><a href="${aboutPath(lang)}">${esc(L.abNav)}</a>`}<span class="dot">${esc(L.brandPlain)}</span></div></footer>
 <div class="toast" id="toast" role="status" hidden></div>
 ${script}
 </body>
 </html>
 `;
+  return PART[lang] ? partFix(lang, html) : html;
 }
 
 // ---- UBIの団体・プロジェクト（/organizations/）。お金がもらえるサービスではないので、紹介ボタンや sponsored は付けない
@@ -2387,6 +2413,24 @@ const AID_D = Object.fromEntries(LANGS.map(l => [l, { defaults: CALC.defaults, g
     models: ['priceLuna', 'priceTerra', 'priceSol', 'priceAstra'].map(k => [AID_TOK[k].unit.split(', ').pop(), AID_TOK[k].value]), chips: [...new Set(['world', CALC.defaults[l], 'us', 'jp'])] } }]));
 const AID_KEYS = ['calcUnits', 'calcMoney', 'calcMoneyPlain', 'calcUsdCur', 'calcPeople'];
 const AID_CTX = Object.fromEntries(LANGS.map(l => [l, aidJs.context(l, AID_D[l], T[l])]));
+// 一部対応の言語: 国と通貨の名前は Intl から作り（names・cur で直せる）、書き方の違いは P.client（calc.js・ai-dividend.js の CLIENT のあとに置く ES5）で上書きする
+const defOf = l => (PART[l] ? PART[l].def : CALC.defaults[l]);
+const PART_D = Object.fromEntries(PARTS.map(l => {
+  const P = PART[l], rn = new Intl.DisplayNames(P.tag, { type: 'region' }), bad = [];
+  const col = new Intl.Collator(P.tag);
+  const name = c => { const n = (P.names || {})[c.id] || rn.of(c.id.toUpperCase()); if (n.toUpperCase() !== c.id.toUpperCase()) return n; bad.push(c.id); return c.name.en; };
+  const cur = c => (P.cur || {})[c.currency] || (P.curName || String)(new Intl.NumberFormat(P.tag, { style: 'currency', currency: c.currency, currencyDisplay: 'name' }).formatToParts(5).find(x => x.type === 'currency').value);
+  const countries = CALC_WORLD.map(c => ({ id: c.id, currency: c.currency, name: { [l]: name(c) }, cur: { [l]: cur(c) }, ...(c.plain ? { plain: true } : {}), def: c.def, pop: { all: c.pop.all }, usd: sig(c.usd) }));
+  if (bad.length) console.warn(`WARNING: ${l}: no country name for ${bad.join(', ')} (English used)`);
+  const nm = Object.fromEntries(countries.map(c => [c.id, c.name[l]]));
+  return [l, { defaults: { [l]: P.def }, countries, groups: calcWorld.REGIONS.map(r => ({ label: T[l]['calcRegion_' + r], ids: CALC_WORLD.filter(c => c.region === r).map(c => c.id).sort((a, b) => col.compare(nm[a], nm[b])) })), aid: { ...AID_D.en.aid, chips: P.chips } }];
+}));
+const partClient = l => `PRESETS = ${JSON.stringify(Object.fromEntries([...P_WHO(l), ['tokens', 'world']].map(([k, w]) => [k, { w, b: k === 'tokens' ? 't' : 'p', p: 100, g: 1, x: 0 }])))};\n${PART[l].client || ''}`;
+function P_WHO(l) { return ['world', PART[l].def, 'us'].map(w => [w, w]); }
+for (const l of PARTS) {
+  AID_D[l] = PART_D[l]; AID_CTX[l] = aidJs.context(l, AID_D[l], T[l], partClient(l));
+  for (const k of Object.keys(T.en.aid)) { const v = T[l].aid[k]; if (!v || (Array.isArray(T.en.aid[k]) && v.length !== T.en.aid[k].length)) { partMissing.add(`${l}.aid.${k}`); PART[l].T.aid[k] = T.en.aid[k]; } }
+}
 for (const l of LANGS) {
   for (const k of Object.keys(T.ja.aid)) if (!T[l].aid[k] || (Array.isArray(T.ja.aid[k]) && T[l].aid[k].length !== T.ja.aid[k].length)) throw new Error(`missing or different length: ${l}.aid.${k}`);
   const strs = Object.values(T[l].aid).flat();
@@ -2402,7 +2446,7 @@ for (const [w, n] of [['world', AID_R.pop], ['jp', CALC_WORLD.find(c => c.id ===
 const aidCard = (l, k) => { const X = AID_CTX[l], s = X.presets[k], r = X.calc(s), A = T[l].aid, o = { who: X.who(s), n: AID_R.n, m: X.loc(r.month, r.cur.id) }; return (k === 'tokens' ? A.ogT : A.og).map(t => cfill(t, o)); };
 // カードの一覧（src/ai-dividend-cards.json: 題, 説明, カードの3行）。og.js が画像に、src/worker.js が /calc/ai-dividend/?r={world|us|jp|tokens} の og:title などに使う
 {
-  const list = Object.fromEntries(LANGS.map(l => [l, Object.fromEntries(Object.keys(AID_CTX[l].presets).map(k => { const c = aidCard(l, k); return [k, [`${c[0]}: ${c[1]}`, `${c[2]} | ${T[l].aid.h1}`, ...c]]; }))]));
+  const list = Object.fromEntries([...LANGS, ...PARTS].map(l => [l, Object.fromEntries(Object.keys(AID_CTX[l].presets).map(k => { const c = aidCard(l, k); return [k, [`${c[0]}: ${c[1]}`, `${c[2]} | ${T[l].aid.h1}`, ...c]]; }))]));
   const file = path.join(__dirname, 'src/ai-dividend-cards.json'), json = JSON.stringify(list) + '\n';
   if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== json) fs.writeFileSync(file, json);
 }
@@ -2414,7 +2458,7 @@ function aidPage(lang) {
   const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: L.brandPlain, item: abs(lang) }, { '@type': 'ListItem', position: 2, name: L.calcTitle, item: calcAbs(lang) }, { '@type': 'ListItem', position: 3, name: A.short, item: url } ] },
     { '@type': 'WebApplication', name: A.short, url, description: A.desc, applicationCategory: 'FinanceApplication', operatingSystem: 'Any', inLanguage: LANG_TAG[lang], isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } }] };
-  const rows = ['world', ...new Set([CALC.defaults[lang], 'us', 'jp'])].map(id => { const s = X.parse({ w: id }), r = X.calc(s), usd = r.cur.currency === 'USD'; return `<tr><th scope="row"><a href="?${esc(X.query(s))}">${esc(X.who(s))}</a></th><td>${esc(X.num(r.n))}</td><td><b>${esc(X.loc(r.month, r.cur.id))}</b>${usd ? '' : `<br><small>${esc(X.dol(r.month))}</small>`}</td><td>${esc(X.loc(r.year, r.cur.id))}</td></tr>`; }).join('');
+  const rows = (PART[lang] ? PART[lang].chips : ['world', ...new Set([CALC.defaults[lang], 'us', 'jp'])]).map(id => { const s = X.parse({ w: id }), r = X.calc(s), usd = r.cur.currency === 'USD'; return `<tr><th scope="row"><a href="?${esc(X.query(s))}">${esc(X.who(s))}</a></th><td>${esc(X.num(r.n))}</td><td><b>${esc(X.loc(r.month, r.cur.id))}</b>${usd ? '' : `<br><small>${esc(X.dol(r.month))}</small>`}</td><td>${esc(X.loc(r.year, r.cur.id))}</td></tr>`; }).join('');
   const srcs = [essayPath(lang, ESSAYS.find(e => e.id === 'ai-company-profits-per-person')), 'https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W', essayPath(lang, ESSAYS.find(e => e.id === 'altman-trillion-ai-tokens')), calcIdxPath(lang)];
   const body = `<nav class="crumbs" aria-label="${esc(L.crumbLabel)}"><ol><li><a href="${home}">${esc(L.brandPlain)}</a></li><li><a href="${calcPath(lang)}">${esc(L.calcTitle)}</a></li><li aria-current="page">${esc(A.short)}</li></ol></nav>
 <main class="cx">
@@ -2422,13 +2466,13 @@ function aidPage(lang) {
 <form class="cx-form" id="aid" onsubmit="return false"><div id="aidCtl" style="display:grid;gap:20px">${X.controls(s0)}</div></form>
 <section class="cx-res" id="aidRes" aria-live="polite">${X.result(s0)}</section>
 <div class="aid-share">${channelShare(lang, head, k => `${url}?${q0}&s=aid-${k}`, { primary: L.calcShareX, label: A.shareH, id: 'aidShare', order: CH_ORDER[lang].filter(k => k !== 'hb') }).replace('id="aidShare"', `id="aidShare" data-head="${esc(head)}" data-q="${esc(q0)}"`)}</div>
-${readNext(lang, ['altman-trillion-ai-tokens', 'hub', 'ai-company-profits-per-person'], 'aid')}
+${readNext(lang, PART[lang] ? ['own', 'hub', 'altman-trillion-ai-tokens'] : ['altman-trillion-ai-tokens', 'hub', 'ai-company-profits-per-person'], 'aid')}
 <section class="g-sec"><h2>${esc(A.tabH)}</h2><div class="cx-tw"><table class="cx-tbl"><thead><tr>${A.tab.split(' | ').map(c => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div></section>
 <section class="g-sec cx-note"><h2>${esc(A.noteH)}</h2><ul class="g-list">${A.notes.map(t => `<li>${esc(cfill(t, { ex: X.dol(AID_R.exPaper) }))}</li>`).join('')}</ul></section>
 <section class="g-sec cx-src"><h2>${esc(A.srcH)}</h2><dl><div>${A.srcs.map((t, i) => `<dd><a href="${esc(srcs[i])}"${srcs[i].startsWith('http') ? ' target="_blank" rel="noopener"' : ''}>${esc(t)}</a></dd>`).join('')}</div></dl></section>
 <p class="back"><a class="btn line" href="${calcPath(lang)}">${rtl ? '→' : '←'} ${esc(L.calcTitle)}</a></p>
 </main>`;
-  const script = `<script>(function(){var D=${jsonScript(AID_D[lang])},L=${jsonScript({ ...Object.fromEntries(AID_KEYS.map(k => [k, L[k]])), aid: A })},LANG=${JSON.stringify(lang)},LOC=${JSON.stringify(calcJs.LOCALE[lang])},PAGE_C=null;${calcJs.CLIENT}${aidJs.CLIENT}${aidJs.BOOT}})()</script>`;
+  const script = `<script>(function(){var D=${jsonScript(AID_D[lang])},L=${jsonScript({ ...Object.fromEntries(AID_KEYS.map(k => [k, L[k]])), aid: A })},LANG=${JSON.stringify(lang)},LOC=${JSON.stringify(calcJs.LOCALE[lang])},PAGE_C=null;${calcJs.CLIENT}${aidJs.CLIENT}${PART[lang] ? partClient(lang) : ''}${aidJs.BOOT}})()</script>${shareScript(L)}`;
   return shell(lang, { title: `${A.h1} | ${L.title}`, desc: clip(A.desc, lang), hrefFor: aidAbs, pathFor: aidPath, ld, ogType: 'website', body, script, image: ogImage(`aid/${lang}/world.jpg`), extraHead: AID_CSS + '\n' });
 }
 
@@ -2445,9 +2489,10 @@ for (const l of LANGS) {
   if (l === 'ar') for (const t of Object.values(H).flat(2)) if (/[A-Za-z$]/.test(t.replace(ESSAY_LINK, '$1').replace(/\{\w+\}/g, '').replace(/\u2066[^\u2069]*\u2069/g, ''))) throw new Error(`ai-hub: ar Latin outside LRI/PDI: ${t.slice(0, 50)}`);
 }
 function hubPage(lang) {
-  const L = T[lang], H = HUB.TEXT[lang], X = AID_CTX[lang], home = urlPath(lang), url = hubAbs(lang), w = X.calc(X.parse({}));
+  const L = T[lang], P = PART[lang], H = P ? P.hub : HUB.TEXT[lang], X = AID_CTX[lang], home = urlPath(lang), url = hubAbs(lang), w = X.calc(X.parse({}));
+  const SRC = P ? [...HUB.SOURCES, ...H.sources] : HUB.SOURCES, DAT = P ? H.dates : HUB.DATES;
   const jp = CALC_WORLD.find(c => c.id === 'jp'), cost = jp.pop.all * 10000 * 12;
-  const V = { net: X.dol(AID_R.net), wm: X.loc(w.month, w.cur.id), jpCost: isoRtl(lang, CALC_CTX[lang].money(cost, 'jp')), jpCostShare: CALC_CTX[lang].pct(cost / jp.budget.tax) };
+  const V = { net: X.dol(AID_R.net), wm: X.loc(w.month, w.cur.id), ...(P ? partVars(lang) : { jpCost: isoRtl(lang, CALC_CTX[lang].money(cost, 'jp')), jpCostShare: CALC_CTX[lang].pct(cost / jp.budget.tax) }) };
   const seen = new Set();
   const raw = t => String(t).replace(/\{(\w+)\}/g, (m, k) => { if (!(k in V)) throw new Error(`ai-hub: unknown {${k}}`); return V[k]; });
   const fn = t => esc(raw(t)).replace(ESSAY_LINK, (_, txt, href) => `<a href="${home}${href.slice(1)}">${txt}</a>`).replace(/\[(\d+)\]/g, (_, n) => { const first = !seen.has(n); seen.add(n); return `<sup class="fnref"><a href="#fn-${n}"${first ? ` id="ref-${n}"` : ''}>${n}</a></sup>`; });
@@ -2462,13 +2507,54 @@ function hubPage(lang) {
 <header class="orgs-head"><p class="eyebrow">${esc(H.eb)}</p><h1>${esc(H.title)}</h1><p class="byline">${esc(L.essayBy)} · <time datetime="${HUB.UPDATED}">${esc(H.upd)} ${esc(longDate(HUB.UPDATED, lang))}</time></p></header>
 <section class="wr-ans" aria-labelledby="hub-a"><h2 id="hub-a">${esc(H.ansH)}</h2>${H.ans.map(p => `<p class="wr-tldr">${fn(p)}</p>`).join('')}</section>
 <section class="g-sec"><h2>${esc(H.factsH)}</h2><div class="wr-qa">${H.facts.map(([q, a]) => `<h3>${esc(q)}</h3><p>${fn(a)}</p>`).join('')}</div></section>
-<section class="g-sec"><h2>${esc(H.saidH)}</h2><p>${esc(H.saidN)}</p><ol class="tl g-tl">${H.said.map((t, i) => `<li class="tl-item"><div class="tl-when"><time datetime="${HUB.DATES[i]}">${esc(when(HUB.DATES[i]))}</time></div><p>${fn(t)}</p></li>`).join('')}</ol></section>
-${readNext(lang, HUB.NEXT, 'hub', H.moreH, 6)}
-<section class="fn"><h2>${esc(H.srcH)}</h2><ol>${HUB.SOURCES.map(([n, t, u]) => `<li id="fn-${n}"><a href="${esc(u)}" target="_blank" rel="noopener" dir="auto">${esc(t)}</a> <a class="fnback" href="#ref-${n}" aria-label="↩">↩</a></li>`).join('')}</ol></section>
+<section class="g-sec"><h2>${esc(H.saidH)}</h2><p>${esc(H.saidN)}</p><ol class="tl g-tl">${H.said.map((t, i) => `<li class="tl-item"><div class="tl-when"><time datetime="${DAT[i]}">${esc(when(DAT[i]))}</time></div><p>${fn(t)}</p></li>`).join('')}</ol></section>
+${readNext(lang, P ? H.next : HUB.NEXT, 'hub', H.moreH, 6)}
+<section class="fn"><h2>${esc(H.srcH)}</h2><ol>${SRC.map(([n, t, u]) => `<li id="fn-${n}"><a href="${esc(u)}" target="_blank" rel="noopener" dir="auto">${esc(t)}</a> <a class="fnback" href="#ref-${n}" aria-label="↩">↩</a></li>`).join('')}</ol></section>
 </article>
 <p class="back"><a class="btn line" href="${home}">${RTL.has(lang) ? '→' : '←'} ${esc(L.backHome)}</a></p>
 </main>`;
   return shell(lang, { title: `${H.title} | ${L.title}`, desc: clip(H.desc, lang), hrefFor: hubAbs, pathFor: hubPath, ld, ogType: 'article', body, script: '', image: ogImage(`hub/${lang}/ai.jpg`), extraHead: WR_CSS + '\n' });
+}
+// ---- 一部対応の言語だけのページ（/{lang}/{P.page.path}/）。中身は src/partial/{lang}.js の page。計算の数字は P.vars が CALC_WORLD から作る
+const ownPath = l => `/${l}/${PART[l].page.path}/`;
+const ownAbs = l => SITE_URL + ownPath(l);
+function partVars(l) {
+  const X = AID_CTX[l], by = id => { const c = CALC_WORLD.find(x => x.id === id); return { ...c, tax: c.gov && c.gov.tax ? c.gov.tax.p / 100 * c.gdp.value : c.budget.tax }; };
+  return PART[l].vars({ by, cash: (n, id) => X.loc(n * AID_D[l].countries.find(c => c.id === id).usd, id), pct: X.pct, num: X.num, times: X.times, w: X });
+}
+// 脚注: 使った番号と出典の一覧が一致するか
+for (const l of PARTS) for (const [n, txt, src] of [['hub', PART[l].hub, [...HUB.SOURCES, ...PART[l].hub.sources]], ['page', PART[l].page, PART[l].page.sources]]) {
+  const used = new Set((JSON.stringify({ ...txt, sources: 0 }).match(/\[(\d+)\]/g) || []).map(x => +x.slice(1, -1))), have = new Set(src.map(x => x[0]));
+  for (const x of used) if (!have.has(x)) throw new Error(`partial ${l}.${n}: [${x}] has no source`);
+  for (const x of have) if (!used.has(x)) throw new Error(`partial ${l}.${n}: source ${x} is not used`);
+  if (n === 'hub' && txt.said.length !== txt.dates.length) throw new Error(`partial ${l}.hub: said and dates differ`);
+}
+const PART_CSS = '<style>.pt-sec{display:grid;gap:12px}.pt-sec p,.pt-sec ul{margin:0}.pt-sec ul{padding-inline-start:1.3em;display:grid;gap:6px}.pt-sec h2{font-family:var(--f-body)}.wr-ans .wr-asof{padding:0 16px 14px}</style>';
+function partPage(lang) {
+  const L = T[lang], P = PART[lang], G = P.page, url = ownAbs(lang), V = partVars(lang), seen = new Set();
+  const raw = t => String(t).replace(/\{(\w+)\}/g, (m, k) => { if (!(k in V)) throw new Error(`partial ${lang}: unknown {${k}}`); return V[k]; });
+  const fn = t => esc(raw(t)).replace(ESSAY_LINK, (_, txt, href) => `<a href="/${lang}${href}">${txt}</a>`).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\[(\d+)\]/g, (_, n) => { const first = !seen.has(n); seen.add(n); return `<sup class="fnref"><a href="#fn-${n}"${first ? ` id="ref-${n}"` : ''}>${n}</a></sup>`; });
+  const plain = t => raw(t).replace(ESSAY_LINK, '$1').replace(/\*\*/g, '').replace(/\s*\[\d+\]/g, '').trim();
+  const block = ([k, v]) => k === 'ul' ? `<ul>${v.map(x => `<li>${fn(x)}</li>`).join('')}</ul>` : k === 'tab' ? `<div class="wr-tab"><table><thead><tr>${v[0].map(c => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${v.slice(1).map(r => `<tr>${r.map((c, i) => (i ? `<td>${fn(c)}</td>` : `<th scope="row">${fn(c)}</th>`)).join('')}</tr>`).join('')}</tbody></table></div>` : `<p>${fn(v)}</p>`;
+  const ld = [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: L.brandPlain, item: abs(lang) }, { '@type': 'ListItem', position: 2, name: G.short, item: url }] },
+    { '@context': 'https://schema.org', '@type': 'Article', headline: G.title, description: G.desc, inLanguage: P.tag, datePublished: G.published, dateModified: G.updated, author: { '@type': 'Organization', name: 'Free Lunch Lab', url: abs(DEFAULT_LANG) }, publisher: { '@type': 'Organization', name: 'Free Lunch Lab', url: abs(DEFAULT_LANG) }, mainEntityOfPage: url, image: ogImage(`own/${lang}/index.jpg`) },
+    { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: G.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: plain(a) } })) }];
+  const ans = G.ans.map(p => `<p class="wr-tldr">${fn(p)}</p>`).join('');
+  const secs = G.secs.map(x => `<section class="g-sec pt-sec"><h2>${esc(x.h)}</h2>${x.b.map(block).join('')}</section>`).join('\n');
+  const faq = G.faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${fn(a)}</p>`).join('');
+  const body = `<nav class="crumbs" aria-label="${esc(L.crumbLabel)}"><ol><li><a href="${urlPath(lang)}">${esc(L.brandPlain)}</a></li><li aria-current="page">${esc(G.short)}</li></ol></nav>
+<main class="guide wr">
+<article>
+<header class="orgs-head"><p class="eyebrow">${esc(G.eb)}</p><h1>${esc(G.title)}</h1><p class="byline">${esc(L.essayBy)} · <time datetime="${G.updated}">${esc(P.hub.upd)} ${esc(longDate(G.updated, lang))}</time></p></header>
+<section class="wr-ans" aria-labelledby="own-a"><h2 id="own-a">${esc(G.ansH)}</h2>${ans}<p class="wr-asof">${esc(G.asof)}</p></section>
+${secs}
+<section class="g-sec"><h2>${esc(G.faqH)}</h2><div class="wr-qa">${faq}</div></section>
+${channelShare(lang, G.shareText, k => `${url}?s=${lang}-own-${k}`, { primary: L.calcShareX, label: G.shareH })}
+${readNext(lang, ['ai', 'hub', ...(G.next || [])], 'own')}
+<section class="fn"><h2>${esc(P.hub.srcH)}</h2><ol>${G.sources.map(([n, t, u]) => `<li id="fn-${n}"><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a> <a class="fnback" href="#ref-${n}" aria-label="↩">↩</a></li>`).join('')}</ol></section>
+</article>
+</main>`;
+  return shell(lang, { title: `${G.title} | ${L.title}`, desc: clip(G.desc, lang), hrefFor: ownAbs, pathFor: ownPath, langs: [lang], ld, ogType: 'article', body, script: shareScript(L), image: ogImage(`own/${lang}/index.jpg`), extraHead: WR_CSS + '\n' + PART_CSS + '\n' });
 }
 // ---- 「次に読む」: ガイドの計算機のあと・エッセイの終わり・計算機に、話題に合うものを3つまで（?s=next-{行き先} で数える）
 const NEXT_AI = ['altman-trillion-ai-tokens', 'ai-company-profits-per-person', 'ai-unemployment-basic-income', 'generative-ai-jobs-basic-income', 'generative-ai-creative-work-basic-income', 'universal-high-income', 'ai-agent-basic-income', 'public-benefit-fund', 'moltbook-basic-income'];
@@ -2476,13 +2562,14 @@ const NEXT_JP = ['support-payment-100000-yen-vs-basic-income', 'japan-uniform-pa
 for (const id of [...NEXT_AI, ...NEXT_JP]) if (!ESSAYS.some(e => e.id === id)) throw new Error(`NEXT: unknown essay ${id}`);
 const NEXT_TOOL = {
   ai: l => [aidPath(l), T[l].aid.h1, T[l].aid.desc, `aid/${l}/world.jpg`],
-  hub: l => [hubPath(l), HUB.TEXT[l].title, HUB.TEXT[l].desc, `hub/${l}/ai.jpg`],
+  hub: l => [hubPath(l), (PART[l] ? PART[l].hub : HUB.TEXT[l]).title, (PART[l] ? PART[l].hub : HUB.TEXT[l]).desc, `hub/${l}/ai.jpg`],
+  own: l => [ownPath(l), PART[l].page.title, PART[l].page.desc, `own/${l}/index.jpg`],
   wrp: l => [wrpPath(l), WRP[l].title, WRP[l].desc, `guide/${l}/${WRP.id}.jpg`],
   jb: l => [jbPath(l), JB[l].title, JB[l].desc, `guide/${l}/${JB.id}.jpg`],
   hh: l => [hhPath(l), T[l].hhH1, T[l].hhDesc, `hh/${l}/index.jpg`],
 };
 function readNext(lang, keys, from, h = T[lang].rnH, max = 3, compact = false) {
-  const items = [...new Set(keys)].slice(0, max).map(k => { if (NEXT_TOOL[k]) return [k, ...NEXT_TOOL[k](lang)]; const e = ESSAYS.find(x => x.id === k); if (!e) throw new Error(`readNext ${from}: ${k}`); return [k, essayPath(lang, e), e.title[lang] || e.title.en, e.desc[lang] || e.desc.en, `essay/${lang}/${e.id}.jpg`]; });
+  const items = [...new Set(keys)].slice(0, max).map(k => { if (NEXT_TOOL[k]) return [k, ...NEXT_TOOL[k](lang)]; const e = ESSAYS.find(x => x.id === k); if (!e) throw new Error(`readNext ${from}: ${k}`); return [k, essayPath(lang, e), e.title[lang] || e.title.en, e.desc[lang] || e.desc.en, `essay/${PART[lang] ? 'en' : lang}/${e.id}.jpg`]; });
   // compact: 長いガイドでは題名だけの行にする（画像と説明は省く）
   if (compact) return `<section class="es-rel rn-c" aria-labelledby="rn-h"><h2 id="rn-h">${esc(h)}</h2><ul>${items.map(([k, href, t]) => `<li><a href="${href}?s=next-${k.slice(0, 24)}">${esc(t)}</a></li>`).join('')}</ul></section>`;
   return items.length ? `<section class="es-rel" aria-labelledby="rn-h"><h2 id="rn-h">${esc(h)}</h2><ul>${items.map(([k, href, t, d, img]) => `<li><a class="es-card" href="${href}?s=next-${k.slice(0, 24)}">${thumbImg(img)}<span class="es-card-t"><b>${esc(t)}</b><span>${esc(clip(d, lang))}</span></span></a></li>`).join('')}</ul></section>` : '';
@@ -4082,6 +4169,13 @@ const textOf = h => decodeEnt(h.replace(/<style[\s\S]*?<\/style>/g, '').replace(
 const innerAll = (h, re) => [...h.matchAll(re)].map(m => textOf(m[m.length - 1])).join('');
 // CSS の content: で出す記号（::before / ::after）
 const PSEUDO = '!›‹→←↑↓↗↩✓△✗?i+−Q✦…';
+// 一部対応の言語のページを書く。?r= のカードと同じく、src/worker.js が使う行き先と 404 の文も書き出す（src/partial-langs.json）
+for (const l of PARTS) for (const [p, html] of [[hubPath(l), hubPage(l)], [aidPath(l), aidPage(l)], [ownPath(l), partPage(l)]]) { const d = path.join(OUT, p); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, 'index.html'), html); }
+{
+  const list = Object.fromEntries(PARTS.map(l => { const P = PART[l]; return [l, { home: P.home, notFound: `<!doctype html><html lang="${P.tag}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>${esc(P.nf[0])} | Free Lunch Lab</title><style>body{margin:0;padding:48px 20px;background:#0A0F24;color:#EEF1FF;font:16px/1.8 system-ui,sans-serif;word-break:keep-all}main{max-width:36rem;margin:auto}h1{font-size:1.5rem}a{color:#FFD66B}li{margin:.5em 0}</style></head><body><main><h1>${esc(P.nf[0])}</h1><p>${esc(P.nf[1])}</p><ul>${P.nav.map(([, href, t]) => `<li><a href="${href}">${esc(t)}</a></li>`).join('')}</ul></main></body></html>` }]; }));
+  const file = path.join(__dirname, 'src/partial-langs.json'), json = JSON.stringify(list) + '\n';
+  if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== json) fs.writeFileSync(file, json);
+}
 function htmlFiles(dir, out = []) {
   for (const f of fs.readdirSync(dir, { withFileTypes: true })) {
     const p = path.join(dir, f.name);
@@ -4089,22 +4183,26 @@ function htmlFiles(dir, out = []) {
   }
   return out;
 }
+// 7 言語と一部対応の言語
+const ALL_LANGS = [...LANGS, ...PARTS];
 const TAG_LANG = Object.fromEntries(Object.entries(LANG_TAG).map(([k, v]) => [v, k]));
 const pages = htmlFiles(OUT).map(file => { const html = fs.readFileSync(file, 'utf8'); return { file, html, lang: TAG_LANG[(html.match(/<html lang="([^"]+)"/) || [])[1]] }; });
-const roles = Object.fromEntries(LANGS.map(l => [l, { body: new Set(), display: new Set(), ava: new Set('zZ'), dot: new Set(), home: { body: new Set(), display: new Set(), dot: new Set() } }]));
+const roles = Object.fromEntries(ALL_LANGS.map(l => [l, { body: new Set(), display: new Set(), ava: new Set('zZ'), dot: new Set(), home: { body: new Set(), display: new Set(), dot: new Set() } }]));
 const add = (set, str) => { for (const c of str) set.add(c); };
 const ASCII = Array.from({ length: 95 }, (_, i) => String.fromCharCode(32 + i)).join('');
-for (const { html, lang, file } of pages) {
-  const r = roles[lang];
+// 一部対応の言語の名前（メニューの Português・한국어）は、ほかの言語のフォントに足さない（端末のフォントで出す）
+const partLabel = PARTS.length ? new RegExp(`<a [^>]*hreflang="(?:${PARTS.map(l => LANG_TAG[l]).join('|')})"[^>]*>[^<]*</a>`, 'g') : /(?!)/g;
+for (const { html: page, lang, file } of pages) {
+  const r = roles[lang], html = PART[lang] ? page : page.replace(partLabel, '');
   const body = textOf(html) + PSEUDO;
   const display = innerAll(html, /<(h1|h2|h3)\b[^>]*>([\s\S]*?)<\/\1>/g) + innerAll(html, /<div class="hanko">([\s\S]*?)<\/div>/g) + innerAll(html, /<div class="book-head"><b>([\s\S]*?)<\/b>/g) + innerAll(html, /<div class="tape-in">([\s\S]*?)<\/div>/g);
   const dotRe = lang === 'ja' || lang === 'en' ? /<(\w+)\b[^>]*\bclass="[^"]*\b(?:dot|gain)\b[^"]*"[^>]*>([\s\S]*?)<\/\1>/g : /<(\w+)\b[^>]*\bclass="[^"]*\bdot\b[^"]*"[^>]*>([\s\S]*?)<\/\1>/g;
   const dot = innerAll(html, dotRe) + ASCII + PSEUDO;
   add(r.body, body); add(r.display, display); add(r.dot, dot); add(r.ava, innerAll(html, /<span class="ava"[^>]*>([^<]*)<\/span>/g));
-  if (file === path.join(OUT, lang === DEFAULT_LANG ? '' : lang, 'index.html')) { add(r.home.body, body); add(r.home.display, display); add(r.home.dot, dot); }
+  if (file === (PART[lang] ? path.join(OUT, lang, 'ai', 'index.html') : path.join(OUT, lang === DEFAULT_LANG ? '' : lang, 'index.html'))) { add(r.home.body, body); add(r.home.display, display); add(r.home.dot, dot); }
 }
 // JS で出す文言（トーストなど）も本文の文字に入れる
-for (const l of LANGS) for (const v of Object.values(T[l])) add(roles[l].body, textOf(String(v)));
+for (const l of ALL_LANGS) for (const v of Object.values(T[l])) add(roles[l].body, textOf(String(v)));
 // 就業者負担軽減支援金の計算機が JS で出す文言と「万」
 for (const l of LANGS) add(roles[l].body, Object.values(WRP[l].calc).join('') + '万');
 // BI計算機が JS で出す国名・通貨名と、結果カード（og.js）の文字
@@ -4115,6 +4213,7 @@ for (const l of LANGS) {
   add(roles[l].body, [...Object.values(T[l].aid).flat(), ...Object.keys(AID_CTX[l].presets).flatMap(k => aidCard(l, k)), '×%()¥$€'].join('').replace(/₹|\{\w+\}/g, ''));
   for (const k of CALC_CARDS[l]) add(roles[l].body, [k.total, k.formula, k.place, k.who, k.text, ...k.rows.flat()].join('').replace(/₹/g, ''));
 }
+for (const l of PARTS) add(roles[l].body, [...AID_D[l].countries.flatMap(c => [c.name[l], c.cur[l]]), ...AID_D[l].groups.map(g => g.label), ...Object.values(T[l].aid).flat(), ...Object.keys(AID_CTX[l].presets).flatMap(k => aidCard(l, k)), PART[l].client || '', PART[l].hub.title, PART[l].hub.desc, PART[l].hub.eb, PART[l].page.title, PART[l].page.desc, PART[l].page.eb, PART[l].T.tagline, '×%()$€'].join('').replace(/₹|\{\w+\}/g, ''));
 // 本文フォントに字がない記号（Google Fonts が取れない）は、端末のフォントに任せる: Noto Sans Arabic に ₹ がない（ar の一覧・インドのページ）
 const NO_GLYPH = { ar: '₹' };
 for (const [l, chars] of Object.entries(NO_GLYPH)) for (const ch of chars) roles[l].body.delete(ch);
@@ -4134,11 +4233,11 @@ const faceList = l => {
   list.push({ key: 'logo', family: 'Zen Kaku Gothic New', cssFamily: 'FLL Logo', weight: 900, display: 'block', chars: logoChars, preload: true });
   return list;
 };
-const FACES = ensureFonts(LANGS.flatMap(faceList).filter((f, i, a) => a.findIndex(x => x.key === f.key) === i));
-const fontHead = Object.fromEntries(LANGS.map(l => {
+const FACES = ensureFonts(ALL_LANGS.flatMap(faceList).filter((f, i, a) => a.findIndex(x => x.key === f.key) === i));
+const fontHead = Object.fromEntries(ALL_LANGS.map(l => {
   const list = faceList(l);
   const pre = list.filter(f => f.preload && FACES[f.key] && FACES[f.key][0]).map(f => `<link rel="preload" href="/fonts/${FACES[f.key][0].file}" as="font" type="font/woff2" crossorigin>`);
-  return [l, `${pre.join('\n')}\n<style>${fontFaceCss(FACES, list)}</style>`];
+  return [l, `${pre.join('\n')}\n<style>${fontFaceCss(FACES, list)}${PART[l] ? PART[l].fonts.css || '' : ''}</style>`];
 }));
 // ---- SNS 用の画像: フォントのサブセットがそろったところで og.js を呼び、足りない・変わった画像だけ作る。
 // 失敗したら続きから最大3回やり直す。OG_SKIP=1 で飛ばす（Chrome が無ければ og.js が何もせず終わる）
@@ -4186,7 +4285,7 @@ const thumbResolve = html => html.replace(/@@thumb:([^@]+)@@/g, (m, rel) => {
 // あったときに1回だけ送る。操作が読み込みから1秒未満なら1秒まで待つ。navigator.webdriver（自動操作のブラウザ）では送らない。
 // Cookie・localStorage・端末を見分ける ID は使わない。送るのはパス・言語・?s=・参照元のホスト名だけ。JS がなければ何も起きない
 const beacon = lang => `<script>(function(){var d=document,n=navigator,w=window,L=location,t0=Date.now(),k=0,E=['pointerdown','pointermove','keydown','scroll','wheel','touchstart'];if(n.webdriver)return;function go(){if(d.visibilityState!=='visible'){k=0;return}var r='',q='';try{var u=new URL(d.referrer);r=u.host===L.host?'self':u.host}catch(x){}try{q=new URLSearchParams(L.search).get('s')||''}catch(x){}var b=JSON.stringify({p:L.pathname,l:${JSON.stringify(lang)},s:q.slice(0,32),r:r.slice(0,100)});E.forEach(function(e){w.removeEventListener(e,f,true)});try{if(n.sendBeacon&&n.sendBeacon('/b',b))return}catch(x){}try{fetch('/b',{method:'POST',body:b,keepalive:true,credentials:'omit'})}catch(x){}}function f(e){if(k||!e.isTrusted||d.visibilityState!=='visible')return;k=1;setTimeout(go,Math.max(0,1000-(Date.now()-t0)))}E.forEach(function(e){w.addEventListener(e,f,{capture:true,passive:true})})})()</script>`;
-for (const l of LANGS) if (Buffer.byteLength(beacon(l)) > 1024) throw new Error('beacon script over 1 KB');
+for (const l of ALL_LANGS) if (Buffer.byteLength(beacon(l)) > 1024) throw new Error('beacon script over 1 KB');
 const withBeacon = (html, lang) => { const i = html.lastIndexOf('</body>'); return i < 0 ? html : html.slice(0, i) + beacon(lang) + '\n' + html.slice(i); };
 for (const { file, html, lang } of pages) fs.writeFileSync(file, withBeacon(thumbResolve(ogResolve(html.replace('<!--@fonts@-->', fontHead[lang]))), lang));
 if (Object.keys(thumbSeen).length) fs.writeFileSync(THUMB_MAN, JSON.stringify(Object.fromEntries(Object.keys(thumbMan).sort().map(k => [k, thumbMan[k]])), null, 1) + '\n');
@@ -4695,15 +4794,16 @@ const lastmodFor = url => {
   return lastmodNew[p][1];
 };
 // 1ページ分の <url>。href(l) で各言語版の URL を返す
-const sitemapUrls = href => LANGS.map(l => `  <url>
+const langsAt = href => langsOf(l => href(l).slice(SITE_URL.length));
+const sitemapUrls = (href, langs = langsAt(href)) => langs.map(l => `  <url>
     <loc>${href(l)}</loc>
     <lastmod>${lastmodFor(href(l))}</lastmod>
-${LANGS.map(k => `    <xhtml:link rel="alternate" hreflang="${LANG_TAG[k]}" href="${href(k)}"/>`).join('\n')}
-    <xhtml:link rel="alternate" hreflang="x-default" href="${href(DEFAULT_LANG)}"/>
+${langs.map(k => `    <xhtml:link rel="alternate" hreflang="${LANG_TAG[k]}" href="${href(k)}"/>`).join('\n')}
+    <xhtml:link rel="alternate" hreflang="x-default" href="${href(langs.includes(DEFAULT_LANG) ? DEFAULT_LANG : l)}"/>
   </url>`).join('\n');
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${[sitemapUrls(abs), sitemapUrls(rankAbs), sitemapUrls(orgAbs), sitemapUrls(graveAbs), sitemapUrls(tlAbs), sitemapUrls(usAbs), sitemapUrls(biNewsAbs), sitemapUrls(ossAbs), sitemapUrls(badgeAbs), sitemapUrls(essaysAbs), sitemapUrls(aboutAbs), ...ESSAYS.map(e => sitemapUrls(l => essayAbs(l, e))), ...GUIDES.map(g => sitemapUrls(l => guideAbs(l, g))), sitemapUrls(wrpAbs), sitemapUrls(jbAbs), sitemapUrls(hubAbs), sitemapUrls(qzAbs), sitemapUrls(calcAbs), sitemapUrls(hhAbs), sitemapUrls(aidAbs), sitemapUrls(calcIdxAbs), sitemapUrls(mapAbs), sitemapUrls(embedAbs), sitemapUrls(dataAbs), ...CALC_WORLD.map(c => sitemapUrls(l => calcCtyAbs(l, c))), sitemapUrls(verifyIdxAbs), ...QUIZ.types.map(t => sitemapUrls(l => qzTypeAbs(l, t))), ...verifyPages.map(m => sitemapUrls(l => verifyAbs(l, m))), ...live.map(s => sitemapUrls(l => svcAbs(l, s)))].join('\n')}
+${[sitemapUrls(abs), sitemapUrls(rankAbs), sitemapUrls(orgAbs), sitemapUrls(graveAbs), sitemapUrls(tlAbs), sitemapUrls(usAbs), sitemapUrls(biNewsAbs), sitemapUrls(ossAbs), sitemapUrls(badgeAbs), sitemapUrls(essaysAbs), sitemapUrls(aboutAbs), ...ESSAYS.map(e => sitemapUrls(l => essayAbs(l, e))), ...GUIDES.map(g => sitemapUrls(l => guideAbs(l, g))), sitemapUrls(wrpAbs), sitemapUrls(jbAbs), sitemapUrls(hubAbs), sitemapUrls(qzAbs), sitemapUrls(calcAbs), sitemapUrls(hhAbs), sitemapUrls(aidAbs), ...PARTS.map(l => sitemapUrls(ownAbs, [l])), sitemapUrls(calcIdxAbs), sitemapUrls(mapAbs), sitemapUrls(embedAbs), sitemapUrls(dataAbs), ...CALC_WORLD.map(c => sitemapUrls(l => calcCtyAbs(l, c))), sitemapUrls(verifyIdxAbs), ...QUIZ.types.map(t => sitemapUrls(l => qzTypeAbs(l, t))), ...verifyPages.map(m => sitemapUrls(l => verifyAbs(l, m))), ...live.map(s => sitemapUrls(l => svcAbs(l, s)))].join('\n')}
 </urlset>
 `);
 { const json = JSON.stringify(Object.fromEntries(Object.keys(lastmodNew).sort().map(k => [k, lastmodNew[k]])), null, 1) + '\n'; if (!fs.existsSync(LASTMOD_FILE) || fs.readFileSync(LASTMOD_FILE, 'utf8') !== json) fs.writeFileSync(LASTMOD_FILE, json); }
@@ -4779,6 +4879,7 @@ ${OPEN_DATA.map(x => `- [${mdLink(x.name.en)}](${x.url}): ${md(x.includes.en)} (
 ## Other languages
 
 ${LANGS.filter(l => l !== DEFAULT_LANG).map(l => `- [${LANG_NAMES[l]}](${abs(l)})`).join('\n')}
+${PARTS.map(l => `- ${LANG_LABEL[l]} (a few pages only): [${mdLink(PART[l].page.title)}](${ownAbs(l)}), [${mdLink(PART[l].hub.title)}](${hubAbs(l)}), [${mdLink(T[l].aid.h1)}](${aidAbs(l)})`).join('\n')}
 
 ## Optional
 
@@ -4936,3 +5037,4 @@ fs.writeFileSync(path.join(OUT, '_headers'), ['/llms.txt', '/llms-full.txt'].map
 // README.md のサービス表・団体一覧も同期する
 require('./readme.js').updateReadme();
 console.log(`built ${LANGS.length} pages + ${LANGS.length * live.length} service pages + ${LANGS.length} organization pages + ${LANGS.length} open-source pages (${OSSP.length} projects, ${OSSP.filter(p => p.dormant).length} dormant, ${OPEN_DATA.length} datasets), ${live.length} services shown (${SERVICES.length - live.length} hidden)`);
+if (partMissing.size) console.warn(`WARNING: partial languages: missing strings, shown in English: ${[...partMissing].join(', ')}`);

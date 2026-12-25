@@ -8,7 +8,10 @@ import CARDS from './calc-cards.json';
 import QZ_CARDS from './shindan-cards.json';
 import HH_CARDS from './household-cards.json';
 import AID_CARDS from './ai-dividend-cards.json';
-const LANGS = new Set(['ja', 'zh', 'hi', 'es', 'de', 'ar']);
+// 一部のページだけがある言語（src/partial/）: { pt: { home, notFound } }。build.js が書く
+import PARTIAL from './partial-langs.json';
+const LANGS = new Set(['ja', 'zh', 'hi', 'es', 'de', 'ar', ...Object.keys(PARTIAL)]);
+const partial = first => (Object.prototype.hasOwnProperty.call(PARTIAL, first) ? PARTIAL[first] : null);
 const BOT = /bot|crawl|spider|slurp|preview|fetch|monitor|headless|lighthouse|curl|wget|python|httpclient|java\/|go-http|node/i;
 
 // 掲載を一時停止しているサービスのページは、その言語の一覧へ 302 で送る（戻すときは id をここから消す）
@@ -20,7 +23,11 @@ export default {
     if (url.pathname === '/b') return beacon(request, env, url);
     const paused = url.pathname.match(PAUSED);
     if (paused) return new Response(null, { status: 302, headers: { location: `/${paused[1] || ''}#list`, 'cache-control': 'no-store' } });
+    // 一部対応の言語にはトップページがないので、AI の入口のページへ 302 で送る（トップページができたら外す）
+    const part = partial(url.pathname.split('/')[1]);
+    if (part && /^\/[a-z]+\/?$/.test(url.pathname)) return new Response(null, { status: 302, headers: { location: part.home + url.search, 'cache-control': 'no-store' } });
     const res = await env.ASSETS.fetch(request);
+    if (part && res.status === 404) return new Response(request.method === 'HEAD' ? null : part.notFound, { status: 404, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' } });
     // 末尾の / がない URL（/ja → /ja/ など）には静的ファイル側が 307 を返す。検索エンジン向けに 301 にそろえる（クエリはそのまま）。
     // 存在しないパスはリダイレクトされず、そのまま 404 になる。リダイレクトはページの表示として数えない
     if ((res.status === 307 || res.status === 308) && !url.pathname.endsWith('/')) {
@@ -140,7 +147,7 @@ function householdCard(request, url, res) {
 }
 
 // AIの利益の山分け計算機のシェア: /calc/ai-dividend/?…&r={world|us|jp|tokens} なら、その結果のカード（/og/aid/{lang}/{r}.jpg）に差し替える
-const AID_PATH = /^\/(?:(ja|zh|hi|es|de|ar)\/)?calc\/ai-dividend\/$/;
+const AID_PATH = new RegExp(`^/(?:(${[...LANGS].join('|')})/)?calc/ai-dividend/$`);
 function aidCard(request, url, res) {
   const m = request.method === 'GET' && res.status === 200 && url.search ? url.pathname.match(AID_PATH) : null;
   if (!m) return null;

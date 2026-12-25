@@ -191,7 +191,7 @@ const BOOT = String.raw`
 })();
 `;
 
-const LOCALE = { en: 'en', ja: 'ja', zh: 'zh-Hans', hi: 'hi-u-nu-latn', es: 'es', de: 'de', ar: 'ar-u-nu-latn' };
+const LOCALE = { en: 'en', ja: 'ja', zh: 'zh-Hans', hi: 'hi-u-nu-latn', es: 'es', de: 'de', ar: 'ar-u-nu-latn', pt: 'pt-BR', ko: 'ko' }; // pt・ko は一部のページだけ（src/partial/）
 // build.js 用: その言語の最初の状態の HTML
 function initial(lang, CALC, L, url, pageC = null) {
   const ctx = vm.createContext({ D: CALC, L, LANG: lang, LOC: LOCALE[lang], PAGE_C: pageC });
