@@ -5,8 +5,22 @@
     <link>https://neteru-nyukin.eltociear.workers.dev/ja/</link>
     <description>国の給付金がいつ・いくらかの最新まとめ、わが家や211の国・地域のベーシックインカム計算機、登録するだけでお金やトークンがもらえるアプリの一覧。出典とリスクつき。一部は紹介リンクです。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://neteru-nyukin.eltociear.workers.dev/ja/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>「まず入れるならこの3つ」の2つ目をPawns.appからHoneygainに変更。Pawns.appの掲載は続けています</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/honeygain/</link>
+      <guid isPermaLink="false">news-2026-12-28-e8d98761e583</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>「まず入れるならこの3つ」の2つ目をPawns.appからHoneygainに変更。Pawns.appの掲載は続けています: 共有した通信量に応じて現金</description>
+    </item>
+    <item>
+      <title>Life AIテストネットの掲載を一時停止しました。12月28日に確認したところ、本体の公式サイトは創薬AIの紹介で、テストネットにはふれていませんでした</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/</link>
+      <guid isPermaLink="false">news-2026-12-28-34396fd27548</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Life AIテストネットの掲載を一時停止しました。12月28日に確認したところ、本体の公式サイトは創薬AIの紹介で、テストネットにはふれていませんでした</description>
+    </item>
     <item>
       <title>「AIの利益をみんなで分けたら、あなたはいくら？」計算機と、「AIとベーシックインカム」のまとめページを追加しました。</title>
       <link>https://neteru-nyukin.eltociear.workers.dev/ja/calc/</link>
@@ -534,10 +548,10 @@
     </item>
     <item>
       <title>Life AI テストネットを追加</title>
-      <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/lifeai/</link>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/</link>
       <guid isPermaLink="false">news-2026-10-30-02b5a6a9a1b8</guid>
       <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Life AI テストネットを追加: テストネットのポイント（抽選でUSDT、上位者にトークン・NFTの報酬）</description>
+      <description>Life AI テストネットを追加</description>
     </item>
     <item>
       <title>UBI4ALLを追加</title>

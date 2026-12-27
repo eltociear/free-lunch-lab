@@ -5,8 +5,22 @@
     <link>https://neteru-nyukin.eltociear.workers.dev/ar/</link>
     <description>تطبيقات ومشاريع تدفع لك لمجرد وجودك على طريقة الدخل الأساسي، مثل Ğ1 وCircles وGradido وIdena، مع المخاطر وإمكانية التحويل إلى نقود. بعضها روابط إحالة.</description>
     <language>ar</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://neteru-nyukin.eltociear.workers.dev/ar/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>أصبح Honeygain ثاني تطبيقات «ابدأ بهذه الثلاثة» بدلًا من Pawns.app، الذي يبقى في القائمة</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/services/honeygain/</link>
+      <guid isPermaLink="false">news-2026-12-28-e8d98761e583</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>أصبح Honeygain ثاني تطبيقات «ابدأ بهذه الثلاثة» بدلًا من Pawns.app، الذي يبقى في القائمة: نقود مقابل حركة البيانات التي تشاركها</description>
+    </item>
+    <item>
+      <title>إدراج Life AI Testnet متوقف مؤقتًا. عند مراجعتنا في 28 ديسمبر كان الموقع الرئيسي للمشروع يعرض ذكاءً اصطناعيًا لتطوير الأدوية ولا يذكر الشبكة التجريبية</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/</link>
+      <guid isPermaLink="false">news-2026-12-28-34396fd27548</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>إدراج Life AI Testnet متوقف مؤقتًا. عند مراجعتنا في 28 ديسمبر كان الموقع الرئيسي للمشروع يعرض ذكاءً اصطناعيًا لتطوير الأدوية ولا يذكر الشبكة التجريبية</description>
+    </item>
     <item>
       <title>أضفنا حاسبة توزع أرباح شركات الذكاء الاصطناعي على الجميع، وصفحة عن الذكاء الاصطناعي والدخل الأساسي.</title>
       <link>https://neteru-nyukin.eltociear.workers.dev/ar/calc/</link>
@@ -534,10 +548,10 @@
     </item>
     <item>
       <title>أضفنا Life AI Testnet</title>
-      <link>https://neteru-nyukin.eltociear.workers.dev/ar/services/lifeai/</link>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ar/</link>
       <guid isPermaLink="false">news-2026-10-30-02b5a6a9a1b8</guid>
       <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
-      <description>أضفنا Life AI Testnet: نقاط الشبكة التجريبية (سحب يومي على USDT؛ ومكافآت رموز وNFT للأوائل)</description>
+      <description>أضفنا Life AI Testnet</description>
     </item>
     <item>
       <title>أضفنا UBI4ALL</title>

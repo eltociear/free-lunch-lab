@@ -836,44 +836,44 @@ module.exports = {
       "ja": {
         "gain": "共有した通信量に応じて現金",
         "note": "使っていない回線を企業のWebデータ収集に貸し出す、通信量シェアの定番アプリ。紹介経由の登録で$3のウェルカムボーナス。$20たまるとPayPalで出金できる",
-        "need": "メールで登録し、WindowsやMac、Linux、Androidにアプリを入れて動かしたままにする（iOS版はない）",
-        "caution": "自分のIPアドレスを他社のデータ収集に使わせるしくみ。稼げる額は地域の需要次第で、地域によってはかなり少ない"
+        "need": "18歳以上。メールで登録し、WindowsやMac、Linux、Androidにアプリを入れて動かしたままにする（iOS版はない）",
+        "caution": "自分のIPアドレスを他社のデータ収集に使わせるしくみ。稼げる額は地域の需要次第で、地域によってはかなり少ない。プロバイダーの規約で共有が禁止されている回線や、許可のない職場・学校などの回線では使えない"
       },
       "en": {
         "gain": "Cash for the traffic you share",
         "note": "The best-known bandwidth-sharing app: it rents your unused connection to businesses for web data collection. Signing up via a referral gives a $3 welcome bonus. Cash out via PayPal once you reach $20",
-        "need": "Sign up with email, install the app on Windows, macOS, Linux or Android, and leave it running (there is no iOS version)",
-        "caution": "Your IP address is used by others for data collection. Earnings depend on demand in your region and can be very low in some areas"
+        "need": "You must be 18 or older. Sign up with email, install the app on Windows, macOS, Linux or Android, and leave it running (there is no iOS version)",
+        "caution": "Your IP address is used by others for data collection. Earnings depend on demand in your region and can be very low in some areas. Not allowed if your internet provider forbids sharing, or on work, school or other shared networks without permission"
       },
       "hi": {
         "gain": "शेयर किए गए ट्रैफ़िक के बदले नकद",
         "note": "बैंडविड्थ शेयर करने वाला सबसे जाना-माना ऐप: यह आपके खाली इंटरनेट कनेक्शन को कंपनियों को वेब डेटा जुटाने के लिए किराए पर देता है। रेफ़रल से साइन अप करने पर $3 वेलकम बोनस। $20 होने पर PayPal से निकाल सकते हैं",
-        "need": "ईमेल से साइन अप करें, Windows, macOS, Linux या Android पर ऐप इंस्टॉल करें और चालू छोड़ दें (iOS ऐप नहीं है)",
-        "caution": "आपका IP पता दूसरे लोग डेटा जुटाने के लिए इस्तेमाल करते हैं। कमाई आपके इलाक़े की माँग पर निर्भर है और कुछ जगहों पर बहुत कम होती है"
+        "need": "उम्र 18+ होनी चाहिए। ईमेल से साइन अप करें, Windows, macOS, Linux या Android पर ऐप इंस्टॉल करें और चालू छोड़ दें (iOS ऐप नहीं है)",
+        "caution": "आपका IP पता दूसरे लोग डेटा जुटाने के लिए इस्तेमाल करते हैं। कमाई आपके इलाक़े की माँग पर निर्भर है और कुछ जगहों पर बहुत कम होती है। अगर आपका इंटरनेट प्रदाता शेयर करने से मना करता है, या बिना अनुमति के दफ़्तर, स्कूल जैसे नेटवर्क पर, तो इस्तेमाल की इजाज़त नहीं"
       },
       "zh": {
         "gain": "按共享流量获得现金",
         "note": "最知名的带宽共享应用：把闲置网络出租给企业做网页数据采集。通过推荐注册可获得 $3 欢迎奖励。满 $20 可通过 PayPal 提现",
-        "need": "用邮箱注册，在 Windows、macOS、Linux 或 Android 上安装应用并保持运行（没有 iOS 版）",
-        "caution": "你的 IP 地址会被他人用于数据采集。收益取决于所在地区的需求，有些地区非常少"
+        "need": "需年满 18 岁。用邮箱注册，在 Windows、macOS、Linux 或 Android 上安装应用并保持运行（没有 iOS 版）",
+        "caution": "你的 IP 地址会被他人用于数据采集。收益取决于所在地区的需求，有些地区非常少。如果网络服务商禁止共享，或未经许可使用公司、学校等网络，则不能使用"
       },
       "es": {
         "gain": "Dinero por el tráfico que compartes",
         "note": "La app de compartir ancho de banda más conocida: alquila tu conexión sin usar a empresas para recopilar datos web. Registrarte con un referido da un bono de bienvenida de $3. Cobra por PayPal al llegar a $20",
-        "need": "Regístrate con tu email, instala la app en Windows, macOS, Linux o Android y déjala funcionando (no hay versión para iOS)",
-        "caution": "Otros usan tu dirección IP para recopilar datos. Lo que ganas depende de la demanda en tu región y puede ser muy poco en algunas zonas"
+        "need": "Debes tener 18 años o más. Regístrate con tu email, instala la app en Windows, macOS, Linux o Android y déjala funcionando (no hay versión para iOS)",
+        "caution": "Otros usan tu dirección IP para recopilar datos. Lo que ganas depende de la demanda en tu región y puede ser muy poco en algunas zonas. No se permite si tu proveedor de internet prohíbe compartir, ni en redes del trabajo, la escuela u otras compartidas sin permiso"
       },
       "de": {
         "gain": "Geld für den geteilten Datenverkehr",
         "note": "Die bekannteste App zum Teilen von Bandbreite: Sie vermietet deine ungenutzte Verbindung an Unternehmen zur Web-Datensammlung. Bei Anmeldung über eine Empfehlung gibt es 3 $ Willkommensbonus. Auszahlung per PayPal ab 20 $",
-        "need": "Mit E-Mail anmelden, App auf Windows, macOS, Linux oder Android installieren und laufen lassen (keine iOS-Version)",
-        "caution": "Deine IP-Adresse wird von anderen zur Datensammlung genutzt. Die Einnahmen hängen von der Nachfrage in deiner Region ab und können mancherorts sehr gering sein"
+        "need": "Mindestalter 18. Mit E-Mail anmelden, App auf Windows, macOS, Linux oder Android installieren und laufen lassen (keine iOS-Version)",
+        "caution": "Deine IP-Adresse wird von anderen zur Datensammlung genutzt. Die Einnahmen hängen von der Nachfrage in deiner Region ab und können mancherorts sehr gering sein. Nicht erlaubt, wenn dein Internetanbieter das Teilen verbietet, oder ohne Genehmigung in Netzen von Arbeit, Schule oder anderen gemeinsam genutzten Netzen"
       },
       "ar": {
         "gain": "نقود مقابل حركة البيانات التي تشاركها",
         "note": "أشهر تطبيق لمشاركة عرض النطاق: يؤجّر اتصالك غير المستخدم للشركات لجمع بيانات الويب. التسجيل عبر رابط إحالة يمنح مكافأة ترحيبية قدرها ⁦$3⁩ (حسب المدونة الرسمية). اسحب أرباحك عبر PayPal وغيره عند بلوغ ⁦$20⁩",
-        "need": "سجّل بالبريد الإلكتروني، وثبّت التطبيق على ⁦Windows⁩ أو ⁦macOS⁩ أو ⁦Linux⁩ أو ⁦Android⁩ واتركه يعمل (لا يوجد إصدار ⁦iOS⁩)",
-        "caution": "يستخدم آخرون عنوان IP الخاص بك لجمع البيانات. الأرباح تعتمد على الطلب في منطقتك وقد تكون ضئيلة جدًا في بعض المناطق"
+        "need": "يجب أن يكون عمرك 18 عامًا أو أكثر. سجّل بالبريد الإلكتروني، وثبّت التطبيق على ⁦Windows⁩ أو ⁦macOS⁩ أو ⁦Linux⁩ أو ⁦Android⁩ واتركه يعمل (لا يوجد إصدار ⁦iOS⁩)",
+        "caution": "يستخدم آخرون عنوان IP الخاص بك لجمع البيانات. الأرباح تعتمد على الطلب في منطقتك وقد تكون ضئيلة جدًا في بعض المناطق. لا يُسمح به إذا كان مزود الإنترنت يمنع المشاركة، ولا على شبكات العمل أو المدرسة أو الشبكات المشتركة دون إذن"
       }
     },
     {
@@ -1234,43 +1234,43 @@ module.exports = {
       ],
       "ja": {
         "gain": "当選すると総額9,600ユーロ（日本なら月800ユーロ×1年）",
-        "note": "ドイツの非営利団体が開く無料の抽選。寄付で9,600ユーロ集まるたびに抽選し、当選者は総額9,600ユーロのベーシックインカムを条件なしに現金で受け取る。日本など高所得国は月800ユーロを1年、低所得国は月160ユーロを5年。紹介特典はない。第11回の抽選は2026年12月27日の予定",
+        "note": "ドイツの非営利団体が開く無料の抽選。寄付で9,600ユーロ集まるたびに抽選し、当選者は総額9,600ユーロのベーシックインカムを条件なしに現金で受け取る。日本など高所得国は月800ユーロを1年、低所得国は月160ユーロを5年。紹介特典はない。第11回は2026年12月27日の予定で、結果は未確認",
         "need": "公式サイトで無料登録し、抽選ごとに参加を登録する（月1ユーロからの定期寄付者は自動で参加）。16歳以上で、当選したら身分証で本人確認。日本からの登録は当サイトではまだ確かめていない",
         "caution": "抽選なので当たる確率は低く、参加者の数で変わる。抽選は寄付で9,600ユーロが集まったときだけ行われるので、時期は不定期。UBI Beaverでなければ抽選ごとに参加登録が必要。前回の当選者と同じ国の人は次の抽選に参加できない。振込はSEPA口座が基本で、ほかの方法だと手数料が賞金から引かれる。当選金の税金の扱いは住んでいる国による"
       },
       "en": {
         "gain": "€9,600 if you win (in Japan: €800 a month for a year)",
-        "note": "A free raffle run by a German non-profit. Each time donations reach €9,600, a basic income worth €9,600 in total is raffled off, paid in cash with no strings attached. High-income countries such as Japan get €800 a month for 1 year, low-income countries €160 a month for 5 years. No referral bonus. The 11th raffle is scheduled for 27 December 2026",
+        "note": "A free raffle run by a German non-profit. Each time donations reach €9,600, a basic income worth €9,600 in total is raffled off, paid in cash with no strings attached. High-income countries such as Japan get €800 a month for 1 year, low-income countries €160 a month for 5 years. No referral bonus. The 11th raffle was scheduled for 27 December 2026; we have not found the result yet",
         "need": "Create a free account on the official site and register for each raffle (monthly donors from €1 are entered automatically). You must be 16 or older, and winners are verified with ID. Sign-up from Japan has not yet been tested by this site",
         "caution": "It’s a raffle, so the odds are low and depend on how many people take part. Raffles only happen when donations fill the €9,600 pot, so the timing is irregular. Unless you are a UBI Beaver, you have to register for each raffle. Residents of the previous winner’s country are excluded from the next draw. Payouts go to SEPA bank accounts; other methods have their fees taken from the prize. How the prize is taxed depends on your country"
       },
       "zh": {
         "gain": "中奖后共得 9,600 欧元（在日本为每月 800 欧元，持续一年）",
-        "note": "由德国非营利组织举办的免费抽奖。每当捐款凑满 9,600 欧元就抽奖一次，中奖者无条件获得总计 9,600 欧元的现金基本收入。日本等高收入国家为每月 800 欧元、持续 1 年，低收入国家为每月 160 欧元、持续 5 年。没有推荐奖励。第 11 次抽奖定于 2026 年 12 月 27 日",
+        "note": "由德国非营利组织举办的免费抽奖。每当捐款凑满 9,600 欧元就抽奖一次，中奖者无条件获得总计 9,600 欧元的现金基本收入。日本等高收入国家为每月 800 欧元、持续 1 年，低收入国家为每月 160 欧元、持续 5 年。没有推荐奖励。第 11 次抽奖原定于 2026 年 12 月 27 日，结果尚未确认",
         "need": "在官网免费注册，并为每次抽奖登记参加（每月捐款 1 欧元起的人自动参加）。需年满 16 岁，中奖后要用身份证件核实身份。本站尚未确认能否从日本注册",
         "caution": "这是抽奖，中奖概率低，并取决于参加人数。只有捐款凑满 9,600 欧元才会开奖，时间不固定。不是 UBI Beaver 的话，每次抽奖都要登记参加。与上一位中奖者同一国家的居民不能参加下一次抽奖。奖金汇入 SEPA 银行账户，其他方式的手续费会从奖金中扣除。奖金如何纳税取决于你所在的国家"
       },
       "hi": {
         "gain": "जीतने पर कुल €9,600 (जापान में: एक साल तक हर महीने €800)",
-        "note": "एक जर्मन नॉन-प्रॉफ़िट का मुफ़्त ड्रॉ। हर बार दान से €9,600 जमा होने पर कुल €9,600 की बेसिक इनकम का ड्रॉ होता है, जो बिना शर्त नकद मिलती है। जापान जैसे ऊँची आय वाले देशों को 1 साल तक €800 महीना, कम आय वाले देशों को 5 साल तक €160 महीना। कोई रेफ़रल बोनस नहीं। 11वाँ ड्रॉ 27 दिसंबर 2026 को तय है",
+        "note": "एक जर्मन नॉन-प्रॉफ़िट का मुफ़्त ड्रॉ। हर बार दान से €9,600 जमा होने पर कुल €9,600 की बेसिक इनकम का ड्रॉ होता है, जो बिना शर्त नकद मिलती है। जापान जैसे ऊँची आय वाले देशों को 1 साल तक €800 महीना, कम आय वाले देशों को 5 साल तक €160 महीना। कोई रेफ़रल बोनस नहीं। 11वाँ ड्रॉ 27 दिसंबर 2026 को तय था; नतीजा हमें अभी नहीं मिला",
         "need": "आधिकारिक साइट पर मुफ़्त अकाउंट बनाएँ और हर ड्रॉ के लिए रजिस्टर करें (€1 से मासिक दान करने वाले अपने-आप शामिल)। उम्र 16+ होनी चाहिए, और विजेताओं की ID से जाँच होती है। इस साइट ने जापान से साइन-अप अभी आज़माया नहीं है",
         "caution": "यह लॉटरी है, इसलिए जीतने की संभावना कम है और भाग लेने वालों की संख्या पर निर्भर है। ड्रॉ तभी होता है जब दान से €9,600 पूरे हो जाते हैं, इसलिए समय तय नहीं है। UBI Beaver न हों तो हर ड्रॉ के लिए रजिस्टर करना पड़ता है। पिछले विजेता के देश के निवासी अगले ड्रॉ में शामिल नहीं हो सकते। भुगतान SEPA बैंक खातों में होता है; दूसरे तरीकों की फ़ीस इनाम से काटी जाती है। इनाम पर टैक्स आपके देश पर निर्भर है"
       },
       "es": {
         "gain": "9.600 € si ganas (en Japón: 800 € al mes durante un año)",
-        "note": "Un sorteo gratuito de una organización sin ánimo de lucro alemana. Cada vez que las donaciones llegan a 9.600 €, se sortea una renta básica de 9.600 € en total, en efectivo y sin condiciones. Los países de renta alta como Japón reciben 800 € al mes durante 1 año; los de renta baja, 160 € al mes durante 5 años. Sin bono por referidos. El 11.º sorteo está previsto para el 27 de diciembre de 2026",
+        "note": "Un sorteo gratuito de una organización sin ánimo de lucro alemana. Cada vez que las donaciones llegan a 9.600 €, se sortea una renta básica de 9.600 € en total, en efectivo y sin condiciones. Los países de renta alta como Japón reciben 800 € al mes durante 1 año; los de renta baja, 160 € al mes durante 5 años. Sin bono por referidos. El 11.º sorteo estaba previsto para el 27 de diciembre de 2026; aún no hemos encontrado el resultado",
         "need": "Crea una cuenta gratuita en la web oficial e inscríbete en cada sorteo (quienes donan cada mes desde 1 € participan automáticamente). Debes tener 16 años o más, y a quien gana se le verifica con su documento. Este sitio aún no ha probado a registrarse desde Japón",
         "caution": "Es un sorteo, así que las probabilidades son bajas y dependen de cuánta gente participe. Solo hay sorteo cuando las donaciones llenan el bote de 9.600 €, así que las fechas son irregulares. Si no eres UBI Beaver, tienes que inscribirte en cada sorteo. Los residentes del país del último ganador quedan fuera del siguiente sorteo. Los pagos van a cuentas bancarias SEPA; con otros métodos, las comisiones se descuentan del premio. La tributación del premio depende de tu país"
       },
       "de": {
         "gain": "9.600 €, wenn du gewinnst (in Japan: 800 € im Monat ein Jahr lang)",
-        "note": "Eine kostenlose Verlosung eines deutschen gemeinnützigen Vereins. Jedes Mal, wenn Spenden 9.600 € erreichen, wird ein Grundeinkommen von insgesamt 9.600 € verlost, bar und ohne Bedingungen. Länder mit hohem Einkommen wie Japan erhalten 1 Jahr lang 800 € im Monat, Länder mit niedrigem Einkommen 5 Jahre lang 160 €. Kein Empfehlungsbonus. Die 11. Verlosung ist für den 27. Dezember 2026 angesetzt",
+        "note": "Eine kostenlose Verlosung eines deutschen gemeinnützigen Vereins. Jedes Mal, wenn Spenden 9.600 € erreichen, wird ein Grundeinkommen von insgesamt 9.600 € verlost, bar und ohne Bedingungen. Länder mit hohem Einkommen wie Japan erhalten 1 Jahr lang 800 € im Monat, Länder mit niedrigem Einkommen 5 Jahre lang 160 €. Kein Empfehlungsbonus. Die 11. Verlosung war für den 27. Dezember 2026 angesetzt; ein Ergebnis haben wir noch nicht gefunden",
         "need": "Auf der offiziellen Seite ein kostenloses Konto anlegen und dich für jede Verlosung anmelden (monatliche Spender ab 1 € nehmen automatisch teil). Mindestalter 16, Gewinner werden per Ausweis geprüft. Eine Anmeldung aus Japan hat diese Seite noch nicht getestet",
         "caution": "Es ist eine Verlosung, die Gewinnchance ist also gering und hängt von der Zahl der Teilnehmenden ab. Verlost wird nur, wenn die Spenden den Topf von 9.600 € füllen, die Termine sind also unregelmäßig. Wenn du kein UBI-Biber bist, musst du dich für jede Verlosung anmelden. Wer im Land der letzten Gewinnerin oder des letzten Gewinners wohnt, ist von der nächsten Verlosung ausgeschlossen. Ausgezahlt wird auf SEPA-Bankkonten; bei anderen Wegen werden die Gebühren vom Gewinn abgezogen. Wie der Gewinn besteuert wird, hängt von deinem Land ab"
       },
       "ar": {
         "gain": "⁦€9,600⁩ إن فزت (في اليابان: ⁦€800⁩ شهريًا لمدة سنة)",
-        "note": "سحب مجاني تنظّمه جمعية ألمانية غير ربحية. كلما بلغت التبرعات ⁦€9,600⁩ يُسحب دخل أساسي بقيمة ⁦€9,600⁩ إجمالًا، يُدفع نقدًا ودون شروط. الدول المرتفعة الدخل مثل اليابان تحصل على ⁦€800⁩ شهريًا لمدة سنة، والدول المنخفضة الدخل على ⁦€160⁩ شهريًا لمدة 5 سنوات. لا توجد مكافأة إحالة. السحب الحادي عشر مقرر في 27 ديسمبر 2026",
+        "note": "سحب مجاني تنظّمه جمعية ألمانية غير ربحية. كلما بلغت التبرعات ⁦€9,600⁩ يُسحب دخل أساسي بقيمة ⁦€9,600⁩ إجمالًا، يُدفع نقدًا ودون شروط. الدول المرتفعة الدخل مثل اليابان تحصل على ⁦€800⁩ شهريًا لمدة سنة، والدول المنخفضة الدخل على ⁦€160⁩ شهريًا لمدة 5 سنوات. لا توجد مكافأة إحالة. السحب الحادي عشر كان مقررًا في 27 ديسمبر 2026، ولم نجد النتيجة بعد",
         "need": "أنشئ حسابًا مجانيًا في الموقع الرسمي وسجّل في كل سحب (المتبرعون الشهريون من ⁦€1⁩ يشاركون تلقائيًا). يجب أن يكون عمرك 16 عامًا أو أكثر، ويُتحقق من هوية الفائزين. لم يجرّب هذا الموقع التسجيل من اليابان بعد",
         "caution": "إنه سحب، لذا فرص الفوز ضئيلة وتعتمد على عدد المشاركين. لا يُجرى السحب إلا عندما تملأ التبرعات مبلغ ⁦€9,600⁩، لذا مواعيده غير منتظمة. إن لم تكن من ⁦UBI Beavers⁩ فعليك التسجيل في كل سحب. يُستبعد المقيمون في بلد الفائز السابق من السحب التالي. تُحوَّل المدفوعات إلى حسابات مصرفية ⁦SEPA⁩، ورسوم الطرق الأخرى تُخصم من الجائزة. تختلف ضريبة الجائزة حسب بلدك"
       }
@@ -2426,71 +2426,73 @@ module.exports = {
         "contactRef": "تريد رمز إحالة؟ راسل ⁦@FreeLunchLab⁩ على ⁦X⁩ برسالة خاصة (المُحيل، أي مشغّل هذا الموقع، يحصل أيضًا على قسائم أسهم)."
       }
     },
-    {
-      "id": "lifeai",
-      "name": "Life AI Testnet",
-      "cat": "app",
-      "type": "loop",
-      "global": true,
-      "ease": 3,
-      "official": "https://lifeai.io/",
-      "code": "TH2ZQFX",
-      "ref": "https://testnet.lifeai.io/ref?code=TH2ZQFX",
-      "added": "2026-10-30",
-      "checked": "2026-12",
-      "trust": {
-        "cash": "partial",
-        "price": "no",
-        "operator": "yes"
-      },
-      "verify": [
-        {
-          "method": "none"
-        }
-      ],
-      "ja": {
-        "gain": "テストネットのポイント（抽選でUSDT、上位者にトークン・NFTの報酬）",
-        "note": "ヘルスケアAIのプロジェクト「Life AI」のテストネット。1日1問のYes/Noクイズに答えて回答をXに投稿するとポイントがたまり、毎日続けると増える。公式サイトには抽選のUSDTやランキング報酬などが書かれている。本体の公式サイトは今は創薬AIの紹介だけ（2026年12月）",
-        "need": "紹介リンクからXアカウントなどでログインし、報酬を受け取るEVMウォレットのアドレスを登録する（身分証は不要）。あとは毎日クイズに答えて投稿する（2026年10月に日本から登録できることを確認）",
-        "caution": "ポイントはお金ではなく、受け取れる保証はない。公式に取引できるLIFEトークンはなく、トークンやエアドロップの約束もない。シードフレーズは誰にも教えず、資産の入ったウォレットは接続しないこと。支払いを求められたら詐欺を疑う。招待した側（当サイト運営者を含む）には、あなたの活動に応じてポイントが入る"
-      },
-      "en": {
-        "gain": "Testnet points (daily USDT draws; token and NFT rewards for top players)",
-        "note": "The testnet of Life AI, a healthcare AI project. Answer one daily Yes/No quiz and post your answer on X to earn points; daily streaks earn more. The official site lists rewards such as USDT draws and leaderboard prizes. Life AI’s main site now covers AI for drug development and does not mention the testnet (December 2026)",
-        "need": "Log in through the referral link with X or another account and register an EVM wallet address for rewards (no ID needed). Then answer the quiz and post every day (sign-up from Japan confirmed in Oct 2026)",
-        "caution": "Points are not money, and nothing is guaranteed. There is no official tradable LIFE token, and no token or airdrop is promised. Never share your seed phrase, and don’t connect a wallet that holds funds. If asked to pay, suspect a scam. Whoever invited you, including this site’s operator, earns points from your activity"
-      },
-      "zh": {
-        "gain": "测试网积分（每日抽 USDT，排名靠前者有代币和 NFT 奖励）",
-        "note": "医疗健康 AI 项目“Life AI”的测试网。每天回答一道 Yes/No 小测验，并把答案发到 X 上即可积累积分，每天坚持积分更多。官网列出的奖励有 USDT 抽奖和排行榜奖励等。Life AI 主站现在介绍的是药物研发 AI，没有提到测试网（2026 年 12 月）",
-        "need": "通过邀请链接用 X 等账号登录，并登记接收奖励的 EVM 钱包地址（无需身份证件）。之后每天答题并发帖（已于 2026 年 10 月确认可从日本注册）",
-        "caution": "积分不是钱，不保证能领到。官方没有可交易的 LIFE 代币，也没有承诺代币或空投。不要把助记词告诉任何人，也不要连接存有资产的钱包。被要求付款时请怀疑是诈骗。邀请人（包括本站运营者）会根据你的活动获得积分"
-      },
-      "hi": {
-        "gain": "टेस्टनेट पॉइंट (रोज़ USDT का ड्रॉ; टॉप खिलाड़ियों को टोकन और NFT इनाम)",
-        "note": "हेल्थकेयर AI प्रोजेक्ट Life AI का टेस्टनेट। रोज़ एक Yes/No क्विज़ का जवाब दें और X पर पोस्ट करें, पॉइंट मिलेंगे; लगातार दिनों पर ज़्यादा। आधिकारिक साइट पर USDT ड्रॉ और लीडरबोर्ड इनाम जैसे इनाम लिखे हैं। Life AI की मुख्य साइट अब दवा विकास के AI के बारे में है और टेस्टनेट का ज़िक्र नहीं करती (दिसंबर 2026)",
-        "need": "रेफ़रल लिंक से X या किसी दूसरे अकाउंट से लॉग इन करें और इनाम के लिए EVM वॉलेट पता दर्ज करें (पहचान पत्र ज़रूरी नहीं)। फिर हर दिन क्विज़ का जवाब दें और पोस्ट करें (अक्टूबर 2026 में जापान से साइन अप की पुष्टि)",
-        "caution": "पॉइंट पैसा नहीं हैं, और कुछ भी पक्का नहीं। कोई आधिकारिक ट्रेड होने वाला LIFE टोकन नहीं है, और टोकन या एयरड्रॉप का वादा नहीं। अपनी सीड फ़्रेज़ किसी को न बताएँ, और पैसे वाला वॉलेट न जोड़ें। भुगतान माँगा जाए तो धोखा समझें। आपको बुलाने वाले (इस साइट के संचालक समेत) को आपकी गतिविधि से पॉइंट मिलते हैं"
-      },
-      "es": {
-        "gain": "Puntos de la testnet (sorteos diarios de USDT; tokens y NFT para los mejores)",
-        "note": "La testnet de Life AI, un proyecto de IA para la salud. Responde un test diario de sí o no y publica tu respuesta en X para ganar puntos; las rachas diarias dan más. La web oficial menciona recompensas como sorteos en USDT y premios de clasificación. La web principal de Life AI trata ahora de IA para desarrollar fármacos y no menciona la testnet (diciembre de 2026)",
-        "need": "Entra con el enlace de invitación usando X u otra cuenta y registra una dirección de cartera EVM para las recompensas (sin documento de identidad). Después, responde la pregunta y publica cada día (se comprobó en octubre de 2026 que el registro funciona desde Japón)",
-        "caution": "Los puntos no son dinero y nada está garantizado. No hay un token LIFE oficial negociable, y no se promete token ni airdrop. Nunca compartas tu frase semilla ni conectes una cartera con fondos. Si te piden pagar, sospecha una estafa. Quien te invitó, incluido el operador de este sitio, gana puntos con tu actividad"
-      },
-      "de": {
-        "gain": "Testnet-Punkte (tägliche USDT-Verlosungen; Token- und NFT-Belohnungen für die Besten)",
-        "note": "Das Testnet von Life AI, einem Gesundheits-KI-Projekt. Täglich eine Ja/Nein-Quizfrage beantworten und die Antwort auf X posten bringt Punkte; tägliche Serien bringen mehr. Die offizielle Seite nennt Prämien wie USDT-Verlosungen und Ranglistenpreise. Die Hauptseite von Life AI beschreibt jetzt KI für die Medikamentenentwicklung und erwähnt das Testnet nicht (Dezember 2026)",
-        "need": "Über den Einladungslink mit X oder einem anderen Konto einloggen und eine EVM-Wallet-Adresse für Belohnungen hinterlegen (kein Ausweis nötig). Danach jeden Tag die Frage beantworten und posten (im Oktober 2026 bestätigt: Anmeldung aus Japan möglich)",
-        "caution": "Punkte sind kein Geld, und nichts ist garantiert. Es gibt keinen offiziellen handelbaren LIFE-Token, und weder Token noch Airdrop werden versprochen. Gib deine Seed-Phrase nie weiter und verbinde keine Wallet mit Guthaben. Wirst du zur Zahlung aufgefordert, denk an Betrug. Wer dich eingeladen hat, auch der Betreiber dieser Seite, bekommt Punkte für deine Aktivität"
-      },
-      "ar": {
-        "gain": "نقاط الشبكة التجريبية (سحب يومي على ⁦USDT⁩؛ ومكافآت رموز و⁦NFT⁩ للأوائل)",
-        "note": "الشبكة التجريبية لـ⁦Life AI⁩، مشروع ذكاء اصطناعي للرعاية الصحية. أجب عن سؤال يومي بنعم أو لا وانشر إجابتك على ⁦X⁩ لتكسب نقاطًا، والأيام المتتالية تمنح المزيد. يذكر الموقع الرسمي مكافآت مثل سحوبات ⁦USDT⁩ وجوائز لوحة الصدارة. الموقع الرئيسي لـ⁦Life AI⁩ يتناول الآن الذكاء الاصطناعي لتطوير الأدوية ولا يذكر الشبكة التجريبية (ديسمبر 2026)",
-        "need": "سجّل الدخول عبر رابط الإحالة بحساب ⁦X⁩ أو حساب آخر، وسجّل عنوان محفظة ⁦EVM⁩ لاستلام المكافآت (لا حاجة لوثيقة هوية). ثم أجب عن السؤال وانشر كل يوم (تأكدنا في أكتوبر 2026 أن التسجيل يعمل من اليابان)",
-        "caution": "النقاط ليست مالًا، ولا شيء مضمون. لا يوجد رمز ⁦LIFE⁩ رسمي قابل للتداول، ولا وعد برمز أو إنزال جوي. لا تشارك عبارة الاسترداد مع أحد، ولا تربط محفظة فيها أموال. إن طُلب منك الدفع فاشتبه في احتيال. من دعاك، بمن فيهم مشغّل هذا الموقع، يكسب نقاطًا من نشاطك"
-      }
-    },
+    // 2026-12-28 停止中: 本体の公式サイト（lifeai.io）が創薬AIの紹介になり、報酬のあるテストネットにふれていないため、サイトの持ち主の判断で掲載を止めている。
+    // 戻すときは、公式サイトを確かめ直してから、下の行の先頭の「// 」を外し、src/worker.js の PAUSED から lifeai を消す
+    // {
+    //   "id": "lifeai",
+    //   "name": "Life AI Testnet",
+    //   "cat": "app",
+    //   "type": "loop",
+    //   "global": true,
+    //   "ease": 3,
+    //   "official": "https://lifeai.io/",
+    //   "code": "TH2ZQFX",
+    //   "ref": "https://testnet.lifeai.io/ref?code=TH2ZQFX",
+    //   "added": "2026-10-30",
+    //   "checked": "2026-12",
+    //   "trust": {
+    //     "cash": "partial",
+    //     "price": "no",
+    //     "operator": "yes"
+    //   },
+    //   "verify": [
+    //     {
+    //       "method": "none"
+    //     }
+    //   ],
+    //   "ja": {
+    //     "gain": "テストネットのポイント（抽選でUSDT、上位者にトークン・NFTの報酬）",
+    //     "note": "ヘルスケアAIのプロジェクト「Life AI」のテストネット。1日1問のYes/Noクイズに答えて回答をXに投稿するとポイントがたまり、毎日続けると増える。公式サイトには抽選のUSDTやランキング報酬などが書かれている。本体の公式サイトは今は創薬AIの紹介だけ（2026年12月）",
+    //     "need": "紹介リンクからXアカウントなどでログインし、報酬を受け取るEVMウォレットのアドレスを登録する（身分証は不要）。あとは毎日クイズに答えて投稿する（2026年10月に日本から登録できることを確認）",
+    //     "caution": "ポイントはお金ではなく、受け取れる保証はない。公式に取引できるLIFEトークンはなく、トークンやエアドロップの約束もない。シードフレーズは誰にも教えず、資産の入ったウォレットは接続しないこと。支払いを求められたら詐欺を疑う。招待した側（当サイト運営者を含む）には、あなたの活動に応じてポイントが入る"
+    //   },
+    //   "en": {
+    //     "gain": "Testnet points (daily USDT draws; token and NFT rewards for top players)",
+    //     "note": "The testnet of Life AI, a healthcare AI project. Answer one daily Yes/No quiz and post your answer on X to earn points; daily streaks earn more. The official site lists rewards such as USDT draws and leaderboard prizes. Life AI’s main site now covers AI for drug development and does not mention the testnet (December 2026)",
+    //     "need": "Log in through the referral link with X or another account and register an EVM wallet address for rewards (no ID needed). Then answer the quiz and post every day (sign-up from Japan confirmed in Oct 2026)",
+    //     "caution": "Points are not money, and nothing is guaranteed. There is no official tradable LIFE token, and no token or airdrop is promised. Never share your seed phrase, and don’t connect a wallet that holds funds. If asked to pay, suspect a scam. Whoever invited you, including this site’s operator, earns points from your activity"
+    //   },
+    //   "zh": {
+    //     "gain": "测试网积分（每日抽 USDT，排名靠前者有代币和 NFT 奖励）",
+    //     "note": "医疗健康 AI 项目“Life AI”的测试网。每天回答一道 Yes/No 小测验，并把答案发到 X 上即可积累积分，每天坚持积分更多。官网列出的奖励有 USDT 抽奖和排行榜奖励等。Life AI 主站现在介绍的是药物研发 AI，没有提到测试网（2026 年 12 月）",
+    //     "need": "通过邀请链接用 X 等账号登录，并登记接收奖励的 EVM 钱包地址（无需身份证件）。之后每天答题并发帖（已于 2026 年 10 月确认可从日本注册）",
+    //     "caution": "积分不是钱，不保证能领到。官方没有可交易的 LIFE 代币，也没有承诺代币或空投。不要把助记词告诉任何人，也不要连接存有资产的钱包。被要求付款时请怀疑是诈骗。邀请人（包括本站运营者）会根据你的活动获得积分"
+    //   },
+    //   "hi": {
+    //     "gain": "टेस्टनेट पॉइंट (रोज़ USDT का ड्रॉ; टॉप खिलाड़ियों को टोकन और NFT इनाम)",
+    //     "note": "हेल्थकेयर AI प्रोजेक्ट Life AI का टेस्टनेट। रोज़ एक Yes/No क्विज़ का जवाब दें और X पर पोस्ट करें, पॉइंट मिलेंगे; लगातार दिनों पर ज़्यादा। आधिकारिक साइट पर USDT ड्रॉ और लीडरबोर्ड इनाम जैसे इनाम लिखे हैं। Life AI की मुख्य साइट अब दवा विकास के AI के बारे में है और टेस्टनेट का ज़िक्र नहीं करती (दिसंबर 2026)",
+    //     "need": "रेफ़रल लिंक से X या किसी दूसरे अकाउंट से लॉग इन करें और इनाम के लिए EVM वॉलेट पता दर्ज करें (पहचान पत्र ज़रूरी नहीं)। फिर हर दिन क्विज़ का जवाब दें और पोस्ट करें (अक्टूबर 2026 में जापान से साइन अप की पुष्टि)",
+    //     "caution": "पॉइंट पैसा नहीं हैं, और कुछ भी पक्का नहीं। कोई आधिकारिक ट्रेड होने वाला LIFE टोकन नहीं है, और टोकन या एयरड्रॉप का वादा नहीं। अपनी सीड फ़्रेज़ किसी को न बताएँ, और पैसे वाला वॉलेट न जोड़ें। भुगतान माँगा जाए तो धोखा समझें। आपको बुलाने वाले (इस साइट के संचालक समेत) को आपकी गतिविधि से पॉइंट मिलते हैं"
+    //   },
+    //   "es": {
+    //     "gain": "Puntos de la testnet (sorteos diarios de USDT; tokens y NFT para los mejores)",
+    //     "note": "La testnet de Life AI, un proyecto de IA para la salud. Responde un test diario de sí o no y publica tu respuesta en X para ganar puntos; las rachas diarias dan más. La web oficial menciona recompensas como sorteos en USDT y premios de clasificación. La web principal de Life AI trata ahora de IA para desarrollar fármacos y no menciona la testnet (diciembre de 2026)",
+    //     "need": "Entra con el enlace de invitación usando X u otra cuenta y registra una dirección de cartera EVM para las recompensas (sin documento de identidad). Después, responde la pregunta y publica cada día (se comprobó en octubre de 2026 que el registro funciona desde Japón)",
+    //     "caution": "Los puntos no son dinero y nada está garantizado. No hay un token LIFE oficial negociable, y no se promete token ni airdrop. Nunca compartas tu frase semilla ni conectes una cartera con fondos. Si te piden pagar, sospecha una estafa. Quien te invitó, incluido el operador de este sitio, gana puntos con tu actividad"
+    //   },
+    //   "de": {
+    //     "gain": "Testnet-Punkte (tägliche USDT-Verlosungen; Token- und NFT-Belohnungen für die Besten)",
+    //     "note": "Das Testnet von Life AI, einem Gesundheits-KI-Projekt. Täglich eine Ja/Nein-Quizfrage beantworten und die Antwort auf X posten bringt Punkte; tägliche Serien bringen mehr. Die offizielle Seite nennt Prämien wie USDT-Verlosungen und Ranglistenpreise. Die Hauptseite von Life AI beschreibt jetzt KI für die Medikamentenentwicklung und erwähnt das Testnet nicht (Dezember 2026)",
+    //     "need": "Über den Einladungslink mit X oder einem anderen Konto einloggen und eine EVM-Wallet-Adresse für Belohnungen hinterlegen (kein Ausweis nötig). Danach jeden Tag die Frage beantworten und posten (im Oktober 2026 bestätigt: Anmeldung aus Japan möglich)",
+    //     "caution": "Punkte sind kein Geld, und nichts ist garantiert. Es gibt keinen offiziellen handelbaren LIFE-Token, und weder Token noch Airdrop werden versprochen. Gib deine Seed-Phrase nie weiter und verbinde keine Wallet mit Guthaben. Wirst du zur Zahlung aufgefordert, denk an Betrug. Wer dich eingeladen hat, auch der Betreiber dieser Seite, bekommt Punkte für deine Aktivität"
+    //   },
+    //   "ar": {
+    //     "gain": "نقاط الشبكة التجريبية (سحب يومي على ⁦USDT⁩؛ ومكافآت رموز و⁦NFT⁩ للأوائل)",
+    //     "note": "الشبكة التجريبية لـ⁦Life AI⁩، مشروع ذكاء اصطناعي للرعاية الصحية. أجب عن سؤال يومي بنعم أو لا وانشر إجابتك على ⁦X⁩ لتكسب نقاطًا، والأيام المتتالية تمنح المزيد. يذكر الموقع الرسمي مكافآت مثل سحوبات ⁦USDT⁩ وجوائز لوحة الصدارة. الموقع الرئيسي لـ⁦Life AI⁩ يتناول الآن الذكاء الاصطناعي لتطوير الأدوية ولا يذكر الشبكة التجريبية (ديسمبر 2026)",
+    //     "need": "سجّل الدخول عبر رابط الإحالة بحساب ⁦X⁩ أو حساب آخر، وسجّل عنوان محفظة ⁦EVM⁩ لاستلام المكافآت (لا حاجة لوثيقة هوية). ثم أجب عن السؤال وانشر كل يوم (تأكدنا في أكتوبر 2026 أن التسجيل يعمل من اليابان)",
+    //     "caution": "النقاط ليست مالًا، ولا شيء مضمون. لا يوجد رمز ⁦LIFE⁩ رسمي قابل للتداول، ولا وعد برمز أو إنزال جوي. لا تشارك عبارة الاسترداد مع أحد، ولا تربط محفظة فيها أموال. إن طُلب منك الدفع فاشتبه في احتيال. من دعاك، بمن فيهم مشغّل هذا الموقع، يكسب نقاطًا من نشاطك"
+    //   }
+    // },
     // 2026-11-03 非表示: refrax.xyz（サイト・紹介リンク・robots.txt）が 404。復活したら
     // "ref": "https://refrax.xyz/?ref=freelunchlab" と "code": "freelunchlab" を戻せば再表示される
     {
@@ -2916,14 +2918,14 @@ module.exports = {
       "de": "Chat- und Telefonie-App nur auf Einladung, mit kleinen Prämien für tägliche Nutzung. Die Tagesbeträge sind winzig, das Empfehlungssystem ist mehrstufig"
     },
     {
-      "id": "pawns",
-      "ja": "アンケートやゲームで報酬がもらえるスマホアプリ。$5から現金で出金できる",
-      "en": "A phone app that pays for surveys and games. Cash out from $5",
-      "zh": "做问卷、玩游戏就有报酬的手机应用。满 $5 即可提现",
-      "hi": "सर्वे और गेम के बदले पैसे देने वाला मोबाइल ऐप। $5 से नकद निकालें",
-      "es": "App móvil que paga por encuestas y juegos. Cobra en efectivo desde $5",
-      "ar": "تطبيق للهاتف يدفع مقابل الاستبيانات والألعاب. اسحب أرباحك نقدًا من ⁦$5⁩",
-      "de": "Handy-App, die für Umfragen und Spiele zahlt. Auszahlung ab 5 $"
+      "id": "honeygain",
+      "ja": "使っていないネット回線を共有すると現金。$20たまるとPayPalで出金できる。18歳以上で、自分のIPアドレスが企業のデータ収集に使われる",
+      "en": "Cash for sharing your unused internet connection, paid out by PayPal from $20. For ages 18 and up; companies use your IP address to collect web data",
+      "zh": "共享闲置网络即可获得现金，满 $20 可通过 PayPal 提现。需年满 18 岁；企业会用你的 IP 地址采集网页数据",
+      "hi": "खाली इंटरनेट कनेक्शन शेयर करने पर नकद, $20 से PayPal पर। 18+ के लिए; कंपनियाँ आपके IP पते से वेब डेटा जुटाती हैं",
+      "es": "Dinero por compartir la conexión que no usas, por PayPal desde $20. Para mayores de 18 años; las empresas usan tu dirección IP para recopilar datos web",
+      "ar": "نقود مقابل مشاركة اتصالك غير المستخدم، عبر ⁦PayPal⁩ بدءًا من ⁦$20⁩. لمن هم في 18 عامًا فأكثر، وتستخدم الشركات عنوان ⁦IP⁩ الخاص بك لجمع بيانات الويب",
+      "de": "Geld fürs Teilen deiner ungenutzten Internetverbindung, per PayPal ab 20 $. Ab 18 Jahren; Firmen sammeln über deine IP-Adresse Webdaten"
     },
     {
       "id": "sweatcoin",
@@ -2937,6 +2939,26 @@ module.exports = {
     }
   ],
   "NEWS": [
+    {
+      "date": "2026-12-28",
+      "ja": "「まず入れるならこの3つ」の2つ目をPawns.appからHoneygainに変更。Pawns.appの掲載は続けています",
+      "en": "The second of the “Start with these 3” is now Honeygain instead of Pawns.app. Pawns.app stays listed",
+      "zh": "“先装这 3 个”的第二个由 Pawns.app 改为 Honeygain。Pawns.app 仍在列表中",
+      "hi": "“शुरुआत इन 3 से करें” में दूसरे नंबर पर अब Pawns.app की जगह Honeygain है। Pawns.app सूची में बना हुआ है",
+      "es": "La segunda de «Empieza por estas 3» es ahora Honeygain en lugar de Pawns.app. Pawns.app sigue en la lista",
+      "de": "Platz zwei bei „Fang mit diesen 3 an“ hat jetzt Honeygain statt Pawns.app. Pawns.app bleibt gelistet",
+      "ar": "أصبح ⁦Honeygain⁩ ثاني تطبيقات «ابدأ بهذه الثلاثة» بدلًا من ⁦Pawns.app⁩، الذي يبقى في القائمة"
+    },
+    {
+      "date": "2026-12-28",
+      "ja": "Life AIテストネットの掲載を一時停止しました。12月28日に確認したところ、本体の公式サイトは創薬AIの紹介で、テストネットにはふれていませんでした",
+      "en": "The Life AI Testnet listing is paused. When we checked on 28 December, the project’s main site presented AI for drug development and did not mention the testnet",
+      "zh": "Life AI 测试网的刊载暂停。12 月 28 日确认时，该项目主站介绍的是药物研发 AI，没有提到测试网",
+      "hi": "Life AI Testnet की लिस्टिंग फ़िलहाल रोकी गई है। 28 दिसंबर को जाँचने पर प्रोजेक्ट की मुख्य साइट पर दवा विकास के लिए एआई की जानकारी थी और टेस्टनेट का ज़िक्र नहीं था",
+      "es": "La ficha de Life AI Testnet está en pausa. Al revisarla el 28 de diciembre, la web principal del proyecto presentaba IA para desarrollar fármacos y no mencionaba la testnet",
+      "de": "Der Eintrag zum Life AI Testnet pausiert. Bei der Prüfung am 28. Dezember stellte die Hauptseite des Projekts KI für die Arzneimittelentwicklung vor und erwähnte das Testnet nicht",
+      "ar": "إدراج ⁦Life AI Testnet⁩ متوقف مؤقتًا. عند مراجعتنا في 28 ديسمبر كان الموقع الرئيسي للمشروع يعرض ذكاءً اصطناعيًا لتطوير الأدوية ولا يذكر الشبكة التجريبية"
+    },
     {
       "date": "2026-12-25",
       "ja": "「AIの利益をみんなで分けたら、あなたはいくら？」計算機と、「AIとベーシックインカム」のまとめページを追加しました。",
@@ -4320,13 +4342,13 @@ module.exports = {
             "ar": "⁦UBI4ALL⁩ تحدد 27 ديسمبر موعدًا لسحبها الحادي عشر على دخل أساسي"
           },
           "summary": {
-            "en": "The draw is scheduled for 14:00 UTC, live on YouTube. The prize is €9,600 in cash without conditions, paid over one to five years depending on the winner’s country. Entry is free from age 16. This item was written before the draw, so it names no winner. The money comes from donations.",
-            "ja": "抽選は日本時間の午後11時から、YouTubeで生中継の予定です。賞金は条件のない現金9,600ユーロで、当選者の国によって1〜5年に分けて払われます。16歳以上なら無料で参加でき、お金は寄付です。この記事は抽選の前に書いたので、当選者は載せていません。",
-            "zh": "抽奖定于协调世界时14:00在YouTube直播。奖金为9600欧元无条件现金，按中奖者所在国家分1至5年发放。年满16岁可免费参加，资金来自捐款。本条写于开奖之前，因此没有中奖者信息。",
-            "hi": "ड्रॉ 14:00 UTC पर YouTube पर लाइव होना तय है। इनाम बिना शर्त €9,600 नकद है, जो विजेता के देश के हिसाब से एक से पाँच साल में मिलता है। 16 साल से ऊपर कोई भी मुफ़्त में भाग ले सकता है; पैसा दान से आता है। यह ख़बर ड्रॉ से पहले लिखी गई, इसलिए विजेता का नाम नहीं है।",
-            "es": "El sorteo está previsto para las 14:00 UTC, en directo por YouTube. El premio son 9.600 € en efectivo sin condiciones, pagados en uno a cinco años según el país. Se participa gratis desde los 16 años y el dinero viene de donaciones. Esta nota se escribió antes del sorteo, así que no nombra a nadie.",
-            "de": "Die Ziehung ist für 14:00 UTC angesetzt, live auf YouTube. Der Preis sind 9.600 € in bar ohne Bedingungen, je nach Land über ein bis fünf Jahre ausgezahlt. Teilnehmen kann man kostenlos ab 16, das Geld stammt aus Spenden. Die Meldung entstand vor der Ziehung und nennt daher niemanden.",
-            "ar": "السحب مقرر الساعة 14:00 بالتوقيت العالمي مباشرة على ⁦YouTube⁩. الجائزة ⁦€9,600⁩ نقدًا دون شروط، تُدفع على سنة إلى خمس سنوات بحسب بلد الفائز. المشاركة مجانية من عمر 16 عامًا والمال من التبرعات. كُتب هذا الخبر قبل السحب، ولذلك لا يذكر فائزًا."
+            "en": "The draw was scheduled for 14:00 UTC, live on YouTube. The prize is €9,600 in cash without conditions, paid over one to five years depending on the winner’s country. Entry is free from age 16. The money comes from donations. As of 28 December we had not found a result on the official site.",
+            "ja": "抽選は日本時間の午後11時から、YouTubeで生中継の予定でした。賞金は条件のない現金9,600ユーロで、当選者の国によって1〜5年に分けて払われます。16歳以上なら無料で参加でき、お金は寄付です。12月28日の時点で、結果は公式サイトで確認できていません。",
+            "zh": "抽奖原定于协调世界时14:00在YouTube直播。奖金为9600欧元无条件现金，按中奖者所在国家分1至5年发放。年满16岁可免费参加，资金来自捐款。截至12月28日，我们在官网上还没有看到结果。",
+            "hi": "ड्रॉ 14:00 UTC पर YouTube पर लाइव होना तय था। इनाम बिना शर्त €9,600 नकद है, जो विजेता के देश के हिसाब से एक से पाँच साल में मिलता है। 16 साल से ऊपर कोई भी मुफ़्त में भाग ले सकता है; पैसा दान से आता है। 28 दिसंबर तक आधिकारिक साइट पर हमें नतीजा नहीं मिला।",
+            "es": "El sorteo estaba previsto para las 14:00 UTC, en directo por YouTube. El premio son 9.600 € en efectivo sin condiciones, pagados en uno a cinco años según el país. Se participa gratis desde los 16 años y el dinero viene de donaciones. A 28 de diciembre no habíamos encontrado el resultado en la web oficial.",
+            "de": "Die Ziehung war für 14:00 UTC angesetzt, live auf YouTube. Der Preis sind 9.600 € in bar ohne Bedingungen, je nach Land über ein bis fünf Jahre ausgezahlt. Teilnehmen kann man kostenlos ab 16, das Geld stammt aus Spenden. Bis zum 28. Dezember fanden wir auf der offiziellen Seite kein Ergebnis.",
+            "ar": "كان السحب مقررًا الساعة 14:00 بالتوقيت العالمي مباشرة على ⁦YouTube⁩. الجائزة ⁦€9,600⁩ نقدًا دون شروط، تُدفع على سنة إلى خمس سنوات بحسب بلد الفائز. المشاركة مجانية من عمر 16 عامًا والمال من التبرعات. وحتى 28 ديسمبر لم نجد النتيجة على الموقع الرسمي."
           }
         },
         {

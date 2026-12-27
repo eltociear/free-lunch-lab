@@ -2100,7 +2100,7 @@ function essayPage(e, lang) {
   const desc = e.desc[lang] || e.desc.en;
   const url = essayAbs(lang, e);
   const rtl = RTL.has(lang);
-  const fn = t => esc(t).replace(ESSAY_LINK, (_, txt, href) => `<a href="${urlPath(lang)}${href.slice(1)}">${txt}</a>`).replace(/\[(\d+)\]/g, (_, n) => `<sup class="fnref"><a href="#fn-${n}" id="ref-${n}">${n}</a></sup>`);
+  const fn = t => esc(t).replace(ESSAY_LINK, (_, txt, href) => `<a href="${href.endsWith('.json') ? href : urlPath(lang) + href.slice(1)}">${txt}</a>`).replace(/\[(\d+)\]/g, (_, n) => `<sup class="fnref"><a href="#fn-${n}" id="ref-${n}">${n}</a></sup>`);
   // 「意見」の札は、見出しごとの最初の意見の段落にだけ付ける（毎段落だとうるさいので）
   let tagged = false, wideTables = false;
   const toc = [];

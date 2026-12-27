@@ -213,9 +213,9 @@ The best-known bandwidth-sharing app: it rents your unused connection to busines
 
 What you get: Cash for the traffic you share
 
-What you need: Sign up with email, install the app on Windows, macOS, Linux or Android, and leave it running (there is no iOS version)
+What you need: You must be 18 or older. Sign up with email, install the app on Windows, macOS, Linux or Android, and leave it running (there is no iOS version)
 
-Cautions: Your IP address is used by others for data collection. Earnings depend on demand in your region and can be very low in some areas
+Cautions: Your IP address is used by others for data collection. Earnings depend on demand in your region and can be very low in some areas. Not allowed if your internet provider forbids sharing, or on work, school or other shared networks without permission
 
 ### Pawns.app
 
@@ -332,7 +332,7 @@ Cautions: A 2020 statement from the organisation said anyone can take part regar
 - Last checked: 2026-12
 - Official URL: https://www.ubi4all.org/
 
-A free raffle run by a German non-profit. Each time donations reach €9,600, a basic income worth €9,600 in total is raffled off, paid in cash with no strings attached. High-income countries such as Japan get €800 a month for 1 year, low-income countries €160 a month for 5 years. No referral bonus. The 11th raffle is scheduled for 27 December 2026
+A free raffle run by a German non-profit. Each time donations reach €9,600, a basic income worth €9,600 in total is raffled off, paid in cash with no strings attached. High-income countries such as Japan get €800 a month for 1 year, low-income countries €160 a month for 5 years. No referral bonus. The 11th raffle was scheduled for 27 December 2026; we have not found the result yet
 
 What you get: €9,600 if you win (in Japan: €800 a month for a year)
 
@@ -683,27 +683,6 @@ What you need: Adults living in Japan (foreign nationals must meet residence sta
 Cautions: The shares are unlisted: right now they cannot be sold or cashed, and their future value is uncertain. On 22 December 2026 every 10 shares were consolidated into 1: the share count dropped to one-tenth, but the value of the holding stays the same. Vouchers basically come only from paying for services. The official referral notes say rewards may be voided if referral codes are spread on social media. Offers to sell you its shares by phone, social media or email are very likely fraud: the shares can only be obtained with vouchers
 
 Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/use-to-own/
-
-### Life AI Testnet
-
-- Page: https://neteru-nyukin.eltociear.workers.dev/services/lifeai/
-- Category: Passive apps
-- Payout: recurring
-- Region: available in Japan and worldwide
-- Verification: No verification
-- Trust check: Cash out: With conditions; Market price: No; Public operator: Yes
-- Last checked: 2026-12
-- Official URL: https://lifeai.io/
-- Referral link (maintainer's own referral; not covered by the content license): https://testnet.lifeai.io/ref?code=TH2ZQFX
-- Referral code (maintainer's own): TH2ZQFX
-
-The testnet of Life AI, a healthcare AI project. Answer one daily Yes/No quiz and post your answer on X to earn points; daily streaks earn more. The official site lists rewards such as USDT draws and leaderboard prizes. Life AI’s main site now covers AI for drug development and does not mention the testnet (December 2026)
-
-What you get: Testnet points (daily USDT draws; token and NFT rewards for top players)
-
-What you need: Log in through the referral link with X or another account and register an EVM wallet address for rewards (no ID needed). Then answer the quiz and post every day (sign-up from Japan confirmed in Oct 2026)
-
-Cautions: Points are not money, and nothing is guaranteed. There is no official tradable LIFE token, and no token or airdrop is promised. Never share your seed phrase, and don’t connect a wallet that holds funds. If asked to pay, suspect a scam. Whoever invited you, including this site’s operator, earns points from your activity
 
 ### Sible Network ($SIB)
 
@@ -4877,7 +4856,7 @@ Web wallet and mobile client for the original Circles (v1) at circles.garden: si
 - Language: Dart
 - License: AGPL-3.0
 - Stars: 8
-- Last commit: 2026-12-22
+- Last commit: 2026-12-27
 - Service page: https://neteru-nyukin.eltociear.workers.dev/services/g1/
 
 Mobile wallet for Ğ1, built with Flutter, for sending and receiving the libre currency on Duniter v2s
@@ -5429,7 +5408,7 @@ A weekly roundup of basic income, guaranteed income and cash transfer news, chec
 
 ### Week of 2026-12-21 (updated 2026-12-27)
 
-- 2026-12-27, Worldwide (Other): UBI4ALL schedules its 11th basic income raffle for 27 December. The draw is scheduled for 14:00 UTC, live on YouTube. The prize is €9,600 in cash without conditions, paid over one to five years depending on the winner’s country. Entry is free from age 16. This item was written before the draw, so it names no winner. The money comes from donations. Source: UBI4ALL, https://www.ubi4all.org/; BIEN, https://basicincome.org/news/2026/12/e9600-in-unconditional-income-ubi4all-announces-its-11th-basic-income-raffle/
+- 2026-12-27, Worldwide (Other): UBI4ALL schedules its 11th basic income raffle for 27 December. The draw was scheduled for 14:00 UTC, live on YouTube. The prize is €9,600 in cash without conditions, paid over one to five years depending on the winner’s country. Entry is free from age 16. The money comes from donations. As of 28 December we had not found a result on the official site. Source: UBI4ALL, https://www.ubi4all.org/; BIEN, https://basicincome.org/news/2026/12/e9600-in-unconditional-income-ubi4all-announces-its-11th-basic-income-raffle/
 - 2026-12-23, Italy (Policy): Italy’s opposition alliance proposes a guaranteed minimum income for households in poverty. The “campo largo” program, published by Il Foglio on 23 December, would restore financial support for all households living in poverty. Recipients would have to take part in agreed social or work plans. The published text gives no amount. It is a proposal, and it is not a basic income: it depends on need and has conditions. Source: Il Foglio, https://www.ilfoglio.it/en/politics/2026/12/23/news/torna-il-reddito-di-cittadinanza-ma-non-si-chiamera-cosi-il-programma-del-campo-largo-sul-lavoro--417594; BIEN, https://basicincome.org/news/2026/12/italys-guaranteed-minimum-income-is-back-on-the-political-agenda/
 - 2026-12-21, United States (AI & funding): Two SpaceX shares go into more than 9 million US children’s accounts. On 21 December each claimed Trump Account received one share from SpaceX and one from Elon Musk, worth $303.54 together at that day’s close. More than 70 million accounts exist and about 9 million had been claimed. Children born by the end of 2026 can still get the shares if their account is claimed by December 2028. Source: US Treasury / trumpaccounts.gov, https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/; CNBC, https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html; CBS News, https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/
 - 2026-12-18, United Kingdom (Research): UK modelling: a £96-a-week basic income could prevent or delay 215,000 health problems a year. A Northumbria University-led report funded by the NIHR (18 December) modelled £96 a week for working-age adults, £242 for pensioners and £56 per child. It estimates 110,000 fewer adults with depressive disorder and 105,000 fewer with physical health problems each year. These are modelled estimates, not results observed in a pilot. Source: Northumbria University, https://newsroom.northumbria.ac.uk/pressreleases/basic-income-could-prevent-or-delay-215000-health-problems-a-year-report-finds-3488467; Morning Star, https://www.morningstaronline.co.uk/article/universal-basic-income-could-prevent-100000s-health-problems-no-cost-taxpayer-study
@@ -5590,7 +5569,7 @@ Cities, counties, states and nonprofits across the US have paid people a fixed a
 
 ## Cash-out ranking
 
-All 39 services on this site, ranked by a cash-out score (our rating). The score is calculated automatically from the facts shown on each service page: cash-out, market price, operator, ease, whether it is invite-only and when it was last checked. This is not a list of services we cashed out ourselves. Cash-out rules and prices change often, so always check the official information before you sign up. Page: https://neteru-nyukin.eltociear.workers.dev/ranking/
+All 38 services on this site, ranked by a cash-out score (our rating). The score is calculated automatically from the facts shown on each service page: cash-out, market price, operator, ease, whether it is invite-only and when it was last checked. This is not a list of services we cashed out ourselves. Cash-out rules and prices change often, so always check the official information before you sign up. Page: https://neteru-nyukin.eltociear.workers.dev/ranking/
 
 Scoring (out of 100): Cash-out (can it become cash, e-money or gift cards?): yes 40, with conditions 20, no or not verified 0; Is the value clear? The token has a market price, or it is not crypto and pays in money or points: 15; partly: 8; no or not verified: 0; Is the operator public? Public 15, partly 8, unknown 0; Ease (1 to 5, our own judgement) × 3 (up to 15); You can start without an invitation: 10; Recently checked (within 3 months of the newest check month on the site): 5. The groups follow the cash-out rating (yes → easy, with conditions → with conditions, no or not verified → hard or unclear). A service with a strong warning goes into “hard or unclear” whatever its score. Within a group, higher scores come first; ties keep the order of the main list. Raffles, where only winners get paid, go into their own group after “with conditions”, even when cash-out is “yes”. Services that pay only people chosen as recipients (for example from a waiting list) go into “with conditions” even when cash-out is “yes”, because signing up does not mean you will be paid.
 
@@ -5618,32 +5597,31 @@ Scoring (out of 100): Cash-out (can it become cash, e-money or gift cards?): yes
 17. [AIBTC](https://neteru-nyukin.eltociear.workers.dev/services/aibtc/): 64/100
 18. [WowApp](https://neteru-nyukin.eltociear.workers.dev/services/wowapp/): 60/100
 19. [ORO (World App)](https://neteru-nyukin.eltociear.workers.dev/services/oro/): 59/100
-20. [Life AI Testnet](https://neteru-nyukin.eltociear.workers.dev/services/lifeai/): 59/100
-21. [AgentBank (World App)](https://neteru-nyukin.eltociear.workers.dev/services/agentbank/): 59/100
-22. [Idena (iDNA)](https://neteru-nyukin.eltociear.workers.dev/services/idena/): 51/100
-23. [ME Pass](https://neteru-nyukin.eltociear.workers.dev/services/mepass/): 47/100
-24. [Ğ1 (June)](https://neteru-nyukin.eltociear.workers.dev/services/g1/): 43/100
+20. [AgentBank (World App)](https://neteru-nyukin.eltociear.workers.dev/services/agentbank/): 59/100
+21. [Idena (iDNA)](https://neteru-nyukin.eltociear.workers.dev/services/idena/): 51/100
+22. [ME Pass](https://neteru-nyukin.eltociear.workers.dev/services/mepass/): 47/100
+23. [Ğ1 (June)](https://neteru-nyukin.eltociear.workers.dev/services/g1/): 43/100
 
 ### Raffles (cash if you win)
 
-25. [Mein Grundeinkommen](https://neteru-nyukin.eltociear.workers.dev/services/meingrundeinkommen/): 97/100
-26. [UBI4ALL](https://neteru-nyukin.eltociear.workers.dev/services/ubi4all/): 97/100
+24. [Mein Grundeinkommen](https://neteru-nyukin.eltociear.workers.dev/services/meingrundeinkommen/): 97/100
+25. [UBI4ALL](https://neteru-nyukin.eltociear.workers.dev/services/ubi4all/): 97/100
 
 ### Hard to cash out or unclear
 
-27. [Billions](https://neteru-nyukin.eltociear.workers.dev/services/billions/): 54/100
-28. [FheID (Privasea)](https://neteru-nyukin.eltociear.workers.dev/services/fheid/): 54/100
-29. [Gradido](https://neteru-nyukin.eltociear.workers.dev/services/gradido/): 51/100
-30. [JrKripto (JR)](https://neteru-nyukin.eltociear.workers.dev/services/jrkripto/): 47/100
-31. [Palai](https://neteru-nyukin.eltociear.workers.dev/services/palai/): 42/100
-32. [Perceptron Network (formerly BlockMesh)](https://neteru-nyukin.eltociear.workers.dev/services/perceptron/): 38/100
-33. [InterLink](https://neteru-nyukin.eltociear.workers.dev/services/interlink/): 36/100
-34. [KABU&](https://neteru-nyukin.eltociear.workers.dev/services/kabuand/): 36/100
-35. [Circles App (formerly Gnosis App)](https://neteru-nyukin.eltociear.workers.dev/services/circles/): 29/100
-36. [BioMatrix](https://neteru-nyukin.eltociear.workers.dev/services/biomatrix/): 27/100
-37. [Delta Kim](https://neteru-nyukin.eltociear.workers.dev/services/deltakim/): 24/100
-38. [Mining Machine ($ORE)](https://neteru-nyukin.eltociear.workers.dev/services/miningmachine/): 24/100
-39. [Sible Network ($SIB)](https://neteru-nyukin.eltociear.workers.dev/services/siblenetwork/): 24/100
+26. [Billions](https://neteru-nyukin.eltociear.workers.dev/services/billions/): 54/100
+27. [FheID (Privasea)](https://neteru-nyukin.eltociear.workers.dev/services/fheid/): 54/100
+28. [Gradido](https://neteru-nyukin.eltociear.workers.dev/services/gradido/): 51/100
+29. [JrKripto (JR)](https://neteru-nyukin.eltociear.workers.dev/services/jrkripto/): 47/100
+30. [Palai](https://neteru-nyukin.eltociear.workers.dev/services/palai/): 42/100
+31. [Perceptron Network (formerly BlockMesh)](https://neteru-nyukin.eltociear.workers.dev/services/perceptron/): 38/100
+32. [InterLink](https://neteru-nyukin.eltociear.workers.dev/services/interlink/): 36/100
+33. [KABU&](https://neteru-nyukin.eltociear.workers.dev/services/kabuand/): 36/100
+34. [Circles App (formerly Gnosis App)](https://neteru-nyukin.eltociear.workers.dev/services/circles/): 29/100
+35. [BioMatrix](https://neteru-nyukin.eltociear.workers.dev/services/biomatrix/): 27/100
+36. [Delta Kim](https://neteru-nyukin.eltociear.workers.dev/services/deltakim/): 24/100
+37. [Mining Machine ($ORE)](https://neteru-nyukin.eltociear.workers.dev/services/miningmachine/): 24/100
+38. [Sible Network ($SIB)](https://neteru-nyukin.eltociear.workers.dev/services/siblenetwork/): 24/100
 
 ## Graveyard
 

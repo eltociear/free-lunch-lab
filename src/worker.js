@@ -16,7 +16,7 @@ const partial = first => (Object.prototype.hasOwnProperty.call(PARTIAL, first) ?
 const BOT = /bot|crawl|spider|slurp|preview|fetch|monitor|headless|lighthouse|curl|wget|python|httpclient|java\/|go-http|node/i;
 
 // 掲載を一時停止しているサービスのページは、その言語の一覧へ 302 で送る（戻すときは id をここから消す）
-const PAUSED = /^\/((?:ja|zh|hi|es|de|ar)\/)?services\/(?:wavee)\/?$/;
+const PAUSED = /^\/((?:ja|zh|hi|es|de|ar)\/)?services\/(?:wavee|lifeai)\/?$/;
 
 export default {
   async fetch(request, env, ctx) {

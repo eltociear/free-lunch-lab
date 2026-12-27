@@ -5,8 +5,22 @@
     <link>https://neteru-nyukin.eltociear.workers.dev/</link>
     <description>Basic income calculators for 211 countries and territories, sourced news and essays, and apps that pay you for signing up, risks noted. Some referral links.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://neteru-nyukin.eltociear.workers.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The second of the “Start with these 3” is now Honeygain instead of Pawns.app. Pawns.app stays listed</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/services/honeygain/</link>
+      <guid isPermaLink="false">news-2026-12-28-e8d98761e583</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The second of the “Start with these 3” is now Honeygain instead of Pawns.app. Pawns.app stays listed: Cash for the traffic you share</description>
+    </item>
+    <item>
+      <title>The Life AI Testnet listing is paused. When we checked on 28 December, the project’s main site presented AI for drug development and did not mention the testnet</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/</link>
+      <guid isPermaLink="false">news-2026-12-28-34396fd27548</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The Life AI Testnet listing is paused. When we checked on 28 December, the project’s main site presented AI for drug development and did not mention the testnet</description>
+    </item>
     <item>
       <title>Added a calculator that shares AI companies’ profits among everyone, and a page on AI and basic income.</title>
       <link>https://neteru-nyukin.eltociear.workers.dev/calc/</link>
@@ -534,10 +548,10 @@
     </item>
     <item>
       <title>Added Life AI Testnet</title>
-      <link>https://neteru-nyukin.eltociear.workers.dev/services/lifeai/</link>
+      <link>https://neteru-nyukin.eltociear.workers.dev/</link>
       <guid isPermaLink="false">news-2026-10-30-02b5a6a9a1b8</guid>
       <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Added Life AI Testnet: Testnet points (daily USDT draws; token and NFT rewards for top players)</description>
+      <description>Added Life AI Testnet</description>
     </item>
     <item>
       <title>Added UBI4ALL</title>
