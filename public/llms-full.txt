@@ -332,7 +332,7 @@ Cautions: A 2020 statement from the organisation said anyone can take part regar
 - Last checked: 2026-12
 - Official URL: https://www.ubi4all.org/
 
-A free raffle run by a German non-profit. Each time donations reach €9,600, a basic income worth €9,600 in total is raffled off, paid in cash with no strings attached. High-income countries such as Japan get €800 a month for 1 year, low-income countries €160 a month for 5 years. No referral bonus
+A free raffle run by a German non-profit. Each time donations reach €9,600, a basic income worth €9,600 in total is raffled off, paid in cash with no strings attached. High-income countries such as Japan get €800 a month for 1 year, low-income countries €160 a month for 5 years. No referral bonus. The 11th raffle is scheduled for 27 December 2026
 
 What you get: €9,600 if you win (in Japan: €800 a month for a year)
 
@@ -815,6 +815,99 @@ What you need: Open the mini app in World App via the referral link (referral co
 Cautions: Whether rewards need Orb verification is unknown, and we have not tested it from Japan. Prizes go into Earn, and withdrawals open only after a set date. The reward rate drops every hour and applies only up to a cap. Amounts, cap and lock length are not stated outside the app. Never sell the abWLD/abUSDC deposit tokens: the app itself warns scam pools take almost all of it. No company details, terms or launch date were found
 
 ## Essays
+
+### Two SpaceX shares reached 9 million US children’s accounts. About 60 million accounts have not received them yet
+
+- Page: https://neteru-nyukin.eltociear.workers.dev/essays/spacex-shares-trump-accounts/
+- Published: 2026-12-27
+
+On 21 December 2026, two SpaceX shares were deposited into each of more than 9 million Trump Accounts, the investment accounts the US government opens for children.[1] At that day’s closing price, two shares were worth $303.54.[3] More than 70 million accounts exist, so only about one in eight received them.[2] The rest have not been claimed by a parent or guardian.
+
+#### What arrived
+
+One share came from SpaceX and one from Elon Musk.[2] The closing price on 21 December was $151.77.[3] The gift cannot be spent now. The donated shares must be held for five years or until 31 December of the year the child turns 17, whichever comes first.[2] Money in an account generally cannot be withdrawn before 1 January of the year the child turns 18.[4] Withdrawals are then taxed at ordinary income rates.[5]
+
+#### One account in eight
+
+| Accounts | Number |
+| --- | --- |
+| Opened in total | more than 70 million |
+| Opened automatically by the Treasury | more than 60 million |
+| Claimed, and given the shares | about 9 million, or 13% |
+| Not claimed yet | about 60 million |
+
+The figures are from 21 December.[1][2] Since 1 October 2026 the Treasury has opened accounts for eligible children by itself.[6] To use one, an adult still has to claim it: install the app or visit the website, prove who they are and that they may act for the child.[6]
+
+The gift is not lost for the others. Children born by 31 December 2026 can still get the shares if their account is claimed by December 2028.[1] The count is an early one, less than three months after automatic opening began.
+
+#### Automatic, or only if you apply
+
+The same program shows both ways of reaching people. The step that needed nothing from parents covered more than 60 million children. The step that needed a parent to act had covered about 9 million by 21 December. Money that has to be claimed does not reach everyone.
+
+There are two more examples. The government’s $1,000 for US citizens born from 2025 to 2028 has to be requested, even when the account was opened automatically.[6] And Michael Dell said on 1 December that over 90% of the 25 million accounts he and Susan Dell funded with $250 each were still unclaimed.[7] Those accounts were chosen with lower-income and military families in mind.[8] The figure covers the Dell gift only. It does not tell us how many low-income families in general have claimed.
+
+#### Is it a basic income?
+
+The Basic Income Earth Network (BIEN) defines a basic income by five features.[9]
+
+| Feature | The SpaceX shares |
+| --- | --- |
+| Paid regularly | No. One gift so far. Musk has spoken of another share every year, but no rule requires it[8] |
+| Paid in cash | No. Shares, locked for years |
+| Paid to individuals | Yes. One account per child |
+| Paid to everyone | No. Children only, and only in claimed accounts |
+| Without conditions | Partly. No income or work test, but an adult has to claim |
+
+It meets one of the five in full, so it is not a basic income. It is a one-time gift of shares.
+
+#### Shares or cash
+
+Spread over 18 years, or 216 months, $303.54 is about $1.41 a month before any change in the price. Shares can rise or fall, so nobody can say today what they will be worth when a newborn turns 18. Our gift-at-birth calculator (https://neteru-nyukin.eltociear.workers.dev/calc/child-shares/) does the arithmetic for a rate you choose, including zero and negative ones.
+
+Cash can pay this month’s rent. Shares give a child a stake in a company, and all of it depends on how that company does. Alaska (https://neteru-nyukin.eltociear.workers.dev/timeline/#tl-alaska) combines the two: a public fund holds the investments and residents get a yearly cash dividend.
+
+#### What supporters and critics say
+
+The Treasury says the accounts give children an early start on a stronger financial future.[1] The Institute on Race, Power and Political Economy at The New School argues that accounts people must opt into may miss the children with the fewest resources. It campaigns for a rival idea, “baby bonds”: automatic, publicly funded accounts that give more to poorer children.[10] The American Prospect, a left-leaning magazine, reported similar criticism that the accounts favor families who can afford to save.[11]
+
+#### Japan: a tax break, not a payment
+
+From January 2027, children in Japan aged 0 to 17 can have a NISA, a tax-free investment account, with up to ¥600,000 a year and ¥6 million in total. Withdrawals are generally not allowed before 18, with exceptions from age 12.[12] The state pays nothing in. A family with nothing to invest gets nothing from it.
+
+#### Other ways to share
+
+AI companies and their founders raise the same question of who pays, who decides and who receives. We have looked at Anthropic’s public benefit fund (https://neteru-nyukin.eltociear.workers.dev/essays/public-benefit-fund/) and at Musk’s “universal high income” (https://neteru-nyukin.eltociear.workers.dev/essays/universal-high-income/). The AI dividend calculator (https://neteru-nyukin.eltociear.workers.dev/calc/ai-dividend/) shows what AI company profits would come to if everyone got an equal cash share.
+
+#### What we do not know
+
+We found no count of why accounts are unclaimed, or of which families have claimed. It is also open how many will be claimed by the 2028 deadline, and whether more shares will follow. This essay is not investment advice.
+
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/public-benefit-fund/
+
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/universal-high-income/
+
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/ai-company-profits-per-person/
+
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/altman-trillion-ai-tokens/
+
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/use-to-own/
+
+Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/billionaire-wealth-per-person/
+
+Sources:
+
+1. US Treasury / trumpaccounts.gov — Trump Accounts receive SpaceX shares (21 Dec 2026): https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/
+2. CNBC — SpaceX shares deposited in Trump Accounts (21 Dec 2026, updated 22 Dec): https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html
+3. CBS News — SpaceX shares hit Trump Accounts (21 Dec 2026; closing price $151.77): https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/
+4. IRS — Treasury and IRS guidance on Trump Accounts (when money can be withdrawn): https://www.irs.gov/newsroom/treasury-irs-issue-guidance-on-trump-accounts-established-under-the-working-families-tax-cuts-notice-announces-upcoming-regulations
+5. trumpaccounts.gov — official site (use at 18, tax; checked 27 Dec 2026): https://www.trumpaccounts.gov/
+6. IRS — Trump Accounts: frequently asked questions (reviewed 21 Oct 2026): https://www.irs.gov/faqs/trump-accounts-frequently-asked-questions
+7. CBS News — Michael Dell on unclaimed Trump Accounts (1 Dec 2026): https://www.cbsnews.com/news/trump-accounts-unclaimed-michael-dell/
+8. CNBC — Unclaimed Trump Accounts and donations (1 Dec 2026): https://www.cnbc.com/2026/12/01/trump-accounts-unclaimed-donations.html
+9. BIEN — About basic income: https://basicincome.org/about-basic-income/
+10. Institute on Race, Power and Political Economy, The New School — on 530A accounts (an advocate of baby bonds): https://racepowerpolicy.org/530a/
+11. The American Prospect — criticism of Trump Accounts (24 Jul 2026): https://prospect.org/2026/07/24/trump-accounts-racial-wealth-gap-racism-financial-literacy-medicaid-snap/
+12. Financial Services Agency, Japan — NISA (in Japanese; checked 27 Dec 2026): https://www.fsa.go.jp/policy/nisa2/know/
 
 ### A trillion AI tokens instead of cash? The math says a billion
 
@@ -4387,7 +4480,7 @@ Sources:
 - Page: https://neteru-nyukin.eltociear.workers.dev/essays/universal-high-income/
 - Published: 2026-10-29
 
-In November 2023, closing the UK’s AI Safety Summit in conversation with Rishi Sunak, Elon Musk said “there will come a point where no job is needed”, and added: “We won’t have universal basic income, we’ll have universal high income.”[1] Six months later, speaking by video link to VivaTech in Paris, he went further: “Probably none of us will have a job.” AI and robots would provide the goods and services people want, there would be “no shortage of goods or services”, and to make it work there would need to be a “universal high income”. CNN noted that he did not say what that would look like.[2]
+In November 2023, closing the UK’s AI Safety Summit in conversation with Rishi Sunak, Elon Musk said “there will come a point where no job is needed”, and added: “We won’t have universal basic income, we’ll have universal high income.”[1] Six months later, speaking by video link to VivaTech in Paris, he went further: “Probably none of us will have a job.” AI and robots would provide the goods and services people want, there would be “no shortage of goods or services”, and to make it work there would need to be a “universal high income”. CNN noted that he did not say what that would look like.[2] In December 2026 Musk renamed it “universal epic income” and put it five to at most ten years away, again without saying how people would get the money or who would pay.[11]
 
 As far as the public record goes, that is the whole proposal: a forecast of abundance, plus a name. This essay asks the question the name skips. If the robots do the work, who pays the high income, and through what pipe does it reach people?
 
@@ -4455,6 +4548,7 @@ Sources:
 8. CoinDesk — Worldcoin releases tokenomics (24 Jul 2023); World Help Center — Updates to the Airdrop Program: https://www.coindesk.com/business/2023/07/24/worldcoin-release-tokenomics-report-geofenced-for-some-countries/ (also https://support.world.org/hc/en-us/articles/30969185598739-Updates-to-the-Airdrop-Program)
 9. GoodDollar — GoodProtocol smart contracts (G$, staking-funded reserve, daily UBI): https://github.com/GoodDollar/GoodProtocol (also https://www.gooddollar.org/)
 10. Circles v2 contracts; Duniter v2s (Ğ1 universal dividend): https://github.com/aboutcircles/circles-contracts-v2 (also https://git.duniter.org/nodes/rust/duniter-v2s)
+11. Fortune — Elon Musk on “universal epic income” (9 Dec 2026): https://fortune.com/2026/12/09/elon-musk-universal-epic-income-ubi-5-to-10-years/
 
 ### Should AI agents get a basic income?
 
@@ -4519,7 +4613,7 @@ Sources:
 
 ## Open-source projects
 
-The code behind basic income that anyone can read, run or improve: protocols that issue a UBI, the wallets used to claim it, proof-of-personhood systems and simulators that estimate what a basic income would cost. Stars and last commit dates are fetched from GitHub and GitLab when the site is built, and projects with no commit in over 12 months are marked dormant. Metadata fetched on 2026-12-25. Page: https://neteru-nyukin.eltociear.workers.dev/open-source/
+The code behind basic income that anyone can read, run or improve: protocols that issue a UBI, the wallets used to claim it, proof-of-personhood systems and simulators that estimate what a basic income would cost. Stars and last commit dates are fetched from GitHub and GitLab when the site is built, and projects with no commit in over 12 months are marked dormant. Metadata fetched on 2026-12-27. Page: https://neteru-nyukin.eltociear.workers.dev/open-source/
 
 ### Circles v2 contracts
 
@@ -4878,7 +4972,7 @@ Web app for Idena at app.idena.io: take part in validation sessions and manage y
 - Language: TypeScript
 - License: MIT (LICENSE)
 - Stars: 170
-- Last commit: 2026-12-24
+- Last commit: 2026-12-26
 
 Code of the NGO Social Income, which turns donations into an unconditional basic income paid to mobile phones in the Global South (Sierra Leone); the repository holds the website, admin tools and the recipient app
 
@@ -4967,7 +5061,7 @@ Reference mobile app for BrightID: people connect with others they know, and ana
 - Language: Python
 - License: AGPL-3.0
 - Stars: 188
-- Last commit: 2026-12-25
+- Last commit: 2026-12-27
 
 Rules engine for the US tax and benefit system, used to model the cost and poverty impact of UBI and other reforms
 
@@ -4977,8 +5071,8 @@ Rules engine for the US tax and benefit system, used to model the cost and pover
 - Group: Simulators & research
 - Language: Python
 - License: AGPL-3.0
-- Stars: 55
-- Last commit: 2026-12-25
+- Stars: 56
+- Last commit: 2026-12-27
 
 Microsimulation model of the UK tax and benefit system, including the UBI Center’s basic income parameters, used to estimate the cost and poverty impact of UBI proposals
 
@@ -5333,8 +5427,11 @@ What's in it: Five-wave panel survey microdata (household, individual, community
 
 A weekly roundup of basic income, guaranteed income and cash transfer news, checked by hand. Each item is summarised in our own words and links to its source; proposals are labelled as proposals. For changes to this site itself, see the update log on the home page. Page: https://neteru-nyukin.eltociear.workers.dev/news/
 
-### Week of 2026-12-21 (updated 2026-12-21)
+### Week of 2026-12-21 (updated 2026-12-27)
 
+- 2026-12-27, Worldwide (Other): UBI4ALL schedules its 11th basic income raffle for 27 December. The draw is scheduled for 14:00 UTC, live on YouTube. The prize is €9,600 in cash without conditions, paid over one to five years depending on the winner’s country. Entry is free from age 16. This item was written before the draw, so it names no winner. The money comes from donations. Source: UBI4ALL, https://www.ubi4all.org/; BIEN, https://basicincome.org/news/2026/12/e9600-in-unconditional-income-ubi4all-announces-its-11th-basic-income-raffle/
+- 2026-12-23, Italy (Policy): Italy’s opposition alliance proposes a guaranteed minimum income for households in poverty. The “campo largo” program, published by Il Foglio on 23 December, would restore financial support for all households living in poverty. Recipients would have to take part in agreed social or work plans. The published text gives no amount. It is a proposal, and it is not a basic income: it depends on need and has conditions. Source: Il Foglio, https://www.ilfoglio.it/en/politics/2026/12/23/news/torna-il-reddito-di-cittadinanza-ma-non-si-chiamera-cosi-il-programma-del-campo-largo-sul-lavoro--417594; BIEN, https://basicincome.org/news/2026/12/italys-guaranteed-minimum-income-is-back-on-the-political-agenda/
+- 2026-12-21, United States (AI & funding): Two SpaceX shares go into more than 9 million US children’s accounts. On 21 December each claimed Trump Account received one share from SpaceX and one from Elon Musk, worth $303.54 together at that day’s close. More than 70 million accounts exist and about 9 million had been claimed. Children born by the end of 2026 can still get the shares if their account is claimed by December 2028. Source: US Treasury / trumpaccounts.gov, https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/; CNBC, https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html; CBS News, https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/
 - 2026-12-18, United Kingdom (Research): UK modelling: a £96-a-week basic income could prevent or delay 215,000 health problems a year. A Northumbria University-led report funded by the NIHR (18 December) modelled £96 a week for working-age adults, £242 for pensioners and £56 per child. It estimates 110,000 fewer adults with depressive disorder and 105,000 fewer with physical health problems each year. These are modelled estimates, not results observed in a pilot. Source: Northumbria University, https://newsroom.northumbria.ac.uk/pressreleases/basic-income-could-prevent-or-delay-215000-health-problems-a-year-report-finds-3488467; Morning Star, https://www.morningstaronline.co.uk/article/universal-basic-income-could-prevent-100000s-health-problems-no-cost-taxpayer-study
 - 2026-12-18, United States (Pilot): Denver Basic Income Project builds a permanent Shared Wealth Fund after the city stopped funding. After Denver declined to keep funding its pilot, the project is raising an endowment designed by 11 former participants. At a 4% payout, every $7,500 sustains $25 a month for one person. About $70,000 is raised so far, with first payments expected in 2027. Source: Invisible People, https://invisiblepeople.tv/denvers-guaranteed-income-pilot-becomes-a-permanent-wealth-fund/
 - 2026-12-17, South Korea (Policy): Hapcheon County council approves a 400,000-won-a-year basic income for every resident. On 17 December the council passed the 2027 budget with 16.1 billion won for the scheme, which pays about 39,000 residents 100,000 won a quarter regardless of age or income. The ordinance, from a residents’ petition, passed on 7 December. Payment method and start date are still being set. Source: Newsfreezone, https://www.newsfreezone.co.kr/news/articleView.html?idxno=724973; Asia Economy, https://view.asiae.co.kr/article/2026120715064036866
@@ -5346,8 +5443,9 @@ A weekly roundup of basic income, guaranteed income and cash transfer news, chec
 - 2026-12-08, South Korea (Research): New book proposes a three-pillar basic income model for South Korea. BIEN highlights a Palgrave Macmillan book by Jong-sung You, Nam Hoon Kang and Seungju Lee that proposes combining a negative-income-tax-style basic income, a common wealth dividend and universal refundable tax credits. It uses survey and administrative data to test costs, incentives and political feasibility. It is a proposal, not policy. Source: Basic Income Earth Network, https://basicincome.org/news/2026/12/ubi-from-idea-to-reality-a-new-blueprint-for-basic-income-in-south-korea/; Springer (Palgrave Macmillan), https://link.springer.com/book/10.1007/978-3-032-26200-4
 - 2026-12-04, United States (Research): Urban Institute: participants in California's guaranteed income pilots describe easy enrollment and less stress. A 4 December Urban Institute report on seven California pilots for young people leaving foster care and pregnant people draws on interviews and focus groups. Participants described low-burden enrollment and reliable monthly payments, with reduced stress and more housing security. It is an implementation study, not a measurement of outcomes. Source: Urban Institute, https://www.urban.org/research/publication/implementation-findings-californias-guaranteed-income-pilot-program
 
-### Week of 2026-12-07 (updated 2026-12-07)
+### Week of 2026-12-07 (updated 2026-12-09)
 
+- 2026-12-09, United States (AI & funding): Musk now calls it “universal epic income” and says five to ten years. On The Tim Pool Show, Fortune reported on 9 December, Elon Musk gave a new name to the “universal high income” and put it somewhere between five and at most ten years away. Musk did not explain how people would receive the money or who would pay. It is a prediction, not a plan. Source: Fortune, https://fortune.com/2026/12/09/elon-musk-universal-epic-income-ubi-5-to-10-years/
 - 2026-12-03, South Korea (Policy): South Korea names 19 new counties for its rural basic income pilot, taking it to 36 in 2027. The agriculture ministry picked 19 of 34 applicant counties, so the pilot grows from 17 to 36 counties in 2027. Residents get 150,000 won a month in local vouchers, and applications open in January. Central funding rises from 304.7 billion to 1.17 trillion won. The ministry says population grew 5.0% in the first 10 counties. Source: Business Post, https://www.businesspost.co.kr/BP?command=article_view&num=453663; Yonhap News (via Korean Center), https://www.koreancenter.or.kr/news/articleView.html?idxno=1449126; MTN, https://news.mtn.co.kr/article/2026120409583030099
 - 2026-12-01, South Korea (Research): Korean research institute proposes nationwide rural basic income after 2028, once pilot results are checked. A Korea Rural Economic Institute report, covered by the Herald Business on 1 December, recommends first verifying the pilot's effects on quality of life and population, then expanding nationwide after 2028 with legislation and stable funding. It also floats extra pay for community work. These are research recommendations, not government policy. Source: The Herald Business, https://mbiz.heraldcorp.com/article/10954579
 
@@ -5378,7 +5476,7 @@ A weekly roundup of basic income, guaranteed income and cash transfer news, chec
 ### Week of 2026-10-26 (updated 2026-10-27)
 
 - 2026-10-20, Peru (Research): Peru: an Amazon basic income pilot reports better diets and more forest protection. A University of Bath evaluation of Cool Earth’s two-year pilot, which paid 211 people in three Asháninka communities about £2 a day, found the share of households unable to afford nutritious food fell from 73% to 26%. The study had no control group. Source: University of Bath, https://www.bath.ac.uk/announcements/world-first-basic-income-trial-boosts-indigenous-livelihoods-and-amazon-rainforest-protection/
-- 2026-10-19, United States (AI & funding): Musk pledges one SpaceX share for every child in the US. After Anthropic’s announcement, Elon Musk said he would give a SpaceX share to every American child next year, about $10.7 billion in total at the latest closing price. He has not said who qualifies or how the shares would be delivered. Source: Al Jazeera, https://www.aljazeera.com/news/2026/10/21/musk-pledges-10bn-in-spacex-shares-for-us-children-who-really-gains
+- 2026-10-19, United States (AI & funding): Musk pledges one SpaceX share for every child in the US. After Anthropic’s announcement, Elon Musk said he would give a SpaceX share to every American child next year, about $10.7 billion in total at the latest closing price. He has not said who qualifies or how the shares would be delivered. Update, 27 December: two shares reached more than 9 million accounts on 21 December. Source: Al Jazeera, https://www.aljazeera.com/news/2026/10/21/musk-pledges-10bn-in-spacex-shares-for-us-children-who-really-gains
 - 2026-10-18, United States (AI & funding): Anthropic commits 5% of its shares to a public benefit fund. The AI company is placing 5% of its shares, subject to stockholder approval, in a new fund that could make large donations and might explore direct distributions to specific populations. It is not a basic income, and details on governance are due in the coming months. Source: Anthropic, https://www.anthropic.com/news/public-benefit-fund
 - 2026-10-14, Ireland (Policy): Ireland’s permanent basic income for artists gets under way. 2,000 artists chosen from just over 10,000 applicants will receive €325 a week for three years. The first recipients are told from 15 October, with payments backdated to September; those starting in 2027 are backdated to January. The culture minister says his top aim in the budget estimates was to have the scheme fully funded for 2027. Source: RTÉ, https://www.rte.ie/culture/2026/1013/1595211-basic-income-for-the-arts-first-recipients-to-hear-this-week/; TheJournal.ie, https://www.thejournal.ie/basic-income-for-the-arts-7191890-Oct2026/
 - 2026-10-08, South Korea (Pilot): South Korea invites more counties to join its rural basic income pilot in 2027. The agriculture ministry opened a call for about 18 more depopulating counties, with applications from 20 October to 3 November; residents would get 150,000 won a month in local vouchers. The 2027 budget proposal raises the central government’s share of the cost from 40% to 50%, pending parliament. Source: Ministry of Agriculture, Food and Rural Affairs (Korea), https://www.mafra.go.kr/bbs/home/792/579390/artclView.do

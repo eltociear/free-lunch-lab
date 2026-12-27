@@ -5,8 +5,32 @@
     <link>https://neteru-nyukin.eltociear.workers.dev/es/news/</link>
     <description>Resumen semanal, revisado a mano, de noticias de renta básica, ingreso garantizado y transferencias de efectivo en el mundo, con nuestras palabras y fuentes.</description>
     <language>es</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://neteru-nyukin.eltociear.workers.dev/es/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>UBI4ALL programa para el 27 de diciembre su 11.º sorteo de renta básica</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/es/news/#n-ubi4all-11th-raffle</link>
+      <guid isPermaLink="false">bi-news-ubi4all-11th-raffle</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Otros</category>
+      <description>El sorteo está previsto para las 14:00 UTC, en directo por YouTube. El premio son 9.600 € en efectivo sin condiciones, pagados en uno a cinco años según el país. Se participa gratis desde los 16 años y el dinero viene de donaciones. Esta nota se escribió antes del sorteo, así que no nombra a nadie. Fuente: UBI4ALL https://www.ubi4all.org/, BIEN https://basicincome.org/news/2026/12/e9600-in-unconditional-income-ubi4all-announces-its-11th-basic-income-raffle/</description>
+    </item>
+    <item>
+      <title>La alianza opositora italiana propone una renta mínima garantizada para hogares pobres</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/es/news/#n-it-campo-largo-minimum-income</link>
+      <guid isPermaLink="false">bi-news-it-campo-largo-minimum-income</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Política</category>
+      <description>El programa del «campo largo», publicado por Il Foglio el 23 de diciembre, recuperaría la ayuda económica para todos los hogares en situación de pobreza. Quien la reciba tendría que participar en planes sociales o laborales acordados. El texto no da cantidades. Es una propuesta y no una renta básica: depende de la necesidad y tiene condiciones. Fuente: Il Foglio https://www.ilfoglio.it/en/politics/2026/12/23/news/torna-il-reddito-di-cittadinanza-ma-non-si-chiamera-cosi-il-programma-del-campo-largo-sul-lavoro--417594, BIEN https://basicincome.org/news/2026/12/italys-guaranteed-minimum-income-is-back-on-the-political-agenda/</description>
+    </item>
+    <item>
+      <title>Dos acciones de SpaceX entran en más de 9 millones de cuentas infantiles de EE. UU.</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/es/news/#n-us-spacex-shares-deposited</link>
+      <guid isPermaLink="false">bi-news-us-spacex-shares-deposited</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <category>IA y financiación</category>
+      <description>El 21 de diciembre cada cuenta Trump reclamada recibió una acción de SpaceX y otra de Elon Musk, 303,54 dólares en total al cierre de ese día. Hay más de 70 millones de cuentas y se habían reclamado unos 9 millones. Los nacidos hasta el final de 2026 aún pueden recibirlas si la cuenta se reclama hasta diciembre de 2028. Fuente: US Treasury / trumpaccounts.gov https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/, CNBC https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html, CBS News https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/</description>
+    </item>
     <item>
       <title>Modelo del Reino Unido: una renta básica de 96 £ a la semana evitaría o retrasaría 215.000 problemas de salud al año</title>
       <link>https://neteru-nyukin.eltociear.workers.dev/es/news/#n-uk-ubi-health-modelling-study</link>
@@ -62,6 +86,14 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
       <category>Investigación</category>
       <description>Un informe del Urban Institute del 4 de diciembre sobre siete pilotos de California para jóvenes que salen del acogimiento y personas embarazadas se basa en entrevistas y grupos focales. Los participantes describieron una inscripción poco gravosa, pagos mensuales fiables, menos estrés y más seguridad de vivienda. Es un estudio de implementación, no de resultados. Fuente: Urban Institute https://www.urban.org/research/publication/implementation-findings-californias-guaranteed-income-pilot-program</description>
+    </item>
+    <item>
+      <title>Musk habla ahora de una «renta épica universal» en cinco a diez años</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/es/news/#n-us-musk-universal-epic-income</link>
+      <guid isPermaLink="false">bi-news-us-musk-universal-epic-income</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>IA y financiación</category>
+      <description>Según Fortune (9 de diciembre), Elon Musk rebautizó en The Tim Pool Show la «renta alta universal» y la situó a entre cinco y, como mucho, diez años. No explicó cómo llegaría el dinero a la gente ni quién pagaría. Es una predicción, no un plan. Fuente: Fortune https://fortune.com/2026/12/09/elon-musk-universal-epic-income-ubi-5-to-10-years/</description>
     </item>
     <item>
       <title>Corea del Sur elige 19 nuevos condados para su piloto de renta básica rural y llega a 36 en 2027</title>
@@ -189,7 +221,7 @@
       <guid isPermaLink="false">bi-news-us-musk-spacex-shares</guid>
       <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
       <category>IA y financiación</category>
-      <description>Tras el anuncio de Anthropic, Elon Musk dijo que el año próximo dará una acción de SpaceX a cada niño estadounidense, unos 10.700 millones de dólares en total al último precio de cierre. No ha dicho quién tendría derecho ni cómo se entregarían las acciones. Fuente: Al Jazeera https://www.aljazeera.com/news/2026/10/21/musk-pledges-10bn-in-spacex-shares-for-us-children-who-really-gains</description>
+      <description>Tras el anuncio de Anthropic, Elon Musk dijo que el año próximo dará una acción de SpaceX a cada niño estadounidense, unos 10.700 millones de dólares en total al último precio de cierre. No ha dicho quién tendría derecho ni cómo se entregarían las acciones. Actualización del 27 de diciembre: el día 21 llegaron dos acciones a más de 9 millones de cuentas. Fuente: Al Jazeera https://www.aljazeera.com/news/2026/10/21/musk-pledges-10bn-in-spacex-shares-for-us-children-who-really-gains</description>
     </item>
     <item>
       <title>Anthropic destina el 5% de sus acciones a un fondo de beneficio público</title>

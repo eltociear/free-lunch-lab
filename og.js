@@ -516,6 +516,18 @@ for (const lang of ONLY.filter(l => H27.LANGS.includes(l))) {
   const list = [[`h27/${lang}/index.jpg`, card(M.ogLead, M.idxMain, M.ogSub, M.ogYours)], ...Object.entries(H27_CARDS[lang]).map(([k, c]) => [`h27/${lang}/${k}.jpg`, card(c[2], c[3], c[4], M.ogYours)])];
   for (const [rel, html] of list) { const key = hash(html); if (fresh(rel, key)) kept++; else todo.push({ rel, key, mk: () => html, format: 'jpeg' }); }
 }
+// 生まれたときの贈り物の計算機（/calc/child-shares/、ja と en）: 入口のカード1枚（数字は data/child-shares-2026.json から）
+const CS = require('./src/child-shares.js');
+for (const lang of ONLY.filter(l => CS.LANGS.includes(l))) {
+  const M = CS.TEXT[lang], [lead, main, sub] = CS.card(lang), html = frame(lang, 'essay', `<div class="mid">
+<p class="lbl hhc-lead">${esc(lead)}</p>
+<p class="hhc-b" data-fit="150,46,200"><bdi>${esc(main)}</bdi></p>
+<p class="desc hhc-s" data-fit="32,22,100">${esc(sub)}</p>
+</div>
+<div class="chips"><span>${esc(M.short)}</span><span class="site">${esc(M.ogYours)}</span></div>`)
+    .replace('</style>', `.hhc-lead{letter-spacing:0;font-size:36px;color:#EEF1FF}.hhc-b{font-family:"${BODY[lang]}",sans-serif;font-weight:700;line-height:1.2;color:#FFD66B}.hhc-s{-webkit-line-clamp:2;color:#C9D0EE}.chips .site{font-size:26px;color:#FFD66B}</style>`);
+  const rel = `cs/${lang}/index.jpg`, key = hash(html); if (fresh(rel, key)) kept++; else todo.push({ rel, key, mk: () => html, format: 'jpeg' });
+}
 // 一部のページだけがある言語: 入口・計算機の結果・その言語だけのページ
 for (const lang of PARTS) {
   const P = PART[lang], card = (t, d, eb) => essayHtml({ title: { [lang]: t }, desc: { [lang]: d } }, lang).replace(/(<p class="cat"[^>]*>)[^<]*/, `$1${esc(eb)}`).replace('</style>', `${P.fonts.ogCss || ''}</style>`).replace('</body>', OP_REFIT + '</body>');

@@ -5,8 +5,32 @@
     <link>https://neteru-nyukin.eltociear.workers.dev/news/</link>
     <description>A weekly, hand-checked roundup of basic income, guaranteed income and cash transfer news from around the world, summarised in our own words with sources.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://neteru-nyukin.eltociear.workers.dev/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>UBI4ALL schedules its 11th basic income raffle for 27 December</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/news/#n-ubi4all-11th-raffle</link>
+      <guid isPermaLink="false">bi-news-ubi4all-11th-raffle</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Other</category>
+      <description>The draw is scheduled for 14:00 UTC, live on YouTube. The prize is €9,600 in cash without conditions, paid over one to five years depending on the winner’s country. Entry is free from age 16. This item was written before the draw, so it names no winner. The money comes from donations. Source: UBI4ALL https://www.ubi4all.org/, BIEN https://basicincome.org/news/2026/12/e9600-in-unconditional-income-ubi4all-announces-its-11th-basic-income-raffle/</description>
+    </item>
+    <item>
+      <title>Italy’s opposition alliance proposes a guaranteed minimum income for households in poverty</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/news/#n-it-campo-largo-minimum-income</link>
+      <guid isPermaLink="false">bi-news-it-campo-largo-minimum-income</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Policy</category>
+      <description>The “campo largo” program, published by Il Foglio on 23 December, would restore financial support for all households living in poverty. Recipients would have to take part in agreed social or work plans. The published text gives no amount. It is a proposal, and it is not a basic income: it depends on need and has conditions. Source: Il Foglio https://www.ilfoglio.it/en/politics/2026/12/23/news/torna-il-reddito-di-cittadinanza-ma-non-si-chiamera-cosi-il-programma-del-campo-largo-sul-lavoro--417594, BIEN https://basicincome.org/news/2026/12/italys-guaranteed-minimum-income-is-back-on-the-political-agenda/</description>
+    </item>
+    <item>
+      <title>Two SpaceX shares go into more than 9 million US children’s accounts</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/news/#n-us-spacex-shares-deposited</link>
+      <guid isPermaLink="false">bi-news-us-spacex-shares-deposited</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI &amp; funding</category>
+      <description>On 21 December each claimed Trump Account received one share from SpaceX and one from Elon Musk, worth $303.54 together at that day’s close. More than 70 million accounts exist and about 9 million had been claimed. Children born by the end of 2026 can still get the shares if their account is claimed by December 2028. Source: US Treasury / trumpaccounts.gov https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/, CNBC https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html, CBS News https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/</description>
+    </item>
     <item>
       <title>UK modelling: a £96-a-week basic income could prevent or delay 215,000 health problems a year</title>
       <link>https://neteru-nyukin.eltociear.workers.dev/news/#n-uk-ubi-health-modelling-study</link>
@@ -62,6 +86,14 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
       <category>Research</category>
       <description>A 4 December Urban Institute report on seven California pilots for young people leaving foster care and pregnant people draws on interviews and focus groups. Participants described low-burden enrollment and reliable monthly payments, with reduced stress and more housing security. It is an implementation study, not a measurement of outcomes. Source: Urban Institute https://www.urban.org/research/publication/implementation-findings-californias-guaranteed-income-pilot-program</description>
+    </item>
+    <item>
+      <title>Musk now calls it “universal epic income” and says five to ten years</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/news/#n-us-musk-universal-epic-income</link>
+      <guid isPermaLink="false">bi-news-us-musk-universal-epic-income</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI &amp; funding</category>
+      <description>On The Tim Pool Show, Fortune reported on 9 December, Elon Musk gave a new name to the “universal high income” and put it somewhere between five and at most ten years away. Musk did not explain how people would receive the money or who would pay. It is a prediction, not a plan. Source: Fortune https://fortune.com/2026/12/09/elon-musk-universal-epic-income-ubi-5-to-10-years/</description>
     </item>
     <item>
       <title>South Korea names 19 new counties for its rural basic income pilot, taking it to 36 in 2027</title>
@@ -189,7 +221,7 @@
       <guid isPermaLink="false">bi-news-us-musk-spacex-shares</guid>
       <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
       <category>AI &amp; funding</category>
-      <description>After Anthropic’s announcement, Elon Musk said he would give a SpaceX share to every American child next year, about $10.7 billion in total at the latest closing price. He has not said who qualifies or how the shares would be delivered. Source: Al Jazeera https://www.aljazeera.com/news/2026/10/21/musk-pledges-10bn-in-spacex-shares-for-us-children-who-really-gains</description>
+      <description>After Anthropic’s announcement, Elon Musk said he would give a SpaceX share to every American child next year, about $10.7 billion in total at the latest closing price. He has not said who qualifies or how the shares would be delivered. Update, 27 December: two shares reached more than 9 million accounts on 21 December. Source: Al Jazeera https://www.aljazeera.com/news/2026/10/21/musk-pledges-10bn-in-spacex-shares-for-us-children-who-really-gains</description>
     </item>
     <item>
       <title>Anthropic commits 5% of its shares to a public benefit fund</title>

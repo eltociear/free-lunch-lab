@@ -1234,43 +1234,43 @@ module.exports = {
       ],
       "ja": {
         "gain": "当選すると総額9,600ユーロ（日本なら月800ユーロ×1年）",
-        "note": "ドイツの非営利団体が開く無料の抽選。寄付で9,600ユーロ集まるたびに抽選し、当選者は総額9,600ユーロのベーシックインカムを条件なしに現金で受け取る。日本など高所得国は月800ユーロを1年、低所得国は月160ユーロを5年。紹介特典はない",
+        "note": "ドイツの非営利団体が開く無料の抽選。寄付で9,600ユーロ集まるたびに抽選し、当選者は総額9,600ユーロのベーシックインカムを条件なしに現金で受け取る。日本など高所得国は月800ユーロを1年、低所得国は月160ユーロを5年。紹介特典はない。第11回の抽選は2026年12月27日の予定",
         "need": "公式サイトで無料登録し、抽選ごとに参加を登録する（月1ユーロからの定期寄付者は自動で参加）。16歳以上で、当選したら身分証で本人確認。日本からの登録は当サイトではまだ確かめていない",
         "caution": "抽選なので当たる確率は低く、参加者の数で変わる。抽選は寄付で9,600ユーロが集まったときだけ行われるので、時期は不定期。UBI Beaverでなければ抽選ごとに参加登録が必要。前回の当選者と同じ国の人は次の抽選に参加できない。振込はSEPA口座が基本で、ほかの方法だと手数料が賞金から引かれる。当選金の税金の扱いは住んでいる国による"
       },
       "en": {
         "gain": "€9,600 if you win (in Japan: €800 a month for a year)",
-        "note": "A free raffle run by a German non-profit. Each time donations reach €9,600, a basic income worth €9,600 in total is raffled off, paid in cash with no strings attached. High-income countries such as Japan get €800 a month for 1 year, low-income countries €160 a month for 5 years. No referral bonus",
+        "note": "A free raffle run by a German non-profit. Each time donations reach €9,600, a basic income worth €9,600 in total is raffled off, paid in cash with no strings attached. High-income countries such as Japan get €800 a month for 1 year, low-income countries €160 a month for 5 years. No referral bonus. The 11th raffle is scheduled for 27 December 2026",
         "need": "Create a free account on the official site and register for each raffle (monthly donors from €1 are entered automatically). You must be 16 or older, and winners are verified with ID. Sign-up from Japan has not yet been tested by this site",
         "caution": "It’s a raffle, so the odds are low and depend on how many people take part. Raffles only happen when donations fill the €9,600 pot, so the timing is irregular. Unless you are a UBI Beaver, you have to register for each raffle. Residents of the previous winner’s country are excluded from the next draw. Payouts go to SEPA bank accounts; other methods have their fees taken from the prize. How the prize is taxed depends on your country"
       },
       "zh": {
         "gain": "中奖后共得 9,600 欧元（在日本为每月 800 欧元，持续一年）",
-        "note": "由德国非营利组织举办的免费抽奖。每当捐款凑满 9,600 欧元就抽奖一次，中奖者无条件获得总计 9,600 欧元的现金基本收入。日本等高收入国家为每月 800 欧元、持续 1 年，低收入国家为每月 160 欧元、持续 5 年。没有推荐奖励",
+        "note": "由德国非营利组织举办的免费抽奖。每当捐款凑满 9,600 欧元就抽奖一次，中奖者无条件获得总计 9,600 欧元的现金基本收入。日本等高收入国家为每月 800 欧元、持续 1 年，低收入国家为每月 160 欧元、持续 5 年。没有推荐奖励。第 11 次抽奖定于 2026 年 12 月 27 日",
         "need": "在官网免费注册，并为每次抽奖登记参加（每月捐款 1 欧元起的人自动参加）。需年满 16 岁，中奖后要用身份证件核实身份。本站尚未确认能否从日本注册",
         "caution": "这是抽奖，中奖概率低，并取决于参加人数。只有捐款凑满 9,600 欧元才会开奖，时间不固定。不是 UBI Beaver 的话，每次抽奖都要登记参加。与上一位中奖者同一国家的居民不能参加下一次抽奖。奖金汇入 SEPA 银行账户，其他方式的手续费会从奖金中扣除。奖金如何纳税取决于你所在的国家"
       },
       "hi": {
         "gain": "जीतने पर कुल €9,600 (जापान में: एक साल तक हर महीने €800)",
-        "note": "एक जर्मन नॉन-प्रॉफ़िट का मुफ़्त ड्रॉ। हर बार दान से €9,600 जमा होने पर कुल €9,600 की बेसिक इनकम का ड्रॉ होता है, जो बिना शर्त नकद मिलती है। जापान जैसे ऊँची आय वाले देशों को 1 साल तक €800 महीना, कम आय वाले देशों को 5 साल तक €160 महीना। कोई रेफ़रल बोनस नहीं",
+        "note": "एक जर्मन नॉन-प्रॉफ़िट का मुफ़्त ड्रॉ। हर बार दान से €9,600 जमा होने पर कुल €9,600 की बेसिक इनकम का ड्रॉ होता है, जो बिना शर्त नकद मिलती है। जापान जैसे ऊँची आय वाले देशों को 1 साल तक €800 महीना, कम आय वाले देशों को 5 साल तक €160 महीना। कोई रेफ़रल बोनस नहीं। 11वाँ ड्रॉ 27 दिसंबर 2026 को तय है",
         "need": "आधिकारिक साइट पर मुफ़्त अकाउंट बनाएँ और हर ड्रॉ के लिए रजिस्टर करें (€1 से मासिक दान करने वाले अपने-आप शामिल)। उम्र 16+ होनी चाहिए, और विजेताओं की ID से जाँच होती है। इस साइट ने जापान से साइन-अप अभी आज़माया नहीं है",
         "caution": "यह लॉटरी है, इसलिए जीतने की संभावना कम है और भाग लेने वालों की संख्या पर निर्भर है। ड्रॉ तभी होता है जब दान से €9,600 पूरे हो जाते हैं, इसलिए समय तय नहीं है। UBI Beaver न हों तो हर ड्रॉ के लिए रजिस्टर करना पड़ता है। पिछले विजेता के देश के निवासी अगले ड्रॉ में शामिल नहीं हो सकते। भुगतान SEPA बैंक खातों में होता है; दूसरे तरीकों की फ़ीस इनाम से काटी जाती है। इनाम पर टैक्स आपके देश पर निर्भर है"
       },
       "es": {
         "gain": "9.600 € si ganas (en Japón: 800 € al mes durante un año)",
-        "note": "Un sorteo gratuito de una organización sin ánimo de lucro alemana. Cada vez que las donaciones llegan a 9.600 €, se sortea una renta básica de 9.600 € en total, en efectivo y sin condiciones. Los países de renta alta como Japón reciben 800 € al mes durante 1 año; los de renta baja, 160 € al mes durante 5 años. Sin bono por referidos",
+        "note": "Un sorteo gratuito de una organización sin ánimo de lucro alemana. Cada vez que las donaciones llegan a 9.600 €, se sortea una renta básica de 9.600 € en total, en efectivo y sin condiciones. Los países de renta alta como Japón reciben 800 € al mes durante 1 año; los de renta baja, 160 € al mes durante 5 años. Sin bono por referidos. El 11.º sorteo está previsto para el 27 de diciembre de 2026",
         "need": "Crea una cuenta gratuita en la web oficial e inscríbete en cada sorteo (quienes donan cada mes desde 1 € participan automáticamente). Debes tener 16 años o más, y a quien gana se le verifica con su documento. Este sitio aún no ha probado a registrarse desde Japón",
         "caution": "Es un sorteo, así que las probabilidades son bajas y dependen de cuánta gente participe. Solo hay sorteo cuando las donaciones llenan el bote de 9.600 €, así que las fechas son irregulares. Si no eres UBI Beaver, tienes que inscribirte en cada sorteo. Los residentes del país del último ganador quedan fuera del siguiente sorteo. Los pagos van a cuentas bancarias SEPA; con otros métodos, las comisiones se descuentan del premio. La tributación del premio depende de tu país"
       },
       "de": {
         "gain": "9.600 €, wenn du gewinnst (in Japan: 800 € im Monat ein Jahr lang)",
-        "note": "Eine kostenlose Verlosung eines deutschen gemeinnützigen Vereins. Jedes Mal, wenn Spenden 9.600 € erreichen, wird ein Grundeinkommen von insgesamt 9.600 € verlost, bar und ohne Bedingungen. Länder mit hohem Einkommen wie Japan erhalten 1 Jahr lang 800 € im Monat, Länder mit niedrigem Einkommen 5 Jahre lang 160 €. Kein Empfehlungsbonus",
+        "note": "Eine kostenlose Verlosung eines deutschen gemeinnützigen Vereins. Jedes Mal, wenn Spenden 9.600 € erreichen, wird ein Grundeinkommen von insgesamt 9.600 € verlost, bar und ohne Bedingungen. Länder mit hohem Einkommen wie Japan erhalten 1 Jahr lang 800 € im Monat, Länder mit niedrigem Einkommen 5 Jahre lang 160 €. Kein Empfehlungsbonus. Die 11. Verlosung ist für den 27. Dezember 2026 angesetzt",
         "need": "Auf der offiziellen Seite ein kostenloses Konto anlegen und dich für jede Verlosung anmelden (monatliche Spender ab 1 € nehmen automatisch teil). Mindestalter 16, Gewinner werden per Ausweis geprüft. Eine Anmeldung aus Japan hat diese Seite noch nicht getestet",
         "caution": "Es ist eine Verlosung, die Gewinnchance ist also gering und hängt von der Zahl der Teilnehmenden ab. Verlost wird nur, wenn die Spenden den Topf von 9.600 € füllen, die Termine sind also unregelmäßig. Wenn du kein UBI-Biber bist, musst du dich für jede Verlosung anmelden. Wer im Land der letzten Gewinnerin oder des letzten Gewinners wohnt, ist von der nächsten Verlosung ausgeschlossen. Ausgezahlt wird auf SEPA-Bankkonten; bei anderen Wegen werden die Gebühren vom Gewinn abgezogen. Wie der Gewinn besteuert wird, hängt von deinem Land ab"
       },
       "ar": {
         "gain": "⁦€9,600⁩ إن فزت (في اليابان: ⁦€800⁩ شهريًا لمدة سنة)",
-        "note": "سحب مجاني تنظّمه جمعية ألمانية غير ربحية. كلما بلغت التبرعات ⁦€9,600⁩ يُسحب دخل أساسي بقيمة ⁦€9,600⁩ إجمالًا، يُدفع نقدًا ودون شروط. الدول المرتفعة الدخل مثل اليابان تحصل على ⁦€800⁩ شهريًا لمدة سنة، والدول المنخفضة الدخل على ⁦€160⁩ شهريًا لمدة 5 سنوات. لا توجد مكافأة إحالة",
+        "note": "سحب مجاني تنظّمه جمعية ألمانية غير ربحية. كلما بلغت التبرعات ⁦€9,600⁩ يُسحب دخل أساسي بقيمة ⁦€9,600⁩ إجمالًا، يُدفع نقدًا ودون شروط. الدول المرتفعة الدخل مثل اليابان تحصل على ⁦€800⁩ شهريًا لمدة سنة، والدول المنخفضة الدخل على ⁦€160⁩ شهريًا لمدة 5 سنوات. لا توجد مكافأة إحالة. السحب الحادي عشر مقرر في 27 ديسمبر 2026",
         "need": "أنشئ حسابًا مجانيًا في الموقع الرسمي وسجّل في كل سحب (المتبرعون الشهريون من ⁦€1⁩ يشاركون تلقائيًا). يجب أن يكون عمرك 16 عامًا أو أكثر، ويُتحقق من هوية الفائزين. لم يجرّب هذا الموقع التسجيل من اليابان بعد",
         "caution": "إنه سحب، لذا فرص الفوز ضئيلة وتعتمد على عدد المشاركين. لا يُجرى السحب إلا عندما تملأ التبرعات مبلغ ⁦€9,600⁩، لذا مواعيده غير منتظمة. إن لم تكن من ⁦UBI Beavers⁩ فعليك التسجيل في كل سحب. يُستبعد المقيمون في بلد الفائز السابق من السحب التالي. تُحوَّل المدفوعات إلى حسابات مصرفية ⁦SEPA⁩، ورسوم الطرق الأخرى تُخصم من الجائزة. تختلف ضريبة الجائزة حسب بلدك"
       }
@@ -4119,6 +4119,15 @@ module.exports = {
     }
   ],
   "BI_NEWS_REGIONS": {
+    "it": {
+      "en": "Italy",
+      "ja": "イタリア",
+      "zh": "意大利",
+      "hi": "इटली",
+      "es": "Italia",
+      "de": "Italien",
+      "ar": "إيطاليا"
+    },
     "global": {
       "en": "Worldwide",
       "ja": "世界",
@@ -4284,8 +4293,117 @@ module.exports = {
   },
   "BI_NEWS": [
     {
-      "updated": "2026-12-21",
+      "updated": "2026-12-27",
       "items": [
+        {
+          "id": "ubi4all-11th-raffle",
+          "date": "2026-12-27",
+          "region": "global",
+          "tag": "other",
+          "sources": [
+            {
+              "name": "UBI4ALL",
+              "url": "https://www.ubi4all.org/"
+            },
+            {
+              "name": "BIEN",
+              "url": "https://basicincome.org/news/2026/12/e9600-in-unconditional-income-ubi4all-announces-its-11th-basic-income-raffle/"
+            }
+          ],
+          "title": {
+            "en": "UBI4ALL schedules its 11th basic income raffle for 27 December",
+            "ja": "UBI4ALL、第11回ベーシックインカム抽選を12月27日に予定",
+            "zh": "UBI4ALL定于12月27日举行第11次基本收入抽奖",
+            "hi": "UBI4ALL का 11वाँ बेसिक इनकम ड्रॉ 27 दिसंबर को तय",
+            "es": "UBI4ALL programa para el 27 de diciembre su 11.º sorteo de renta básica",
+            "de": "UBI4ALL setzt die 11. Grundeinkommens-Verlosung für den 27. Dezember an",
+            "ar": "⁦UBI4ALL⁩ تحدد 27 ديسمبر موعدًا لسحبها الحادي عشر على دخل أساسي"
+          },
+          "summary": {
+            "en": "The draw is scheduled for 14:00 UTC, live on YouTube. The prize is €9,600 in cash without conditions, paid over one to five years depending on the winner’s country. Entry is free from age 16. This item was written before the draw, so it names no winner. The money comes from donations.",
+            "ja": "抽選は日本時間の午後11時から、YouTubeで生中継の予定です。賞金は条件のない現金9,600ユーロで、当選者の国によって1〜5年に分けて払われます。16歳以上なら無料で参加でき、お金は寄付です。この記事は抽選の前に書いたので、当選者は載せていません。",
+            "zh": "抽奖定于协调世界时14:00在YouTube直播。奖金为9600欧元无条件现金，按中奖者所在国家分1至5年发放。年满16岁可免费参加，资金来自捐款。本条写于开奖之前，因此没有中奖者信息。",
+            "hi": "ड्रॉ 14:00 UTC पर YouTube पर लाइव होना तय है। इनाम बिना शर्त €9,600 नकद है, जो विजेता के देश के हिसाब से एक से पाँच साल में मिलता है। 16 साल से ऊपर कोई भी मुफ़्त में भाग ले सकता है; पैसा दान से आता है। यह ख़बर ड्रॉ से पहले लिखी गई, इसलिए विजेता का नाम नहीं है।",
+            "es": "El sorteo está previsto para las 14:00 UTC, en directo por YouTube. El premio son 9.600 € en efectivo sin condiciones, pagados en uno a cinco años según el país. Se participa gratis desde los 16 años y el dinero viene de donaciones. Esta nota se escribió antes del sorteo, así que no nombra a nadie.",
+            "de": "Die Ziehung ist für 14:00 UTC angesetzt, live auf YouTube. Der Preis sind 9.600 € in bar ohne Bedingungen, je nach Land über ein bis fünf Jahre ausgezahlt. Teilnehmen kann man kostenlos ab 16, das Geld stammt aus Spenden. Die Meldung entstand vor der Ziehung und nennt daher niemanden.",
+            "ar": "السحب مقرر الساعة 14:00 بالتوقيت العالمي مباشرة على ⁦YouTube⁩. الجائزة ⁦€9,600⁩ نقدًا دون شروط، تُدفع على سنة إلى خمس سنوات بحسب بلد الفائز. المشاركة مجانية من عمر 16 عامًا والمال من التبرعات. كُتب هذا الخبر قبل السحب، ولذلك لا يذكر فائزًا."
+          }
+        },
+        {
+          "id": "it-campo-largo-minimum-income",
+          "date": "2026-12-23",
+          "region": "it",
+          "tag": "policy",
+          "sources": [
+            {
+              "name": "Il Foglio",
+              "url": "https://www.ilfoglio.it/en/politics/2026/12/23/news/torna-il-reddito-di-cittadinanza-ma-non-si-chiamera-cosi-il-programma-del-campo-largo-sul-lavoro--417594"
+            },
+            {
+              "name": "BIEN",
+              "url": "https://basicincome.org/news/2026/12/italys-guaranteed-minimum-income-is-back-on-the-political-agenda/"
+            }
+          ],
+          "title": {
+            "en": "Italy’s opposition alliance proposes a guaranteed minimum income for households in poverty",
+            "ja": "イタリアの野党連合、貧困世帯向けの「最低所得保障」を提案",
+            "zh": "意大利反对派联盟提出面向贫困家庭的“保障性最低收入”",
+            "hi": "इटली के विपक्षी गठबंधन ने ग़रीब परिवारों के लिए गारंटीशुदा न्यूनतम आय का प्रस्ताव रखा",
+            "es": "La alianza opositora italiana propone una renta mínima garantizada para hogares pobres",
+            "de": "Italiens Oppositionsbündnis schlägt garantiertes Mindesteinkommen für arme Haushalte vor",
+            "ar": "تحالف المعارضة الإيطالي يقترح حدًا أدنى مضمونًا للدخل للأسر الفقيرة"
+          },
+          "summary": {
+            "en": "The “campo largo” program, published by Il Foglio on 23 December, would restore financial support for all households living in poverty. Recipients would have to take part in agreed social or work plans. The published text gives no amount. It is a proposal, and it is not a basic income: it depends on need and has conditions.",
+            "ja": "「カンポ・ラルゴ」の政策案をイル・フォリオ紙が12月23日に掲載しました。貧困状態にあるすべての世帯への支給を復活させ、受け取る人には福祉や就労の取り組みへの参加を求めます。掲載文に金額はありません。提案の段階で、対象と条件があるため、ベーシックインカムではありません。",
+            "zh": "《页报》12月23日刊登了“宽阔阵营”的纲领，拟恢复对所有贫困家庭的现金支持，领取者须参加约定的社会或就业计划。公布的文本没有写明金额。这只是提案，而且以贫困为条件并附带义务，因此不是基本收入。",
+            "hi": "इल फ़ॉल्यो ने 23 दिसंबर को “कैम्पो लार्गो” का कार्यक्रम छापा। इसमें ग़रीबी में रह रहे सभी परिवारों की आर्थिक मदद बहाल करने की बात है; पाने वालों को तय सामाजिक या रोज़गार योजना में भाग लेना होगा। छपे पाठ में रक़म नहीं है। यह प्रस्ताव है और ज़रूरत व शर्तों पर टिका है, इसलिए बेसिक इनकम नहीं।",
+            "es": "El programa del «campo largo», publicado por Il Foglio el 23 de diciembre, recuperaría la ayuda económica para todos los hogares en situación de pobreza. Quien la reciba tendría que participar en planes sociales o laborales acordados. El texto no da cantidades. Es una propuesta y no una renta básica: depende de la necesidad y tiene condiciones.",
+            "de": "Das Programm des „campo largo“, am 23. Dezember von Il Foglio veröffentlicht, will die Geldleistung für alle Haushalte in Armut wieder einführen. Empfänger müssten an vereinbarten Sozial- oder Arbeitsplänen teilnehmen. Eine Höhe nennt der Text nicht. Es ist ein Vorschlag und kein Grundeinkommen, denn es hängt vom Bedarf ab und hat Bedingungen.",
+            "ar": "نشرت صحيفة ⁦Il Foglio⁩ في 23 ديسمبر برنامج تحالف ⁦campo largo⁩، وهو يعيد الدعم المالي لكل الأسر التي تعيش في فقر، على أن يشارك المستفيدون في خطط اجتماعية أو مهنية متفق عليها. لا يذكر النص المنشور مبلغًا. هذا اقتراح وليس دخلًا أساسيًا، لأنه مشروط بالحاجة وبالتزامات."
+          }
+        },
+        {
+          "id": "us-spacex-shares-deposited",
+          "date": "2026-12-21",
+          "region": "us",
+          "tag": "ai",
+          "essays": [
+            "spacex-shares-trump-accounts"
+          ],
+          "sources": [
+            {
+              "name": "US Treasury / trumpaccounts.gov",
+              "url": "https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/"
+            }
+          ],
+          "title": {
+            "en": "Two SpaceX shares go into more than 9 million US children’s accounts",
+            "ja": "米国の子どもの口座900万あまりに、SpaceX株が2株ずつ入金",
+            "zh": "美国900多万个儿童账户各收到2股SpaceX股票",
+            "hi": "अमेरिका में 90 लाख से ज़्यादा बच्चों के खातों में SpaceX के दो-दो शेयर",
+            "es": "Dos acciones de SpaceX entran en más de 9 millones de cuentas infantiles de EE. UU.",
+            "de": "Je zwei SpaceX-Aktien auf über 9 Millionen Kinderkonten in den USA",
+            "ar": "سهمان من ⁦SpaceX⁩ في أكثر من 9 ملايين حساب لأطفال أمريكيين"
+          },
+          "summary": {
+            "en": "On 21 December each claimed Trump Account received one share from SpaceX and one from Elon Musk, worth $303.54 together at that day’s close. More than 70 million accounts exist and about 9 million had been claimed. Children born by the end of 2026 can still get the shares if their account is claimed by December 2028.",
+            "ja": "12月21日、手続き済みの「トランプ口座」に、SpaceXとイーロン・マスク氏から1株ずつ入りました。その日の終値で計303.54ドルです。口座は7,000万以上あり、手続き済みは約900万。2026年末までに生まれた子どもは、2028年12月までに手続きすれば受け取れます。",
+            "zh": "12月21日，每个已认领的“特朗普账户”收到SpaceX和埃隆·马斯克各赠送的1股，按当天收盘价合计303.54美元。账户超过7000万个，已认领约900万个。2026年底前出生的孩子，只要账户在2028年12月前认领，仍可获得。",
+            "hi": "21 दिसंबर को हर क्लेम किए गए ट्रम्प अकाउंट में एक शेयर SpaceX से और एक एलन मस्क से आया; उस दिन के बंद भाव पर कुल $303.54। 7 करोड़ से ज़्यादा खाते हैं और लगभग 90 लाख क्लेम हुए थे। 2026 के अंत तक जन्मे बच्चों को दिसंबर 2028 तक क्लेम करने पर शेयर मिल सकते हैं।",
+            "es": "El 21 de diciembre cada cuenta Trump reclamada recibió una acción de SpaceX y otra de Elon Musk, 303,54 dólares en total al cierre de ese día. Hay más de 70 millones de cuentas y se habían reclamado unos 9 millones. Los nacidos hasta el final de 2026 aún pueden recibirlas si la cuenta se reclama hasta diciembre de 2028.",
+            "de": "Am 21. Dezember erhielt jeder beanspruchte Trump Account eine Aktie von SpaceX und eine von Elon Musk, zum Schlusskurs zusammen 303,54 Dollar. Es gibt über 70 Millionen Konten, beansprucht waren rund 9 Millionen. Bis Ende 2026 geborene Kinder können die Aktien noch bekommen, wenn ihr Konto bis Dezember 2028 beansprucht wird.",
+            "ar": "في 21 ديسمبر تلقى كل «حساب ترامب» جرت المطالبة به سهمًا من ⁦SpaceX⁩ وآخر من إيلون ماسك، بقيمة ⁦$303.54⁩ معًا بسعر إغلاق ذلك اليوم. يوجد أكثر من 70 مليون حساب وجرت المطالبة بنحو 9 ملايين. ويمكن للمولودين حتى نهاية 2026 الحصول على الأسهم إذا جرت المطالبة بحساباتهم بحلول ديسمبر 2028."
+          }
+        },
         {
           "id": "uk-ubi-health-modelling-study",
           "date": "2026-12-18",
@@ -4529,8 +4647,41 @@ module.exports = {
       ]
     },
     {
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "items": [
+        {
+          "id": "us-musk-universal-epic-income",
+          "date": "2026-12-09",
+          "region": "us",
+          "tag": "ai",
+          "essays": [
+            "universal-high-income"
+          ],
+          "sources": [
+            {
+              "name": "Fortune",
+              "url": "https://fortune.com/2026/12/09/elon-musk-universal-epic-income-ubi-5-to-10-years/"
+            }
+          ],
+          "title": {
+            "en": "Musk now calls it “universal epic income” and says five to ten years",
+            "ja": "マスク氏、今度は「ユニバーサル・エピック・インカム」。5年から長くて10年と予測",
+            "zh": "马斯克改称“全民史诗级收入”，预测5年至最多10年",
+            "hi": "मस्क अब इसे “यूनिवर्सल एपिक इनकम” कहते हैं, अनुमान पाँच से दस साल",
+            "es": "Musk habla ahora de una «renta épica universal» en cinco a diez años",
+            "de": "Musk spricht nun vom „universellen epischen Einkommen“ in fünf bis zehn Jahren",
+            "ar": "ماسك يسميه الآن «الدخل الملحمي الشامل» ويتوقعه خلال خمس إلى عشر سنوات"
+          },
+          "summary": {
+            "en": "On The Tim Pool Show, Fortune reported on 9 December, Elon Musk gave a new name to the “universal high income” and put it somewhere between five and at most ten years away. Musk did not explain how people would receive the money or who would pay. It is a prediction, not a plan.",
+            "ja": "フォーチュンの12月9日の記事によると、イーロン・マスク氏は番組「ティム・プール・ショー」で「ユニバーサルハイインカム」を新しい名前で呼び、5年から長くて10年で来ると話しました。お金がどう届くのか、だれが払うのかは説明していません。予測であり、計画ではありません。",
+            "zh": "据《财富》12月9日报道，埃隆·马斯克在《蒂姆·普尔秀》节目中给“全民高收入”换了新名字，并说大约需要5年，最多10年。没有说明人们如何拿到钱、由谁出钱。这是预测，不是计划。",
+            "hi": "फ़ॉर्च्यून की 9 दिसंबर की रिपोर्ट के अनुसार, एलन मस्क ने द टिम पूल शो में “यूनिवर्सल हाई इनकम” को नया नाम दिया और कहा कि यह पाँच से ज़्यादा से ज़्यादा दस साल दूर है। पैसा लोगों तक कैसे पहुँचेगा या कौन देगा, यह नहीं बताया। यह अनुमान है, योजना नहीं।",
+            "es": "Según Fortune (9 de diciembre), Elon Musk rebautizó en The Tim Pool Show la «renta alta universal» y la situó a entre cinco y, como mucho, diez años. No explicó cómo llegaría el dinero a la gente ni quién pagaría. Es una predicción, no un plan.",
+            "de": "Wie Fortune am 9. Dezember berichtete, gab Elon Musk dem „universellen hohen Einkommen“ in der Tim Pool Show einen neuen Namen und sah es in fünf bis höchstens zehn Jahren. Wie das Geld zu den Menschen käme und wer zahlt, blieb offen. Es ist eine Vorhersage, kein Plan.",
+            "ar": "ذكرت مجلة ⁦Fortune⁩ في 9 ديسمبر أن إيلون ماسك أطلق في برنامج ⁦The Tim Pool Show⁩ اسمًا جديدًا على «الدخل المرتفع الشامل»، وقدّر أنه سيأتي خلال خمس إلى عشر سنوات على الأكثر. ولم يوضح كيف سيصل المال إلى الناس ولا من سيدفع. إنه توقع لا خطة."
+          }
+        },
         {
           "id": "kr-rural-2027-19-counties-selected",
           "date": "2026-12-03",
@@ -5121,13 +5272,13 @@ module.exports = {
             "ar": "ماسك يتعهد بسهم من ⁦SpaceX⁩ لكل طفل في الولايات المتحدة"
           },
           "summary": {
-            "en": "After Anthropic’s announcement, Elon Musk said he would give a SpaceX share to every American child next year, about $10.7 billion in total at the latest closing price. He has not said who qualifies or how the shares would be delivered.",
-            "ja": "Anthropicの発表を受け、イーロン・マスク氏は来年、米国のすべての子どもにSpaceX株を1株ずつ贈ると述べました。直近の終値で合計約107億ドルです。対象となる子どもの範囲や受け渡しの方法は明らかにしていません。",
-            "zh": "在 Anthropic 宣布之后，埃隆·马斯克表示明年将向每个美国孩子赠送一股 SpaceX 股票，按最近收盘价合计约107亿美元。他尚未说明哪些孩子符合条件、股票如何交付。",
-            "hi": "Anthropic की घोषणा के बाद एलन मस्क ने कहा कि वे अगले साल हर अमेरिकी बच्चे को SpaceX का एक शेयर देंगे, जो पिछले क्लोज़िंग भाव पर कुल लगभग $10.7 अरब है। उन्होंने यह नहीं बताया कि कौन पात्र होगा या शेयर कैसे दिए जाएँगे।",
-            "es": "Tras el anuncio de Anthropic, Elon Musk dijo que el año próximo dará una acción de SpaceX a cada niño estadounidense, unos 10.700 millones de dólares en total al último precio de cierre. No ha dicho quién tendría derecho ni cómo se entregarían las acciones.",
-            "de": "Nach der Ankündigung von Anthropic sagte Elon Musk, er werde im nächsten Jahr jedem amerikanischen Kind eine SpaceX-Aktie schenken, zum letzten Schlusskurs insgesamt rund 10,7 Milliarden Dollar. Wer berechtigt ist und wie die Aktien übergeben werden, hat er nicht gesagt.",
-            "ar": "بعد إعلان ⁦Anthropic⁩، قال إيلون ماسك إنه سيمنح كل طفل أمريكي سهمًا من ⁦SpaceX⁩ العام المقبل، بقيمة إجمالية تقارب ⁦$10.7⁩ مليار بسعر الإغلاق الأخير. ولم يحدد من يستحقه ولا كيف ستُسلَّم الأسهم."
+            "en": "After Anthropic’s announcement, Elon Musk said he would give a SpaceX share to every American child next year, about $10.7 billion in total at the latest closing price. He has not said who qualifies or how the shares would be delivered. Update, 27 December: two shares reached more than 9 million accounts on 21 December.",
+            "ja": "Anthropicの発表を受け、イーロン・マスク氏は来年、米国のすべての子どもにSpaceX株を1株ずつ贈ると述べました。直近の終値で合計約107億ドルです。対象となる子どもの範囲や受け渡しの方法は明らかにしていません。【12月27日追記】12月21日に、900万あまりの口座へ2株ずつ届きました。",
+            "zh": "在 Anthropic 宣布之后，埃隆·马斯克表示明年将向每个美国孩子赠送一股 SpaceX 股票，按最近收盘价合计约107亿美元。他尚未说明哪些孩子符合条件、股票如何交付。（12月27日更新：12月21日，900多万个账户各收到2股。）",
+            "hi": "Anthropic की घोषणा के बाद एलन मस्क ने कहा कि वे अगले साल हर अमेरिकी बच्चे को SpaceX का एक शेयर देंगे, जो पिछले क्लोज़िंग भाव पर कुल लगभग $10.7 अरब है। उन्होंने यह नहीं बताया कि कौन पात्र होगा या शेयर कैसे दिए जाएँगे। अपडेट, 27 दिसंबर: 21 दिसंबर को 90 लाख से ज़्यादा खातों में दो-दो शेयर पहुँचे।",
+            "es": "Tras el anuncio de Anthropic, Elon Musk dijo que el año próximo dará una acción de SpaceX a cada niño estadounidense, unos 10.700 millones de dólares en total al último precio de cierre. No ha dicho quién tendría derecho ni cómo se entregarían las acciones. Actualización del 27 de diciembre: el día 21 llegaron dos acciones a más de 9 millones de cuentas.",
+            "de": "Nach der Ankündigung von Anthropic sagte Elon Musk, er werde im nächsten Jahr jedem amerikanischen Kind eine SpaceX-Aktie schenken, zum letzten Schlusskurs insgesamt rund 10,7 Milliarden Dollar. Wer berechtigt ist und wie die Aktien übergeben werden, hat er nicht gesagt. Nachtrag vom 27. Dezember: Am 21. Dezember kamen je zwei Aktien auf über 9 Millionen Konten.",
+            "ar": "بعد إعلان ⁦Anthropic⁩، قال إيلون ماسك إنه سيمنح كل طفل أمريكي سهمًا من ⁦SpaceX⁩ العام المقبل، بقيمة إجمالية تقارب ⁦$10.7⁩ مليار بسعر الإغلاق الأخير. ولم يحدد من يستحقه ولا كيف ستُسلَّم الأسهم. تحديث 27 ديسمبر: وصل سهمان إلى أكثر من 9 ملايين حساب في 21 ديسمبر."
           }
         },
         {
@@ -6083,7 +6234,7 @@ module.exports = {
       "homeNow": {
         "label": "いまの話題",
         "wrp": "2027年度の支援金は最大2万7,000円。あなたはいくら？",
-        "essay": "AIトークンを「1人1兆」配る案、計算すると10億だった",
+        "essay": "SpaceX株2株が届いた口座は、8つに1つ",
         "ai": "AI関連9社の利益をみんなで分けたら、あなたはいくら？"
       },
       "aid": {
@@ -6899,7 +7050,7 @@ module.exports = {
       "calcIdxData": "The table as JSON: {file} (CC BY 4.0)",
       "homeNow": {
         "label": "Right now",
-        "essay": "A trillion AI tokens for everyone? The math says a billion",
+        "essay": "Two SpaceX shares reached only one US children’s account in eight",
         "wrp": "Japan’s 2027 support payment: up to ¥27,000, by income",
         "ai": "If AI profits were shared with everyone, how much would you get?"
       },
@@ -7716,7 +7867,7 @@ module.exports = {
       "calcIdxData": "यह तालिका JSON में: {file} (CC BY 4.0)",
       "homeNow": {
         "label": "अभी की बात",
-        "essay": "सबको 1 ट्रिलियन एआई टोकन? हिसाब कहता है 1 अरब",
+        "essay": "SpaceX के शेयर अमेरिकी बच्चों के आठ में से एक खाते को मिले",
         "wrp": "जापान का 2027 का सहायता भुगतान: आय के हिसाब से 27,000 येन तक",
         "ai": "एआई का मुनाफ़ा सबमें बँटे, तो आपको कितना मिलेगा?"
       },
@@ -8535,7 +8686,7 @@ module.exports = {
       "calcIdxData": "本表的JSON：{file}（CC BY 4.0）",
       "homeNow": {
         "label": "最新话题",
-        "essay": "给每人发1万亿AI代币？算下来是10亿",
+        "essay": "SpaceX股票只到了每8个美国儿童账户中的1个",
         "wrp": "日本2027财年的支援金：最多2.7万日元，看收入",
         "ai": "如果把AI的利润分给所有人，你能拿到多少？"
       },
@@ -9352,7 +9503,7 @@ module.exports = {
       "calcIdxData": "La tabla en JSON: {file} (CC BY 4.0)",
       "homeNow": {
         "label": "Ahora mismo",
-        "essay": "¿Un billón de tokens de IA para cada uno? La cuenta da mil millones",
+        "essay": "Las acciones de SpaceX llegaron a una de cada ocho cuentas infantiles",
         "wrp": "El pago de apoyo de Japón en 2027: hasta 27.000 yenes según ingresos",
         "ai": "Si los beneficios de la IA se repartieran entre todos, ¿cuánto te tocaría?"
       },
@@ -10169,7 +10320,7 @@ module.exports = {
       "calcIdxData": "الجدول بصيغة ⁦JSON⁩: {file} (⁦CC BY 4.0⁩)",
       "homeNow": {
         "label": "الآن",
-        "essay": "تريليون رمز ذكاء اصطناعي لكل فرد؟ الحساب يقول مليارًا",
+        "essay": "أسهم ⁦SpaceX⁩ وصلت إلى حساب طفل واحد من كل ثمانية",
         "wrp": "دفعة الدعم اليابانية 2027: حتى 27,000 ين حسب الدخل",
         "ai": "لو وُزعت أرباح الذكاء الاصطناعي على الجميع، كم سيكون نصيبك؟"
       },
@@ -10986,7 +11137,7 @@ module.exports = {
       "calcIdxData": "Die Tabelle als JSON: {file} (CC BY 4.0)",
       "homeNow": {
         "label": "Gerade aktuell",
-        "essay": "Eine Billion KI-Token für jeden? Die Rechnung ergibt eine Milliarde",
+        "essay": "SpaceX-Aktien erreichten nur jedes achte Kinderkonto",
         "wrp": "Japans Unterstützungszahlung 2027: bis zu 27.000 Yen je nach Einkommen",
         "ai": "Wenn KI-Gewinne an alle verteilt würden: Wie viel bekämst du?"
       },
@@ -20811,13 +20962,13 @@ module.exports = {
         "ar": "وزارة الزراعة والغذاء والشؤون الريفية في كوريا الجنوبية (⁦MAFRA⁩) مع حكومات المقاطعات والأقاليم؛ في 2026 تدفع الحكومة المركزية 40% والأقاليم 30% والمقاطعات 30%، وفي 2027 ترتفع حصة الحكومة المركزية إلى 50% (الأقاليم 25% والمقاطعات 25%) بأموال مركزية قدرها ⁦1.17⁩ تريليون وون؛ واختيرت 19 مقاطعة من 34 متقدمة في 3 ديسمبر 2026، وتبدأ فيها الطلبات في يناير 2027"
       },
       "paid": {
-        "ja": "郡に住民登録して30日以上住む韓国国民全員に、所得の審査も就労要件もなく、1人月15万ウォン（約100ドル）を、その地域でだけ使える地域商品券（カード型かモバイル型）で2年間（2026〜2027年）。2025年10月に7郡を選び、12月に3郡を追加。この10郡は2026年2月26〜27日に初回を支給し、2026年6月11日に追加された7郡は8月から。新しく転入した人は、90日の実居住の確認後に3か月分をさかのぼって受け取る。宝城郡は独自財源で5万ウォンを上乗せして月20万ウォン、報恩郡は1万ウォンを上乗せ",
-        "en": "150,000 won (about US$100) a month per person for two years (2026–2027), in local gift certificates (card or mobile) that can only be spent in the area, to every Korean national registered and living in the county for at least 30 days, with no income test or work requirement. Seven counties were picked in October 2025 and three added in December; those 10 made their first payments on 26–27 February 2026, and the 7 added on 11 June 2026 began in August. Newcomers are paid only after 90 days of verified residence, with three months back-paid. Boseong adds 50,000 won from its own funds (200,000 won in total) and Boeun 10,000 won",
-        "zh": "向在郡内登记户籍并居住 30 天以上的全体韩国国民，不审查收入、不要求工作，每人每月发放 15 万韩元（约 100 美元），以只能在当地使用的地区商品券（卡或手机）发放，为期两年（2026 至 2027 年）。2025 年 10 月选出 7 个郡，12 月追加 3 个；这 10 个郡于 2026 年 2 月 26 至 27 日首次发放，2026 年 6 月 11 日新增的 7 个郡从 8 月开始。新迁入者须经 90 天实际居住确认后，才补发 3 个月的金额。宝城郡用自有资金每月多发 5 万韩元（共 20 万韩元），报恩郡多发 1 万韩元",
-        "hi": "काउंटी में पंजीकृत और कम से कम 30 दिन से रह रहे हर कोरियाई नागरिक को, बिना आय-जाँच या काम की शर्त के, दो साल (2026–2027) तक हर महीने प्रति व्यक्ति 1,50,000 वॉन (लगभग US$100), स्थानीय गिफ़्ट सर्टिफ़िकेट (कार्ड या मोबाइल) में, जो सिर्फ़ उसी इलाके में ख़र्च हो सकते हैं। अक्टूबर 2025 में 7 काउंटी चुने गए और दिसंबर में 3 जुड़े; इन 10 ने 26–27 फ़रवरी 2026 को पहला भुगतान किया, और 11 जून 2026 को जुड़े 7 ने अगस्त से। नए आने वालों को 90 दिन के सत्यापित निवास के बाद ही, तीन महीने का बकाया एक साथ मिलता है। बोसोंग अपने पैसे से 50,000 वॉन और जोड़ता है (कुल 2,00,000 वॉन), बोउन 10,000 वॉन",
-        "es": "150.000 wones (unos 100 US$) al mes por persona durante dos años (2026–2027), en vales locales (tarjeta o móvil) que solo se pueden gastar en la zona, para todos los ciudadanos coreanos empadronados y residentes en el condado desde hace al menos 30 días, sin comprobación de ingresos ni exigencia de trabajo. Se eligieron 7 condados en octubre de 2025 y se añadieron 3 en diciembre; esos 10 hicieron el primer pago el 26 y 27 de febrero de 2026, y los 7 añadidos el 11 de junio de 2026 empezaron en agosto. Los recién llegados solo cobran tras 90 días de residencia comprobada, con tres meses con carácter retroactivo. Boseong añade 50.000 wones con fondos propios (200.000 en total) y Boeun 10.000",
-        "de": "150.000 Won (rund 100 US$) im Monat pro Person für zwei Jahre (2026–2027), als lokale Gutscheine (Karte oder Handy), die nur in der Region gelten, an alle koreanischen Staatsbürger, die seit mindestens 30 Tagen im Landkreis gemeldet sind und dort wohnen, ohne Einkommensprüfung oder Arbeitspflicht. Im Oktober 2025 wurden 7 Landkreise ausgewählt, im Dezember kamen 3 hinzu; diese 10 zahlten erstmals am 26. und 27. Februar 2026, die am 11. Juni 2026 hinzugekommenen 7 ab August. Neu Zugezogene erhalten erst nach 90 Tagen nachgewiesenen Wohnens Geld, dann drei Monate rückwirkend. Boseong legt aus eigenen Mitteln 50.000 Won drauf (insgesamt 200.000 Won), Boeun 10.000 Won",
-        "ar": "150,000 وون (نحو ⁦US$100⁩) شهريًا للفرد لمدة عامين (2026–2027)، في صورة قسائم محلية (بطاقة أو هاتف) لا تُنفق إلا في المنطقة، لكل مواطن كوري مسجّل في المقاطعة ومقيم فيها منذ 30 يومًا على الأقل، دون اختبار للدخل أو شرط للعمل. اختيرت 7 مقاطعات في أكتوبر 2025 وأُضيفت 3 في ديسمبر؛ وصرفت هذه المقاطعات العشر أول دفعة في 26 و27 فبراير 2026، وبدأت المقاطعات السبع المضافة في 11 يونيو 2026 في أغسطس. ولا يحصل القادمون الجدد على المال إلا بعد التحقق من إقامتهم 90 يومًا، ثم تُصرف لهم ثلاثة أشهر بأثر رجعي. وتضيف بوسونغ 50,000 وون من مواردها (200,000 وون في المجموع)، وبوون 10,000 وون"
+        "ja": "郡に住民登録して30日以上住む韓国国民全員に、所得の審査も就労要件もなく、1人月15万ウォン（約100ドル）を、その地域でだけ使える地域商品券（カード型かモバイル型）で2年間（2026〜2027年）。2025年10月に7郡を選び、12月に3郡を追加。この10郡は2026年2月26〜27日に初回を支給し、2026年6月11日に追加された7郡は8月から。新しく転入した人は、90日の実居住の確認後に3か月分をさかのぼって受け取る。宝城郡は独自財源で5万ウォンを上乗せして月20万ウォン、報恩郡は1万ウォンを上乗せ。2027年に加わる郡では、咸平・珍島・槐山・奉化が5万ウォン、長興・莞島・丹陽が2万ウォン、永同・舒川・高敞・山清が1万ウォンを上乗せする計画。支給は毎月末",
+        "en": "150,000 won (about US$100) a month per person for two years (2026–2027), in local gift certificates (card or mobile) that can only be spent in the area, to every Korean national registered and living in the county for at least 30 days, with no income test or work requirement. Seven counties were picked in October 2025 and three added in December; those 10 made their first payments on 26–27 February 2026, and the 7 added on 11 June 2026 began in August. Newcomers are paid only after 90 days of verified residence, with three months back-paid. Boseong adds 50,000 won from its own funds (200,000 won in total) and Boeun 10,000 won. In 2027, Hampyeong, Jindo, Goesan and Bonghwa plan to add 50,000 won; Jangheung, Wando and Danyang 20,000; Yeongdong, Seocheon, Gochang and Sancheong 10,000. Payments come at the end of each month",
+        "zh": "向在郡内登记户籍并居住 30 天以上的全体韩国国民，不审查收入、不要求工作，每人每月发放 15 万韩元（约 100 美元），以只能在当地使用的地区商品券（卡或手机）发放，为期两年（2026 至 2027 年）。2025 年 10 月选出 7 个郡，12 月追加 3 个；这 10 个郡于 2026 年 2 月 26 至 27 日首次发放，2026 年 6 月 11 日新增的 7 个郡从 8 月开始。新迁入者须经 90 天实际居住确认后，才补发 3 个月的金额。宝城郡用自有资金每月多发 5 万韩元（共 20 万韩元），报恩郡多发 1 万韩元。2027 年新加入的郡中，咸平、珍岛、槐山、奉化计划多发 5 万韩元，长兴、莞岛、丹阳 2 万，永同、舒川、高敞、山清 1 万。每月月底发放",
+        "hi": "काउंटी में पंजीकृत और कम से कम 30 दिन से रह रहे हर कोरियाई नागरिक को, बिना आय-जाँच या काम की शर्त के, दो साल (2026–2027) तक हर महीने प्रति व्यक्ति 1,50,000 वॉन (लगभग US$100), स्थानीय गिफ़्ट सर्टिफ़िकेट (कार्ड या मोबाइल) में, जो सिर्फ़ उसी इलाके में ख़र्च हो सकते हैं। अक्टूबर 2025 में 7 काउंटी चुने गए और दिसंबर में 3 जुड़े; इन 10 ने 26–27 फ़रवरी 2026 को पहला भुगतान किया, और 11 जून 2026 को जुड़े 7 ने अगस्त से। नए आने वालों को 90 दिन के सत्यापित निवास के बाद ही, तीन महीने का बकाया एक साथ मिलता है। बोसोंग अपने पैसे से 50,000 वॉन और जोड़ता है (कुल 2,00,000 वॉन), बोउन 10,000 वॉन। 2027 में जुड़ने वालों में हाम्प्योंग, जिंदो, ग्वेसान और बोंगह्वा 50,000 वॉन, जांगहुंग, वांदो और दान्यांग 20,000 वॉन, और योंगदोंग, सोचोन, गोचांग और सानचोंग 10,000 वॉन जोड़ने की योजना में हैं। भुगतान हर महीने के अंत में होता है",
+        "es": "150.000 wones (unos 100 US$) al mes por persona durante dos años (2026–2027), en vales locales (tarjeta o móvil) que solo se pueden gastar en la zona, para todos los ciudadanos coreanos empadronados y residentes en el condado desde hace al menos 30 días, sin comprobación de ingresos ni exigencia de trabajo. Se eligieron 7 condados en octubre de 2025 y se añadieron 3 en diciembre; esos 10 hicieron el primer pago el 26 y 27 de febrero de 2026, y los 7 añadidos el 11 de junio de 2026 empezaron en agosto. Los recién llegados solo cobran tras 90 días de residencia comprobada, con tres meses con carácter retroactivo. Boseong añade 50.000 wones con fondos propios (200.000 en total) y Boeun 10.000. En 2027, Hampyeong, Jindo, Goesan y Bonghwa prevén añadir 50.000 wones; Jangheung, Wando y Danyang, 20.000; Yeongdong, Seocheon, Gochang y Sancheong, 10.000. Se paga a final de cada mes",
+        "de": "150.000 Won (rund 100 US$) im Monat pro Person für zwei Jahre (2026–2027), als lokale Gutscheine (Karte oder Handy), die nur in der Region gelten, an alle koreanischen Staatsbürger, die seit mindestens 30 Tagen im Landkreis gemeldet sind und dort wohnen, ohne Einkommensprüfung oder Arbeitspflicht. Im Oktober 2025 wurden 7 Landkreise ausgewählt, im Dezember kamen 3 hinzu; diese 10 zahlten erstmals am 26. und 27. Februar 2026, die am 11. Juni 2026 hinzugekommenen 7 ab August. Neu Zugezogene erhalten erst nach 90 Tagen nachgewiesenen Wohnens Geld, dann drei Monate rückwirkend. Boseong legt aus eigenen Mitteln 50.000 Won drauf (insgesamt 200.000 Won), Boeun 10.000 Won. 2027 wollen Hampyeong, Jindo, Goesan und Bonghwa 50.000 Won drauflegen, Jangheung, Wando und Danyang 20.000, Yeongdong, Seocheon, Gochang und Sancheong 10.000. Gezahlt wird am Monatsende",
+        "ar": "150,000 وون (نحو ⁦US$100⁩) شهريًا للفرد لمدة عامين (2026–2027)، في صورة قسائم محلية (بطاقة أو هاتف) لا تُنفق إلا في المنطقة، لكل مواطن كوري مسجّل في المقاطعة ومقيم فيها منذ 30 يومًا على الأقل، دون اختبار للدخل أو شرط للعمل. اختيرت 7 مقاطعات في أكتوبر 2025 وأُضيفت 3 في ديسمبر؛ وصرفت هذه المقاطعات العشر أول دفعة في 26 و27 فبراير 2026، وبدأت المقاطعات السبع المضافة في 11 يونيو 2026 في أغسطس. ولا يحصل القادمون الجدد على المال إلا بعد التحقق من إقامتهم 90 يومًا، ثم تُصرف لهم ثلاثة أشهر بأثر رجعي. وتضيف بوسونغ 50,000 وون من مواردها (200,000 وون في المجموع)، وبوون 10,000 وون. وفي 2027 تعتزم هامبيونغ وجيندو وغويسان وبونغهوا إضافة 50,000 وون، وجانغهونغ وواندو ودانيانغ 20,000، ويونغدونغ وسوتشون وغوتشانغ وسانتشونغ 10,000. ويُصرف المال في نهاية كل شهر"
       },
       "result": {
         "ja": "農林畜産食品部によると、最初の10郡の人口は事業開始後に5.0%増え、地域商品券の加盟店は17.9%増えた。沃川郡には2025年12月の1か月で1,491人が転入（転出は290人）、青松郡には選定後の1週間で318人が転入した。一方、沃川郡は2年間で約530億ウォン、郡の予算の約30%を用意する必要があり、ほかの事業を止めている。BIENは、この形はBIENの定義（全員への定期的な現金給付）に当たらないとしている。対象は一部の郡に限られ、払われるのは地域商品券",
@@ -21087,6 +21238,814 @@ module.exports = {
     }
   ],
   "ESSAYS": [
+    {
+      "id": "spacex-shares-trump-accounts",
+      "date": "2026-12-27",
+      "related": [
+        "public-benefit-fund",
+        "universal-high-income",
+        "ai-company-profits-per-person",
+        "altman-trillion-ai-tokens",
+        "use-to-own",
+        "billionaire-wealth-per-person"
+      ],
+      "title": {
+        "en": "Two SpaceX shares reached 9 million US children’s accounts. About 60 million accounts have not received them yet",
+        "ja": "米国の子ども900万人の口座にSpaceX株が2株。残り約6,000万の口座には、まだ届いていない",
+        "zh": "美国900万个儿童账户各收到2股SpaceX，其余约6000万个账户还没有收到",
+        "hi": "अमेरिका में 90 लाख बच्चों के खातों में SpaceX के 2 शेयर पहुँचे। लगभग 6 करोड़ खातों में अभी नहीं",
+        "es": "Dos acciones de SpaceX llegaron a 9 millones de cuentas infantiles en EE. UU. A unos 60 millones aún no les han llegado",
+        "de": "Zwei SpaceX-Aktien für 9 Millionen Kinderkonten in den USA. Rund 60 Millionen Konten haben sie noch nicht",
+        "ar": "سهمان من ⁦SpaceX⁩ وصلا إلى 9 ملايين حساب لأطفال أمريكيين، ونحو 60 مليون حساب لم يصلها شيء منهما بعد"
+      },
+      "desc": {
+        "en": "On 21 December 2026 two SpaceX shares went into each of more than 9 million claimed Trump Accounts, out of more than 70 million opened. What they are worth, why most accounts got none, and why this is not a basic income, with sources.",
+        "ja": "2026年12月21日、米国の子ども向け「トランプ口座」のうち、受け取り手続きを済ませた900万あまりに、SpaceX株が2株ずつ入りました。口座は全部で7,000万以上。いくら分なのか、なぜ大半に届いていないのか、ベーシックインカムと何が違うのかを出典つきで整理します。",
+        "zh": "2026年12月21日，美国面向儿童的“特朗普账户”中，已完成认领的900多万个账户各收到2股SpaceX；已开设的账户超过7000万个。这些股票值多少钱，为什么大多数账户没有收到，它与基本收入有何不同，附出处。",
+        "hi": "21 दिसंबर 2026 को अमेरिका के “ट्रम्प अकाउंट” में से क्लेम किए जा चुके 90 लाख से ज़्यादा खातों में SpaceX के दो-दो शेयर आए; कुल 7 करोड़ से ज़्यादा खाते खुले हैं। इनकी क़ीमत कितनी है, ज़्यादातर खातों को क्यों नहीं मिले, और यह बेसिक इनकम क्यों नहीं है, स्रोतों के साथ।",
+        "es": "El 21 de diciembre de 2026 entraron dos acciones de SpaceX en cada una de las más de 9 millones de «cuentas Trump» ya reclamadas, de más de 70 millones abiertas. Cuánto valen, por qué la mayoría no recibió nada y por qué no es una renta básica, con fuentes.",
+        "de": "Am 21. Dezember 2026 kamen je zwei SpaceX-Aktien auf über 9 Millionen beanspruchte „Trump Accounts“; eröffnet sind mehr als 70 Millionen. Was sie wert sind, warum die meisten Konten leer ausgingen und warum das kein Grundeinkommen ist, mit Quellen.",
+        "ar": "في 21 ديسمبر 2026 أُودع سهمان من ⁦SpaceX⁩ في كل حساب من أكثر من 9 ملايين «حساب ترامب» جرت المطالبة بها، من أصل أكثر من 70 مليون حساب مفتوح. كم يساويان، ولماذا لم يصل شيء إلى معظم الحسابات، ولماذا لا يُعد هذا دخلًا أساسيًا، مع المصادر."
+      },
+      "blocks": {
+        "en": [
+          [
+            "p",
+            "On 21 December 2026, two SpaceX shares were deposited into each of more than 9 million Trump Accounts, the investment accounts the US government opens for children.[1] At that day’s closing price, two shares were worth $303.54.[3] More than 70 million accounts exist, so only about one in eight received them.[2] The rest have not been claimed by a parent or guardian."
+          ],
+          [
+            "h",
+            "What arrived"
+          ],
+          [
+            "p",
+            "One share came from SpaceX and one from Elon Musk.[2] The closing price on 21 December was $151.77.[3] The gift cannot be spent now. The donated shares must be held for five years or until 31 December of the year the child turns 17, whichever comes first.[2] Money in an account generally cannot be withdrawn before 1 January of the year the child turns 18.[4] Withdrawals are then taxed at ordinary income rates.[5]"
+          ],
+          [
+            "h",
+            "One account in eight"
+          ],
+          [
+            "t",
+            "Accounts | Number\nOpened in total | more than 70 million\nOpened automatically by the Treasury | more than 60 million\nClaimed, and given the shares | about 9 million, or 13%\nNot claimed yet | about 60 million"
+          ],
+          [
+            "p",
+            "The figures are from 21 December.[1][2] Since 1 October 2026 the Treasury has opened accounts for eligible children by itself.[6] To use one, an adult still has to claim it: install the app or visit the website, prove who they are and that they may act for the child.[6]"
+          ],
+          [
+            "p",
+            "The gift is not lost for the others. Children born by 31 December 2026 can still get the shares if their account is claimed by December 2028.[1] The count is an early one, less than three months after automatic opening began."
+          ],
+          [
+            "h",
+            "Automatic, or only if you apply"
+          ],
+          [
+            "p",
+            "The same program shows both ways of reaching people. The step that needed nothing from parents covered more than 60 million children. The step that needed a parent to act had covered about 9 million by 21 December. Money that has to be claimed does not reach everyone."
+          ],
+          [
+            "p",
+            "There are two more examples. The government’s $1,000 for US citizens born from 2025 to 2028 has to be requested, even when the account was opened automatically.[6] And Michael Dell said on 1 December that over 90% of the 25 million accounts he and Susan Dell funded with $250 each were still unclaimed.[7] Those accounts were chosen with lower-income and military families in mind.[8] The figure covers the Dell gift only. It does not tell us how many low-income families in general have claimed."
+          ],
+          [
+            "h",
+            "Is it a basic income?"
+          ],
+          [
+            "p",
+            "The Basic Income Earth Network (BIEN) defines a basic income by five features.[9]"
+          ],
+          [
+            "t",
+            "Feature | The SpaceX shares\nPaid regularly | No. One gift so far. Musk has spoken of another share every year, but no rule requires it[8]\nPaid in cash | No. Shares, locked for years\nPaid to individuals | Yes. One account per child\nPaid to everyone | No. Children only, and only in claimed accounts\nWithout conditions | Partly. No income or work test, but an adult has to claim"
+          ],
+          [
+            "p",
+            "It meets one of the five in full, so it is not a basic income. It is a one-time gift of shares."
+          ],
+          [
+            "h",
+            "Shares or cash"
+          ],
+          [
+            "p",
+            "Spread over 18 years, or 216 months, $303.54 is about $1.41 a month before any change in the price. Shares can rise or fall, so nobody can say today what they will be worth when a newborn turns 18. Our {gift-at-birth calculator|/calc/child-shares/} does the arithmetic for a rate you choose, including zero and negative ones."
+          ],
+          [
+            "p",
+            "Cash can pay this month’s rent. Shares give a child a stake in a company, and all of it depends on how that company does. {Alaska|/timeline/#tl-alaska} combines the two: a public fund holds the investments and residents get a yearly cash dividend."
+          ],
+          [
+            "h",
+            "What supporters and critics say"
+          ],
+          [
+            "p",
+            "The Treasury says the accounts give children an early start on a stronger financial future.[1] The Institute on Race, Power and Political Economy at The New School argues that accounts people must opt into may miss the children with the fewest resources. It campaigns for a rival idea, “baby bonds”: automatic, publicly funded accounts that give more to poorer children.[10] The American Prospect, a left-leaning magazine, reported similar criticism that the accounts favor families who can afford to save.[11]"
+          ],
+          [
+            "h",
+            "Japan: a tax break, not a payment"
+          ],
+          [
+            "p",
+            "From January 2027, children in Japan aged 0 to 17 can have a NISA, a tax-free investment account, with up to ¥600,000 a year and ¥6 million in total. Withdrawals are generally not allowed before 18, with exceptions from age 12.[12] The state pays nothing in. A family with nothing to invest gets nothing from it."
+          ],
+          [
+            "h",
+            "Other ways to share"
+          ],
+          [
+            "p",
+            "AI companies and their founders raise the same question of who pays, who decides and who receives. We have looked at {Anthropic’s public benefit fund|/essays/public-benefit-fund/} and at Musk’s {“universal high income”|/essays/universal-high-income/}. The {AI dividend calculator|/calc/ai-dividend/} shows what AI company profits would come to if everyone got an equal cash share."
+          ],
+          [
+            "h",
+            "What we do not know"
+          ],
+          [
+            "p",
+            "We found no count of why accounts are unclaimed, or of which families have claimed. It is also open how many will be claimed by the 2028 deadline, and whether more shares will follow. This essay is not investment advice."
+          ]
+        ],
+        "ja": [
+          [
+            "p",
+            "2026年12月21日、米国政府が子どものために開く投資口座「トランプ口座」のうち900万あまりに、SpaceXの株が2株ずつ入りました。[1] その日の終値で2株は303.54ドル分です。[3] 口座は全部で7,000万以上あるので、届いたのはおよそ8つに1つです。[2] 残りの口座は、保護者による受け取り手続きがまだ済んでいません。"
+          ],
+          [
+            "h",
+            "何が届いたのか"
+          ],
+          [
+            "p",
+            "1株はSpaceXから、もう1株はイーロン・マスクからの寄付です。[2] 12月21日の終値は151.77ドルでした。[3] すぐに使えるお金ではありません。寄付された株は、5年後か、子どもが17歳になる年の12月31日か、早いほうまで持ち続ける決まりです。[2] 口座のお金は原則として、子どもが18歳になる年の1月1日まで引き出せません。[4] 引き出すときは、通常の所得と同じ税率で課税されます。[5]"
+          ],
+          [
+            "h",
+            "届いたのは8つに1つ"
+          ],
+          [
+            "t",
+            "口座 | 数\n開かれた口座の合計 | 7,000万以上\nそのうち財務省が自動で開いた口座 | 6,000万以上\n手続きが済み、株が届いた口座 | 約900万（約13%）\nまだ手続きされていない口座 | 約6,000万"
+          ],
+          [
+            "p",
+            "どれも12月21日時点の数字です。[1][2] 2026年10月1日から、財務省は対象の子どもの口座を自動で開いています。[6] ただし使うには、大人の手続きが必要です。アプリかウェブサイトで、自分の身元と、その子の口座を扱う立場にあることを確かめてもらいます。[6]"
+          ],
+          [
+            "p",
+            "届いていない子どもも、権利を失ったわけではありません。2026年12月31日までに生まれた子どもは、2028年12月までに手続きをすれば株を受け取れます。[1] 自動で口座を開き始めてから3か月たっていない、早い段階の数字でもあります。"
+          ],
+          [
+            "h",
+            "自動で届くか、申請が必要か"
+          ],
+          [
+            "p",
+            "同じ制度の中で、2つの届け方の差が見えます。親が何もしなくてよい「口座を開く」段階は、6,000万人以上の子どもに届きました。親の手続きが必要な段階は、12月21日までに約900万です。申請が必要なお金は、全員には届きません。"
+          ],
+          [
+            "p",
+            "似た例があと2つあります。2025〜2028年に生まれた米国籍の子ども向けの政府の1,000ドルは、口座が自動で開かれた場合でも、別に申し込む必要があります。[6] また、マイケル・デルは12月1日、スーザン・デルとともに250ドルずつ寄付した2,500万の口座のうち、90%以上がまだ手続きされていないと話しました。[7] この寄付は、所得の低い家庭や軍人の家庭を念頭に置いたものです。[8] ただし、これはデルの寄付の対象だけの数字です。所得の低い家庭全体の手続き率を示すものではありません。"
+          ],
+          [
+            "h",
+            "ベーシックインカムと言えるか"
+          ],
+          [
+            "p",
+            "ベーシックインカムの国際組織BIENは、5つの特徴でベーシックインカムを定義しています。[9]"
+          ],
+          [
+            "t",
+            "条件 | SpaceX株の場合\n定期的に払う | 当てはまらない。いまのところ1回。マスクは毎年1株と話したが、決まりはない[8]\n現金で払う | 当てはまらない。何年も売れない株\n個人に払う | 当てはまる。子ども1人に1口座\n全員に払う | 当てはまらない。子どもだけで、手続き済みの口座だけ\n無条件 | 一部。所得や仕事の条件はないが、大人の手続きが必要"
+          ],
+          [
+            "p",
+            "5つのうち、はっきり当てはまるのは1つです。ベーシックインカムではなく、1回の株の贈り物です。"
+          ],
+          [
+            "h",
+            "株か、現金か"
+          ],
+          [
+            "p",
+            "303.54ドルを18年、つまり216か月で割ると、月およそ1.41ドルです。値動きを考えない単純な割り算です。株は上がることも下がることもあり、いま生まれた子が18歳になるときの価値はだれにもわかりません。{生まれたときの贈り物の計算機|/calc/child-shares/}では、0%やマイナスも含めて、自分で選んだ増え方で計算できます。"
+          ],
+          [
+            "p",
+            "現金なら、今月の家賃を払えます。株は会社の持ち分になりますが、価値はその1社の業績と株価しだいです。{アラスカ州|/timeline/#tl-alaska}は両方を組み合わせています。公共の基金が投資を持ち、住民は年1回、現金の配当を受け取ります。"
+          ],
+          [
+            "h",
+            "賛成と批判"
+          ],
+          [
+            "p",
+            "財務省は、この口座で子どもが早くから資産づくりを始められると説明しています。[1] 一方、ニュースクール大学の「人種・権力・政治経済研究所」は、自分から申し込む仕組みでは、いちばん余裕のない子どもに届かないおそれがあると論じています。この研究所は、公費で自動的に口座を作り、貧しい子どもほど多く入れる「ベビーボンド」を推進する立場です。[10] 左派寄りの雑誌アメリカン・プロスペクトも、貯金できる家庭に有利だという批判を伝えました。[11]"
+          ],
+          [
+            "h",
+            "日本の「こどもNISA」は、給付ではなく減税"
+          ],
+          [
+            "p",
+            "日本では2027年1月から、0〜17歳の子どももNISAの口座を開けるようになります。年60万円、合計600万円までの投資が対象です。原則として18歳になるまで引き出せませんが、12歳からは条件つきで引き出せます。[12] もうけに税金がかからない制度で、国がお金を入れてくれるわけではありません。投資に回すお金がない家庭には、何も届きません。"
+          ],
+          [
+            "h",
+            "ほかの分け方"
+          ],
+          [
+            "p",
+            "AIの会社や創業者が利益を分けるという話にも、だれが払い、だれが決め、だれが受け取るのかという同じ問いがあります。{Anthropicの公益基金|/essays/public-benefit-fund/}と、マスクの{「ユニバーサルハイインカム」|/essays/universal-high-income/}は別のエッセイで調べました。AI企業の利益を全員に同じ額の現金で配ったらいくらになるかは、{AIの利益の山分け計算機|/calc/ai-dividend/}で試せます。"
+          ],
+          [
+            "h",
+            "わからないこと"
+          ],
+          [
+            "p",
+            "手続きをしていない理由や、どんな家庭が手続きを済ませたのかを示す集計は見つかりませんでした。2028年の期限までにどれだけ手続きが進むか、次の株があるかもわかりません。このエッセイは投資の助言ではありません。"
+          ]
+        ],
+        "zh": [
+          [
+            "p",
+            "2026年12月21日，在美国政府为儿童开设的投资账户“特朗普账户”中，有900多万个各收到2股SpaceX股票。[1] 按当天收盘价计算，2股值303.54美元。[3] 账户总数超过7000万个，所以大约每8个账户中只有1个收到。[2] 其余账户还没有由家长或监护人认领。"
+          ],
+          [
+            "h",
+            "收到的是什么"
+          ],
+          [
+            "p",
+            "一股来自SpaceX，另一股来自埃隆·马斯克。[2] 12月21日的收盘价是151.77美元。[3] 这笔礼物现在不能花。捐赠的股票必须持有满5年，或持有到孩子满17岁那年的12月31日，以较早者为准。[2] 账户里的钱原则上要到孩子满18岁那年的1月1日才能取出。[4] 取出时按普通所得税率纳税。[5]"
+          ],
+          [
+            "h",
+            "每8个账户中有1个"
+          ],
+          [
+            "t",
+            "账户 | 数量\n已开设的总数 | 超过7000万\n其中由财政部自动开设 | 超过6000万\n已认领并收到股票 | 约900万，约13%\n尚未认领 | 约6000万"
+          ],
+          [
+            "p",
+            "以上是12月21日的数字。[1][2] 自2026年10月1日起，财政部自动为符合条件的儿童开设账户。[6] 但要使用账户，仍需成年人认领：通过应用或网站证明自己的身份，以及自己有权管理孩子的账户。[6]"
+          ],
+          [
+            "p",
+            "其他孩子并没有失去这份礼物。2026年12月31日前出生的孩子，只要账户在2028年12月前被认领，仍可获得股票。[1] 而且这是自动开户开始还不到3个月时的早期数字。"
+          ],
+          [
+            "h",
+            "自动到账，还是需要申请"
+          ],
+          [
+            "p",
+            "同一个项目里可以看到两种方式的差别。不需要家长做任何事的步骤，覆盖了6000多万名儿童；需要家长行动的步骤，到12月21日只覆盖了约900万。需要申请的钱，不会到达每个人手里。"
+          ],
+          [
+            "p",
+            "还有两个例子。政府给2025年至2028年出生的美国公民的1000美元，即使账户是自动开设的，也必须另行申请。[6] 另外，迈克尔·戴尔12月1日说，他和苏珊·戴尔向2500万个账户各捐了250美元，其中超过90%仍未被认领。[7] 这笔捐款主要面向低收入家庭和军人家庭。[8] 这个数字只涉及戴尔的捐款，不能说明低收入家庭整体的认领比例。"
+          ],
+          [
+            "h",
+            "这是基本收入吗？"
+          ],
+          [
+            "p",
+            "基本收入全球网络（BIEN）用5个特征来定义基本收入。[9]"
+          ],
+          [
+            "t",
+            "特征 | SpaceX股票\n定期发放 | 否。目前只有一次。马斯克说过每年再送一股，但没有规定[8]\n以现金发放 | 否。是多年不能出售的股票\n发给个人 | 是。每个孩子一个账户\n发给所有人 | 否。只给儿童，而且只给已认领的账户\n无条件 | 部分符合。不审查收入和工作，但需要成年人认领"
+          ],
+          [
+            "p",
+            "5项中完全符合的只有1项。它不是基本收入，而是一次性的股票赠与。"
+          ],
+          [
+            "h",
+            "股票还是现金"
+          ],
+          [
+            "p",
+            "303.54美元除以18年，也就是216个月，每月约1.41美元，未计价格变动。股价可涨可跌，没有人能说出今天出生的孩子满18岁时它值多少钱。"
+          ],
+          [
+            "p",
+            "现金可以付这个月的房租。股票让孩子拥有一家公司的一小部分，但价值完全取决于这家公司的表现。{阿拉斯加|/timeline/#tl-alaska}把两者结合起来：公共基金持有投资，居民每年领取现金分红。"
+          ],
+          [
+            "h",
+            "支持与批评"
+          ],
+          [
+            "p",
+            "财政部表示，这种账户让孩子更早开始积累财富。[1] 新学院大学的“种族、权力与政治经济研究所”则认为，需要自己加入的账户可能漏掉资源最少的孩子。该机构主张另一种方案“婴儿债券”：由公共资金自动开户，越贫困的孩子得到越多。[10] 左倾杂志《美国展望》也报道了类似批评，认为它对有能力储蓄的家庭更有利。[11]"
+          ],
+          [
+            "h",
+            "日本：是免税，不是发钱"
+          ],
+          [
+            "p",
+            "从2027年1月起，日本0至17岁的孩子也可以开设NISA免税投资账户，每年最多60万日元，总额最多600万日元。原则上18岁前不能取出，12岁起有例外。[12] 国家不会往里存钱，没有余钱投资的家庭什么也得不到。"
+          ],
+          [
+            "h",
+            "其他分享方式"
+          ],
+          [
+            "p",
+            "AI公司及其创始人谈到分享利益时，也有同样的问题：谁出钱，谁决定，谁领取。我们另文讨论过{Anthropic的公益基金|/essays/public-benefit-fund/}和马斯克的{“全民高收入”|/essays/universal-high-income/}。如果把AI公司的利润以现金平分给每个人会有多少，可以用{AI利润分配计算器|/calc/ai-dividend/}计算。"
+          ],
+          [
+            "h",
+            "还不知道的事"
+          ],
+          [
+            "p",
+            "我们没有找到关于账户为何未被认领、哪些家庭已经认领的统计。到2028年期限前会有多少账户被认领，以后是否还有股票，也都未知。本文不是投资建议。"
+          ]
+        ],
+        "hi": [
+          [
+            "p",
+            "21 दिसंबर 2026 को 90 लाख से ज़्यादा “ट्रम्प अकाउंट” में SpaceX के दो-दो शेयर जमा हुए। ये निवेश खाते अमेरिकी सरकार बच्चों के लिए खोलती है।[1] उस दिन के बंद भाव पर दो शेयर $303.54 के थे।[3] कुल 7 करोड़ से ज़्यादा खाते हैं, यानी शेयर लगभग हर आठ में से एक खाते को मिले।[2] बाक़ी खातों को माता-पिता या अभिभावक ने अभी क्लेम नहीं किया है।"
+          ],
+          [
+            "h",
+            "क्या मिला"
+          ],
+          [
+            "p",
+            "एक शेयर SpaceX ने दिया और एक एलन मस्क ने।[2] 21 दिसंबर का बंद भाव $151.77 था।[3] यह तोहफ़ा अभी ख़र्च नहीं हो सकता। दान के शेयर पाँच साल तक, या बच्चे के 17 साल के होने वाले साल की 31 दिसंबर तक, जो पहले हो, रखने होंगे।[2] खाते का पैसा आम तौर पर उस साल की 1 जनवरी से पहले नहीं निकलता जिसमें बच्चा 18 का होता है।[4] निकालने पर सामान्य आय की दर से टैक्स लगता है।[5]"
+          ],
+          [
+            "h",
+            "आठ में से एक खाता"
+          ],
+          [
+            "t",
+            "खाते | संख्या\nकुल खुले खाते | 7 करोड़ से ज़्यादा\nवित्त विभाग ने अपने-आप खोले | 6 करोड़ से ज़्यादा\nक्लेम हुए और शेयर मिले | लगभग 90 लाख, यानी 13%\nअभी क्लेम नहीं हुए | लगभग 6 करोड़"
+          ],
+          [
+            "p",
+            "ये आँकड़े 21 दिसंबर के हैं।[1][2] 1 अक्टूबर 2026 से अमेरिकी वित्त विभाग योग्य बच्चों के खाते ख़ुद खोल रहा है।[6] पर इस्तेमाल के लिए किसी वयस्क को खाता क्लेम करना पड़ता है: ऐप या वेबसाइट पर अपनी पहचान और बच्चे का खाता सँभालने का अधिकार साबित करना होता है।[6]"
+          ],
+          [
+            "p",
+            "बाक़ी बच्चों का हक़ ख़त्म नहीं हुआ है। 31 दिसंबर 2026 तक जन्मे बच्चों को शेयर अब भी मिल सकते हैं, अगर खाता दिसंबर 2028 तक क्लेम हो जाए।[1] यह शुरुआती गिनती है: अपने-आप खाते खुलना शुरू हुए तीन महीने भी नहीं हुए।"
+          ],
+          [
+            "h",
+            "अपने-आप, या सिर्फ़ आवेदन पर"
+          ],
+          [
+            "p",
+            "एक ही योजना में दोनों तरीक़े दिखते हैं। जिस क़दम में माता-पिता को कुछ नहीं करना था, वह 6 करोड़ से ज़्यादा बच्चों तक पहुँचा। जिसमें उन्हें कुछ करना था, वह 21 दिसंबर तक लगभग 90 लाख तक पहुँचा। जिस पैसे के लिए दावा करना पड़े, वह सब तक नहीं पहुँचता।"
+          ],
+          [
+            "p",
+            "दो और उदाहरण हैं। 2025 से 2028 के बीच जन्मे अमेरिकी नागरिकों के लिए सरकार के $1,000 अलग से माँगने पड़ते हैं, चाहे खाता अपने-आप खुला हो।[6] और माइकल डेल ने 1 दिसंबर को कहा कि उन्होंने और सूज़न डेल ने जिन 2.5 करोड़ खातों में $250-$250 दिए, उनमें से 90% से ज़्यादा क्लेम नहीं हुए थे।[7] यह दान कम आय वाले और सैनिक परिवारों को ध्यान में रखकर दिया गया था।[8] यह आँकड़ा सिर्फ़ डेल के दान का है। इससे यह पता नहीं चलता कि कुल मिलाकर कम आय वाले कितने परिवारों ने क्लेम किया।"
+          ],
+          [
+            "h",
+            "क्या यह बेसिक इनकम है?"
+          ],
+          [
+            "p",
+            "बेसिक इनकम अर्थ नेटवर्क (BIEN) बेसिक इनकम को पाँच विशेषताओं से परिभाषित करता है।[9]"
+          ],
+          [
+            "t",
+            "विशेषता | SpaceX के शेयर\nनियमित भुगतान | नहीं। अब तक एक बार। मस्क ने हर साल एक और शेयर की बात कही है, पर ऐसा कोई नियम नहीं[8]\nनकद में | नहीं। शेयर, जो सालों तक बिक नहीं सकते\nहर व्यक्ति को अलग | हाँ। हर बच्चे का एक खाता\nसबको | नहीं। सिर्फ़ बच्चों को, और सिर्फ़ क्लेम हुए खातों में\nबिना शर्त | कुछ हद तक। आय या काम की जाँच नहीं, पर वयस्क को क्लेम करना पड़ता है"
+          ],
+          [
+            "p",
+            "पाँच में से सिर्फ़ एक बात पूरी तरह सही बैठती है। इसलिए यह बेसिक इनकम नहीं, शेयरों का एक बार का तोहफ़ा है।"
+          ],
+          [
+            "h",
+            "शेयर या नकद"
+          ],
+          [
+            "p",
+            "$303.54 को 18 साल, यानी 216 महीनों में बाँटें तो महीने के लगभग $1.41 बनते हैं, क़ीमत में बदलाव जोड़े बिना। शेयर चढ़ भी सकते हैं और गिर भी। आज जन्मे बच्चे के 18 का होने पर इनकी क़ीमत क्या होगी, कोई नहीं बता सकता।"
+          ],
+          [
+            "p",
+            "नकद से इस महीने का किराया दिया जा सकता है। शेयर से बच्चे को एक कंपनी में हिस्सा मिलता है, और सब कुछ उसी कंपनी पर टिका होता है। {अलास्का|/timeline/#tl-alaska} दोनों को जोड़ता है: निवेश एक सार्वजनिक कोष के पास है और निवासियों को साल में एक बार नकद लाभांश मिलता है।"
+          ],
+          [
+            "h",
+            "समर्थक और आलोचक क्या कहते हैं"
+          ],
+          [
+            "p",
+            "वित्त विभाग कहता है कि इन खातों से बच्चों को मज़बूत आर्थिक भविष्य की जल्दी शुरुआत मिलती है।[1] द न्यू स्कूल के नस्ल, सत्ता और राजनीतिक अर्थव्यवस्था संस्थान का तर्क है कि जिन खातों में ख़ुद जुड़ना पड़े, वे सबसे कम साधन वाले बच्चों से छूट सकते हैं। यह संस्थान “बेबी बॉन्ड” का समर्थक है: सरकारी पैसे से अपने-आप खुलने वाले खाते, जिनमें ग़रीब बच्चों को ज़्यादा मिले।[10] वामपंथी झुकाव वाली पत्रिका द अमेरिकन प्रॉस्पेक्ट ने भी ऐसी आलोचना छापी कि ये खाते बचत कर सकने वाले परिवारों के पक्ष में हैं।[11]"
+          ],
+          [
+            "h",
+            "जापान: टैक्स में छूट, भुगतान नहीं"
+          ],
+          [
+            "p",
+            "जापान में जनवरी 2027 से 0 से 17 साल के बच्चे भी NISA नाम का टैक्स-मुक्त निवेश खाता खोल सकेंगे: साल में 6 लाख येन और कुल 60 लाख येन तक। आम तौर पर 18 से पहले पैसा नहीं निकलता, 12 साल से कुछ छूट है।[12] सरकार इसमें पैसा नहीं डालती। जिस परिवार के पास निवेश के लिए कुछ नहीं, उसे कुछ नहीं मिलता।"
+          ],
+          [
+            "h",
+            "बाँटने के दूसरे तरीक़े"
+          ],
+          [
+            "p",
+            "एआई कंपनियों और उनके संस्थापकों के वादों पर भी यही सवाल है: कौन देगा, कौन तय करेगा और किसे मिलेगा। हमने {Anthropic के पब्लिक बेनिफ़िट फ़ंड|/essays/public-benefit-fund/} और मस्क की {“यूनिवर्सल हाई इनकम”|/essays/universal-high-income/} पर लिखा है। एआई कंपनियों का मुनाफ़ा सबमें नकद बराबर बँटे तो कितना होगा, यह {एआई डिविडेंड कैलकुलेटर|/calc/ai-dividend/} दिखाता है।"
+          ],
+          [
+            "h",
+            "जो हमें नहीं पता"
+          ],
+          [
+            "p",
+            "खाते क्लेम क्यों नहीं हुए, या किन परिवारों ने क्लेम किया, इसकी कोई गिनती हमें नहीं मिली। 2028 की समय-सीमा तक कितने क्लेम होंगे और आगे और शेयर आएँगे या नहीं, यह भी पता नहीं। यह लेख निवेश की सलाह नहीं है।"
+          ]
+        ],
+        "es": [
+          [
+            "p",
+            "El 21 de diciembre de 2026 se depositaron dos acciones de SpaceX en cada una de más de 9 millones de «cuentas Trump», las cuentas de inversión que el Gobierno de EE. UU. abre para los niños.[1] Al cierre de ese día, dos acciones valían 303,54 dólares.[3] Existen más de 70 millones de cuentas, así que las recibió más o menos una de cada ocho.[2] Las demás aún no han sido reclamadas por un padre, una madre o un tutor."
+          ],
+          [
+            "h",
+            "Qué llegó"
+          ],
+          [
+            "p",
+            "Una acción la puso SpaceX y otra Elon Musk.[2] El precio de cierre del 21 de diciembre fue de 151,77 dólares.[3] El regalo no se puede gastar ahora. Las acciones donadas deben mantenerse cinco años o hasta el 31 de diciembre del año en que el menor cumpla 17, lo que ocurra antes.[2] En general, el dinero de la cuenta no se puede retirar antes del 1 de enero del año en que cumpla 18.[4] Al retirarlo tributa como renta ordinaria.[5]"
+          ],
+          [
+            "h",
+            "Una cuenta de cada ocho"
+          ],
+          [
+            "t",
+            "Cuentas | Número\nAbiertas en total | más de 70 millones\nAbiertas de oficio por el Tesoro | más de 60 millones\nReclamadas y con las acciones | unos 9 millones, el 13 %\nSin reclamar todavía | unos 60 millones"
+          ],
+          [
+            "p",
+            "Son cifras del 21 de diciembre.[1][2] Desde el 1 de octubre de 2026 el Tesoro abre por su cuenta las cuentas de los menores con derecho.[6] Para usarla, un adulto tiene que reclamarla: demostrar en la aplicación o en la web quién es y que puede actuar en nombre del menor.[6]"
+          ],
+          [
+            "p",
+            "Los demás no han perdido el regalo. Los nacidos hasta el 31 de diciembre de 2026 aún pueden recibir las acciones si su cuenta se reclama antes de que acabe diciembre de 2028.[1] Además es un recuento temprano: no han pasado ni tres meses desde que empezó la apertura automática."
+          ],
+          [
+            "h",
+            "Automático o solo si lo pides"
+          ],
+          [
+            "p",
+            "El mismo programa muestra las dos formas de llegar a la gente. El paso que no pedía nada a los padres cubrió a más de 60 millones de menores. El que exigía un trámite había cubierto unos 9 millones hasta el 21 de diciembre. El dinero que hay que reclamar no llega a todo el mundo."
+          ],
+          [
+            "p",
+            "Hay dos ejemplos más. Los 1.000 dólares del Gobierno para ciudadanos estadounidenses nacidos entre 2025 y 2028 hay que solicitarlos, aunque la cuenta se abriera sola.[6] Y Michael Dell dijo el 1 de diciembre que más del 90 % de los 25 millones de cuentas en las que él y Susan Dell pusieron 250 dólares seguían sin reclamar.[7] Esa donación pensaba en familias de renta baja y de militares.[8] La cifra solo describe la donación de los Dell. No dice cuántas familias de renta baja han reclamado en general."
+          ],
+          [
+            "h",
+            "¿Es una renta básica?"
+          ],
+          [
+            "p",
+            "La Red Mundial de Renta Básica (BIEN) la define con cinco rasgos.[9]"
+          ],
+          [
+            "t",
+            "Rasgo | Las acciones de SpaceX\nPago periódico | No. Un solo regalo por ahora. Musk habló de otra acción cada año, pero ninguna norma lo exige[8]\nEn dinero | No. Acciones bloqueadas durante años\nIndividual | Sí. Una cuenta por menor\nPara todos | No. Solo menores, y solo con la cuenta reclamada\nSin condiciones | En parte. Sin examen de ingresos ni de trabajo, pero un adulto debe reclamar"
+          ],
+          [
+            "p",
+            "Cumple del todo uno de los cinco, así que no es una renta básica. Es un regalo único de acciones."
+          ],
+          [
+            "h",
+            "Acciones o dinero"
+          ],
+          [
+            "p",
+            "Repartidos en 18 años, es decir, 216 meses, 303,54 dólares son unos 1,41 dólares al mes, sin contar cambios de precio. Las acciones pueden subir o bajar, y nadie puede decir hoy cuánto valdrán cuando un recién nacido cumpla 18."
+          ],
+          [
+            "p",
+            "Con dinero se paga el alquiler de este mes. Las acciones dan al menor una parte de una empresa, y todo depende de cómo le vaya a esa empresa. {Alaska|/timeline/#tl-alaska} combina las dos cosas: un fondo público tiene las inversiones y los residentes cobran un dividendo anual en dinero."
+          ],
+          [
+            "h",
+            "Qué dicen partidarios y críticos"
+          ],
+          [
+            "p",
+            "El Tesoro afirma que las cuentas dan a los niños un comienzo temprano hacia un futuro financiero más sólido.[1] El instituto sobre raza, poder y economía política de The New School sostiene que las cuentas en las que hay que inscribirse pueden dejar fuera a los niños con menos recursos. Defiende otra idea, los «baby bonds»: cuentas automáticas, con dinero público, que dan más a los niños más pobres.[10] The American Prospect, una revista de tendencia progresista, recogió una crítica parecida: favorecen a las familias que pueden ahorrar.[11]"
+          ],
+          [
+            "h",
+            "Japón: una ventaja fiscal, no un pago"
+          ],
+          [
+            "p",
+            "Desde enero de 2027, los menores de 0 a 17 años podrán tener en Japón una NISA, una cuenta de inversión libre de impuestos, con hasta 600.000 yenes al año y 6 millones en total. En general no se puede retirar antes de los 18, con excepciones desde los 12.[12] El Estado no ingresa nada. Una familia sin dinero para invertir no recibe nada."
+          ],
+          [
+            "h",
+            "Otras formas de repartir"
+          ],
+          [
+            "p",
+            "Las empresas de IA y sus fundadores plantean la misma pregunta: quién paga, quién decide y quién recibe. Hemos escrito sobre {el fondo de beneficio público de Anthropic|/essays/public-benefit-fund/} y sobre la {«renta alta universal»|/essays/universal-high-income/} de Musk. La {calculadora del dividendo de la IA|/calc/ai-dividend/} muestra cuánto sería repartir en dinero, a partes iguales, los beneficios de las empresas de IA."
+          ],
+          [
+            "h",
+            "Lo que no sabemos"
+          ],
+          [
+            "p",
+            "No encontramos ningún recuento de por qué hay cuentas sin reclamar ni de qué familias lo han hecho. Tampoco se sabe cuántas se reclamarán antes del plazo de 2028 ni si habrá más acciones. Este ensayo no es un consejo de inversión."
+          ]
+        ],
+        "de": [
+          [
+            "p",
+            "Am 21. Dezember 2026 gingen je zwei SpaceX-Aktien auf mehr als 9 Millionen „Trump Accounts“ ein. Das sind Anlagekonten, die die US-Regierung für Kinder eröffnet.[1] Zum Schlusskurs dieses Tages waren zwei Aktien 303,54 Dollar wert.[3] Es gibt über 70 Millionen Konten, also bekam sie nur etwa jedes achte.[2] Die übrigen wurden noch nicht von Eltern oder Vormund beansprucht."
+          ],
+          [
+            "h",
+            "Was ankam"
+          ],
+          [
+            "p",
+            "Eine Aktie kam von SpaceX, eine von Elon Musk.[2] Der Schlusskurs am 21. Dezember lag bei 151,77 Dollar.[3] Ausgeben lässt sich das Geschenk jetzt nicht. Die gespendeten Aktien müssen fünf Jahre gehalten werden oder bis zum 31. Dezember des Jahres, in dem das Kind 17 wird, je nachdem, was früher eintritt.[2] Geld kann in der Regel erst ab dem 1. Januar des Jahres abgehoben werden, in dem das Kind 18 wird.[4] Dann wird es wie normales Einkommen besteuert.[5]"
+          ],
+          [
+            "h",
+            "Jedes achte Konto"
+          ],
+          [
+            "t",
+            "Konten | Anzahl\nInsgesamt eröffnet | über 70 Millionen\nDavon automatisch vom Finanzministerium | über 60 Millionen\nBeansprucht und mit Aktien versehen | rund 9 Millionen, also 13 %\nNoch nicht beansprucht | rund 60 Millionen"
+          ],
+          [
+            "p",
+            "Die Zahlen stammen vom 21. Dezember.[1][2] Seit dem 1. Oktober 2026 eröffnet das Finanzministerium die Konten berechtigter Kinder von sich aus.[6] Zum Nutzen muss ein Erwachsener das Konto beanspruchen und in der App oder auf der Website nachweisen, wer er ist und dass er für das Kind handeln darf.[6]"
+          ],
+          [
+            "p",
+            "Für die anderen ist das Geschenk nicht verloren. Kinder, die bis zum 31. Dezember 2026 geboren sind, können die Aktien noch bekommen, wenn ihr Konto bis Dezember 2028 beansprucht wird.[1] Es ist zudem eine frühe Zählung: Die automatische Eröffnung begann vor nicht einmal drei Monaten."
+          ],
+          [
+            "h",
+            "Automatisch oder nur auf Antrag"
+          ],
+          [
+            "p",
+            "Dasselbe Programm zeigt beide Wege. Der Schritt, für den Eltern nichts tun mussten, erreichte über 60 Millionen Kinder. Der Schritt, für den sie handeln mussten, hatte bis zum 21. Dezember rund 9 Millionen erreicht. Geld, das man beantragen muss, erreicht nicht alle."
+          ],
+          [
+            "p",
+            "Es gibt zwei weitere Beispiele. Die 1.000 Dollar des Staates für zwischen 2025 und 2028 geborene US-Bürger müssen beantragt werden, auch wenn das Konto automatisch eröffnet wurde.[6] Und Michael Dell sagte am 1. Dezember, über 90 % der 25 Millionen Konten, auf die er und Susan Dell je 250 Dollar gegeben haben, seien noch nicht beansprucht.[7] Gedacht war diese Spende für Familien mit geringerem Einkommen und Militärfamilien.[8] Die Zahl beschreibt nur die Dell-Spende. Sie sagt nicht, wie viele einkommensschwache Familien insgesamt ihr Konto beansprucht haben."
+          ],
+          [
+            "h",
+            "Ist das ein Grundeinkommen?"
+          ],
+          [
+            "p",
+            "Das Basic Income Earth Network (BIEN) definiert ein Grundeinkommen über fünf Merkmale.[9]"
+          ],
+          [
+            "t",
+            "Merkmal | Die SpaceX-Aktien\nRegelmäßig | Nein. Bisher ein Geschenk. Musk sprach von einer weiteren Aktie pro Jahr, vorgeschrieben ist das nicht[8]\nAls Geld | Nein. Aktien, die jahrelang gebunden sind\nAn Einzelne | Ja. Ein Konto pro Kind\nAn alle | Nein. Nur Kinder, und nur bei beanspruchtem Konto\nOhne Bedingungen | Teilweise. Keine Prüfung von Einkommen oder Arbeit, aber ein Erwachsener muss es beanspruchen"
+          ],
+          [
+            "p",
+            "Voll erfüllt ist eines der fünf Merkmale. Es ist also kein Grundeinkommen, sondern ein einmaliges Aktiengeschenk."
+          ],
+          [
+            "h",
+            "Aktien oder Geld"
+          ],
+          [
+            "p",
+            "Auf 18 Jahre oder 216 Monate verteilt sind 303,54 Dollar etwa 1,41 Dollar im Monat, ohne Kursänderungen. Aktien können steigen oder fallen. Was sie wert sind, wenn ein Neugeborenes 18 wird, kann heute niemand sagen."
+          ],
+          [
+            "p",
+            "Mit Geld lässt sich die Miete dieses Monats zahlen. Aktien geben dem Kind einen Anteil an einem Unternehmen, und alles hängt davon ab, wie es diesem Unternehmen geht. {Alaska|/timeline/#tl-alaska} verbindet beides: Ein öffentlicher Fonds hält die Anlagen, die Einwohner bekommen einmal im Jahr eine Dividende in Geld."
+          ],
+          [
+            "h",
+            "Was Befürworter und Kritiker sagen"
+          ],
+          [
+            "p",
+            "Das Finanzministerium sagt, die Konten gäben Kindern einen frühen Start in eine stabilere finanzielle Zukunft.[1] Das Institut für Rasse, Macht und politische Ökonomie an der New School hält dagegen, dass Konten, für die man sich anmelden muss, gerade die Kinder mit den wenigsten Mitteln verfehlen könnten. Es wirbt für einen anderen Ansatz, „Baby Bonds“: automatische, öffentlich finanzierte Konten, die ärmeren Kindern mehr geben.[10] Das linksliberale Magazin The American Prospect berichtete über ähnliche Kritik: Die Konten begünstigten Familien, die sparen können.[11]"
+          ],
+          [
+            "h",
+            "Japan: ein Steuervorteil, keine Zahlung"
+          ],
+          [
+            "p",
+            "Ab Januar 2027 können in Japan auch Kinder von 0 bis 17 Jahren ein NISA haben, ein steuerfreies Anlagekonto, mit bis zu 600.000 Yen im Jahr und 6 Millionen Yen insgesamt. Abheben ist vor 18 grundsätzlich nicht erlaubt, ab 12 gibt es Ausnahmen.[12] Der Staat zahlt nichts ein. Eine Familie ohne Geld zum Anlegen bekommt nichts."
+          ],
+          [
+            "h",
+            "Andere Wege zu teilen"
+          ],
+          [
+            "p",
+            "Bei KI-Firmen und ihren Gründern stellt sich dieselbe Frage: Wer zahlt, wer entscheidet, wer bekommt etwas? Wir haben über {den Public Benefit Fund von Anthropic|/essays/public-benefit-fund/} und Musks {„universelles hohes Einkommen“|/essays/universal-high-income/} geschrieben. Der {KI-Dividenden-Rechner|/calc/ai-dividend/} zeigt, was es ergäbe, die Gewinne der KI-Firmen gleichmäßig als Geld zu verteilen."
+          ],
+          [
+            "h",
+            "Was wir nicht wissen"
+          ],
+          [
+            "p",
+            "Wir fanden keine Zählung dazu, warum Konten nicht beansprucht sind oder welche Familien es getan haben. Offen ist auch, wie viele bis zur Frist 2028 folgen und ob es weitere Aktien gibt. Dieser Essay ist keine Anlageberatung."
+          ]
+        ],
+        "ar": [
+          [
+            "p",
+            "في 21 ديسمبر 2026 أُودع سهمان من ⁦SpaceX⁩ في كل حساب من أكثر من 9 ملايين «حساب ترامب»، وهي حسابات استثمار تفتحها الحكومة الأمريكية للأطفال.[1] وبسعر إغلاق ذلك اليوم كان السهمان يساويان ⁦$303.54⁩.[3] ويوجد أكثر من 70 مليون حساب، أي إن السهمين وصلا إلى حساب واحد تقريبًا من كل ثمانية.[2] أما البقية فلم يطالب بها والد أو وصي بعد."
+          ],
+          [
+            "h",
+            "ما الذي وصل"
+          ],
+          [
+            "p",
+            "سهم من ⁦SpaceX⁩ وسهم من إيلون ماسك.[2] وكان سعر الإغلاق في 21 ديسمبر ⁦$151.77⁩.[3] لا يمكن إنفاق الهدية الآن. يجب الاحتفاظ بالأسهم المتبرع بها خمس سنوات، أو حتى 31 ديسمبر من السنة التي يبلغ فيها الطفل 17 عامًا، أيهما أسبق.[2] ولا يمكن عمومًا سحب المال من الحساب قبل 1 يناير من السنة التي يبلغ فيها الطفل 18 عامًا.[4] ويخضع السحب عندها لضريبة الدخل العادية.[5]"
+          ],
+          [
+            "h",
+            "حساب واحد من كل ثمانية"
+          ],
+          [
+            "t",
+            "الحسابات | العدد\nالمفتوحة إجمالًا | أكثر من 70 مليونًا\nالتي فتحتها وزارة الخزانة تلقائيًا | أكثر من 60 مليونًا\nالتي جرت المطالبة بها ووصلتها الأسهم | نحو 9 ملايين، أي 13%\nالتي لم يُطالَب بها بعد | نحو 60 مليونًا"
+          ],
+          [
+            "p",
+            "هذه أرقام 21 ديسمبر.[1][2] ومنذ 1 أكتوبر 2026 تفتح وزارة الخزانة من تلقاء نفسها حسابات الأطفال المستحقين.[6] لكن استخدام الحساب يتطلب أن يطالب به شخص بالغ، فيثبت في التطبيق أو الموقع هويته وحقه في التصرف باسم الطفل.[6]"
+          ],
+          [
+            "p",
+            "لم تضع الهدية على الآخرين. فالأطفال المولودون حتى 31 ديسمبر 2026 يمكنهم الحصول على الأسهم إذا جرت المطالبة بحساباتهم بحلول ديسمبر 2028.[1] كما أن هذا إحصاء مبكر، فلم تمض ثلاثة أشهر على بدء الفتح التلقائي."
+          ],
+          [
+            "h",
+            "تلقائيًا أم بطلب فقط"
+          ],
+          [
+            "p",
+            "يُظهر البرنامج نفسه الطريقتين. الخطوة التي لم تطلب من الأهل شيئًا شملت أكثر من 60 مليون طفل. والخطوة التي احتاجت إلى تصرف منهم شملت نحو 9 ملايين حتى 21 ديسمبر. المال الذي تجب المطالبة به لا يصل إلى الجميع."
+          ],
+          [
+            "p",
+            "وهناك مثالان آخران. مبلغ ⁦$1,000⁩ الحكومي للمواطنين الأمريكيين المولودين بين 2025 و2028 يجب طلبه، حتى إن فُتح الحساب تلقائيًا.[6] وقال مايكل ديل في 1 ديسمبر إن أكثر من 90% من 25 مليون حساب تبرع لها هو وسوزان ديل بمبلغ ⁦$250⁩ لكل حساب لم يُطالَب بها بعد.[7] وكان التبرع موجهًا إلى الأسر الأقل دخلًا وأسر العسكريين.[8] هذا الرقم يخص تبرع ديل وحده، ولا يبيّن كم أسرة منخفضة الدخل طالبت بحسابها عمومًا."
+          ],
+          [
+            "h",
+            "هل هو دخل أساسي؟"
+          ],
+          [
+            "p",
+            "تعرّف الشبكة العالمية للدخل الأساسي (⁦BIEN⁩) الدخل الأساسي بخمس سمات.[9]"
+          ],
+          [
+            "t",
+            "السمة | أسهم ⁦SpaceX⁩\nيُدفع بانتظام | لا. هدية واحدة حتى الآن. تحدث ماسك عن سهم آخر كل سنة، ولا قاعدة تلزم بذلك[8]\nيُدفع نقدًا | لا. أسهم مقيّدة لسنوات\nيُدفع للأفراد | نعم. حساب واحد لكل طفل\nيُدفع للجميع | لا. للأطفال فقط، وفي الحسابات التي جرت المطالبة بها فقط\nدون شروط | جزئيًا. لا فحص للدخل أو العمل، لكن على شخص بالغ أن يطالب به"
+          ],
+          [
+            "p",
+            "تنطبق عليه سمة واحدة من الخمس انطباقًا كاملًا. فهو ليس دخلًا أساسيًا، بل هدية أسهم لمرة واحدة."
+          ],
+          [
+            "h",
+            "أسهم أم نقد"
+          ],
+          [
+            "p",
+            "إذا وُزع مبلغ ⁦$303.54⁩ على 18 سنة، أي 216 شهرًا، كان نحو ⁦$1.41⁩ في الشهر، دون حساب أي تغير في السعر. قد ترتفع الأسهم وقد تنخفض، ولا يستطيع أحد أن يقول اليوم كم ستساوي حين يبلغ مولود اليوم 18 عامًا."
+          ],
+          [
+            "p",
+            "النقد يدفع إيجار هذا الشهر. أما الأسهم فتمنح الطفل حصة في شركة، وكل شيء يتوقف على أداء تلك الشركة. وتجمع {ألاسكا|/timeline/#tl-alaska} بين الاثنين: صندوق عام يملك الاستثمارات، والسكان يحصلون على عائد نقدي سنوي."
+          ],
+          [
+            "h",
+            "ماذا يقول المؤيدون والمنتقدون"
+          ],
+          [
+            "p",
+            "تقول وزارة الخزانة إن الحسابات تمنح الأطفال بداية مبكرة نحو مستقبل مالي أقوى.[1] ويرى معهد العرق والسلطة والاقتصاد السياسي في ⁦The New School⁩ أن الحسابات التي يجب الانضمام إليها قد تفوّت الأطفال الأقل موارد. ويدعو المعهد إلى فكرة أخرى هي «سندات المواليد»: حسابات تلقائية بتمويل عام تعطي الأطفال الأفقر أكثر.[10] ونقلت مجلة ⁦The American Prospect⁩ ذات التوجه اليساري انتقادًا مشابهًا مفاده أن الحسابات تفيد الأسر القادرة على الادخار.[11]"
+          ],
+          [
+            "h",
+            "اليابان: إعفاء ضريبي لا دفعة"
+          ],
+          [
+            "p",
+            "ابتداءً من يناير 2027 يمكن للأطفال في اليابان من عمر 0 إلى 17 فتح حساب ⁦NISA⁩، وهو حساب استثمار معفى من الضريبة، بحد 600,000 ين سنويًا و6 ملايين ين إجمالًا. ولا يُسمح عمومًا بالسحب قبل 18 عامًا، مع استثناءات من عمر 12.[12] لا تودع الدولة فيه شيئًا، والأسرة التي لا مال لديها للاستثمار لا تحصل على شيء."
+          ],
+          [
+            "h",
+            "طرق أخرى للتقاسم"
+          ],
+          [
+            "p",
+            "يُطرح السؤال نفسه على شركات الذكاء الاصطناعي ومؤسسيها: من يدفع، ومن يقرر، ومن يستلم؟ كتبنا عن {صندوق المنفعة العامة لدى ⁦Anthropic⁩|/essays/public-benefit-fund/} وعن {«الدخل المرتفع الشامل»|/essays/universal-high-income/} لدى ماسك. وتعرض {حاسبة عائد الذكاء الاصطناعي|/calc/ai-dividend/} كم سيبلغ توزيع أرباح شركات الذكاء الاصطناعي نقدًا بالتساوي."
+          ],
+          [
+            "h",
+            "ما لا نعرفه"
+          ],
+          [
+            "p",
+            "لم نجد إحصاءً يبيّن سبب عدم المطالبة بالحسابات أو أي الأسر طالبت بها. ولا يُعرف كم حسابًا سيُطالَب به قبل مهلة 2028، ولا إن كانت أسهم أخرى ستأتي. هذا المقال ليس نصيحة استثمارية."
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "n": 1,
+          "label": "US Treasury / trumpaccounts.gov — Trump Accounts receive SpaceX shares (21 Dec 2026)",
+          "url": "https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/"
+        },
+        {
+          "n": 2,
+          "label": "CNBC — SpaceX shares deposited in Trump Accounts (21 Dec 2026, updated 22 Dec)",
+          "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html"
+        },
+        {
+          "n": 3,
+          "label": "CBS News — SpaceX shares hit Trump Accounts (21 Dec 2026; closing price $151.77)",
+          "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/"
+        },
+        {
+          "n": 4,
+          "label": "IRS — Treasury and IRS guidance on Trump Accounts (when money can be withdrawn)",
+          "url": "https://www.irs.gov/newsroom/treasury-irs-issue-guidance-on-trump-accounts-established-under-the-working-families-tax-cuts-notice-announces-upcoming-regulations"
+        },
+        {
+          "n": 5,
+          "label": "trumpaccounts.gov — official site (use at 18, tax; checked 27 Dec 2026)",
+          "url": "https://www.trumpaccounts.gov/"
+        },
+        {
+          "n": 6,
+          "label": "IRS — Trump Accounts: frequently asked questions (reviewed 21 Oct 2026)",
+          "url": "https://www.irs.gov/faqs/trump-accounts-frequently-asked-questions"
+        },
+        {
+          "n": 7,
+          "label": "CBS News — Michael Dell on unclaimed Trump Accounts (1 Dec 2026)",
+          "url": "https://www.cbsnews.com/news/trump-accounts-unclaimed-michael-dell/"
+        },
+        {
+          "n": 8,
+          "label": "CNBC — Unclaimed Trump Accounts and donations (1 Dec 2026)",
+          "url": "https://www.cnbc.com/2026/12/01/trump-accounts-unclaimed-donations.html"
+        },
+        {
+          "n": 9,
+          "label": "BIEN — About basic income",
+          "url": "https://basicincome.org/about-basic-income/"
+        },
+        {
+          "n": 10,
+          "label": "Institute on Race, Power and Political Economy, The New School — on 530A accounts (an advocate of baby bonds)",
+          "url": "https://racepowerpolicy.org/530a/"
+        },
+        {
+          "n": 11,
+          "label": "The American Prospect — criticism of Trump Accounts (24 Jul 2026)",
+          "url": "https://prospect.org/2026/07/24/trump-accounts-racial-wealth-gap-racism-financial-literacy-medicaid-snap/"
+        },
+        {
+          "n": 12,
+          "label": "Financial Services Agency, Japan — NISA (in Japanese; checked 27 Dec 2026)",
+          "url": "https://www.fsa.go.jp/policy/nisa2/know/"
+        }
+      ]
+    },
     {
       "id": "altman-trillion-ai-tokens",
       "date": "2026-12-25",
@@ -55915,6 +56874,7 @@ module.exports = {
     {
       "id": "universal-high-income",
       "date": "2026-10-29",
+      "updated": "2026-12-27",
       "related": [
         "ai-company-profits-per-person",
         "billionaire-wealth-per-person",
@@ -55945,7 +56905,7 @@ module.exports = {
         "en": [
           [
             "p",
-            "In November 2023, closing the UK’s AI Safety Summit in conversation with Rishi Sunak, Elon Musk said “there will come a point where no job is needed”, and added: “We won’t have universal basic income, we’ll have universal high income.”[1] Six months later, speaking by video link to VivaTech in Paris, he went further: “Probably none of us will have a job.” AI and robots would provide the goods and services people want, there would be “no shortage of goods or services”, and to make it work there would need to be a “universal high income”. CNN noted that he did not say what that would look like.[2]"
+            "In November 2023, closing the UK’s AI Safety Summit in conversation with Rishi Sunak, Elon Musk said “there will come a point where no job is needed”, and added: “We won’t have universal basic income, we’ll have universal high income.”[1] Six months later, speaking by video link to VivaTech in Paris, he went further: “Probably none of us will have a job.” AI and robots would provide the goods and services people want, there would be “no shortage of goods or services”, and to make it work there would need to be a “universal high income”. CNN noted that he did not say what that would look like.[2] In December 2026 Musk renamed it “universal epic income” and put it five to at most ten years away, again without saying how people would get the money or who would pay.[11]"
           ],
           [
             "p",
@@ -56035,7 +56995,7 @@ module.exports = {
         "ja": [
           [
             "p",
-            "2023年11月、英国のAIセーフティ・サミットの締めくくりにリシ・スナク首相（当時）と対談したイーロン・マスクは、「仕事が必要なくなるときが来る」と語り、こう続けました。「ユニバーサル・ベーシックインカムではなく、ユニバーサル・ハイインカムになるだろう」。[1] 半年後の2024年5月、パリのテック見本市 VivaTech にビデオで登壇したときは、さらに踏み込みます。「たぶん、私たちの誰も仕事を持たなくなる」。AIとロボットが欲しいモノやサービスを何でも用意してくれて、「モノやサービスが足りなくなることはない」。それを成り立たせるには「ユニバーサル・ハイインカム」が必要だ、と。ただしCNNは、それがどういうものかについては語らなかったと伝えています。[2]"
+            "2023年11月、英国のAIセーフティ・サミットの締めくくりにリシ・スナク首相（当時）と対談したイーロン・マスクは、「仕事が必要なくなるときが来る」と語り、こう続けました。「ユニバーサル・ベーシックインカムではなく、ユニバーサル・ハイインカムになるだろう」。[1] 半年後の2024年5月、パリのテック見本市 VivaTech にビデオで登壇したときは、さらに踏み込みます。「たぶん、私たちの誰も仕事を持たなくなる」。AIとロボットが欲しいモノやサービスを何でも用意してくれて、「モノやサービスが足りなくなることはない」。それを成り立たせるには「ユニバーサル・ハイインカム」が必要だ、と。ただしCNNは、それがどういうものかについては語らなかったと伝えています。[2] 2026年12月には「ユニバーサル・エピック・インカム」と呼び名を変え、5年から長くて10年で来ると述べましたが、お金がどう届き、だれが払うのかは、このときも説明していません。[11]"
           ],
           [
             "p",
@@ -56125,7 +57085,7 @@ module.exports = {
         "zh": [
           [
             "p",
-            "2023 年 11 月，在英国 AI 安全峰会闭幕时与时任首相苏纳克对谈，埃隆·马斯克说“总有一天，不再需要任何工作”，接着又说：“我们不会有全民基本收入，我们会有全民高收入。”[1] 半年后，他通过视频连线在巴黎 VivaTech 大会上讲得更进一步：“很可能我们谁都不会有工作。”AI 和机器人会提供人们想要的商品和服务，“商品和服务不会短缺”，而要让这一切成立，就需要“全民高收入”。CNN 指出，他没有说明那会是什么样子。[2]"
+            "2023 年 11 月，在英国 AI 安全峰会闭幕时与时任首相苏纳克对谈，埃隆·马斯克说“总有一天，不再需要任何工作”，接着又说：“我们不会有全民基本收入，我们会有全民高收入。”[1] 半年后，他通过视频连线在巴黎 VivaTech 大会上讲得更进一步：“很可能我们谁都不会有工作。”AI 和机器人会提供人们想要的商品和服务，“商品和服务不会短缺”，而要让这一切成立，就需要“全民高收入”。CNN 指出，他没有说明那会是什么样子。[2]2026年12月，马斯克又改称“全民史诗级收入”，说需要5年、最多10年，但仍没有说明钱如何到人们手中、由谁出。[11]"
           ],
           [
             "p",
@@ -56215,7 +57175,7 @@ module.exports = {
         "hi": [
           [
             "p",
-            "नवंबर 2023 में, ब्रिटेन के AI सेफ़्टी समिट के समापन पर तत्कालीन प्रधानमंत्री ऋषि सुनक से बातचीत में एलन मस्क ने कहा कि “एक समय आएगा जब किसी नौकरी की ज़रूरत नहीं होगी”, और जोड़ा: “हमारे पास यूनिवर्सल बेसिक इनकम नहीं, यूनिवर्सल हाई इनकम होगी।”[1] छह महीने बाद, पेरिस के VivaTech में वीडियो के ज़रिए बोलते हुए वे और आगे गए: “शायद हम में से किसी के पास नौकरी नहीं होगी।” AI और रोबोट लोगों की चाही हर चीज़ और सेवा देंगे, “चीज़ों या सेवाओं की कोई कमी नहीं होगी”, और इसे चलाने के लिए “यूनिवर्सल हाई इनकम” चाहिए होगी। CNN ने लिखा कि उन्होंने यह नहीं बताया कि वह कैसी दिखेगी।[2]"
+            "नवंबर 2023 में, ब्रिटेन के AI सेफ़्टी समिट के समापन पर तत्कालीन प्रधानमंत्री ऋषि सुनक से बातचीत में एलन मस्क ने कहा कि “एक समय आएगा जब किसी नौकरी की ज़रूरत नहीं होगी”, और जोड़ा: “हमारे पास यूनिवर्सल बेसिक इनकम नहीं, यूनिवर्सल हाई इनकम होगी।”[1] छह महीने बाद, पेरिस के VivaTech में वीडियो के ज़रिए बोलते हुए वे और आगे गए: “शायद हम में से किसी के पास नौकरी नहीं होगी।” AI और रोबोट लोगों की चाही हर चीज़ और सेवा देंगे, “चीज़ों या सेवाओं की कोई कमी नहीं होगी”, और इसे चलाने के लिए “यूनिवर्सल हाई इनकम” चाहिए होगी। CNN ने लिखा कि उन्होंने यह नहीं बताया कि वह कैसी दिखेगी।[2] दिसंबर 2026 में मस्क ने इसे “यूनिवर्सल एपिक इनकम” नाम दिया और कहा कि यह पाँच से ज़्यादा से ज़्यादा दस साल दूर है, पर इस बार भी नहीं बताया कि पैसा लोगों तक कैसे पहुँचेगा या कौन देगा।[11]"
           ],
           [
             "p",
@@ -56305,7 +57265,7 @@ module.exports = {
         "es": [
           [
             "p",
-            "En noviembre de 2023, al cierre de la cumbre británica sobre seguridad de la IA y en conversación con Rishi Sunak, Elon Musk dijo que «llegará un momento en que no hará falta ningún empleo» y añadió: «No tendremos una renta básica universal, tendremos un ingreso universal alto».[1] Seis meses después, por videoconferencia en VivaTech, en París, fue más lejos: «Probablemente ninguno de nosotros tendrá trabajo». La IA y los robots darían los bienes y servicios que la gente quiera, «no habría escasez de bienes o servicios» y, para que funcionara, haría falta un «ingreso universal alto». La CNN señaló que no explicó cómo sería.[2]"
+            "En noviembre de 2023, al cierre de la cumbre británica sobre seguridad de la IA y en conversación con Rishi Sunak, Elon Musk dijo que «llegará un momento en que no hará falta ningún empleo» y añadió: «No tendremos una renta básica universal, tendremos un ingreso universal alto».[1] Seis meses después, por videoconferencia en VivaTech, en París, fue más lejos: «Probablemente ninguno de nosotros tendrá trabajo». La IA y los robots darían los bienes y servicios que la gente quiera, «no habría escasez de bienes o servicios» y, para que funcionara, haría falta un «ingreso universal alto». La CNN señaló que no explicó cómo sería.[2] En diciembre de 2026 Musk la rebautizó como «renta épica universal» y la situó a entre cinco y, como mucho, diez años, de nuevo sin decir cómo llegaría el dinero a la gente ni quién pagaría.[11]"
           ],
           [
             "p",
@@ -56395,7 +57355,7 @@ module.exports = {
         "de": [
           [
             "p",
-            "Im November 2023, zum Abschluss des britischen KI-Sicherheitsgipfels im Gespräch mit Rishi Sunak, sagte Elon Musk, „es wird ein Punkt kommen, an dem kein Job mehr nötig ist“, und fügte hinzu: „Wir werden kein universelles Grundeinkommen haben, sondern ein universelles Hocheinkommen.“[1] Ein halbes Jahr später, per Video zugeschaltet auf der VivaTech in Paris, ging er weiter: „Wahrscheinlich wird keiner von uns einen Job haben.“ KI und Roboter würden alle gewünschten Waren und Dienstleistungen liefern, es gäbe „keinen Mangel an Waren oder Dienstleistungen“, und damit das funktioniere, brauche es ein „universelles Hocheinkommen“. CNN merkte an, dass er nicht sagte, wie das aussehen solle.[2]"
+            "Im November 2023, zum Abschluss des britischen KI-Sicherheitsgipfels im Gespräch mit Rishi Sunak, sagte Elon Musk, „es wird ein Punkt kommen, an dem kein Job mehr nötig ist“, und fügte hinzu: „Wir werden kein universelles Grundeinkommen haben, sondern ein universelles Hocheinkommen.“[1] Ein halbes Jahr später, per Video zugeschaltet auf der VivaTech in Paris, ging er weiter: „Wahrscheinlich wird keiner von uns einen Job haben.“ KI und Roboter würden alle gewünschten Waren und Dienstleistungen liefern, es gäbe „keinen Mangel an Waren oder Dienstleistungen“, und damit das funktioniere, brauche es ein „universelles Hocheinkommen“. CNN merkte an, dass er nicht sagte, wie das aussehen solle.[2] Im Dezember 2026 nannte Musk es „universelles episches Einkommen“ und sah es in fünf bis höchstens zehn Jahren, wieder ohne zu sagen, wie das Geld zu den Menschen käme und wer zahlt.[11]"
           ],
           [
             "p",
@@ -56485,7 +57445,7 @@ module.exports = {
         "ar": [
           [
             "p",
-            "في نوفمبر 2023، وفي ختام قمة سلامة الذكاء الاصطناعي البريطانية خلال حوار مع ريشي سوناك، قال إيلون ماسك إنه «ستأتي لحظة لا تعود فيها أي وظيفة ضرورية»، وأضاف: «لن يكون لدينا دخل أساسي شامل، بل دخل مرتفع شامل».[1] وبعد ستة أشهر، متحدثًا عبر الفيديو إلى مؤتمر ⁦VivaTech⁩ في باريس، ذهب أبعد: «على الأرجح لن يكون لأيٍّ منا وظيفة». سيوفر الذكاء الاصطناعي والروبوتات ما يريده الناس من سلع وخدمات، و«لن يكون هناك نقص في السلع أو الخدمات»، ولكي ينجح ذلك لا بد من «دخل مرتفع شامل». وأشارت ⁦CNN⁩ إلى أنه لم يوضح كيف سيبدو ذلك.[2]"
+            "في نوفمبر 2023، وفي ختام قمة سلامة الذكاء الاصطناعي البريطانية خلال حوار مع ريشي سوناك، قال إيلون ماسك إنه «ستأتي لحظة لا تعود فيها أي وظيفة ضرورية»، وأضاف: «لن يكون لدينا دخل أساسي شامل، بل دخل مرتفع شامل».[1] وبعد ستة أشهر، متحدثًا عبر الفيديو إلى مؤتمر ⁦VivaTech⁩ في باريس، ذهب أبعد: «على الأرجح لن يكون لأيٍّ منا وظيفة». سيوفر الذكاء الاصطناعي والروبوتات ما يريده الناس من سلع وخدمات، و«لن يكون هناك نقص في السلع أو الخدمات»، ولكي ينجح ذلك لا بد من «دخل مرتفع شامل». وأشارت ⁦CNN⁩ إلى أنه لم يوضح كيف سيبدو ذلك.[2] وفي ديسمبر 2026 أعاد ماسك تسميته «الدخل الملحمي الشامل» وقدّر أنه سيأتي خلال خمس إلى عشر سنوات على الأكثر، ومرة أخرى دون أن يوضح كيف سيصل المال إلى الناس ولا من سيدفع.[11]"
           ],
           [
             "p",
@@ -56628,6 +57588,11 @@ module.exports = {
           "label": "Circles v2 contracts; Duniter v2s (Ğ1 universal dividend)",
           "url": "https://github.com/aboutcircles/circles-contracts-v2",
           "url2": "https://git.duniter.org/nodes/rust/duniter-v2s"
+        },
+        {
+          "n": 11,
+          "label": "Fortune — Elon Musk on “universal epic income” (9 Dec 2026)",
+          "url": "https://fortune.com/2026/12/09/elon-musk-universal-epic-income-ubi-5-to-10-years/"
         }
       ]
     },

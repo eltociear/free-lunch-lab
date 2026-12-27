@@ -1,0 +1,9 @@
+{
+  "title": "Gifts at birth: amounts used by /calc/child-shares/",
+  "updated": "2026-12-27",
+  "years": 18,
+  "spacex": { "shares": 2, "close": 151.77, "date": "2026-12-21", "source": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/" },
+  "seed": { "usd": 1000, "source": "https://www.irs.gov/faqs/trump-accounts-frequently-asked-questions" },
+  "dell": { "usd": 250, "source": "https://www.cbsnews.com/news/trump-accounts-unclaimed-michael-dell/" },
+  "fx": { "jpyPerUsd": 161.67, "date": "2026-12-18", "source": "https://www.federalreserve.gov/releases/h10/current/", "note": "Federal Reserve H.10 release of 21 December 2026, Japan yen, rate for 18 December" }
+}

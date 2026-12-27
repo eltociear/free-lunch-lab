@@ -5,7 +5,7 @@
   "repository": "https://github.com/eltociear/free-lunch-lab",
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-27",
   "languages": [
     "en",
     "ja",
@@ -15,7 +15,7 @@
     "de",
     "ar"
   ],
-  "count": 27,
+  "count": 31,
   "tags": {
     "pilot": "Pilot",
     "policy": "Policy",
@@ -26,8 +26,131 @@
   "weeks": [
     {
       "weekOf": "2026-12-21",
-      "updated": "2026-12-21",
+      "updated": "2026-12-27",
       "items": [
+        {
+          "id": "ubi4all-11th-raffle",
+          "date": "2026-12-27",
+          "region": "global",
+          "regionName": "Worldwide",
+          "tag": "other",
+          "sources": [
+            {
+              "name": "UBI4ALL",
+              "url": "https://www.ubi4all.org/"
+            },
+            {
+              "name": "BIEN",
+              "url": "https://basicincome.org/news/2026/12/e9600-in-unconditional-income-ubi4all-announces-its-11th-basic-income-raffle/"
+            }
+          ],
+          "pageUrl": "https://neteru-nyukin.eltociear.workers.dev/news/#n-ubi4all-11th-raffle",
+          "timeline": [],
+          "essays": [],
+          "titles": {
+            "en": "UBI4ALL schedules its 11th basic income raffle for 27 December",
+            "ja": "UBI4ALL、第11回ベーシックインカム抽選を12月27日に予定",
+            "zh": "UBI4ALL定于12月27日举行第11次基本收入抽奖",
+            "hi": "UBI4ALL का 11वाँ बेसिक इनकम ड्रॉ 27 दिसंबर को तय",
+            "es": "UBI4ALL programa para el 27 de diciembre su 11.º sorteo de renta básica",
+            "de": "UBI4ALL setzt die 11. Grundeinkommens-Verlosung für den 27. Dezember an",
+            "ar": "UBI4ALL تحدد 27 ديسمبر موعدًا لسحبها الحادي عشر على دخل أساسي"
+          },
+          "summaries": {
+            "en": "The draw is scheduled for 14:00 UTC, live on YouTube. The prize is €9,600 in cash without conditions, paid over one to five years depending on the winner’s country. Entry is free from age 16. This item was written before the draw, so it names no winner. The money comes from donations.",
+            "ja": "抽選は日本時間の午後11時から、YouTubeで生中継の予定です。賞金は条件のない現金9,600ユーロで、当選者の国によって1〜5年に分けて払われます。16歳以上なら無料で参加でき、お金は寄付です。この記事は抽選の前に書いたので、当選者は載せていません。",
+            "zh": "抽奖定于协调世界时14:00在YouTube直播。奖金为9600欧元无条件现金，按中奖者所在国家分1至5年发放。年满16岁可免费参加，资金来自捐款。本条写于开奖之前，因此没有中奖者信息。",
+            "hi": "ड्रॉ 14:00 UTC पर YouTube पर लाइव होना तय है। इनाम बिना शर्त €9,600 नकद है, जो विजेता के देश के हिसाब से एक से पाँच साल में मिलता है। 16 साल से ऊपर कोई भी मुफ़्त में भाग ले सकता है; पैसा दान से आता है। यह ख़बर ड्रॉ से पहले लिखी गई, इसलिए विजेता का नाम नहीं है।",
+            "es": "El sorteo está previsto para las 14:00 UTC, en directo por YouTube. El premio son 9.600 € en efectivo sin condiciones, pagados en uno a cinco años según el país. Se participa gratis desde los 16 años y el dinero viene de donaciones. Esta nota se escribió antes del sorteo, así que no nombra a nadie.",
+            "de": "Die Ziehung ist für 14:00 UTC angesetzt, live auf YouTube. Der Preis sind 9.600 € in bar ohne Bedingungen, je nach Land über ein bis fünf Jahre ausgezahlt. Teilnehmen kann man kostenlos ab 16, das Geld stammt aus Spenden. Die Meldung entstand vor der Ziehung und nennt daher niemanden.",
+            "ar": "السحب مقرر الساعة 14:00 بالتوقيت العالمي مباشرة على YouTube. الجائزة €9,600 نقدًا دون شروط، تُدفع على سنة إلى خمس سنوات بحسب بلد الفائز. المشاركة مجانية من عمر 16 عامًا والمال من التبرعات. كُتب هذا الخبر قبل السحب، ولذلك لا يذكر فائزًا."
+          }
+        },
+        {
+          "id": "it-campo-largo-minimum-income",
+          "date": "2026-12-23",
+          "region": "it",
+          "regionName": "Italy",
+          "tag": "policy",
+          "sources": [
+            {
+              "name": "Il Foglio",
+              "url": "https://www.ilfoglio.it/en/politics/2026/12/23/news/torna-il-reddito-di-cittadinanza-ma-non-si-chiamera-cosi-il-programma-del-campo-largo-sul-lavoro--417594"
+            },
+            {
+              "name": "BIEN",
+              "url": "https://basicincome.org/news/2026/12/italys-guaranteed-minimum-income-is-back-on-the-political-agenda/"
+            }
+          ],
+          "pageUrl": "https://neteru-nyukin.eltociear.workers.dev/news/#n-it-campo-largo-minimum-income",
+          "timeline": [],
+          "essays": [],
+          "titles": {
+            "en": "Italy’s opposition alliance proposes a guaranteed minimum income for households in poverty",
+            "ja": "イタリアの野党連合、貧困世帯向けの「最低所得保障」を提案",
+            "zh": "意大利反对派联盟提出面向贫困家庭的“保障性最低收入”",
+            "hi": "इटली के विपक्षी गठबंधन ने ग़रीब परिवारों के लिए गारंटीशुदा न्यूनतम आय का प्रस्ताव रखा",
+            "es": "La alianza opositora italiana propone una renta mínima garantizada para hogares pobres",
+            "de": "Italiens Oppositionsbündnis schlägt garantiertes Mindesteinkommen für arme Haushalte vor",
+            "ar": "تحالف المعارضة الإيطالي يقترح حدًا أدنى مضمونًا للدخل للأسر الفقيرة"
+          },
+          "summaries": {
+            "en": "The “campo largo” program, published by Il Foglio on 23 December, would restore financial support for all households living in poverty. Recipients would have to take part in agreed social or work plans. The published text gives no amount. It is a proposal, and it is not a basic income: it depends on need and has conditions.",
+            "ja": "「カンポ・ラルゴ」の政策案をイル・フォリオ紙が12月23日に掲載しました。貧困状態にあるすべての世帯への支給を復活させ、受け取る人には福祉や就労の取り組みへの参加を求めます。掲載文に金額はありません。提案の段階で、対象と条件があるため、ベーシックインカムではありません。",
+            "zh": "《页报》12月23日刊登了“宽阔阵营”的纲领，拟恢复对所有贫困家庭的现金支持，领取者须参加约定的社会或就业计划。公布的文本没有写明金额。这只是提案，而且以贫困为条件并附带义务，因此不是基本收入。",
+            "hi": "इल फ़ॉल्यो ने 23 दिसंबर को “कैम्पो लार्गो” का कार्यक्रम छापा। इसमें ग़रीबी में रह रहे सभी परिवारों की आर्थिक मदद बहाल करने की बात है; पाने वालों को तय सामाजिक या रोज़गार योजना में भाग लेना होगा। छपे पाठ में रक़म नहीं है। यह प्रस्ताव है और ज़रूरत व शर्तों पर टिका है, इसलिए बेसिक इनकम नहीं।",
+            "es": "El programa del «campo largo», publicado por Il Foglio el 23 de diciembre, recuperaría la ayuda económica para todos los hogares en situación de pobreza. Quien la reciba tendría que participar en planes sociales o laborales acordados. El texto no da cantidades. Es una propuesta y no una renta básica: depende de la necesidad y tiene condiciones.",
+            "de": "Das Programm des „campo largo“, am 23. Dezember von Il Foglio veröffentlicht, will die Geldleistung für alle Haushalte in Armut wieder einführen. Empfänger müssten an vereinbarten Sozial- oder Arbeitsplänen teilnehmen. Eine Höhe nennt der Text nicht. Es ist ein Vorschlag und kein Grundeinkommen, denn es hängt vom Bedarf ab und hat Bedingungen.",
+            "ar": "نشرت صحيفة Il Foglio في 23 ديسمبر برنامج تحالف campo largo، وهو يعيد الدعم المالي لكل الأسر التي تعيش في فقر، على أن يشارك المستفيدون في خطط اجتماعية أو مهنية متفق عليها. لا يذكر النص المنشور مبلغًا. هذا اقتراح وليس دخلًا أساسيًا، لأنه مشروط بالحاجة وبالتزامات."
+          }
+        },
+        {
+          "id": "us-spacex-shares-deposited",
+          "date": "2026-12-21",
+          "region": "us",
+          "regionName": "United States",
+          "tag": "ai",
+          "sources": [
+            {
+              "name": "US Treasury / trumpaccounts.gov",
+              "url": "https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/"
+            }
+          ],
+          "pageUrl": "https://neteru-nyukin.eltociear.workers.dev/news/#n-us-spacex-shares-deposited",
+          "timeline": [],
+          "essays": [
+            {
+              "id": "spacex-shares-trump-accounts",
+              "url": "https://neteru-nyukin.eltociear.workers.dev/essays/spacex-shares-trump-accounts/"
+            }
+          ],
+          "titles": {
+            "en": "Two SpaceX shares go into more than 9 million US children’s accounts",
+            "ja": "米国の子どもの口座900万あまりに、SpaceX株が2株ずつ入金",
+            "zh": "美国900多万个儿童账户各收到2股SpaceX股票",
+            "hi": "अमेरिका में 90 लाख से ज़्यादा बच्चों के खातों में SpaceX के दो-दो शेयर",
+            "es": "Dos acciones de SpaceX entran en más de 9 millones de cuentas infantiles de EE. UU.",
+            "de": "Je zwei SpaceX-Aktien auf über 9 Millionen Kinderkonten in den USA",
+            "ar": "سهمان من SpaceX في أكثر من 9 ملايين حساب لأطفال أمريكيين"
+          },
+          "summaries": {
+            "en": "On 21 December each claimed Trump Account received one share from SpaceX and one from Elon Musk, worth $303.54 together at that day’s close. More than 70 million accounts exist and about 9 million had been claimed. Children born by the end of 2026 can still get the shares if their account is claimed by December 2028.",
+            "ja": "12月21日、手続き済みの「トランプ口座」に、SpaceXとイーロン・マスク氏から1株ずつ入りました。その日の終値で計303.54ドルです。口座は7,000万以上あり、手続き済みは約900万。2026年末までに生まれた子どもは、2028年12月までに手続きすれば受け取れます。",
+            "zh": "12月21日，每个已认领的“特朗普账户”收到SpaceX和埃隆·马斯克各赠送的1股，按当天收盘价合计303.54美元。账户超过7000万个，已认领约900万个。2026年底前出生的孩子，只要账户在2028年12月前认领，仍可获得。",
+            "hi": "21 दिसंबर को हर क्लेम किए गए ट्रम्प अकाउंट में एक शेयर SpaceX से और एक एलन मस्क से आया; उस दिन के बंद भाव पर कुल $303.54। 7 करोड़ से ज़्यादा खाते हैं और लगभग 90 लाख क्लेम हुए थे। 2026 के अंत तक जन्मे बच्चों को दिसंबर 2028 तक क्लेम करने पर शेयर मिल सकते हैं।",
+            "es": "El 21 de diciembre cada cuenta Trump reclamada recibió una acción de SpaceX y otra de Elon Musk, 303,54 dólares en total al cierre de ese día. Hay más de 70 millones de cuentas y se habían reclamado unos 9 millones. Los nacidos hasta el final de 2026 aún pueden recibirlas si la cuenta se reclama hasta diciembre de 2028.",
+            "de": "Am 21. Dezember erhielt jeder beanspruchte Trump Account eine Aktie von SpaceX und eine von Elon Musk, zum Schlusskurs zusammen 303,54 Dollar. Es gibt über 70 Millionen Konten, beansprucht waren rund 9 Millionen. Bis Ende 2026 geborene Kinder können die Aktien noch bekommen, wenn ihr Konto bis Dezember 2028 beansprucht wird.",
+            "ar": "في 21 ديسمبر تلقى كل «حساب ترامب» جرت المطالبة به سهمًا من SpaceX وآخر من إيلون ماسك، بقيمة $303.54 معًا بسعر إغلاق ذلك اليوم. يوجد أكثر من 70 مليون حساب وجرت المطالبة بنحو 9 ملايين. ويمكن للمولودين حتى نهاية 2026 الحصول على الأسهم إذا جرت المطالبة بحساباتهم بحلول ديسمبر 2028."
+          }
+        },
         {
           "id": "uk-ubi-health-modelling-study",
           "date": "2026-12-18",
@@ -307,8 +430,47 @@
     },
     {
       "weekOf": "2026-12-07",
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "items": [
+        {
+          "id": "us-musk-universal-epic-income",
+          "date": "2026-12-09",
+          "region": "us",
+          "regionName": "United States",
+          "tag": "ai",
+          "sources": [
+            {
+              "name": "Fortune",
+              "url": "https://fortune.com/2026/12/09/elon-musk-universal-epic-income-ubi-5-to-10-years/"
+            }
+          ],
+          "pageUrl": "https://neteru-nyukin.eltociear.workers.dev/news/#n-us-musk-universal-epic-income",
+          "timeline": [],
+          "essays": [
+            {
+              "id": "universal-high-income",
+              "url": "https://neteru-nyukin.eltociear.workers.dev/essays/universal-high-income/"
+            }
+          ],
+          "titles": {
+            "en": "Musk now calls it “universal epic income” and says five to ten years",
+            "ja": "マスク氏、今度は「ユニバーサル・エピック・インカム」。5年から長くて10年と予測",
+            "zh": "马斯克改称“全民史诗级收入”，预测5年至最多10年",
+            "hi": "मस्क अब इसे “यूनिवर्सल एपिक इनकम” कहते हैं, अनुमान पाँच से दस साल",
+            "es": "Musk habla ahora de una «renta épica universal» en cinco a diez años",
+            "de": "Musk spricht nun vom „universellen epischen Einkommen“ in fünf bis zehn Jahren",
+            "ar": "ماسك يسميه الآن «الدخل الملحمي الشامل» ويتوقعه خلال خمس إلى عشر سنوات"
+          },
+          "summaries": {
+            "en": "On The Tim Pool Show, Fortune reported on 9 December, Elon Musk gave a new name to the “universal high income” and put it somewhere between five and at most ten years away. Musk did not explain how people would receive the money or who would pay. It is a prediction, not a plan.",
+            "ja": "フォーチュンの12月9日の記事によると、イーロン・マスク氏は番組「ティム・プール・ショー」で「ユニバーサルハイインカム」を新しい名前で呼び、5年から長くて10年で来ると話しました。お金がどう届くのか、だれが払うのかは説明していません。予測であり、計画ではありません。",
+            "zh": "据《财富》12月9日报道，埃隆·马斯克在《蒂姆·普尔秀》节目中给“全民高收入”换了新名字，并说大约需要5年，最多10年。没有说明人们如何拿到钱、由谁出钱。这是预测，不是计划。",
+            "hi": "फ़ॉर्च्यून की 9 दिसंबर की रिपोर्ट के अनुसार, एलन मस्क ने द टिम पूल शो में “यूनिवर्सल हाई इनकम” को नया नाम दिया और कहा कि यह पाँच से ज़्यादा से ज़्यादा दस साल दूर है। पैसा लोगों तक कैसे पहुँचेगा या कौन देगा, यह नहीं बताया। यह अनुमान है, योजना नहीं।",
+            "es": "Según Fortune (9 de diciembre), Elon Musk rebautizó en The Tim Pool Show la «renta alta universal» y la situó a entre cinco y, como mucho, diez años. No explicó cómo llegaría el dinero a la gente ni quién pagaría. Es una predicción, no un plan.",
+            "de": "Wie Fortune am 9. Dezember berichtete, gab Elon Musk dem „universellen hohen Einkommen“ in der Tim Pool Show einen neuen Namen und sah es in fünf bis höchstens zehn Jahren. Wie das Geld zu den Menschen käme und wer zahlt, blieb offen. Es ist eine Vorhersage, kein Plan.",
+            "ar": "ذكرت مجلة Fortune في 9 ديسمبر أن إيلون ماسك أطلق في برنامج The Tim Pool Show اسمًا جديدًا على «الدخل المرتفع الشامل»، وقدّر أنه سيأتي خلال خمس إلى عشر سنوات على الأكثر. ولم يوضح كيف سيصل المال إلى الناس ولا من سيدفع. إنه توقع لا خطة."
+          }
+        },
         {
           "id": "kr-rural-2027-19-counties-selected",
           "date": "2026-12-03",
@@ -993,13 +1155,13 @@
             "ar": "ماسك يتعهد بسهم من SpaceX لكل طفل في الولايات المتحدة"
           },
           "summaries": {
-            "en": "After Anthropic’s announcement, Elon Musk said he would give a SpaceX share to every American child next year, about $10.7 billion in total at the latest closing price. He has not said who qualifies or how the shares would be delivered.",
-            "ja": "Anthropicの発表を受け、イーロン・マスク氏は来年、米国のすべての子どもにSpaceX株を1株ずつ贈ると述べました。直近の終値で合計約107億ドルです。対象となる子どもの範囲や受け渡しの方法は明らかにしていません。",
-            "zh": "在 Anthropic 宣布之后，埃隆·马斯克表示明年将向每个美国孩子赠送一股 SpaceX 股票，按最近收盘价合计约107亿美元。他尚未说明哪些孩子符合条件、股票如何交付。",
-            "hi": "Anthropic की घोषणा के बाद एलन मस्क ने कहा कि वे अगले साल हर अमेरिकी बच्चे को SpaceX का एक शेयर देंगे, जो पिछले क्लोज़िंग भाव पर कुल लगभग $10.7 अरब है। उन्होंने यह नहीं बताया कि कौन पात्र होगा या शेयर कैसे दिए जाएँगे।",
-            "es": "Tras el anuncio de Anthropic, Elon Musk dijo que el año próximo dará una acción de SpaceX a cada niño estadounidense, unos 10.700 millones de dólares en total al último precio de cierre. No ha dicho quién tendría derecho ni cómo se entregarían las acciones.",
-            "de": "Nach der Ankündigung von Anthropic sagte Elon Musk, er werde im nächsten Jahr jedem amerikanischen Kind eine SpaceX-Aktie schenken, zum letzten Schlusskurs insgesamt rund 10,7 Milliarden Dollar. Wer berechtigt ist und wie die Aktien übergeben werden, hat er nicht gesagt.",
-            "ar": "بعد إعلان Anthropic، قال إيلون ماسك إنه سيمنح كل طفل أمريكي سهمًا من SpaceX العام المقبل، بقيمة إجمالية تقارب $10.7 مليار بسعر الإغلاق الأخير. ولم يحدد من يستحقه ولا كيف ستُسلَّم الأسهم."
+            "en": "After Anthropic’s announcement, Elon Musk said he would give a SpaceX share to every American child next year, about $10.7 billion in total at the latest closing price. He has not said who qualifies or how the shares would be delivered. Update, 27 December: two shares reached more than 9 million accounts on 21 December.",
+            "ja": "Anthropicの発表を受け、イーロン・マスク氏は来年、米国のすべての子どもにSpaceX株を1株ずつ贈ると述べました。直近の終値で合計約107億ドルです。対象となる子どもの範囲や受け渡しの方法は明らかにしていません。【12月27日追記】12月21日に、900万あまりの口座へ2株ずつ届きました。",
+            "zh": "在 Anthropic 宣布之后，埃隆·马斯克表示明年将向每个美国孩子赠送一股 SpaceX 股票，按最近收盘价合计约107亿美元。他尚未说明哪些孩子符合条件、股票如何交付。（12月27日更新：12月21日，900多万个账户各收到2股。）",
+            "hi": "Anthropic की घोषणा के बाद एलन मस्क ने कहा कि वे अगले साल हर अमेरिकी बच्चे को SpaceX का एक शेयर देंगे, जो पिछले क्लोज़िंग भाव पर कुल लगभग $10.7 अरब है। उन्होंने यह नहीं बताया कि कौन पात्र होगा या शेयर कैसे दिए जाएँगे। अपडेट, 27 दिसंबर: 21 दिसंबर को 90 लाख से ज़्यादा खातों में दो-दो शेयर पहुँचे।",
+            "es": "Tras el anuncio de Anthropic, Elon Musk dijo que el año próximo dará una acción de SpaceX a cada niño estadounidense, unos 10.700 millones de dólares en total al último precio de cierre. No ha dicho quién tendría derecho ni cómo se entregarían las acciones. Actualización del 27 de diciembre: el día 21 llegaron dos acciones a más de 9 millones de cuentas.",
+            "de": "Nach der Ankündigung von Anthropic sagte Elon Musk, er werde im nächsten Jahr jedem amerikanischen Kind eine SpaceX-Aktie schenken, zum letzten Schlusskurs insgesamt rund 10,7 Milliarden Dollar. Wer berechtigt ist und wie die Aktien übergeben werden, hat er nicht gesagt. Nachtrag vom 27. Dezember: Am 21. Dezember kamen je zwei Aktien auf über 9 Millionen Konten.",
+            "ar": "بعد إعلان Anthropic، قال إيلون ماسك إنه سيمنح كل طفل أمريكي سهمًا من SpaceX العام المقبل، بقيمة إجمالية تقارب $10.7 مليار بسعر الإغلاق الأخير. ولم يحدد من يستحقه ولا كيف ستُسلَّم الأسهم. تحديث 27 ديسمبر: وصل سهمان إلى أكثر من 9 ملايين حساب في 21 ديسمبر."
           }
         },
         {

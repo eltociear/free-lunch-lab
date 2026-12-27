@@ -5,8 +5,32 @@
     <link>https://neteru-nyukin.eltociear.workers.dev/de/news/</link>
     <description>Wöchentlicher, von Hand geprüfter Überblick über Meldungen zu Grundeinkommen, garantiertem Einkommen und Geldtransfers weltweit, mit Quellen.</description>
     <language>de</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://neteru-nyukin.eltociear.workers.dev/de/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>UBI4ALL setzt die 11. Grundeinkommens-Verlosung für den 27. Dezember an</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/de/news/#n-ubi4all-11th-raffle</link>
+      <guid isPermaLink="false">bi-news-ubi4all-11th-raffle</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Sonstiges</category>
+      <description>Die Ziehung ist für 14:00 UTC angesetzt, live auf YouTube. Der Preis sind 9.600 € in bar ohne Bedingungen, je nach Land über ein bis fünf Jahre ausgezahlt. Teilnehmen kann man kostenlos ab 16, das Geld stammt aus Spenden. Die Meldung entstand vor der Ziehung und nennt daher niemanden. Quelle: UBI4ALL https://www.ubi4all.org/, BIEN https://basicincome.org/news/2026/12/e9600-in-unconditional-income-ubi4all-announces-its-11th-basic-income-raffle/</description>
+    </item>
+    <item>
+      <title>Italiens Oppositionsbündnis schlägt garantiertes Mindesteinkommen für arme Haushalte vor</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/de/news/#n-it-campo-largo-minimum-income</link>
+      <guid isPermaLink="false">bi-news-it-campo-largo-minimum-income</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Politik</category>
+      <description>Das Programm des „campo largo“, am 23. Dezember von Il Foglio veröffentlicht, will die Geldleistung für alle Haushalte in Armut wieder einführen. Empfänger müssten an vereinbarten Sozial- oder Arbeitsplänen teilnehmen. Eine Höhe nennt der Text nicht. Es ist ein Vorschlag und kein Grundeinkommen, denn es hängt vom Bedarf ab und hat Bedingungen. Quelle: Il Foglio https://www.ilfoglio.it/en/politics/2026/12/23/news/torna-il-reddito-di-cittadinanza-ma-non-si-chiamera-cosi-il-programma-del-campo-largo-sul-lavoro--417594, BIEN https://basicincome.org/news/2026/12/italys-guaranteed-minimum-income-is-back-on-the-political-agenda/</description>
+    </item>
+    <item>
+      <title>Je zwei SpaceX-Aktien auf über 9 Millionen Kinderkonten in den USA</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/de/news/#n-us-spacex-shares-deposited</link>
+      <guid isPermaLink="false">bi-news-us-spacex-shares-deposited</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <category>KI und Finanzierung</category>
+      <description>Am 21. Dezember erhielt jeder beanspruchte Trump Account eine Aktie von SpaceX und eine von Elon Musk, zum Schlusskurs zusammen 303,54 Dollar. Es gibt über 70 Millionen Konten, beansprucht waren rund 9 Millionen. Bis Ende 2026 geborene Kinder können die Aktien noch bekommen, wenn ihr Konto bis Dezember 2028 beansprucht wird. Quelle: US Treasury / trumpaccounts.gov https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/, CNBC https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html, CBS News https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/</description>
+    </item>
     <item>
       <title>Britisches Modell: 96 £ Grundeinkommen pro Woche könnten 215.000 Gesundheitsprobleme im Jahr verhindern oder verzögern</title>
       <link>https://neteru-nyukin.eltociear.workers.dev/de/news/#n-uk-ubi-health-modelling-study</link>
@@ -62,6 +86,14 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
       <category>Forschung</category>
       <description>Ein Bericht des Urban Institute vom 4. Dezember zu sieben kalifornischen Pilotprojekten für junge Menschen nach der Pflegefamilie und Schwangere stützt sich auf Interviews und Fokusgruppen. Die Teilnehmenden schilderten einen unkomplizierten Zugang, verlässliche Monatszahlungen, weniger Stress und mehr Wohnsicherheit. Es ist eine Umsetzungsstudie, keine Wirkungsmessung. Quelle: Urban Institute https://www.urban.org/research/publication/implementation-findings-californias-guaranteed-income-pilot-program</description>
+    </item>
+    <item>
+      <title>Musk spricht nun vom „universellen epischen Einkommen“ in fünf bis zehn Jahren</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/de/news/#n-us-musk-universal-epic-income</link>
+      <guid isPermaLink="false">bi-news-us-musk-universal-epic-income</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>KI und Finanzierung</category>
+      <description>Wie Fortune am 9. Dezember berichtete, gab Elon Musk dem „universellen hohen Einkommen“ in der Tim Pool Show einen neuen Namen und sah es in fünf bis höchstens zehn Jahren. Wie das Geld zu den Menschen käme und wer zahlt, blieb offen. Es ist eine Vorhersage, kein Plan. Quelle: Fortune https://fortune.com/2026/12/09/elon-musk-universal-epic-income-ubi-5-to-10-years/</description>
     </item>
     <item>
       <title>Südkorea wählt 19 neue Landkreise für das ländliche Grundeinkommen aus, 2027 sind es 36</title>
@@ -189,7 +221,7 @@
       <guid isPermaLink="false">bi-news-us-musk-spacex-shares</guid>
       <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
       <category>KI und Finanzierung</category>
-      <description>Nach der Ankündigung von Anthropic sagte Elon Musk, er werde im nächsten Jahr jedem amerikanischen Kind eine SpaceX-Aktie schenken, zum letzten Schlusskurs insgesamt rund 10,7 Milliarden Dollar. Wer berechtigt ist und wie die Aktien übergeben werden, hat er nicht gesagt. Quelle: Al Jazeera https://www.aljazeera.com/news/2026/10/21/musk-pledges-10bn-in-spacex-shares-for-us-children-who-really-gains</description>
+      <description>Nach der Ankündigung von Anthropic sagte Elon Musk, er werde im nächsten Jahr jedem amerikanischen Kind eine SpaceX-Aktie schenken, zum letzten Schlusskurs insgesamt rund 10,7 Milliarden Dollar. Wer berechtigt ist und wie die Aktien übergeben werden, hat er nicht gesagt. Nachtrag vom 27. Dezember: Am 21. Dezember kamen je zwei Aktien auf über 9 Millionen Konten. Quelle: Al Jazeera https://www.aljazeera.com/news/2026/10/21/musk-pledges-10bn-in-spacex-shares-for-us-children-who-really-gains</description>
     </item>
     <item>
       <title>Anthropic bringt 5 % seiner Aktien in einen Gemeinwohlfonds ein</title>

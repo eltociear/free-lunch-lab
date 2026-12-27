@@ -5,8 +5,32 @@
     <link>https://neteru-nyukin.eltociear.workers.dev/zh/news/</link>
     <description>每周汇总全球基本收入、保障收入和现金转移的新闻：试点、政策、研究以及 AI 与资金的动向。每条新闻都经人工核实来源，用我们自己的话概括，并附上原文链接，方便查证。</description>
     <language>zh-Hans</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://neteru-nyukin.eltociear.workers.dev/zh/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>UBI4ALL定于12月27日举行第11次基本收入抽奖</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/news/#n-ubi4all-11th-raffle</link>
+      <guid isPermaLink="false">bi-news-ubi4all-11th-raffle</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <category>其他</category>
+      <description>抽奖定于协调世界时14:00在YouTube直播。奖金为9600欧元无条件现金，按中奖者所在国家分1至5年发放。年满16岁可免费参加，资金来自捐款。本条写于开奖之前，因此没有中奖者信息。 来源: UBI4ALL https://www.ubi4all.org/, BIEN https://basicincome.org/news/2026/12/e9600-in-unconditional-income-ubi4all-announces-its-11th-basic-income-raffle/</description>
+    </item>
+    <item>
+      <title>意大利反对派联盟提出面向贫困家庭的“保障性最低收入”</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/news/#n-it-campo-largo-minimum-income</link>
+      <guid isPermaLink="false">bi-news-it-campo-largo-minimum-income</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>政策</category>
+      <description>《页报》12月23日刊登了“宽阔阵营”的纲领，拟恢复对所有贫困家庭的现金支持，领取者须参加约定的社会或就业计划。公布的文本没有写明金额。这只是提案，而且以贫困为条件并附带义务，因此不是基本收入。 来源: Il Foglio https://www.ilfoglio.it/en/politics/2026/12/23/news/torna-il-reddito-di-cittadinanza-ma-non-si-chiamera-cosi-il-programma-del-campo-largo-sul-lavoro--417594, BIEN https://basicincome.org/news/2026/12/italys-guaranteed-minimum-income-is-back-on-the-political-agenda/</description>
+    </item>
+    <item>
+      <title>美国900多万个儿童账户各收到2股SpaceX股票</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/news/#n-us-spacex-shares-deposited</link>
+      <guid isPermaLink="false">bi-news-us-spacex-shares-deposited</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与资金</category>
+      <description>12月21日，每个已认领的“特朗普账户”收到SpaceX和埃隆·马斯克各赠送的1股，按当天收盘价合计303.54美元。账户超过7000万个，已认领约900万个。2026年底前出生的孩子，只要账户在2028年12月前认领，仍可获得。 来源: US Treasury / trumpaccounts.gov https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/, CNBC https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html, CBS News https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/</description>
+    </item>
     <item>
       <title>英国模型估算：每周96英镑的基本收入每年或可预防或推迟21.5万例健康问题</title>
       <link>https://neteru-nyukin.eltociear.workers.dev/zh/news/#n-uk-ubi-health-modelling-study</link>
@@ -62,6 +86,14 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
       <category>研究</category>
       <description>城市研究所12月4日发布报告，基于访谈和焦点小组，研究加州七个面向离开寄养体系青年和孕妇的试点。参与者提到申请负担小、每月发放可靠，并感到压力减轻、住房更稳定。这是实施情况研究，不是效果测算。 来源: Urban Institute https://www.urban.org/research/publication/implementation-findings-californias-guaranteed-income-pilot-program</description>
+    </item>
+    <item>
+      <title>马斯克改称“全民史诗级收入”，预测5年至最多10年</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/news/#n-us-musk-universal-epic-income</link>
+      <guid isPermaLink="false">bi-news-us-musk-universal-epic-income</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与资金</category>
+      <description>据《财富》12月9日报道，埃隆·马斯克在《蒂姆·普尔秀》节目中给“全民高收入”换了新名字，并说大约需要5年，最多10年。没有说明人们如何拿到钱、由谁出钱。这是预测，不是计划。 来源: Fortune https://fortune.com/2026/12/09/elon-musk-universal-epic-income-ubi-5-to-10-years/</description>
     </item>
     <item>
       <title>韩国公布农渔村基本收入2027年新增19个郡，试点扩至36个郡</title>
@@ -189,7 +221,7 @@
       <guid isPermaLink="false">bi-news-us-musk-spacex-shares</guid>
       <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
       <category>AI 与资金</category>
-      <description>在 Anthropic 宣布之后，埃隆·马斯克表示明年将向每个美国孩子赠送一股 SpaceX 股票，按最近收盘价合计约107亿美元。他尚未说明哪些孩子符合条件、股票如何交付。 来源: Al Jazeera https://www.aljazeera.com/news/2026/10/21/musk-pledges-10bn-in-spacex-shares-for-us-children-who-really-gains</description>
+      <description>在 Anthropic 宣布之后，埃隆·马斯克表示明年将向每个美国孩子赠送一股 SpaceX 股票，按最近收盘价合计约107亿美元。他尚未说明哪些孩子符合条件、股票如何交付。（12月27日更新：12月21日，900多万个账户各收到2股。） 来源: Al Jazeera https://www.aljazeera.com/news/2026/10/21/musk-pledges-10bn-in-spacex-shares-for-us-children-who-really-gains</description>
     </item>
     <item>
       <title>Anthropic 将5%股份投入公益基金</title>

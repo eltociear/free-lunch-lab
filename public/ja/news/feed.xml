@@ -5,8 +5,32 @@
     <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/</link>
     <description>世界のベーシックインカム、保障所得、現金給付のニュースを毎週まとめています。実験、政策、研究、AIと財源の動きを、出典を確かめたうえで自分たちの言葉で要約し、元の記事へのリンクを添えています。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://neteru-nyukin.eltociear.workers.dev/ja/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>UBI4ALL、第11回ベーシックインカム抽選を12月27日に予定</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/#n-ubi4all-11th-raffle</link>
+      <guid isPermaLink="false">bi-news-ubi4all-11th-raffle</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <category>その他</category>
+      <description>抽選は日本時間の午後11時から、YouTubeで生中継の予定です。賞金は条件のない現金9,600ユーロで、当選者の国によって1〜5年に分けて払われます。16歳以上なら無料で参加でき、お金は寄付です。この記事は抽選の前に書いたので、当選者は載せていません。 出典: UBI4ALL https://www.ubi4all.org/, BIEN https://basicincome.org/news/2026/12/e9600-in-unconditional-income-ubi4all-announces-its-11th-basic-income-raffle/</description>
+    </item>
+    <item>
+      <title>イタリアの野党連合、貧困世帯向けの「最低所得保障」を提案</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/#n-it-campo-largo-minimum-income</link>
+      <guid isPermaLink="false">bi-news-it-campo-largo-minimum-income</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>政策</category>
+      <description>「カンポ・ラルゴ」の政策案をイル・フォリオ紙が12月23日に掲載しました。貧困状態にあるすべての世帯への支給を復活させ、受け取る人には福祉や就労の取り組みへの参加を求めます。掲載文に金額はありません。提案の段階で、対象と条件があるため、ベーシックインカムではありません。 出典: Il Foglio https://www.ilfoglio.it/en/politics/2026/12/23/news/torna-il-reddito-di-cittadinanza-ma-non-si-chiamera-cosi-il-programma-del-campo-largo-sul-lavoro--417594, BIEN https://basicincome.org/news/2026/12/italys-guaranteed-minimum-income-is-back-on-the-political-agenda/</description>
+    </item>
+    <item>
+      <title>米国の子どもの口座900万あまりに、SpaceX株が2株ずつ入金</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/#n-us-spacex-shares-deposited</link>
+      <guid isPermaLink="false">bi-news-us-spacex-shares-deposited</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AIと財源</category>
+      <description>12月21日、手続き済みの「トランプ口座」に、SpaceXとイーロン・マスク氏から1株ずつ入りました。その日の終値で計303.54ドルです。口座は7,000万以上あり、手続き済みは約900万。2026年末までに生まれた子どもは、2028年12月までに手続きすれば受け取れます。 出典: US Treasury / trumpaccounts.gov https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/, CNBC https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html, CBS News https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/</description>
+    </item>
     <item>
       <title>英国の試算：週96ポンドの基本所得で、年21.5万件の健康問題を防ぐか遅らせる可能性</title>
       <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/#n-uk-ubi-health-modelling-study</link>
@@ -62,6 +86,14 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
       <category>研究</category>
       <description>アーバン研究所は12月4日、里親制度を離れる若者と妊婦を対象にしたカリフォルニア州の7つのパイロットの報告書を公表しました。面接とフォーカスグループに基づき、参加者は負担の少ない申請と確実な毎月の給付、ストレス減少や住居の安定を挙げています。成果の測定ではなく実施面の調査です。 出典: Urban Institute https://www.urban.org/research/publication/implementation-findings-californias-guaranteed-income-pilot-program</description>
+    </item>
+    <item>
+      <title>マスク氏、今度は「ユニバーサル・エピック・インカム」。5年から長くて10年と予測</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/#n-us-musk-universal-epic-income</link>
+      <guid isPermaLink="false">bi-news-us-musk-universal-epic-income</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AIと財源</category>
+      <description>フォーチュンの12月9日の記事によると、イーロン・マスク氏は番組「ティム・プール・ショー」で「ユニバーサルハイインカム」を新しい名前で呼び、5年から長くて10年で来ると話しました。お金がどう届くのか、だれが払うのかは説明していません。予測であり、計画ではありません。 出典: Fortune https://fortune.com/2026/12/09/elon-musk-universal-epic-income-ubi-5-to-10-years/</description>
     </item>
     <item>
       <title>韓国、農漁村基本所得の2027年新規対象に19郡を選定、計36郡へ</title>
@@ -189,7 +221,7 @@
       <guid isPermaLink="false">bi-news-us-musk-spacex-shares</guid>
       <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
       <category>AIと財源</category>
-      <description>Anthropicの発表を受け、イーロン・マスク氏は来年、米国のすべての子どもにSpaceX株を1株ずつ贈ると述べました。直近の終値で合計約107億ドルです。対象となる子どもの範囲や受け渡しの方法は明らかにしていません。 出典: Al Jazeera https://www.aljazeera.com/news/2026/10/21/musk-pledges-10bn-in-spacex-shares-for-us-children-who-really-gains</description>
+      <description>Anthropicの発表を受け、イーロン・マスク氏は来年、米国のすべての子どもにSpaceX株を1株ずつ贈ると述べました。直近の終値で合計約107億ドルです。対象となる子どもの範囲や受け渡しの方法は明らかにしていません。【12月27日追記】12月21日に、900万あまりの口座へ2株ずつ届きました。 出典: Al Jazeera https://www.aljazeera.com/news/2026/10/21/musk-pledges-10bn-in-spacex-shares-for-us-children-who-really-gains</description>
     </item>
     <item>
       <title>Anthropic、株式の5%を公益ファンドに拠出すると発表</title>

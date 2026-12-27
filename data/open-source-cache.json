@@ -1,5 +1,5 @@
 {
-  "fetchedOn": "2026-12-25",
+  "fetchedOn": "2026-12-27",
   "repos": {
     "git.duniter.org:clients/cesium-grp/cesium": {
       "stars": 8,
@@ -149,15 +149,15 @@
       "language": "Jupyter Notebook"
     },
     "github.com:PolicyEngine/policyengine-uk": {
-      "stars": 55,
-      "lastCommit": "2026-12-25",
+      "stars": 56,
+      "lastCommit": "2026-12-27",
       "archived": false,
       "license": "AGPL-3.0",
       "language": "Python"
     },
     "github.com:PolicyEngine/policyengine-us": {
       "stars": 188,
-      "lastCommit": "2026-12-25",
+      "lastCommit": "2026-12-27",
       "archived": false,
       "license": "AGPL-3.0",
       "language": "Python"
@@ -311,7 +311,7 @@
     },
     "github.com:socialincome-san/public": {
       "stars": 170,
-      "lastCommit": "2026-12-24",
+      "lastCommit": "2026-12-26",
       "archived": false,
       "license": null,
       "language": "TypeScript"

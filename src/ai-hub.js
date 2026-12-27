@@ -69,4 +69,4 @@ ar: { short: 'الذكاء الاصطناعي والدخل الأساسي', eb: 
 };
 const iso = s => s.replace(/<</g, '\u2066').replace(/>>/g, '\u2069');
 const deep = o => typeof o === 'string' ? iso(o) : Array.isArray(o) ? o.map(deep) : Object.fromEntries(Object.entries(o).map(([k, v]) => [k, deep(v)]));
-module.exports = { UPDATED, SOURCES, DATES, TEXT: { ...X, ar: deep(X.ar) }, NEXT: ['ai', 'altman-trillion-ai-tokens', 'ai-company-profits-per-person', 'ai-unemployment-basic-income', 'generative-ai-jobs-basic-income', 'universal-high-income'] };
+module.exports = { UPDATED, SOURCES, DATES, TEXT: { ...X, ar: deep(X.ar) }, NEXT: ['ai', 'spacex-shares-trump-accounts', 'cs', 'altman-trillion-ai-tokens', 'ai-company-profits-per-person', 'ai-unemployment-basic-income', 'universal-high-income'] };

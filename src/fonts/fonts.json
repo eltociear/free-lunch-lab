@@ -303,6 +303,10 @@
    {
     "file": "zen-kaku-gothic-new-400-de-4a54b7c460.woff2",
     "chars": "サチリワ"
+   },
+   {
+    "file": "zen-kaku-gothic-new-400-de-4c9de36bc3.woff2",
+    "chars": "庁融"
    }
   ],
   "de:body:700": [
@@ -401,6 +405,10 @@
    {
     "file": "zen-kaku-gothic-new-700-de-9891ca2f6d.woff2",
     "chars": "サチリワ"
+   },
+   {
+    "file": "zen-kaku-gothic-new-700-de-76fcc74db3.woff2",
+    "chars": "庁融"
    }
   ],
   "de:display": [
@@ -551,6 +559,10 @@
    {
     "file": "zen-kaku-gothic-new-400-en-4a54b7c460.woff2",
     "chars": "サチリワ"
+   },
+   {
+    "file": "zen-kaku-gothic-new-400-en-4c9de36bc3.woff2",
+    "chars": "庁融"
    }
   ],
   "en:body:700": [
@@ -649,6 +661,10 @@
    {
     "file": "zen-kaku-gothic-new-700-en-9891ca2f6d.woff2",
     "chars": "サチリワ"
+   },
+   {
+    "file": "zen-kaku-gothic-new-700-en-76fcc74db3.woff2",
+    "chars": "庁融"
    }
   ],
   "en:display": [
@@ -807,6 +823,10 @@
    {
     "file": "zen-kaku-gothic-new-400-es-4a54b7c460.woff2",
     "chars": "サチリワ"
+   },
+   {
+    "file": "zen-kaku-gothic-new-400-es-4c9de36bc3.woff2",
+    "chars": "庁融"
    }
   ],
   "es:body:700": [
@@ -921,6 +941,10 @@
    {
     "file": "zen-kaku-gothic-new-700-es-9891ca2f6d.woff2",
     "chars": "サチリワ"
+   },
+   {
+    "file": "zen-kaku-gothic-new-700-es-76fcc74db3.woff2",
+    "chars": "庁融"
    }
   ],
   "es:display": [
@@ -959,6 +983,10 @@
    {
     "file": "dela-gothic-one-400-es-4522799383.woff2",
     "chars": "£"
+   },
+   {
+    "file": "dela-gothic-one-400-es-0d102f809a.woff2",
+    "chars": "º"
    }
   ],
   "es:dot": [
@@ -1479,6 +1507,10 @@
    {
     "file": "zen-kaku-gothic-new-400-ja-9498cf7a1b.woff2",
     "chars": "九仙冷励堺塾娩宗岡幌拍昨槽浄浜温潟災炭牛狩築胎舎錠阪陽"
+   },
+   {
+    "file": "zen-kaku-gothic-new-400-ja-9ba00157ff.woff2",
+    "chars": "丹咸敞槐舒莞"
    }
   ],
   "ja:body:700": [
@@ -1809,6 +1841,10 @@
    {
     "file": "zen-kaku-gothic-new-700-ja-8a5b51ef28.woff2",
     "chars": "九仙冷励堺塾娩宗岡幌拍昨槽浄浜温潟災炭牛狩築胎舎錠阪陽"
+   },
+   {
+    "file": "zen-kaku-gothic-new-700-ja-1de345bb0c.woff2",
+    "chars": "丹咸敞槐舒莞"
    }
   ],
   "ja:display": [
@@ -2051,6 +2087,10 @@
    {
     "file": "dela-gothic-one-400-ja-e74126b298.woff2",
     "chars": "九京仙令休修備償免励医千原双古商堺塾多奨妊娩婚婦存学宿居屋岡崎常幌庭心急戸既易春札松板校横池泊浜準潟熊熱燃男症療省神空窓童習胎若蓄親貸購越転遠還阪陽静騰齢"
+   },
+   {
+    "file": "dela-gothic-one-400-ja-d4d78fdf21.woff2",
+    "chars": "判困届座批景歳背貧障"
    }
   ],
   "ja:dot": [
@@ -2535,6 +2575,10 @@
    {
     "file": "noto-sans-sc-400-zh-0f59b13f6b.woff2",
     "chars": "药"
+   },
+   {
+    "file": "noto-sans-sc-400-zh-033b3224e0.woff2",
+    "chars": "咸奉庁槐珊珍秀莞诗阔阳"
    }
   ],
   "zh:body:700": [
@@ -2893,6 +2937,10 @@
    {
     "file": "noto-sans-sc-700-zh-dbf06b8b1c.woff2",
     "chars": "药"
+   },
+   {
+    "file": "noto-sans-sc-700-zh-b285f87fd5.woff2",
+    "chars": "咸奉庁槐珊珍秀莞诗阔阳"
    }
   ],
   "zh:display": [
@@ -3135,6 +3183,10 @@
    {
     "file": "noto-sans-sc-900-zh-51cd260ce4.woff2",
     "chars": "卷玩"
+   },
+   {
+    "file": "noto-sans-sc-900-zh-9aed5b3678.woff2",
+    "chars": "史困户派盟级诗贫"
    }
   ],
   "zh:dot": [
