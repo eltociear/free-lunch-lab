@@ -2941,6 +2941,16 @@ module.exports = {
   "NEWS": [
     {
       "date": "2026-12-28",
+      "ja": "国の給付金・補助金の一覧を更新：電気・ガス代の支援は3月使用分まで続ける方針、ガソリン補助の基準価格は1月以降春先まで175円に据え置き（12月18日の首相の表明、共同通信）",
+      "en": "Updated the roundup of national benefits: power and gas support to continue to March use, and the petrol subsidy’s base price held at ¥175 from January until early spring (Prime Minister, 18 December; Kyodo News)",
+      "zh": "更新国家给付与补贴一览：电费燃气费支援将持续到3月用量，汽油补贴基准价格1月起至春季前维持175日元（首相12月18日表态，共同社）",
+      "hi": "राष्ट्रीय भुगतानों की सूची अपडेट की: बिजली-गैस मदद मार्च की खपत तक जारी रहेगी और पेट्रोल सब्सिडी की आधार क़ीमत जनवरी से वसंत की शुरुआत तक 175 येन पर रहेगी (प्रधानमंत्री, 18 दिसंबर; क्योदो न्यूज़)",
+      "es": "Actualizado el resumen de ayudas del Estado: la ayuda de luz y gas seguirá hasta el consumo de marzo y el precio base del subsidio a la gasolina se queda en 175 yenes desde enero hasta principios de primavera (primera ministra, 18 de diciembre; Kyodo)",
+      "de": "Übersicht der staatlichen Leistungen aktualisiert: Die Strom- und Gashilfe läuft bis zum Märzverbrauch weiter, der Basispreis des Benzinzuschusses bleibt von Januar bis zum Frühjahrsbeginn bei 175 Yen (Premierministerin, 18. Dezember; Kyodo)",
+      "ar": "حدّثنا ملخص الإعانات الحكومية: دعم الكهرباء والغاز سيستمر حتى استهلاك مارس، والسعر الأساسي لدعم البنزين سيبقى عند 175 ينًا من يناير حتى بداية الربيع (رئيسة الوزراء، 18 ديسمبر؛ كيودو)"
+    },
+    {
+      "date": "2026-12-28",
       "ja": "「まず入れるならこの3つ」の2つ目をPawns.appからHoneygainに変更。Pawns.appの掲載は続けています",
       "en": "The second of the “Start with these 3” is now Honeygain instead of Pawns.app. Pawns.app stays listed",
       "zh": "“先装这 3 个”的第二个由 Pawns.app 改为 Honeygain。Pawns.app 仍在列表中",
@@ -65859,7 +65869,7 @@ module.exports = {
   "JB": {
     "id": "japan-benefits-2026",
     "published": "2026-11-23",
-    "updated": "2026-12-25",
+    "updated": "2026-12-28",
     "items": [
       {
         "id": "wrp",
@@ -65876,12 +65886,12 @@ module.exports = {
       {
         "id": "energy",
         "status": "running",
-        "checked": "2026-11-26"
+        "checked": "2026-12-28"
       },
       {
         "id": "fuel",
         "status": "running",
-        "checked": "2026-12-21"
+        "checked": "2026-12-28"
       },
       {
         "id": "incometax",
@@ -65916,6 +65926,16 @@ module.exports = {
       }
     ],
     "log": [
+      {
+        "date": "2026-12-28",
+        "ja": "電気・ガス代の支援を3月使用分まで続けるという首相の表明と、ガソリン補助の基準価格を1月以降春先まで175円に据え置くという表明（いずれも12月18日、共同通信の報道）を追加し、「3月分は決まっていません」「毎月5円ずつ引き上げ」の記述を直しました。就業者負担軽減支援金などほかの項目は、12月25日以降の新しい公表を確認できなかったため、確認日はそのままです",
+        "en": "Added the Prime Minister’s statements of 18 December (Kyodo News report) that power and gas support will continue to March use and that the petrol subsidy’s base price stays at ¥175 from January until early spring, and corrected the lines saying March was undecided and that the base price rises ¥5 a month. For the Worker Burden Relief Payment and the other items no newer announcement after 25 December could be confirmed, so their checked dates are unchanged",
+        "zh": "加入首相12月18日的表态（共同社报道）：电费燃气费支援将持续到3月用量，汽油补贴的基准价格1月起至春季前维持175日元；并更正“3月尚未决定”“每月提高5日元”的表述。就业者负担减轻支援金等其他项目未能确认12月25日之后的新公布，核对日期保持不变",
+        "hi": "प्रधानमंत्री के 18 दिसंबर के बयान जोड़े (क्योदो न्यूज़ की रिपोर्ट): बिजली-गैस मदद मार्च की खपत तक जारी रहेगी और पेट्रोल सब्सिडी की आधार क़ीमत जनवरी से वसंत की शुरुआत तक 175 येन पर रहेगी; “मार्च तय नहीं” और “हर महीने 5 येन बढ़ोतरी” वाली पंक्तियाँ सुधारीं। वर्कर बर्डन रिलीफ़ पेमेंट और बाक़ी मदों में 25 दिसंबर के बाद की कोई नई घोषणा पक्की नहीं हो सकी, इसलिए उनकी जाँच की तारीख़ें वही हैं",
+        "es": "Añadidas las declaraciones de la primera ministra del 18 de diciembre (según Kyodo): la ayuda de luz y gas seguirá hasta el consumo de marzo y el precio base del subsidio a la gasolina se queda en 175 yenes desde enero hasta principios de primavera; corregidas las frases de que marzo no estaba decidido y de la subida mensual de 5 yenes. Para el pago de alivio de cargas para trabajadores y el resto no se pudo confirmar ningún anuncio posterior al 25 de diciembre, así que sus fechas de comprobación no cambian",
+        "de": "Ergänzt: die Aussagen der Premierministerin vom 18. Dezember (laut Kyodo), dass die Strom- und Gashilfe bis zum Märzverbrauch weiterläuft und der Basispreis des Benzinzuschusses von Januar bis zum Frühjahrsbeginn bei 175 Yen bleibt; die Sätze, der März sei unentschieden und der Basispreis steige monatlich um 5 Yen, wurden korrigiert. Für die Entlastungszahlung und die übrigen Punkte war keine neuere Bekanntgabe nach dem 25. Dezember bestätigt, ihre Prüfdaten bleiben unverändert",
+        "ar": "أضفنا تصريحات رئيسة الوزراء في 18 ديسمبر (بحسب تقرير كيودو): دعم الكهرباء والغاز سيستمر حتى استهلاك مارس، والسعر الأساسي لدعم البنزين سيبقى عند 175 ينًا من يناير حتى بداية الربيع، وصحّحنا العبارتين القائلتين إن مارس لم يُحسم وإن السعر الأساسي يرتفع 5 ينات كل شهر. أما دفعة تخفيف العبء عن العاملين وبقية البنود فلم نتمكن من تأكيد أي إعلان أحدث بعد 25 ديسمبر، فبقيت تواريخ المراجعة كما هي"
+      },
       {
         "date": "2026-12-25",
         "en": "Added the amounts (up to ¥27,000, ¥5,000 per child) and income lines of the Worker Burden Relief Payment from Finance Ministry papers of 25 December. Added a short answer and a payment calculator at the top, and moved the blow-by-blow of the Diet debate to the timeline",
@@ -66391,6 +66411,14 @@ module.exports = {
           "en": "Nikkei — First Worker Burden Relief Payment planned for autumn 2027 (13 Nov 2026, in Japanese)"
         },
         "url": "https://www.nikkei.com/article/DGXZQOUA042J30U6A101C2000000/"
+      },
+      {
+        "n": 49,
+        "label": {
+          "ja": "共同通信（東京新聞）「電気ガス代支援３月まで、首相 ガソリン補助は据え置き」（2026年12月18日）",
+          "en": "Kyodo News via Tokyo Shimbun — Power and gas support to March, petrol subsidy base price held (18 Dec 2026, in Japanese)"
+        },
+        "url": "https://www.tokyo-np.co.jp/article/535844"
       }
     ],
     "ja": {
@@ -66398,7 +66426,7 @@ module.exports = {
       "short": "国の給付金の一覧（2026〜2027年）",
       "eb": "給付金のまとめ",
       "desc": "2026年・2027年の給付金はいつ・いくら？全員一律の給付金はありません。次の国の現金給付は、働く人に1人年最大2万7,000円の就業者負担軽減支援金（2027年4月開始）。ガソリン補助、電気・ガス代、所得税の減税も、金額・対象・時期・出典つきで一覧にしました。",
-      "asOf": "2026年12月25日時点の情報です（就業者負担軽減支援金と一律給付の有無は12月25日、食料品の消費税とガソリンの補助は12月21日、電気・ガス代は11月26日、ほかの項目は11月23日に確認）。",
+      "asOf": "2026年12月28日時点の情報です（電気・ガス代とガソリンの補助は12月28日、就業者負担軽減支援金と一律給付の有無は12月25日、食料品の消費税は12月21日、ほかの項目は11月23日に確認）。",
       "lead": [
         "「給付金はいつ？」「一律給付はある？」に答えるため、国の給付金・支援金・補助金を、すでに決まって実施中のもの、法律が成立して実施前のもの、政府が検討中のもの、決まっていないもの、終わったものに分けて一覧にしました。項目ごとに金額、対象、時期、受け取り方、出典と確認日を示します。",
         "結論から言うと、国民全員に一律に配る現金給付は決まっていません（12月25日に確認）。いま実施中なのは電気・都市ガス代の値引き、ガソリンなどの補助、年末調整での所得税の減税で、現金を配るものは市区町村ごとの給付が中心です。国の新しい現金給付である就業者負担軽減支援金は、12月14日に法律が成立し、2027年4月に始まります。12月25日の財務省資料に、最大2万7,000円という金額と年収の線が載りました。[17][1][7][45][46]"
@@ -66438,8 +66466,8 @@ module.exports = {
       "openH": "まだ決まっていないこと",
       "open": [
         "就業者負担軽減支援金の政令（金額と年収の線の正式な決定）と、最初の支給の時期。2027年秋と報じられています。[1][48]",
-        "2027年3月使用分の電気・ガス代の支援。首相は「様々な状況を見極めた上で、対応を検討」と述べています。[12]",
-        "ガソリンなどの補助がいつ終わるか。12月は基準価格を3日に172円、10日に174円、17日に175円へ引き上げました（それまでは170円）が、終わりの時期は示されていません。[12][13][30]",
+        "2027年3月使用分の電気・ガス代の値引き幅。首相は12月18日に、支援を3月使用分まで続けると表明しましたが、幅は「今後の物価動向を踏まえて検討」としています（共同通信）。[49]",
+        "ガソリンなどの補助がいつ終わるか。首相は12月18日に、基準価格の毎月5円ずつの引上げをやめ、1月以降春先まで175円に据え置くと表明しました（共同通信）が、終わりの時期は示されていません。[49][13]",
         "給付付き税額控除の具体的な制度。2029年度の導入を目指して検討が続いています。[18]"
       ],
       "toc": "目次",
@@ -66474,19 +66502,19 @@ module.exports = {
         {
           "id": "energy",
           "name": "電気・ガス料金の支援",
-          "gist": "2026年12月〜2027年2月使用分の電気・都市ガス代を値引き。申請不要。",
+          "gist": "2026年12月〜2027年2月使用分の電気・都市ガス代を値引き（3月分も続けると報じられています）。申請不要。",
           "amount": "電気（低圧・家庭）は1kWhあたり、12月使用分1.0円、1・2月使用分4.5円。高圧は0.5円と2.3円です。都市ガスは1㎥あたり4.0円と18.0円です。首相は、標準的な家庭で3か月あわせて7,000円程度の負担引下げと説明しています。[11][12]",
           "who": "電気と都市ガスを使う家庭と企業（都市ガスは年間契約量1,000万㎥未満）。LPガス（プロパンガス）は対象外です。[11]",
-          "when": "2026年12月使用分から2027年2月使用分まで。12月使用分は、原則として12月中の検針日から1月中の検針日までの使用分です。3月分は決まっていません。[11][12]",
+          "when": "2026年12月使用分から2027年2月使用分まで。12月使用分は、原則として12月中の検針日から1月中の検針日までの使用分です。首相は12月18日に、3月使用分まで続けると表明しました（共同通信）。3月分の値引き幅は決まっていません。[11][12][49]",
           "how": "申請は要りません。電力・ガス会社が毎月の料金から値引きします。費用は予備費から約5,219億円です（11月13日閣議決定）。[11][25]"
         },
         {
           "id": "fuel",
           "name": "ガソリン・軽油などの補助",
-          "gist": "ガソリンの暫定税率は2025年末に廃止。いまは1リットルあたり17.3円の補助（12月17日以降）で、12月から段階的に縮小。",
+          "gist": "ガソリンの暫定税率は2025年末に廃止。いまは1リットルあたり17.3円の補助（12月17日以降）。基準価格は春先まで175円のままと首相が12月18日に表明。",
           "amount": "12月17日以降の補助は、ガソリン・軽油・灯油・重油が1リットルあたり17.3円、航空機燃料が13.8円です（12月10日以降は23.2円と18.5円、12月3日以降は24.2円と19.3円、11月26日以降は27.3円と21.8円でした）。これとは別に、ガソリンの暫定税率（1リットルあたり25.1円）は2025年12月31日に廃止されています。[13][14]",
           "who": "燃料を買うすべての人。現金の給付ではなく、石油元売りなどに補助金を出して店頭の価格を抑える仕組みです。[13]",
-          "when": "今回の措置は2026年3月19日から。12月以降は、春先に向けて基準価格を毎月5円ずつ引き上げることを基本に、補助を縮めていきます。12月は、170円だった基準価格を3日に172円、10日に174円、17日に175円へ引き上げました。終わりの時期は示されていません。[12][13][30]",
+          "when": "今回の措置は2026年3月19日から。12月は補助を縮め、170円だった基準価格を3日に172円、10日に174円、17日に175円へ引き上げました。首相は12月18日に、毎月5円ずつ引き上げる方針をやめ、1月以降春先まで175円に据え置くと表明しました（共同通信）。終わりの時期は示されていません。[12][13][30][49]",
           "how": "手続きは要りません。"
         },
         {
@@ -66700,6 +66728,12 @@ module.exports = {
           "bill"
         ],
         [
+          "2026-12-18",
+          "2026年12月18日",
+          "首相が、電気・ガス代の支援を3月使用分まで続ける（3月分の値引き幅は物価動向を踏まえて検討）、ガソリン補助は縮小をやめ基準価格を1月以降春先まで175円に据え置くと表明（共同通信）。[49]",
+          "reported"
+        ],
+        [
           "2026-12-23",
           "2026年12月23日",
           "延長後の会期末（法案はすでに12月14日に成立）。[42]",
@@ -66726,8 +66760,8 @@ module.exports = {
         [
           "2027-03",
           "2027年3月",
-          "3月使用分の電気・ガス代の支援は、首相が「対応を検討」としている。[12]",
-          "considering"
+          "3月使用分の電気・ガス代の支援を続けると、首相が12月18日に表明（共同通信）。値引き幅は今後の物価動向を踏まえて検討。[49]",
+          "reported"
         ],
         [
           "2027-04",
@@ -66819,7 +66853,7 @@ module.exports = {
         ],
         [
           "2027年2月使用分まで",
-          "電気・都市ガス代の値引き。3月分は決まっていません。[11][12]",
+          "電気・都市ガス代の値引き。首相は12月18日に3月使用分まで続けると表明（報道）。幅は未定です。[11][49]",
           "running"
         ],
         [
@@ -66837,7 +66871,7 @@ module.exports = {
       "short": "Japan’s benefits in 2026–2027",
       "eb": "Benefits roundup",
       "desc": "Which cash benefits does Japan pay in 2026 and 2027, when and how much? There is no payment to everyone. Next is the Worker Burden Relief Payment, up to ¥27,000 per person for workers, from April 2027. Also the fuel subsidy, power and gas discounts and the income tax cut, with amounts, dates and sources.",
-      "asOf": "Information as of 25 December 2026 (the Worker Burden Relief Payment and the question of a payment to everyone were checked on 25 December, the food tax and petrol subsidy on 21 December, electricity and gas on 26 November, the other items on 23 November).",
+      "asOf": "Information as of 28 December 2026 (electricity, gas and the petrol subsidy were checked on 28 December, the Worker Burden Relief Payment and the question of a payment to everyone on 25 December, the food tax on 21 December, the other items on 23 November).",
       "lead": [
         "To answer “when is the next payment?” and “is there a payment for everyone?”, this page lists the national payments, support and subsidies by stage: decided and running, passed into law but not yet in effect, under consideration, not decided, and ended. Each item gives the amount, who gets it, timing, how to receive it, its sources and the date they were checked.",
         "In short: no uniform cash payment to every resident has been decided (checked on 25 December). Running now are discounts on electricity and city gas, a subsidy on petrol and other fuels, and an income tax cut settled in the year-end adjustment; cash comes mainly from municipalities. The new national payment, the Worker Burden Relief Payment, became law on 14 December and starts in April 2027. Finance Ministry papers of 25 December show a maximum of ¥27,000 and the income lines.[17][1][7][45][46]"
@@ -66877,8 +66911,8 @@ module.exports = {
       "openH": "Not decided yet",
       "open": [
         "The Cabinet order that formally sets the amounts and income lines of the Worker Burden Relief Payment, and the date of the first payment, reported to be autumn 2027.[1][48]",
-        "Support for March 2027 power and gas use. The Prime Minister said the government will “consider a response after looking carefully at the situation”.[12]",
-        "When the petrol and other fuel subsidy ends. In December the base price was raised to ¥172 on 3 December, ¥174 on 10 December and ¥175 on 17 December (it had been ¥170), but no end date has been given.[12][13][30]",
+        "The size of the discount for March 2027 power and gas use. On 18 December the Prime Minister said support will continue to March use, but that the amount will be considered in light of prices (Kyodo News).[49]",
+        "When the petrol and other fuel subsidy ends. On 18 December the Prime Minister said the planned rises of ¥5 a month in the base price are stopped and that it will stay at ¥175 from January until early spring (Kyodo News). No end date has been given.[49][13]",
         "The design of a refundable tax credit, which the government aims to introduce in fiscal 2029.[18]"
       ],
       "toc": "Contents",
@@ -66913,19 +66947,19 @@ module.exports = {
         {
           "id": "energy",
           "name": "Electricity and gas bill support",
-          "gist": "A discount on electricity and city gas used from December 2026 to February 2027. No application.",
+          "gist": "A discount on electricity and city gas used from December 2026 to February 2027, reportedly to be continued for March. No application.",
           "amount": "Low-voltage electricity (households): ¥1.0 per kWh for December use and ¥4.5 for January and February. High voltage: ¥0.5 and ¥2.3. City gas: ¥4.0 and ¥18.0 per m³. The Prime Minister put the saving for a standard household at about ¥7,000 over the three months.[11][12]",
           "who": "Households and businesses using electricity and city gas (for gas, annual contracts under 10 million m³). LP gas (propane) is not covered.[11]",
-          "when": "December 2026 use to February 2027 use. “December use” means, in principle, use between the December and January meter readings. March has not been decided.[11][12]",
+          "when": "December 2026 use to February 2027 use. “December use” means, in principle, use between the December and January meter readings. On 18 December the Prime Minister said support will continue to March use (Kyodo News); the March discount has not been decided.[11][12][49]",
           "how": "No application. The power and gas companies take the discount off each monthly bill. It costs about ¥521.9 billion from the reserve fund (cabinet decision of 13 November).[11][25]"
         },
         {
           "id": "fuel",
           "name": "Petrol and diesel subsidy",
-          "gist": "The petrol surtax was abolished at the end of 2025. The subsidy is now ¥17.3 a litre (from 17 December) and is being scaled back in steps from December.",
+          "gist": "The petrol surtax was abolished at the end of 2025. The subsidy is now ¥17.3 a litre (from 17 December). On 18 December the Prime Minister said the base price stays at ¥175 until early spring.",
           "amount": "From 17 December the subsidy is ¥17.3 a litre for petrol, diesel, kerosene and heavy oil and ¥13.8 for jet fuel (¥23.2 and ¥18.5 from 10 December, ¥24.2 and ¥19.3 from 3 December, ¥27.3 and ¥21.8 from 26 November). Separately, the petrol surtax (¥25.1 a litre) was abolished on 31 December 2025.[13][14]",
           "who": "Everyone who buys fuel. It is not a cash payment: the subsidy goes to oil wholesalers to hold down pump prices.[13]",
-          "when": "This measure has run since 19 March 2026. From December the subsidy is being reduced, with the base price raised by ¥5 a month towards spring as the basic plan. In December the base price, ¥170 before, was raised to ¥172 on 3 December, ¥174 on 10 December and ¥175 on 17 December. No end date has been given.[12][13][30]",
+          "when": "This measure has run since 19 March 2026. In December the subsidy was reduced: the base price, ¥170 before, was raised to ¥172 on 3 December, ¥174 on 10 December and ¥175 on 17 December. On 18 December the Prime Minister said the planned rises of ¥5 a month are stopped and the base price stays at ¥175 from January until early spring (Kyodo News). No end date has been given.[12][13][30][49]",
           "how": "Nothing to do."
         },
         {
@@ -67139,6 +67173,12 @@ module.exports = {
           "bill"
         ],
         [
+          "2026-12-18",
+          "18 December 2026",
+          "The Prime Minister says power and gas support will continue to March use (the March discount to be considered in light of prices) and that the petrol subsidy will no longer be reduced: the base price stays at ¥175 from January until early spring (Kyodo News).[49]",
+          "reported"
+        ],
+        [
           "2026-12-23",
           "23 December 2026",
           "End of the extended Diet session (the bill had already become law on 14 December).[42]",
@@ -67165,8 +67205,8 @@ module.exports = {
         [
           "2027-03",
           "March 2027",
-          "Power and gas support for March use: the Prime Minister said a response will be considered.[12]",
-          "considering"
+          "The Prime Minister said on 18 December that support for March use will continue (Kyodo News). The size of the discount is to be considered in light of prices.[49]",
+          "reported"
         ],
         [
           "2027-04",
@@ -67258,7 +67298,7 @@ module.exports = {
         ],
         [
           "Until February 2027",
-          "Discounts on electricity and city gas. Nothing is decided for March.[11][12]",
+          "Discounts on electricity and city gas. On 18 December the Prime Minister said they will continue to March use (reported); the amount is not decided.[11][49]",
           "running"
         ],
         [
@@ -67276,7 +67316,7 @@ module.exports = {
       "short": "日本国家给付金一览（2026至2027年）",
       "eb": "给付金汇总",
       "desc": "日本2026、2027年的给付金何时发、发多少？没有面向全体国民的统一给付。下一项国家给付是就业者负担减轻支援金，在职者每人每年最多2万7,000日元，2027年4月开始。汽油补贴、电费和燃气费减免、所得税减税也附金额、对象、时间和出处。",
-      "asOf": "信息截至2026年12月25日（就业者负担减轻支援金和有无统一给付于12月25日核对，食品消费税和汽油补贴于12月21日核对，电费和燃气费于11月26日核对，其他项目于11月23日核对）。",
+      "asOf": "信息截至2026年12月28日（电费、燃气费和汽油补贴于12月28日核对，就业者负担减轻支援金和有无统一给付于12月25日核对，食品消费税于12月21日核对，其他项目于11月23日核对）。",
       "lead": [
         "为回答“给付金什么时候发”“有没有全民统一给付”，本页把国家的给付金、支援金和补贴按阶段整理：已决定并实施中、法律已成立但尚未实施、政府研究中、未决定、已结束。每个项目注明金额、对象、时间、领取方式、出处和核对日期。",
         "先说结论：面向全体国民的统一现金给付尚未决定（12月25日核对）。目前实施中的是电费和城市燃气费减免、汽油等燃料补贴，以及在年末调整中结算的所得税减税；发放现金的主要是各市区町村自己的给付。国家新的现金给付“就业者负担减轻支援金”已于12月14日由法律确定，2027年4月开始。12月25日的财务省资料载明了最高2万7,000日元的金额和收入线。[17][1][7][45][46]"
@@ -67316,8 +67356,8 @@ module.exports = {
       "openH": "尚未确定的事项",
       "open": [
         "就业者负担减轻支援金的政令（正式决定金额和收入线），以及首次发放的时间。据报道为2027年秋季。[1][48]",
-        "2027年3月用量的电费燃气费支援。首相表示将“在看清各种情况后研究对策”。[12]",
-        "汽油等补贴何时结束。12月基准价格在3日升至172日元，10日升至174日元，17日升至175日元（此前为170日元），但没有给出结束时间。[12][13][30]",
+        "2027年3月用量的电费燃气费减免幅度。首相12月18日表示支援将持续到3月用量，但幅度将视物价动向研究（共同社）。[49]",
+        "汽油等补贴何时结束。首相12月18日表示停止每月提高5日元基准价格的做法，1月起至春季前一直维持175日元（共同社），但没有给出结束时间。[49][13]",
         "可退还税收抵免（给付付税额控除）的具体制度。目标是2029财年导入，仍在研究中。[18]"
       ],
       "toc": "目录",
@@ -67352,19 +67392,19 @@ module.exports = {
         {
           "id": "energy",
           "name": "电费和燃气费支援",
-          "gist": "2026年12月至2027年2月用量的电费和城市燃气费减免，无需申请。",
+          "gist": "2026年12月至2027年2月用量的电费和城市燃气费减免（据报道3月用量也将继续），无需申请。",
           "amount": "电（低压、家庭）每千瓦时：12月用量减1.0日元，1、2月用量减4.5日元。高压为0.5日元和2.3日元。城市燃气每立方米减4.0日元和18.0日元。首相称标准家庭三个月合计减负约7,000日元。[11][12]",
           "who": "使用电和城市燃气的家庭和企业（燃气为年合同量不到1,000万立方米）。液化石油气（丙烷）不在对象内。[11]",
-          "when": "2026年12月用量至2027年2月用量。12月用量原则上指12月抄表日至1月抄表日之间的用量。3月尚未决定。[11][12]",
+          "when": "2026年12月用量至2027年2月用量。12月用量原则上指12月抄表日至1月抄表日之间的用量。首相12月18日表示支援将持续到3月用量（共同社）；3月的减免幅度尚未决定。[11][12][49]",
           "how": "无需申请，由电力和燃气公司从每月费用中直接减免。费用来自预备费，约5,219亿日元（11月13日内阁决定）。[11][25]"
         },
         {
           "id": "fuel",
           "name": "汽油和柴油等燃料补贴",
-          "gist": "汽油暂定税率已于2025年底废除。目前补贴为每升17.3日元（12月17日起），自12月起分阶段缩减。",
+          "gist": "汽油暂定税率已于2025年底废除。目前补贴为每升17.3日元（12月17日起）。首相12月18日表示基准价格在春季前维持175日元。",
           "amount": "12月17日起的补贴为：汽油、轻油、灯油、重油每升17.3日元，航空燃料每升13.8日元（12月10日起为23.2日元和18.5日元，12月3日起为24.2日元和19.3日元，11月26日起为27.3日元和21.8日元）。另外，汽油暂定税率（每升25.1日元）已于2025年12月31日废除。[13][14]",
           "who": "所有购买燃料的人。这不是现金给付，而是向石油批发商等发补贴，压低零售价格。[13]",
-          "when": "本次措施自2026年3月19日开始。12月起补贴逐步缩减，基本方针是朝春季每月将基准价格提高5日元。12月基准价格从170日元起，3日升至172日元，10日升至174日元，17日升至175日元。没有给出结束时间。[12][13][30]",
+          "when": "本次措施自2026年3月19日开始。12月补贴有所缩减：基准价格从170日元起，3日升至172日元，10日升至174日元，17日升至175日元。首相12月18日表示停止每月提高5日元的计划，1月起至春季前维持175日元（共同社）。没有给出结束时间。[12][13][30][49]",
           "how": "无需任何手续。"
         },
         {
@@ -67578,6 +67618,12 @@ module.exports = {
           "bill"
         ],
         [
+          "2026-12-18",
+          "2026年12月18日",
+          "首相表示电费燃气费支援将持续到3月用量（3月的减免幅度视物价动向研究），汽油补贴也不再缩减：基准价格1月起至春季前维持175日元（共同社）。[49]",
+          "reported"
+        ],
+        [
           "2026-12-23",
           "2026年12月23日",
           "延长后的会期结束（法案已在12月14日成立）。[42]",
@@ -67604,8 +67650,8 @@ module.exports = {
         [
           "2027-03",
           "2027年3月",
-          "3月用量的电费燃气费支援：首相表示将研究对策。[12]",
-          "considering"
+          "首相12月18日表示将继续3月用量的电费燃气费支援（共同社）。减免幅度视物价动向研究。[49]",
+          "reported"
         ],
         [
           "2027-04",
@@ -67697,7 +67743,7 @@ module.exports = {
         ],
         [
           "到2027年2月",
-          "电费和城市燃气费减免。3月部分尚未决定。[11][12]",
+          "电费和城市燃气费减免。首相12月18日表示将持续到3月用量（据报道），幅度尚未决定。[11][49]",
           "running"
         ],
         [
@@ -67715,7 +67761,7 @@ module.exports = {
       "short": "जापान के भुगतान 2026-2027",
       "eb": "भुगतानों का सार",
       "desc": "जापान में 2026 और 2027 में कौन से भुगतान, कब और कितने? सबको एक जैसा भुगतान तय नहीं है। अगला है कामगारों के लिए वर्कर बर्डन रिलीफ़ पेमेंट, हर व्यक्ति को अधिकतम 27,000 येन, अप्रैल 2027 से। पेट्रोल सब्सिडी, बिजली-गैस की छूट और आयकर कटौती भी, रक़म, समय और स्रोतों के साथ।",
-      "asOf": "25 दिसंबर 2026 तक की जानकारी (वर्कर बर्डन रिलीफ़ पेमेंट और सबको भुगतान के सवाल की जाँच 25 दिसंबर को, खाने पर उपभोग कर और पेट्रोल सब्सिडी की 21 दिसंबर को, बिजली और गैस की 26 नवंबर को, बाक़ी मदों की 23 नवंबर को)।",
+      "asOf": "28 दिसंबर 2026 तक की जानकारी (बिजली, गैस और पेट्रोल सब्सिडी की जाँच 28 दिसंबर को, वर्कर बर्डन रिलीफ़ पेमेंट और सबको भुगतान के सवाल की 25 दिसंबर को, खाने पर उपभोग कर की 21 दिसंबर को, बाक़ी मदों की 23 नवंबर को)।",
       "lead": [
         "“भुगतान कब मिलेगा?” और “क्या सबके लिए कोई भुगतान है?” का जवाब देने के लिए यह पेज राष्ट्रीय भुगतान, सहायता और सब्सिडी को चरण के हिसाब से सजाता है: तय और लागू, क़ानून बन चुका पर अभी लागू नहीं, सरकार के विचाराधीन, तय नहीं, और समाप्त। हर मद में रक़म, पात्रता, समय, पाने का तरीक़ा, स्रोत और जाँच की तारीख़ दी गई है।",
         "संक्षेप में: सबको एक जैसा नकद भुगतान देने का कोई फ़ैसला नहीं हुआ है (25 दिसंबर को जाँचा)। अभी लागू हैं बिजली और शहरी गैस के बिलों पर छूट, पेट्रोल और दूसरे ईंधनों पर सब्सिडी, और साल के अंत के समायोजन में मिलने वाली आयकर कटौती; नकद भुगतान मुख्य रूप से नगरपालिकाएँ देती हैं। नया राष्ट्रीय भुगतान, वर्कर बर्डन रिलीफ़ पेमेंट, 14 दिसंबर को क़ानून बना और अप्रैल 2027 में शुरू होगा। 25 दिसंबर के वित्त मंत्रालय के दस्तावेज़ अधिकतम 27,000 येन और आय की सीमाएँ दिखाते हैं।[17][1][7][45][46]"
@@ -67755,8 +67801,8 @@ module.exports = {
       "openH": "अभी तय नहीं",
       "open": [
         "वर्कर बर्डन रिलीफ़ पेमेंट की रक़म और आय की सीमाएँ औपचारिक रूप से तय करने वाला मंत्रिमंडल का आदेश, और पहले भुगतान की तारीख़, जो ख़बरों में शरद 2027 है।[1][48]",
-        "मार्च 2027 की बिजली और गैस खपत के लिए मदद। प्रधानमंत्री ने कहा कि सरकार “हालात को ध्यान से देखकर क़दम पर विचार करेगी”।[12]",
-        "पेट्रोल आदि की सब्सिडी कब ख़त्म होगी। दिसंबर में आधार क़ीमत 3 दिसंबर को 172 येन, 10 दिसंबर को 174 येन और 17 दिसंबर को 175 येन की गई (पहले 170 येन थी), पर समाप्ति का कोई समय नहीं बताया गया है।[12][13][30]",
+        "मार्च 2027 की बिजली और गैस खपत पर छूट कितनी होगी। प्रधानमंत्री ने 18 दिसंबर को कहा कि मदद मार्च की खपत तक जारी रहेगी, पर रक़म क़ीमतों की स्थिति देखकर तय की जाएगी (क्योदो न्यूज़)।[49]",
+        "पेट्रोल आदि की सब्सिडी कब ख़त्म होगी। प्रधानमंत्री ने 18 दिसंबर को कहा कि आधार क़ीमत हर महीने 5 येन बढ़ाने की योजना रोकी गई है और वह जनवरी से वसंत की शुरुआत तक 175 येन पर रहेगी (क्योदो न्यूज़)। समाप्ति का कोई समय नहीं बताया गया है।[49][13]",
         "रिफ़ंडेबल टैक्स क्रेडिट का ढाँचा, जिसे सरकार वित्त वर्ष 2029 में लाना चाहती है।[18]"
       ],
       "toc": "विषय-सूची",
@@ -67791,19 +67837,19 @@ module.exports = {
         {
           "id": "energy",
           "name": "बिजली और गैस बिल में मदद",
-          "gist": "दिसंबर 2026 से फ़रवरी 2027 तक की बिजली और शहरी गैस खपत पर छूट। आवेदन की ज़रूरत नहीं।",
+          "gist": "दिसंबर 2026 से फ़रवरी 2027 तक की बिजली और शहरी गैस खपत पर छूट (ख़बरों के अनुसार मार्च की खपत पर भी जारी रहेगी)। आवेदन की ज़रूरत नहीं।",
           "amount": "कम वोल्टेज बिजली (घर): दिसंबर की खपत पर 1.0 येन प्रति किलोवाट-घंटा, जनवरी और फ़रवरी पर 4.5 येन। उच्च वोल्टेज: 0.5 और 2.3 येन। शहरी गैस: 4.0 और 18.0 येन प्रति घन मीटर। प्रधानमंत्री के अनुसार एक सामान्य परिवार की तीन महीने में लगभग 7,000 येन की बचत होगी।[11][12]",
           "who": "बिजली और शहरी गैस इस्तेमाल करने वाले घर और कारोबार (गैस के लिए सालाना 1 करोड़ घन मीटर से कम का अनुबंध)। एलपी गैस (प्रोपेन) शामिल नहीं है।[11]",
-          "when": "दिसंबर 2026 की खपत से फ़रवरी 2027 की खपत तक। “दिसंबर की खपत” का मतलब सिद्धांत रूप में दिसंबर और जनवरी की मीटर रीडिंग के बीच की खपत है। मार्च तय नहीं है।[11][12]",
+          "when": "दिसंबर 2026 की खपत से फ़रवरी 2027 की खपत तक। “दिसंबर की खपत” का मतलब सिद्धांत रूप में दिसंबर और जनवरी की मीटर रीडिंग के बीच की खपत है। प्रधानमंत्री ने 18 दिसंबर को कहा कि मदद मार्च की खपत तक जारी रहेगी (क्योदो न्यूज़); मार्च की छूट की रक़म तय नहीं है।[11][12][49]",
           "how": "आवेदन नहीं करना। बिजली और गैस कंपनियाँ हर महीने के बिल से छूट घटाती हैं। इसका ख़र्च आरक्षित कोष से लगभग 521.9 अरब येन है (13 नवंबर का मंत्रिमंडल फ़ैसला)।[11][25]"
         },
         {
           "id": "fuel",
           "name": "पेट्रोल और डीज़ल सब्सिडी",
-          "gist": "पेट्रोल का अस्थायी कर 2025 के अंत में ख़त्म कर दिया गया। अभी सब्सिडी 17.3 येन प्रति लीटर है (17 दिसंबर से), जिसे दिसंबर से चरणों में घटाया जा रहा है।",
+          "gist": "पेट्रोल का अस्थायी कर 2025 के अंत में ख़त्म कर दिया गया। अभी सब्सिडी 17.3 येन प्रति लीटर है (17 दिसंबर से)। प्रधानमंत्री ने 18 दिसंबर को कहा कि आधार क़ीमत वसंत की शुरुआत तक 175 येन पर रहेगी।",
           "amount": "17 दिसंबर से सब्सिडी पेट्रोल, डीज़ल, केरोसिन और भारी तेल पर 17.3 येन प्रति लीटर और विमान ईंधन पर 13.8 येन है (10 दिसंबर से 23.2 और 18.5 येन, 3 दिसंबर से 24.2 और 19.3 येन, 26 नवंबर से 27.3 और 21.8 येन थी)। इससे अलग, पेट्रोल का अस्थायी कर (25.1 येन प्रति लीटर) 31 दिसंबर 2025 को ख़त्म कर दिया गया।[13][14]",
           "who": "ईंधन ख़रीदने वाले सभी लोग। यह नकद भुगतान नहीं है: सब्सिडी तेल थोक विक्रेताओं को जाती है ताकि पंप पर दाम कम रहें।[13]",
-          "when": "यह उपाय 19 मार्च 2026 से चल रहा है। दिसंबर से सब्सिडी घटाई जा रही है; मूल योजना वसंत तक हर महीने आधार क़ीमत 5 येन बढ़ाने की है। दिसंबर में 170 येन वाली आधार क़ीमत 3 दिसंबर को 172 येन, 10 दिसंबर को 174 येन और 17 दिसंबर को 175 येन की गई। समाप्ति का कोई समय नहीं बताया गया है।[12][13][30]",
+          "when": "यह उपाय 19 मार्च 2026 से चल रहा है। दिसंबर में सब्सिडी घटाई गई: 170 येन वाली आधार क़ीमत 3 दिसंबर को 172 येन, 10 दिसंबर को 174 येन और 17 दिसंबर को 175 येन की गई। प्रधानमंत्री ने 18 दिसंबर को कहा कि हर महीने 5 येन बढ़ाने की योजना रोकी गई है और आधार क़ीमत जनवरी से वसंत की शुरुआत तक 175 येन पर रहेगी (क्योदो न्यूज़)। समाप्ति का कोई समय नहीं बताया गया है।[12][13][30][49]",
           "how": "कुछ करने की ज़रूरत नहीं।"
         },
         {
@@ -68017,6 +68063,12 @@ module.exports = {
           "bill"
         ],
         [
+          "2026-12-18",
+          "18 दिसंबर 2026",
+          "प्रधानमंत्री ने कहा कि बिजली-गैस मदद मार्च की खपत तक जारी रहेगी (मार्च की छूट की रक़म क़ीमतों को देखकर तय होगी) और पेट्रोल सब्सिडी अब और नहीं घटेगी: आधार क़ीमत जनवरी से वसंत की शुरुआत तक 175 येन पर रहेगी (क्योदो न्यूज़)।[49]",
+          "reported"
+        ],
+        [
           "2026-12-23",
           "23 दिसंबर 2026",
           "बढ़ाए गए सत्र की समाप्ति (विधेयक 14 दिसंबर को ही क़ानून बन चुका था)।[42]",
@@ -68043,8 +68095,8 @@ module.exports = {
         [
           "2027-03",
           "मार्च 2027",
-          "मार्च की खपत के लिए बिजली-गैस मदद: प्रधानमंत्री ने कहा कि क़दम पर विचार होगा।[12]",
-          "considering"
+          "प्रधानमंत्री ने 18 दिसंबर को कहा कि मार्च की खपत के लिए बिजली-गैस मदद जारी रहेगी (क्योदो न्यूज़)। छूट की रक़म क़ीमतों को देखकर तय होगी।[49]",
+          "reported"
         ],
         [
           "2027-04",
@@ -68136,7 +68188,7 @@ module.exports = {
         ],
         [
           "फ़रवरी 2027 तक",
-          "बिजली और शहरी गैस पर छूट। मार्च का फ़ैसला नहीं हुआ है।[11][12]",
+          "बिजली और शहरी गैस पर छूट। प्रधानमंत्री ने 18 दिसंबर को कहा कि यह मार्च की खपत तक जारी रहेगी (ख़बर); रक़म तय नहीं है।[11][49]",
           "running"
         ],
         [
@@ -68154,7 +68206,7 @@ module.exports = {
       "short": "Ayudas de Japón en 2026-2027",
       "eb": "Resumen de ayudas",
       "desc": "¿Qué ayudas paga Japón en 2026 y 2027, cuándo y cuánto? No hay un pago igual para todos. El próximo es el pago de alivio de cargas para trabajadores, hasta 27.000 yenes por persona, desde abril de 2027. También el subsidio a la gasolina, los descuentos de luz y gas y la rebaja del impuesto, con fuentes.",
-      "asOf": "Información a 25 de diciembre de 2026 (el pago de alivio de cargas para trabajadores y si hay un pago para todos se comprobaron el 25 de diciembre; el impuesto sobre alimentos y el subsidio a la gasolina, el 21 de diciembre; electricidad y gas, el 26 de noviembre; el resto, el 23 de noviembre).",
+      "asOf": "Información a 28 de diciembre de 2026 (electricidad, gas y el subsidio a la gasolina se comprobaron el 28 de diciembre; el pago de alivio de cargas para trabajadores y si hay un pago para todos, el 25 de diciembre; el impuesto sobre alimentos, el 21 de diciembre; el resto, el 23 de noviembre).",
       "lead": [
         "Para responder a «¿cuándo es el próximo pago?» y «¿hay un pago para todos?», esta página ordena los pagos, ayudas y subsidios nacionales por fase: decididos y en marcha, aprobados como ley pero aún sin efecto, en estudio, sin decidir y terminados. Cada punto indica el importe, quién lo recibe, el plazo, cómo cobrarlo, sus fuentes y la fecha de comprobación.",
         "En resumen: no se ha decidido ningún pago en efectivo igual para todos (comprobado el 25 de diciembre). Están en vigor un descuento en las facturas de electricidad y gas ciudad, un subsidio a la gasolina y otros combustibles y una rebaja del impuesto sobre la renta que se liquida en el ajuste de fin de año; el dinero en efectivo viene sobre todo de los municipios. El nuevo pago estatal, el pago de alivio de cargas para trabajadores, es ley desde el 14 de diciembre y empieza en abril de 2027. Los documentos del Ministerio de Finanzas del 25 de diciembre muestran un máximo de 27.000 yenes y los umbrales de ingresos.[17][1][7][45][46]"
@@ -68194,8 +68246,8 @@ module.exports = {
       "openH": "Lo que aún no está decidido",
       "open": [
         "El decreto que fija formalmente los importes y umbrales del pago de alivio de cargas para trabajadores, y la fecha del primer pago, que la prensa sitúa en otoño de 2027.[1][48]",
-        "La ayuda para el consumo de luz y gas de marzo de 2027. La primera ministra dijo que el Gobierno «estudiará una respuesta tras observar bien la situación».[12]",
-        "Cuándo termina el subsidio a la gasolina y otros combustibles. En diciembre el precio base subió a 172 yenes el 3 de diciembre, a 174 el 10 y a 175 el 17 (antes eran 170), pero no se ha dado fecha de fin.[12][13][30]",
+        "Cuánto será el descuento de luz y gas del consumo de marzo de 2027. El 18 de diciembre la primera ministra dijo que la ayuda seguirá hasta el consumo de marzo, pero que el importe se estudiará según la evolución de los precios (Kyodo).[49]",
+        "Cuándo termina el subsidio a la gasolina y otros combustibles. El 18 de diciembre la primera ministra dijo que se detienen las subidas mensuales de 5 yenes del precio base y que este seguirá en 175 yenes desde enero hasta principios de primavera (Kyodo). No se ha dado fecha de fin.[49][13]",
         "El diseño de un crédito fiscal reembolsable, que el Gobierno quiere introducir en el año fiscal 2029.[18]"
       ],
       "toc": "Índice",
@@ -68230,19 +68282,19 @@ module.exports = {
         {
           "id": "energy",
           "name": "Ayuda en las facturas de luz y gas",
-          "gist": "Descuento en la electricidad y el gas ciudad consumidos de diciembre de 2026 a febrero de 2027. Sin solicitud.",
+          "gist": "Descuento en la electricidad y el gas ciudad consumidos de diciembre de 2026 a febrero de 2027 (según la prensa, se mantendrá también en marzo). Sin solicitud.",
           "amount": "Electricidad de baja tensión (hogares): 1,0 yenes por kWh en el consumo de diciembre y 4,5 yenes en enero y febrero. Alta tensión: 0,5 y 2,3 yenes. Gas ciudad: 4,0 y 18,0 yenes por m³. La primera ministra cifró el ahorro de un hogar tipo en unos 7.000 yenes en los tres meses.[11][12]",
           "who": "Hogares y empresas que usan electricidad y gas ciudad (para el gas, contratos anuales de menos de 10 millones de m³). El gas licuado (propano) no está incluido.[11]",
-          "when": "Del consumo de diciembre de 2026 al de febrero de 2027. «Consumo de diciembre» es, en principio, el que hay entre las lecturas del contador de diciembre y de enero. Marzo no está decidido.[11][12]",
+          "when": "Del consumo de diciembre de 2026 al de febrero de 2027. «Consumo de diciembre» es, en principio, el que hay entre las lecturas del contador de diciembre y de enero. El 18 de diciembre la primera ministra dijo que la ayuda seguirá hasta el consumo de marzo (Kyodo); el descuento de marzo no está decidido.[11][12][49]",
           "how": "Sin solicitud. Las compañías de luz y gas descuentan la ayuda de cada factura mensual. Cuesta unos 521.900 millones de yenes del fondo de reserva (decisión del Gobierno del 13 de noviembre).[11][25]"
         },
         {
           "id": "fuel",
           "name": "Subsidio a la gasolina y el gasóleo",
-          "gist": "La sobretasa de la gasolina se eliminó a finales de 2025. El subsidio es ahora de 17,3 yenes por litro (desde el 17 de diciembre) y se reduce por etapas desde diciembre.",
+          "gist": "La sobretasa de la gasolina se eliminó a finales de 2025. El subsidio es ahora de 17,3 yenes por litro (desde el 17 de diciembre). El 18 de diciembre la primera ministra dijo que el precio base se queda en 175 yenes hasta principios de primavera.",
           "amount": "Desde el 17 de diciembre el subsidio es de 17,3 yenes por litro para gasolina, gasóleo, queroseno y fueloil y de 13,8 yenes para el combustible de aviación (23,2 y 18,5 desde el 10 de diciembre; 24,2 y 19,3 desde el 3 de diciembre; 27,3 y 21,8 desde el 26 de noviembre). Aparte, la sobretasa de la gasolina (25,1 yenes por litro) se eliminó el 31 de diciembre de 2025.[13][14]",
           "who": "Todo el que compra combustible. No es un pago en efectivo: el subsidio va a los mayoristas de petróleo para contener los precios en el surtidor.[13]",
-          "when": "Esta medida rige desde el 19 de marzo de 2026. Desde diciembre el subsidio se reduce, con el plan básico de subir el precio base 5 yenes al mes hasta la primavera. En diciembre el precio base, que era de 170 yenes, subió a 172 el 3 de diciembre, a 174 el 10 y a 175 el 17. No se ha dado fecha de fin.[12][13][30]",
+          "when": "Esta medida rige desde el 19 de marzo de 2026. En diciembre se redujo el subsidio: el precio base, que era de 170 yenes, subió a 172 el 3 de diciembre, a 174 el 10 y a 175 el 17. El 18 de diciembre la primera ministra dijo que se detienen las subidas previstas de 5 yenes al mes y que el precio base seguirá en 175 yenes desde enero hasta principios de primavera (Kyodo). No se ha dado fecha de fin.[12][13][30][49]",
           "how": "No hay que hacer nada."
         },
         {
@@ -68456,6 +68508,12 @@ module.exports = {
           "bill"
         ],
         [
+          "2026-12-18",
+          "18 de diciembre de 2026",
+          "La primera ministra dice que la ayuda de luz y gas seguirá hasta el consumo de marzo (el descuento de marzo se estudiará según los precios) y que el subsidio a la gasolina ya no se reduce: el precio base se queda en 175 yenes desde enero hasta principios de primavera (Kyodo).[49]",
+          "reported"
+        ],
+        [
           "2026-12-23",
           "23 de diciembre de 2026",
           "Fin del periodo de sesiones prorrogado (el proyecto ya era ley desde el 14 de diciembre).[42]",
@@ -68482,8 +68540,8 @@ module.exports = {
         [
           "2027-03",
           "Marzo de 2027",
-          "Ayuda de luz y gas para el consumo de marzo: la primera ministra dijo que se estudiará.[12]",
-          "considering"
+          "El 18 de diciembre la primera ministra dijo que la ayuda de luz y gas del consumo de marzo continuará (Kyodo). El importe del descuento se estudiará según los precios.[49]",
+          "reported"
         ],
         [
           "2027-04",
@@ -68575,7 +68633,7 @@ module.exports = {
         ],
         [
           "Hasta febrero de 2027",
-          "Descuentos en electricidad y gas ciudad. Para marzo no hay nada decidido.[11][12]",
+          "Descuentos en electricidad y gas ciudad. El 18 de diciembre la primera ministra dijo que seguirán hasta el consumo de marzo (según la prensa); el importe no está decidido.[11][49]",
           "running"
         ],
         [
@@ -68593,7 +68651,7 @@ module.exports = {
       "short": "Japans Leistungen 2026–2027",
       "eb": "Leistungen im Überblick",
       "desc": "Welche Geldleistungen zahlt Japan 2026 und 2027, wann und wie viel? Eine Zahlung an alle gibt es nicht. Als Nächstes kommt die Entlastungszahlung für Erwerbstätige, bis zu 27.000 Yen pro Person, ab April 2027. Dazu Benzinzuschuss, Strom- und Gasrabatt und Steuersenkung, mit Beträgen und Quellen.",
-      "asOf": "Stand 25. Dezember 2026 (Entlastungszahlung für Erwerbstätige und die Frage einer Zahlung an alle am 25. Dezember geprüft, Lebensmittelsteuer und Benzinzuschuss am 21. Dezember, Strom und Gas am 26. November, die übrigen Punkte am 23. November).",
+      "asOf": "Stand 28. Dezember 2026 (Strom, Gas und Benzinzuschuss am 28. Dezember geprüft, Entlastungszahlung für Erwerbstätige und die Frage einer Zahlung an alle am 25. Dezember, Lebensmittelsteuer am 21. Dezember, die übrigen Punkte am 23. November).",
       "lead": [
         "Um „Wann kommt die nächste Zahlung?“ und „Gibt es eine Zahlung für alle?“ zu beantworten, ordnet diese Seite die staatlichen Zahlungen, Hilfen und Zuschüsse nach Stand: beschlossen und laufend, als Gesetz verabschiedet aber noch nicht in Kraft, in Prüfung, nicht entschieden und beendet. Jeder Punkt nennt Betrag, Berechtigte, Zeitpunkt, Antragsweg, Quellen und Prüfdatum.",
         "Kurz gesagt: Eine einheitliche Geldzahlung an alle ist nicht beschlossen (geprüft am 25. Dezember). Laufend sind ein Rabatt auf Strom- und Stadtgasrechnungen, ein Zuschuss auf Benzin und andere Kraftstoffe und eine Senkung der Einkommensteuer, die im Lohnsteuer-Jahresausgleich verrechnet wird; Geld zahlen vor allem die Gemeinden aus. Die neue staatliche Geldleistung, die Entlastungszahlung für Erwerbstätige, wurde am 14. Dezember Gesetz und startet im April 2027. Unterlagen des Finanzministeriums vom 25. Dezember zeigen höchstens 27.000 Yen und die Einkommensgrenzen.[17][1][7][45][46]"
@@ -68633,8 +68691,8 @@ module.exports = {
       "openH": "Noch nicht entschieden",
       "open": [
         "Die Kabinettsverordnung, die Beträge und Einkommensgrenzen der Entlastungszahlung für Erwerbstätige förmlich festlegt, und der Termin der ersten Zahlung, der für den Herbst 2027 berichtet wird.[1][48]",
-        "Hilfe für den Strom- und Gasverbrauch im März 2027. Die Premierministerin sagte, man werde „nach genauer Betrachtung der Lage über eine Antwort beraten“.[12]",
-        "Wann der Zuschuss auf Benzin und andere Kraftstoffe endet. Im Dezember wurde der Basispreis am 3. Dezember auf 172 Yen, am 10. auf 174 Yen und am 17. auf 175 Yen angehoben (vorher 170 Yen), ein Ende ist aber nicht genannt.[12][13][30]",
+        "Wie hoch der Rabatt auf Strom und Gas im März 2027 ausfällt. Die Premierministerin sagte am 18. Dezember, die Hilfe laufe bis zum Märzverbrauch weiter, die Höhe werde aber anhand der Preisentwicklung geprüft (Kyodo).[49]",
+        "Wann der Zuschuss auf Benzin und andere Kraftstoffe endet. Die Premierministerin sagte am 18. Dezember, die monatlichen Anhebungen des Basispreises um 5 Yen würden gestoppt; er bleibe von Januar bis zum Frühjahrsbeginn bei 175 Yen (Kyodo). Ein Ende ist nicht genannt.[49][13]",
         "Die Ausgestaltung einer erstattungsfähigen Steuergutschrift, die die Regierung im Fiskaljahr 2029 einführen will.[18]"
       ],
       "toc": "Inhalt",
@@ -68669,19 +68727,19 @@ module.exports = {
         {
           "id": "energy",
           "name": "Hilfe bei Strom- und Gasrechnungen",
-          "gist": "Rabatt auf Strom und Stadtgas, verbraucht von Dezember 2026 bis Februar 2027. Ohne Antrag.",
+          "gist": "Rabatt auf Strom und Stadtgas, verbraucht von Dezember 2026 bis Februar 2027 (laut Berichten gilt er auch für März). Ohne Antrag.",
           "amount": "Niederspannungsstrom (Haushalte): 1,0 Yen pro kWh für den Verbrauch im Dezember, 4,5 Yen für Januar und Februar. Hochspannung: 0,5 und 2,3 Yen. Stadtgas: 4,0 und 18,0 Yen pro m³. Die Premierministerin bezifferte die Ersparnis eines Standardhaushalts auf etwa 7.000 Yen in den drei Monaten.[11][12]",
           "who": "Haushalte und Unternehmen mit Strom und Stadtgas (beim Gas Jahresverträge unter 10 Millionen m³). Flüssiggas (Propan) ist nicht erfasst.[11]",
-          "when": "Verbrauch Dezember 2026 bis Februar 2027. „Verbrauch im Dezember“ ist grundsätzlich der Verbrauch zwischen der Zählerablesung im Dezember und der im Januar. Der März ist nicht entschieden.[11][12]",
+          "when": "Verbrauch Dezember 2026 bis Februar 2027. „Verbrauch im Dezember“ ist grundsätzlich der Verbrauch zwischen der Zählerablesung im Dezember und der im Januar. Die Premierministerin sagte am 18. Dezember, die Hilfe laufe bis zum Märzverbrauch weiter (Kyodo); der Rabatt für März ist nicht entschieden.[11][12][49]",
           "how": "Kein Antrag. Die Strom- und Gasversorger ziehen den Rabatt von jeder Monatsrechnung ab. Kosten: etwa 521,9 Milliarden Yen aus der Reserve (Kabinettsbeschluss vom 13. November).[11][25]"
         },
         {
           "id": "fuel",
           "name": "Zuschuss auf Benzin und Diesel",
-          "gist": "Die Benzin-Sondersteuer wurde Ende 2025 abgeschafft. Der Zuschuss beträgt jetzt 17,3 Yen je Liter (seit 17. Dezember) und wird seit Dezember schrittweise gekürzt.",
+          "gist": "Die Benzin-Sondersteuer wurde Ende 2025 abgeschafft. Der Zuschuss beträgt jetzt 17,3 Yen je Liter (seit 17. Dezember). Die Premierministerin sagte am 18. Dezember, der Basispreis bleibe bis zum Frühjahrsbeginn bei 175 Yen.",
           "amount": "Seit dem 17. Dezember beträgt der Zuschuss 17,3 Yen je Liter für Benzin, Diesel, Kerosin und Schweröl und 13,8 Yen für Flugkraftstoff (ab 10. Dezember 23,2 und 18,5 Yen, ab 3. Dezember 24,2 und 19,3 Yen, ab 26. November 27,3 und 21,8 Yen). Unabhängig davon wurde die Benzin-Sondersteuer (25,1 Yen je Liter) am 31. Dezember 2025 abgeschafft.[13][14]",
           "who": "Alle, die Kraftstoff kaufen. Es ist keine Geldzahlung: Der Zuschuss geht an Ölgroßhändler, um die Preise an der Zapfsäule zu dämpfen.[13]",
-          "when": "Die Maßnahme läuft seit dem 19. März 2026. Ab Dezember wird der Zuschuss gekürzt, Grundplan ist, den Basispreis bis zum Frühjahr jeden Monat um 5 Yen anzuheben. Im Dezember wurde der Basispreis von 170 Yen am 3. Dezember auf 172, am 10. auf 174 und am 17. auf 175 Yen angehoben. Ein Ende ist nicht genannt.[12][13][30]",
+          "when": "Die Maßnahme läuft seit dem 19. März 2026. Im Dezember wurde der Zuschuss gekürzt: Der Basispreis von 170 Yen wurde am 3. Dezember auf 172, am 10. auf 174 und am 17. auf 175 Yen angehoben. Am 18. Dezember sagte die Premierministerin, die geplanten Anhebungen um 5 Yen im Monat würden gestoppt, der Basispreis bleibe von Januar bis zum Frühjahrsbeginn bei 175 Yen (Kyodo). Ein Ende ist nicht genannt.[12][13][30][49]",
           "how": "Nichts zu tun."
         },
         {
@@ -68895,6 +68953,12 @@ module.exports = {
           "bill"
         ],
         [
+          "2026-12-18",
+          "18. Dezember 2026",
+          "Die Premierministerin sagt, die Strom- und Gashilfe laufe bis zum Märzverbrauch weiter (die Höhe des Märzrabatts werde anhand der Preise geprüft) und der Benzinzuschuss werde nicht weiter gekürzt: Der Basispreis bleibe von Januar bis zum Frühjahrsbeginn bei 175 Yen (Kyodo).[49]",
+          "reported"
+        ],
+        [
           "2026-12-23",
           "23. Dezember 2026",
           "Ende der verlängerten Sitzungsperiode (der Entwurf war schon am 14. Dezember Gesetz geworden).[42]",
@@ -68921,8 +68985,8 @@ module.exports = {
         [
           "2027-03",
           "März 2027",
-          "Strom- und Gashilfe für den Märzverbrauch: Die Premierministerin sagte, darüber werde beraten.[12]",
-          "considering"
+          "Die Premierministerin sagte am 18. Dezember, die Strom- und Gashilfe für den Märzverbrauch laufe weiter (Kyodo). Die Höhe des Rabatts werde anhand der Preise geprüft.[49]",
+          "reported"
         ],
         [
           "2027-04",
@@ -69014,7 +69078,7 @@ module.exports = {
         ],
         [
           "Bis Februar 2027",
-          "Rabatte auf Strom und Stadtgas. Für März ist nichts entschieden.[11][12]",
+          "Rabatte auf Strom und Stadtgas. Die Premierministerin sagte am 18. Dezember, sie liefen bis zum Märzverbrauch weiter (berichtet); die Höhe ist nicht entschieden.[11][49]",
           "running"
         ],
         [
@@ -69032,7 +69096,7 @@ module.exports = {
       "short": "إعانات اليابان في 2026-2027",
       "eb": "ملخص الإعانات",
       "desc": "ما المدفوعات التي تقدمها اليابان في 2026 و2027، ومتى وكم؟ لا توجد دفعة موحدة للجميع. التالية هي دفعة تخفيف العبء عن العاملين، حتى 27,000 ين للفرد، من أبريل 2027. وكذلك دعم البنزين وخصم الكهرباء والغاز وخفض ضريبة الدخل، بالمبالغ والمواعيد والمصادر.",
-      "asOf": "المعلومات حتى 25 ديسمبر 2026 (روجعت دفعة تخفيف العبء عن العاملين ومسألة وجود دفعة للجميع في 25 ديسمبر، وضريبة الغذاء ودعم البنزين في 21 ديسمبر، والكهرباء والغاز في 26 نوفمبر، وبقية البنود في 23 نوفمبر).",
+      "asOf": "المعلومات حتى 28 ديسمبر 2026 (روجعت الكهرباء والغاز ودعم البنزين في 28 ديسمبر، ودفعة تخفيف العبء عن العاملين ومسألة وجود دفعة للجميع في 25 ديسمبر، وضريبة الغذاء في 21 ديسمبر، وبقية البنود في 23 نوفمبر).",
       "lead": [
         "للإجابة عن «متى الدفعة القادمة؟» و«هل هناك دفعة للجميع؟» تُرتّب هذه الصفحة المدفوعات والدعم والإعانات الوطنية بحسب المرحلة: محسومة ومطبَّقة، وأُقرّت قانونًا ولم تسرِ بعد، وقيد الدراسة، ولم تُحسم، وانتهت. ويذكر كل بند المبلغ والمستحقين والتوقيت وطريقة الاستلام ومصادره وتاريخ مراجعته.",
         "باختصار: لم تُقرَّر أي دفعة نقدية موحدة للجميع (روجع في 25 ديسمبر). المطبَّق الآن هو خصم على فواتير الكهرباء وغاز المدن، ودعم للبنزين وأنواع الوقود الأخرى، وخفض لضريبة الدخل يُسوّى في التسوية الضريبية آخر العام؛ أما النقد فتدفعه البلديات أساسًا. والدفعة الحكومية الجديدة، أي دفعة تخفيف العبء عن العاملين، أصبحت قانونًا في 14 ديسمبر وتبدأ في أبريل 2027. وتعرض وثائق وزارة المالية المؤرخة 25 ديسمبر حدًا أقصى قدره 27,000 ين وحدود الدخل.[17][1][7][45][46]"
@@ -69072,8 +69136,8 @@ module.exports = {
       "openH": "ما لم يُحسم بعد",
       "open": [
         "المرسوم الذي يحدد رسميًا مبالغ دفعة تخفيف العبء عن العاملين وحدود دخلها، وموعد الدفعة الأولى الذي تضعه التقارير في خريف 2027.[1][48]",
-        "الدعم لاستهلاك الكهرباء والغاز في مارس 2027. وقالت رئيسة الوزراء إن الحكومة «ستدرس الاستجابة بعد تقدير الأوضاع بعناية».[12]",
-        "متى ينتهي دعم البنزين وأنواع الوقود الأخرى. في ديسمبر رُفع السعر الأساسي إلى 172 ينًا في 3 ديسمبر، ثم 174 ينًا في 10 ديسمبر، ثم 175 ينًا في 17 ديسمبر (وكان 170 ينًا)، لكن لم يُحدَّد موعد للنهاية.[12][13][30]",
+        "مقدار الخصم على الكهرباء والغاز لاستهلاك مارس 2027. قالت رئيسة الوزراء في 18 ديسمبر إن الدعم سيستمر حتى استهلاك مارس، وإن المقدار سيُدرس في ضوء الأسعار (كيودو).[49]",
+        "متى ينتهي دعم البنزين وأنواع الوقود الأخرى. قالت رئيسة الوزراء في 18 ديسمبر إن الزيادات الشهرية في السعر الأساسي بمقدار 5 ينات توقفت، وإنه سيبقى عند 175 ينًا من يناير حتى بداية الربيع (كيودو). ولم يُحدَّد موعد للنهاية.[49][13]",
         "تصميم الائتمان الضريبي القابل للاسترداد، الذي تريد الحكومة تطبيقه في السنة المالية 2029.[18]"
       ],
       "toc": "المحتويات",
@@ -69108,19 +69172,19 @@ module.exports = {
         {
           "id": "energy",
           "name": "دعم فواتير الكهرباء والغاز",
-          "gist": "خصم على الكهرباء وغاز المدن المستهلكين من ديسمبر 2026 إلى فبراير 2027. دون طلب.",
+          "gist": "خصم على الكهرباء وغاز المدن المستهلكين من ديسمبر 2026 إلى فبراير 2027 (وبحسب التقارير يمتد إلى مارس). دون طلب.",
           "amount": "كهرباء الجهد المنخفض (المنازل): 1.0 ين لكل كيلوواط ساعة عن استهلاك ديسمبر، و4.5 ين عن يناير وفبراير. الجهد العالي: 0.5 ين و2.3 ين. غاز المدن: 4.0 ين و18.0 ين لكل متر مكعب. وقدّرت رئيسة الوزراء التوفير لأسرة نموذجية بنحو 7,000 ين على مدى الأشهر الثلاثة.[11][12]",
           "who": "المنازل والشركات التي تستخدم الكهرباء وغاز المدن (للغاز: عقود سنوية دون 10 ملايين متر مكعب). ولا يشمل غاز البترول المسال (البروبان).[11]",
-          "when": "من استهلاك ديسمبر 2026 إلى استهلاك فبراير 2027. و«استهلاك ديسمبر» هو من حيث المبدأ الاستهلاك بين قراءة العداد في ديسمبر وقراءته في يناير. ولم يُحسم شهر مارس.[11][12]",
+          "when": "من استهلاك ديسمبر 2026 إلى استهلاك فبراير 2027. و«استهلاك ديسمبر» هو من حيث المبدأ الاستهلاك بين قراءة العداد في ديسمبر وقراءته في يناير. وقالت رئيسة الوزراء في 18 ديسمبر إن الدعم سيستمر حتى استهلاك مارس (كيودو)، ولم يُحسم مقدار خصم مارس.[11][12][49]",
           "how": "دون طلب. تخصم شركات الكهرباء والغاز الدعم من كل فاتورة شهرية. وتبلغ الكلفة نحو 521.9 مليار ين من الاحتياطي (قرار مجلس الوزراء في 13 نوفمبر).[11][25]"
         },
         {
           "id": "fuel",
           "name": "دعم البنزين والديزل",
-          "gist": "أُلغيت الضريبة المؤقتة على البنزين في نهاية 2025. والدعم الآن 17.3 ينًا للتر (من 17 ديسمبر)، ويجري تقليصه تدريجيًا منذ ديسمبر.",
+          "gist": "أُلغيت الضريبة المؤقتة على البنزين في نهاية 2025. والدعم الآن 17.3 ينًا للتر (من 17 ديسمبر). وقالت رئيسة الوزراء في 18 ديسمبر إن السعر الأساسي سيبقى عند 175 ينًا حتى بداية الربيع.",
           "amount": "الدعم من 17 ديسمبر هو 17.3 ينًا للتر للبنزين والديزل والكيروسين وزيت الوقود الثقيل، و13.8 ينًا لوقود الطائرات (وكان 23.2 و18.5 ينًا من 10 ديسمبر، و24.2 و19.3 ينًا من 3 ديسمبر، و27.3 و21.8 ينًا من 26 نوفمبر). وبمعزل عن ذلك أُلغيت الضريبة المؤقتة على البنزين (25.1 ينًا للتر) في 31 ديسمبر 2025.[13][14]",
           "who": "كل من يشتري الوقود. وهو ليس دفعة نقدية: يذهب الدعم إلى تجار الجملة لكبح الأسعار في المحطات.[13]",
-          "when": "تسري هذه الإجراءات منذ 19 مارس 2026. ومنذ ديسمبر يجري تقليص الدعم، والخطة الأساسية رفع السعر الأساسي 5 ينات كل شهر حتى الربيع. وفي ديسمبر رُفع السعر الأساسي من 170 ينًا إلى 172 في 3 ديسمبر، ثم 174 في 10 ديسمبر، ثم 175 في 17 ديسمبر. ولم يُحدَّد موعد للنهاية.[12][13][30]",
+          "when": "تسري هذه الإجراءات منذ 19 مارس 2026. وفي ديسمبر جرى تقليص الدعم: رُفع السعر الأساسي من 170 ينًا إلى 172 في 3 ديسمبر، ثم 174 في 10 ديسمبر، ثم 175 في 17 ديسمبر. وفي 18 ديسمبر قالت رئيسة الوزراء إن الزيادات المقررة بمقدار 5 ينات كل شهر توقفت، وإن السعر الأساسي سيبقى عند 175 ينًا من يناير حتى بداية الربيع (كيودو). ولم يُحدَّد موعد للنهاية.[12][13][30][49]",
           "how": "لا شيء يلزم فعله."
         },
         {
@@ -69334,6 +69398,12 @@ module.exports = {
           "bill"
         ],
         [
+          "2026-12-18",
+          "18 ديسمبر 2026",
+          "تقول رئيسة الوزراء إن دعم الكهرباء والغاز سيستمر حتى استهلاك مارس (ويُدرس مقدار خصم مارس في ضوء الأسعار)، وإن دعم البنزين لن يُقلَّص بعد الآن: فالسعر الأساسي يبقى عند 175 ينًا من يناير حتى بداية الربيع (كيودو).[49]",
+          "reported"
+        ],
+        [
           "2026-12-23",
           "23 ديسمبر 2026",
           "نهاية الدورة بعد تمديدها (وكان مشروع القانون قد أصبح قانونًا في 14 ديسمبر).[42]",
@@ -69360,8 +69430,8 @@ module.exports = {
         [
           "2027-03",
           "مارس 2027",
-          "دعم الكهرباء والغاز لاستهلاك مارس: قالت رئيسة الوزراء إنه سيُدرس.[12]",
-          "considering"
+          "قالت رئيسة الوزراء في 18 ديسمبر إن دعم الكهرباء والغاز لاستهلاك مارس سيستمر (كيودو). وسيُدرس مقدار الخصم في ضوء الأسعار.[49]",
+          "reported"
         ],
         [
           "2027-04",
@@ -69453,7 +69523,7 @@ module.exports = {
         ],
         [
           "حتى فبراير 2027",
-          "خصم على الكهرباء وغاز المدن. ولم يُقرَّر شيء لشهر مارس.[11][12]",
+          "خصم على الكهرباء وغاز المدن. قالت رئيسة الوزراء في 18 ديسمبر إنه سيستمر حتى استهلاك مارس (بحسب التقارير)، ولم يُحدَّد المقدار.[11][49]",
           "running"
         ],
         [
