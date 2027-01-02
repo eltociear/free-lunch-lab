@@ -1515,6 +1515,10 @@
    {
     "file": "zen-kaku-gothic-new-400-ja-1bf87657bc.woff2",
     "chars": "包憶摂遮３"
+   },
+   {
+    "file": "zen-kaku-gothic-new-400-ja-f67ae9fcc1.woff2",
+    "chars": "Ⅰ園寡封曜皆筒"
    }
   ],
   "ja:body:700": [
@@ -1853,6 +1857,10 @@
    {
     "file": "zen-kaku-gothic-new-700-ja-ec2514bd7a.woff2",
     "chars": "包憶摂遮３"
+   },
+   {
+    "file": "zen-kaku-gothic-new-700-ja-9a49da4805.woff2",
+    "chars": "Ⅰ園寡封曜皆筒"
    }
   ],
   "ja:display": [
@@ -2103,6 +2111,10 @@
    {
     "file": "dela-gothic-one-400-ja-c2301441db.woff2",
     "chars": "偽富導択楽肢覚音"
+   },
+   {
+    "file": "dela-gothic-one-400-ja-faf4d4ccfa.woff2",
+    "chars": "与個専己忘格秋"
    }
   ],
   "ja:dot": [

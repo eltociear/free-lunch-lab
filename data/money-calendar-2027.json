@@ -1,0 +1,416 @@
+{
+ "about": "/ja/money-calendar-2027/ の中身。status: decided（法律・公的機関の決まりや公表）、planned（公的機関が予定として示したもの）、reported（報道だけ）。kind: start / end / do（手続き）/ pay（入金）。date があるものだけ日付が固定で、ics があるものだけ予定表ファイルに入る（日付の決まっていないものに date を付けない）。",
+ "published": "2027-01-02",
+ "updated": "2027-01-02",
+ "sources": [
+  {
+   "id": "faq",
+   "url": "https://futankeigen-shienkin.go.jp/faq.html",
+   "label": "内閣府「就業者負担軽減支援金」特設サイト：よくあるご質問"
+  },
+  {
+   "id": "proc",
+   "url": "https://futankeigen-shienkin.go.jp/procedure.html",
+   "label": "内閣府「就業者負担軽減支援金」特設サイト：受給手続のご案内"
+  },
+  {
+   "id": "mof",
+   "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/01.pdf",
+   "label": "財務省「令和9年度予算のポイント」（2026年12月25日、PDF）"
+  },
+  {
+   "id": "law",
+   "url": "https://www.cas.go.jp/jp/seisaku/kokuminkaigi/contents/20261009/siryou2.pdf",
+   "label": "内閣官房・財務省「法律案要綱」（2026年10月9日、PDF。法律は12月14日に成立）"
+  },
+  {
+   "id": "denki",
+   "url": "https://denkigas-gekihenkanwa.go.jp/",
+   "label": "資源エネルギー庁「電気・都市ガスをご利用するみなさまへ（電気・ガス料金支援）」"
+  },
+  {
+   "id": "kyodo",
+   "url": "https://www.tokyo-np.co.jp/article/535844",
+   "label": "共同通信（東京新聞）「電気ガス代支援３月まで、首相 ガソリン補助は据え置き」（2026年12月18日）"
+  },
+  {
+   "id": "nta",
+   "url": "https://www.nta.go.jp/taxes/shiraberu/shinkoku/tokushu/index.htm",
+   "label": "国税庁「令和8年分 確定申告特集」"
+  },
+  {
+   "id": "tebiki",
+   "url": "https://www.nta.go.jp/taxes/shiraberu/shinkoku/tebiki/2026/pdf/060.pdf",
+   "label": "国税庁「令和8年分 所得税及び復興特別所得税の確定申告の手引き」（PDF）"
+  },
+  {
+   "id": "cfa",
+   "url": "https://www.cfa.go.jp/policies/kokoseido/jidouteate/annai",
+   "label": "こども家庭庁「児童手当制度のご案内」"
+  },
+  {
+   "id": "nenkin",
+   "url": "https://www.nenkin.go.jp/section/faq/jukyu/uketori/uketori/shiharaiduki/20140421-01.html",
+   "label": "日本年金機構「年金はいつ支払われますか。」"
+  },
+  {
+   "id": "kogaku",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/juuyou/kougakuiryou/index.html",
+   "label": "厚生労働省「高額療養費制度を利用される皆さまへ」（2026年12月22日更新）"
+  }
+ ],
+ "events": [
+  {
+   "month": 1,
+   "when": "1月中旬ごろ",
+   "title": "支援金のシミュレーターが公式サイトに載る",
+   "text": "就業者負担軽減支援金の概算を計算できるようになる予定です。具体的な基準額も「年明け以降」に示されます。",
+   "status": "planned",
+   "kind": "start",
+   "src": [
+    "faq"
+   ],
+   "checked": "2027-01-02"
+  },
+  {
+   "month": 1,
+   "when": "1月・2月使用分",
+   "title": "電気・都市ガス代の値引きが大きくなる",
+   "text": "家庭の電気は1kWhあたり4.5円（12月使用分は1.0円）、都市ガスは1㎥あたり18円。申請はいりません。LPガスは対象外です。",
+   "status": "decided",
+   "kind": "start",
+   "src": [
+    "denki"
+   ],
+   "checked": "2027-01-02"
+  },
+  {
+   "month": 1,
+   "when": "1月から春先まで",
+   "title": "ガソリン補助の基準価格は175円のまま",
+   "text": "毎月5円ずつ引き上げる方針をやめ、据え置くと首相が12月18日に表明しました。終わりの時期は示されていません。",
+   "status": "reported",
+   "kind": "start",
+   "src": [
+    "kyodo"
+   ],
+   "checked": "2027-01-02"
+  },
+  {
+   "month": 2,
+   "when": "2月",
+   "title": "児童手当（12月・1月分）",
+   "text": "それぞれの前月分までの2か月分（12月・1月分）。支給日は市区町村の案内で確かめてください。1人あたり月額は3歳未満が1万5,000円、3歳から高校生年代までが1万円、第3子以降は3万円です。",
+   "status": "decided",
+   "kind": "pay",
+   "src": [
+    "cfa"
+   ],
+   "checked": "2027-01-02"
+  },
+  {
+   "month": 2,
+   "when": "2月15日",
+   "title": "年金の支払い（12月・1月分）",
+   "text": "12月・1月分の2か月分。年金は偶数月の15日に支払われ、15日が土日や祝日のときは直前の平日になります。",
+   "status": "decided",
+   "kind": "pay",
+   "src": [
+    "nenkin"
+   ],
+   "checked": "2027-01-02",
+   "date": "2027-02-15",
+   "ics": "年金の支払日（12月・1月分）"
+  },
+  {
+   "month": 2,
+   "when": "2月16日",
+   "title": "所得税の確定申告の受付が始まる",
+   "text": "2026年分の申告です。税金が戻る申告（還付申告）は、2月15日以前でも出せます。",
+   "status": "decided",
+   "kind": "start",
+   "src": [
+    "tebiki"
+   ],
+   "checked": "2027-01-02",
+   "date": "2027-02-16",
+   "ics": "確定申告の受付開始（2026年分の所得税）"
+  },
+  {
+   "month": 2,
+   "when": "2月使用分まで",
+   "title": "電気・都市ガス代の値引き、公式に決まっているのはここまで",
+   "text": "3月使用分も続けると首相が表明しています（下の3月）。",
+   "status": "decided",
+   "kind": "end",
+   "src": [
+    "denki"
+   ],
+   "checked": "2027-01-02"
+  },
+  {
+   "month": 3,
+   "when": "3月使用分",
+   "title": "電気・都市ガス代の支援を続ける方針",
+   "text": "首相が12月18日に表明しました。値引きの幅は「今後の物価動向を踏まえて検討」で、まだ決まっていません。",
+   "status": "reported",
+   "kind": "start",
+   "src": [
+    "kyodo"
+   ],
+   "checked": "2027-01-02"
+  },
+  {
+   "month": 3,
+   "when": "3月15日",
+   "title": "確定申告の期限（所得税・贈与税）",
+   "text": "2026年分の申告と納付の期限です。自営業や副業の収入がある人が支援金を受け取るにも、確定申告か住民税の申告が必要です。",
+   "status": "decided",
+   "kind": "do",
+   "src": [
+    "nta",
+    "proc"
+   ],
+   "checked": "2027-01-02",
+   "date": "2027-03-15",
+   "ics": "確定申告と納付の期限（2026年分の所得税・贈与税）"
+  },
+  {
+   "month": 3,
+   "when": "3月31日",
+   "title": "個人事業者の消費税の申告と納付の期限",
+   "text": "2026年分の消費税です。",
+   "status": "decided",
+   "kind": "do",
+   "src": [
+    "nta"
+   ],
+   "checked": "2027-01-02",
+   "date": "2027-03-31",
+   "ics": "個人事業者の消費税の申告と納付の期限（2026年分）"
+  },
+  {
+   "month": 4,
+   "when": "4月1日",
+   "title": "食料品の消費税が8%から1%に",
+   "text": "いまの軽減税率の対象の飲食料品が1%になります。2029年3月31日までの2年間です。酒類と外食は10%のまま。手続きはいりません。",
+   "status": "decided",
+   "kind": "start",
+   "src": [
+    "law",
+    "faq"
+   ],
+   "checked": "2027-01-02",
+   "date": "2027-04-01",
+   "ics": "食料品の消費税が8%から1%に（2029年3月31日まで）"
+  },
+  {
+   "month": 4,
+   "when": "4月",
+   "title": "就業者負担軽減支援金の制度が始まる",
+   "text": "2027年度は1人あたり年最大2万7,000円、16歳未満の子ども1人につき5,000円（政府の資料）。4月にお金が入るのではなく、最初の支給は秋以降の予定です。",
+   "status": "decided",
+   "kind": "start",
+   "src": [
+    "law",
+    "mof",
+    "faq"
+   ],
+   "checked": "2027-01-02"
+  },
+  {
+   "month": 4,
+   "when": "4月",
+   "title": "児童手当（2月・3月分）",
+   "text": "それぞれの前月分までの2か月分（2月・3月分）。支給日は市区町村の案内で確かめてください。",
+   "status": "decided",
+   "kind": "pay",
+   "src": [
+    "cfa"
+   ],
+   "checked": "2027-01-02"
+  },
+  {
+   "month": 4,
+   "when": "4月15日",
+   "title": "年金の支払い（2月・3月分）",
+   "text": "2月・3月分の2か月分。年金は偶数月の15日に支払われ、15日が土日や祝日のときは直前の平日になります。",
+   "status": "decided",
+   "kind": "pay",
+   "src": [
+    "nenkin"
+   ],
+   "checked": "2027-01-02",
+   "date": "2027-04-15",
+   "ics": "年金の支払日（2月・3月分）"
+  },
+  {
+   "month": 5,
+   "when": "5月31日",
+   "title": "公金受取口座の登録期限（支援金を申請なしで受け取る人）",
+   "text": "マイナポータルか金融機関で登録します。登録していない人も、市区町村に申請すれば受け取れます。",
+   "status": "decided",
+   "kind": "do",
+   "src": [
+    "proc",
+    "faq"
+   ],
+   "checked": "2027-01-02",
+   "date": "2027-05-31",
+   "ics": "公金受取口座の登録期限（支援金を申請なしで受け取るため）"
+  },
+  {
+   "month": 6,
+   "when": "5〜6月ごろ",
+   "title": "住民税の通知が届く",
+   "text": "会社員は5〜6月ごろに勤務先から、自営業や年金の人は市区町村から届きます。2026年の所得で決まる2027年度の住民税が課税か非課税か、ここで確かめられます。",
+   "status": "decided",
+   "kind": "do",
+   "src": [
+    "faq"
+   ],
+   "checked": "2027-01-02"
+  },
+  {
+   "month": 6,
+   "when": "6月",
+   "title": "児童手当（4月・5月分）",
+   "text": "それぞれの前月分までの2か月分（4月・5月分）。支給日は市区町村の案内で確かめてください。",
+   "status": "decided",
+   "kind": "pay",
+   "src": [
+    "cfa"
+   ],
+   "checked": "2027-01-02"
+  },
+  {
+   "month": 6,
+   "when": "6月15日",
+   "title": "年金の支払い（4月・5月分）",
+   "text": "4月・5月分の2か月分。年金は偶数月の15日に支払われ、15日が土日や祝日のときは直前の平日になります。",
+   "status": "decided",
+   "kind": "pay",
+   "src": [
+    "nenkin"
+   ],
+   "checked": "2027-01-02",
+   "date": "2027-06-15",
+   "ics": "年金の支払日（4月・5月分）"
+  },
+  {
+   "month": 8,
+   "when": "8月",
+   "title": "医療費の自己負担の上限（高額療養費）の所得区分が細かくなる",
+   "text": "所得区分を細かく分ける見直しで、厚生労働省が「8月から」としています。自分の上限は、加入している健康保険に確かめてください。",
+   "status": "planned",
+   "kind": "start",
+   "src": [
+    "kogaku"
+   ],
+   "checked": "2027-01-02"
+  },
+  {
+   "month": 8,
+   "when": "8月",
+   "title": "児童手当（6月・7月分）",
+   "text": "それぞれの前月分までの2か月分（6月・7月分）。支給日は市区町村の案内で確かめてください。",
+   "status": "decided",
+   "kind": "pay",
+   "src": [
+    "cfa"
+   ],
+   "checked": "2027-01-02"
+  },
+  {
+   "month": 8,
+   "when": "8月13日",
+   "title": "年金の支払い（6月・7月分）",
+   "text": "6月・7月分の2か月分。8月15日が日曜日なので、直前の平日の13日（金曜日）になります（年金機構の決まりから計算した日）。",
+   "status": "decided",
+   "kind": "pay",
+   "src": [
+    "nenkin"
+   ],
+   "checked": "2027-01-02",
+   "date": "2027-08-13",
+   "ics": "年金の支払日（6月・7月分）"
+  },
+  {
+   "month": 10,
+   "when": "秋ごろ",
+   "title": "支援金の認定決定通知書が届く",
+   "text": "申請がいらない人には、市区町村から届く予定です。",
+   "status": "planned",
+   "kind": "do",
+   "src": [
+    "faq"
+   ],
+   "checked": "2027-01-02"
+  },
+  {
+   "month": 10,
+   "when": "秋以降",
+   "title": "就業者負担軽減支援金の最初の支給",
+   "text": "公式サイトの予定です。日付は決まっていません。公金受取口座に振り込まれます。",
+   "status": "planned",
+   "kind": "pay",
+   "src": [
+    "faq",
+    "proc"
+   ],
+   "checked": "2027-01-02"
+  },
+  {
+   "month": 10,
+   "when": "10月",
+   "title": "児童手当（8月・9月分）",
+   "text": "それぞれの前月分までの2か月分（8月・9月分）。支給日は市区町村の案内で確かめてください。",
+   "status": "decided",
+   "kind": "pay",
+   "src": [
+    "cfa"
+   ],
+   "checked": "2027-01-02"
+  },
+  {
+   "month": 10,
+   "when": "10月15日",
+   "title": "年金の支払い（8月・9月分）",
+   "text": "8月・9月分の2か月分。年金は偶数月の15日に支払われ、15日が土日や祝日のときは直前の平日になります。",
+   "status": "decided",
+   "kind": "pay",
+   "src": [
+    "nenkin"
+   ],
+   "checked": "2027-01-02",
+   "date": "2027-10-15",
+   "ics": "年金の支払日（8月・9月分）"
+  },
+  {
+   "month": 12,
+   "when": "12月",
+   "title": "児童手当（10月・11月分）",
+   "text": "それぞれの前月分までの2か月分（10月・11月分）。支給日は市区町村の案内で確かめてください。",
+   "status": "decided",
+   "kind": "pay",
+   "src": [
+    "cfa"
+   ],
+   "checked": "2027-01-02"
+  },
+  {
+   "month": 12,
+   "when": "12月15日",
+   "title": "年金の支払い（10月・11月分）",
+   "text": "10月・11月分の2か月分。年金は偶数月の15日に支払われ、15日が土日や祝日のときは直前の平日になります。",
+   "status": "decided",
+   "kind": "pay",
+   "src": [
+    "nenkin"
+   ],
+   "checked": "2027-01-02",
+   "date": "2027-12-15",
+   "ics": "年金の支払日（10月・11月分）"
+  }
+ ]
+}

@@ -503,6 +503,12 @@ if (ONLY.includes('ja')) {
     .replace('</style>', `.hhc-lead{letter-spacing:0;font-size:36px;color:#EEF1FF}.hhc-b{font-family:"${BODY.ja}",sans-serif;font-weight:700;line-height:1.25;color:#FFD66B;word-break:auto-phrase;text-wrap:balance}.hhc-s{-webkit-line-clamp:2;color:#C9D0EE}</style>`);
   for (const [rel, html] of [['city/ja/index.jpg', cityHtml('市の給付金・補助', '20の政令指定都市。金額・対象・期限・問い合わせ先')], ...CBD.cities.map(c => [`city/ja/${c.slug}.jpg`, cityHtml(`${c.name}の給付金・補助`, '金額・対象・期限・問い合わせ先')])]) { const key = hash(html); if (fresh(rel, key)) kept++; else todo.push({ rel, key, mk: () => html, format: 'jpeg' }); }
 }
+// ja だけのページ: お金のカレンダーと、住民税非課税世帯の給付金
+if (ONLY.includes('ja')) {
+  const html2 = (lead, main, sub, chip) => frame('ja', 'essay', `<div class="mid"><p class="lbl hhc-lead">${esc(lead)}</p><p class="hhc-b" data-fit="104,46,260"><bdi>${esc(main)}</bdi></p><p class="desc hhc-s" data-fit="32,22,100">${esc(sub)}</p></div><div class="chips"><span>${esc(chip)}</span></div>`)
+    .replace('</style>', `.hhc-lead{letter-spacing:0;font-size:36px;color:#EEF1FF}.hhc-b{font-family:"${BODY.ja}",sans-serif;font-weight:700;line-height:1.25;color:#FFD66B;word-break:auto-phrase;text-wrap:balance}.hhc-s{-webkit-line-clamp:2;color:#C9D0EE}</style>`);
+  for (const [rel, html] of [['jpage/ja/money-calendar.jpg', html2('いつ入る、何をいつまでに', '2027年のお金のカレンダー', '年金・児童手当の支給月、確定申告、食料品の消費税1%、支援金', '出典つき')], ['jpage/ja/hikazei.jpg', html2('2027年にある？', '住民税非課税世帯の給付金', 'いま使える国の支援と、自分が非課税かの確かめ方', '公式サイトで確認')]]) { const key = hash(html); if (fresh(rel, key)) kept++; else todo.push({ rel, key, mk: () => html, format: 'jpeg' }); }
+}
 // 2027年の家計計算機（/calc/2027/、ja と en）: 入口と、合計だけの結果カード（文字は build.js が書く src/home-2027-cards.json）
 const H27 = require('./src/home-2027.js'), H27_CARDS = JSON.parse(fs.readFileSync(path.join(__dirname, 'src/home-2027-cards.json'), 'utf8'));
 for (const lang of ONLY.filter(l => H27.LANGS.includes(l))) {

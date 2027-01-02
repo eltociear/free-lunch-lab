@@ -114,7 +114,7 @@ function result(s, url) {
     + (D.base && PAGE_C !== c.id ? '<p class="cx-cty"><a href="' + D.base + c.id + '/">' + esc(fill(L.calcCtyLink, { country: c.name[LANG] })) + '</a></p>' : '')
     + '<div class="qz-acts cx-acts"><a class="btn solid qz-x" id="cxX" href="' + esc(x) + '" target="_blank" rel="noopener">' + esc(L.calcShareX) + '</a>'
     // はてなブックマーク（日本語だけ）: ページ（クエリなし）のエントリーへのただのリンク
-    + (LANG === 'ja' ? '<a class="btn line" href="https://b.hatena.ne.jp/entry/s/' + esc(url.replace(/^https?:\/\//, '')) + '" target="_blank" rel="noopener" aria-label="はてなブックマークに追加">はてブ</a>' : '')
+    + (LANG === 'ja' ? '<a class="btn line" href="https://b.hatena.ne.jp/entry/s/' + esc(url.replace(/^https?:\/\//, '')) + '" target="_blank" rel="noopener" aria-label="はてブ（はてなブックマーク）に追加">はてブ</a>' : '')
     + '<button class="btn line cx-copy" type="button" id="cxCopy" data-url="' + esc(shareUrl(s, url)) + '">' + esc(L.copyLink) + '</button></div>'
     + '<p class="cx-copied" id="cxCopied" role="status" aria-live="polite"></p>';
 }

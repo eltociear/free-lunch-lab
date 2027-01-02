@@ -193,7 +193,7 @@ function result(s, url, js) {
   var x2 = 'https://x.com/intent/post?text=' + encodeURIComponent(shareText(s, url));
   var second = LANG === 'ja' ? ['LINE', 'https://social-plugins.line.me/lineit/share?url=' + encodeURIComponent(shareUrl(s, url, 'line'))] : ['WhatsApp', 'https://wa.me/?text=' + encodeURIComponent(shareHead(s) + '\n' + shareUrl(s, url, 'wa'))];
   // はてなブックマーク（日本語だけ）: 計算機のページ（クエリなし）のエントリーへのただのリンク
-  var hb = LANG === 'ja' ? '<a class="btn shr-o" href="https://b.hatena.ne.jp/entry/s/' + esc(url.replace(/^https?:\/\//, '')) + '" target="_blank" rel="noopener" aria-label="はてなブックマークに追加">はてブ</a>' : '';
+  var hb = LANG === 'ja' ? '<a class="btn shr-o" href="https://b.hatena.ne.jp/entry/s/' + esc(url.replace(/^https?:\/\//, '')) + '" target="_blank" rel="noopener" aria-label="はてブ（はてなブックマーク）に追加">はてブ</a>' : '';
   return out + '<div class="hh-share"><h2 class="cx-cmph hh-h">' + esc(L.hhShareH) + '</h2>'
     + '<figure class="hh-card"><canvas id="hhCv" width="1200" height="630" role="img" aria-label="' + esc(shareHead(s)) + '"></canvas></figure>'
     + '<div class="qz-acts hh-acts"><a class="btn solid qz-x" id="hhX" href="' + esc(x2) + '" target="_blank" rel="noopener">' + esc(L.hhShareX) + '</a>'

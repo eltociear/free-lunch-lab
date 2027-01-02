@@ -1,7 +1,7 @@
 // デプロイのあとの確かめ: 主なページが 200 を返し、2つの給付金ガイドに src/data.js の更新日が出ているか（反映の遅れに備えて何度か試す）
 const { SITE_URL, WRP, JB } = require('../src/data.js');
 const guide = (id, day) => [`/guides/${id}/`, `/ja/guides/${id}/`].map(p => [p, `datetime="${day}"`]);
-const checks = [['/', '</html>'], ['/ja/', '</html>'], ['/ar/', '</html>'], ['/services.json', '{'], ['/sitemap.xml', '<urlset'], ...guide(WRP.id, WRP.updated), ...guide(JB.id, JB.updated)];
+const checks = [['/', '</html>'], ['/ja/', '</html>'], ['/ar/', '</html>'], ['/services.json', '{'], ['/sitemap.xml', '<urlset'], ['/ja/money-calendar-2027/money-calendar-2027.ics', 'BEGIN:VCALENDAR'], ['/ja/juminzei-hikazei-2027/', '</html>'], ...guide(WRP.id, WRP.updated), ...guide(JB.id, JB.updated)];
 const wait = ms => new Promise(r => setTimeout(r, ms));
 (async () => {
   let left = checks;

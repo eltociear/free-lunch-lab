@@ -48,7 +48,7 @@ function langMenu(lang, pathFor, langs = langsOf(pathFor)) {
 }
 // 言語メニューの外を押すか Esc で閉じる
 const MENU_JS = `<script>(function(){function close(f,k){document.querySelectorAll('details.lm[open]').forEach(function(d){if(d===k)return;d.removeAttribute('open');if(f)d.querySelector('summary').focus()})}document.addEventListener('click',function(e){var a=e.target.closest('.hm a');close(false,a?null:e.target.closest('details.lm'))});document.addEventListener('keydown',function(e){if(e.key==='Escape')close(true)})})()</script>`;
-// ヘッダーの行き先（全ページ共通）: 給付金・計算機・AI・エッセイ・アプリ一覧・FAQ。?s=nav-… で数える。
+// ヘッダーの行き先（全ページ共通）: 給付金・計算機・AI・エッセイ・アプリ一覧・FAQ。印 nav-… で数える（?s= は書き出すときに data-s へ移る。moveMarks）。
 // 広い画面は横並び（.nav）、狭い画面はメニュー（details なので JS なしでも開く）。どちらか一方だけが表示される
 const NAV = [['ben', l => `${urlPath(l)}guides/${JB.id}/`], ['calc', l => `${urlPath(l)}calc/`], ['ai', l => `${urlPath(l)}ai/`], ['essays', l => `${urlPath(l)}essays/`], ['apps', l => urlPath(l), '#list'], ['faq', l => urlPath(l), '#faq']];
 function navMenu(lang, here) {
@@ -1008,9 +1008,9 @@ const firstClause = t => t.split(/[。；;؛]|\.\s(?=\D)/u)[0].trim();
 // はてなブックマーク（日本語ページだけ）。そのページのエントリー https://b.hatena.ne.jp/entry/s/{host}{path} へのただのリンク（外部スクリプト・クッキーなし）
 // URL は canonical のまま（クエリ・# なし）。はてなは URL ごとに数えるので、?s= を付けると人気エントリーへの数が割れる。はてなからの訪問は参照元 b.hatena.ne.jp で見える
 const hatenaHref = url => `https://b.hatena.ne.jp/entry/s/${url.split(/[?#]/)[0].replace(/^https:\/\//, '')}`;
-const HATENA_LABEL = 'はてなブックマークに追加';
+const HATENA_LABEL = 'はてブ（はてなブックマーク）に追加';
 function hatenaLink(head, url, compact) {
-  return `<a class="btn shr-o" href="${esc(hatenaHref(url))}" target="_blank" rel="noopener" aria-label="${HATENA_LABEL}">${compact ? 'はてブ' : 'はてなブックマーク'}</a>`;
+  return `<a class="btn shr-o" href="${esc(hatenaHref(url))}" target="_blank" rel="noopener" aria-label="${compact ? HATENA_LABEL : 'はてなブックマークに追加'}">${compact ? 'はてブ' : 'はてなブックマーク'}</a>`;
 }
 // mk を渡すと、ボタンごとに経路の印の付いた URL を使う（mk('x') など）。渡さなければ url のまま
 function shareRow(lang, head, url, { compact = false, label = '', id = '', mk = null } = {}) {
@@ -1269,9 +1269,10 @@ function clientScript(lang) {
 }
 
 // トップのいちばん上の「いま」の2行（?s=home-now-…）。ja は給付金、ほかの言語はエッセイが先。話題が変わったら NOW と文言を入れ替える
-const NOW = { ai: 'calc/ai-dividend/', wrp: `guides/${WRP.id}/`, essay: 'essays/spacex-shares-trump-accounts/', h27: 'calc/2027/', cs: 'calc/child-shares/' };
+const NOW = { ai: 'calc/ai-dividend/', wrp: `guides/${WRP.id}/`, essay: 'essays/spacex-shares-trump-accounts/', h27: 'calc/2027/', cs: 'calc/child-shares/', jb: `guides/${JB.id}/`, cal: 'money-calendar-2027/' };
+const NOW_JA = { jb: '給付金は2027年いつ・いくら？ 国の一覧', cal: '2027年のお金のカレンダー：年金、児童手当、申告の期限' };
 // h27 の文言は src/home-2027.js、cs は src/child-shares.js
-const homeNow = lang => { const L = T[lang], O = L.homeNow; return `<nav class="now" aria-label="${esc(O.label)}"><b>${esc(O.label)}</b><ul>${(lang === 'ja' ? ['h27', 'essay', 'cs', 'wrp'] : lang === 'en' ? ['essay', 'cs', 'ai', 'h27'] : ['essay', 'ai']).map(k => `<li><a href="${NOW[k]}?s=home-now-${k}">${esc(k === 'h27' ? H27.TEXT[lang].now : k === 'cs' ? CS.TEXT[lang].now : O[k])}</a></li>`).join('')}</ul></nav>`; };
+const homeNow = lang => { const L = T[lang], O = L.homeNow; return `<nav class="now" aria-label="${esc(O.label)}"><b>${esc(O.label)}</b><ul>${(lang === 'ja' ? ['jb', 'cal', 'h27', 'wrp'] : lang === 'en' ? ['essay', 'cs', 'ai', 'h27'] : ['essay', 'ai']).map(k => `<li><a href="${NOW[k]}?s=home-now-${k}">${esc(k === 'h27' ? H27.TEXT[lang].now : k === 'jb' || k === 'cal' ? NOW_JA[k] : k === 'cs' ? CS.TEXT[lang].now : O[k])}</a></li>`).join('')}</ul></nav>`; };
 
 // トップのヒーローの下の入口（相対パス。?s=home-country / home-hh / home-essay で押された数を数える）。
 // 国のカードは言語の既定の国（en はアメリカの数字を見せて、主ボタンは全部の国の一覧）。エッセイは新しい順に3本
@@ -1332,7 +1333,7 @@ for (const lang of LANGS) {
     quizCard: qzCard(lang, 'home-quiz'),
     homeEntry: homeEntry(lang),
     homeNow: homeNow(lang),
-    cta2: lang === 'ja' ? `guides/${JB.id}/?s=home-cta-ben` : 'calc/countries/?s=home-cta-calc',
+    cta: (lang === 'ja' ? [[`guides/${JB.id}/?s=home-cta-ben`, L.ctaHow], ['#list', L.ctaList]] : [['#list', L.ctaList], ['calc/countries/?s=home-cta-calc', L.ctaHow]]).map(([h, t], i) => `<a class="btn ${i ? 'line' : 'solid'}" href="${h}">${t}</a>`).join('\n      '),
     showAll: esc(L.showAll.replace('{n}', live.length)),
     rankHome: `<p class="news-more rv"><a class="orgs-tl" href="ranking/">${esc(L.rankHome.replace('{n}', live.length))} →</a></p>`,
     calcIdxHome: esc(L.calcIdxLink.replace('{n}', CALC_WORLD.length)),
@@ -2606,6 +2607,10 @@ const NEXT_TOOL = {
   wrp: l => [wrpPath(l), WRP[l].title, WRP[l].desc, `guide/${l}/${WRP.id}.jpg`],
   jb: l => [jbPath(l), JB[l].title, JB[l].desc, `guide/${l}/${JB.id}.jpg`],
   hh: l => [hhPath(l), T[l].hhH1, T[l].hhDesc, `hh/${l}/index.jpg`],
+  h27: l => [h27Path(l), H27.TEXT[l].h1, H27.TEXT[l].desc, `h27/${l}/index.jpg`],
+  cal: l => [mcPath(l), MC.TEXT.h1, MC.TEXT.desc, `jpage/${l}/money-calendar.jpg`],
+  hikazei: l => [hzPath(l), HZ.TEXT.title, HZ.TEXT.desc, `jpage/${l}/hikazei.jpg`],
+  city: l => [cbIdxPath(l), CB.TEXT.h1, CB.TEXT.desc, `city/${l}/index.jpg`],
 };
 function readNext(lang, keys, from, h = T[lang].rnH, max = 3, compact = false) {
   const items = [...new Set(keys)].slice(0, max).map(k => { if (NEXT_TOOL[k]) return [k, ...NEXT_TOOL[k](lang)]; const e = ESSAYS.find(x => x.id === k); if (!e) throw new Error(`readNext ${from}: ${k}`); return [k, essayPath(lang, e), e.title[lang] || e.title.en, e.desc[lang] || e.desc.en, `essay/${PART[lang] ? 'en' : lang}/${e.id}.jpg`]; });
@@ -2913,6 +2918,10 @@ const WR_CSS = `<style>
 .g-fold details>*+*{margin-top:10px}
 .g-old{margin-bottom:14px}.g-old summary{min-height:44px;font-size:.92rem;font-weight:700;color:var(--muted)}
 .g-fold .fn{margin:0;padding:0;border:0}
+.nx{display:grid;gap:8px;margin-top:8px;padding:0}.nx h3{margin:0;font-family:var(--f-body);font-weight:700;font-size:1.05rem}
+.nx ul{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}.nx li+li{border-top:1px solid var(--line)}
+.nx a{display:grid;gap:2px;padding:12px 16px;text-decoration:none;line-height:1.6}.nx b{color:var(--accent);text-decoration:underline;text-underline-offset:4px}.nx span{font-size:.88rem;color:var(--muted)}
+.wr article>.shr-top{margin-top:18px}
 .rn-c ul{display:grid;gap:0;margin:0;padding:0;list-style:none}.rn-c li+li{border-top:1px solid var(--line)}.rn-c a{display:block;padding:11px 0;font-weight:700;line-height:1.55}
 </style>`;
 // ガイドの共通部品: 閉じておく節（文字は HTML に残る）・目次・年表。脚注や目次から飛んだら FOLD_JS が開く
@@ -2951,10 +2960,10 @@ function wrpPage(lang) {
   const body = `<nav class="crumbs" aria-label="${esc(L.crumbLabel)}"><ol><li><a href="${home}">${esc(L.brandPlain)}</a></li><li aria-current="page">${esc(W.short)}</li></ol></nav>
 <main class="guide wr">
 <article>
-<header class="orgs-head"><p class="eyebrow">${esc(W.eb)}</p><h1>${h1Html(updTitle(W.title, WRP.updated, lang), lang)}</h1><p class="byline">${esc(L.essayBy)} · <time datetime="${WRP.updated}">${esc(W.updatedL)} ${esc(longDate(WRP.updated, lang))}</time></p>
-${shareRow(lang, W.title, url, { compact: true, mk: k => `${url}?s=${k}` })}</header>
+<header class="orgs-head"><p class="eyebrow">${esc(W.eb)}</p><h1>${h1Html(updTitle(W.title, WRP.updated, lang), lang)}</h1><p class="byline">${esc(L.essayBy)} · <time datetime="${WRP.updated}">${esc(W.updatedL)} ${esc(longDate(WRP.updated, lang))}</time></p></header>
 <section class="wr-ans" id="wr-answer" aria-labelledby="wr-ans-h"><h2 id="wr-ans-h">${esc(W.answerH)}</h2><p class="wr-tldr">${fn(W.tldr)}</p><p class="wr-go"><a class="btn wr-gob" href="#wr-calc">${esc(W.calcH)} ↓</a></p><dl>${W.answer.map(([k, v, st]) => `<div><dt>${esc(k)}</dt><dd>${fn(v)}${chip(st)}</dd></div>`).join('')}</dl></section>
 <p class="cx-idx"><a href="${esc(WRP.official)}" target="_blank" rel="noopener">${esc(W.officialL)} ↗</a></p>
+${shareRow(lang, W.title, url, { compact: true, mk: k => `${url}?s=${k}` })}
 ${gToc(lang, toc)}
 <section class="g-sec" id="wr-calc"><h2>${esc(W.calcH)}</h2>
 <noscript><p class="hh-nojs">${esc(C.noJs)}</p></noscript>
@@ -2962,9 +2971,9 @@ ${gToc(lang, toc)}
 <p class="hh-sr" id="wrLive" aria-live="polite"></p>
 <section class="cx-res hh-res" id="wrRes">${X.result(s0)}</section>
 <p class="wr-note">${fn(W.calcIntro)}</p>
-${h27Line(lang, 'from', 'wrp-h27')}${wrShare(lang, s0)}
+${nextSteps(lang, lang === 'ja' ? ['h27', 'jb', 'cal', 'city'] : ['h27', 'jb', 'hh'])}
+${wrShare(lang, s0)}
 </section>
-${readNext(lang, ['jb', 'hh', 'support-payment-100000-yen-vs-basic-income'], 'wrp', T[lang].rnH, 3, true)}
 <section class="wr-ans wr-un" id="wr-open"><div class="wr-open"><h3>${esc(W.openH)}</h3><ul>${W.open.map(x => `<li>${fn(x)}</li>`).join('')}</ul></div></section>
 ${secs(1, 2)}
 ${secs(0, 1)}
@@ -3101,6 +3110,8 @@ const wrpDrift = () => {
 const jbPath = l => `${urlPath(l)}guides/${JB.id}/`;
 const jbAbs = l => SITE_URL + jbPath(l);
 const JBF = require('./data/japan-benefits-2026.json');
+const PICK = require('./src/benefits-pick.js');
+for (const l of LANGS) { JB[l].pick = PICK[l]; if (PICK[l].items.length !== PICK.IDS.length) throw new Error(`benefits-pick ${l}: ${PICK.IDS.length} items`); }
 const JB_STATUS = ['running', 'bill', 'considering', 'reported', 'none', 'ended'];
 const JB_FIELDS = ['title', 'short', 'eb', 'desc', 'asOf', 'tldr', 'nextH', 'next', 'calcH', 'calcIntro', 'calcMore', 'lead', 'answerH', 'answer', 'legend', 'openH', 'open', 'toc', 'listH', 'items', 'fieldL', 'scamH', 'scam', 'localH', 'local', 'timelineH', 'timeline', 'faqH', 'faq', 'relatedH', 'related', 'logH', 'updatedL', 'statusL', 'wrpLink', 'hhLink', 'about'];
 const JB_ITEM_FIELDS = ['name', 'gist', 'amount', 'who', 'when', 'how'];
@@ -3168,10 +3179,33 @@ const JB_CSS = `<style>
 .jb-dl dt{font-weight:700;font-size:.92rem}
 .jb-dl dd{margin:0;font-size:.92rem;line-height:1.75;min-width:0;overflow-wrap:anywhere}
 @media (max-width:520px){.jb-dl div{grid-template-columns:1fr}}
+.jb-pick{margin-top:16px;padding:0;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}
+.jb-pick h2{margin:0;padding:12px 16px 8px;font-family:var(--f-body);font-weight:700;font-size:1.1rem}
+.jb-pick details{border-top:1px solid var(--line)}
+.jb-pick summary{display:flex;align-items:center;gap:10px;min-height:48px;padding:6px 16px;cursor:pointer;list-style:none;font-weight:700;line-height:1.5}
+.jb-pick summary::-webkit-details-marker{display:none}
+.jb-pick summary::after{content:"";flex:none;width:7px;height:7px;margin-inline-start:auto;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+.jb-pick details[open] summary::after{transform:translateY(1px) rotate(-135deg)}
+.jb-pick p{margin:0;padding:0 16px 6px;font-size:.95rem;line-height:1.8;overflow-wrap:anywhere}
+.jb-pick ul{list-style:none;margin:0;padding:0 16px 10px}
+.jb-pick li a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;line-height:1.5;color:var(--accent)}
 .jb-scam{margin-top:16px;padding:14px 16px;border:1px solid color-mix(in srgb,var(--stamp) 45%,var(--line));border-inline-start:4px solid var(--stamp);border-radius:14px;background:var(--surface)}
 .jb-scam h2{margin:0 0 6px;font-family:var(--f-body);font-weight:700;font-size:1.05rem;color:var(--stamp)}
 .jb-scam ul{margin:0;padding-inline-start:1.2em;display:grid;gap:4px;font-size:.92rem;line-height:1.7}
 </style>`;
+// 「あなたはどれ？」: 答えのすぐ下に置く、開いて読む短い答えと行き先。details なので JavaScript なしで動く
+function jbPick(lang, fn) {
+  const P = JB[lang].pick, l = P.l, ja = lang === 'ja', arrow = RTL.has(lang) ? '←' : '→', w = wrpPath(lang);
+  const to = { work: [[`${w}?s=pick-work#wr-table`, l.table]], kids: [['#wr-calc', l.calc]], exempt: [ja ? [`${hzPath(lang)}?s=pick-exempt`, l.hikazei] : ['#jb-lowincome', l.lowincome]], pension: [[`${w}?s=pick-pension#wr-groups`, l.groups], ['https://futankeigen-shienkin.go.jp/faq.html', l.faq]], city: [...(ja ? [[`${cbIdxPath(lang)}?s=pick-city`, l.city]] : []), ['#jb-local', l.local]] };
+  return `<section class="jb-pick" id="jb-pick" aria-labelledby="jb-pick-h"><h2 id="jb-pick-h">${esc(P.h)}</h2>${P.items.map(([q, a], i) => `<details><summary>${esc(q)}</summary><p>${fn(a)}</p><ul>${to[PICK.IDS[i]].map(([h, t]) => `<li><a href="${h}"${/^https/.test(h) ? ' target="_blank" rel="noopener"' : ''}>${esc(t)} ${/^https/.test(h) ? '↗' : h[0] === '#' ? '↓' : arrow}</a></li>`).join('')}</ul></details>`).join('')}</section>`;
+}
+// 「次にできること」: 計算機の結果のすぐ下。題と、そこで何がわかるか。そのページがない言語では出さない
+function nextSteps(lang, keys) {
+  const P = JB[lang].pick, to = { wrp: [wrpPath, '#wr-table'], h27: [h27Path], jb: [jbPath], hh: [hhPath], cal: [mcPath], hikazei: [hzPath], city: [cbIdxPath] };
+  const list = keys.filter(k => !to[k][0].only || to[k][0].only.includes(lang));
+  for (const k of list) if (!P.steps[k]) throw new Error(`benefits-pick ${lang}.steps.${k}`);
+  return `<section class="nx" aria-labelledby="nx-h"><h3 id="nx-h">${esc(P.stepH)}</h3><ul>${list.map(k => `<li><a href="${to[k][0](lang)}?s=next-${k}${to[k][1] || ''}"><b>${esc(P.steps[k][0])}</b><span>${esc(P.steps[k][1])}</span></a></li>`).join('')}</ul></section>`;
+}
 // 一覧のページの計算機は、支援金だけの小さい版（D.mini）
 const JB_D = Object.fromEntries(LANGS.map(l => [l, { ...WR_D[l], mini: 1 }]));
 const context2 = l => wrJs.context(l, JB_D[l], WRP[l].calc);
@@ -3201,28 +3235,28 @@ function jbPage(lang) {
     const checked = `<div><dt>${esc(F.checked)}</dt><dd><time datetime="${m.checked}">${esc(longDate(m.checked, lang))}</time></dd></div>`;
     const more = (it.more || []).map(p => `<p>${fn(p)}</p>`).join('');
     const link = m.link ? `<p class="cx-idx"><a href="${urlPath(lang)}${m.link.slice(1)}?s=jb-${it.id}">${esc(F.more)} ${arrow}</a>${m.official ? ` · <a href="${esc(m.official)}" target="_blank" rel="noopener">${esc(WRP[lang].officialL)} ↗</a>` : ''}</p>` : '';
-    return `<section class="g-sec jb-item" id="jb-${it.id}"><h2>${esc(it.name)}${chip(m.status)}</h2><dl class="jb-dl">${rows}${checked}</dl>${more}${link}</section>`;
+    return `<section class="g-sec jb-item" id="jb-${it.id}"><h2>${esc(it.name)}${chip(m.status)}</h2><dl class="jb-dl">${rows}${checked}</dl>${more}${link}${lang === 'ja' && it.id === 'lowincome' ? `<p class="cx-idx"><a href="${hzPath(lang)}?s=jb-lowincome">${esc(J.pick.l.hikazei)} →</a></p>` : ''}</section>`;
   }).join('\n');
   const body = `<nav class="crumbs" aria-label="${esc(L.crumbLabel)}"><ol><li><a href="${home}">${esc(L.brandPlain)}</a></li><li aria-current="page">${esc(J.short)}</li></ol></nav>
 <main class="guide wr jb">
 <article>
-<header class="orgs-head"><p class="eyebrow">${esc(J.eb)}</p><h1>${h1Html(updTitle(J.title, JB.updated, lang), lang)}</h1><p class="byline">${esc(L.essayBy)} · <time datetime="${JB.updated}">${esc(J.updatedL)} ${esc(longDate(JB.updated, lang))}</time></p>
-${shareRow(lang, J.title, url, { compact: true, mk: k => `${url}?s=${k}` })}</header>
+<header class="orgs-head"><p class="eyebrow">${esc(J.eb)}</p><h1>${h1Html(updTitle(J.title, JB.updated, lang), lang)}</h1><p class="byline">${esc(L.essayBy)} · <time datetime="${JB.updated}">${esc(J.updatedL)} ${esc(longDate(JB.updated, lang))}</time></p></header>
 <section class="wr-ans" id="jb-answer" aria-labelledby="jb-ans-h"><h2 id="jb-ans-h">${esc(J.answerH)}</h2><p class="wr-tldr">${fn(J.tldr)}</p><p class="wr-go"><a class="btn wr-gob" href="#wr-calc">${esc(J.calcH)} ↓</a></p><dl>${J.answer.map(([k, v, st]) => `<div><dt>${esc(k)}</dt><dd>${fn(v)}${chip(st)}</dd></div>`).join('')}</dl></section>
+${jbPick(lang, fn)}
+${shareRow(lang, J.title, url, { compact: true, mk: k => `${url}?s=${k}` })}
 ${gToc(lang, toc)}
 <section class="g-sec" id="wr-calc"><h2>${esc(J.calcH)}</h2>
 <form class="cx-form hh-form" id="wr" onsubmit="return false"><div class="hh-ctl" id="wrCtl">${X.controls(s0)}</div></form>
 <p class="hh-sr" id="wrLive" aria-live="polite"></p>
 <section class="cx-res hh-res" id="wrRes">${X.result(s0)}</section>
 <p class="wr-note">${esc(J.calcIntro)}</p>
-${h27Line(lang, 'from', 'jb-h27')}${wrShare(lang, s0)}
-<p class="cx-idx"><a href="${wrpPath(lang)}?s=jb-calc">${esc(J.calcMore)} ${arrow}</a></p></section>
-${readNext(lang, ['wrp', 'japan-uniform-payment-vs-targeted', 'hh'], 'jb', T[lang].rnH, 3, true)}
+${nextSteps(lang, lang === 'ja' ? ['wrp', 'h27', 'cal', 'hikazei', 'city'] : ['wrp', 'h27', 'hh'])}
+${wrShare(lang, s0)}</section>
 <section class="wr-ans wr-un" id="jb-open"><div class="wr-open"><h3>${esc(J.openH)}</h3><ul>${J.open.map(x => `<li>${fn(x)}</li>`).join('')}</ul></div></section>
 ${sec('jb-next', J.nextH, `<dl class="jb-dl">${J.next.map(([w, t, st]) => `<div><dt>${esc(w)}</dt><dd>${fn(t)}${chip(st)}</dd></div>`).join('')}</dl>`)}
 ${sec('jb-list', J.listH, `<ul class="jb-ov">${J.items.map(it => `<li><a class="jb-n" href="#jb-${it.id}">${esc(it.name)}</a><span>${chip(meta(it.id).status)}</span><p class="jb-g">${esc(plain(it.gist))}</p></li>`).join('')}</ul>`)}
 ${items}
-${sec('jb-local', J.localH, J.local.map(p => Array.isArray(p) ? `<ul class="g-list">${p.map(x => `<li>${fn(x)}</li>`).join('')}</ul>` : `<p>${fn(p)}</p>`).join('') + (lang === 'ja' ? `<p class="cx-idx"><a href="${cbIdxPath(lang)}?s=jb-city">${esc(CB.TEXT.h1)} →</a></p>` : ''))}
+${sec('jb-local', J.localH, J.local.map(p => Array.isArray(p) ? `<ul class="g-list">${p.map(x => `<li>${fn(x)}</li>`).join('')}</ul>` : `<p>${fn(p)}</p>`).join('') + (lang === 'ja' ? `<p class="cx-idx"><a href="${cbIdxPath(lang)}?s=jb-city">${esc(CB.TEXT.h1)} →</a></p>${cbFind('h3')}` : ''))}
 <section class="jb-scam" id="jb-scam"><h2>${esc(J.scamH)}</h2><ul>${J.scam.map(x => `<li>${fn(x)}</li>`).join('')}</ul></section>
 ${sec('jb-dates', J.timelineH, gTimeline(lang, J.timeline, JB.updated, fn, chip))}
 ${sec('jb-faq', J.faqH, `<div class="faq">${J.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${fn(a)}</p></details>`).join('')}</div>`)}
@@ -3283,6 +3317,8 @@ const CB_CSS = `<style>
 const cbScam = () => `<section class="jb-scam"><h2>${esc(CB.TEXT.scamH)}</h2><ul>${CB.TEXT.scam.map(x => `<li>${esc(x)}</li>`).join('')}</ul></section>`;
 const cbScript = L => shareScript(L) + `<script>(function(){${CB.CLIENT}${CB.BOOT}})()</script>`;
 const cbHow = () => `<section class="g-sec"><h2>${esc(CB.TEXT.howH)}</h2><ul class="g-list">${CB.TEXT.how.map(t => `<li>${esc(t)}</li>`).join('')}</ul><p class="cx-idx"><a href="${jbPath('ja')}?s=city">${esc(CB.TEXT.guide)} →</a></p></section>`;
+// 20の市のほかの探し方（一覧のページと、給付金の一覧の「お住まいの市区町村の給付」）
+const cbFind = h => `<${h} class="cb-fh">${esc(CB.TEXT.findH)}</${h}><ul class="g-list">${CB.TEXT.find.map(t => `<li>${esc(t)}</li>`).join('')}</ul>`;
 const cbLd = (crumbs, url, name, desc) => ({ '@context': 'https://schema.org', '@graph': [{ '@type': 'BreadcrumbList', itemListElement: crumbs.map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: u })) }, { '@type': 'WebPage', name, url, description: desc, inLanguage: 'ja', dateModified: CBD.updated }] });
 function cbItem(it) {
   const F = CB.TEXT.f, day = `<time datetime="${it.checked}">${esc(longDate(it.checked, 'ja'))}</time>`;
@@ -3324,13 +3360,93 @@ function cbIndexPage() {
 <header class="orgs-head"><p class="eyebrow">${esc(M.eb)}</p><h1>${esc(M.h1)}</h1><p class="byline"><time datetime="${CBD.updated}">${esc(longDate(CBD.updated, lang))}</time>に市の公式サイトで確認</p><p class="orgs-intro">${esc(M.intro)}</p></header>
 ${cbScam()}
 <section class="g-sec"><h2>市をえらぶ</h2><ul class="cb-g">${cbPages.map(card).join('')}</ul></section>
+<section class="g-sec" id="find">${cbFind('h2')}</section>
 ${none.length ? `<section class="g-sec"><h2>${esc(M.noCity)}</h2><ul class="g-list">${none.map(c => `<li><a href="${esc(c.site)}" target="_blank" rel="noopener">${esc(c.name)}の${esc(M.site)}</a></li>`).join('')}</ul></section>` : ''}
 ${shareRow(lang, M.h1, url, { compact: true, mk: k => `${url}?s=${k}` })}
 ${cbHow()}
-${readNext(lang, ['jb', 'wrp', 'hh'], 'city')}
+${readNext(lang, ['jb', 'cal', 'hikazei'], 'city')}
 </main>`;
   return shell(lang, { title: `${M.h1} | ${L.title}`, desc: clip(M.desc, lang), hrefFor: cbIdxAbs, pathFor: cbIdxPath, ld: cbLd([[L.brandPlain, abs(lang)], [M.short, url]], url, M.h1, M.desc), ogType: 'website', body, script: cbScript(L), image: ogImage('city/ja/index.jpg'), extraHead: WR_CSS + '\n' + JB_CSS + '\n' + CB_CSS + '\n' });
 }
+// ---- ja だけのページ2つ: 2027年のお金のカレンダー（/ja/money-calendar-2027/、中身は data/money-calendar-2027.json と src/money-calendar.js）と、
+// 住民税非課税世帯の給付金（/ja/juminzei-hikazei-2027/、中身は src/hikazei.js）。市のページと同じ試験の扱い
+const MC = require('./src/money-calendar.js'), HZ = require('./src/hikazei.js');
+const mcPath = only(['ja'], l => `${urlPath(l)}money-calendar-2027/`), mcAbs = only(['ja'], l => SITE_URL + mcPath(l));
+const hzPath = only(['ja'], l => `${urlPath(l)}juminzei-hikazei-2027/`), hzAbs = only(['ja'], l => SITE_URL + hzPath(l));
+const MC_ICS = 'money-calendar-2027.ics';
+// [出典の id] を、出てきた順の番号の脚注にする
+function jpNotes(sources) {
+  const order = [], fn = t => esc(t).replace(/\{([^|}]+)\|([^}]+)\}/g, (_, x, p) => `<a href="/ja${p}">${x}</a>`).replace(/\[([a-z]+\d?)\]/g, (_, id) => { let n = order.indexOf(id) + 1; const first = !n; if (first) n = order.push(id); return `<sup class="fnref"><a href="#fn-${n}"${first ? ` id="ref-${n}"` : ''}>${n}</a></sup>`; });
+  const list = () => `<div class="fn"><ol>${order.map((id, i) => { const [, url, label] = sources.find(s => s[0] === id); return `<li id="fn-${i + 1}"><a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a> <a class="fnback" href="#ref-${i + 1}" aria-label="↩">↩</a></li>`; }).join('')}</ol></div>`;
+  return { fn, list, plain: t => String(t).replace(/\{([^|}]+)\|[^}]+\}/g, '$1').replace(/\[[a-z]+\d?\]/g, '') };
+}
+const jpLd = (short, url, title, desc, d, img, faq) => [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: T.ja.brandPlain, item: abs('ja') }, { '@type': 'ListItem', position: 2, name: short, item: url }] },
+  { '@context': 'https://schema.org', '@type': 'Article', headline: title, description: desc, inLanguage: 'ja', datePublished: d.published, dateModified: d.updated, author: { '@type': 'Organization', name: 'Free Lunch Lab', url: abs(DEFAULT_LANG) }, publisher: { '@type': 'Organization', name: 'Free Lunch Lab', url: abs(DEFAULT_LANG) }, mainEntityOfPage: url, image: ogImage(img) },
+  ...(faq ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : [])];
+const jpHead = (short, eb, h1, updated) => `<nav class="crumbs" aria-label="${esc(T.ja.crumbLabel)}"><ol><li><a href="${urlPath('ja')}">${esc(T.ja.brandPlain)}</a></li><li aria-current="page">${esc(short)}</li></ol></nav>
+<main class="guide wr jb">
+<article>
+<header class="orgs-head"><p class="eyebrow">${esc(eb)}</p><h1>${h1Html(h1, 'ja')}</h1><p class="byline">${esc(T.ja.essayBy)} · <time datetime="${updated}">${esc(JB.ja.updatedL)} ${esc(longDate(updated, 'ja'))}</time></p></header>`;
+const jpTail = (url, title) => `${shareRow('ja', title, url, { compact: true, mk: k => `${url}?s=${k}` })}`;
+function moneyCalendarPage() {
+  const lang = 'ja', L = T.ja, M = MC.TEXT, url = mcAbs(lang), N = jpNotes(MC.D.sources.map(s => [s.id, s.url, s.label])), { fn } = N, img = 'jpage/ja/money-calendar.jpg';
+  const chip = e => `<span class="wr-st ${e.status}">${MC.STATUS[e.status]}</span>`, cls = { decided: 'decided', planned: 'considering', reported: 'reported' };
+  const chipC = e => chip(e).replace(`wr-st ${e.status}`, `wr-st ${cls[e.status]}`), wd = iso => `${+iso.slice(5, 7)}月${+iso.slice(8)}日（${MC.day(iso)}）`;
+  const months = [...new Set(MC.D.events.map(e => e.month))], name = m => (m === 10 ? '10月・秋' : `${m}月`);
+  const ans = M.ans.map(([d, t]) => `<div><dt><time datetime="${d}">${wd(d)}</time></dt><dd>${esc(t)}</dd></div>`).join('');
+  const item = e => `<li class="mc-i"><p class="mc-w">${e.date ? `<time datetime="${e.date}">${wd(e.date)}</time>` : esc(e.when)} <span class="mc-k">${MC.KIND[e.kind]}</span>${chipC(e)}</p><h3>${esc(e.title)}</h3><p>${fn(e.text + e.src.map(s => `[${s}]`).join(''))}</p></li>`;
+  const secs = months.map(m => `<section class="g-sec" id="m${m}"><h2>${name(m)}</h2><ul class="mc-l">${MC.D.events.filter(e => e.month === m).map(item).join('')}</ul></section>`).join('\n');
+  const open = M.open.map(t => `<li>${fn(t)}</li>`).join('');
+  const body = `${jpHead(M.short, M.eb, M.h1, MC.D.updated)}
+<section class="wr-ans" id="mc-answer" aria-labelledby="mc-ans-h"><h2 id="mc-ans-h">${esc(M.ansH)}</h2><dl>${ans}</dl><p class="wr-go mc-go"><a class="btn wr-gob" href="${mcPath(lang)}${MC_ICS}" type="text/calendar">${esc(M.icsBtn.replace('{n}', MC.D.events.filter(e => e.ics).length))}</a></p></section>
+<p class="wr-note">${esc(M.icsN)}</p>
+<nav class="mc-m" aria-label="${esc(M.monthsH)}"><ul class="cb-o">${months.map(m => `<li><a href="#m${m}">${name(m)}</a></li>`).join('')}</ul></nav>
+<p class="wr-legend">${esc(M.legend)}</p>
+${secs}
+<section class="g-sec" id="mc-open"><h2>${esc(M.openH)}</h2><ul class="g-list">${open}</ul><p>${esc(M.cityN)}<a href="${cbIdxPath(lang)}?s=cal-city">20の市の給付と期限</a></p></section>
+${jpTail(url, M.h1)}
+${readNext(lang, M.related, 'cal', JB.ja.pick.stepH, 5, true)}
+<section class="g-sec"><h2>${esc(M.noteH)}</h2><ul class="g-list">${M.notes.map(t => `<li>${esc(t)}</li>`).join('')}</ul></section>
+<section class="g-sec"><h2>${esc(L.essaySources)}</h2>${N.list()}</section>
+</article>
+<p class="back"><a class="btn line" href="${urlPath(lang)}">← ${esc(L.backHome)}</a></p>
+</main>`;
+  return shell(lang, { title: `${M.title} | ${L.title}`, desc: clip(M.desc, lang), hrefFor: mcAbs, pathFor: mcPath, ld: jpLd(M.short, url, M.title, M.desc, MC.D, img), ogType: 'article', body, script: shareScript(L), image: ogImage(img), extraHead: WR_CSS + '\n' + JB_CSS + '\n' + CB_CSS + '\n' + JP_CSS + '\n' });
+}
+function hikazeiPage() {
+  const lang = 'ja', L = T.ja, M = HZ.TEXT, url = hzAbs(lang), N = jpNotes(HZ.SOURCES), { fn } = N, img = 'jpage/ja/hikazei.jpg';
+  const ul = a => `<ul class="g-list">${a.map(t => `<li>${fn(t)}</li>`).join('')}</ul>`, sec = (id, h, inner) => `<section class="g-sec" id="${id}"><h2>${esc(h)}</h2>${inner}</section>`;
+  const city = CBD.cities.flatMap(c => c.items.filter(it => it.kind === 'city' && cbSt(it) !== 'ended' && /非課税/.test(it.who)).map(it => [c, it]));
+  const answer = fn(M.ans);
+  const have = M.have.map(([h, rows, more]) => `<h3>${esc(h)}</h3><dl class="jb-dl">${rows.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${fn(v)}</dd></div>`).join('')}</dl>${more ? `<p class="cb-note">${fn(more)}</p>` : ''}`).join('');
+  const cityHtml = `${M.cityP.map(p => `<p>${fn(p)}</p>`).join('')}${city.length ? `<p>${esc(M.cityNow)}</p><ul class="g-list">${city.map(([c, it]) => `<li><a href="${cbPath(c)(lang)}?s=hz-city#${it.id}">${esc(c.name)}：${esc(it.name)}</a>（${esc(it.amount)}。期限：${esc(it.when)}）</li>`).join('')}</ul>` : ''}<p class="cx-idx"><a href="${cbIdxPath(lang)}?s=hz-city">${esc(CB.TEXT.h1)} →</a></p>${cbFind('h3')}`;
+  const what = M.what.map(p => (Array.isArray(p) ? ul(p) : `<p>${fn(p)}</p>`)).join('') + `<h3>${esc(M.checkH)}</h3>${ul(M.check.map((t, i) => t + M.checkS[i]))}`;
+  const scam = M.scam.map(x => `<li>${fn(x)}</li>`).join(''), faq = M.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${fn(a)}</p></details>`).join('');
+  const body = `${jpHead(M.short, M.eb, M.title, M.updated)}
+<section class="wr-ans" id="hz-answer" aria-labelledby="hz-ans-h"><h2 id="hz-ans-h">${esc(M.ansH)}</h2><p class="wr-tldr">${answer}</p></section>
+${gToc(lang, [['hz-have', M.haveH], ['hz-city', M.cityH], ['hz-what', M.whatH], ['hz-scam', M.scamH], ['hz-faq', M.faqH], ['hz-src', M.srcH]])}
+${sec('hz-have', M.haveH, have)}
+${sec('hz-city', M.cityH, cityHtml)}
+${sec('hz-what', M.whatH, what)}
+<section class="jb-scam" id="hz-scam"><h2>${esc(M.scamH)}</h2><ul>${scam}</ul></section>
+${sec('hz-faq', M.faqH, `<div class="faq">${faq}</div>`)}
+${jpTail(url, M.title)}
+${readNext(lang, M.related, 'hikazei', JB.ja.pick.stepH, 5, true)}
+${sec('hz-src', M.srcH, `<p class="wr-note">${esc(M.aboutN)}</p>${N.list()}`)}
+</article>
+<p class="back"><a class="btn line" href="${urlPath(lang)}">← ${esc(L.backHome)}</a></p>
+</main>`;
+  return shell(lang, { title: `${M.title} | ${L.title}`, desc: clip(M.desc, lang), hrefFor: hzAbs, pathFor: hzPath, ld: jpLd(M.short, url, M.title, M.desc, M, img, M.faq.map(([q, a]) => [q, N.plain(a)])), ogType: 'article', body, script: shareScript(L) + FOLD_JS, image: ogImage(img), extraHead: WR_CSS + '\n' + JB_CSS + '\n' + CB_CSS + '\n' + JP_CSS + '\n' });
+}
+const JP_CSS = `<style>
+.mc-go{border-top:1px solid var(--line);padding-top:14px}.mc-m{margin-top:16px}.mc-m .cb-o{margin:0}.mc-m+.wr-legend{margin-top:12px}.wr-ans+.wr-note{margin-top:10px}
+.mc-l{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}
+.mc-i{padding:14px 16px;min-width:0}.mc-i+.mc-i{border-top:1px solid var(--line)}
+.mc-i h3{margin:4px 0;font-family:var(--f-body);font-weight:700;font-size:1.02rem;line-height:1.6}.mc-i p{margin:0;font-size:.93rem;line-height:1.75;overflow-wrap:anywhere}
+.mc-i .mc-w{font-weight:700;color:var(--gold)}.mc-k{margin-inline-start:6px;font-size:.8rem;color:var(--muted)}
+.jb .g-sec>h3{margin:10px 0 0;font-family:var(--f-body);font-weight:700;font-size:1.05rem;line-height:1.6}
+</style>`;
 // 照合: データファイルの事実ごとの digits が、各言語のページの本文（<main>）にあるか（就業者負担軽減支援金のページと同じ読み方）
 const pageNums = file => {
   const html = fs.readFileSync(file, 'utf8');
@@ -4118,7 +4234,7 @@ const RANK_CSS = `
 .rk-gain{font-weight:700;color:var(--gold);font-size:.95rem;line-height:1.45;overflow-wrap:anywhere}
 .rk-cash,.rk-warn{font-size:.84rem;line-height:1.5;min-width:0}
 .rk-cash b,.rk-warn b{font-weight:700;margin-inline-end:6px;color:var(--muted)}
-.rk-warn{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--muted)}
+.rk-warn{overflow-wrap:anywhere;color:var(--muted)}
 .rk-warn.lv-caution b{color:var(--amber)}.rk-warn.lv-danger b{color:var(--stamp)}
 .rk-main .rk .svc-foot{margin-top:auto}
 .rk-main .rk .svc-foot>.slip{order:1;flex:1 1 180px}
@@ -4466,6 +4582,8 @@ const innerAll = (h, re) => [...h.matchAll(re)].map(m => textOf(m[m.length - 1])
 const PSEUDO = '!›‹→←↑↓↗↩✓△✗?i+−Q✦…';
 // 一部対応の言語のページを書く。?r= のカードと同じく、src/worker.js が使う行き先と 404 の文も書き出す（src/partial-langs.json）
 for (const [p, html] of [[cbIdxPath('ja'), cbIndexPage()], ...cbPages.map(c => [cbPath(c)('ja'), cbCityPage(c)])]) { const d = path.join(OUT, p); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, 'index.html'), html); }
+for (const [p, html] of [[mcPath('ja'), moneyCalendarPage()], [hzPath('ja'), hikazeiPage()]]) { const d = path.join(OUT, p); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, 'index.html'), html); }
+fs.writeFileSync(path.join(OUT, mcPath('ja'), MC_ICS), MC.ics(mcAbs('ja')));
 for (const l of CS.LANGS) { const d = path.join(OUT, csPath(l)); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, 'index.html'), csPage(l)); }
 for (const l of H27.LANGS) { const d = path.join(OUT, h27Path(l)); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, 'index.html'), h27Page(l)); }
 for (const l of PARTS) for (const [p, html] of [[hubPath(l), hubPage(l)], [aidPath(l), aidPage(l)], [ownPath(l), partPage(l)]]) { const d = path.join(OUT, p); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, 'index.html'), html); }
@@ -4586,10 +4704,13 @@ const thumbResolve = html => html.replace(/@@thumb:([^@]+)@@/g, (m, rel) => {
 // 人の閲覧を数える小さなビーコン（src/worker.js の /b）。ページが見えている状態で、本物の操作（ポインタ・キー・スクロール・タッチ）が
 // あったときに1回だけ送る。操作が読み込みから1秒未満なら1秒まで待つ。navigator.webdriver（自動操作のブラウザ）では送らない。
 // Cookie・localStorage・端末を見分ける ID は使わない。送るのはパス・言語・?s=・参照元のホスト名だけ。JS がなければ何も起きない
-const beacon = lang => `<script>(function(){var d=document,n=navigator,w=window,L=location,t0=Date.now(),k=0,E=['pointerdown','pointermove','keydown','scroll','wheel','touchstart'];if(n.webdriver)return;function go(){if(d.visibilityState!=='visible'){k=0;return}var r='',q='';try{var u=new URL(d.referrer);r=u.host===L.host?'self':u.host}catch(x){}try{q=new URLSearchParams(L.search).get('s')||''}catch(x){}var b=JSON.stringify({p:L.pathname,l:${JSON.stringify(lang)},s:q.slice(0,32),r:r.slice(0,100)});E.forEach(function(e){w.removeEventListener(e,f,true)});try{if(n.sendBeacon&&n.sendBeacon('/b',b))return}catch(x){}try{fetch('/b',{method:'POST',body:b,keepalive:true,credentials:'omit'})}catch(x){}}function f(e){if(k||!e.isTrusted||d.visibilityState!=='visible')return;k=1;setTimeout(go,Math.max(0,1000-(Date.now()-t0)))}E.forEach(function(e){w.addEventListener(e,f,{capture:true,passive:true})})})()</script>`;
-for (const l of ALL_LANGS) if (Buffer.byteLength(beacon(l)) > 1024) throw new Error('beacon script over 1 KB');
+// サイトの中のリンクの印: ソースでは行き先に ?s=印 を付けて書き、書き出すときに moveMarks が href から外して data-s に移す（印の付いた URL が検索に載るのを防ぐ）。
+// 押されたら sessionStorage の fllS に「行き先のパス 印」を置き、次のページが読んですぐ消す。参照元がこのサイトで、パスが合うときだけ s として送る
+const beacon = lang => `<script>(function(){var d=document,n=navigator,w=window,L=location,t0=Date.now(),k=0,M='',E=['pointerdown','pointermove','keydown','scroll','wheel','touchstart'];try{var S=sessionStorage,m=(S.getItem('fllS')||'').split(' ');S.removeItem('fllS');if(m[0]===L.pathname&&new URL(d.referrer).host===L.host)M=m[1]||''}catch(x){}d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-s]');try{if(a&&a.pathname!==L.pathname&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey)S.setItem('fllS',a.pathname+' '+a.dataset.s)}catch(x){}});if(n.webdriver)return;function go(){if(d.visibilityState!=='visible'){k=0;return}var r='',q='';try{var u=new URL(d.referrer);r=u.host===L.host?'self':u.host}catch(x){}try{q=new URLSearchParams(L.search).get('s')||''}catch(x){}var b=JSON.stringify({p:L.pathname,l:${JSON.stringify(lang)},s:(q||M).slice(0,32),r:r.slice(0,100)});E.forEach(function(e){w.removeEventListener(e,f,true)});try{if(n.sendBeacon&&n.sendBeacon('/b',b))return}catch(x){}try{fetch('/b',{method:'POST',body:b,keepalive:true,credentials:'omit'})}catch(x){}}function f(e){if(k||!e.isTrusted||d.visibilityState!=='visible')return;k=1;setTimeout(go,Math.max(0,1000-(Date.now()-t0)))}E.forEach(function(e){w.addEventListener(e,f,{capture:true,passive:true})})})()</script>`;
+for (const l of ALL_LANGS) if (Buffer.byteLength(beacon(l)) > 1536) throw new Error('beacon script over 1.5 KB');
+const moveMarks = html => html.replace(/<a\b[^>]*>/g, tag => tag.replace(/\shref="(?![a-z][a-z0-9+.-]*:|\/\/)([^"?#]*)\?([^"#]*)(#[^"]*)?"/i, (m, p, q, h = '') => { const a = q.split(/&(?:amp;)?/), i = a.findIndex(x => /^s=/.test(x)); if (i < 0) return m; const [s] = a.splice(i, 1); if (!/^s=[\w-]{1,64}$/.test(s)) throw new Error(`odd mark in ${m}`); return ` href="${p}${a.length ? `?${a.join('&amp;')}` : ''}${h}" data-s="${s.slice(2, 34)}"`; }));
 const withBeacon = (html, lang) => { if (html.includes('<main class="c emc">')) return html; const i = html.lastIndexOf('</body>'); return i < 0 ? html : html.slice(0, i) + beacon(lang) + '\n' + html.slice(i); };
-for (const { file, html, lang } of pages) fs.writeFileSync(file, withBeacon(thumbResolve(ogResolve(html.replace('<!--@fonts@-->', fontHead[lang]))), lang));
+for (const { file, html, lang } of pages) fs.writeFileSync(file, withBeacon(moveMarks(thumbResolve(ogResolve(html.replace('<!--@fonts@-->', fontHead[lang])))), lang));
 if (Object.keys(thumbSeen).length) fs.writeFileSync(THUMB_MAN, JSON.stringify(Object.fromEntries(Object.keys(thumbMan).sort().map(k => [k, thumbMan[k]])), null, 1) + '\n');
 fs.mkdirSync(path.join(OUT, 'fonts'), { recursive: true });
 for (const f of fs.readdirSync(FONT_DIR)) if (f.endsWith('.woff2')) fs.copyFileSync(path.join(FONT_DIR, f), path.join(OUT, 'fonts', f));
@@ -5076,7 +5197,7 @@ for (const lang of LANGS) {
   const ddir = path.join(OUT, lang === DEFAULT_LANG ? '' : lang, 'data');
   fs.mkdirSync(ddir, { recursive: true });
   // このページはフォントの集計のあとで書くので、ここでフォントの <head> とビーコンを入れる（字は他のページとほぼ同じ。足りない字は端末のフォント）
-  fs.writeFileSync(path.join(ddir, 'index.html'), withBeacon(dataPage(lang).replace('<!--@fonts@-->', fontHead[lang]), lang));
+  fs.writeFileSync(path.join(ddir, 'index.html'), withBeacon(moveMarks(dataPage(lang).replace('<!--@fonts@-->', fontHead[lang])), lang));
 }
 
 // ---- サイトマップ（オープンデータのページを書いたあと。lastmod はページのファイルの本文から）
@@ -5105,7 +5226,7 @@ ${langs.map(k => `    <xhtml:link rel="alternate" hreflang="${LANG_TAG[k]}" href
   </url>`).join('\n');
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${[sitemapUrls(abs), sitemapUrls(rankAbs), sitemapUrls(orgAbs), sitemapUrls(graveAbs), sitemapUrls(tlAbs), sitemapUrls(usAbs), sitemapUrls(biNewsAbs), sitemapUrls(ossAbs), sitemapUrls(badgeAbs), sitemapUrls(essaysAbs), sitemapUrls(aboutAbs), ...ESSAYS.map(e => sitemapUrls(l => essayAbs(l, e))), ...GUIDES.map(g => sitemapUrls(l => guideAbs(l, g))), sitemapUrls(wrpAbs), sitemapUrls(jbAbs), sitemapUrls(hubAbs), sitemapUrls(qzAbs), sitemapUrls(calcAbs), sitemapUrls(hhAbs), sitemapUrls(aidAbs), sitemapUrls(h27Abs), sitemapUrls(csAbs), sitemapUrls(cbIdxAbs), ...cbPages.map(c => sitemapUrls(cbAbs(c))), ...PARTS.map(l => sitemapUrls(ownAbs, [l])), sitemapUrls(calcIdxAbs), sitemapUrls(mapAbs), sitemapUrls(embedAbs), sitemapUrls(dataAbs), ...CALC_WORLD.map(c => sitemapUrls(l => calcCtyAbs(l, c))), sitemapUrls(verifyIdxAbs), ...QUIZ.types.map(t => sitemapUrls(l => qzTypeAbs(l, t))), ...verifyPages.map(m => sitemapUrls(l => verifyAbs(l, m))), ...live.map(s => sitemapUrls(l => svcAbs(l, s)))].join('\n')}
+${[sitemapUrls(abs), sitemapUrls(rankAbs), sitemapUrls(orgAbs), sitemapUrls(graveAbs), sitemapUrls(tlAbs), sitemapUrls(usAbs), sitemapUrls(biNewsAbs), sitemapUrls(ossAbs), sitemapUrls(badgeAbs), sitemapUrls(essaysAbs), sitemapUrls(aboutAbs), ...ESSAYS.map(e => sitemapUrls(l => essayAbs(l, e))), ...GUIDES.map(g => sitemapUrls(l => guideAbs(l, g))), sitemapUrls(wrpAbs), sitemapUrls(jbAbs), sitemapUrls(hubAbs), sitemapUrls(qzAbs), sitemapUrls(calcAbs), sitemapUrls(hhAbs), sitemapUrls(aidAbs), sitemapUrls(h27Abs), sitemapUrls(csAbs), sitemapUrls(mcAbs), sitemapUrls(hzAbs), sitemapUrls(cbIdxAbs), ...cbPages.map(c => sitemapUrls(cbAbs(c))), ...PARTS.map(l => sitemapUrls(ownAbs, [l])), sitemapUrls(calcIdxAbs), sitemapUrls(mapAbs), sitemapUrls(embedAbs), sitemapUrls(dataAbs), ...CALC_WORLD.map(c => sitemapUrls(l => calcCtyAbs(l, c))), sitemapUrls(verifyIdxAbs), ...QUIZ.types.map(t => sitemapUrls(l => qzTypeAbs(l, t))), ...verifyPages.map(m => sitemapUrls(l => verifyAbs(l, m))), ...live.map(s => sitemapUrls(l => svcAbs(l, s)))].join('\n')}
 </urlset>
 `);
 { const json = JSON.stringify(Object.fromEntries(Object.keys(lastmodNew).sort().map(k => [k, lastmodNew[k]])), null, 1) + '\n'; if (!fs.existsSync(LASTMOD_FILE) || fs.readFileSync(LASTMOD_FILE, 'utf8') !== json) fs.writeFileSync(LASTMOD_FILE, json); }
@@ -5332,8 +5453,13 @@ for (const [file, txt] of [['llms.txt', llmsTxt], ['llms-full.txt', llmsFull]]) 
   if (/[⁦-⁩‎‏‪-‮]/.test(txt)) throw new Error(`${file}: bidi control characters left`);
   fs.writeFileSync(path.join(OUT, file), txt);
 }
+// 書き出したページの、サイトの中へのリンク・canonical・hreflang・構造化データに印が残っていないか
+for (const file of htmlFiles(OUT)) {
+  const html = fs.readFileSync(file, 'utf8'), bad = [...html.matchAll(/<(?:a|link)\b[^>]*\shref="(?!https?:)[^"]*[?&;]s=[^"]*"/g), ...html.matchAll(/<link\b[^>]*[?&;]s=[^>]*>/g), ...[...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].filter(m => /neteru-nyukin[^"]*[?&]s=/.test(m[1]))];
+  if (bad.length) throw new Error(`${path.relative(OUT, file)}: a link inside the site still has ?s= in its URL: ${bad[0][0].slice(0, 160)}`);
+}
 // Cloudflare の静的アセットは .txt を charset なしの text/plain で返すので、_headers で utf-8 を明示する（_headers 自体は配信されない）
-fs.writeFileSync(path.join(OUT, '_headers'), ['/llms.txt', '/llms-full.txt'].map(p => `${p}\n  Content-Type: text/plain; charset=utf-8\n`).join('') + '/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n');
+fs.writeFileSync(path.join(OUT, '_headers'), ['/llms.txt', '/llms-full.txt'].map(p => `${p}\n  Content-Type: text/plain; charset=utf-8\n`).join('') + `${mcPath('ja')}${MC_ICS}\n  Content-Type: text/calendar; charset=utf-8\n` + '/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n');
 
 { const max = SHARE_LOG.reduce((a, b) => (b.w > a.w ? b : a)); console.log(`share texts: ${SHARE_LOG.length} (X weighted max ${max.w}/${X_MAX}, ${SHARE_LOG.filter(x => x.cut).length} titles trimmed)`); }
 // README.md のサービス表・団体一覧も同期する

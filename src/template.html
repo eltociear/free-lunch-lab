@@ -99,7 +99,7 @@ html[lang="hi"] .label,html[lang="hi"] .cat,html[lang="ar"] .label,html[lang="ar
 .now ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 22px;min-width:0}
 .now li{min-width:0}
 .now a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:.92rem;line-height:1.5;color:var(--ink);text-underline-offset:4px;overflow-wrap:break-word}
-@media (max-width:760px){.now{display:block;padding:8px 14px 4px}.now ul{display:grid;gap:0}}
+@media (max-width:760px){.now{display:block;padding:8px 14px 4px}.now ul{display:grid;gap:0}.now a{padding-block:5px}}
 .he{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding-block:0 clamp(28px,5vw,48px)}
 .he-c{display:grid;gap:8px;align-content:start;min-width:0;padding:20px 22px;border-radius:14px;border:1px solid var(--line);border-inline-start:4px solid var(--gold);background:color-mix(in srgb,var(--surface) 78%,transparent)}
 .he-c h2{font-size:clamp(1.25rem,3vw,1.6rem);color:#fff;overflow-wrap:break-word}
@@ -550,6 +550,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
   </div>
 </div>
 
+<main>
 <div class="night">
 <div class="moon" aria-hidden="true"></div>
 <div class="zzz" aria-hidden="true"><i>z</i><i>z</i><i>Z</i></div>
@@ -564,8 +565,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
     <h1>{{t.h1}}</h1>
     <p class="lede">{{t.lede}}</p>
     <div class="cta">
-      <a class="btn solid" href="#list">{{t.ctaList}}</a>
-      <a class="btn line" href="{{cta2}}">{{t.ctaHow}}</a>
+      {{cta}}
     </div>
     <div class="stats">
       <div><span class="dot">{{statAll}}</span><span>{{t.statAll}}</span></div>
@@ -703,6 +703,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 
 </div>
 
+</main>
 <footer class="dawn rise" id="dawn">
   <div class="wrap dawn-in rv">
     <p class="eyebrow"><span class="dot">06:00</span>{{t.ebDawn}}</p>

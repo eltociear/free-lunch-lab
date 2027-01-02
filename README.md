@@ -164,7 +164,7 @@ Open-source code behind basic income: UBI protocols, wallets, proof of personhoo
 | [Duniter v2s](https://git.duniter.org/nodes/rust/duniter-v2s) | Node software for the Ğ1 libre currency, rebuilt on Substrate: every member of its web of trust creates a universal dividend each day ([on the site](https://neteru-nyukin.eltociear.workers.dev/services/g1/)) | Rust | AGPL-3.0 | 10 | 2026-12-07 |
 | [Duniter v1](https://git.duniter.org/nodes/typescript/duniter) 💤 | The original Duniter node, written in TypeScript, that has run the Ğ1 libre currency and paid its universal dividend since 2017; Duniter v2s is its successor ([on the site](https://neteru-nyukin.eltociear.workers.dev/services/g1/)) | TypeScript | AGPL-3.0 | 8 | 2023-06-12 |
 | [OpenUDC](https://github.com/Open-UDC/open-udc) 💤 | Early open protocol (2010–2012, built on OpenPGP) for currencies that pay every member a universal dividend, inspired by the Relative Theory of Money; it came before uCoin, Duniter and Ğ1 | JavaScript | LGPL-2.1 | 78 | 2024-06-07 |
-| [Gradido](https://github.com/gradido/gradido) | Server, web wallet and admin tools for Gradido, which creates money for each person as an “active basic income” for contributing to the community ([on the site](https://neteru-nyukin.eltociear.workers.dev/services/gradido/)) | TypeScript | Apache-2.0 | 10 | 2027-01-01 |
+| [Gradido](https://github.com/gradido/gradido) | Server, web wallet and admin tools for Gradido, which creates money for each person as an “active basic income” for contributing to the community ([on the site](https://neteru-nyukin.eltociear.workers.dev/services/gradido/)) | TypeScript | Apache-2.0 | 10 | 2027-01-02 |
 | [Idena](https://github.com/idena-network/idena-go) 💤 | Node for Idena, a blockchain where people prove they are human by solving AI-resistant “flip” puzzles at the same moment worldwide, and validated identities earn rewards ([on the site](https://neteru-nyukin.eltociear.workers.dev/services/idena/)) | Go | LGPL-3.0 | 150 | 2025-12-22 |
 | [Encointer pallets](https://github.com/encointer/pallets) | Substrate pallets behind Encointer: local community currencies that pay a UBI to everyone who attends regular in-person meetups | Rust | GPL-3.0 | 18 | 2026-12-20 |
 | [Encointer node](https://github.com/encointer/encointer-node) | The Encointer blockchain node and its command-line client, which run the community-currency UBI built from the Encointer pallets | Rust | Apache-2.0 | 25 | 2026-02-22 |
@@ -362,10 +362,12 @@ There are no npm dependencies; Node.js and, for the share images, Chrome are eno
 | `index1` | language (`en`, `ja`, `zh`, `hi`, `es`, `de`, `ar`) |
 | `blob1` | path (e.g. `/ja/shindan/`) |
 | `blob2` | language |
-| `blob3` | the `?s=` parameter (the tag on each X post; empty if none) |
+| `blob3` | the mark: the `?s=` parameter of a link from outside (X posts, this README, share buttons, embeds), or the mark of the link clicked inside the site (see below); empty if none |
 | `blob4` | referrer host (`self` for links within the site, empty if none) |
 | `blob5` | `1` if the user agent looks like a bot, else `0` |
 | `double1` | `1` (one view) |
+
+**Marks on links inside the site.** In the source, internal links are written with a mark (`?s=nav-ben`, `?s=next-wrp`). When the pages are written out, `moveMarks` in `build.js` takes the mark out of the URL and puts it in a `data-s` attribute, so search engines never see marked copies of our own pages; the build stops if one is left in an internal link, a canonical or hreflang tag, or structured data. On a click, the page's own beacon script keeps "destination path + mark" in `sessionStorage`; the next page reads it, deletes it at once, and sends it with its page view only if the referrer is this site and the path matches. A reload or a direct visit therefore has no mark, a link opened in a new tab may have none, and links work the same without JavaScript. Only the browser's record (`js`) carries these marks; the record the server writes (`srv`) has marks from outside links only. Until 2 January 2027 internal marks were in the URL, so some old marked URLs still arrive from search engines and are counted as before. Links from outside keep `?s=`.
 
 No IP address, user agent string, cookie, or referrer path/query is stored. Analytics Engine samples at high volume, so sum `_sample_interval` rather than counting rows.
 
@@ -383,7 +385,7 @@ curl -s "https://api.cloudflare.com/client/v4/accounts/$ACCOUNT_ID/analytics_eng
       WHERE timestamp > NOW() - INTERVAL '7' DAY AND blob5 = '0'
       GROUP BY path ORDER BY views DESC LIMIT 50"
 
-# views by ?s= (X post tag), last 30 days, bots excluded
+# views by mark (X post tag or internal link), last 30 days, bots excluded
 curl -s "https://api.cloudflare.com/client/v4/accounts/$ACCOUNT_ID/analytics_engine/sql" \
   -H "Authorization: Bearer $API_TOKEN" \
   -d "SELECT blob3 AS s, SUM(_sample_interval) AS views
@@ -443,6 +445,14 @@ Once a week:
 
 The build warns about deadlines passed since the last check, items checked more than 14 days ago, and cities with nothing current left. It stops if a source is not on the city's own domain or if the text does not state the deadline. The script only confirms what is already listed: looking for new schemes is a separate, monthly job.
 
+## Money calendar and resident-tax-exempt page (Japanese only)
+
+`/ja/money-calendar-2027/` is made from `data/money-calendar-2027.json` (one entry per event, with a status of `decided`, `planned` or `reported`, a source and a checked date) and `src/money-calendar.js` (wording, checks and the calendar file). Only entries with a fixed `date` go into `money-calendar-2027.ics`, as all-day events; an undated entry must never get a date. When something changes, correct the entry, its `checked` and the file's `updated`.
+
+`/ja/juminzei-hikazei-2027/` is in `src/hikazei.js`, with official pages as its only sources. Its list of city benefits comes from `data/city-benefits.json` by itself. Rates and limits change with the fiscal year (pension supplement in April, medical cost limits in August): open the sources again then.
+
+The short answers under "Which one are you?" and the "What you can do next" links in the two benefit guides are in `src/benefits-pick.js`.
+
 ## Adding a language
 
 Add the language code to `LANGS` and a key for it in `T`, `CATS`, every service, `NEWS`, `PICKS`, `ORGS` (`desc`/`short`), `ORG_GROUPS` and `ORG_REGIONS` in `src/data.js`, then to `LANG_NAMES`, `LANG_TAG`, `OG_LOCALE`, `BODY_FONT`, `DISPLAY_FONT` and `SHARE_ORDER` in `build.js` and `FONTS` / `FACE` / `BODY` / `DISP` in `og.js`. The build stops if a UI string is missing.
@@ -489,6 +499,6 @@ Suggestions and corrections are welcome. Please read [CONTRIBUTING.md](CONTRIBUT
 - このリポジトリは公開中。サイトの中身はすべて [`src/data.js`](src/data.js) から作っていて、文章は CC BY 4.0 で再利用できる
 - 2026年10月に「寝てても入金」から改名し、リポジトリ名も `neteru-nyukin` から `free-lunch-lab` に変えた。サイトのURLと Cloudflare のワーカー名は変えていない
 - Search Console: [neteru-nyukin.eltociear.workers.dev](https://search.google.com/search-console?resource_id=https%3A%2F%2Fneteru-nyukin.eltociear.workers.dev%2F)（URL プレフィックス、`google-site-verification` メタタグで確認済み）
-- アクセス数: `src/worker.js` がページの表示を Workers Analytics Engine（データセット `free_lunch_lab_pageviews`）に記録する。記録するのはパス・言語・`?s=`・参照元のホスト名・ボットかどうかだけで、IP やユーザーエージェントは残さない。見方（SQL API）は上の英語の Page view analytics を参照
+- アクセス数: `src/worker.js` がページの表示を Workers Analytics Engine（データセット `free_lunch_lab_pageviews`）に記録する。記録するのはパス・言語・印（外からのリンクの `?s=`、サイトの中で押したリンクの `data-s`）・参照元のホスト名・ボットかどうかだけで、IP やユーザーエージェントは残さない。見方（SQL API）は上の英語の Page view analytics を参照
 - ビルドとサービスの追加方法は上の英語の説明を参照。掲載の基準は [CONTRIBUTING.md](CONTRIBUTING.md)
 - ライセンス: コードは MIT、`src/data.js` の文章とサイトの文言は CC BY 4.0（紹介リンク・紹介コードは除く）、サイト名・ロゴ・`brand/` の画像・シェア画像は無断使用不可（詳しくは [NOTICE.md](NOTICE.md)）

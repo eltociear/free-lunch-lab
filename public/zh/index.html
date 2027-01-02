@@ -394,7 +394,7 @@ html[lang="hi"] .label,html[lang="hi"] .cat,html[lang="ar"] .label,html[lang="ar
 .now ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 22px;min-width:0}
 .now li{min-width:0}
 .now a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:.92rem;line-height:1.5;color:var(--ink);text-underline-offset:4px;overflow-wrap:break-word}
-@media (max-width:760px){.now{display:block;padding:8px 14px 4px}.now ul{display:grid;gap:0}}
+@media (max-width:760px){.now{display:block;padding:8px 14px 4px}.now ul{display:grid;gap:0}.now a{padding-block:5px}}
 .he{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding-block:0 clamp(28px,5vw,48px)}
 .he-c{display:grid;gap:8px;align-content:start;min-width:0;padding:20px 22px;border-radius:14px;border:1px solid var(--line);border-inline-start:4px solid var(--gold);background:color-mix(in srgb,var(--surface) 78%,transparent)}
 .he-c h2{font-size:clamp(1.25rem,3vw,1.6rem);color:#fff;overflow-wrap:break-word}
@@ -841,17 +841,18 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 <div class="bar">
   <div class="bar-in">
     <a class="brand" href="#top"><bdi dir="ltr">Free Lunch <span>Lab</span></bdi><small dir="auto">免费午餐研究所</small></a>
-    <nav class="nav" aria-label="菜单"><a href="/zh/guides/japan-benefits-2026/?s=nav-ben">日本给付金</a><a href="/zh/calc/?s=nav-calc">计算器</a><a href="/zh/ai/?s=nav-ai">AI</a><a href="/zh/essays/?s=nav-essays">随笔</a><a href="#list">应用列表</a><a href="#faq">常见问题</a></nav><details class="lm hm"><summary>菜单</summary><nav class="lang" aria-label="菜单"><a href="/zh/guides/japan-benefits-2026/?s=nav-ben">日本给付金</a><a href="/zh/calc/?s=nav-calc">计算器</a><a href="/zh/ai/?s=nav-ai">AI</a><a href="/zh/essays/?s=nav-essays">随笔</a><a href="#list">应用列表</a><a href="#faq">常见问题</a></nav></details>
+    <nav class="nav" aria-label="菜单"><a href="/zh/guides/japan-benefits-2026/" data-s="nav-ben">日本给付金</a><a href="/zh/calc/" data-s="nav-calc">计算器</a><a href="/zh/ai/" data-s="nav-ai">AI</a><a href="/zh/essays/" data-s="nav-essays">随笔</a><a href="#list">应用列表</a><a href="#faq">常见问题</a></nav><details class="lm hm"><summary>菜单</summary><nav class="lang" aria-label="菜单"><a href="/zh/guides/japan-benefits-2026/" data-s="nav-ben">日本给付金</a><a href="/zh/calc/" data-s="nav-calc">计算器</a><a href="/zh/ai/" data-s="nav-ai">AI</a><a href="/zh/essays/" data-s="nav-essays">随笔</a><a href="#list">应用列表</a><a href="#faq">常见问题</a></nav></details>
     <details class="lm"><summary><svg class="globe" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm-9 9h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z"/></svg><span class="vh">语言: </span><span class="lm-name">中文</span></summary><div class="lang" role="group" aria-label="语言"><a href="/" hreflang="en" lang="en">English</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/zh/" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">中文</a><a href="/hi/" hreflang="hi" lang="hi">हिन्दी</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/ar/" hreflang="ar" lang="ar" dir="rtl">العربية</a></div></details><script>(function(){function close(f,k){document.querySelectorAll('details.lm[open]').forEach(function(d){if(d===k)return;d.removeAttribute('open');if(f)d.querySelector('summary').focus()})}document.addEventListener('click',function(e){var a=e.target.closest('.hm a');close(false,a?null:e.target.closest('details.lm'))});document.addEventListener('keydown',function(e){if(e.key==='Escape')close(true)})})()</script>
   </div>
 </div>
 
+<main>
 <div class="night">
 <div class="moon" aria-hidden="true"></div>
 <div class="zzz" aria-hidden="true"><i>z</i><i>z</i><i>Z</i></div>
 <div class="wrap">
 <p class="pr"><b>PR</b><span>本页包含推荐链接和推荐码。通过它们注册时，网站运营者也可能获得奖励。</span></p>
-<nav class="now" aria-label="最新话题"><b>最新话题</b><ul><li><a href="essays/spacex-shares-trump-accounts/?s=home-now-essay">SpaceX股票只到了每8个美国儿童账户中的1个</a></li><li><a href="calc/ai-dividend/?s=home-now-ai">如果把AI的利润分给所有人，你能拿到多少？</a></li></ul></nav>
+<nav class="now" aria-label="最新话题"><b>最新话题</b><ul><li><a href="essays/spacex-shares-trump-accounts/" data-s="home-now-essay">SpaceX股票只到了每8个美国儿童账户中的1个</a></li><li><a href="calc/ai-dividend/" data-s="home-now-ai">如果把AI的利润分给所有人，你能拿到多少？</a></li></ul></nav>
 
 <header class="hero" id="top">
   <div>
@@ -861,7 +862,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
     <p class="lede">各国<b>基本收入</b>计算器、试点与补贴的新闻，以及<b>只要存在就能领钱的应用</b>。每个应用都写明<b>风险和兑现的实际情况</b>。部分为推荐链接。</p>
     <div class="cta">
       <a class="btn solid" href="#list">查看能领钱的应用</a>
-      <a class="btn line" href="calc/countries/?s=home-cta-calc">计算基本收入</a>
+      <a class="btn line" href="calc/countries/" data-s="home-cta-calc">计算基本收入</a>
     </div>
     <div class="stats">
       <div><span class="dot">38</span><span>收录服务</span></div>
@@ -892,10 +893,10 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
   </div>
 </header>
 <section class="he" aria-label="基本收入计算器">
-<div class="he-c"><h2>在你的国家发基本收入要花多少钱？</h2><p>向中国所有人每月发¥1,000（计算器的基准金额），一年需要17万亿元（约2.36万亿美元），相当于税收的173%、GDP的12.1%。</p><p class="he-n">211个国家和地区，官方数据，附出处。</p><p class="he-a"><a class="btn solid" href="calc/cn/?s=home-country">查看中国的数字 →</a><a href="calc/countries/?s=home-country">全部211个国家和地区对比 →</a></p></div>
-<div class="he-c"><h2>你家会多拿还是少拿？</h2><p>输入家庭成员、收入、养老金和生活保护，看看每月3万至10万日元的基本收入会让你家每月多拿或少拿多少。</p><p class="he-n">适用于日本的家庭：使用日本2026年度的儿童补贴、养老金和生活保护标准，单位为日元。</p><p class="he-a"><a class="btn solid" href="calc/household/?s=home-hh">计算我家 →</a></p></div>
-<nav class="he-es" aria-label="最新随笔"><b>最新随笔</b><ul><li><span class="he-k">数据</span><a href="essays/spacex-shares-trump-accounts/?s=home-essay">美国900万个儿童账户各收到2股SpaceX，其余约6000万个账户还没有收到</a></li><li><span class="he-k">数据</span><a href="essays/altman-trillion-ai-tokens/?s=home-essay">不发现金，发“每人1万亿AI代币”？算下来是10亿</a></li><li><span class="he-k">数据</span><a href="essays/support-payment-100000-yen-vs-basic-income/?s=home-essay">支援金“每年最多10万日元”每月多少？离基本收入有多近</a></li><li><span class="he-k">评论（作者观点）</span><a href="essays/ai-unemployment-basic-income/?s=home-essay">如果AI让几乎所有人失业，现有福利撑不住。所以需要基本收入</a></li></ul><a class="he-all" href="essays/">全部随笔 →</a> <a class="he-all" href="ai/?s=home-hub">AI与基本收入 →</a></nav>
-<p class="he-r"><span>写给研究者和记者：</span><a href="about/?s=home-about">关于本站：出处、引用与更正</a><a href="data/?s=home-data">开放数据：全部22个数据集</a></p>
+<div class="he-c"><h2>在你的国家发基本收入要花多少钱？</h2><p>向中国所有人每月发¥1,000（计算器的基准金额），一年需要17万亿元（约2.36万亿美元），相当于税收的173%、GDP的12.1%。</p><p class="he-n">211个国家和地区，官方数据，附出处。</p><p class="he-a"><a class="btn solid" href="calc/cn/" data-s="home-country">查看中国的数字 →</a><a href="calc/countries/" data-s="home-country">全部211个国家和地区对比 →</a></p></div>
+<div class="he-c"><h2>你家会多拿还是少拿？</h2><p>输入家庭成员、收入、养老金和生活保护，看看每月3万至10万日元的基本收入会让你家每月多拿或少拿多少。</p><p class="he-n">适用于日本的家庭：使用日本2026年度的儿童补贴、养老金和生活保护标准，单位为日元。</p><p class="he-a"><a class="btn solid" href="calc/household/" data-s="home-hh">计算我家 →</a></p></div>
+<nav class="he-es" aria-label="最新随笔"><b>最新随笔</b><ul><li><span class="he-k">数据</span><a href="essays/spacex-shares-trump-accounts/" data-s="home-essay">美国900万个儿童账户各收到2股SpaceX，其余约6000万个账户还没有收到</a></li><li><span class="he-k">数据</span><a href="essays/altman-trillion-ai-tokens/" data-s="home-essay">不发现金，发“每人1万亿AI代币”？算下来是10亿</a></li><li><span class="he-k">数据</span><a href="essays/support-payment-100000-yen-vs-basic-income/" data-s="home-essay">支援金“每年最多10万日元”每月多少？离基本收入有多近</a></li><li><span class="he-k">评论（作者观点）</span><a href="essays/ai-unemployment-basic-income/" data-s="home-essay">如果AI让几乎所有人失业，现有福利撑不住。所以需要基本收入</a></li></ul><a class="he-all" href="essays/">全部随笔 →</a> <a class="he-all" href="ai/" data-s="home-hub">AI与基本收入 →</a></nav>
+<p class="he-r"><span>写给研究者和记者：</span><a href="about/" data-s="home-about">关于本站：出处、引用与更正</a><a href="data/" data-s="home-data">开放数据：全部22个数据集</a></p>
 </section>
 </div>
 </div>
@@ -922,7 +923,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 <a class="btn solid ref" href="https://swcapp.com/i/mover77273393923" target="_blank" rel="noopener sponsored">通过推荐链接注册</a>
 <a class="more" href="#svc-sweatcoin">查看详情 ↓</a>
 </article></div>
-  <div class="qzc"><div class="qzc-t"><p class="qzc-e">免费午餐测试</p><p class="qzc-q">你是哪一型？</p><p class="qzc-s">5 个问题，30 秒，无需注册</p></div><a class="btn solid" href="/zh/shindan/?s=home-quiz">开始测试</a></div>
+  <div class="qzc"><div class="qzc-t"><p class="qzc-e">免费午餐测试</p><p class="qzc-q">你是哪一型？</p><p class="qzc-s">5 个问题，30 秒，无需注册</p></div><a class="btn solid" href="/zh/shindan/" data-s="home-quiz">开始测试</a></div>
   <p class="news-more rv"><a class="orgs-tl" href="ranking/">查看提现难易排行（38个服务） →</a></p>
 </section>
 
@@ -1482,7 +1483,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 
 <section id="news">
   <div class="sec-head rv"><p class="eyebrow"><span class="dot">02:00</span>更新</p><h2>最新动态</h2></div>
-  <ol class="news rv"><li><time class="dot" datetime="2027-01-02">2027.01.02</time><ul><li>就业者负担减轻支援金指南加入内阁府官方网站的内容（领取方法、期限、咨询电话、防诈骗提醒）。另新增5条新闻、阿尔伯克基的保障收入、爱尔兰申请者构成，以及给AI智能体发放“基本收入”的研究。更新了UBI4ALL条目</li></ul></li><li><time class="dot" datetime="2026-12-28">2026.12.28</time><ul><li>更新国家给付与补贴一览：电费燃气费支援将持续到3月用量，汽油补贴基准价格1月起至春季前维持175日元（首相12月18日表态，共同社）</li><li>“先装这 3 个”的第二个由 Pawns.app 改为 Honeygain。Pawns.app 仍在列表中</li><li>Life AI 测试网的刊载暂停。12 月 28 日确认时，该项目主站介绍的是药物研发 AI，没有提到测试网</li></ul></li><li><time class="dot" datetime="2026-12-25">2026.12.25</time><ul><li>新增“把AI的利润分给所有人”计算器和“AI与基本收入”专题页。</li><li>新增文章“每人1万亿AI代币？”及其数据，并补充12月三周的基本收入新闻。</li><li>“先装这 3 个”的第一个改为仅限邀请的聊天、通话应用 WowApp。WAVEE 的刊载暂停</li><li>更新两个给付金指南：就业者负担减轻支援金2027财年每人最多2万7,000日元（12月25日财务省资料）。新增年收入对照表、对象说明和可分享结果的计算器</li></ul></li><li><time class="dot" datetime="2026-12-21">2026.12.21</time><ul><li>更新就业者负担减轻支援金页面和国家给付金一览：法律12月14日经参议院全体会议以126票对117票通过，12月18日公布；金额和收入线仍待政令决定；汽油补贴自12月17日起为每升17.3日元</li></ul></li><li><time class="dot" datetime="2026-12-14">2026.12.14</time><ul><li>更新就业者负担减轻支援金页面和国家给付金一览：据报道，参议院特别委员会12月11日以19票对20票否决法案、会期延长至12月23日、参议院全体会议定于12月14日表决，燃料补贴自12月10日起为每升23.2日元</li></ul></li></ol>
+  <ol class="news rv"><li><time class="dot" datetime="2027-01-02">2027.01.02</time><ul><li>日本国家给付与补贴一览新增“你属于哪一种？”，按情况给出简短回答；燃油补贴更新为12月24日起每升17.2日元。另新增两个日语页面：2027年金钱日历、免征居民税家庭的给付</li><li>就业者负担减轻支援金指南加入内阁府官方网站的内容（领取方法、期限、咨询电话、防诈骗提醒）。另新增5条新闻、阿尔伯克基的保障收入、爱尔兰申请者构成，以及给AI智能体发放“基本收入”的研究。更新了UBI4ALL条目</li></ul></li><li><time class="dot" datetime="2026-12-28">2026.12.28</time><ul><li>更新国家给付与补贴一览：电费燃气费支援将持续到3月用量，汽油补贴基准价格1月起至春季前维持175日元（首相12月18日表态，共同社）</li><li>“先装这 3 个”的第二个由 Pawns.app 改为 Honeygain。Pawns.app 仍在列表中</li><li>Life AI 测试网的刊载暂停。12 月 28 日确认时，该项目主站介绍的是药物研发 AI，没有提到测试网</li></ul></li><li><time class="dot" datetime="2026-12-25">2026.12.25</time><ul><li>新增“把AI的利润分给所有人”计算器和“AI与基本收入”专题页。</li><li>新增文章“每人1万亿AI代币？”及其数据，并补充12月三周的基本收入新闻。</li><li>“先装这 3 个”的第一个改为仅限邀请的聊天、通话应用 WowApp。WAVEE 的刊载暂停</li><li>更新两个给付金指南：就业者负担减轻支援金2027财年每人最多2万7,000日元（12月25日财务省资料）。新增年收入对照表、对象说明和可分享结果的计算器</li></ul></li><li><time class="dot" datetime="2026-12-21">2026.12.21</time><ul><li>更新就业者负担减轻支援金页面和国家给付金一览：法律12月14日经参议院全体会议以126票对117票通过，12月18日公布；金额和收入线仍待政令决定；汽油补贴自12月17日起为每升17.3日元</li></ul></li><li><time class="dot" datetime="2026-12-14">2026.12.14</time><ul><li>更新就业者负担减轻支援金页面和国家给付金一览：据报道，参议院特别委员会12月11日以19票对20票否决法案、会期延长至12月23日、参议院全体会议定于12月14日表决，燃料补贴自12月10日起为每升23.2日元</li></ul></li></ol>
   <p class="news-more rv"><a class="orgs-tl" href="news/">基本收入新闻（每周更新） →</a></p>
 </section>
 
@@ -1549,6 +1550,7 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
 
 </div>
 
+</main>
 <footer class="dawn rise" id="dawn">
   <div class="wrap dawn-in rv">
     <p class="eyebrow"><span class="dot">06:00</span>早安</p>
@@ -1668,6 +1670,6 @@ html[lang="ja"] .grid .svc .gain,html[lang="en"] .grid .svc .gain{font-size:1.18
   }
 })();
 </script>
-<script>(function(){var d=document,n=navigator,w=window,L=location,t0=Date.now(),k=0,E=['pointerdown','pointermove','keydown','scroll','wheel','touchstart'];if(n.webdriver)return;function go(){if(d.visibilityState!=='visible'){k=0;return}var r='',q='';try{var u=new URL(d.referrer);r=u.host===L.host?'self':u.host}catch(x){}try{q=new URLSearchParams(L.search).get('s')||''}catch(x){}var b=JSON.stringify({p:L.pathname,l:"zh",s:q.slice(0,32),r:r.slice(0,100)});E.forEach(function(e){w.removeEventListener(e,f,true)});try{if(n.sendBeacon&&n.sendBeacon('/b',b))return}catch(x){}try{fetch('/b',{method:'POST',body:b,keepalive:true,credentials:'omit'})}catch(x){}}function f(e){if(k||!e.isTrusted||d.visibilityState!=='visible')return;k=1;setTimeout(go,Math.max(0,1000-(Date.now()-t0)))}E.forEach(function(e){w.addEventListener(e,f,{capture:true,passive:true})})})()</script>
+<script>(function(){var d=document,n=navigator,w=window,L=location,t0=Date.now(),k=0,M='',E=['pointerdown','pointermove','keydown','scroll','wheel','touchstart'];try{var S=sessionStorage,m=(S.getItem('fllS')||'').split(' ');S.removeItem('fllS');if(m[0]===L.pathname&&new URL(d.referrer).host===L.host)M=m[1]||''}catch(x){}d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-s]');try{if(a&&a.pathname!==L.pathname&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey)S.setItem('fllS',a.pathname+' '+a.dataset.s)}catch(x){}});if(n.webdriver)return;function go(){if(d.visibilityState!=='visible'){k=0;return}var r='',q='';try{var u=new URL(d.referrer);r=u.host===L.host?'self':u.host}catch(x){}try{q=new URLSearchParams(L.search).get('s')||''}catch(x){}var b=JSON.stringify({p:L.pathname,l:"zh",s:(q||M).slice(0,32),r:r.slice(0,100)});E.forEach(function(e){w.removeEventListener(e,f,true)});try{if(n.sendBeacon&&n.sendBeacon('/b',b))return}catch(x){}try{fetch('/b',{method:'POST',body:b,keepalive:true,credentials:'omit'})}catch(x){}}function f(e){if(k||!e.isTrusted||d.visibilityState!=='visible')return;k=1;setTimeout(go,Math.max(0,1000-(Date.now()-t0)))}E.forEach(function(e){w.addEventListener(e,f,{capture:true,passive:true})})})()</script>
 </body>
 </html>

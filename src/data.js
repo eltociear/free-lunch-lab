@@ -2941,6 +2941,16 @@ module.exports = {
   "NEWS": [
     {
       "date": "2027-01-02",
+      "ja": "「2027年のお金のカレンダー」（予定表アプリ用のファイルつき）と「住民税非課税世帯の給付金は2027年にある？」を追加。国の給付金・補助金の一覧に「あなたはどれ？」を付け、ガソリンなどの補助を12月24日以降の17.2円に更新しました",
+      "en": "The roundup of national benefits in Japan now has “Which one are you?” with short answers by situation, and the fuel subsidy is updated to ¥17.2 a litre from 24 December. Two new pages in Japanese: a 2027 money calendar and benefits for households exempt from resident tax",
+      "zh": "日本国家给付与补贴一览新增“你属于哪一种？”，按情况给出简短回答；燃油补贴更新为12月24日起每升17.2日元。另新增两个日语页面：2027年金钱日历、免征居民税家庭的给付",
+      "hi": "जापान के राष्ट्रीय भुगतानों की सूची में “आप किसमें आते हैं?” जोड़ा, स्थिति के हिसाब से छोटे जवाबों के साथ; ईंधन सब्सिडी 24 दिसंबर से 17.2 येन प्रति लीटर की गई। जापानी में दो नए पेज: 2027 का पैसों का कैलेंडर और निवासी कर से मुक्त परिवारों के भुगतान",
+      "es": "El resumen de ayudas del Estado en Japón tiene ahora «¿Cuál es tu caso?», con respuestas breves según la situación, y el subsidio a los combustibles actualizado a 17,2 yenes por litro desde el 24 de diciembre. Dos páginas nuevas en japonés: calendario del dinero 2027 y ayudas para hogares exentos del impuesto de residentes",
+      "de": "Die Übersicht der staatlichen Leistungen in Japan hat jetzt „Was trifft auf Sie zu?“ mit kurzen Antworten je nach Lage, und der Kraftstoffzuschuss ist auf 17,2 Yen je Liter ab 24. Dezember aktualisiert. Zwei neue Seiten auf Japanisch: Geldkalender 2027 und Leistungen für Haushalte ohne Einwohnersteuer",
+      "ar": "أصبح ملخص الإعانات الحكومية في اليابان يتضمن «أيّ حالة تنطبق عليك؟» بإجابات قصيرة حسب الوضع، وحُدّث دعم الوقود إلى 17.2 ينًا للتر من 24 ديسمبر. وأضفنا صفحتين باليابانية: تقويم المال لعام 2027، وإعانات الأسر المعفاة من ضريبة السكان"
+    },
+    {
+      "date": "2027-01-02",
       "ja": "就業者負担軽減支援金のガイドに内閣府の公式サイトの内容（受け取り方、期限、電話窓口、詐欺への注意）を追加。ニュース5件、アルバカーキの保証所得、アイルランドの応募者の内訳、AIエージェントに「ベーシックインカム」を渡した研究を追加。UBI4ALLの記述を更新",
       "en": "Worker Burden Relief Payment guide: added the Cabinet Office’s official site (how to receive it, deadlines, phone line, scam warning). Also five news items, Albuquerque’s guaranteed income, who applied in Ireland, and a study that gave AI agents a “basic income”. UBI4ALL entry updated",
       "zh": "就业者负担减轻支援金指南加入内阁府官方网站的内容（领取方法、期限、咨询电话、防诈骗提醒）。另新增5条新闻、阿尔伯克基的保障收入、爱尔兰申请者构成，以及给AI智能体发放“基本收入”的研究。更新了UBI4ALL条目",
@@ -66653,12 +66663,12 @@ module.exports = {
       {
         "id": "energy",
         "status": "running",
-        "checked": "2026-12-28"
+        "checked": "2027-01-02"
       },
       {
         "id": "fuel",
         "status": "running",
-        "checked": "2026-12-28"
+        "checked": "2027-01-02"
       },
       {
         "id": "incometax",
@@ -66693,6 +66703,16 @@ module.exports = {
       }
     ],
     "log": [
+      {
+        "date": "2027-01-02",
+        "ja": "「あなたはどれ？」と「次にできること」を追加。ガソリンなどの補助を12月24日以降の17.2円（航空機燃料13.7円）に更新し、例に挙げていた八代市と桑名市の給付の受付終了を反映しました。電気・ガス代の支援も公式サイトで確認し直しました",
+        "en": "Added “Which one are you?” and “What you can do next”. Updated the fuel subsidy to ¥17.2 a litre from 24 December (¥13.7 for jet fuel) and marked the example payments in Yatsushiro and Kuwana as closed. Power and gas support rechecked on the official site",
+        "zh": "新增“你属于哪一种？”和“接下来可以做什么”。燃油补贴更新为12月24日起每升17.2日元（航空燃料13.7日元），并注明作为例子的八代市、桑名市给付已截止。电费燃气费支援也在官网重新核对",
+        "hi": "“आप किसमें आते हैं?” और “अब आप क्या कर सकते हैं” जोड़े। ईंधन सब्सिडी 24 दिसंबर से 17.2 येन प्रति लीटर (विमान ईंधन 13.7 येन) की, और उदाहरण वाले यात्सुशिरो और कुवाना के भुगतानों को बंद दिखाया। बिजली-गैस मदद आधिकारिक साइट पर दोबारा जाँची",
+        "es": "Añadidos «¿Cuál es tu caso?» y «Qué puedes hacer ahora». Subsidio a los combustibles actualizado a 17,2 yenes por litro desde el 24 de diciembre (13,7 para aviación) y cerrados los ejemplos de Yatsushiro y Kuwana. Ayuda de luz y gas comprobada de nuevo en la web oficial",
+        "de": "„Was trifft auf Sie zu?“ und „Was Sie jetzt tun können“ ergänzt. Kraftstoffzuschuss auf 17,2 Yen je Liter ab 24. Dezember aktualisiert (Flugkraftstoff 13,7), die Beispiele Yatsushiro und Kuwana als beendet markiert. Strom- und Gashilfe auf der offiziellen Seite erneut geprüft",
+        "ar": "أضفنا «أيّ حالة تنطبق عليك؟» و«ما يمكنك فعله الآن». وحدّثنا دعم الوقود إلى 17.2 ينًا للتر من 24 ديسمبر (13.7 لوقود الطائرات)، وأوضحنا انتهاء التقديم في مثالَي ياتسوشيرو وكوانا. وراجعنا دعم الكهرباء والغاز من جديد على الموقع الرسمي"
+      },
       {
         "date": "2027-01-02",
         "ja": "就業者負担軽減支援金に、内閣府の特設サイトの内容を追加しました（支給は2027年秋以降の予定、申請がいらない人の条件、コールセンター、詐欺への注意）。1月2日に確認したのは支援金だけで、ほかの項目の確認日はそのままです",
@@ -66904,8 +66924,8 @@ module.exports = {
       {
         "n": 13,
         "label": {
-          "ja": "資源エネルギー庁「中東情勢を踏まえた緊急的激変緩和措置」（2026年11月19日以降の支給単価）",
-          "en": "Agency for Natural Resources and Energy — Emergency fuel price measure (subsidy rates from 19 Nov 2026, in Japanese)"
+          "ja": "資源エネルギー庁「中東情勢を踏まえた緊急的激変緩和措置」（2026年12月24日以降の支給単価）",
+          "en": "Agency for Natural Resources and Energy — Emergency fuel price measure (subsidy rates from 24 Dec 2026, in Japanese)"
         },
         "url": "https://nenryo-teigakuhikisage.go.jp/"
       },
@@ -66968,16 +66988,16 @@ module.exports = {
       {
         "n": 21,
         "label": {
-          "ja": "八代市「八代市物価高騰重点支援給付金のお知らせ」（2026年9月25日更新）",
-          "en": "Yatsushiro City — Price-rise priority support payment (updated 25 Sep 2026, in Japanese)"
+          "ja": "八代市「八代市物価高騰重点支援給付金のお知らせ」（2026年12月29日更新）",
+          "en": "Yatsushiro City — Price-rise priority support payment (updated 29 Dec 2026, in Japanese)"
         },
         "url": "https://www.city.yatsushiro.lg.jp/kiji00325683/index.html"
       },
       {
         "n": 22,
         "label": {
-          "ja": "桑名市「『実感』手元に現金5000円お届け事業」（2026年11月9日更新）",
-          "en": "Kuwana City — ¥5,000 in cash per resident (updated 9 Nov 2026, in Japanese)"
+          "ja": "桑名市「『実感』手元に現金5000円お届け事業」（2027年1月1日更新）",
+          "en": "Kuwana City — ¥5,000 in cash per resident (updated 1 Jan 2027, in Japanese)"
         },
         "url": "https://www.city.kuwana.lg.jp/kyufu/shien.html"
       },
@@ -67211,7 +67231,7 @@ module.exports = {
       "short": "国の給付金の一覧（2026〜2027年）",
       "eb": "給付金のまとめ",
       "desc": "2026年・2027年の給付金はいつ・いくら？全員一律の給付金はありません。次の国の現金給付は、働く人に1人年最大2万7,000円の就業者負担軽減支援金（2027年4月開始）。ガソリン補助、電気・ガス代、所得税の減税も、金額・対象・時期・出典つきで一覧にしました。",
-      "asOf": "2027年1月2日時点の情報です（就業者負担軽減支援金は1月2日、電気・ガス代とガソリンの補助は12月28日、一律給付の有無は12月25日、食料品の消費税は12月21日、ほかの項目は11月23日に確認）。",
+      "asOf": "2027年1月2日時点の情報です（就業者負担軽減支援金、電気・ガス代、ガソリンの補助、市の給付の例は1月2日、一律給付の有無は12月25日、食料品の消費税は12月21日、ほかの項目は11月23日に確認）。",
       "lead": [
         "「給付金はいつ？」「一律給付はある？」に答えるため、国の給付金・支援金・補助金を、すでに決まって実施中のもの、法律が成立して実施前のもの、政府が検討中のもの、決まっていないもの、終わったものに分けて一覧にしました。項目ごとに金額、対象、時期、受け取り方、出典と確認日を示します。",
         "結論から言うと、国民全員に一律に配る現金給付は決まっていません（12月25日に確認）。いま実施中なのは電気・都市ガス代の値引き、ガソリンなどの補助、年末調整での所得税の減税で、現金を配るものは市区町村ごとの給付が中心です。国の新しい現金給付である就業者負担軽減支援金は、12月14日に法律が成立し、2027年4月に始まります。12月25日の財務省資料に、最大2万7,000円という金額と年収の線が載りました。[17][1][7][45][46]"
@@ -67296,8 +67316,8 @@ module.exports = {
         {
           "id": "fuel",
           "name": "ガソリン・軽油などの補助",
-          "gist": "ガソリンの暫定税率は2025年末に廃止。いまは1リットルあたり17.3円の補助（12月17日以降）。基準価格は春先まで175円のままと首相が12月18日に表明。",
-          "amount": "12月17日以降の補助は、ガソリン・軽油・灯油・重油が1リットルあたり17.3円、航空機燃料が13.8円です（12月10日以降は23.2円と18.5円、12月3日以降は24.2円と19.3円、11月26日以降は27.3円と21.8円でした）。これとは別に、ガソリンの暫定税率（1リットルあたり25.1円）は2025年12月31日に廃止されています。[13][14]",
+          "gist": "ガソリンの暫定税率は2025年末に廃止。いまは1リットルあたり17.2円の補助（12月24日以降）。基準価格は春先まで175円のままと首相が12月18日に表明。",
+          "amount": "12月24日以降の補助は、ガソリン・軽油・灯油・重油が1リットルあたり17.2円、航空機燃料が13.7円です（12月17日以降は17.3円と13.8円、12月10日以降は23.2円と18.5円、12月3日以降は24.2円と19.3円、11月26日以降は27.3円と21.8円でした）。これとは別に、ガソリンの暫定税率（1リットルあたり25.1円）は2025年12月31日に廃止されています。[13][14]",
           "who": "燃料を買うすべての人。現金の給付ではなく、石油元売りなどに補助金を出して店頭の価格を抑える仕組みです。[13]",
           "when": "今回の措置は2026年3月19日から。12月は補助を縮め、170円だった基準価格を3日に172円、10日に174円、17日に175円へ引き上げました。首相は12月18日に、毎月5円ずつ引き上げる方針をやめ、1月以降春先まで175円に据え置くと表明しました（共同通信）。終わりの時期は示されていません。[12][13][30][49]",
           "how": "手続きは要りません。"
@@ -67359,12 +67379,12 @@ module.exports = {
       ],
       "localH": "お住まいの市区町村の給付",
       "local": [
-        "国の制度とは別に、多くの市区町村が、国の交付金（上の重点支援地方交付金）を使って独自の給付をしています。金額、対象、申請の期限は自治体ごとに違うので、住んでいる市区町村のホームページや広報で確認してください。自治体の公式サイトで確かめられた例を挙げます。[19]",
+        "国の制度とは別に、多くの市区町村が、国の交付金（上の重点支援地方交付金）を使って独自の給付をしています。金額、対象、申請の期限は自治体ごとに違うので、住んでいる市区町村のホームページや広報で確認してください。どんな給付があるかの例として、2026年に行われ、受付が終わったものを挙げます。[19]",
         [
-          "熊本県八代市：1人1万円。2026年1月1日に八代市に住民登録がある人が対象です。口座がわかる世帯には7月上旬に申請なしで振り込まれ、それ以外の人は申請が必要です。申請の期限は熊本地震の影響で9月30日から延び、12月28日（消印有効）です。国の重点支援地方交付金を使っています。[21]",
-          "三重県桑名市：1人5,000円。2026年3月1日に住民登録があり、2007年4月1日以前に生まれた人（19歳以上）が対象です。いまは口座振込の申請だけを受け付けていて、期限は12月31日（消印有効）です。市のページには財源が書かれていません。[22]"
+          "熊本県八代市：1人1万円。2026年1月1日に八代市に住民登録がある人が対象です。口座がわかる世帯には7月上旬に申請なしで振り込まれ、それ以外の人は申請が必要でした。受付は2026年12月28日で終わりました。国の重点支援地方交付金を使っています。[21]",
+          "三重県桑名市：1人5,000円。2026年3月1日に住民登録があり、2007年4月1日以前に生まれた人（19歳以上）が対象です。受付は2026年12月31日で終わりました。市のページには財源が書かれていません。[22]"
         ],
-        "ここに挙げた2つは例です。どちらも2026年11月23日に市の公式サイトで確認しました。"
+        "ここに挙げた2つは例で、もう申請できません。どちらも2027年1月2日に市の公式サイトで確認しました。"
       ],
       "scamH": "詐欺に注意",
       "scam": [
@@ -67657,7 +67677,7 @@ module.exports = {
       "short": "Japan’s benefits in 2026–2027",
       "eb": "Benefits roundup",
       "desc": "Which cash benefits does Japan pay in 2026 and 2027, when and how much? There is no payment to everyone. Next is the Worker Burden Relief Payment, up to ¥27,000 per person for workers, from April 2027. Also the fuel subsidy, power and gas discounts and the income tax cut, with amounts, dates and sources.",
-      "asOf": "Information as of 2 January 2027 (the Worker Burden Relief Payment was checked on 2 January, electricity, gas and the petrol subsidy on 28 December, the question of a payment to everyone on 25 December, the food tax on 21 December, the other items on 23 November).",
+      "asOf": "Information as of 2 January 2027 (the Worker Burden Relief Payment, electricity and gas, the petrol subsidy and the city examples were checked on 2 January, the question of a payment to everyone on 25 December, the food tax on 21 December, the other items on 23 November).",
       "lead": [
         "To answer “when is the next payment?” and “is there a payment for everyone?”, this page lists the national payments, support and subsidies by stage: decided and running, passed into law but not yet in effect, under consideration, not decided, and ended. Each item gives the amount, who gets it, timing, how to receive it, its sources and the date they were checked.",
         "In short: no uniform cash payment to every resident has been decided (checked on 25 December). Running now are discounts on electricity and city gas, a subsidy on petrol and other fuels, and an income tax cut settled in the year-end adjustment; cash comes mainly from municipalities. The new national payment, the Worker Burden Relief Payment, became law on 14 December and starts in April 2027. Finance Ministry papers of 25 December show a maximum of ¥27,000 and the income lines.[17][1][7][45][46]"
@@ -67742,8 +67762,8 @@ module.exports = {
         {
           "id": "fuel",
           "name": "Petrol and diesel subsidy",
-          "gist": "The petrol surtax was abolished at the end of 2025. The subsidy is now ¥17.3 a litre (from 17 December). On 18 December the Prime Minister said the base price stays at ¥175 until early spring.",
-          "amount": "From 17 December the subsidy is ¥17.3 a litre for petrol, diesel, kerosene and heavy oil and ¥13.8 for jet fuel (¥23.2 and ¥18.5 from 10 December, ¥24.2 and ¥19.3 from 3 December, ¥27.3 and ¥21.8 from 26 November). Separately, the petrol surtax (¥25.1 a litre) was abolished on 31 December 2025.[13][14]",
+          "gist": "The petrol surtax was abolished at the end of 2025. The subsidy is now ¥17.2 a litre (from 24 December). On 18 December the Prime Minister said the base price stays at ¥175 until early spring.",
+          "amount": "From 24 December the subsidy is ¥17.2 a litre for petrol, diesel, kerosene and heavy oil and ¥13.7 for jet fuel (¥17.3 and ¥13.8 from 17 December, ¥23.2 and ¥18.5 from 10 December, ¥24.2 and ¥19.3 from 3 December, ¥27.3 and ¥21.8 from 26 November). Separately, the petrol surtax (¥25.1 a litre) was abolished on 31 December 2025.[13][14]",
           "who": "Everyone who buys fuel. It is not a cash payment: the subsidy goes to oil wholesalers to hold down pump prices.[13]",
           "when": "This measure has run since 19 March 2026. In December the subsidy was reduced: the base price, ¥170 before, was raised to ¥172 on 3 December, ¥174 on 10 December and ¥175 on 17 December. On 18 December the Prime Minister said the planned rises of ¥5 a month are stopped and the base price stays at ¥175 from January until early spring (Kyodo News). No end date has been given.[12][13][30][49]",
           "how": "Nothing to do."
@@ -67805,12 +67825,12 @@ module.exports = {
       ],
       "localH": "Payments from your municipality",
       "local": [
-        "Apart from the national schemes, many municipalities run their own payments with the national grant above. Amounts, who qualifies and deadlines differ from place to place, so check your own municipality’s website or newsletter. Two examples confirmed on the cities’ own websites:[19]",
+        "Apart from the national schemes, many municipalities run their own payments with the national grant above. Amounts, who qualifies and deadlines differ from place to place, so check your own municipality’s website or newsletter. To show what such payments look like, here are two from 2026, both now closed:[19]",
         [
-          "Yatsushiro City, Kumamoto: ¥10,000 per person for residents registered on 1 January 2026. Households whose account the city had were paid without applying in early July; everyone else must apply. Because of the Kumamoto earthquake the deadline moved from 30 September to 28 December (postmark). It is funded by the national priority regional grant.[21]",
-          "Kuwana City, Mie: ¥5,000 per person for residents registered on 1 March 2026 and born on or before 1 April 2007 (aged 19 and over). Only bank-transfer applications are still accepted, postmarked by 31 December. The city’s page does not name the funding source.[22]"
+          "Yatsushiro City, Kumamoto: ¥10,000 per person for residents registered on 1 January 2026. Households whose account the city had were paid without applying in early July; everyone else had to apply. Applications closed on 28 December 2026. It is funded by the national priority regional grant.[21]",
+          "Kuwana City, Mie: ¥5,000 per person for residents registered on 1 March 2026 and born on or before 1 April 2007 (aged 19 and over). Applications closed on 31 December 2026. The city’s page does not name the funding source.[22]"
         ],
-        "These two are examples only. Both were checked on the cities’ websites on 23 November 2026."
+        "These two are examples only and no longer take applications. Both were checked on the cities’ websites on 2 January 2027."
       ],
       "scamH": "Watch out for scams",
       "scam": [
@@ -68103,7 +68123,7 @@ module.exports = {
       "short": "日本国家给付金一览（2026至2027年）",
       "eb": "给付金汇总",
       "desc": "日本2026、2027年的给付金何时发、发多少？没有面向全体国民的统一给付。下一项国家给付是就业者负担减轻支援金，在职者每人每年最多2万7,000日元，2027年4月开始。汽油补贴、电费和燃气费减免、所得税减税也附金额、对象、时间和出处。",
-      "asOf": "信息截至2027年1月2日（就业者负担减轻支援金于1月2日核对，电费、燃气费和汽油补贴于12月28日核对，有无统一给付于12月25日核对，食品消费税于12月21日核对，其他项目于11月23日核对）。",
+      "asOf": "信息截至2027年1月2日（就业者负担减轻支援金、电费燃气费、汽油补贴和城市给付的例子于1月2日核对，有无统一给付于12月25日核对，食品消费税于12月21日核对，其他项目于11月23日核对）。",
       "lead": [
         "为回答“给付金什么时候发”“有没有全民统一给付”，本页把国家的给付金、支援金和补贴按阶段整理：已决定并实施中、法律已成立但尚未实施、政府研究中、未决定、已结束。每个项目注明金额、对象、时间、领取方式、出处和核对日期。",
         "先说结论：面向全体国民的统一现金给付尚未决定（12月25日核对）。目前实施中的是电费和城市燃气费减免、汽油等燃料补贴，以及在年末调整中结算的所得税减税；发放现金的主要是各市区町村自己的给付。国家新的现金给付“就业者负担减轻支援金”已于12月14日由法律确定，2027年4月开始。12月25日的财务省资料载明了最高2万7,000日元的金额和收入线。[17][1][7][45][46]"
@@ -68188,8 +68208,8 @@ module.exports = {
         {
           "id": "fuel",
           "name": "汽油和柴油等燃料补贴",
-          "gist": "汽油暂定税率已于2025年底废除。目前补贴为每升17.3日元（12月17日起）。首相12月18日表示基准价格在春季前维持175日元。",
-          "amount": "12月17日起的补贴为：汽油、轻油、灯油、重油每升17.3日元，航空燃料每升13.8日元（12月10日起为23.2日元和18.5日元，12月3日起为24.2日元和19.3日元，11月26日起为27.3日元和21.8日元）。另外，汽油暂定税率（每升25.1日元）已于2025年12月31日废除。[13][14]",
+          "gist": "汽油暂定税率已于2025年底废除。目前补贴为每升17.2日元（12月24日起）。首相12月18日表示基准价格在春季前维持175日元。",
+          "amount": "12月24日起的补贴为：汽油、轻油、灯油、重油每升17.2日元，航空燃料每升13.7日元（12月17日起为17.3日元和13.8日元，12月10日起为23.2日元和18.5日元，12月3日起为24.2日元和19.3日元，11月26日起为27.3日元和21.8日元）。另外，汽油暂定税率（每升25.1日元）已于2025年12月31日废除。[13][14]",
           "who": "所有购买燃料的人。这不是现金给付，而是向石油批发商等发补贴，压低零售价格。[13]",
           "when": "本次措施自2026年3月19日开始。12月补贴有所缩减：基准价格从170日元起，3日升至172日元，10日升至174日元，17日升至175日元。首相12月18日表示停止每月提高5日元的计划，1月起至春季前维持175日元（共同社）。没有给出结束时间。[12][13][30][49]",
           "how": "无需任何手续。"
@@ -68251,12 +68271,12 @@ module.exports = {
       ],
       "localH": "所住市区町村的给付",
       "local": [
-        "在国家制度之外，许多市区町村利用国家交付金（上面的重点支援地方交付金）发放自己的给付。金额、对象和申请期限各地不同，请查看所住市区町村的网站或公告。以下是在市政府官网上核实的例子：[19]",
+        "在国家制度之外，许多市区町村利用国家交付金（上面的重点支援地方交付金）发放自己的给付。金额、对象和申请期限各地不同，请查看所住市区町村的网站或公告。以下是2026年实施、现已截止的例子，供了解这类给付的样子：[19]",
         [
-          "熊本县八代市：每人1万日元，对象是2026年1月1日在八代市登记住民的人。已掌握账户的家庭在7月上旬无需申请即已到账，其他人需要申请。受熊本地震影响，申请期限由9月30日延至12月28日（以邮戳为准）。资金来自国家的重点支援地方交付金。[21]",
-          "三重县桑名市：每人5,000日元，对象是2026年3月1日登记住民且在2007年4月1日或之前出生的人（19岁以上）。目前只受理银行转账的申请，期限为12月31日（以邮戳为准）。市政府网页没有写明资金来源。[22]"
+          "熊本县八代市：每人1万日元，对象是2026年1月1日在八代市登记住民的人。已掌握账户的家庭在7月上旬无需申请即已到账，其他人需要申请。申请已于2026年12月28日截止。资金来自国家的重点支援地方交付金。[21]",
+          "三重县桑名市：每人5,000日元，对象是2026年3月1日登记住民且在2007年4月1日或之前出生的人（19岁以上）。申请已于2026年12月31日截止。市政府网页没有写明资金来源。[22]"
         ],
-        "以上两项只是例子，均于2026年11月23日在市政府官网上核对。"
+        "以上两项只是例子，已不能申请，均于2027年1月2日在市政府官网上核对。"
       ],
       "scamH": "谨防诈骗",
       "scam": [
@@ -68549,7 +68569,7 @@ module.exports = {
       "short": "जापान के भुगतान 2026-2027",
       "eb": "भुगतानों का सार",
       "desc": "जापान में 2026 और 2027 में कौन से भुगतान, कब और कितने? सबको एक जैसा भुगतान तय नहीं है। अगला है कामगारों के लिए वर्कर बर्डन रिलीफ़ पेमेंट, हर व्यक्ति को अधिकतम 27,000 येन, अप्रैल 2027 से। पेट्रोल सब्सिडी, बिजली-गैस की छूट और आयकर कटौती भी, रक़म, समय और स्रोतों के साथ।",
-      "asOf": "2 जनवरी 2027 तक की जानकारी (वर्कर बर्डन रिलीफ़ पेमेंट की जाँच 2 जनवरी को, बिजली, गैस और पेट्रोल सब्सिडी की 28 दिसंबर को, सबको भुगतान के सवाल की 25 दिसंबर को, खाने पर उपभोग कर की 21 दिसंबर को, बाक़ी मदों की 23 नवंबर को)।",
+      "asOf": "2 जनवरी 2027 तक की जानकारी (वर्कर बर्डन रिलीफ़ पेमेंट, बिजली-गैस, पेट्रोल सब्सिडी और शहरों के उदाहरणों की जाँच 2 जनवरी को, सबको भुगतान के सवाल की 25 दिसंबर को, खाने पर उपभोग कर की 21 दिसंबर को, बाक़ी मदों की 23 नवंबर को)।",
       "lead": [
         "“भुगतान कब मिलेगा?” और “क्या सबके लिए कोई भुगतान है?” का जवाब देने के लिए यह पेज राष्ट्रीय भुगतान, सहायता और सब्सिडी को चरण के हिसाब से सजाता है: तय और लागू, क़ानून बन चुका पर अभी लागू नहीं, सरकार के विचाराधीन, तय नहीं, और समाप्त। हर मद में रक़म, पात्रता, समय, पाने का तरीक़ा, स्रोत और जाँच की तारीख़ दी गई है।",
         "संक्षेप में: सबको एक जैसा नकद भुगतान देने का कोई फ़ैसला नहीं हुआ है (25 दिसंबर को जाँचा)। अभी लागू हैं बिजली और शहरी गैस के बिलों पर छूट, पेट्रोल और दूसरे ईंधनों पर सब्सिडी, और साल के अंत के समायोजन में मिलने वाली आयकर कटौती; नकद भुगतान मुख्य रूप से नगरपालिकाएँ देती हैं। नया राष्ट्रीय भुगतान, वर्कर बर्डन रिलीफ़ पेमेंट, 14 दिसंबर को क़ानून बना और अप्रैल 2027 में शुरू होगा। 25 दिसंबर के वित्त मंत्रालय के दस्तावेज़ अधिकतम 27,000 येन और आय की सीमाएँ दिखाते हैं।[17][1][7][45][46]"
@@ -68634,8 +68654,8 @@ module.exports = {
         {
           "id": "fuel",
           "name": "पेट्रोल और डीज़ल सब्सिडी",
-          "gist": "पेट्रोल का अस्थायी कर 2025 के अंत में ख़त्म कर दिया गया। अभी सब्सिडी 17.3 येन प्रति लीटर है (17 दिसंबर से)। प्रधानमंत्री ने 18 दिसंबर को कहा कि आधार क़ीमत वसंत की शुरुआत तक 175 येन पर रहेगी।",
-          "amount": "17 दिसंबर से सब्सिडी पेट्रोल, डीज़ल, केरोसिन और भारी तेल पर 17.3 येन प्रति लीटर और विमान ईंधन पर 13.8 येन है (10 दिसंबर से 23.2 और 18.5 येन, 3 दिसंबर से 24.2 और 19.3 येन, 26 नवंबर से 27.3 और 21.8 येन थी)। इससे अलग, पेट्रोल का अस्थायी कर (25.1 येन प्रति लीटर) 31 दिसंबर 2025 को ख़त्म कर दिया गया।[13][14]",
+          "gist": "पेट्रोल का अस्थायी कर 2025 के अंत में ख़त्म कर दिया गया। अभी सब्सिडी 17.2 येन प्रति लीटर है (24 दिसंबर से)। प्रधानमंत्री ने 18 दिसंबर को कहा कि आधार क़ीमत वसंत की शुरुआत तक 175 येन पर रहेगी।",
+          "amount": "24 दिसंबर से सब्सिडी पेट्रोल, डीज़ल, केरोसिन और भारी तेल पर 17.2 येन प्रति लीटर और विमान ईंधन पर 13.7 येन है (17 दिसंबर से 17.3 और 13.8 येन, 10 दिसंबर से 23.2 और 18.5 येन, 3 दिसंबर से 24.2 और 19.3 येन, 26 नवंबर से 27.3 और 21.8 येन थी)। इससे अलग, पेट्रोल का अस्थायी कर (25.1 येन प्रति लीटर) 31 दिसंबर 2025 को ख़त्म कर दिया गया।[13][14]",
           "who": "ईंधन ख़रीदने वाले सभी लोग। यह नकद भुगतान नहीं है: सब्सिडी तेल थोक विक्रेताओं को जाती है ताकि पंप पर दाम कम रहें।[13]",
           "when": "यह उपाय 19 मार्च 2026 से चल रहा है। दिसंबर में सब्सिडी घटाई गई: 170 येन वाली आधार क़ीमत 3 दिसंबर को 172 येन, 10 दिसंबर को 174 येन और 17 दिसंबर को 175 येन की गई। प्रधानमंत्री ने 18 दिसंबर को कहा कि हर महीने 5 येन बढ़ाने की योजना रोकी गई है और आधार क़ीमत जनवरी से वसंत की शुरुआत तक 175 येन पर रहेगी (क्योदो न्यूज़)। समाप्ति का कोई समय नहीं बताया गया है।[12][13][30][49]",
           "how": "कुछ करने की ज़रूरत नहीं।"
@@ -68697,12 +68717,12 @@ module.exports = {
       ],
       "localH": "आपकी नगरपालिका के भुगतान",
       "local": [
-        "राष्ट्रीय योजनाओं के अलावा, कई नगरपालिकाएँ ऊपर वाले राष्ट्रीय अनुदान से अपने भुगतान देती हैं। रकम, पात्रता और आख़िरी तारीख़ जगह-जगह अलग हैं, इसलिए अपनी नगरपालिका की वेबसाइट या पत्रिका देखें। शहरों की अपनी वेबसाइटों पर पुष्ट दो उदाहरण:[19]",
+        "राष्ट्रीय योजनाओं के अलावा, कई नगरपालिकाएँ ऊपर वाले राष्ट्रीय अनुदान से अपने भुगतान देती हैं। रकम, पात्रता और आख़िरी तारीख़ जगह-जगह अलग हैं, इसलिए अपनी नगरपालिका की वेबसाइट या पत्रिका देखें। ऐसे भुगतान कैसे होते हैं, यह दिखाने के लिए 2026 के दो उदाहरण, दोनों अब बंद हैं:[19]",
         [
-          "यात्सुशिरो शहर, कुमामोतो: 1 जनवरी 2026 को पंजीकृत निवासियों को प्रति व्यक्ति 10,000 येन। जिन परिवारों का खाता शहर के पास था, उन्हें जुलाई की शुरुआत में बिना आवेदन भुगतान हो गया; बाक़ी को आवेदन करना होगा। कुमामोतो भूकंप की वजह से आख़िरी तारीख़ 30 सितंबर से बढ़कर 28 दिसंबर (डाक मुहर) हो गई। पैसा राष्ट्रीय प्राथमिक क्षेत्रीय अनुदान से है।[21]",
-          "कुवाना शहर, मिए: 1 मार्च 2026 को पंजीकृत और 1 अप्रैल 2007 या उससे पहले जन्मे निवासियों (19 साल और ऊपर) को प्रति व्यक्ति 5,000 येन। अब सिर्फ़ बैंक ट्रांसफ़र के आवेदन लिए जा रहे हैं, 31 दिसंबर की डाक मुहर तक। शहर के पेज पर पैसे का स्रोत नहीं लिखा है।[22]"
+          "यात्सुशिरो शहर, कुमामोतो: 1 जनवरी 2026 को पंजीकृत निवासियों को प्रति व्यक्ति 10,000 येन। जिन परिवारों का खाता शहर के पास था, उन्हें जुलाई की शुरुआत में बिना आवेदन भुगतान हो गया; बाक़ी को आवेदन करना था। आवेदन 28 दिसंबर 2026 को बंद हो गए। पैसा राष्ट्रीय प्राथमिक क्षेत्रीय अनुदान से है।[21]",
+          "कुवाना शहर, मिए: 1 मार्च 2026 को पंजीकृत और 1 अप्रैल 2007 या उससे पहले जन्मे निवासियों (19 साल और ऊपर) को प्रति व्यक्ति 5,000 येन। आवेदन 31 दिसंबर 2026 को बंद हो गए। शहर के पेज पर पैसे का स्रोत नहीं लिखा है।[22]"
         ],
-        "ये दोनों सिर्फ़ उदाहरण हैं। दोनों 23 नवंबर 2026 को शहरों की वेबसाइटों पर जाँचे गए।"
+        "ये दोनों सिर्फ़ उदाहरण हैं और अब आवेदन नहीं लेते। दोनों 2 जनवरी 2027 को शहरों की वेबसाइटों पर जाँचे गए।"
       ],
       "scamH": "धोखाधड़ी से सावधान",
       "scam": [
@@ -68995,7 +69015,7 @@ module.exports = {
       "short": "Ayudas de Japón en 2026-2027",
       "eb": "Resumen de ayudas",
       "desc": "¿Qué ayudas paga Japón en 2026 y 2027, cuándo y cuánto? No hay un pago igual para todos. El próximo es el pago de alivio de cargas para trabajadores, hasta 27.000 yenes por persona, desde abril de 2027. También el subsidio a la gasolina, los descuentos de luz y gas y la rebaja del impuesto, con fuentes.",
-      "asOf": "Información a 2 de enero de 2027 (el pago de alivio de cargas para trabajadores se comprobó el 2 de enero; electricidad, gas y el subsidio a la gasolina, el 28 de diciembre; si hay un pago para todos, el 25 de diciembre; el impuesto sobre alimentos, el 21 de diciembre; el resto, el 23 de noviembre).",
+      "asOf": "Información a 2 de enero de 2027 (el pago de alivio de cargas para trabajadores, la electricidad y el gas, el subsidio a la gasolina y los ejemplos municipales se comprobaron el 2 de enero; si hay un pago para todos, el 25 de diciembre; el impuesto sobre alimentos, el 21 de diciembre; el resto, el 23 de noviembre).",
       "lead": [
         "Para responder a «¿cuándo es el próximo pago?» y «¿hay un pago para todos?», esta página ordena los pagos, ayudas y subsidios nacionales por fase: decididos y en marcha, aprobados como ley pero aún sin efecto, en estudio, sin decidir y terminados. Cada punto indica el importe, quién lo recibe, el plazo, cómo cobrarlo, sus fuentes y la fecha de comprobación.",
         "En resumen: no se ha decidido ningún pago en efectivo igual para todos (comprobado el 25 de diciembre). Están en vigor un descuento en las facturas de electricidad y gas ciudad, un subsidio a la gasolina y otros combustibles y una rebaja del impuesto sobre la renta que se liquida en el ajuste de fin de año; el dinero en efectivo viene sobre todo de los municipios. El nuevo pago estatal, el pago de alivio de cargas para trabajadores, es ley desde el 14 de diciembre y empieza en abril de 2027. Los documentos del Ministerio de Finanzas del 25 de diciembre muestran un máximo de 27.000 yenes y los umbrales de ingresos.[17][1][7][45][46]"
@@ -69080,8 +69100,8 @@ module.exports = {
         {
           "id": "fuel",
           "name": "Subsidio a la gasolina y el gasóleo",
-          "gist": "La sobretasa de la gasolina se eliminó a finales de 2025. El subsidio es ahora de 17,3 yenes por litro (desde el 17 de diciembre). El 18 de diciembre la primera ministra dijo que el precio base se queda en 175 yenes hasta principios de primavera.",
-          "amount": "Desde el 17 de diciembre el subsidio es de 17,3 yenes por litro para gasolina, gasóleo, queroseno y fueloil y de 13,8 yenes para el combustible de aviación (23,2 y 18,5 desde el 10 de diciembre; 24,2 y 19,3 desde el 3 de diciembre; 27,3 y 21,8 desde el 26 de noviembre). Aparte, la sobretasa de la gasolina (25,1 yenes por litro) se eliminó el 31 de diciembre de 2025.[13][14]",
+          "gist": "La sobretasa de la gasolina se eliminó a finales de 2025. El subsidio es ahora de 17,2 yenes por litro (desde el 24 de diciembre). El 18 de diciembre la primera ministra dijo que el precio base se queda en 175 yenes hasta principios de primavera.",
+          "amount": "Desde el 24 de diciembre el subsidio es de 17,2 yenes por litro para gasolina, gasóleo, queroseno y fueloil y de 13,7 yenes para el combustible de aviación (17,3 y 13,8 desde el 17 de diciembre; 23,2 y 18,5 desde el 10 de diciembre; 24,2 y 19,3 desde el 3 de diciembre; 27,3 y 21,8 desde el 26 de noviembre). Aparte, la sobretasa de la gasolina (25,1 yenes por litro) se eliminó el 31 de diciembre de 2025.[13][14]",
           "who": "Todo el que compra combustible. No es un pago en efectivo: el subsidio va a los mayoristas de petróleo para contener los precios en el surtidor.[13]",
           "when": "Esta medida rige desde el 19 de marzo de 2026. En diciembre se redujo el subsidio: el precio base, que era de 170 yenes, subió a 172 el 3 de diciembre, a 174 el 10 y a 175 el 17. El 18 de diciembre la primera ministra dijo que se detienen las subidas previstas de 5 yenes al mes y que el precio base seguirá en 175 yenes desde enero hasta principios de primavera (Kyodo). No se ha dado fecha de fin.[12][13][30][49]",
           "how": "No hay que hacer nada."
@@ -69143,12 +69163,12 @@ module.exports = {
       ],
       "localH": "Pagos de tu municipio",
       "local": [
-        "Además de las ayudas estatales, muchos municipios pagan las suyas con la subvención estatal de arriba. Cuantías, requisitos y plazos cambian de un sitio a otro, así que consulta la web o el boletín de tu municipio. Dos ejemplos confirmados en las webs de las propias ciudades:[19]",
+        "Además de las ayudas estatales, muchos municipios pagan las suyas con la subvención estatal de arriba. Cuantías, requisitos y plazos cambian de un sitio a otro, así que consulta la web o el boletín de tu municipio. Para ver cómo son estos pagos, dos ejemplos de 2026, ambos ya cerrados:[19]",
         [
-          "Yatsushiro (Kumamoto): 10.000 yenes por persona para los empadronados el 1 de enero de 2026. Los hogares cuya cuenta conocía la ciudad cobraron sin solicitud a principios de julio; el resto debe solicitarlo. Por el terremoto de Kumamoto el plazo pasó del 30 de septiembre al 28 de diciembre (matasellos). Se paga con la subvención regional prioritaria del Estado.[21]",
-          "Kuwana (Mie): 5.000 yenes por persona para los empadronados el 1 de marzo de 2026 nacidos el 1 de abril de 2007 o antes (19 años o más). Solo se aceptan ya solicitudes por transferencia, con matasellos hasta el 31 de diciembre. La página de la ciudad no indica la fuente de financiación.[22]"
+          "Yatsushiro (Kumamoto): 10.000 yenes por persona para los empadronados el 1 de enero de 2026. Los hogares cuya cuenta conocía la ciudad cobraron sin solicitud a principios de julio; el resto tenía que solicitarlo. El plazo terminó el 28 de diciembre de 2026. Se paga con la subvención regional prioritaria del Estado.[21]",
+          "Kuwana (Mie): 5.000 yenes por persona para los empadronados el 1 de marzo de 2026 nacidos el 1 de abril de 2007 o antes (19 años o más). El plazo terminó el 31 de diciembre de 2026. La página de la ciudad no indica la fuente de financiación.[22]"
         ],
-        "Son solo ejemplos. Ambos se comprobaron en las webs de las ciudades el 23 de noviembre de 2026."
+        "Son solo ejemplos y ya no admiten solicitudes. Ambos se comprobaron en las webs de las ciudades el 2 de enero de 2027."
       ],
       "scamH": "Cuidado con las estafas",
       "scam": [
@@ -69441,7 +69461,7 @@ module.exports = {
       "short": "Japans Leistungen 2026–2027",
       "eb": "Leistungen im Überblick",
       "desc": "Welche Geldleistungen zahlt Japan 2026 und 2027, wann und wie viel? Eine Zahlung an alle gibt es nicht. Als Nächstes kommt die Entlastungszahlung für Erwerbstätige, bis zu 27.000 Yen pro Person, ab April 2027. Dazu Benzinzuschuss, Strom- und Gasrabatt und Steuersenkung, mit Beträgen und Quellen.",
-      "asOf": "Stand 2. Januar 2027 (Entlastungszahlung für Erwerbstätige am 2. Januar geprüft, Strom, Gas und Benzinzuschuss am 28. Dezember, die Frage einer Zahlung an alle am 25. Dezember, Lebensmittelsteuer am 21. Dezember, die übrigen Punkte am 23. November).",
+      "asOf": "Stand 2. Januar 2027 (Entlastungszahlung für Erwerbstätige, Strom und Gas, Benzinzuschuss und die Beispiele der Städte am 2. Januar geprüft, die Frage einer Zahlung an alle am 25. Dezember, Lebensmittelsteuer am 21. Dezember, die übrigen Punkte am 23. November).",
       "lead": [
         "Um „Wann kommt die nächste Zahlung?“ und „Gibt es eine Zahlung für alle?“ zu beantworten, ordnet diese Seite die staatlichen Zahlungen, Hilfen und Zuschüsse nach Stand: beschlossen und laufend, als Gesetz verabschiedet aber noch nicht in Kraft, in Prüfung, nicht entschieden und beendet. Jeder Punkt nennt Betrag, Berechtigte, Zeitpunkt, Antragsweg, Quellen und Prüfdatum.",
         "Kurz gesagt: Eine einheitliche Geldzahlung an alle ist nicht beschlossen (geprüft am 25. Dezember). Laufend sind ein Rabatt auf Strom- und Stadtgasrechnungen, ein Zuschuss auf Benzin und andere Kraftstoffe und eine Senkung der Einkommensteuer, die im Lohnsteuer-Jahresausgleich verrechnet wird; Geld zahlen vor allem die Gemeinden aus. Die neue staatliche Geldleistung, die Entlastungszahlung für Erwerbstätige, wurde am 14. Dezember Gesetz und startet im April 2027. Unterlagen des Finanzministeriums vom 25. Dezember zeigen höchstens 27.000 Yen und die Einkommensgrenzen.[17][1][7][45][46]"
@@ -69526,8 +69546,8 @@ module.exports = {
         {
           "id": "fuel",
           "name": "Zuschuss auf Benzin und Diesel",
-          "gist": "Die Benzin-Sondersteuer wurde Ende 2025 abgeschafft. Der Zuschuss beträgt jetzt 17,3 Yen je Liter (seit 17. Dezember). Die Premierministerin sagte am 18. Dezember, der Basispreis bleibe bis zum Frühjahrsbeginn bei 175 Yen.",
-          "amount": "Seit dem 17. Dezember beträgt der Zuschuss 17,3 Yen je Liter für Benzin, Diesel, Kerosin und Schweröl und 13,8 Yen für Flugkraftstoff (ab 10. Dezember 23,2 und 18,5 Yen, ab 3. Dezember 24,2 und 19,3 Yen, ab 26. November 27,3 und 21,8 Yen). Unabhängig davon wurde die Benzin-Sondersteuer (25,1 Yen je Liter) am 31. Dezember 2025 abgeschafft.[13][14]",
+          "gist": "Die Benzin-Sondersteuer wurde Ende 2025 abgeschafft. Der Zuschuss beträgt jetzt 17,2 Yen je Liter (seit 24. Dezember). Die Premierministerin sagte am 18. Dezember, der Basispreis bleibe bis zum Frühjahrsbeginn bei 175 Yen.",
+          "amount": "Seit dem 24. Dezember beträgt der Zuschuss 17,2 Yen je Liter für Benzin, Diesel, Kerosin und Schweröl und 13,7 Yen für Flugkraftstoff (ab 17. Dezember 17,3 und 13,8 Yen, ab 10. Dezember 23,2 und 18,5 Yen, ab 3. Dezember 24,2 und 19,3 Yen, ab 26. November 27,3 und 21,8 Yen). Unabhängig davon wurde die Benzin-Sondersteuer (25,1 Yen je Liter) am 31. Dezember 2025 abgeschafft.[13][14]",
           "who": "Alle, die Kraftstoff kaufen. Es ist keine Geldzahlung: Der Zuschuss geht an Ölgroßhändler, um die Preise an der Zapfsäule zu dämpfen.[13]",
           "when": "Die Maßnahme läuft seit dem 19. März 2026. Im Dezember wurde der Zuschuss gekürzt: Der Basispreis von 170 Yen wurde am 3. Dezember auf 172, am 10. auf 174 und am 17. auf 175 Yen angehoben. Am 18. Dezember sagte die Premierministerin, die geplanten Anhebungen um 5 Yen im Monat würden gestoppt, der Basispreis bleibe von Januar bis zum Frühjahrsbeginn bei 175 Yen (Kyodo). Ein Ende ist nicht genannt.[12][13][30][49]",
           "how": "Nichts zu tun."
@@ -69589,12 +69609,12 @@ module.exports = {
       ],
       "localH": "Zahlungen Ihrer Gemeinde",
       "local": [
-        "Neben den staatlichen Leistungen zahlen viele Gemeinden eigene Leistungen mit dem staatlichen Zuschuss oben. Beträge, Berechtigte und Fristen unterscheiden sich von Ort zu Ort, prüfen Sie also Website oder Amtsblatt Ihrer Gemeinde. Zwei Beispiele, bestätigt auf den Websites der Städte selbst:[19]",
+        "Neben den staatlichen Leistungen zahlen viele Gemeinden eigene Leistungen mit dem staatlichen Zuschuss oben. Beträge, Berechtigte und Fristen unterscheiden sich von Ort zu Ort, prüfen Sie also Website oder Amtsblatt Ihrer Gemeinde. So sehen solche Zahlungen aus: zwei Beispiele von 2026, beide inzwischen beendet:[19]",
         [
-          "Yatsushiro (Kumamoto): 10.000 Yen pro Person für Einwohner, die am 1. Januar 2026 gemeldet waren. Haushalte, deren Konto die Stadt kannte, wurden Anfang Juli ohne Antrag bezahlt; alle anderen müssen beantragen. Wegen des Kumamoto-Erdbebens wurde die Frist vom 30. September auf den 28. Dezember (Poststempel) verlängert. Bezahlt wird aus dem staatlichen regionalen Schwerpunktzuschuss.[21]",
-          "Kuwana (Mie): 5.000 Yen pro Person für Einwohner, die am 1. März 2026 gemeldet und am oder vor dem 1. April 2007 geboren sind (ab 19 Jahren). Angenommen werden nur noch Anträge auf Überweisung, Poststempel bis 31. Dezember. Die Seite der Stadt nennt die Finanzierung nicht.[22]"
+          "Yatsushiro (Kumamoto): 10.000 Yen pro Person für Einwohner, die am 1. Januar 2026 gemeldet waren. Haushalte, deren Konto die Stadt kannte, wurden Anfang Juli ohne Antrag bezahlt; alle anderen mussten einen Antrag stellen. Die Frist endete am 28. Dezember 2026. Bezahlt wird aus dem staatlichen regionalen Schwerpunktzuschuss.[21]",
+          "Kuwana (Mie): 5.000 Yen pro Person für Einwohner, die am 1. März 2026 gemeldet und am oder vor dem 1. April 2007 geboren sind (ab 19 Jahren). Die Frist endete am 31. Dezember 2026. Die Seite der Stadt nennt die Finanzierung nicht.[22]"
         ],
-        "Das sind nur Beispiele. Beide wurden am 23. November 2026 auf den Websites der Städte geprüft."
+        "Das sind nur Beispiele, Anträge sind nicht mehr möglich. Beide wurden am 2. Januar 2027 auf den Websites der Städte geprüft."
       ],
       "scamH": "Vorsicht vor Betrug",
       "scam": [
@@ -69887,7 +69907,7 @@ module.exports = {
       "short": "إعانات اليابان في 2026-2027",
       "eb": "ملخص الإعانات",
       "desc": "ما المدفوعات التي تقدمها اليابان في 2026 و2027، ومتى وكم؟ لا توجد دفعة موحدة للجميع. التالية هي دفعة تخفيف العبء عن العاملين، حتى 27,000 ين للفرد، من أبريل 2027. وكذلك دعم البنزين وخصم الكهرباء والغاز وخفض ضريبة الدخل، بالمبالغ والمواعيد والمصادر.",
-      "asOf": "المعلومات حتى 2 يناير 2027 (روجعت دفعة تخفيف العبء عن العاملين في 2 يناير، والكهرباء والغاز ودعم البنزين في 28 ديسمبر، ومسألة وجود دفعة للجميع في 25 ديسمبر، وضريبة الغذاء في 21 ديسمبر، وبقية البنود في 23 نوفمبر).",
+      "asOf": "المعلومات حتى 2 يناير 2027 (روجعت دفعة تخفيف العبء عن العاملين والكهرباء والغاز ودعم البنزين ومثالا المدينتين في 2 يناير، ومسألة وجود دفعة للجميع في 25 ديسمبر، وضريبة الغذاء في 21 ديسمبر، وبقية البنود في 23 نوفمبر).",
       "lead": [
         "للإجابة عن «متى الدفعة القادمة؟» و«هل هناك دفعة للجميع؟» تُرتّب هذه الصفحة المدفوعات والدعم والإعانات الوطنية بحسب المرحلة: محسومة ومطبَّقة، وأُقرّت قانونًا ولم تسرِ بعد، وقيد الدراسة، ولم تُحسم، وانتهت. ويذكر كل بند المبلغ والمستحقين والتوقيت وطريقة الاستلام ومصادره وتاريخ مراجعته.",
         "باختصار: لم تُقرَّر أي دفعة نقدية موحدة للجميع (روجع في 25 ديسمبر). المطبَّق الآن هو خصم على فواتير الكهرباء وغاز المدن، ودعم للبنزين وأنواع الوقود الأخرى، وخفض لضريبة الدخل يُسوّى في التسوية الضريبية آخر العام؛ أما النقد فتدفعه البلديات أساسًا. والدفعة الحكومية الجديدة، أي دفعة تخفيف العبء عن العاملين، أصبحت قانونًا في 14 ديسمبر وتبدأ في أبريل 2027. وتعرض وثائق وزارة المالية المؤرخة 25 ديسمبر حدًا أقصى قدره 27,000 ين وحدود الدخل.[17][1][7][45][46]"
@@ -69972,8 +69992,8 @@ module.exports = {
         {
           "id": "fuel",
           "name": "دعم البنزين والديزل",
-          "gist": "أُلغيت الضريبة المؤقتة على البنزين في نهاية 2025. والدعم الآن 17.3 ينًا للتر (من 17 ديسمبر). وقالت رئيسة الوزراء في 18 ديسمبر إن السعر الأساسي سيبقى عند 175 ينًا حتى بداية الربيع.",
-          "amount": "الدعم من 17 ديسمبر هو 17.3 ينًا للتر للبنزين والديزل والكيروسين وزيت الوقود الثقيل، و13.8 ينًا لوقود الطائرات (وكان 23.2 و18.5 ينًا من 10 ديسمبر، و24.2 و19.3 ينًا من 3 ديسمبر، و27.3 و21.8 ينًا من 26 نوفمبر). وبمعزل عن ذلك أُلغيت الضريبة المؤقتة على البنزين (25.1 ينًا للتر) في 31 ديسمبر 2025.[13][14]",
+          "gist": "أُلغيت الضريبة المؤقتة على البنزين في نهاية 2025. والدعم الآن 17.2 ينًا للتر (من 24 ديسمبر). وقالت رئيسة الوزراء في 18 ديسمبر إن السعر الأساسي سيبقى عند 175 ينًا حتى بداية الربيع.",
+          "amount": "الدعم من 24 ديسمبر هو 17.2 ينًا للتر للبنزين والديزل والكيروسين وزيت الوقود الثقيل، و13.7 ينًا لوقود الطائرات (وكان 17.3 و13.8 ينًا من 17 ديسمبر، و23.2 و18.5 ينًا من 10 ديسمبر، و24.2 و19.3 ينًا من 3 ديسمبر، و27.3 و21.8 ينًا من 26 نوفمبر). وبمعزل عن ذلك أُلغيت الضريبة المؤقتة على البنزين (25.1 ينًا للتر) في 31 ديسمبر 2025.[13][14]",
           "who": "كل من يشتري الوقود. وهو ليس دفعة نقدية: يذهب الدعم إلى تجار الجملة لكبح الأسعار في المحطات.[13]",
           "when": "تسري هذه الإجراءات منذ 19 مارس 2026. وفي ديسمبر جرى تقليص الدعم: رُفع السعر الأساسي من 170 ينًا إلى 172 في 3 ديسمبر، ثم 174 في 10 ديسمبر، ثم 175 في 17 ديسمبر. وفي 18 ديسمبر قالت رئيسة الوزراء إن الزيادات المقررة بمقدار 5 ينات كل شهر توقفت، وإن السعر الأساسي سيبقى عند 175 ينًا من يناير حتى بداية الربيع (كيودو). ولم يُحدَّد موعد للنهاية.[12][13][30][49]",
           "how": "لا شيء يلزم فعله."
@@ -70035,12 +70055,12 @@ module.exports = {
       ],
       "localH": "مدفوعات بلديتك",
       "local": [
-        "إلى جانب البرامج الحكومية، تصرف بلديات كثيرة مدفوعات خاصة بها من المنحة الحكومية المذكورة أعلاه. وتختلف المبالغ والشروط والمواعيد من مكان إلى آخر، فراجع موقع بلديتك أو نشرتها. وهذان مثالان تحققنا منهما على موقعَي المدينتين نفسيهما:[19]",
+        "إلى جانب البرامج الحكومية، تصرف بلديات كثيرة مدفوعات خاصة بها من المنحة الحكومية المذكورة أعلاه. وتختلف المبالغ والشروط والمواعيد من مكان إلى آخر، فراجع موقع بلديتك أو نشرتها. ولتوضيح شكل هذه المدفوعات، إليك مثالين من 2026 انتهى التقديم لكليهما:[19]",
         [
-          "مدينة ياتسوشيرو (كوماموتو): 10,000 ين للفرد للمقيمين المسجلين في 1 يناير 2026. وصُرف المبلغ دون طلب في أوائل يوليو للأسر التي تعرف المدينة حساباتها، وعلى الباقين التقدّم بطلب. وبسبب زلزال كوماموتو مُدّد الموعد من 30 سبتمبر إلى 28 ديسمبر (بختم البريد). ويُموَّل من المنحة الإقليمية الحكومية ذات الأولوية.[21]",
-          "مدينة كوانا (ميه): 5,000 ين للفرد للمقيمين المسجلين في 1 مارس 2026 والمولودين في 1 أبريل 2007 أو قبله (19 عامًا فأكثر). ولا تُقبل الآن إلا طلبات التحويل المصرفي، بختم بريد حتى 31 ديسمبر. ولا تذكر صفحة المدينة مصدر التمويل.[22]"
+          "مدينة ياتسوشيرو (كوماموتو): 10,000 ين للفرد للمقيمين المسجلين في 1 يناير 2026. وصُرف المبلغ دون طلب في أوائل يوليو للأسر التي تعرف المدينة حساباتها، وكان على الباقين التقدّم بطلب. وانتهى التقديم في 28 ديسمبر 2026. ويُموَّل من المنحة الإقليمية الحكومية ذات الأولوية.[21]",
+          "مدينة كوانا (ميه): 5,000 ين للفرد للمقيمين المسجلين في 1 مارس 2026 والمولودين في 1 أبريل 2007 أو قبله (19 عامًا فأكثر). وانتهى التقديم في 31 ديسمبر 2026. ولا تذكر صفحة المدينة مصدر التمويل.[22]"
         ],
-        "هذان مثالان فقط، وقد رُوجعا على موقعَي المدينتين في 23 نوفمبر 2026."
+        "هذان مثالان فقط ولم يعد التقديم متاحًا. وقد رُوجعا على موقعَي المدينتين في 2 يناير 2027."
       ],
       "scamH": "احذر الاحتيال",
       "scam": [

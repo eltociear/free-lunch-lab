@@ -7,7 +7,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "about": "Figures behind the roundup of Japan's national cash benefits and subsidies, /guides/japan-benefits-2026/. Each fact gives its value, the benefit it belongs to (item), the date or period it refers to, its status (running: decided and running; bill: in a bill before the Diet; considering: the government says it is considering it; reported: reported by the press only; none: not decided or not planned; ended), the source URL with its name in Japanese and English, and the day it was checked. Facts shared with the Worker Burden Relief Payment page name the fact in worker-relief-2026.json under 'wrp' and have the same value and source. build.js checks that every language of the page carries the digits listed under 'digits' (any one of the alternatives in each nested list).",
   "page": "guides/japan-benefits-2026/",
-  "retrieved": "2026-12-28",
+  "retrieved": "2027-01-02",
   "facts": [
     {
       "id": "wrpMaxPerWorker",
@@ -599,7 +599,7 @@
         "ja": "資源エネルギー庁「電気・都市ガスをご利用するみなさまへ（電気・ガス料金支援）」",
         "en": "Agency for Natural Resources and Energy — Electricity and gas price support, for users (in Japanese)"
       },
-      "asOf": "2026-11-23",
+      "asOf": "2027-01-02",
       "digits": [
         [
           "10",
@@ -619,7 +619,7 @@
         "ja": "資源エネルギー庁「電気・都市ガスをご利用するみなさまへ（電気・ガス料金支援）」",
         "en": "Agency for Natural Resources and Energy — Electricity and gas price support, for users (in Japanese)"
       },
-      "asOf": "2026-11-23",
+      "asOf": "2027-01-02",
       "digits": [
         [
           "45"
@@ -638,7 +638,7 @@
         "ja": "資源エネルギー庁「電気・都市ガスをご利用するみなさまへ（電気・ガス料金支援）」",
         "en": "Agency for Natural Resources and Energy — Electricity and gas price support, for users (in Japanese)"
       },
-      "asOf": "2026-11-23",
+      "asOf": "2027-01-02",
       "digits": [
         [
           "05"
@@ -657,7 +657,7 @@
         "ja": "資源エネルギー庁「電気・都市ガスをご利用するみなさまへ（電気・ガス料金支援）」",
         "en": "Agency for Natural Resources and Energy — Electricity and gas price support, for users (in Japanese)"
       },
-      "asOf": "2026-11-23",
+      "asOf": "2027-01-02",
       "digits": [
         [
           "23"
@@ -677,7 +677,7 @@
         "ja": "資源エネルギー庁「電気・都市ガスをご利用するみなさまへ（電気・ガス料金支援）」",
         "en": "Agency for Natural Resources and Energy — Electricity and gas price support, for users (in Japanese)"
       },
-      "asOf": "2026-11-23",
+      "asOf": "2027-01-02",
       "digits": [
         [
           "40",
@@ -697,7 +697,7 @@
         "ja": "資源エネルギー庁「電気・都市ガスをご利用するみなさまへ（電気・ガス料金支援）」",
         "en": "Agency for Natural Resources and Energy — Electricity and gas price support, for users (in Japanese)"
       },
-      "asOf": "2026-11-23",
+      "asOf": "2027-01-02",
       "digits": [
         [
           "180",
@@ -764,18 +764,21 @@
     {
       "id": "fuelRate",
       "item": "fuel",
-      "value": 17.3,
-      "unit": "yen per litre subsidy for petrol, diesel, kerosene and heavy oil from 17 Dec 2026 (jet fuel 13.8; 23.2 and 18.5 from 10 Dec, 24.2 and 19.3 from 3 Dec, 27.3 and 21.8 from 26 Nov)",
+      "value": 17.2,
+      "unit": "yen per litre subsidy for petrol, diesel, kerosene and heavy oil from 24 Dec 2026 (jet fuel 13.7; 17.3 and 13.8 from 17 Dec, 23.2 and 18.5 from 10 Dec, 24.2 and 19.3 from 3 Dec, 27.3 and 21.8 from 26 Nov)",
       "status": "running",
-      "date": "2026-12-17",
+      "date": "2026-12-24",
       "note": "emergency measure since 19 Mar 2026; covers the part of the national average petrol price above the base price",
       "source": "https://nenryo-teigakuhikisage.go.jp/",
       "sourceLabel": {
-        "ja": "資源エネルギー庁「中東情勢を踏まえた緊急的激変緩和措置」（2026年12月17日以降の支給単価）",
-        "en": "Agency for Natural Resources and Energy — Emergency fuel price measure (subsidy rates from 17 Dec 2026, in Japanese)"
+        "ja": "資源エネルギー庁「中東情勢を踏まえた緊急的激変緩和措置」（2026年12月24日以降の支給単価）",
+        "en": "Agency for Natural Resources and Energy — Emergency fuel price measure (subsidy rates from 24 Dec 2026, in Japanese)"
       },
-      "asOf": "2026-12-21",
+      "asOf": "2027-01-02",
       "digits": [
+        [
+          "172"
+        ],
         [
           "173"
         ]
@@ -1171,15 +1174,15 @@
       "item": "grant",
       "value": 10000,
       "unit": "yen per person, Yatsushiro City (Kumamoto), residents registered on 1 Jan 2026",
-      "status": "running",
-      "period": "applications until 2026-12-28 (postmark)",
+      "status": "ended",
+      "period": "applications closed on 2026-12-28",
       "note": "funded by the national priority regional grant; deadline extended from 30 Sep; most households paid without applying in early July 2026",
       "source": "https://www.city.yatsushiro.lg.jp/kiji00325683/index.html",
       "sourceLabel": {
-        "ja": "八代市「八代市物価高騰重点支援給付金のお知らせ」（2026年9月25日更新）",
-        "en": "Yatsushiro City — Price-rise priority support payment (updated 25 Sep 2026, in Japanese)"
+        "ja": "八代市「八代市物価高騰重点支援給付金のお知らせ」（2026年12月29日更新）",
+        "en": "Yatsushiro City — Price-rise priority support payment (updated 29 Dec 2026, in Japanese)"
       },
-      "asOf": "2026-11-23",
+      "asOf": "2027-01-02",
       "digits": [
         [
           "10000",
@@ -1195,15 +1198,15 @@
       "item": "grant",
       "value": 5000,
       "unit": "yen per person, Kuwana City (Mie), residents registered on 1 Mar 2026 born on or before 1 Apr 2007",
-      "status": "running",
-      "period": "bank-transfer applications until 2026-12-31 (postmark)",
+      "status": "ended",
+      "period": "applications closed on 2026-12-31",
       "note": "the city page does not name the funding source",
       "source": "https://www.city.kuwana.lg.jp/kyufu/shien.html",
       "sourceLabel": {
-        "ja": "桑名市「『実感』手元に現金5000円お届け事業」（2026年11月9日更新）",
-        "en": "Kuwana City — ¥5,000 in cash per resident (updated 9 Nov 2026, in Japanese)"
+        "ja": "桑名市「『実感』手元に現金5000円お届け事業」（2027年1月1日更新）",
+        "en": "Kuwana City — ¥5,000 in cash per resident (updated 1 Jan 2027, in Japanese)"
       },
-      "asOf": "2026-11-23",
+      "asOf": "2027-01-02",
       "digits": [
         [
           "5000"

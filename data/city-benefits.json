@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2027-01-02",
  "about": "Current benefits in the 20 designated cities of Japan, taken only from each city's own website. kind: city = the city's own scheme (it may use national grants), national = a national scheme run by the city. must = phrases that have to be on the source page (scripts/check-city-benefits.mjs).",
  "cities": [
   {
@@ -20,7 +20,7 @@
      "how": "市の申請フォームから申請し、届いた通知にそって定期券の写しを出します",
      "contact": "教育委員会 教育推進課 011-211-3851",
      "url": "https://www.city.sapporo.jp/kyoiku/top/information/kotsuhijosei.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "until": "2027-02-28",
      "must": [
       "令和9年2月28日(日曜日)まで随時申請",
@@ -39,7 +39,7 @@
      "how": "市のオンライン申請",
      "contact": "札幌市教育委員会 給食費事務係 011-211-3711",
      "url": "https://www.city.sapporo.jp/s336/240819.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2026-11-25",
      "until": "2027-03-01",
      "must": [
@@ -58,7 +58,7 @@
      "how": "札幌市不妊専門相談センターへ郵送など",
      "contact": "札幌市コールセンター 011-222-4894",
      "url": "https://city.sapporo.jp/eisei/funin/huiku.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "must": [
       "2か月以内",
       "10万円を上限"
@@ -84,7 +84,7 @@
      "how": "市の申込フォーム",
      "contact": "住宅政策課 022-214-8330",
      "url": "https://www.city.sendai.jp/jutakutaisaku/kosodate/shien.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2026-10-01",
      "until": "2027-01-08",
      "must": [
@@ -103,7 +103,7 @@
      "how": "申請書と医療機関の証明書を郵送",
      "contact": "こども家庭保健課 022-214-8189",
      "url": "https://www.city.sendai.jp/kodomo-hoken/funinjosei.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "until": "2027-03-31",
      "must": [
       "令和9年3月31日",
@@ -121,7 +121,7 @@
      "how": "市の就職情報サイトからオンライン申請",
      "contact": "商業・人材支援課 022-214-1007",
      "url": "https://www.city.sendai.jp/koyotaisaku/syogakukin/syogakukin_gakusei.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2026-10-06",
      "until": "2027-03-31",
      "must": [
@@ -140,7 +140,7 @@
      "how": "申請書類を郵送か持参",
      "contact": "商業・人材支援課 022-214-1007",
      "url": "https://www.city.sendai.jp/koyotaisaku/kurashi/machi/kezaikoyo/kyujin/ijuushien/ijuushaboshuu.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "until": "2027-01-31",
      "must": [
       "令和9年1月31日まで(必着)",
@@ -168,7 +168,7 @@
      "how": "お住まいの区の区役所支援課へ書類を提出",
      "contact": "子育て支援課 手当係 048-829-1270",
      "url": "https://www.city.saitama.lg.jp/002/003/005/p001918.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "until": "2027-03-31",
      "goal": {
       "date": "2027-02-26",
@@ -190,7 +190,7 @@
      "how": "先に登録の届け出、その後に交付申請",
      "contact": "子育て支援課 支援係 048-829-1271",
      "url": "https://www.city.saitama.lg.jp/003/001/011/p114046.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "until": "2027-03-31",
      "must": [
       "令和9年3月31日まで(必着)",
@@ -219,7 +219,7 @@
      "how": "住宅政策課へ書類を提出（郵送できます）",
      "contact": "住宅政策課 043-245-5809",
      "url": "https://www.city.chiba.jp/toshi/kenchiku/jutakuseisaku/danchisumikaeshien.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2026-06-01",
      "until": "2027-03-31",
      "note": "所得が500万円以上の新婚世帯の分は、2026年度の受付が終わっています。",
@@ -238,7 +238,7 @@
      "how": "電子申請か、学校へ申請書を提出",
      "contact": "保健体育課 043-245-5909",
      "url": "https://www.city.chiba.jp/kyoiku/gakkokyoiku/hokentaiiku/03-3ikoukyusyokuhimusyou.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "until": "2027-02-26",
      "must": [
       "最終申請期限:令和9(2027)年2月26日(金曜日)",
@@ -256,7 +256,7 @@
      "how": "—",
      "contact": "住宅政策課 043-245-5809",
      "url": "https://www.city.chiba.jp/toshi/kenchiku/jutakuseisaku/kosodatesetaisumikaeshien.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "closed": "2026-12-02",
      "must": [
       "令和8年度の受付は終了しました"
@@ -282,7 +282,7 @@
      "how": "子育て応援アプリ「パマトコ」。使わない場合はコールセンターへ連絡して郵送",
      "contact": "専用コールセンター 0120-547-059",
      "url": "https://www.city.yokohama.lg.jp/kosodate-kyoiku/oyakokenko/teate/syussanjosei.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "must": [
       "最大9万円",
       "出産した日の翌日から起算して1年間",
@@ -299,7 +299,7 @@
      "how": "市に登録した事業者が申請します。個人は直接申請できません",
      "contact": "住宅政策課 045-671-2922",
      "url": "https://www.city.yokohama.lg.jp/kurashi/sumai-kurashi/jutaku/sien/shoene/event/r8kizondannetuhojo.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "until": "2027-01-31",
      "must": [
       "最終締切令和9年1月31日",
@@ -318,7 +318,7 @@
      "how": "—",
      "contact": "住宅政策課 045-671-2922",
      "url": "https://www.city.yokohama.lg.jp/kurashi/sumai-kurashi/jutaku/sien/akiya/akiyatennyuuteijyuu.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "until": "2026-11-27",
      "must": [
       "令和8年11月27日(金曜日)",
@@ -345,7 +345,7 @@
      "how": "買う前に、オンラインか郵送で申請します。決定通知の前に買うと対象外です",
      "contact": "危機管理本部 危機対策部 044-200-2858",
      "url": "https://www.city.kawasaki.jp/601/page/0000186551.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2026-05-25",
      "until": "2027-01-29",
      "must": [
@@ -360,18 +360,19 @@
      "kind": "city",
      "amount": "太陽光は28万円まで（売電の制度を使う場合は4万円）、蓄電池は最大70万円",
      "who": "市内の住宅に住む、または住む予定の個人など",
-     "when": "2026年4月24日〜12月28日。予算によって早く終わることがあります",
+     "when": "2026年度の申請は2026年12月28日で締め切られました（2026年4月24日〜12月28日）",
      "how": "工事を始める前に、市のオンライン手続きで申請します",
      "contact": "脱炭素戦略推進室 044-200-2178",
      "url": "https://www.city.kawasaki.jp/300/page/0000185300.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2026-04-24",
      "until": "2026-12-28",
      "must": [
       "令和8年4月24日(金)~令和8年12月28日(月)",
       "70万円/件",
       "044-200-2178"
-     ]
+     ],
+     "note": "次の年度の募集は、2027年1月2日の時点で市のページに載っていません。申請が済んだ方の工事の完了期限は2027年1月31日、完了届は完了日から30日以内か2月12日の早いほうまでです。"
     },
     {
      "id": "ninpu",
@@ -383,7 +384,7 @@
      "how": "妊娠届の面談と、出産後の訪問の時に案内があります",
      "contact": "妊婦支援給付金コールセンター 0120-123-004",
      "url": "https://www.city.kawasaki.jp/450/page/0000146038.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "must": [
       "から2年以内",
       "胎児の数×「5万円」",
@@ -410,7 +411,7 @@
      "how": "契約の前に、住宅課へ郵送か持参で申請します。決定の前に契約すると対象外です",
      "contact": "住宅課 042-769-9817",
      "url": "https://www.city.sagamihara.kanagawa.jp/kurashi/1026489/sumai/1026513/1025296.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2026-04-01",
      "until": "2027-02-26",
      "must": [
@@ -429,7 +430,7 @@
      "how": "申請書を学校給食課へ郵送",
      "contact": "学校給食課 042-707-7084",
      "url": "https://www.city.sagamihara.kanagawa.jp/kosodate/1026602/kyouiku/1026614/1036085.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "until": "2027-03-31",
      "must": [
       "2学期分:令和9年1月29日(金曜日)",
@@ -448,7 +449,7 @@
      "how": "学務課へ郵送か持参",
      "contact": "学務課 042-769-8282",
      "url": "https://www.city.sagamihara.kanagawa.jp/kosodate/1026602/kosodate/1026606/teate_josei/1014141.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "until": "2027-02-26",
      "must": [
       "令和9年2月26日(金曜日)午後5時15分まで",
@@ -466,7 +467,7 @@
      "how": "当時の世帯主が申し出ます",
      "contact": "追加給付コールセンター 0120-267-134",
      "url": "https://www.city.sagamihara.kanagawa.jp/kosodate/fukushi/1026642/1006556/1034867.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2026-08-01",
      "until": "2027-07-31",
      "must": [
@@ -494,7 +495,7 @@
      "how": "電話で予約し、こども政策課の窓口へ提出（郵送はできません）",
      "contact": "こども政策課 025-226-1193",
      "url": "https://www.city.niigata.lg.jp/kosodate/deai-kekkon/kekkon/2026kekkonshinseika.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2026-07-15",
      "until": "2027-03-31",
      "must": [
@@ -513,7 +514,7 @@
      "how": "男女共同参画課へ窓口か郵送",
      "contact": "男女共同参画課 025-226-1061",
      "url": "https://www.city.niigata.lg.jp/kurashi/danjo/worklifebalance/ikukyu/ikukyu.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "until": "2027-03-31",
      "must": [
       "復職日から起算して2か月以内",
@@ -532,7 +533,7 @@
      "how": "申請書と医療機関の証明書を提出",
      "contact": "こども家庭課 025-226-1205",
      "url": "https://www.city.niigata.lg.jp/kosodate/ninshin/shien/kenko_iryo/hunin.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "until": "2027-09-30",
      "must": [
       "令和9年9月30日まで",
@@ -560,7 +561,7 @@
      "how": "予約して、静岡庁舎のこども若者応援課へ持参",
      "contact": "こども若者応援課 054-221-1698",
      "url": "https://www.city.shizuoka.lg.jp/s4395/s002140.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2026-07-01",
      "until": "2027-02-26",
      "must": [
@@ -579,7 +580,7 @@
      "how": "こども家庭福祉課へ申請",
      "contact": "こども家庭福祉課 母子保健係 054-221-1574",
      "url": "https://www.city.shizuoka.lg.jp/s2873/s009124.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "must": [
       "分娩の翌日から起算して、1年を経過する日まで",
       "11,100円/一泊",
@@ -592,18 +593,19 @@
      "kind": "national",
      "amount": "単身60万円、2人以上の世帯100万円、18歳未満の子ども1人につき100万円を加算",
      "who": "東京23区に住んでいた、または東京圏から23区に通っていた方で、静岡市に移って就業などの条件を満たす方",
-     "when": "2026年12月28日まで（必着）。予算が終わると早く締め切ります",
+     "when": "2026年度の申請は2026年12月28日（必着）で締め切られました",
      "how": "申請フォーム、郵送、持参",
      "contact": "総合政策課 054-221-1240",
      "url": "https://www.city.shizuoka.lg.jp/ijuteiju/s000083.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2026-05-01",
      "until": "2026-12-28",
      "must": [
       "令和8年12月28日(月曜日)必着",
       "60万円",
       "054-221-1240"
-     ]
+     ],
+     "note": "市は、転入から1年以内に申請するよう案内していますが、受け付けていない期間があります。次の受付は2027年1月2日の時点で市のページに載っていないので、総合政策課に確かめてください。"
     }
    ]
   },
@@ -625,7 +627,7 @@
      "how": "予約フォームで予約してから申請",
      "contact": "こども若者政策課 053-457-2795",
      "url": "https://www.city.hamamatsu.shizuoka.jp/katei/kekkonnshinseikatsu/kekkonshinseikatsushienzigyou2.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2026-09-01",
      "until": "2027-01-29",
      "must": [
@@ -644,7 +646,7 @@
      "how": "申請の手引きと様式を確認して申請",
      "contact": "市民協働・地域政策課 053-457-2243",
      "url": "https://www.city.hamamatsu.shizuoka.jp/hamalife/oshirase/hamalifejyutakusyutokuhitouhojyokin.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "until": "2027-02-26",
      "must": [
       "令和9年2月26日(金曜日",
@@ -662,7 +664,7 @@
      "how": "必ず先に市へ相談してから申請",
      "contact": "市民協働・地域政策課 053-457-2243",
      "url": "https://www.city.hamamatsu.shizuoka.jp/hamalife/oshirase/ijushienkin2.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "until": "2027-01-15",
      "must": [
       "令和9年1月15日(金曜日)",
@@ -690,7 +692,7 @@
      "how": "専用ホームページから申請",
      "contact": "補助金事務局 052-485-7034",
      "url": "https://www.city.nagoya.jp/kurashi/juutaku/1014710/1014581.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2026-04-01",
      "until": "2027-02-28",
      "must": [
@@ -709,7 +711,7 @@
      "how": "専用アプリで利用",
      "contact": "市民向けコールセンター 052-562-0150",
      "url": "https://www.city.nagoya.jp/jigyou/sangyou/1026356/1026685/1049345.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "until": "2027-01-31",
      "untilLabel": "利用期限",
      "must": [
@@ -728,7 +730,7 @@
      "how": "市から届く申請書か、その二次元コードから申請",
      "contact": "コールセンター 052-331-0760",
      "url": "https://www.city.nagoya.jp/kodomo/ninshin/1008958/1008960.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "must": [
       "から2年以内",
       "妊婦1人あたり5万円",
@@ -745,7 +747,7 @@
      "how": "—",
      "contact": "子ども未来企画課 052-972-2522",
      "url": "https://www.city.nagoya.jp/kodomo/kosodate/1009307/1048351.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "until": "2026-11-30",
      "must": [
       "1世帯あたり1万円",
@@ -773,7 +775,7 @@
      "how": "子ども家庭支援課分室へ郵送。区役所などへの持参もできます",
      "contact": "子ども家庭支援課分室 075-222-3777",
      "url": "https://www.city.kyoto.lg.jp/hagukumi/page/0000348053.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2026-10-01",
      "until": "2027-03-31",
      "must": [
@@ -792,7 +794,7 @@
      "how": "京安心すまいセンターのホームページからエントリー",
      "contact": "京安心すまいセンター 075-744-1670",
      "url": "https://www.city.kyoto.lg.jp/tokei/page/0000330039.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2026-04-01",
      "until": "2027-03-31",
      "must": [
@@ -811,7 +813,7 @@
      "how": "オンライン、郵送、窓口",
      "contact": "子ども家庭支援課分室 075-222-3777",
      "url": "https://www.city.kyoto.lg.jp/hagukumi/page/0000173095.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "must": [
       "診療日の翌日から起算して1年以内",
       "おひとり当たり6万円"
@@ -827,7 +829,7 @@
      "how": "電子申請",
      "contact": "京都いつでもコール 075-661-3755",
      "url": "https://www.city.kyoto.lg.jp/hagukumi/page/0000307381.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "must": [
       "妊娠が確定した日から2年を経過する日まで",
       "胎児1人当たり5万円"
@@ -853,7 +855,7 @@
      "how": "オンラインか郵送",
      "contact": "運営事務局 06-6452-5273",
      "url": "https://www.city.osaka.lg.jp/hodoshiryo/kodomo/0000691189.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2026-12-25",
      "goal": {
       "date": "2027-01-18",
@@ -875,7 +877,7 @@
      "how": "オンラインか住宅支援受付窓口",
      "contact": "住宅支援受付窓口 06-6356-0805",
      "url": "https://www.city.osaka.lg.jp/toshiseibi/page/0000529137.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "note": "窓口は2026年12月29日〜2027年1月3日が休みです。",
      "must": [
       "締結日から1年を経過する日まで",
@@ -902,7 +904,7 @@
      "how": "堺市電子申請システム（書面は相談）",
      "contact": "こども育成課 072-228-7612",
      "url": "https://www.city.sakai.lg.jp/kosodate/hughug/ninshin_shusan/umaretara/tataijikateigaisyutushien.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "until": "2027-03-31",
      "must": [
       "令和9年3月31日まで",
@@ -920,7 +922,7 @@
      "how": "先に利用登録を申請し、決定のあと月ごとに給付を申請",
      "contact": "こどもの未来応援室 072-228-0244",
      "url": "https://www.city.sakai.lg.jp/kosodate/hughug/hitorioya/72753420220512195003234.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "until": "2027-05-31",
      "must": [
       "申請期限:令和9年5月31日",
@@ -948,7 +950,7 @@
      "how": "市の電子申請（e-KOBE）。領収書などを保管しておいてください",
      "contact": "こども家庭局 子育て支援課（市のページの問い合わせフォーム）",
      "url": "https://www.city.kobe.lg.jp/a32986/kosodate/jukenryouhojo.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2027-01-07",
      "until": "2027-03-15",
      "must": [
@@ -966,7 +968,7 @@
      "how": "引っ越しと住民票の手続きのあと、電子申請（e-KOBE）",
      "contact": "市のページの問い合わせフォーム",
      "url": "https://www.city.kobe.lg.jp/a01110/kurashi/sumai/jutaku/information/shinkonportal/oyako/r3_oyako.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2026-06-01",
      "until": "2027-03-31",
      "must": [
@@ -984,7 +986,7 @@
      "how": "電子申請（e-KOBE）",
      "contact": "行政事務センター 078-291-5952",
      "url": "https://www.city.kobe.lg.jp/a32986/kosodate/shien/family/teikikenhojo.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "must": [
       "定期券有効期間最終日から3か月以内",
       "全額補助",
@@ -1011,7 +1013,7 @@
      "how": "オンラインか郵送",
      "contact": "教育委員会 就学課 086-803-1065",
      "url": "https://www.city.okayama.jp/kurashi/0000032519.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2026-12-01",
      "until": "2027-01-07",
      "must": [
@@ -1030,7 +1032,7 @@
      "how": "こども福祉課へ直接申請",
      "contact": "こども福祉課 086-803-1221",
      "url": "https://www.city.okayama.jp/kurashi/0000021677.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2026-11-09",
      "until": "2027-01-29",
      "must": [
@@ -1049,7 +1051,7 @@
      "how": "こども福祉課へ申請",
      "contact": "こども福祉課 086-803-1221",
      "url": "https://www.city.okayama.jp/kurashi/0000084197.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2027-02-05",
      "until": "2027-03-31",
      "must": [
@@ -1067,7 +1069,7 @@
      "how": "こども福祉課へ郵送",
      "contact": "こども福祉課 086-803-1221",
      "url": "https://www.city.okayama.jp/kurashi/0000059666.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "until": "2027-03-31",
      "note": "生活保護世帯の分は窓口が別です。",
      "must": [
@@ -1096,7 +1098,7 @@
      "how": "工事の前か、購入代金を払う前に申請します",
      "contact": "温暖化対策課 082-504-2185",
      "url": "https://www.city.hiroshima.lg.jp/living/gomi-kankyo/1021289/1049641/1049643.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2026-04-15",
      "until": "2027-01-29",
      "must": [
@@ -1115,7 +1117,7 @@
      "how": "工事の前に申請します",
      "contact": "温暖化対策課 082-504-2185",
      "url": "https://www.city.hiroshima.lg.jp/living/gomi-kankyo/1021289/1049641/1049645.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2026-04-15",
      "until": "2027-01-29",
      "must": [
@@ -1134,7 +1136,7 @@
      "how": "当時の世帯主が、郵送か窓口で申し出ます",
      "contact": "追加給付事務センター 082-553-5670",
      "url": "https://www.city.hiroshima.lg.jp/living/fukushi-kaigo/1021239/1048807.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2026-08-01",
      "until": "2027-07-31",
      "must": [
@@ -1162,7 +1164,7 @@
      "how": "在籍する学校へ書類を提出",
      "contact": "学校保健課 093-582-2381",
      "url": "https://www.city.kitakyushu.lg.jp/kyouiku/02600192.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2026-10-01",
      "until": "2027-01-29",
      "must": [
@@ -1181,7 +1183,7 @@
      "how": "契約の前に申請。「北九州市すまいるクラブ」に登録して3か月以上たっていることが条件です",
      "contact": "北九州市住宅供給公社 093-531-3083",
      "url": "https://www.city.kitakyushu.lg.jp/contents/07400243_00004.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2026-10-01",
      "until": "2027-03-31",
      "must": [
@@ -1200,7 +1202,7 @@
      "how": "賃貸借契約の前に申請。「北九州市すまいるクラブ」に登録して3か月以上たっていることが条件です",
      "contact": "北九州市住宅供給公社 093-531-3083",
      "url": "https://www.city.kitakyushu.lg.jp/contents/07400241_00003.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2026-10-01",
      "until": "2027-03-31",
      "must": [
@@ -1219,7 +1221,7 @@
      "how": "—",
      "contact": "くらし応援手当コールセンター 0120-034-553",
      "url": "https://www.city.kitakyushu.lg.jp/contents/18200261_00003.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "until": "2026-12-18",
      "must": [
       "令和8年12月18日(金曜日)をもって終了",
@@ -1247,7 +1249,7 @@
      "how": "窓口、郵送など（市のページで確認）",
      "contact": "住宅計画課 092-711-4279",
      "url": "https://www.city.fukuoka.lg.jp/jutaku-toshi/jigyochosei/life/sumikaejyosei.html",
-     "checked": "2026-12-26",
+     "checked": "2027-01-02",
      "from": "2026-04-01",
      "until": "2027-02-28",
      "must": [
@@ -1266,7 +1268,7 @@
      "how": "オンライン、学校、教育支援課",
      "contact": "教育支援課 092-711-4693",
      "url": "https://www.city.fukuoka.lg.jp/kyoiku-iinkai/gakkoshien/ed/syugakuenjo_r8.html",
-     "checked": "2026-12-26",
+     "checked": "2027-01-02",
      "until": "2027-03-31",
      "must": [
       "令和9年3月31日(水曜日)まで",
@@ -1283,7 +1285,7 @@
      "how": "オンライン、郵送、窓口（窓口は予約制）",
      "contact": "住宅計画課 092-711-4279",
      "url": "https://www.city.fukuoka.lg.jp/jutaku-toshi/jigyochosei/life/kosodatehikkoshi.html",
-     "checked": "2026-12-26",
+     "checked": "2027-01-02",
      "until": "2026-12-25",
      "must": [
       "令和8年12月25日(金曜日)をもって受付を終了",
@@ -1300,7 +1302,7 @@
      "how": "—",
      "contact": "補助金交付事務局 092-600-7873",
      "url": "https://www.city.fukuoka.lg.jp/kankyo/s-suishin/hp/syoenekaden2026.html",
-     "checked": "2026-12-26",
+     "checked": "2027-01-02",
      "closed": "2026-12-21",
      "must": [
       "申請受付を終了しました",
@@ -1328,7 +1330,7 @@
      "how": "電子申請、郵送、窓口（中央区役所では受け付けていません）",
      "contact": "浄化対策課 096-328-2366",
      "url": "https://www.city.kumamoto.jp/kiji00370880/index.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2026-10-01",
      "until": "2027-01-31",
      "must": [
@@ -1347,7 +1349,7 @@
      "how": "申請書と、急変の理由がわかる書類を提出",
      "contact": "学務支援課 096-328-2716",
      "url": "https://www.city.kumamoto.jp/kiji00372755/index.html",
-     "checked": "2026-12-25",
+     "checked": "2027-01-02",
      "from": "2026-12-01",
      "until": "2027-03-01",
      "must": [
