@@ -120,7 +120,8 @@ UID:2027-08-13-pay@free-lunch-lab
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270814
-SUMMARY:年金の支払日（6月・7月分）
+SUMMARY:年金の支払日（6月・7月分、機構の決まりから計
+ 算した日）
 DESCRIPTION:6月・7月分の2か月分。8月15日が日曜日なので、
  直前の平日の13日（金曜日）になります（年金機構の決
  まりから計算した日）。\n出典: https://www.nenkin.go.jp/sectio

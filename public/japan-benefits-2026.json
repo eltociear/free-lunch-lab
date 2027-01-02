@@ -1,11 +1,11 @@
 {
   "name": "Free Lunch Lab: Japan’s national cash benefits and subsidies, November 2026",
-  "description": "Every figure on the roundup of Japan’s national cash benefits: amounts, who gets them, dates and periods for each benefit or subsidy, each with its status (running, in a bill, under consideration, reported only, not decided or not planned, ended), source, source name in Japanese and English, and check date.",
+  "description": "Every figure on the roundup of Japan’s national cash benefits: amounts, who gets them, dates and periods for each benefit or subsidy, each with its status (running, law passed but not yet in force, under consideration, reported only, not decided or not planned, ended), source, source name in Japanese and English, and check date.",
   "source": "https://neteru-nyukin.eltociear.workers.dev/guides/japan-benefits-2026/",
   "repository": "https://github.com/eltociear/free-lunch-lab",
   "license": "CC BY 4.0 (figures from the government, Diet, municipal and news sources named in each entry)",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-  "about": "Figures behind the roundup of Japan's national cash benefits and subsidies, /guides/japan-benefits-2026/. Each fact gives its value, the benefit it belongs to (item), the date or period it refers to, its status (running: decided and running; bill: in a bill before the Diet; considering: the government says it is considering it; reported: reported by the press only; none: not decided or not planned; ended), the source URL with its name in Japanese and English, and the day it was checked. Facts shared with the Worker Burden Relief Payment page name the fact in worker-relief-2026.json under 'wrp' and have the same value and source. build.js checks that every language of the page carries the digits listed under 'digits' (any one of the alternatives in each nested list).",
+  "about": "Figures behind the roundup of Japan's national cash benefits and subsidies, /guides/japan-benefits-2026/. Each fact gives its value, the benefit it belongs to (item), the date or period it refers to, its status (running: decided and running; bill: passed into law, not yet in force; considering: the government says it is considering it; reported: reported by the press only; undated: planned, no date set; none: not decided or not planned; ended), the source URL with its name in Japanese and English, and the day it was checked. Facts shared with the Worker Burden Relief Payment page name the fact in worker-relief-2026.json under 'wrp' and have the same value and source. build.js checks that every language of the page carries the digits listed under 'digits' (any one of the alternatives in each nested list).",
   "page": "guides/japan-benefits-2026/",
   "retrieved": "2027-01-02",
   "facts": [
@@ -751,15 +751,15 @@
       "item": "energy",
       "value": "extended to March 2027 usage; discount not decided",
       "unit": "support for March 2027 usage",
-      "status": "reported",
+      "status": "running",
       "date": "2026-12-18",
-      "note": "Prime Minister, 18 Dec 2026: support continues to March use; the size of the March discount to be considered in light of prices (Kyodo News report; the Prime Minister's Office record was not available)",
-      "source": "https://www.tokyo-np.co.jp/article/535844",
+      "note": "Prime Minister, press conference of 18 Dec 2026 (Prime Minister's Office transcript): support is also given for March, four months in this fiscal year; the specific amount will be considered in light of prices",
+      "source": "https://www.kantei.go.jp/jp/105/statement/2026/1218kaiken.html",
       "sourceLabel": {
-        "ja": "共同通信（東京新聞）「電気ガス代支援３月まで、首相 ガソリン補助は据え置き」（2026年12月18日）",
-        "en": "Kyodo News via Tokyo Shimbun — Power and gas support to March, petrol subsidy base price held (18 Dec 2026, in Japanese)"
+        "ja": "首相官邸「安全保障関連「三文書」閣議決定等についての会見」（2026年12月18日。電気・ガス料金支援とガソリン補助の部分）",
+        "en": "Prime Minister’s Office — Press conference of 18 December 2026 (sections on power and gas support and the petrol subsidy, in Japanese)"
       },
-      "asOf": "2026-12-28"
+      "asOf": "2027-01-02"
     },
     {
       "id": "fuelRate",
@@ -809,15 +809,15 @@
       "item": "fuel",
       "value": 175,
       "unit": "yen per litre, base price of the petrol subsidy held from January 2027 until early spring",
-      "status": "reported",
+      "status": "running",
       "date": "2026-12-18",
-      "note": "Prime Minister, 18 Dec 2026: no further reduction for now; the base price stays at 175 yen from January until early spring, also for kerosene (Kyodo News report); no end date given",
-      "source": "https://www.tokyo-np.co.jp/article/535844",
+      "note": "Prime Minister, press conference of 18 Dec 2026 (Prime Minister's Office transcript): no further raising of the base price for now; it stays at 175 yen from January until early spring; no end date given",
+      "source": "https://www.kantei.go.jp/jp/105/statement/2026/1218kaiken.html",
       "sourceLabel": {
-        "ja": "共同通信（東京新聞）「電気ガス代支援３月まで、首相 ガソリン補助は据え置き」（2026年12月18日）",
-        "en": "Kyodo News via Tokyo Shimbun — Power and gas support to March, petrol subsidy base price held (18 Dec 2026, in Japanese)"
+        "ja": "首相官邸「安全保障関連「三文書」閣議決定等についての会見」（2026年12月18日。電気・ガス料金支援とガソリン補助の部分）",
+        "en": "Prime Minister’s Office — Press conference of 18 December 2026 (sections on power and gas support and the petrol subsidy, in Japanese)"
       },
-      "asOf": "2026-12-28",
+      "asOf": "2027-01-02",
       "digits": [
         [
           "175"

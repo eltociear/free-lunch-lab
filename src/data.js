@@ -13530,13 +13530,13 @@ module.exports = {
         "ar": "الإعانات النقدية والدعم الحكومي في اليابان، نوفمبر 2026"
       },
       "desc": {
-        "en": "Every figure on the roundup of Japan’s national cash benefits: amounts, who gets them, dates and periods for each benefit or subsidy, each with its status (running, in a bill, under consideration, reported only, not decided or not planned, ended), source, source name in Japanese and English, and check date.",
-        "ja": "国の給付金・支援金・補助金の一覧のページの数字。給付ごとの金額、対象、日付や期間。それぞれ状態（実施中・法案審議中・検討中・報道のみ・未定や予定なし・終了）、出典、出典名（日本語と英語）、確認日つき。",
-        "zh": "日本国家现金给付一览页面上的全部数字：每项给付或补贴的金额、对象、日期和期间，每项均附状态（实施中、法案审议中、研究中、仅有报道、未定或无计划、已结束）、来源、日文和英文来源名称以及核对日期。",
-        "hi": "जापान के राष्ट्रीय नकद भुगतानों वाले पेज के सभी आंकड़े: हर भुगतान या सब्सिडी की रकम, किसे मिलती है, तारीख़ें और अवधि, हर एक की स्थिति (लागू, विधेयक में, विचाराधीन, सिर्फ़ ख़बर, तय नहीं या योजना नहीं, समाप्त), स्रोत, जापानी और अंग्रेज़ी में स्रोत का नाम और जाँच की तारीख़ के साथ।",
-        "es": "Todas las cifras del resumen de ayudas en efectivo del Estado en Japón: cuantías, quién las recibe, fechas y periodos de cada ayuda o subvención, cada una con su estado (en vigor, en un proyecto de ley, en estudio, solo publicado, sin decidir o no previsto, terminado), fuente, nombre de la fuente en japonés e inglés y fecha de comprobación.",
-        "de": "Alle Zahlen der Übersicht über Japans staatliche Geldleistungen: Beträge, Berechtigte, Daten und Zeiträume jeder Leistung oder jedes Zuschusses, jeweils mit Status (läuft, im Gesetzentwurf, in Prüfung, nur gemeldet, offen oder nicht geplant, beendet), Quelle, Name der Quelle auf Japanisch und Englisch und Prüfdatum.",
-        "ar": "كل الأرقام في صفحة الإعانات النقدية الحكومية في اليابان: المبالغ، ومن يحصل عليها، والتواريخ والفترات لكل إعانة أو دعم، لكل منها حالته (سارية، في مشروع قانون، قيد الدراسة، تقارير فقط، لم تُحسم أو غير مخطط لها، انتهت) ومصدره واسم المصدر باليابانية والإنجليزية وتاريخ التحقق."
+        "en": "Every figure on the roundup of Japan’s national cash benefits: amounts, who gets them, dates and periods for each benefit or subsidy, each with its status (running, law passed but not yet in force, under consideration, reported only, not decided or not planned, ended), source, source name in Japanese and English, and check date.",
+        "ja": "国の給付金・支援金・補助金の一覧のページの数字。給付ごとの金額、対象、日付や期間。それぞれ状態（実施中・法律成立・実施前・検討中・報道のみ・未定や予定なし・終了）、出典、出典名（日本語と英語）、確認日つき。",
+        "zh": "日本国家现金给付一览页面上的全部数字：每项给付或补贴的金额、对象、日期和期间，每项均附状态（实施中、法律已成立尚未实施、研究中、仅有报道、未定或无计划、已结束）、来源、日文和英文来源名称以及核对日期。",
+        "hi": "जापान के राष्ट्रीय नकद भुगतानों वाले पेज के सभी आंकड़े: हर भुगतान या सब्सिडी की रकम, किसे मिलती है, तारीख़ें और अवधि, हर एक की स्थिति (लागू, क़ानून पारित पर अभी लागू नहीं, विचाराधीन, सिर्फ़ ख़बर, तय नहीं या योजना नहीं, समाप्त), स्रोत, जापानी और अंग्रेज़ी में स्रोत का नाम और जाँच की तारीख़ के साथ।",
+        "es": "Todas las cifras del resumen de ayudas en efectivo del Estado en Japón: cuantías, quién las recibe, fechas y periodos de cada ayuda o subvención, cada una con su estado (en vigor, ley aprobada pero aún sin aplicar, en estudio, solo publicado, sin decidir o no previsto, terminado), fuente, nombre de la fuente en japonés e inglés y fecha de comprobación.",
+        "de": "Alle Zahlen der Übersicht über Japans staatliche Geldleistungen: Beträge, Berechtigte, Daten und Zeiträume jeder Leistung oder jedes Zuschusses, jeweils mit Status (läuft, Gesetz verabschiedet, noch nicht in Kraft, in Prüfung, nur gemeldet, offen oder nicht geplant, beendet), Quelle, Name der Quelle auf Japanisch und Englisch und Prüfdatum.",
+        "ar": "كل الأرقام في صفحة الإعانات النقدية الحكومية في اليابان: المبالغ، ومن يحصل عليها، والتواريخ والفترات لكل إعانة أو دعم، لكل منها حالته (سارية، قانون أُقرّ ولم يُطبَّق بعد، قيد الدراسة، تقارير فقط، لم تُحسم أو غير مخطط لها، انتهت) ومصدره واسم المصدر باليابانية والإنجليزية وتاريخ التحقق."
       }
     }
   ],
@@ -22985,6 +22985,7 @@ module.exports = {
     {
       "id": "support-payment-100000-yen-vs-basic-income",
       "date": "2026-12-05",
+      "updated": "2027-01-02",
       "related": [
         "japan-uniform-payment-vs-targeted",
         "refundable-tax-credit-vs-basic-income",
@@ -23013,7 +23014,7 @@ module.exports = {
         "ja": [
           [
             "p",
-            "2026年12月4日、NHKは「“本格導入時 1人最大年10万円程度”で調整 所得に応じた支援金」と報じました。[1] 年10万円は、月にすると8,333円です。このエッセイは、この数字が誰に、いつから、1人あたりか世帯あたりかを報道と公的な資料で確かめ、11月に報じられた数字や今の法案の数字とどう違うか、月額にするとほかの給付やベーシックインカムと比べてどのくらいかを並べます。意見や提言は書かず、数字にはすべて出典をつけます。"
+            "2026年12月4日、NHKは「“本格導入時 1人最大年10万円程度”で調整 所得に応じた支援金」と報じました。[1] 年10万円は、月にすると8,333円です。このエッセイは、この数字が誰に、いつから、1人あたりか世帯あたりかを報道と公的な資料で確かめ、11月に報じられた数字や成立前の法案の数字とどう違うか、月額にするとほかの給付やベーシックインカムと比べてどのくらいかを並べます。意見や提言は書かず、数字にはすべて出典をつけます。"
           ],
           [
             "p",
@@ -23033,7 +23034,7 @@ module.exports = {
           ],
           [
             "p",
-            "これらはすべて報道で、政府の文書にはまだありません。金額と年収の線は、法律が成立したあとに政令で決まります。[7]"
+            "12月5日の時点では、これらはすべて報道で、政府の文書にはありませんでした。金額と年収の線は政令で正式に決まります。[7]（2027年1月2日追記：12月25日の財務省の資料には、本格導入で最大10万円程度、子ども1人4万円程度、対象3,500万人程度と載りました。）"
           ],
           [
             "h",
@@ -23109,7 +23110,7 @@ module.exports = {
           ],
           [
             "p",
-            "法案は11月6日に衆議院を通り、参議院の特別委員会で審議されています。委員会は12月2日に再開し、12月4日には、高市首相が出席する委員会を12月7日に開くことで与野党の国会対策委員長が合意しました。採決の日程は決まっていません。会期末は12月12日で、延長は決まっていません。[18][19][20] 最新の状況は{支援金のまとめ|/guides/worker-relief-payment/}と{給付金のまとめ|/guides/japan-benefits-2026/}で更新しています。"
+            "法案は11月6日に衆議院を通り、参議院の特別委員会で審議されています。委員会は12月2日に再開し、12月4日には、高市首相が出席する委員会を12月7日に開くことで与野党の国会対策委員長が合意しました。採決の日程は決まっていません。会期末は12月12日で、延長は決まっていません。[18][19][20] 最新の状況は{支援金のまとめ|/guides/worker-relief-payment/}と{給付金のまとめ|/guides/japan-benefits-2026/}で更新しています。（2027年1月2日追記：法律は12月14日に参議院本会議で可決、成立し、12月18日に公布されました。）"
           ],
           [
             "h",
@@ -23117,13 +23118,13 @@ module.exports = {
           ],
           [
             "p",
-            "10万円、4万円、28万円、480万円、3,400万人、年2兆円台後半は、どれも政府関係者への取材にもとづく報道で、政府の文書にはありません。金額と年収の線は政令で決まり、賃金や財源の状況で変わりえます。480万円が本人の年収か世帯の年収かは、報道には書かれていません。何人がいくら受け取るかの分布と、財源も示されていません。法案が会期中に成立するかどうかもわかりません。月額は年額を12で割った換算で、支援金は年1回の支払いです。全員に配る費用は人口に掛けた計算で、事務費は含みません。このエッセイの数字は、出典と日付とともに{support-payment-2026.json|/support-payment-2026.json}にまとめています。"
+            "10万円、4万円、28万円、480万円、3,400万人、年2兆円台後半は、どれも12月初めの、政府関係者への取材にもとづく報道です。金額と年収の線は政令で決まり、賃金や財源の状況で変わりえます。480万円が本人の年収か世帯の年収かは、報道には書かれていません。何人がいくら受け取るかの分布と、財源も示されていません。月額は年額を12で割った換算で、支援金は年1回の支払いです。全員に配る費用は人口に掛けた計算で、事務費は含みません。このエッセイの数字は、出典と日付とともに{support-payment-2026.json|/support-payment-2026.json}にまとめています。"
           ]
         ],
         "en": [
           [
             "p",
-            "On 4 December 2026 NHK reported that the government is arranging for its income-linked support payment to reach “up to about ¥100,000 a year per person when fully introduced”.[1] ¥100,000 a year is ¥8,333 a month. This essay checks, from the reports and official documents, who that figure is for, from when, and whether it is per person or per household; how it differs from the figures reported in November and from those in the bill now before the Diet; and how the monthly amount compares with other payments and with a basic income. It makes no recommendation, and every figure has a source."
+            "On 4 December 2026 NHK reported that the government is arranging for its income-linked support payment to reach “up to about ¥100,000 a year per person when fully introduced”.[1] ¥100,000 a year is ¥8,333 a month. This essay checks, from the reports and official documents, who that figure is for, from when, and whether it is per person or per household; how it differs from the figures reported in November and from those in the bill before it became law; and how the monthly amount compares with other payments and with a basic income. It makes no recommendation, and every figure has a source."
           ],
           [
             "p",
@@ -23143,7 +23144,7 @@ module.exports = {
           ],
           [
             "p",
-            "All of this is reporting; none of it is yet in a government document. The amounts and income lines will be set by cabinet order after the bill passes.[7]"
+            "As of 5 December all of this was reporting, and none of it was in a government document. The amounts and income lines are formally set by cabinet order.[7] (Note, 2 January 2027: Finance Ministry papers of 25 December now show about ¥100,000 at most, about ¥40,000 per child and about 35 million people for the full scheme.)"
           ],
           [
             "h",
@@ -23219,7 +23220,7 @@ module.exports = {
           ],
           [
             "p",
-            "The bill passed the House of Representatives on 6 November and is before a special committee of the House of Councillors. The committee resumed on 2 December, and on 4 December the ruling and opposition Diet affairs chiefs agreed to hold a session with Prime Minister Takaichi on 7 December. No vote date has been set. The session ends on 12 December, and no extension has been decided.[18][19][20] The latest is kept up to date in the {guide to the relief payment|/guides/worker-relief-payment/} and the {roundup of national benefits|/guides/japan-benefits-2026/}."
+            "The bill passed the House of Representatives on 6 November and is before a special committee of the House of Councillors. The committee resumed on 2 December, and on 4 December the ruling and opposition Diet affairs chiefs agreed to hold a session with Prime Minister Takaichi on 7 December. No vote date has been set. The session ends on 12 December, and no extension has been decided.[18][19][20] The latest is kept up to date in the {guide to the relief payment|/guides/worker-relief-payment/} and the {roundup of national benefits|/guides/japan-benefits-2026/}. (Note, 2 January 2027: the House of Councillors passed the bill on 14 December, making it law, and it was promulgated on 18 December.)"
           ],
           [
             "h",
@@ -23227,13 +23228,13 @@ module.exports = {
           ],
           [
             "p",
-            "The ¥100,000, ¥40,000, ¥280,000, ¥4.8 million, 34 million people and upper ¥2 trillion range are all press reports based on government sources, not figures in any government document. The amounts and income lines will be set by cabinet order and may change with wages and funding. The reports do not say whether the ¥4.8 million is the person’s own income or the household’s. Neither the distribution of who would get how much nor the funding has been shown. Whether the bill passes in this session is not known. The monthly amounts are the yearly amounts divided by 12; the payment itself comes once a year. The costs of paying everyone are population multiplied by the amount, without administrative costs. The figures in this essay, with their sources and dates, are in {support-payment-2026.json|/support-payment-2026.json}."
+            "The ¥100,000, ¥40,000, ¥280,000, ¥4.8 million, 34 million people and upper ¥2 trillion range are all press reports of early December, based on government sources. The amounts and income lines will be set by cabinet order and may change with wages and funding. The reports do not say whether the ¥4.8 million is the person’s own income or the household’s. Neither the distribution of who would get how much nor the funding has been shown. The monthly amounts are the yearly amounts divided by 12; the payment itself comes once a year. The costs of paying everyone are population multiplied by the amount, without administrative costs. The figures in this essay, with their sources and dates, are in {support-payment-2026.json|/support-payment-2026.json}."
           ]
         ],
         "zh": [
           [
             "p",
-            "2026年12月4日，NHK报道称，政府正在协调将按收入发放的支援金在“正式实施时定为每人每年最多约10万日元”。[1] 每年10万日元，折合每月8,333日元。本文根据报道和官方资料核实这个数字针对谁、从何时开始、是每人还是每户，比较它与11月报道的数字以及现行法案中的数字有何不同，并看折算成月额后与其他给付和基本收入相比如何。本文不提出意见或建议，所有数字均附出处。"
+            "2026年12月4日，NHK报道称，政府正在协调将按收入发放的支援金在“正式实施时定为每人每年最多约10万日元”。[1] 每年10万日元，折合每月8,333日元。本文根据报道和官方资料核实这个数字针对谁、从何时开始、是每人还是每户，比较它与11月报道的数字以及成立前的法案中的数字有何不同，并看折算成月额后与其他给付和基本收入相比如何。本文不提出意见或建议，所有数字均附出处。"
           ],
           [
             "p",
@@ -23253,7 +23254,7 @@ module.exports = {
           ],
           [
             "p",
-            "以上全部是报道，尚未出现在政府文件中。金额和收入界线将在法律通过后由政令决定。[7]"
+            "截至12月5日，以上全部是报道，没有出现在政府文件中。金额和收入界线由政令正式决定。[7]（2027年1月2日补记：12月25日的财务省资料已载明，正式实施时最多约10万日元、每个孩子约4万日元、对象约3,500万人。）"
           ],
           [
             "h",
@@ -23329,7 +23330,7 @@ module.exports = {
           ],
           [
             "p",
-            "法案于11月6日通过众议院，目前在参议院特别委员会审议。委员会于12月2日恢复审议，12月4日朝野国会对策委员长商定12月7日召开高市首相出席的委员会。表决日程尚未确定。会期到12月12日结束，尚未决定延长。[18][19][20] 最新情况在{支援金指南|/guides/worker-relief-payment/}和{国家给付汇总|/guides/japan-benefits-2026/}中更新。"
+            "法案于11月6日通过众议院，目前在参议院特别委员会审议。委员会于12月2日恢复审议，12月4日朝野国会对策委员长商定12月7日召开高市首相出席的委员会。表决日程尚未确定。会期到12月12日结束，尚未决定延长。[18][19][20] 最新情况在{支援金指南|/guides/worker-relief-payment/}和{国家给付汇总|/guides/japan-benefits-2026/}中更新。（2027年1月2日补记：法律于12月14日在参议院全体会议通过并成立，12月18日公布。）"
           ],
           [
             "h",
@@ -23337,13 +23338,13 @@ module.exports = {
           ],
           [
             "p",
-            "10万日元、4万日元、28万日元、480万日元、3,400万人以及“2万亿日元区间偏高一端”，都是基于对政府相关人士采访的报道，不在政府文件中。金额和收入界线将由政令决定，可能随工资和财源情况而变。报道没有写明480万日元是本人的年收入还是家庭的年收入。多少人领取多少，以及财源，也都没有公布。法案能否在本届会期内通过也未可知。月额是年额除以12的折算，支援金每年发放一次。给所有人发放的成本是人口乘以金额的计算，不含事务费。本文的数字及其出处和日期收录在{support-payment-2026.json|/support-payment-2026.json}。"
+            "10万日元、4万日元、28万日元、480万日元、3,400万人以及“2万亿日元区间偏高一端”，都是12月初基于对政府相关人士采访的报道。金额和收入界线将由政令决定，可能随工资和财源情况而变。报道没有写明480万日元是本人的年收入还是家庭的年收入。多少人领取多少，以及财源，也都没有公布。月额是年额除以12的折算，支援金每年发放一次。给所有人发放的成本是人口乘以金额的计算，不含事务费。本文的数字及其出处和日期收录在{support-payment-2026.json|/support-payment-2026.json}。"
           ]
         ],
         "hi": [
           [
             "p",
-            "4 दिसंबर 2026 को एनएचके ने ख़बर दी कि सरकार आय से जुड़े सहायता भुगतान को “पूरी तरह लागू होने पर हर व्यक्ति को साल में अधिकतम लगभग 1,00,000 येन” रखने की तैयारी कर रही है।[1] साल के 1,00,000 येन यानी महीने के 8,333 येन। यह निबंध ख़बरों और सरकारी दस्तावेज़ों से जाँचता है कि यह रकम किसके लिए है, कब से है, और प्रति व्यक्ति है या प्रति परिवार; नवंबर में आई रकमों और संसद के सामने रखे विधेयक की रकमों से यह कैसे अलग है; और महीने की रकम दूसरे भुगतानों और बेसिक इनकम से कैसे मिलती है। इसमें कोई सिफ़ारिश नहीं है, और हर आंकड़े का स्रोत दिया गया है।"
+            "4 दिसंबर 2026 को एनएचके ने ख़बर दी कि सरकार आय से जुड़े सहायता भुगतान को “पूरी तरह लागू होने पर हर व्यक्ति को साल में अधिकतम लगभग 1,00,000 येन” रखने की तैयारी कर रही है।[1] साल के 1,00,000 येन यानी महीने के 8,333 येन। यह निबंध ख़बरों और सरकारी दस्तावेज़ों से जाँचता है कि यह रकम किसके लिए है, कब से है, और प्रति व्यक्ति है या प्रति परिवार; नवंबर में आई रकमों और क़ानून बनने से पहले के विधेयक की रकमों से यह कैसे अलग है; और महीने की रकम दूसरे भुगतानों और बेसिक इनकम से कैसे मिलती है। इसमें कोई सिफ़ारिश नहीं है, और हर आंकड़े का स्रोत दिया गया है।"
           ],
           [
             "p",
@@ -23363,7 +23364,7 @@ module.exports = {
           ],
           [
             "p",
-            "यह सब अख़बारों की रिपोर्ट है; इनमें से कुछ भी अभी किसी सरकारी दस्तावेज़ में नहीं है। रकम और आय की रेखाएँ विधेयक पास होने के बाद मंत्रिमंडल के आदेश से तय होंगी।[7]"
+            "5 दिसंबर तक यह सब अख़बारों की रिपोर्ट थी और किसी सरकारी दस्तावेज़ में नहीं था। रकम और आय की रेखाएँ औपचारिक रूप से मंत्रिमंडल के आदेश से तय होती हैं।[7] (2 जनवरी 2027 की टिप्पणी: 25 दिसंबर के वित्त मंत्रालय के दस्तावेज़ों में अब पूरी योजना के लिए अधिकतम लगभग 1,00,000 येन, हर बच्चे पर लगभग 40,000 येन और लगभग 3.5 करोड़ लोग दिए हैं।)"
           ],
           [
             "h",
@@ -23439,7 +23440,7 @@ module.exports = {
           ],
           [
             "p",
-            "विधेयक 6 नवंबर को प्रतिनिधि सभा से पास हुआ और अब पार्षद सभा की एक विशेष समिति के सामने है। समिति ने 2 दिसंबर को बहस फिर शुरू की, और 4 दिसंबर को सत्ता और विपक्ष के संसदीय मामलों के प्रमुखों ने 7 दिसंबर को प्रधानमंत्री ताकाइची की मौजूदगी में बैठक पर सहमति दी। मतदान की तारीख़ तय नहीं हुई है। सत्र 12 दिसंबर को ख़त्म होता है, और इसे बढ़ाने का फ़ैसला नहीं हुआ है।[18][19][20] ताज़ा स्थिति {राहत भुगतान की गाइड|/guides/worker-relief-payment/} और {राष्ट्रीय भुगतानों की सूची|/guides/japan-benefits-2026/} में अपडेट होती है।"
+            "विधेयक 6 नवंबर को प्रतिनिधि सभा से पास हुआ और अब पार्षद सभा की एक विशेष समिति के सामने है। समिति ने 2 दिसंबर को बहस फिर शुरू की, और 4 दिसंबर को सत्ता और विपक्ष के संसदीय मामलों के प्रमुखों ने 7 दिसंबर को प्रधानमंत्री ताकाइची की मौजूदगी में बैठक पर सहमति दी। मतदान की तारीख़ तय नहीं हुई है। सत्र 12 दिसंबर को ख़त्म होता है, और इसे बढ़ाने का फ़ैसला नहीं हुआ है।[18][19][20] ताज़ा स्थिति {राहत भुगतान की गाइड|/guides/worker-relief-payment/} और {राष्ट्रीय भुगतानों की सूची|/guides/japan-benefits-2026/} में अपडेट होती है। (2 जनवरी 2027 की टिप्पणी: पार्षद सभा ने 14 दिसंबर को विधेयक पास किया और यह क़ानून बना; 18 दिसंबर को इसे प्रख्यापित किया गया।)"
           ],
           [
             "h",
@@ -23447,13 +23448,13 @@ module.exports = {
           ],
           [
             "p",
-            "1,00,000 येन, 40,000 येन, 2,80,000 येन, 48,00,000 येन, 3,40,00,000 लोग और 2 ट्रिलियन येन का ऊपरी दायरा, सब सरकारी सूत्रों पर आधारित अख़बारों की रिपोर्टें हैं, किसी सरकारी दस्तावेज़ के आंकड़े नहीं। रकम और आय की रेखाएँ मंत्रिमंडल के आदेश से तय होंगी और वेतन और पैसे के इंतज़ाम के साथ बदल सकती हैं। रिपोर्टें यह नहीं बतातीं कि 48,00,000 येन व्यक्ति की अपनी आय है या परिवार की। कितने लोगों को कितना मिलेगा, और पैसा कहाँ से आएगा, यह भी नहीं बताया गया है। विधेयक इस सत्र में पास होगा या नहीं, यह पता नहीं। महीने की रकमें साल की रकम को 12 से भाग देकर निकाली गई हैं; भुगतान साल में एक बार आता है। सबको देने की लागत आबादी को रकम से गुणा करके निकाली गई है, प्रशासनिक ख़र्च के बिना। इस निबंध के आंकड़े, स्रोत और तारीख़ के साथ, {support-payment-2026.json|/support-payment-2026.json} में हैं।"
+            "1,00,000 येन, 40,000 येन, 2,80,000 येन, 48,00,000 येन, 3,40,00,000 लोग और 2 ट्रिलियन येन का ऊपरी दायरा, सब दिसंबर की शुरुआत की, सरकारी सूत्रों पर आधारित अख़बारों की रिपोर्टें हैं। रकम और आय की रेखाएँ मंत्रिमंडल के आदेश से तय होंगी और वेतन और पैसे के इंतज़ाम के साथ बदल सकती हैं। रिपोर्टें यह नहीं बतातीं कि 48,00,000 येन व्यक्ति की अपनी आय है या परिवार की। कितने लोगों को कितना मिलेगा, और पैसा कहाँ से आएगा, यह भी नहीं बताया गया है। महीने की रकमें साल की रकम को 12 से भाग देकर निकाली गई हैं; भुगतान साल में एक बार आता है। सबको देने की लागत आबादी को रकम से गुणा करके निकाली गई है, प्रशासनिक ख़र्च के बिना। इस निबंध के आंकड़े, स्रोत और तारीख़ के साथ, {support-payment-2026.json|/support-payment-2026.json} में हैं।"
           ]
         ],
         "es": [
           [
             "p",
-            "El 4 de diciembre de 2026, NHK informó de que el Gobierno de Japón prepara que su pago de apoyo ligado a los ingresos llegue a «unos 100.000 yenes al año por persona como máximo cuando se implante del todo».[1] 100.000 yenes al año son 8.333 yenes al mes. Este ensayo comprueba, con la prensa y documentos oficiales, para quién es esa cifra, desde cuándo y si es por persona o por hogar; en qué se diferencia de las cifras publicadas en noviembre y de las del proyecto de ley que está en la Dieta; y cómo se compara la cuantía mensual con otros pagos y con una renta básica. No hace recomendaciones, y cada cifra tiene su fuente."
+            "El 4 de diciembre de 2026, NHK informó de que el Gobierno de Japón prepara que su pago de apoyo ligado a los ingresos llegue a «unos 100.000 yenes al año por persona como máximo cuando se implante del todo».[1] 100.000 yenes al año son 8.333 yenes al mes. Este ensayo comprueba, con la prensa y documentos oficiales, para quién es esa cifra, desde cuándo y si es por persona o por hogar; en qué se diferencia de las cifras publicadas en noviembre y de las del proyecto antes de ser ley; y cómo se compara la cuantía mensual con otros pagos y con una renta básica. No hace recomendaciones, y cada cifra tiene su fuente."
           ],
           [
             "p",
@@ -23473,7 +23474,7 @@ module.exports = {
           ],
           [
             "p",
-            "Todo esto son informaciones de prensa; nada figura aún en un documento del Gobierno. Las cuantías y los umbrales de ingresos se fijarán por decreto una vez aprobada la ley.[7]"
+            "A 5 de diciembre todo esto eran informaciones de prensa y nada figuraba en un documento del Gobierno. Las cuantías y los umbrales de ingresos se fijan formalmente por decreto.[7] (Nota del 2 de enero de 2027: los documentos del Ministerio de Finanzas del 25 de diciembre ya muestran un máximo de unos 100.000 yenes, unos 40.000 por hijo y unos 35 millones de personas para el sistema completo.)"
           ],
           [
             "h",
@@ -23549,7 +23550,7 @@ module.exports = {
           ],
           [
             "p",
-            "El proyecto se aprobó en la Cámara de Representantes el 6 de noviembre y está en una comisión especial de la Cámara de Consejeros. La comisión retomó los debates el 2 de diciembre, y el 4 de diciembre los responsables de asuntos parlamentarios del oficialismo y la oposición acordaron una sesión con la primera ministra Takaichi el 7 de diciembre. No hay fecha para la votación. El periodo de sesiones termina el 12 de diciembre y no se ha decidido ninguna prórroga.[18][19][20] Lo más reciente se actualiza en la {guía del pago de alivio|/guides/worker-relief-payment/} y en el {resumen de las ayudas estatales|/guides/japan-benefits-2026/}."
+            "El proyecto se aprobó en la Cámara de Representantes el 6 de noviembre y está en una comisión especial de la Cámara de Consejeros. La comisión retomó los debates el 2 de diciembre, y el 4 de diciembre los responsables de asuntos parlamentarios del oficialismo y la oposición acordaron una sesión con la primera ministra Takaichi el 7 de diciembre. No hay fecha para la votación. El periodo de sesiones termina el 12 de diciembre y no se ha decidido ninguna prórroga.[18][19][20] Lo más reciente se actualiza en la {guía del pago de alivio|/guides/worker-relief-payment/} y en el {resumen de las ayudas estatales|/guides/japan-benefits-2026/}. (Nota del 2 de enero de 2027: la Cámara de Consejeros aprobó el proyecto el 14 de diciembre, con lo que es ley, y se promulgó el 18 de diciembre.)"
           ],
           [
             "h",
@@ -23557,13 +23558,13 @@ module.exports = {
           ],
           [
             "p",
-            "Los 100.000 yenes, los 40.000, los 280.000, los 4,8 millones, los 34 millones de personas y la parte alta de los 2 billones son informaciones de prensa basadas en fuentes del Gobierno, no cifras de un documento oficial. Las cuantías y los umbrales se fijarán por decreto y pueden cambiar según los salarios y la financiación. La prensa no aclara si los 4,8 millones son los ingresos de la persona o del hogar. Tampoco se ha mostrado cuántas personas cobrarían cuánto ni de dónde saldría el dinero. No se sabe si la ley se aprobará en este periodo de sesiones. Las cuantías mensuales son las anuales divididas entre 12; el pago llega una vez al año. Los costes de pagar a todos son la población multiplicada por la cuantía, sin costes de gestión. Las cifras de este ensayo, con sus fuentes y fechas, están en {support-payment-2026.json|/support-payment-2026.json}."
+            "Los 100.000 yenes, los 40.000, los 280.000, los 4,8 millones, los 34 millones de personas y la parte alta de los 2 billones son informaciones de prensa de principios de diciembre, basadas en fuentes del Gobierno. Las cuantías y los umbrales se fijarán por decreto y pueden cambiar según los salarios y la financiación. La prensa no aclara si los 4,8 millones son los ingresos de la persona o del hogar. Tampoco se ha mostrado cuántas personas cobrarían cuánto ni de dónde saldría el dinero. Las cuantías mensuales son las anuales divididas entre 12; el pago llega una vez al año. Los costes de pagar a todos son la población multiplicada por la cuantía, sin costes de gestión. Las cifras de este ensayo, con sus fuentes y fechas, están en {support-payment-2026.json|/support-payment-2026.json}."
           ]
         ],
         "de": [
           [
             "p",
-            "Am 4. Dezember 2026 meldete NHK, die japanische Regierung bereite vor, ihre einkommensabhängige Unterstützungszahlung „bei voller Einführung auf höchstens etwa 100.000 Yen pro Person und Jahr“ festzulegen.[1] 100.000 Yen im Jahr sind 8.333 Yen im Monat. Dieser Essay prüft anhand der Berichte und amtlicher Unterlagen, für wen diese Zahl gilt, ab wann und ob sie pro Person oder pro Haushalt gemeint ist; wie sie sich von den im November gemeldeten Zahlen und von denen des Gesetzentwurfs im Parlament unterscheidet; und wie der Monatsbetrag im Vergleich zu anderen Zahlungen und zu einem Grundeinkommen dasteht. Er gibt keine Empfehlung, und jede Zahl hat eine Quelle."
+            "Am 4. Dezember 2026 meldete NHK, die japanische Regierung bereite vor, ihre einkommensabhängige Unterstützungszahlung „bei voller Einführung auf höchstens etwa 100.000 Yen pro Person und Jahr“ festzulegen.[1] 100.000 Yen im Jahr sind 8.333 Yen im Monat. Dieser Essay prüft anhand der Berichte und amtlicher Unterlagen, für wen diese Zahl gilt, ab wann und ob sie pro Person oder pro Haushalt gemeint ist; wie sie sich von den im November gemeldeten Zahlen und von denen des Entwurfs vor der Verabschiedung unterscheidet; und wie der Monatsbetrag im Vergleich zu anderen Zahlungen und zu einem Grundeinkommen dasteht. Er gibt keine Empfehlung, und jede Zahl hat eine Quelle."
           ],
           [
             "p",
@@ -23583,7 +23584,7 @@ module.exports = {
           ],
           [
             "p",
-            "All das sind Presseberichte; nichts davon steht bisher in einer Regierungsunterlage. Beträge und Einkommensgrenzen werden nach Verabschiedung des Gesetzes per Kabinettsverordnung festgelegt.[7]"
+            "Stand 5. Dezember waren all das Presseberichte, nichts davon stand in einer Regierungsunterlage. Beträge und Einkommensgrenzen legt förmlich eine Kabinettsverordnung fest.[7] (Nachtrag vom 2. Januar 2027: Unterlagen des Finanzministeriums vom 25. Dezember nennen für das volle System inzwischen höchstens etwa 100.000 Yen, etwa 40.000 Yen pro Kind und etwa 35 Millionen Menschen.)"
           ],
           [
             "h",
@@ -23659,7 +23660,7 @@ module.exports = {
           ],
           [
             "p",
-            "Der Entwurf passierte am 6. November das Unterhaus und liegt einem Sonderausschuss des Oberhauses vor. Der Ausschuss trat am 2. Dezember wieder zusammen, und am 4. Dezember vereinbarten die parlamentarischen Geschäftsführer von Regierung und Opposition für den 7. Dezember eine Sitzung mit Premierministerin Takaichi. Ein Abstimmungstermin steht nicht fest. Die Sitzungsperiode endet am 12. Dezember, eine Verlängerung ist nicht beschlossen.[18][19][20] Der neueste Stand steht im {Leitfaden zur Entlastungszahlung|/guides/worker-relief-payment/} und in der {Übersicht der staatlichen Leistungen|/guides/japan-benefits-2026/}."
+            "Der Entwurf passierte am 6. November das Unterhaus und liegt einem Sonderausschuss des Oberhauses vor. Der Ausschuss trat am 2. Dezember wieder zusammen, und am 4. Dezember vereinbarten die parlamentarischen Geschäftsführer von Regierung und Opposition für den 7. Dezember eine Sitzung mit Premierministerin Takaichi. Ein Abstimmungstermin steht nicht fest. Die Sitzungsperiode endet am 12. Dezember, eine Verlängerung ist nicht beschlossen.[18][19][20] Der neueste Stand steht im {Leitfaden zur Entlastungszahlung|/guides/worker-relief-payment/} und in der {Übersicht der staatlichen Leistungen|/guides/japan-benefits-2026/}. (Nachtrag vom 2. Januar 2027: Das Oberhaus nahm den Entwurf am 14. Dezember an, damit ist er Gesetz; verkündet wurde es am 18. Dezember.)"
           ],
           [
             "h",
@@ -23667,13 +23668,13 @@ module.exports = {
           ],
           [
             "p",
-            "Die 100.000 Yen, 40.000 Yen, 280.000 Yen, 4,8 Millionen Yen, 34 Millionen Menschen und der obere Bereich von 2 Billionen Yen sind Presseberichte auf Grundlage von Regierungsquellen, keine Zahlen aus einer Regierungsunterlage. Beträge und Einkommensgrenzen werden per Kabinettsverordnung festgelegt und können sich mit Löhnen und Finanzierung ändern. Die Berichte sagen nicht, ob die 4,8 Millionen Yen das eigene Einkommen oder das des Haushalts meinen. Wie viele Menschen wie viel bekämen und woher das Geld kommt, ist ebenfalls nicht bekannt. Ob das Gesetz in dieser Sitzungsperiode verabschiedet wird, ist offen. Die Monatsbeträge sind Jahresbeträge geteilt durch 12; gezahlt wird einmal im Jahr. Die Kosten einer Zahlung an alle sind Bevölkerung mal Betrag, ohne Verwaltungskosten. Die Zahlen dieses Essays stehen mit Quellen und Daten in {support-payment-2026.json|/support-payment-2026.json}."
+            "Die 100.000 Yen, 40.000 Yen, 280.000 Yen, 4,8 Millionen Yen, 34 Millionen Menschen und der obere Bereich von 2 Billionen Yen sind Presseberichte von Anfang Dezember auf Grundlage von Regierungsquellen. Beträge und Einkommensgrenzen werden per Kabinettsverordnung festgelegt und können sich mit Löhnen und Finanzierung ändern. Die Berichte sagen nicht, ob die 4,8 Millionen Yen das eigene Einkommen oder das des Haushalts meinen. Wie viele Menschen wie viel bekämen und woher das Geld kommt, ist ebenfalls nicht bekannt. Die Monatsbeträge sind Jahresbeträge geteilt durch 12; gezahlt wird einmal im Jahr. Die Kosten einer Zahlung an alle sind Bevölkerung mal Betrag, ohne Verwaltungskosten. Die Zahlen dieses Essays stehen mit Quellen und Daten in {support-payment-2026.json|/support-payment-2026.json}."
           ]
         ],
         "ar": [
           [
             "p",
-            "في 4 ديسمبر 2026 أفادت هيئة الإذاعة اليابانية (إن إتش كيه) بأن الحكومة تعدّ لأن تبلغ دفعة الدعم المرتبطة بالدخل «نحو 100,000 ين سنويًا للفرد كحد أقصى عند التطبيق الكامل».[1] و100,000 ين سنويًا تعني 8,333 ينًا شهريًا. يتحقق هذا المقال، من التقارير والوثائق الرسمية، لمن هذا الرقم ومتى يبدأ وهل هو للفرد أم للأسرة؛ وكيف يختلف عن الأرقام المنشورة في نوفمبر وعن أرقام مشروع القانون المعروض على البرلمان؛ وكيف يُقارن المبلغ الشهري بدفعات أخرى وبالدخل الأساسي. لا يقدّم المقال توصيات، ولكل رقم مصدره."
+            "في 4 ديسمبر 2026 أفادت هيئة الإذاعة اليابانية (إن إتش كيه) بأن الحكومة تعدّ لأن تبلغ دفعة الدعم المرتبطة بالدخل «نحو 100,000 ين سنويًا للفرد كحد أقصى عند التطبيق الكامل».[1] و100,000 ين سنويًا تعني 8,333 ينًا شهريًا. يتحقق هذا المقال، من التقارير والوثائق الرسمية، لمن هذا الرقم ومتى يبدأ وهل هو للفرد أم للأسرة؛ وكيف يختلف عن الأرقام المنشورة في نوفمبر وعن أرقام مشروع القانون قبل إقراره؛ وكيف يُقارن المبلغ الشهري بدفعات أخرى وبالدخل الأساسي. لا يقدّم المقال توصيات، ولكل رقم مصدره."
           ],
           [
             "p",
@@ -23693,7 +23694,7 @@ module.exports = {
           ],
           [
             "p",
-            "كل ذلك تقارير صحفية؛ ولا يرد شيء منه بعد في أي وثيقة حكومية. وستُحدَّد المبالغ وحدود الدخل بمرسوم حكومي بعد إقرار القانون.[7]"
+            "حتى 5 ديسمبر كان كل ذلك تقارير صحفية لا يرد شيء منها في أي وثيقة حكومية. وتُحدَّد المبالغ وحدود الدخل رسميًا بمرسوم حكومي.[7] (ملاحظة في 2 يناير 2027: تعرض وثائق وزارة المالية المؤرخة 25 ديسمبر الآن للنظام الكامل حدًا أقصى بنحو 100,000 ين، ونحو 40,000 ين لكل طفل، ونحو 35 مليون شخص.)"
           ],
           [
             "h",
@@ -23769,7 +23770,7 @@ module.exports = {
           ],
           [
             "p",
-            "أقرّ مجلس النواب المشروع في 6 نوفمبر، وهو أمام لجنة خاصة في مجلس المستشارين. واستأنفت اللجنة عملها في 2 ديسمبر، وفي 4 ديسمبر اتفق مسؤولو الشؤون البرلمانية في الأغلبية والمعارضة على جلسة بحضور رئيسة الوزراء تاكايتشي في 7 ديسمبر. ولم يُحدَّد موعد للتصويت. وتنتهي الدورة في 12 ديسمبر، ولم يُقرَّر تمديدها.[18][19][20] ونحدّث آخر المستجدات في {دليل دفعة تخفيف العبء|/guides/worker-relief-payment/} و{قائمة الدفعات الحكومية|/guides/japan-benefits-2026/}."
+            "أقرّ مجلس النواب المشروع في 6 نوفمبر، وهو أمام لجنة خاصة في مجلس المستشارين. واستأنفت اللجنة عملها في 2 ديسمبر، وفي 4 ديسمبر اتفق مسؤولو الشؤون البرلمانية في الأغلبية والمعارضة على جلسة بحضور رئيسة الوزراء تاكايتشي في 7 ديسمبر. ولم يُحدَّد موعد للتصويت. وتنتهي الدورة في 12 ديسمبر، ولم يُقرَّر تمديدها.[18][19][20] ونحدّث آخر المستجدات في {دليل دفعة تخفيف العبء|/guides/worker-relief-payment/} و{قائمة الدفعات الحكومية|/guides/japan-benefits-2026/}. (ملاحظة في 2 يناير 2027: أقرّ مجلس المستشارين المشروع في 14 ديسمبر فأصبح قانونًا، وصدر رسميًا في 18 ديسمبر.)"
           ],
           [
             "h",
@@ -23777,7 +23778,7 @@ module.exports = {
           ],
           [
             "p",
-            "مبالغ 100,000 ين و40,000 ين و280,000 ين و4.8 مليون ين، و34 مليون شخص، والنطاق الأعلى من 2 تريليون ين، كلها تقارير صحفية تستند إلى مصادر حكومية، لا أرقام في وثيقة حكومية. وستُحدَّد المبالغ وحدود الدخل بمرسوم حكومي، وقد تتغير مع الأجور والتمويل. ولا تذكر التقارير هل الـ4.8 مليون ين دخل الشخص نفسه أم دخل الأسرة. ولم يُعلن كم شخصًا سيحصل على كم، ولا من أين يأتي المال. ولا يُعرف هل سيُقرّ القانون في هذه الدورة. والمبالغ الشهرية هي المبالغ السنوية مقسومة على 12، والدفعة نفسها تأتي مرة في السنة. وكلفة الدفع للجميع هي عدد السكان مضروبًا في المبلغ، بلا تكاليف إدارية. والأرقام الواردة في هذا المقال، مع مصادرها وتواريخها، في {⁦support-payment-2026.json⁩|/support-payment-2026.json}."
+            "مبالغ 100,000 ين و40,000 ين و280,000 ين و4.8 مليون ين، و34 مليون شخص، والنطاق الأعلى من 2 تريليون ين، كلها تقارير صحفية من مطلع ديسمبر تستند إلى مصادر حكومية. وستُحدَّد المبالغ وحدود الدخل بمرسوم حكومي، وقد تتغير مع الأجور والتمويل. ولا تذكر التقارير هل الـ4.8 مليون ين دخل الشخص نفسه أم دخل الأسرة. ولم يُعلن كم شخصًا سيحصل على كم، ولا من أين يأتي المال. والمبالغ الشهرية هي المبالغ السنوية مقسومة على 12، والدفعة نفسها تأتي مرة في السنة. وكلفة الدفع للجميع هي عدد السكان مضروبًا في المبلغ، بلا تكاليف إدارية. والأرقام الواردة في هذا المقال، مع مصادرها وتواريخها، في {⁦support-payment-2026.json⁩|/support-payment-2026.json}."
           ]
         ]
       },
@@ -23905,6 +23906,7 @@ module.exports = {
     {
       "id": "japan-uniform-payment-vs-targeted",
       "date": "2026-12-04",
+      "updated": "2027-01-02",
       "related": [
         "support-payment-100000-yen-vs-basic-income",
         "refundable-tax-credit-vs-basic-income",
@@ -23934,7 +23936,7 @@ module.exports = {
         "ja": [
           [
             "p",
-            "「今回は、全員に配る一律の給付金はないのか」。2026年の秋から、そう考える人は少なくありません。このサイトの{給付金のまとめ|/guides/japan-benefits-2026/}でも、国民全員への一律の現金給付は「未定・予定なし」です。かわりに国会で審議されているのは、働く人に所得に応じて毎年払う{就業者負担軽減支援金|/guides/worker-relief-payment/}です。このエッセイは、2020年の特別定額給付金（1人10万円）、2024年の定額減税（1人4万円）、そして就業者負担軽減支援金の3つを、配り方、費用、届くまでの時間、受け取れない人で並べます。意見や提言は書かず、数字にはすべて出典をつけます。"
+            "「今回は、全員に配る一律の給付金はないのか」。2026年の秋から、そう考える人は少なくありません。このサイトの{給付金のまとめ|/guides/japan-benefits-2026/}でも、国民全員への一律の現金給付は「未定・予定なし」です。かわりに2027年4月に始まるのは、働く人に所得に応じて毎年払う{就業者負担軽減支援金|/guides/worker-relief-payment/}です（法律は2026年12月14日に成立）。このエッセイは、2020年の特別定額給付金（1人10万円）、2024年の定額減税（1人4万円）、そして就業者負担軽減支援金の3つを、配り方、費用、届くまでの時間、受け取れない人で並べます。意見や提言は書かず、数字にはすべて出典をつけます。"
           ],
           [
             "h",
@@ -23954,7 +23956,7 @@ module.exports = {
           ],
           [
             "t",
-            " | 特別定額給付金（2020年） | 定額減税（2024年） | 就業者負担軽減支援金（2027年度から、法案審議中）\n形 | 現金を1回 | 所得税と住民税から1回差し引く。引ききれない分は調整給付（現金） | 現金を年1回（前の年の所得をもとに）\n1人あたり | 10万円 | 4万円（所得税3万円＋住民税1万円）を本人と扶養親族の人数分 | 最大25,000円程度、16歳未満の子1人につき5,000円程度（検討中）\n対象 | 2020年4月27日に住民基本台帳にあった全員（外国籍の住民も） | 合計所得1,805万円以下の居住者の納税者と、その扶養親族 | 働く人の5割以上、約3,000万人（検討中）\n費用 | 12.67兆円を給付（予算12兆8,802億円、うち事務費1,458億円）[1][2] | 減収の見込み約3兆2,840億円（所得税2兆3,020億円）[6] | 2027・2028年度は消費税1%分の税収の範囲。10月の参考案は年約6,000億円、本格導入後は年2.7兆円程度（いずれも報道）[19][21]\n届け方 | 世帯主が申請し、市区町村が振り込む | 勤め先が6月以降の給与で差し引き、年末調整で精算。調整給付は市区町村 | 市区町村が認定し、2か月以内に振り込む。初回は2027年秋（報道）"
+            " | 特別定額給付金（2020年） | 定額減税（2024年） | 就業者負担軽減支援金（2027年度から、2026年12月14日に法律成立。数字は成立前）\n形 | 現金を1回 | 所得税と住民税から1回差し引く。引ききれない分は調整給付（現金） | 現金を年1回（前の年の所得をもとに）\n1人あたり | 10万円 | 4万円（所得税3万円＋住民税1万円）を本人と扶養親族の人数分 | 最大25,000円程度、16歳未満の子1人につき5,000円程度（検討中）\n対象 | 2020年4月27日に住民基本台帳にあった全員（外国籍の住民も） | 合計所得1,805万円以下の居住者の納税者と、その扶養親族 | 働く人の5割以上、約3,000万人（検討中）\n費用 | 12.67兆円を給付（予算12兆8,802億円、うち事務費1,458億円）[1][2] | 減収の見込み約3兆2,840億円（所得税2兆3,020億円）[6] | 2027・2028年度は消費税1%分の税収の範囲。10月の参考案は年約6,000億円、本格導入後は年2.7兆円程度（いずれも報道）[19][21]\n届け方 | 世帯主が申請し、市区町村が振り込む | 勤め先が6月以降の給与で差し引き、年末調整で精算。調整給付は市区町村 | 市区町村が認定し、2か月以内に振り込む。初回は2027年秋（報道）"
           ],
           [
             "h",
@@ -23994,7 +23996,7 @@ module.exports = {
           ],
           [
             "p",
-            "就業者負担軽減支援金は、2027年4月から2年間、食料品の消費税率を8%から1%に下げるあいだ、消費税1%分の税収の範囲で、働く中低所得の人に所得に応じた現金を年1回払う制度です。2029年度からの本格的な制度までの「つなぎ」とされています。[10][13] 金額と線引きは、法律が成立したあとに政令で決まります。ここでは数字ごとに、法案に書かれたものか、政府が国会で検討中と答えたものか、報道だけのものかを分けます。"
+            "就業者負担軽減支援金は、2027年4月から2年間、食料品の消費税率を8%から1%に下げるあいだ、消費税1%分の税収の範囲で、働く中低所得の人に所得に応じた現金を年1回払う制度です。2029年度からの本格的な制度までの「つなぎ」とされています。[10][13] 金額と線引きは政令で正式に決まります。（2027年1月2日追記：法律は2026年12月14日に成立しました。12月25日の財務省の資料では、2027年度は最大2万7,000円、対象は約3,400万人です。このエッセイの表と計算は、それより前の「最大25,000円程度、約3,000万人」のままです。）ここでは数字ごとに、法案に書かれたものか、政府が国会で検討中と答えたものか、報道だけのものかを分けます。"
           ],
           [
             "p",
@@ -24014,7 +24016,7 @@ module.exports = {
           ],
           [
             "p",
-            "法案の状況（2026年12月4日時点）。法案は11月6日に衆議院を通り、11月11日に参議院の特別委員会に付託されました。参議院の議案情報には、まだ委員会の採決も本会議の採決も載っていません。[23] 文部科学相への問責決議案をめぐって委員会は11月25日から27日まで開かれず、それまでの審議は4日間で約12時間でした。審議は12月2日に再開し、12月4日には、高市首相が出席して6時間の質疑（うち首相は3時間）を行う委員会を12月7日に開くことで与野党が合意しました。採決の日程は決まっていません。会期末は12月12日で、与党内では会期の延長論が出ていると報じられています。[24][25][26] 12月2日の実際の再開と12月4日の合意は、このサイトの{支援金のまとめ|/guides/worker-relief-payment/}が11月30日に確認したあとの動きです。"
+            "法案の状況（2026年12月4日時点）。法案は11月6日に衆議院を通り、11月11日に参議院の特別委員会に付託されました。参議院の議案情報には、まだ委員会の採決も本会議の採決も載っていません。[23] 文部科学相への問責決議案をめぐって委員会は11月25日から27日まで開かれず、それまでの審議は4日間で約12時間でした。審議は12月2日に再開し、12月4日には、高市首相が出席して6時間の質疑（うち首相は3時間）を行う委員会を12月7日に開くことで与野党が合意しました。採決の日程は決まっていません。会期末は12月12日で、与党内では会期の延長論が出ていると報じられています。[24][25][26] 12月2日の実際の再開と12月4日の合意は、このサイトの{支援金のまとめ|/guides/worker-relief-payment/}が11月30日に確認したあとの動きです。（2027年1月2日追記：法律は12月14日に参議院本会議で可決、成立し、12月18日に公布されました。）"
           ],
           [
             "h",
@@ -24090,13 +24092,13 @@ module.exports = {
           ],
           [
             "p",
-            "支援金の金額、所得の下限と上限、対象の人数は、まだ決まっていません。本格導入後の年2.7兆円や最大27万円は報道で、政府の文書にはありません。法案が会期中に成立するかどうかもわかりません。調整給付と不足額給付に全国でいくら払われ、何人が受け取ったかの総額は見つけられず、定額減税で勤め先や市区町村にかかった事務の費用も、全国の数字は見当たりません。2020年の10万円と2024年の減税が家計や景気に与えた効果は、別々の研究がそれぞれの方法で測っていて、同じものさしでは比べられません。1人あたりの計算は全員で割った平均で、実際に受け取る人の額ではありません。このエッセイの数字は、出典と日付とともに{japan-payments-2026.json|/japan-payments-2026.json}にまとめています。"
+            "支援金の金額、所得の下限と上限は、まだ政令で正式に決まっていません。本格導入後の年2.7兆円や最大27万円は報道で、政府の文書にはありません。調整給付と不足額給付に全国でいくら払われ、何人が受け取ったかの総額は見つけられず、定額減税で勤め先や市区町村にかかった事務の費用も、全国の数字は見当たりません。2020年の10万円と2024年の減税が家計や景気に与えた効果は、別々の研究がそれぞれの方法で測っていて、同じものさしでは比べられません。1人あたりの計算は全員で割った平均で、実際に受け取る人の額ではありません。このエッセイの数字は、出典と日付とともに{japan-payments-2026.json|/japan-payments-2026.json}にまとめています。"
           ]
         ],
         "en": [
           [
             "p",
-            "“Is there no cash payment for everyone this time?” Since autumn 2026 many people in Japan have been asking. On this site’s {roundup of national benefits|/guides/japan-benefits-2026/}, a uniform cash payment to everyone is listed as not decided and not planned. What the Diet is debating instead is the {Worker Burden Relief Payment|/guides/worker-relief-payment/}, paid every year to people in work according to their income. This essay sets three approaches side by side: the 2020 Special Cash Payment (¥100,000 a person), the 2024 flat tax cut (¥40,000 a person) and the Worker Burden Relief Payment, comparing how each pays, what it costs, how long it takes and who is left out. It makes no recommendation, and every figure has a source."
+            "“Is there no cash payment for everyone this time?” Since autumn 2026 many people in Japan have been asking. On this site’s {roundup of national benefits|/guides/japan-benefits-2026/}, a uniform cash payment to everyone is listed as not decided and not planned. What starts in April 2027 instead is the {Worker Burden Relief Payment|/guides/worker-relief-payment/}, paid every year to people in work according to their income (the law passed on 14 December 2026). This essay sets three approaches side by side: the 2020 Special Cash Payment (¥100,000 a person), the 2024 flat tax cut (¥40,000 a person) and the Worker Burden Relief Payment, comparing how each pays, what it costs, how long it takes and who is left out. It makes no recommendation, and every figure has a source."
           ],
           [
             "h",
@@ -24116,7 +24118,7 @@ module.exports = {
           ],
           [
             "t",
-            " | Special Cash Payment (2020) | Flat tax cut (2024) | Worker Burden Relief Payment (from FY2027, bill before the Diet)\nForm | Cash, once | Taken off income tax and residence tax, once; what cannot be taken off is paid in cash as an adjustment payment | Cash, once a year (based on the previous year’s income)\nPer person | ¥100,000 | ¥40,000 (¥30,000 income tax + ¥10,000 residence tax) for the taxpayer and each dependant | Up to about ¥25,000, plus about ¥5,000 per child under 16 (under consideration)\nWho | Everyone in the Basic Resident Register on 27 April 2020, foreign residents included | Resident taxpayers with total income of ¥18.05 million or less, and their dependants | 50% or more of workers, about 30 million people (under consideration)\nCost | ¥12.67 trillion paid (budget ¥12.88 trillion, of which ¥145.9 billion administration)[1][2] | Revenue loss estimated at about ¥3.28 trillion (income tax ¥2.30 trillion)[6] | FY2027-28: within the revenue from 1 point of consumption tax; about ¥600 billion a year in the October reference plan, about ¥2.7 trillion a year in the full scheme (both reported)[19][21]\nHow it arrives | Head of household applies, municipality pays into a bank account | Employer deducts it from salaries from June and settles it at the year-end adjustment; municipalities pay the adjustment payment | Municipality certifies and pays within 2 months; first payment in autumn 2027 (reported)"
+            " | Special Cash Payment (2020) | Flat tax cut (2024) | Worker Burden Relief Payment (from FY2027; law passed on 14 December 2026, figures from before that)\nForm | Cash, once | Taken off income tax and residence tax, once; what cannot be taken off is paid in cash as an adjustment payment | Cash, once a year (based on the previous year’s income)\nPer person | ¥100,000 | ¥40,000 (¥30,000 income tax + ¥10,000 residence tax) for the taxpayer and each dependant | Up to about ¥25,000, plus about ¥5,000 per child under 16 (under consideration)\nWho | Everyone in the Basic Resident Register on 27 April 2020, foreign residents included | Resident taxpayers with total income of ¥18.05 million or less, and their dependants | 50% or more of workers, about 30 million people (under consideration)\nCost | ¥12.67 trillion paid (budget ¥12.88 trillion, of which ¥145.9 billion administration)[1][2] | Revenue loss estimated at about ¥3.28 trillion (income tax ¥2.30 trillion)[6] | FY2027-28: within the revenue from 1 point of consumption tax; about ¥600 billion a year in the October reference plan, about ¥2.7 trillion a year in the full scheme (both reported)[19][21]\nHow it arrives | Head of household applies, municipality pays into a bank account | Employer deducts it from salaries from June and settles it at the year-end adjustment; municipalities pay the adjustment payment | Municipality certifies and pays within 2 months; first payment in autumn 2027 (reported)"
           ],
           [
             "h",
@@ -24156,7 +24158,7 @@ module.exports = {
           ],
           [
             "p",
-            "The Worker Burden Relief Payment would pay cash once a year, in line with income, to low and middle income people in work, for the two years from April 2027 in which the consumption tax on food is cut from 8% to 1%, within the revenue from 1 point of consumption tax. It is described as a bridge to the full scheme from FY2029.[10][13] Amounts and thresholds will be set by cabinet order after the law passes. Below, each figure is marked as in the bill, under consideration (the government’s answers in the Diet) or reported only."
+            "The Worker Burden Relief Payment would pay cash once a year, in line with income, to low and middle income people in work, for the two years from April 2027 in which the consumption tax on food is cut from 8% to 1%, within the revenue from 1 point of consumption tax. It is described as a bridge to the full scheme from FY2029.[10][13] Amounts and thresholds are formally set by cabinet order. (Note, 2 January 2027: the law passed on 14 December 2026. Finance Ministry papers of 25 December put the fiscal 2027 maximum at ¥27,000 and the number of people at about 34 million. The tables and calculations in this essay still use the earlier figures, about ¥25,000 and about 30 million.) Below, each figure is marked as in the bill, under consideration (the government’s answers in the Diet) or reported only."
           ],
           [
             "p",
@@ -24176,7 +24178,7 @@ module.exports = {
           ],
           [
             "p",
-            "Where the bill stands (4 December 2026): it passed the House of Representatives on 6 November and was referred to a special committee of the House of Councillors on 11 November. The upper house’s bill record shows no committee or plenary vote yet.[23] Over the censure motion against the education minister, the committee did not sit from 25 to 27 November, after about 12 hours of debate over four days. Debate resumed on 2 December, and on 4 December the ruling and opposition sides agreed to hold a committee session on 7 December with six hours of questions, three of them with Prime Minister Takaichi. No vote date has been set. The session ends on 12 December, and extending it is reported to be under discussion in the ruling camp.[24][25][26] The actual resumption on 2 December and the agreement of 4 December came after the last check of this site’s {guide to the payment|/guides/worker-relief-payment/} on 30 November."
+            "Where the bill stands (4 December 2026): it passed the House of Representatives on 6 November and was referred to a special committee of the House of Councillors on 11 November. The upper house’s bill record shows no committee or plenary vote yet.[23] Over the censure motion against the education minister, the committee did not sit from 25 to 27 November, after about 12 hours of debate over four days. Debate resumed on 2 December, and on 4 December the ruling and opposition sides agreed to hold a committee session on 7 December with six hours of questions, three of them with Prime Minister Takaichi. No vote date has been set. The session ends on 12 December, and extending it is reported to be under discussion in the ruling camp.[24][25][26] The actual resumption on 2 December and the agreement of 4 December came after the last check of this site’s {guide to the payment|/guides/worker-relief-payment/} on 30 November. (Note, 2 January 2027: the House of Councillors passed the bill on 14 December, making it law, and it was promulgated on 18 December.)"
           ],
           [
             "h",
@@ -24252,13 +24254,13 @@ module.exports = {
           ],
           [
             "p",
-            "The amounts of the relief payment, its income floor and ceiling, and the number of people it will reach are not yet decided. The ¥2.7 trillion a year and the maximum of ¥270,000 for the full scheme are press reports, not in any government document. Whether the bill passes in this session is not known. National totals for what was paid, and to how many people, through the adjustment and shortfall payments could not be found, nor national figures for what the tax cut cost employers and municipalities to administer. The effects of the 2020 payment and the 2024 tax cut on households and the economy were measured by different studies in different ways and cannot be compared on one scale. The per-person figures are averages over everyone, not what any recipient gets. The figures in this essay, with their sources and dates, are in {japan-payments-2026.json|/japan-payments-2026.json}."
+            "The amounts of the relief payment and its income floor and ceiling have not yet been formally set by cabinet order. The ¥2.7 trillion a year and the maximum of ¥270,000 for the full scheme are press reports, not in any government document. National totals for what was paid, and to how many people, through the adjustment and shortfall payments could not be found, nor national figures for what the tax cut cost employers and municipalities to administer. The effects of the 2020 payment and the 2024 tax cut on households and the economy were measured by different studies in different ways and cannot be compared on one scale. The per-person figures are averages over everyone, not what any recipient gets. The figures in this essay, with their sources and dates, are in {japan-payments-2026.json|/japan-payments-2026.json}."
           ]
         ],
         "zh": [
           [
             "p",
-            "“这次没有发给所有人的统一给付金吗？”从2026年秋天起，日本有不少人这样问。在本站的{日本国家给付金汇总|/guides/japan-benefits-2026/}中，发给全体国民的统一现金给付被列为“未定、无计划”。国会正在审议的，是按收入每年发给在职者的{就业者负担减轻支援金|/guides/worker-relief-payment/}。本文把三种做法并排比较：2020年的特别定额给付金（每人10万日元）、2024年的定额减税（每人4万日元）和就业者负担减轻支援金，看它们怎么发、花多少钱、多久到账、谁拿不到。本文不提出主张或建议，每个数字都注明出处。"
+            "“这次没有发给所有人的统一给付金吗？”从2026年秋天起，日本有不少人这样问。在本站的{日本国家给付金汇总|/guides/japan-benefits-2026/}中，发给全体国民的统一现金给付被列为“未定、无计划”。取而代之、从2027年4月开始的，是按收入每年发给在职者的{就业者负担减轻支援金|/guides/worker-relief-payment/}（法律于2026年12月14日成立）。本文把三种做法并排比较：2020年的特别定额给付金（每人10万日元）、2024年的定额减税（每人4万日元）和就业者负担减轻支援金，看它们怎么发、花多少钱、多久到账、谁拿不到。本文不提出主张或建议，每个数字都注明出处。"
           ],
           [
             "h",
@@ -24278,7 +24280,7 @@ module.exports = {
           ],
           [
             "t",
-            " | 特别定额给付金（2020年） | 定额减税（2024年） | 就业者负担减轻支援金（2027财年起，法案审议中）\n形式 | 现金，一次 | 从所得税和住民税中扣减一次；扣不完的部分以调整给付（现金）发放 | 现金，每年一次（按上一年收入）\n每人金额 | 10万日元 | 4万日元（所得税3万日元＋住民税1万日元），按本人和抚养亲属人数计 | 最多约25,000日元，16岁以下子女每人约5,000日元（研究中）\n对象 | 2020年4月27日登记在居民基本台账上的所有人（包括外国籍居民） | 合计所得1,805万日元以下的居民纳税人及其抚养亲属 | 在职者的50%以上，约3,000万人（研究中）\n费用 | 实际发放12.67万亿日元（预算12.88万亿日元，其中事务费1,458亿日元）[1][2] | 预计减收约3.284万亿日元（所得税2.302万亿日元）[6] | 2027—2028财年在消费税1个百分点税收范围内；10月参考方案每年约6,000亿日元，全面实施后每年约2.7万亿日元（均为报道）[19][21]\n发放方式 | 户主申请，市区町村汇款 | 雇主从6月起在工资中扣减，年终调整时结算；调整给付由市区町村发放 | 市区町村认定后2个月内汇款；首次发放为2027年秋（报道）"
+            " | 特别定额给付金（2020年） | 定额减税（2024年） | 就业者负担减轻支援金（2027财年起，法律于2026年12月14日成立，数字为成立前）\n形式 | 现金，一次 | 从所得税和住民税中扣减一次；扣不完的部分以调整给付（现金）发放 | 现金，每年一次（按上一年收入）\n每人金额 | 10万日元 | 4万日元（所得税3万日元＋住民税1万日元），按本人和抚养亲属人数计 | 最多约25,000日元，16岁以下子女每人约5,000日元（研究中）\n对象 | 2020年4月27日登记在居民基本台账上的所有人（包括外国籍居民） | 合计所得1,805万日元以下的居民纳税人及其抚养亲属 | 在职者的50%以上，约3,000万人（研究中）\n费用 | 实际发放12.67万亿日元（预算12.88万亿日元，其中事务费1,458亿日元）[1][2] | 预计减收约3.284万亿日元（所得税2.302万亿日元）[6] | 2027—2028财年在消费税1个百分点税收范围内；10月参考方案每年约6,000亿日元，全面实施后每年约2.7万亿日元（均为报道）[19][21]\n发放方式 | 户主申请，市区町村汇款 | 雇主从6月起在工资中扣减，年终调整时结算；调整给付由市区町村发放 | 市区町村认定后2个月内汇款；首次发放为2027年秋（报道）"
           ],
           [
             "h",
@@ -24318,7 +24320,7 @@ module.exports = {
           ],
           [
             "p",
-            "就业者负担减轻支援金是在2027年4月起两年内食品消费税从8%降到1%期间，在消费税1个百分点税收的范围内，按收入每年一次向中低收入在职者发放现金的制度，被定位为通向2029财年全面制度的“过渡”。[10][13] 金额和界线将在法律通过后由政令规定。下面把每个数字分为写在法案里的、政府在国会答辩中称正在研究的、以及只见于报道的三类。"
+            "就业者负担减轻支援金是在2027年4月起两年内食品消费税从8%降到1%期间，在消费税1个百分点税收的范围内，按收入每年一次向中低收入在职者发放现金的制度，被定位为通向2029财年全面制度的“过渡”。[10][13] 金额和界线由政令正式规定。（2027年1月2日补记：法律已于2026年12月14日成立。12月25日的财务省资料显示，2027财年最多2万7,000日元，对象约3,400万人。本文的表格和计算仍使用此前的“最多约25,000日元、约3,000万人”。）下面把每个数字分为写在法案里的、政府在国会答辩中称正在研究的、以及只见于报道的三类。"
           ],
           [
             "p",
@@ -24338,7 +24340,7 @@ module.exports = {
           ],
           [
             "p",
-            "法案进展（截至2026年12月4日）：法案于11月6日在众议院通过，11月11日交付参议院特别委员会。参议院的议案信息中尚无委员会或全体会议表决的记录。[23] 因围绕文部科学大臣问责决议案的对立，委员会11月25日至27日未开会，此前四天共审议约12小时。审议于12月2日恢复；12月4日朝野商定，12月7日召开委员会，质询6小时，其中3小时由高市首相出席。表决日期尚未确定。会期到12月12日结束，据报道执政阵营内出现了延长会期的意见。[24][25][26] 12月2日的实际恢复和12月4日的商定，都发生在本站{支援金指南|/guides/worker-relief-payment/}11月30日核对之后。"
+            "法案进展（截至2026年12月4日）：法案于11月6日在众议院通过，11月11日交付参议院特别委员会。参议院的议案信息中尚无委员会或全体会议表决的记录。[23] 因围绕文部科学大臣问责决议案的对立，委员会11月25日至27日未开会，此前四天共审议约12小时。审议于12月2日恢复；12月4日朝野商定，12月7日召开委员会，质询6小时，其中3小时由高市首相出席。表决日期尚未确定。会期到12月12日结束，据报道执政阵营内出现了延长会期的意见。[24][25][26] 12月2日的实际恢复和12月4日的商定，都发生在本站{支援金指南|/guides/worker-relief-payment/}11月30日核对之后。（2027年1月2日补记：法律于12月14日在参议院全体会议通过并成立，12月18日公布。）"
           ],
           [
             "h",
@@ -24414,13 +24416,13 @@ module.exports = {
           ],
           [
             "p",
-            "支援金的金额、收入下限和上限以及覆盖人数都尚未确定。全面实施后每年2.7万亿日元和最多27万日元来自报道，不在政府文件中。法案能否在本届会期内通过也未可知。未能找到调整给付和不足额给付在全国发了多少钱、发给多少人的总数，也没有找到定额减税给雇主和市区町村带来的事务成本的全国数字。2020年的10万日元和2024年的减税对家庭和经济的影响由不同研究以不同方法衡量，无法用同一把尺子比较。人均数字是除以全体人口的平均值，不是任何领取者实际拿到的金额。本文的数字及其出处和日期收录在{japan-payments-2026.json|/japan-payments-2026.json}。"
+            "支援金的金额、收入下限和上限尚未由政令正式确定。全面实施后每年2.7万亿日元和最多27万日元来自报道，不在政府文件中。未能找到调整给付和不足额给付在全国发了多少钱、发给多少人的总数，也没有找到定额减税给雇主和市区町村带来的事务成本的全国数字。2020年的10万日元和2024年的减税对家庭和经济的影响由不同研究以不同方法衡量，无法用同一把尺子比较。人均数字是除以全体人口的平均值，不是任何领取者实际拿到的金额。本文的数字及其出处和日期收录在{japan-payments-2026.json|/japan-payments-2026.json}。"
           ]
         ],
         "hi": [
           [
             "p",
-            "“क्या इस बार सबको मिलने वाला एक जैसा नकद भुगतान नहीं है?” 2026 की शरद से जापान में बहुत से लोग यह पूछ रहे हैं। इस साइट के {राष्ट्रीय भुगतानों के सारांश|/guides/japan-benefits-2026/} में सभी नागरिकों को एक जैसा नकद भुगतान “तय नहीं, योजना नहीं” के रूप में दर्ज है। संसद में इसकी जगह {कामगारों के बोझ में राहत का भुगतान|/guides/worker-relief-payment/} पर बहस हो रही है, जो काम करने वालों को उनकी आय के हिसाब से हर साल मिलेगा। यह निबंध तीन तरीक़ों को साथ रखता है: 2020 का विशेष नकद भुगतान (हर व्यक्ति को 1,00,000 येन), 2024 की एकमुश्त टैक्स कटौती (हर व्यक्ति 40,000 येन) और यह नया भुगतान; और देखता है कि हर एक कैसे दिया गया, कितना ख़र्च हुआ, कितना समय लगा और कौन छूट गया। इसमें कोई सिफ़ारिश नहीं है, और हर आंकड़े का स्रोत दिया गया है।"
+            "“क्या इस बार सबको मिलने वाला एक जैसा नकद भुगतान नहीं है?” 2026 की शरद से जापान में बहुत से लोग यह पूछ रहे हैं। इस साइट के {राष्ट्रीय भुगतानों के सारांश|/guides/japan-benefits-2026/} में सभी नागरिकों को एक जैसा नकद भुगतान “तय नहीं, योजना नहीं” के रूप में दर्ज है। इसकी जगह अप्रैल 2027 से {कामगारों के बोझ में राहत का भुगतान|/guides/worker-relief-payment/} शुरू होगा, जो काम करने वालों को उनकी आय के हिसाब से हर साल मिलेगा (क़ानून 14 दिसंबर 2026 को पारित हुआ)। यह निबंध तीन तरीक़ों को साथ रखता है: 2020 का विशेष नकद भुगतान (हर व्यक्ति को 1,00,000 येन), 2024 की एकमुश्त टैक्स कटौती (हर व्यक्ति 40,000 येन) और यह नया भुगतान; और देखता है कि हर एक कैसे दिया गया, कितना ख़र्च हुआ, कितना समय लगा और कौन छूट गया। इसमें कोई सिफ़ारिश नहीं है, और हर आंकड़े का स्रोत दिया गया है।"
           ],
           [
             "h",
@@ -24440,7 +24442,7 @@ module.exports = {
           ],
           [
             "t",
-            " | विशेष नकद भुगतान (2020) | एकमुश्त टैक्स कटौती (2024) | कामगार राहत भुगतान (वित्त वर्ष 2027 से, विधेयक संसद में)\nरूप | नकद, एक बार | आयकर और आवासीय कर से एक बार कटौती; जो न कट सके वह समायोजन भुगतान के रूप में नकद | नकद, साल में एक बार (पिछले साल की आय पर)\nप्रति व्यक्ति | 1,00,000 येन | 40,000 येन (30,000 आयकर + 10,000 आवासीय कर), करदाता और हर आश्रित के लिए | लगभग 25,000 येन तक, 16 साल से कम हर बच्चे पर लगभग 5,000 येन (विचाराधीन)\nकिसे | 27 अप्रैल 2020 को निवासी रजिस्टर में दर्ज सभी लोग, विदेशी निवासी भी | 18.05 मिलियन येन तक कुल आय वाले निवासी करदाता और उनके आश्रित | 50% या ज़्यादा कामगार, लगभग 3 करोड़ लोग (विचाराधीन)\nलागत | 12.67 ट्रिलियन येन दिए गए (बजट 12.88 ट्रिलियन येन, इसमें 145.9 अरब येन प्रशासन)[1][2] | अनुमानित राजस्व हानि लगभग 3.28 ट्रिलियन येन (आयकर 2.30 ट्रिलियन येन)[6] | वित्त वर्ष 2027-28: उपभोग कर के 1 अंक के राजस्व के भीतर; अक्टूबर की संदर्भ योजना में साल में लगभग 600 अरब येन, पूरी व्यवस्था में साल में लगभग 2.7 ट्रिलियन येन (दोनों रिपोर्ट)[19][21]\nकैसे पहुँचता है | परिवार का मुखिया आवेदन करता है, नगरपालिका बैंक खाते में भेजती है | नियोक्ता जून से वेतन में घटाता है और साल के अंत के समायोजन में हिसाब करता है; समायोजन भुगतान नगरपालिका देती है | नगरपालिका प्रमाणित करती है और 2 महीने में भुगतान करती है; पहला भुगतान 2027 की शरद में (रिपोर्ट)"
+            " | विशेष नकद भुगतान (2020) | एकमुश्त टैक्स कटौती (2024) | कामगार राहत भुगतान (वित्त वर्ष 2027 से; क़ानून 14 दिसंबर 2026 को पारित, आंकड़े उससे पहले के)\nरूप | नकद, एक बार | आयकर और आवासीय कर से एक बार कटौती; जो न कट सके वह समायोजन भुगतान के रूप में नकद | नकद, साल में एक बार (पिछले साल की आय पर)\nप्रति व्यक्ति | 1,00,000 येन | 40,000 येन (30,000 आयकर + 10,000 आवासीय कर), करदाता और हर आश्रित के लिए | लगभग 25,000 येन तक, 16 साल से कम हर बच्चे पर लगभग 5,000 येन (विचाराधीन)\nकिसे | 27 अप्रैल 2020 को निवासी रजिस्टर में दर्ज सभी लोग, विदेशी निवासी भी | 18.05 मिलियन येन तक कुल आय वाले निवासी करदाता और उनके आश्रित | 50% या ज़्यादा कामगार, लगभग 3 करोड़ लोग (विचाराधीन)\nलागत | 12.67 ट्रिलियन येन दिए गए (बजट 12.88 ट्रिलियन येन, इसमें 145.9 अरब येन प्रशासन)[1][2] | अनुमानित राजस्व हानि लगभग 3.28 ट्रिलियन येन (आयकर 2.30 ट्रिलियन येन)[6] | वित्त वर्ष 2027-28: उपभोग कर के 1 अंक के राजस्व के भीतर; अक्टूबर की संदर्भ योजना में साल में लगभग 600 अरब येन, पूरी व्यवस्था में साल में लगभग 2.7 ट्रिलियन येन (दोनों रिपोर्ट)[19][21]\nकैसे पहुँचता है | परिवार का मुखिया आवेदन करता है, नगरपालिका बैंक खाते में भेजती है | नियोक्ता जून से वेतन में घटाता है और साल के अंत के समायोजन में हिसाब करता है; समायोजन भुगतान नगरपालिका देती है | नगरपालिका प्रमाणित करती है और 2 महीने में भुगतान करती है; पहला भुगतान 2027 की शरद में (रिपोर्ट)"
           ],
           [
             "h",
@@ -24480,7 +24482,7 @@ module.exports = {
           ],
           [
             "p",
-            "कामगारों के बोझ में राहत का भुगतान, अप्रैल 2027 से उन दो सालों के लिए जब खाने पर उपभोग कर 8% से घटकर 1% होगा, उपभोग कर के 1 अंक के राजस्व के भीतर, कम और मध्यम आय वाले कामगारों को आय के हिसाब से साल में एक बार नकद देगा। इसे वित्त वर्ष 2029 की पूरी व्यवस्था तक का पुल बताया गया है।[10][13] रकम और सीमाएँ क़ानून पास होने के बाद सरकारी आदेश से तय होंगी। नीचे हर आंकड़े के साथ लिखा है कि वह विधेयक में है, विचाराधीन है (संसद में सरकार के जवाब) या सिर्फ़ रिपोर्ट हुआ है।"
+            "कामगारों के बोझ में राहत का भुगतान, अप्रैल 2027 से उन दो सालों के लिए जब खाने पर उपभोग कर 8% से घटकर 1% होगा, उपभोग कर के 1 अंक के राजस्व के भीतर, कम और मध्यम आय वाले कामगारों को आय के हिसाब से साल में एक बार नकद देगा। इसे वित्त वर्ष 2029 की पूरी व्यवस्था तक का पुल बताया गया है।[10][13] रकम और सीमाएँ औपचारिक रूप से सरकारी आदेश से तय होती हैं। (2 जनवरी 2027 की टिप्पणी: क़ानून 14 दिसंबर 2026 को पारित हुआ। 25 दिसंबर के वित्त मंत्रालय के दस्तावेज़ों में वित्त वर्ष 2027 की अधिकतम रकम 27,000 येन और लगभग 3.4 करोड़ लोग हैं। इस निबंध की तालिकाएँ और हिसाब पहले के आंकड़ों, लगभग 25,000 येन और लगभग 3 करोड़ लोग, पर ही हैं।) नीचे हर आंकड़े के साथ लिखा है कि वह विधेयक में है, विचाराधीन है (संसद में सरकार के जवाब) या सिर्फ़ रिपोर्ट हुआ है।"
           ],
           [
             "p",
@@ -24500,7 +24502,7 @@ module.exports = {
           ],
           [
             "p",
-            "विधेयक कहाँ है (4 दिसंबर 2026): 6 नवंबर को प्रतिनिधि सभा से पास हुआ और 11 नवंबर को पार्षद सभा की विशेष समिति को भेजा गया। पार्षद सभा के विधेयक रिकॉर्ड में अभी कोई समिति या पूर्ण सदन का मतदान नहीं है।[23] शिक्षा मंत्री के ख़िलाफ़ निंदा प्रस्ताव के विवाद के कारण समिति 25 से 27 नवंबर तक नहीं बैठी; उससे पहले चार दिनों में लगभग 12 घंटे बहस हुई थी। बहस 2 दिसंबर को फिर शुरू हुई, और 4 दिसंबर को सत्ता और विपक्ष ने 7 दिसंबर को समिति की बैठक पर सहमति दी, जिसमें 6 घंटे सवाल होंगे, उनमें 3 घंटे प्रधानमंत्री ताकाइची मौजूद रहेंगी। मतदान की तारीख़ तय नहीं है। सत्र 12 दिसंबर को ख़त्म होता है, और रिपोर्ट के अनुसार सत्तारूढ़ खेमे में सत्र बढ़ाने पर चर्चा है।[24][25][26] 2 दिसंबर को बहस का असल में फिर शुरू होना और 4 दिसंबर का समझौता इस साइट की {भुगतान वाली गाइड|/guides/worker-relief-payment/} की 30 नवंबर की आख़िरी जाँच के बाद हुए।"
+            "विधेयक कहाँ है (4 दिसंबर 2026): 6 नवंबर को प्रतिनिधि सभा से पास हुआ और 11 नवंबर को पार्षद सभा की विशेष समिति को भेजा गया। पार्षद सभा के विधेयक रिकॉर्ड में अभी कोई समिति या पूर्ण सदन का मतदान नहीं है।[23] शिक्षा मंत्री के ख़िलाफ़ निंदा प्रस्ताव के विवाद के कारण समिति 25 से 27 नवंबर तक नहीं बैठी; उससे पहले चार दिनों में लगभग 12 घंटे बहस हुई थी। बहस 2 दिसंबर को फिर शुरू हुई, और 4 दिसंबर को सत्ता और विपक्ष ने 7 दिसंबर को समिति की बैठक पर सहमति दी, जिसमें 6 घंटे सवाल होंगे, उनमें 3 घंटे प्रधानमंत्री ताकाइची मौजूद रहेंगी। मतदान की तारीख़ तय नहीं है। सत्र 12 दिसंबर को ख़त्म होता है, और रिपोर्ट के अनुसार सत्तारूढ़ खेमे में सत्र बढ़ाने पर चर्चा है।[24][25][26] 2 दिसंबर को बहस का असल में फिर शुरू होना और 4 दिसंबर का समझौता इस साइट की {भुगतान वाली गाइड|/guides/worker-relief-payment/} की 30 नवंबर की आख़िरी जाँच के बाद हुए। (2 जनवरी 2027 की टिप्पणी: पार्षद सभा ने 14 दिसंबर को विधेयक पास किया और यह क़ानून बना; 18 दिसंबर को इसे प्रख्यापित किया गया।)"
           ],
           [
             "h",
@@ -24576,13 +24578,13 @@ module.exports = {
           ],
           [
             "p",
-            "राहत भुगतान की रकम, उसकी निचली और ऊपरी आय सीमा, और वह कितने लोगों तक पहुँचेगा, यह अभी तय नहीं है। पूरी व्यवस्था के लिए साल के 2.7 ट्रिलियन येन और अधिकतम 2,70,000 येन अख़बारों की रिपोर्ट हैं, किसी सरकारी दस्तावेज़ में नहीं। विधेयक इस सत्र में पास होगा या नहीं, यह पता नहीं। समायोजन और कमी के भुगतानों में कुल कितना और कितने लोगों को दिया गया, इसके राष्ट्रीय आंकड़े नहीं मिले, और न ही यह कि टैक्स कटौती चलाने में नियोक्ताओं और नगरपालिकाओं का कितना ख़र्च हुआ। 2020 के भुगतान और 2024 की कटौती का घरों और अर्थव्यवस्था पर असर अलग-अलग अध्ययनों ने अलग-अलग तरीक़ों से मापा है, जिन्हें एक पैमाने पर नहीं रखा जा सकता। प्रति व्यक्ति आंकड़े सब पर बाँटा गया औसत हैं, किसी पाने वाले की असली रकम नहीं। इस निबंध के आंकड़े, स्रोत और तारीख़ के साथ, {japan-payments-2026.json|/japan-payments-2026.json} में हैं।"
+            "राहत भुगतान की रकम और उसकी निचली और ऊपरी आय सीमा अभी सरकारी आदेश से औपचारिक रूप से तय नहीं हुई है। पूरी व्यवस्था के लिए साल के 2.7 ट्रिलियन येन और अधिकतम 2,70,000 येन अख़बारों की रिपोर्ट हैं, किसी सरकारी दस्तावेज़ में नहीं। समायोजन और कमी के भुगतानों में कुल कितना और कितने लोगों को दिया गया, इसके राष्ट्रीय आंकड़े नहीं मिले, और न ही यह कि टैक्स कटौती चलाने में नियोक्ताओं और नगरपालिकाओं का कितना ख़र्च हुआ। 2020 के भुगतान और 2024 की कटौती का घरों और अर्थव्यवस्था पर असर अलग-अलग अध्ययनों ने अलग-अलग तरीक़ों से मापा है, जिन्हें एक पैमाने पर नहीं रखा जा सकता। प्रति व्यक्ति आंकड़े सब पर बाँटा गया औसत हैं, किसी पाने वाले की असली रकम नहीं। इस निबंध के आंकड़े, स्रोत और तारीख़ के साथ, {japan-payments-2026.json|/japan-payments-2026.json} में हैं।"
           ]
         ],
         "es": [
           [
             "p",
-            "«¿Esta vez no hay un pago en efectivo para todos?». Desde el otoño de 2026 mucha gente en Japón se lo pregunta. En el {resumen de ayudas nacionales|/guides/japan-benefits-2026/} de este sitio, un pago uniforme en efectivo para todos figura como no decidido y no previsto. Lo que debate la Dieta es otra cosa: el {Pago de Alivio de la Carga para Trabajadores|/guides/worker-relief-payment/}, que se pagaría cada año a quienes trabajan según sus ingresos. Este ensayo pone lado a lado tres enfoques: el Pago Especial en Efectivo de 2020 (100.000 ¥ por persona), la rebaja fiscal fija de 2024 (40.000 ¥ por persona) y el nuevo pago, y compara cómo paga cada uno, cuánto cuesta, cuánto tarda y a quién deja fuera. No hace recomendaciones, y cada cifra tiene su fuente."
+            "«¿Esta vez no hay un pago en efectivo para todos?». Desde el otoño de 2026 mucha gente en Japón se lo pregunta. En el {resumen de ayudas nacionales|/guides/japan-benefits-2026/} de este sitio, un pago uniforme en efectivo para todos figura como no decidido y no previsto. Lo que empieza en abril de 2027 es otra cosa: el {Pago de Alivio de la Carga para Trabajadores|/guides/worker-relief-payment/}, que se pagará cada año a quienes trabajan según sus ingresos (la ley se aprobó el 14 de diciembre de 2026). Este ensayo pone lado a lado tres enfoques: el Pago Especial en Efectivo de 2020 (100.000 ¥ por persona), la rebaja fiscal fija de 2024 (40.000 ¥ por persona) y el nuevo pago, y compara cómo paga cada uno, cuánto cuesta, cuánto tarda y a quién deja fuera. No hace recomendaciones, y cada cifra tiene su fuente."
           ],
           [
             "h",
@@ -24602,7 +24604,7 @@ module.exports = {
           ],
           [
             "t",
-            " | Pago Especial en Efectivo (2020) | Rebaja fiscal fija (2024) | Pago de Alivio para Trabajadores (desde el año fiscal 2027, proyecto de ley en la Dieta)\nForma | Efectivo, una vez | Se descuenta una vez del impuesto sobre la renta y del de residencia; lo que no se puede descontar se paga en efectivo como pago de ajuste | Efectivo, una vez al año (según los ingresos del año anterior)\nPor persona | 100.000 ¥ | 40.000 ¥ (30.000 ¥ de renta + 10.000 ¥ de residencia) por el contribuyente y por cada dependiente | Hasta unos 25.000 ¥, más unos 5.000 ¥ por hijo menor de 16 años (en estudio)\nQuién | Todas las personas inscritas en el registro de residentes el 27 de abril de 2020, también extranjeros | Contribuyentes residentes con ingresos totales de hasta 18,05 millones de ¥ y sus dependientes | El 50% o más de los trabajadores, unos 30 millones de personas (en estudio)\nCoste | 12,67 billones de ¥ pagados (presupuesto de 12,88 billones, de ellos 145.900 millones de administración)[1][2] | Pérdida de recaudación estimada en unos 3,28 billones de ¥ (2,30 billones en el impuesto sobre la renta)[6] | Años fiscales 2027-28: dentro de la recaudación de 1 punto del impuesto al consumo; unos 600.000 millones de ¥ al año en el plan de referencia de octubre y unos 2,7 billones al año en el sistema completo (ambos según la prensa)[19][21]\nCómo llega | El cabeza de familia lo solicita y el municipio lo ingresa en una cuenta | El empleador lo descuenta del salario desde junio y lo liquida en el ajuste de fin de año; el municipio paga el pago de ajuste | El municipio certifica y paga en 2 meses; primer pago en otoño de 2027 (según la prensa)"
+            " | Pago Especial en Efectivo (2020) | Rebaja fiscal fija (2024) | Pago de Alivio para Trabajadores (desde el año fiscal 2027; ley aprobada el 14 de diciembre de 2026, cifras anteriores)\nForma | Efectivo, una vez | Se descuenta una vez del impuesto sobre la renta y del de residencia; lo que no se puede descontar se paga en efectivo como pago de ajuste | Efectivo, una vez al año (según los ingresos del año anterior)\nPor persona | 100.000 ¥ | 40.000 ¥ (30.000 ¥ de renta + 10.000 ¥ de residencia) por el contribuyente y por cada dependiente | Hasta unos 25.000 ¥, más unos 5.000 ¥ por hijo menor de 16 años (en estudio)\nQuién | Todas las personas inscritas en el registro de residentes el 27 de abril de 2020, también extranjeros | Contribuyentes residentes con ingresos totales de hasta 18,05 millones de ¥ y sus dependientes | El 50% o más de los trabajadores, unos 30 millones de personas (en estudio)\nCoste | 12,67 billones de ¥ pagados (presupuesto de 12,88 billones, de ellos 145.900 millones de administración)[1][2] | Pérdida de recaudación estimada en unos 3,28 billones de ¥ (2,30 billones en el impuesto sobre la renta)[6] | Años fiscales 2027-28: dentro de la recaudación de 1 punto del impuesto al consumo; unos 600.000 millones de ¥ al año en el plan de referencia de octubre y unos 2,7 billones al año en el sistema completo (ambos según la prensa)[19][21]\nCómo llega | El cabeza de familia lo solicita y el municipio lo ingresa en una cuenta | El empleador lo descuenta del salario desde junio y lo liquida en el ajuste de fin de año; el municipio paga el pago de ajuste | El municipio certifica y paga en 2 meses; primer pago en otoño de 2027 (según la prensa)"
           ],
           [
             "h",
@@ -24642,7 +24644,7 @@ module.exports = {
           ],
           [
             "p",
-            "El Pago de Alivio de la Carga para Trabajadores pagaría en efectivo una vez al año, según los ingresos, a quienes trabajan con ingresos bajos y medios, durante los dos años desde abril de 2027 en que el impuesto al consumo sobre los alimentos baja del 8% al 1%, dentro de la recaudación de 1 punto de ese impuesto. Se presenta como un puente hacia el sistema completo del año fiscal 2029.[10][13] Las cuantías y los umbrales se fijarán por decreto una vez aprobada la ley. Abajo se indica si cada cifra figura en el proyecto de ley, está en estudio (respuestas del Gobierno en la Dieta) o solo la ha publicado la prensa."
+            "El Pago de Alivio de la Carga para Trabajadores pagaría en efectivo una vez al año, según los ingresos, a quienes trabajan con ingresos bajos y medios, durante los dos años desde abril de 2027 en que el impuesto al consumo sobre los alimentos baja del 8% al 1%, dentro de la recaudación de 1 punto de ese impuesto. Se presenta como un puente hacia el sistema completo del año fiscal 2029.[10][13] Las cuantías y los umbrales se fijan formalmente por decreto. (Nota del 2 de enero de 2027: la ley se aprobó el 14 de diciembre de 2026. Los documentos del Ministerio de Finanzas del 25 de diciembre dan un máximo de 27.000 ¥ en el año fiscal 2027 y unos 34 millones de personas. Las tablas y los cálculos de este ensayo siguen usando las cifras anteriores, unos 25.000 ¥ y unos 30 millones.) Abajo se indica si cada cifra figura en el proyecto de ley, está en estudio (respuestas del Gobierno en la Dieta) o solo la ha publicado la prensa."
           ],
           [
             "p",
@@ -24662,7 +24664,7 @@ module.exports = {
           ],
           [
             "p",
-            "Dónde está el proyecto (4 de diciembre de 2026): la cámara baja lo aprobó el 6 de noviembre y el 11 de noviembre pasó a una comisión especial de la Cámara de Consejeros, cuyo registro aún no muestra ninguna votación en comisión ni en el pleno.[23] Por la moción de censura contra el ministro de Educación, la comisión no se reunió del 25 al 27 de noviembre, tras unas 12 horas de debate en cuatro días. El debate se reanudó el 2 de diciembre, y el 4 de diciembre gobierno y oposición acordaron una sesión de la comisión el 7 de diciembre con 6 horas de preguntas, 3 de ellas con la primera ministra Takaichi. No hay fecha de votación. El periodo de sesiones termina el 12 de diciembre, y según la prensa en el bloque de gobierno se discute prorrogarlo.[24][25][26] La reanudación efectiva del 2 de diciembre y el acuerdo del 4 de diciembre son posteriores a la última comprobación de la {guía sobre el pago|/guides/worker-relief-payment/} de este sitio, el 30 de noviembre."
+            "Dónde está el proyecto (4 de diciembre de 2026): la cámara baja lo aprobó el 6 de noviembre y el 11 de noviembre pasó a una comisión especial de la Cámara de Consejeros, cuyo registro aún no muestra ninguna votación en comisión ni en el pleno.[23] Por la moción de censura contra el ministro de Educación, la comisión no se reunió del 25 al 27 de noviembre, tras unas 12 horas de debate en cuatro días. El debate se reanudó el 2 de diciembre, y el 4 de diciembre gobierno y oposición acordaron una sesión de la comisión el 7 de diciembre con 6 horas de preguntas, 3 de ellas con la primera ministra Takaichi. No hay fecha de votación. El periodo de sesiones termina el 12 de diciembre, y según la prensa en el bloque de gobierno se discute prorrogarlo.[24][25][26] La reanudación efectiva del 2 de diciembre y el acuerdo del 4 de diciembre son posteriores a la última comprobación de la {guía sobre el pago|/guides/worker-relief-payment/} de este sitio, el 30 de noviembre. (Nota del 2 de enero de 2027: la Cámara de Consejeros aprobó el proyecto el 14 de diciembre, con lo que es ley, y se promulgó el 18 de diciembre.)"
           ],
           [
             "h",
@@ -24738,13 +24740,13 @@ module.exports = {
           ],
           [
             "p",
-            "Las cuantías del Pago de Alivio, su mínimo y su máximo de ingresos y el número de personas a las que llegará aún no están decididos. Los 2,7 billones de ¥ al año y el máximo de 270.000 ¥ del sistema completo son informaciones de prensa, no figuran en ningún documento oficial. No se sabe si la ley se aprobará en este periodo de sesiones. No se encontraron totales nacionales de lo pagado, ni a cuántas personas, con los pagos de ajuste y por la diferencia, ni cifras nacionales de lo que costó a empleadores y municipios administrar la rebaja. Los efectos del pago de 2020 y de la rebaja de 2024 en los hogares y la economía los midieron estudios distintos con métodos distintos, y no pueden compararse con una misma vara. Las cifras por persona son medias sobre toda la población, no lo que cobra ningún perceptor. Las cifras de este ensayo, con sus fuentes y fechas, están en {japan-payments-2026.json|/japan-payments-2026.json}."
+            "Las cuantías del Pago de Alivio y su mínimo y su máximo de ingresos aún no se han fijado formalmente por decreto. Los 2,7 billones de ¥ al año y el máximo de 270.000 ¥ del sistema completo son informaciones de prensa, no figuran en ningún documento oficial. No se encontraron totales nacionales de lo pagado, ni a cuántas personas, con los pagos de ajuste y por la diferencia, ni cifras nacionales de lo que costó a empleadores y municipios administrar la rebaja. Los efectos del pago de 2020 y de la rebaja de 2024 en los hogares y la economía los midieron estudios distintos con métodos distintos, y no pueden compararse con una misma vara. Las cifras por persona son medias sobre toda la población, no lo que cobra ningún perceptor. Las cifras de este ensayo, con sus fuentes y fechas, están en {japan-payments-2026.json|/japan-payments-2026.json}."
           ]
         ],
         "de": [
           [
             "p",
-            "„Gibt es diesmal keine Barzahlung für alle?“ Seit dem Herbst 2026 fragen das viele Menschen in Japan. In der {Übersicht über staatliche Leistungen|/guides/japan-benefits-2026/} dieser Website steht eine einheitliche Barzahlung an alle als nicht beschlossen und nicht geplant. Das Parlament berät stattdessen über die {Entlastungszahlung für Erwerbstätige|/guides/worker-relief-payment/}, die Erwerbstätigen jedes Jahr nach ihrem Einkommen gezahlt würde. Dieser Essay stellt drei Ansätze nebeneinander: die Sonderzahlung von 2020 (100.000 ¥ pro Person), die pauschale Steuersenkung von 2024 (40.000 ¥ pro Person) und die neue Zahlung, und vergleicht, wie jede zahlt, was sie kostet, wie lange sie dauert und wer leer ausgeht. Er gibt keine Empfehlung, und jede Zahl ist belegt."
+            "„Gibt es diesmal keine Barzahlung für alle?“ Seit dem Herbst 2026 fragen das viele Menschen in Japan. In der {Übersicht über staatliche Leistungen|/guides/japan-benefits-2026/} dieser Website steht eine einheitliche Barzahlung an alle als nicht beschlossen und nicht geplant. Stattdessen startet im April 2027 die {Entlastungszahlung für Erwerbstätige|/guides/worker-relief-payment/}, die Erwerbstätigen jedes Jahr nach ihrem Einkommen gezahlt wird (das Gesetz wurde am 14. Dezember 2026 verabschiedet). Dieser Essay stellt drei Ansätze nebeneinander: die Sonderzahlung von 2020 (100.000 ¥ pro Person), die pauschale Steuersenkung von 2024 (40.000 ¥ pro Person) und die neue Zahlung, und vergleicht, wie jede zahlt, was sie kostet, wie lange sie dauert und wer leer ausgeht. Er gibt keine Empfehlung, und jede Zahl ist belegt."
           ],
           [
             "h",
@@ -24764,7 +24766,7 @@ module.exports = {
           ],
           [
             "t",
-            " | Sonderzahlung (2020) | Pauschale Steuersenkung (2024) | Entlastungszahlung für Erwerbstätige (ab Fiskaljahr 2027, Gesetzentwurf im Parlament)\nForm | Bargeld, einmal | Einmal von Einkommen- und Einwohnersteuer abgezogen; was nicht abgezogen werden kann, als Ausgleichszahlung in bar | Bargeld, einmal im Jahr (nach dem Einkommen des Vorjahres)\nPro Person | 100.000 ¥ | 40.000 ¥ (30.000 ¥ Einkommensteuer + 10.000 ¥ Einwohnersteuer) für Steuerzahler und jede unterhaltene Person | Bis etwa 25.000 ¥, dazu etwa 5.000 ¥ je Kind unter 16 (in Prüfung)\nWer | Alle am 27. April 2020 im Einwohnerregister Erfassten, auch Ausländer | Ansässige Steuerzahler mit Gesamteinkommen bis 18,05 Mio. ¥ und ihre Angehörigen | 50 % oder mehr der Erwerbstätigen, etwa 30 Millionen Menschen (in Prüfung)\nKosten | 12,67 Billionen ¥ ausgezahlt (Budget 12,88 Billionen, davon 145,9 Mrd. Verwaltung)[1][2] | Geschätzte Mindereinnahmen etwa 3,28 Billionen ¥ (Einkommensteuer 2,30 Billionen)[6] | Fiskaljahre 2027-28: im Rahmen der Einnahmen aus 1 Punkt Verbrauchsteuer; etwa 600 Mrd. ¥ im Jahr im Referenzplan vom Oktober, etwa 2,7 Billionen ¥ im Jahr im vollen System (beides Presseberichte)[19][21]\nWie es ankommt | Haushaltsvorstand beantragt, Gemeinde überweist | Arbeitgeber zieht es ab Juni vom Lohn ab und rechnet beim Jahresausgleich ab; die Ausgleichszahlung leistet die Gemeinde | Gemeinde stellt fest und zahlt binnen 2 Monaten; erste Zahlung im Herbst 2027 (Presseberichte)"
+            " | Sonderzahlung (2020) | Pauschale Steuersenkung (2024) | Entlastungszahlung für Erwerbstätige (ab Fiskaljahr 2027; Gesetz am 14. Dezember 2026 verabschiedet, Zahlen von davor)\nForm | Bargeld, einmal | Einmal von Einkommen- und Einwohnersteuer abgezogen; was nicht abgezogen werden kann, als Ausgleichszahlung in bar | Bargeld, einmal im Jahr (nach dem Einkommen des Vorjahres)\nPro Person | 100.000 ¥ | 40.000 ¥ (30.000 ¥ Einkommensteuer + 10.000 ¥ Einwohnersteuer) für Steuerzahler und jede unterhaltene Person | Bis etwa 25.000 ¥, dazu etwa 5.000 ¥ je Kind unter 16 (in Prüfung)\nWer | Alle am 27. April 2020 im Einwohnerregister Erfassten, auch Ausländer | Ansässige Steuerzahler mit Gesamteinkommen bis 18,05 Mio. ¥ und ihre Angehörigen | 50 % oder mehr der Erwerbstätigen, etwa 30 Millionen Menschen (in Prüfung)\nKosten | 12,67 Billionen ¥ ausgezahlt (Budget 12,88 Billionen, davon 145,9 Mrd. Verwaltung)[1][2] | Geschätzte Mindereinnahmen etwa 3,28 Billionen ¥ (Einkommensteuer 2,30 Billionen)[6] | Fiskaljahre 2027-28: im Rahmen der Einnahmen aus 1 Punkt Verbrauchsteuer; etwa 600 Mrd. ¥ im Jahr im Referenzplan vom Oktober, etwa 2,7 Billionen ¥ im Jahr im vollen System (beides Presseberichte)[19][21]\nWie es ankommt | Haushaltsvorstand beantragt, Gemeinde überweist | Arbeitgeber zieht es ab Juni vom Lohn ab und rechnet beim Jahresausgleich ab; die Ausgleichszahlung leistet die Gemeinde | Gemeinde stellt fest und zahlt binnen 2 Monaten; erste Zahlung im Herbst 2027 (Presseberichte)"
           ],
           [
             "h",
@@ -24804,7 +24806,7 @@ module.exports = {
           ],
           [
             "p",
-            "Die Entlastungszahlung für Erwerbstätige würde Erwerbstätigen mit niedrigem und mittlerem Einkommen einmal im Jahr nach ihrem Einkommen Bargeld zahlen, in den zwei Jahren ab April 2027, in denen die Verbrauchsteuer auf Lebensmittel von 8 % auf 1 % sinkt, im Rahmen der Einnahmen aus 1 Punkt Verbrauchsteuer. Sie gilt als Brücke zum vollen System ab dem Fiskaljahr 2029.[10][13] Beträge und Schwellen werden nach Verabschiedung des Gesetzes per Verordnung festgelegt. Unten steht bei jeder Zahl, ob sie im Gesetzentwurf steht, in Prüfung ist (Antworten der Regierung im Parlament) oder nur berichtet wurde."
+            "Die Entlastungszahlung für Erwerbstätige würde Erwerbstätigen mit niedrigem und mittlerem Einkommen einmal im Jahr nach ihrem Einkommen Bargeld zahlen, in den zwei Jahren ab April 2027, in denen die Verbrauchsteuer auf Lebensmittel von 8 % auf 1 % sinkt, im Rahmen der Einnahmen aus 1 Punkt Verbrauchsteuer. Sie gilt als Brücke zum vollen System ab dem Fiskaljahr 2029.[10][13] Beträge und Schwellen legt förmlich eine Verordnung fest. (Nachtrag vom 2. Januar 2027: Das Gesetz wurde am 14. Dezember 2026 verabschiedet. Unterlagen des Finanzministeriums vom 25. Dezember nennen für das Fiskaljahr 2027 höchstens 27.000 ¥ und etwa 34 Millionen Menschen. Die Tabellen und Rechnungen dieses Essays verwenden weiter die früheren Zahlen, etwa 25.000 ¥ und etwa 30 Millionen.) Unten steht bei jeder Zahl, ob sie im Gesetzentwurf steht, in Prüfung ist (Antworten der Regierung im Parlament) oder nur berichtet wurde."
           ],
           [
             "p",
@@ -24824,7 +24826,7 @@ module.exports = {
           ],
           [
             "p",
-            "Wo der Entwurf steht (4. Dezember 2026): Das Unterhaus verabschiedete ihn am 6. November, am 11. November ging er an einen Sonderausschuss des Oberhauses, dessen Aufzeichnung noch keine Abstimmung im Ausschuss oder im Plenum zeigt.[23] Wegen des Misstrauensantrags gegen den Bildungsminister tagte der Ausschuss vom 25. bis 27. November nicht, nach etwa 12 Stunden Beratung an vier Tagen. Die Beratung wurde am 2. Dezember fortgesetzt, und am 4. Dezember einigten sich Regierung und Opposition auf eine Ausschusssitzung am 7. Dezember mit 6 Stunden Fragen, 3 davon mit Premierministerin Takaichi. Ein Abstimmungstermin steht nicht fest. Die Sitzungsperiode endet am 12. Dezember; im Regierungslager wird Berichten zufolge eine Verlängerung erwogen.[24][25][26] Die tatsächliche Wiederaufnahme am 2. Dezember und die Einigung vom 4. Dezember liegen nach der letzten Prüfung des {Leitfadens zur Zahlung|/guides/worker-relief-payment/} dieser Website am 30. November."
+            "Wo der Entwurf steht (4. Dezember 2026): Das Unterhaus verabschiedete ihn am 6. November, am 11. November ging er an einen Sonderausschuss des Oberhauses, dessen Aufzeichnung noch keine Abstimmung im Ausschuss oder im Plenum zeigt.[23] Wegen des Misstrauensantrags gegen den Bildungsminister tagte der Ausschuss vom 25. bis 27. November nicht, nach etwa 12 Stunden Beratung an vier Tagen. Die Beratung wurde am 2. Dezember fortgesetzt, und am 4. Dezember einigten sich Regierung und Opposition auf eine Ausschusssitzung am 7. Dezember mit 6 Stunden Fragen, 3 davon mit Premierministerin Takaichi. Ein Abstimmungstermin steht nicht fest. Die Sitzungsperiode endet am 12. Dezember; im Regierungslager wird Berichten zufolge eine Verlängerung erwogen.[24][25][26] Die tatsächliche Wiederaufnahme am 2. Dezember und die Einigung vom 4. Dezember liegen nach der letzten Prüfung des {Leitfadens zur Zahlung|/guides/worker-relief-payment/} dieser Website am 30. November. (Nachtrag vom 2. Januar 2027: Das Oberhaus nahm den Entwurf am 14. Dezember an, damit ist er Gesetz; verkündet wurde es am 18. Dezember.)"
           ],
           [
             "h",
@@ -24900,13 +24902,13 @@ module.exports = {
           ],
           [
             "p",
-            "Die Beträge der Entlastungszahlung, ihre Einkommensunter- und -obergrenze und die Zahl der Empfänger sind noch nicht festgelegt. Die 2,7 Billionen ¥ im Jahr und der Höchstbetrag von 270.000 ¥ für das volle System sind Presseberichte und stehen in keinem Regierungsdokument. Ob das Gesetz in dieser Sitzungsperiode verabschiedet wird, ist offen. Landesweite Summen, wie viel über die Ausgleichs- und Nachzahlungen an wie viele Menschen ging, ließen sich nicht finden, ebenso wenig landesweite Zahlen dazu, was die Steuersenkung Arbeitgeber und Gemeinden an Verwaltung kostete. Die Wirkungen der Zahlung 2020 und der Steuersenkung 2024 auf Haushalte und Wirtschaft wurden von verschiedenen Studien mit verschiedenen Methoden gemessen und lassen sich nicht auf einer Skala vergleichen. Die Pro-Kopf-Zahlen sind Durchschnitte über alle, nicht das, was ein Empfänger bekommt. Die Zahlen dieses Essays stehen mit Quellen und Daten in {japan-payments-2026.json|/japan-payments-2026.json}."
+            "Die Beträge der Entlastungszahlung und ihre Einkommensunter- und -obergrenze sind noch nicht förmlich per Verordnung festgelegt. Die 2,7 Billionen ¥ im Jahr und der Höchstbetrag von 270.000 ¥ für das volle System sind Presseberichte und stehen in keinem Regierungsdokument. Landesweite Summen, wie viel über die Ausgleichs- und Nachzahlungen an wie viele Menschen ging, ließen sich nicht finden, ebenso wenig landesweite Zahlen dazu, was die Steuersenkung Arbeitgeber und Gemeinden an Verwaltung kostete. Die Wirkungen der Zahlung 2020 und der Steuersenkung 2024 auf Haushalte und Wirtschaft wurden von verschiedenen Studien mit verschiedenen Methoden gemessen und lassen sich nicht auf einer Skala vergleichen. Die Pro-Kopf-Zahlen sind Durchschnitte über alle, nicht das, was ein Empfänger bekommt. Die Zahlen dieses Essays stehen mit Quellen und Daten in {japan-payments-2026.json|/japan-payments-2026.json}."
           ]
         ],
         "ar": [
           [
             "p",
-            "«أليست هناك هذه المرة دفعة نقدية للجميع؟» منذ خريف 2026 يطرح كثيرون في اليابان هذا السؤال. وفي {ملخص الإعانات الوطنية|/guides/japan-benefits-2026/} على هذا الموقع، تُدرج الدفعة النقدية الموحدة للجميع على أنها غير مقررة وغير مخطط لها. أما ما يناقشه البرلمان فهو {دفعة تخفيف العبء عن العاملين|/guides/worker-relief-payment/}، التي تُدفع كل عام للعاملين بحسب دخلهم. يضع هذا المقال ثلاث طرق جنبًا إلى جنب: الدفعة النقدية الخاصة لعام 2020 (100,000 ين للفرد)، والخفض الضريبي الثابت لعام 2024 (40,000 ين للفرد)، والدفعة الجديدة، ويقارن كيف تُدفع كل منها، وكم تكلّف، وكم تستغرق، ومن يُستبعد منها. لا يقدّم المقال توصيات، ولكل رقم مصدره."
+            "«أليست هناك هذه المرة دفعة نقدية للجميع؟» منذ خريف 2026 يطرح كثيرون في اليابان هذا السؤال. وفي {ملخص الإعانات الوطنية|/guides/japan-benefits-2026/} على هذا الموقع، تُدرج الدفعة النقدية الموحدة للجميع على أنها غير مقررة وغير مخطط لها. أما ما يبدأ في أبريل 2027 فهو {دفعة تخفيف العبء عن العاملين|/guides/worker-relief-payment/}، التي تُدفع كل عام للعاملين بحسب دخلهم (أُقرّ القانون في 14 ديسمبر 2026). يضع هذا المقال ثلاث طرق جنبًا إلى جنب: الدفعة النقدية الخاصة لعام 2020 (100,000 ين للفرد)، والخفض الضريبي الثابت لعام 2024 (40,000 ين للفرد)، والدفعة الجديدة، ويقارن كيف تُدفع كل منها، وكم تكلّف، وكم تستغرق، ومن يُستبعد منها. لا يقدّم المقال توصيات، ولكل رقم مصدره."
           ],
           [
             "h",
@@ -24926,7 +24928,7 @@ module.exports = {
           ],
           [
             "t",
-            " | الدفعة النقدية الخاصة (2020) | الخفض الضريبي الثابت (2024) | دفعة تخفيف العبء عن العاملين (من السنة المالية 2027، مشروع قانون أمام البرلمان)\nالشكل | نقدًا، مرة واحدة | يُخصم مرة واحدة من ضريبة الدخل وضريبة الإقامة، وما لا يمكن خصمه يُدفع نقدًا دفعةَ تسوية | نقدًا، مرة في السنة (بحسب دخل السنة السابقة)\nللفرد | 100,000 ين | 40,000 ين (30,000 ضريبة دخل + 10,000 ضريبة إقامة) عن دافع الضريبة وكل معال | حتى نحو 25,000 ين، ونحو 5,000 ين عن كل طفل دون 16 عامًا (قيد الدراسة)\nمن | كل المسجلين في سجل السكان في 27 أبريل 2020، ومنهم الأجانب | دافعو الضرائب المقيمون بدخل إجمالي حتى 18.05 مليون ين ومعالوهم | ⁦50%⁩ أو أكثر من العاملين، نحو 30 مليون شخص (قيد الدراسة)\nالكلفة | دُفع 12.67 تريليون ين (الميزانية 12.88 تريليون، منها 145.9 مليار للإدارة)[1][2] | خسارة إيرادات تقديرية بنحو 3.28 تريليون ين (2.30 تريليون في ضريبة الدخل)[6] | السنتان الماليتان 2027 و2028: في حدود إيرادات نقطة واحدة من ضريبة الاستهلاك؛ نحو 600 مليار ين سنويًا في الخطة المرجعية لأكتوبر، ونحو 2.7 تريليون ين سنويًا في النظام الكامل (كلاهما بحسب الصحافة)[19][21]\nكيف تصل | يتقدم رب الأسرة بالطلب وتحوّل البلدية المبلغ إلى حساب | يخصمها صاحب العمل من الرواتب منذ يونيو ويسوّيها في التسوية السنوية، وتدفع البلدية دفعة التسوية | تعتمد البلدية الاستحقاق وتدفع خلال شهرين؛ أول دفعة في خريف 2027 (بحسب الصحافة)"
+            " | الدفعة النقدية الخاصة (2020) | الخفض الضريبي الثابت (2024) | دفعة تخفيف العبء عن العاملين (من السنة المالية 2027؛ أُقرّ القانون في 14 ديسمبر 2026، والأرقام سابقة لذلك)\nالشكل | نقدًا، مرة واحدة | يُخصم مرة واحدة من ضريبة الدخل وضريبة الإقامة، وما لا يمكن خصمه يُدفع نقدًا دفعةَ تسوية | نقدًا، مرة في السنة (بحسب دخل السنة السابقة)\nللفرد | 100,000 ين | 40,000 ين (30,000 ضريبة دخل + 10,000 ضريبة إقامة) عن دافع الضريبة وكل معال | حتى نحو 25,000 ين، ونحو 5,000 ين عن كل طفل دون 16 عامًا (قيد الدراسة)\nمن | كل المسجلين في سجل السكان في 27 أبريل 2020، ومنهم الأجانب | دافعو الضرائب المقيمون بدخل إجمالي حتى 18.05 مليون ين ومعالوهم | ⁦50%⁩ أو أكثر من العاملين، نحو 30 مليون شخص (قيد الدراسة)\nالكلفة | دُفع 12.67 تريليون ين (الميزانية 12.88 تريليون، منها 145.9 مليار للإدارة)[1][2] | خسارة إيرادات تقديرية بنحو 3.28 تريليون ين (2.30 تريليون في ضريبة الدخل)[6] | السنتان الماليتان 2027 و2028: في حدود إيرادات نقطة واحدة من ضريبة الاستهلاك؛ نحو 600 مليار ين سنويًا في الخطة المرجعية لأكتوبر، ونحو 2.7 تريليون ين سنويًا في النظام الكامل (كلاهما بحسب الصحافة)[19][21]\nكيف تصل | يتقدم رب الأسرة بالطلب وتحوّل البلدية المبلغ إلى حساب | يخصمها صاحب العمل من الرواتب منذ يونيو ويسوّيها في التسوية السنوية، وتدفع البلدية دفعة التسوية | تعتمد البلدية الاستحقاق وتدفع خلال شهرين؛ أول دفعة في خريف 2027 (بحسب الصحافة)"
           ],
           [
             "h",
@@ -24966,7 +24968,7 @@ module.exports = {
           ],
           [
             "p",
-            "ستدفع دفعة تخفيف العبء عن العاملين نقدًا مرة في السنة، بحسب الدخل، للعاملين من ذوي الدخل المنخفض والمتوسط، خلال العامين اللذين تنخفض فيهما ضريبة الاستهلاك على الأغذية من ⁦8%⁩ إلى ⁦1%⁩ ابتداءً من أبريل 2027، في حدود إيرادات نقطة واحدة من ضريبة الاستهلاك. وتوصف بأنها جسر إلى النظام الكامل في السنة المالية 2029.[10][13] وتُحدَّد المبالغ والعتبات بمرسوم بعد إقرار القانون. وفيما يلي يُذكر عن كل رقم هل هو في مشروع القانون، أم قيد الدراسة (أجوبة الحكومة في البرلمان)، أم منشور في الصحافة فقط."
+            "ستدفع دفعة تخفيف العبء عن العاملين نقدًا مرة في السنة، بحسب الدخل، للعاملين من ذوي الدخل المنخفض والمتوسط، خلال العامين اللذين تنخفض فيهما ضريبة الاستهلاك على الأغذية من ⁦8%⁩ إلى ⁦1%⁩ ابتداءً من أبريل 2027، في حدود إيرادات نقطة واحدة من ضريبة الاستهلاك. وتوصف بأنها جسر إلى النظام الكامل في السنة المالية 2029.[10][13] وتُحدَّد المبالغ والعتبات رسميًا بمرسوم. (ملاحظة في 2 يناير 2027: أُقرّ القانون في 14 ديسمبر 2026. وتذكر وثائق وزارة المالية المؤرخة 25 ديسمبر حدًا أقصى قدره 27,000 ين للسنة المالية 2027 ونحو 34 مليون شخص. ولا تزال جداول هذا المقال وحساباته تستخدم الأرقام السابقة، أي نحو 25,000 ين ونحو 30 مليون شخص.) وفيما يلي يُذكر عن كل رقم هل هو في مشروع القانون، أم قيد الدراسة (أجوبة الحكومة في البرلمان)، أم منشور في الصحافة فقط."
           ],
           [
             "p",
@@ -24986,7 +24988,7 @@ module.exports = {
           ],
           [
             "p",
-            "أين يقف مشروع القانون (4 ديسمبر 2026): أقرّه مجلس النواب في 6 نوفمبر، وأُحيل في 11 نوفمبر إلى لجنة خاصة في مجلس المستشارين، ولا يُظهر سجلّه بعدُ أي تصويت في اللجنة أو في الجلسة العامة.[23] وبسبب اقتراح اللوم ضد وزير التعليم لم تنعقد اللجنة من 25 إلى 27 نوفمبر، بعد نحو 12 ساعة من النقاش على مدى أربعة أيام. واستُؤنف النقاش في 2 ديسمبر، وفي 4 ديسمبر اتفق الحكم والمعارضة على جلسة للجنة في 7 ديسمبر فيها 6 ساعات من الأسئلة، 3 منها بحضور رئيسة الوزراء تاكاييتشي. ولم يُحدد موعد للتصويت. تنتهي الدورة في 12 ديسمبر، وتفيد التقارير بأن تمديدها مطروح للنقاش داخل معسكر الحكم.[24][25][26] واستئناف النقاش فعليًا في 2 ديسمبر واتفاق 4 ديسمبر لاحقان لآخر مراجعة لـ{دليل الدفعة|/guides/worker-relief-payment/} على هذا الموقع في 30 نوفمبر."
+            "أين يقف مشروع القانون (4 ديسمبر 2026): أقرّه مجلس النواب في 6 نوفمبر، وأُحيل في 11 نوفمبر إلى لجنة خاصة في مجلس المستشارين، ولا يُظهر سجلّه بعدُ أي تصويت في اللجنة أو في الجلسة العامة.[23] وبسبب اقتراح اللوم ضد وزير التعليم لم تنعقد اللجنة من 25 إلى 27 نوفمبر، بعد نحو 12 ساعة من النقاش على مدى أربعة أيام. واستُؤنف النقاش في 2 ديسمبر، وفي 4 ديسمبر اتفق الحكم والمعارضة على جلسة للجنة في 7 ديسمبر فيها 6 ساعات من الأسئلة، 3 منها بحضور رئيسة الوزراء تاكاييتشي. ولم يُحدد موعد للتصويت. تنتهي الدورة في 12 ديسمبر، وتفيد التقارير بأن تمديدها مطروح للنقاش داخل معسكر الحكم.[24][25][26] واستئناف النقاش فعليًا في 2 ديسمبر واتفاق 4 ديسمبر لاحقان لآخر مراجعة لـ{دليل الدفعة|/guides/worker-relief-payment/} على هذا الموقع في 30 نوفمبر. (ملاحظة في 2 يناير 2027: أقرّ مجلس المستشارين المشروع في 14 ديسمبر فأصبح قانونًا، وصدر رسميًا في 18 ديسمبر.)"
           ],
           [
             "h",
@@ -25062,7 +25064,7 @@ module.exports = {
           ],
           [
             "p",
-            "مبالغ دفعة تخفيف العبء، وحدّاها الأدنى والأعلى للدخل، وعدد من ستصلهم لم تُحدَّد بعد. ومبلغ 2.7 تريليون ين سنويًا والحد الأقصى البالغ 270,000 ين للنظام الكامل تقارير صحفية لا ترد في أي وثيقة حكومية. ولا يُعرف هل سيُقرّ القانون في هذه الدورة. ولم يُعثر على مجاميع وطنية لما دُفع، ولعدد من دُفع لهم، عبر دفعتي التسوية والنقص، ولا على أرقام وطنية لكلفة إدارة الخفض على أصحاب العمل والبلديات. وآثار دفعة 2020 وخفض 2024 على الأسر والاقتصاد قاستها دراسات مختلفة بطرق مختلفة، ولا يمكن مقارنتها بمقياس واحد. والأرقام للفرد متوسطات على الجميع، لا ما يتلقاه أي مستفيد. والأرقام الواردة في هذا المقال، مع مصادرها وتواريخها، في {⁦japan-payments-2026.json⁩|/japan-payments-2026.json}."
+            "مبالغ دفعة تخفيف العبء وحدّاها الأدنى والأعلى للدخل لم تُحدَّد رسميًا بمرسوم بعد. ومبلغ 2.7 تريليون ين سنويًا والحد الأقصى البالغ 270,000 ين للنظام الكامل تقارير صحفية لا ترد في أي وثيقة حكومية. ولم يُعثر على مجاميع وطنية لما دُفع، ولعدد من دُفع لهم، عبر دفعتي التسوية والنقص، ولا على أرقام وطنية لكلفة إدارة الخفض على أصحاب العمل والبلديات. وآثار دفعة 2020 وخفض 2024 على الأسر والاقتصاد قاستها دراسات مختلفة بطرق مختلفة، ولا يمكن مقارنتها بمقياس واحد. والأرقام للفرد متوسطات على الجميع، لا ما يتلقاه أي مستفيد. والأرقام الواردة في هذا المقال، مع مصادرها وتواريخها، في {⁦japan-payments-2026.json⁩|/japan-payments-2026.json}."
           ]
         ]
       },
@@ -43523,7 +43525,7 @@ module.exports = {
     {
       "id": "refundable-tax-credit-vs-basic-income",
       "date": "2026-11-06",
-      "updated": "2026-11-20",
+      "updated": "2027-01-02",
       "related": [
         "support-payment-100000-yen-vs-basic-income",
         "japan-uniform-payment-vs-targeted",
@@ -43597,7 +43599,7 @@ module.exports = {
           ],
           [
             "p",
-            "法案は11月6日、自民党と日本維新の会などの賛成多数で衆院を通過し、野党はすべて反対しました。[5] 参院では11月11日に特別委員会に付託され、11月20日の時点で採決の日程は決まっていません。参院では与党が過半数に届いておらず、12月12日までの会期中に成立するかはまだ分かりません。[5][18]"
+            "法案は11月6日、自民党と日本維新の会などの賛成多数で衆院を通過し、野党はすべて反対しました。[5] 参院では11月11日に特別委員会に付託され、11月20日の時点で採決の日程は決まっていません。参院では与党が過半数に届いておらず、12月12日までの会期中に成立するかはまだ分かりません。[5][18]（2027年1月2日追記：その後、法律は12月14日に参議院本会議で可決、成立し、12月18日に公布されました。12月25日の財務省の資料では、2027年度の最大額は1人2万7,000円です。）"
           ],
           [
             "o",
@@ -43811,7 +43813,7 @@ module.exports = {
           ],
           [
             "p",
-            "The bill passed the lower house on 6 November with the votes of the Liberal Democratic Party, the Japan Innovation Party and others; every opposition party voted against.[5] In the upper house it was referred to a special committee on 11 November, and as of 20 November no vote had been scheduled. The ruling parties lack a majority there, so it is not yet clear whether the bill will become law before the session ends on 12 December.[5][18]"
+            "The bill passed the lower house on 6 November with the votes of the Liberal Democratic Party, the Japan Innovation Party and others; every opposition party voted against.[5] In the upper house it was referred to a special committee on 11 November, and as of 20 November no vote had been scheduled. The ruling parties lack a majority there, so it is not yet clear whether the bill will become law before the session ends on 12 December.[5][18] (Note, 2 January 2027: the upper house passed the bill on 14 December, making it law, and it was promulgated on 18 December. Finance Ministry papers of 25 December put the fiscal 2027 maximum at ¥27,000 per person.)"
           ],
           [
             "o",
@@ -44025,7 +44027,7 @@ module.exports = {
           ],
           [
             "p",
-            "法案于 11 月 6 日在自民党、日本维新会等的多数赞成下通过众议院，所有在野党都投了反对票。[5] 参议院于 11 月 11 日将法案交付特别委员会，截至 11 月 20 日，表决日程尚未确定。执政党在参议院未过半数，能否在 12 月 12 日会期结束前成立，目前还不清楚。[5][18]"
+            "法案于 11 月 6 日在自民党、日本维新会等的多数赞成下通过众议院，所有在野党都投了反对票。[5] 参议院于 11 月 11 日将法案交付特别委员会，截至 11 月 20 日，表决日程尚未确定。执政党在参议院未过半数，能否在 12 月 12 日会期结束前成立，目前还不清楚。[5][18]（2027年1月2日补记：此后法律于12月14日在参议院全体会议通过并成立，12月18日公布。12月25日的财务省资料显示，2027财年每人最多2万7,000日元。）"
           ],
           [
             "o",
@@ -44239,7 +44241,7 @@ module.exports = {
           ],
           [
             "p",
-            "विधेयक 6 नवंबर को लिबरल डेमोक्रेटिक पार्टी, जापान इनोवेशन पार्टी और कुछ अन्य के वोटों से निचले सदन से पास हुआ; सभी विपक्षी दलों ने इसके ख़िलाफ़ वोट दिया।[5] उच्च सदन में इसे 11 नवंबर को एक विशेष समिति को भेजा गया, और 20 नवंबर तक कोई मतदान तय नहीं हुआ था। वहाँ सत्ताधारी दलों के पास बहुमत नहीं है, इसलिए अभी साफ़ नहीं कि यह 12 दिसंबर को सत्र ख़त्म होने से पहले क़ानून बनेगा या नहीं।[5][18]"
+            "विधेयक 6 नवंबर को लिबरल डेमोक्रेटिक पार्टी, जापान इनोवेशन पार्टी और कुछ अन्य के वोटों से निचले सदन से पास हुआ; सभी विपक्षी दलों ने इसके ख़िलाफ़ वोट दिया।[5] उच्च सदन में इसे 11 नवंबर को एक विशेष समिति को भेजा गया, और 20 नवंबर तक कोई मतदान तय नहीं हुआ था। वहाँ सत्ताधारी दलों के पास बहुमत नहीं है, इसलिए अभी साफ़ नहीं कि यह 12 दिसंबर को सत्र ख़त्म होने से पहले क़ानून बनेगा या नहीं।[5][18] (2 जनवरी 2027 की टिप्पणी: उच्च सदन ने 14 दिसंबर को विधेयक पास किया और यह क़ानून बना; 18 दिसंबर को इसे प्रख्यापित किया गया। 25 दिसंबर के वित्त मंत्रालय के दस्तावेज़ों में वित्त वर्ष 2027 की अधिकतम रक़म 27,000 येन प्रति व्यक्ति है।)"
           ],
           [
             "o",
@@ -44453,7 +44455,7 @@ module.exports = {
           ],
           [
             "p",
-            "El proyecto pasó la cámara baja el 6 de noviembre con los votos del Partido Liberal Democrático, el Partido de la Innovación de Japón y otros; todos los partidos de la oposición votaron en contra.[5] En la cámara alta se remitió a una comisión especial el 11 de noviembre, y a 20 de noviembre no había fecha para la votación. Allí los partidos del Gobierno no tienen mayoría, así que aún no está claro si será ley antes de que termine el periodo de sesiones, el 12 de diciembre.[5][18]"
+            "El proyecto pasó la cámara baja el 6 de noviembre con los votos del Partido Liberal Democrático, el Partido de la Innovación de Japón y otros; todos los partidos de la oposición votaron en contra.[5] En la cámara alta se remitió a una comisión especial el 11 de noviembre, y a 20 de noviembre no había fecha para la votación. Allí los partidos del Gobierno no tienen mayoría, así que aún no está claro si será ley antes de que termine el periodo de sesiones, el 12 de diciembre.[5][18] (Nota del 2 de enero de 2027: la cámara alta aprobó el proyecto el 14 de diciembre, con lo que es ley, y se promulgó el 18 de diciembre. Los documentos del Ministerio de Finanzas del 25 de diciembre dan un máximo de 27.000 yenes por persona en el año fiscal 2027.)"
           ],
           [
             "o",
@@ -44667,7 +44669,7 @@ module.exports = {
           ],
           [
             "p",
-            "Der Entwurf passierte am 6. November mit den Stimmen der Liberaldemokratischen Partei, der Japanischen Innovationspartei und weiterer Abgeordneter das Unterhaus; alle Oppositionsparteien stimmten dagegen.[5] Im Oberhaus wurde er am 11. November an einen Sonderausschuss überwiesen, und Stand 20. November war keine Abstimmung angesetzt. Dort fehlt den Regierungsparteien die Mehrheit. Ob der Entwurf vor dem Sitzungsende am 12. Dezember Gesetz wird, ist noch offen.[5][18]"
+            "Der Entwurf passierte am 6. November mit den Stimmen der Liberaldemokratischen Partei, der Japanischen Innovationspartei und weiterer Abgeordneter das Unterhaus; alle Oppositionsparteien stimmten dagegen.[5] Im Oberhaus wurde er am 11. November an einen Sonderausschuss überwiesen, und Stand 20. November war keine Abstimmung angesetzt. Dort fehlt den Regierungsparteien die Mehrheit. Ob der Entwurf vor dem Sitzungsende am 12. Dezember Gesetz wird, ist noch offen.[5][18] (Nachtrag vom 2. Januar 2027: Das Oberhaus nahm den Entwurf am 14. Dezember an, damit ist er Gesetz; verkündet wurde es am 18. Dezember. Unterlagen des Finanzministeriums vom 25. Dezember nennen für das Fiskaljahr 2027 höchstens 27.000 Yen pro Person.)"
           ],
           [
             "o",
@@ -44881,7 +44883,7 @@ module.exports = {
           ],
           [
             "p",
-            "أُقرّ مشروع القانون في مجلس النواب في 6 نوفمبر بأصوات الحزب الليبرالي الديمقراطي وحزب الابتكار الياباني وآخرين، وصوّتت كل أحزاب المعارضة ضده.[5] وفي مجلس المستشارين أُحيل إلى لجنة خاصة في 11 نوفمبر، وحتى 20 نوفمبر لم يُحدَّد موعد للتصويت. ولا تملك أحزاب الحكم أغلبية هناك، ولذلك لم يتضح بعد هل سيصبح قانونًا قبل انتهاء الدورة في 12 ديسمبر.[5][18]"
+            "أُقرّ مشروع القانون في مجلس النواب في 6 نوفمبر بأصوات الحزب الليبرالي الديمقراطي وحزب الابتكار الياباني وآخرين، وصوّتت كل أحزاب المعارضة ضده.[5] وفي مجلس المستشارين أُحيل إلى لجنة خاصة في 11 نوفمبر، وحتى 20 نوفمبر لم يُحدَّد موعد للتصويت. ولا تملك أحزاب الحكم أغلبية هناك، ولذلك لم يتضح بعد هل سيصبح قانونًا قبل انتهاء الدورة في 12 ديسمبر.[5][18] (ملاحظة في 2 يناير 2027: أقرّ مجلس المستشارين المشروع في 14 ديسمبر فأصبح قانونًا، وصدر رسميًا في 18 ديسمبر. وتذكر وثائق وزارة المالية المؤرخة 25 ديسمبر حدًا أقصى قدره 27,000 ين للفرد في السنة المالية 2027.)"
           ],
           [
             "o",
@@ -62644,6 +62646,16 @@ module.exports = {
     "log": [
       {
         "date": "2027-01-02",
+        "ja": "自営業の人の条件（事業所得などが20万円超、合計所得が340万円以下）、税と社会保険料の負担の条件（年金を引いて1万円超）、社会保険料が13万円を超える人の加算を、公式サイトの数字で書き直しました。計算機に「扶養されている配偶者」を足し、対象外として計算するようにしました。子どもを数える日、白色申告の事業専従者、2029年度の2回払い、コールセンターの自動音声の時間も足しました",
+        "en": "Rewritten with the official site’s figures: the conditions for the self-employed (business income above ¥200,000, total income of ¥3.4 million or less), the condition on taxes and premiums (more than ¥10,000 after subtracting any pension) and the top-up for people with more than ¥130,000 of premiums. The calculator now has an entry for dependent spouses, who are not eligible. Added the date on which children are counted, family members working in a business without a blue return, the two payments in fiscal 2029 and the hours of the recorded answers",
+        "zh": "按官方网站的数字重写了自营业者的条件（经营所得等超过20万日元、合计所得不超过340万日元）、税和社会保险费负担的条件（减去养老金后超过1万日元），以及社会保险费超过13万日元者的加算。计算器新增“受扶养的配偶”，按不符合条件计算。另外加入了计算孩子人数的日期、白色申报事业中的家属、2029财年分两次发放，以及自动语音的时间",
+        "hi": "आधिकारिक साइट के आँकड़ों से दोबारा लिखा: स्वरोज़गार की शर्तें (कारोबारी आय 200,000 येन से ज़्यादा, कुल आय 3.4 मिलियन येन या कम), कर और प्रीमियम की शर्त (पेंशन घटाकर 10,000 येन से ज़्यादा), और 130,000 येन से ज़्यादा प्रीमियम देने वालों का अतिरिक्त जोड़। कैलकुलेटर में आश्रित जीवनसाथी का विकल्प जोड़ा, जो पात्र नहीं हैं। बच्चों की गिनती की तारीख़, ‘ब्लू रिटर्न’ न भरने वाले कारोबार के परिवारजन, वित्त वर्ष 2029 के दो भुगतान और स्वचालित जवाब का समय भी जोड़ा",
+        "es": "Reescritas con las cifras de la web oficial las condiciones de los autónomos (rendimientos de más de 200.000 yenes y renta total de 3,4 millones o menos), la condición sobre impuestos y cotizaciones (más de 10.000 yenes tras restar la pensión) y el complemento para quienes pagan más de 130.000 yenes de cotizaciones. La calculadora permite indicar los cónyuges a cargo, que no tienen derecho. Añadidos la fecha en que se cuentan los hijos, los familiares que trabajan en un negocio sin declaración azul, los dos pagos del año fiscal 2029 y el horario de la respuesta automática",
+        "de": "Mit den Zahlen der offiziellen Seite neu geschrieben: die Bedingungen für Selbstständige (Einkünfte über 200.000 Yen, Gesamteinkommen höchstens 3,4 Millionen), die Bedingung zu Steuern und Beiträgen (über 10.000 Yen nach Abzug einer Rente) und der Zuschlag bei mehr als 130.000 Yen Beiträgen. Im Rechner lassen sich mitversicherte Ehepartner angeben, die keinen Anspruch haben. Ergänzt: der Stichtag für Kinder, mitarbeitende Angehörige in Betrieben ohne „blaue“ Steuererklärung, die zwei Zahlungen im Fiskaljahr 2029 und die Zeiten der automatischen Ansage",
+        "ar": "أعدنا بأرقام الموقع الرسمي كتابة شروط العاملين لحسابهم (دخل أعمال فوق 200,000 ين ومجموع دخل لا يزيد على 3.4 ملايين ين)، وشرط الضرائب والاشتراكات (أكثر من 10,000 ين بعد طرح المعاش)، والإضافة لمن تتجاوز اشتراكاتهم 130,000 ين. وصار في الحاسبة خانة للأزواج المعالين، وهم لا يستحقون الدفعة. وأضفنا تاريخ احتساب الأطفال، وأفراد الأسرة العاملين في نشاط بلا «إقرار أزرق»، ودفعتي السنة المالية 2029، وساعات الرد الآلي"
+      },
+      {
+        "date": "2027-01-02",
         "ja": "内閣府の特設サイトの内容を追加しました：コールセンター、1月中旬に公開予定のシミュレーター、申告と口座登録の期限、詐欺への注意。最初の支給を「報道」から「2027年秋以降の予定（公式サイト）」に、口座を登録していない人の手続きを「市区町村に申請」に直しました。「扶養内のパートは対象か」の答えは、第三号被保険者は受け取れないと公式サイトにあるため、書き直しました",
         "en": "Added what the Cabinet Office’s official site says: the call centre, the simulator planned for mid-January, the deadlines for declaring income and registering an account, and a scam warning. The first payment is now “planned for autumn 2027 or later (official site)” instead of a press report, and people without a registered account apply to their municipality. The answer on part-timers covered by a spouse’s insurance was rewritten, because the official site says category 3 insured people cannot receive the payment",
         "zh": "加入内阁府专题网站的内容：呼叫中心、预定1月中旬上线的模拟器、申报所得和登记账户的期限、防诈骗提醒。首次发放由“媒体报道”改为“预定2027年秋季以后（官方网站）”，未登记账户者的手续改为“向市区町村申请”。由于官方网站写明第三号被保险人不能领取，重写了关于受抚养兼职者的回答",
@@ -63145,6 +63157,22 @@ module.exports = {
           "en": "Cabinet Office — official site of the Worker Burden Relief Payment: contact (checked 2 Jan 2027, in Japanese)"
         },
         "url": "https://futankeigen-shienkin.go.jp/consultation.html"
+      },
+      {
+        "n": 50,
+        "label": {
+          "ja": "内閣府「就業者負担軽減支援金」特設サイト：お知らせのチラシ（PDF）",
+          "en": "Cabinet Office — official site of the Worker Burden Relief Payment: leaflet (PDF, in Japanese)"
+        },
+        "url": "https://futankeigen-shienkin.go.jp/pdf/flyer_ja.pdf"
+      },
+      {
+        "n": 51,
+        "label": {
+          "ja": "内閣府「就業者負担軽減支援金」特設サイト：制度のご案内（2027年1月2日確認）",
+          "en": "Cabinet Office — official site of the Worker Burden Relief Payment: about the scheme (checked 2 Jan 2027, in Japanese)"
+        },
+        "url": "https://futankeigen-shienkin.go.jp/about.html"
       }
     ],
     "ja": {
@@ -63181,7 +63209,7 @@ module.exports = {
         ],
         [
           "問い合わせ",
-          "コールセンター0120-955-366（通話無料、平日9時〜17時）。[49]",
+          "コールセンター0120-955-366（通話無料、自動音声は7時〜24時、オペレーターは平日9時〜17時）。[50]",
           "decided"
         ]
       ],
@@ -63206,8 +63234,9 @@ module.exports = {
           "いくら受け取れる？",
           [
             "財務省が12月25日に公表した2027年度予算案の資料によると、最大額（支援基本額）は1人あたり2万7,000円、所得が低い人への定額（定額支援額）は5,000円、16歳未満の子どもの加算は1人5,000円です。11月13日の首相答弁は「最大2万5,000円程度」でした。時事通信は12月23日、2,000円増やす方向だと報じていました。[43][8][45]",
-            "定額の5,000円から始まり、年収119万円を超えると増え、169万円で最大になります。280万円を超えると減り始め、480万円でゼロになります。「年収の壁」を超えた人などには、支援額が最大になるように加算する仕組みもあります（就業促進特例加算）。[43][2]",
+            "定額の5,000円から始まり、年収119万円を超えると増え、169万円で最大になります。280万円を超えると減り始め、480万円でゼロになります。ただし、年収112万〜169万円で社会保険料の負担が13万円を超える人は、「年収の壁」を超えた人などへの加算で2万7,000円になります（就業促進特例加算）。[43][2][48]",
             "夫婦2人とも満額で16歳未満の子どもが2人いる世帯なら、2万7,000円×2＋5,000円×2で年6万4,000円です（当サイトの計算）。",
+            "子どもの加算は、前の年の12月31日の時点で扶養している子どもで決まります。2027年度なら2026年12月31日です。それよりあとに生まれた子どもは、その年度の加算に入りません。[47]",
             "2027年度の支給の総額は国と地方を合わせて6,464億円、うち国の負担は4,309億円で、ほかに事務費などが670億円です。[44]",
             "2029年度からの本格導入について、同じ資料は最大10万円程度、定額4万円程度、子ども1人4万円程度の加算、対象3,500万人程度と19歳未満の子ども1,000万人程度、子ども2人を扶養する人の上限640万円としています。[43]"
           ]
@@ -63217,16 +63246,17 @@ module.exports = {
           "年収別の早見表（2027年度）",
           [
             {
-              "t": "前の年の給与収入 | 1人あたりの年額（子どもの加算なし） | 根拠\n56万円以下 | 対象外 | 財務省資料[43]\n56万円超〜119万円 | 5,000円（定額） | 財務省資料[43]\n150万円 | 約1万9,000円 | 当サイトの試算\n169万〜280万円 | 2万7,000円（最大） | 財務省資料[43]\n300万円 | 約2万5,000円 | 当サイトの試算\n350万円 | 約1万8,000〜1万9,000円 | 当サイトの試算\n400万円 | 約1万1,000〜1万2,000円 | 当サイトの試算\n450万円 | 約5,000円 | 当サイトの試算\n480万円超 | 対象外（子ども2人を扶養なら554万円まで） | 財務省資料[43]"
+              "t": "前の年の給与収入 | 1人あたりの年額（子どもの加算なし） | 根拠\n56万円以下 | 対象外 | 財務省資料[43]\n56万円超〜119万円 | 5,000円（定額） | 財務省資料[43]\n150万円 | 約1万9,000円（社会保険料が13万円以下のとき） | 当サイトの試算\n112万〜169万円で、社会保険料が13万円を超える人 | 2万7,000円（加算あり） | 公式サイト[48]\n169万〜280万円 | 2万7,000円（最大） | 財務省資料[43]\n300万円 | 約2万5,000円 | 当サイトの試算\n350万円 | 約1万8,000〜1万9,000円 | 当サイトの試算\n400万円 | 約1万1,000〜1万2,000円 | 当サイトの試算\n450万円 | 約5,000円 | 当サイトの試算\n480万円超 | 対象外（子ども2人を扶養なら554万円まで） | 財務省資料[43]"
             },
-            "試算は、資料の線と線の間をまっすぐ結び、1,000円単位に切り上げたものです（切り上げは大綱の決まり[2]）。350万円と400万円は、収入で結ぶか、給与所得控除を引いた所得で結ぶかで変わるので幅で示しました。「年収の壁」を超えた人の加算と、税・社会保険料の負担の条件は入れていません。公式の額ではありません。"
+            "年収がこの表に入っていても、会社員や公務員に扶養されている配偶者（第3号被保険者）は対象外です。[47]税と社会保険料の合計（年金がある人は、そこから年金の額を引いた額）が1万円以下の人も対象外です。[51]",
+            "試算は、資料の線と線の間をまっすぐ結び、1,000円単位に切り上げたものです（切り上げは大綱の決まり[2]）。350万円と400万円は、収入で結ぶか、給与所得控除を引いた所得で結ぶかで変わるので幅で示しました。試算に、社会保険料が13万円を超える人の加算は入れていません。公式の額ではありません。"
           ]
         ],
         [
           "wr-who",
           "誰が対象？ 年収いくらまで？",
           [
-            "対象は個人単位で、単身者も含みます。条件は、前の年の勤労所得（給与所得と、一定額を超える事業所得や業務に係る雑所得）が下限を超えていること、合計所得が上限以下であること、税と社会保険料の負担が一定の基準を超えていることです。働いていて現役並みの負担がある年金受給者も対象になります。[2][3]",
+            "対象は個人単位で、単身者も含みます。条件は3つです。①前の年の給与収入が56万円を超えるか、事業所得か業務に係る雑所得が20万円を超えること。②合計所得が340万円以下（給与収入なら480万円以下。扶養する子どもの数で上がります）であること。③税と社会保険料の合計から公的年金などの収入を引いた額が、1万円を超えること。年齢は問いません。年金を受け取りながら働く人も、この条件で判定します。正式には政令で決まります。[51][2][3]",
             "2027年度の線は、12月25日の財務省資料に載りました（正式には政令で決まります）。これまでに出た数字の経過は次のとおりです。",
             [
               "10月：「一つの参考」として、個人年収300万円台が上限になる可能性があると報じられました。[7]",
@@ -63248,7 +63278,7 @@ module.exports = {
               "qa": [
                 [
                   "年金をもらっている人は対象ですか？",
-                  "年金だけの人は対象外です。働いて得た収入が下限を超え、税と社会保険料の負担が現役並みなら、年金を受け取りながら働く人も対象です。負担は、税と社会保険料の合計から年金の額を引いて判定します。[2]"
+                  "年金だけの人は対象外です。年金を受け取りながら働く人は、働いて得た収入が下限を超え、税と社会保険料の合計から年金の額を引いた額が1万円を超えれば対象です。年金の額のほうが大きい人は、受け取れません。[51][2]"
                 ],
                 [
                   "夫（妻）の扶養内で働くパートは対象ですか？",
@@ -63256,15 +63286,15 @@ module.exports = {
                 ],
                 [
                   "自営業・フリーランスは対象ですか？",
-                  "対象になりえます。事業所得と業務による雑所得は、一定額を超えると勤労所得に数えます。その一定額は政令で決まり、まだ確認できていません。[2][3]"
+                  "対象になりえます。事業所得（売上から経費を引いた額）か、業務に係る雑所得が20万円を超え、合計所得が340万円以下（扶養する子どもの数で上がります）であることが条件です。税と社会保険料の負担が1万円を超えることも必要です。正式には政令で決まります。[51]"
                 ],
                 [
                   "公務員は対象ですか？",
-                  "確認できていません。大綱の条件は所得と負担で決まり、公務員を外すという記述は見当たりませんが、公務員について書いた資料も見つかっていません。[2]"
+                  "公務員を外す条件は、公式サイトの条件にも大綱にもありません。会社員と同じ条件で判定されます。[51][2]"
                 ],
                 [
                   "住民税非課税世帯はもらえますか？",
-                  "世帯ではなく個人で判定します。非課税かどうかだけでは決まりません。定額の5,000円は、住民税の所得割がかからない水準（単身で給与収入119万円）までの働く人に向けたものです。働いていない人は対象外です。[2][43]"
+                  "世帯ではなく個人で判定します。非課税かどうかだけでは決まりません。定額の5,000円は、住民税の所得割がかからない水準（単身で給与収入119万円）までの働く人に向けたものです。働いていない人と、税と社会保険料の合計が1万円以下の人は対象外です。[2][43][51]"
                 ]
               ]
             }
@@ -63274,7 +63304,7 @@ module.exports = {
           "wr-when",
           "いつから？ いつ振り込まれる？",
           [
-            "食料品の消費税率1%は、2027年4月1日から2029年3月31日までの2年間です。支援金の制度も2027年4月から始まり、2027・2028年度は年度ごとに原則年1回支払われます。税率が8%に戻る2029年度からが本格導入です。[2][3]",
+            "食料品の消費税率1%は、2027年4月1日から2029年3月31日までの2年間です。支援金の制度も2027年4月から始まり、2027・2028年度は年度ごとに原則年1回支払われます。税率が8%に戻る2029年度からが本格導入です。[2][3]2029年度だけは2回に分かれ、4月に2028年度の対象者へ、秋ごろに2029年度の対象者へ、それぞれ半年分が支給されます。[47]",
             "受給資格は前の年の所得で判断され、その年の1月1日に住んでいる市区町村が認定します。2027年度分なら、2026年の所得と、2027年1月1日の住所が基準になります。支払いは、認定から2か月以内です。[3]1月1日に海外に住んでいる人は、その年は受け取れません。[47]",
             "公式サイトは、支給を2027年秋以降の予定としています。日付はまだ示していません。[47]日本経済新聞は2026年11月に、2027年秋に初回を支給する計画だと報じていました。[13]"
           ]
@@ -63286,7 +63316,7 @@ module.exports = {
             "住んでいる市区町村が受給資格を認定して振り込みます。公金受取口座を登録している人は、申請しなくても市区町村が職権で認定するのが原則です。[2][3]",
             "申請がいらないのは、年末調整を受けた会社員か、確定申告または住民税の申告をした人で、公金受取口座も登録している人です。秋ごろまでに、市区町村から認定の通知が届きます。[47]申請なしで受け取るための期限は次の2つです。",
             [
-              "3月15日まで：所得の申告。給与所得だけで、勤め先が1か所で、年末調整を受けた会社員は不要です。自営業や副業（業務に係る雑所得）の所得がある人は、非課税でも確定申告が必要です。住民税の申告をしていれば、確定申告は不要です。[46]",
+              "3月15日まで：所得の申告。給与所得だけで、勤め先が1か所で、年末調整を受けた会社員は不要です。自営業や副業（業務に係る雑所得）の所得がある人は、非課税でも確定申告が必要です。青色申告でない（白色申告の）事業を手伝う家族（事業専従者）も、確定申告が必要です。住民税の申告をしていれば、確定申告は不要です。[46]",
               "5月31日まで：公金受取口座の登録。マイナポータルか金融機関でできます。前に登録した人は、マイナポータルで登録の状況を確認してください。[46]"
             ],
             "公金受取口座の登録率はまだ5割程度で、政府は登録を増やすとしています。登録していない人も、住んでいる市区町村に申請すれば受け取れます。[1][47]",
@@ -63297,9 +63327,9 @@ module.exports = {
           "wr-official",
           "公式サイトと電話窓口、詐欺への注意",
           [
-            "公式の案内は、内閣府の特設サイト（futankeigen-shienkin.go.jp）です。コールセンターは2026年12月18日に開設されました。電話は0120-955-366（通話無料）、受付は平日9時〜17時で、土日祝日と年末年始は休みです。[49]",
+            "公式の案内は、内閣府の特設サイト（futankeigen-shienkin.go.jp）です。コールセンターは2026年12月18日に開設されました。電話は0120-955-366（通話無料）、自動音声は7時〜24時、オペレーターは平日9時〜17時（土日祝日と年末年始は休み）です。[49][50]",
             "支援金の概算を計算できる公式のシミュレーターは、2027年1月中旬ごろに公開される予定です。1月2日の時点ではまだ使えません。[47][48]",
-            "公式サイトは支給額の例として、給与収入56万〜119万円で5,000円、169万〜280万円で2万7,000円を載せています。上の早見表と同じ金額です。合計所得が188万円（給与収入で280万円）を超えると、少しずつ減ります。社会保険料の負担が13万円を超え、給与収入が112万〜169万円の人は、加算で2万7,000円になります。[48]ただし同じサイトの質問集は、2027年度の正式な額と基準を「年明け以降」に示すとしています。[47]",
+            "公式サイトは支給額の例として、給与収入56万円超〜119万円で5,000円、169万〜280万円で2万7,000円を載せています。上の早見表と同じ金額です。合計所得が188万円（給与収入で280万円）を超えると、少しずつ減ります。社会保険料の負担が13万円を超え、給与収入が112万〜169万円の人は、加算で2万7,000円になります。[48]ただし同じサイトの質問集は、2027年度の正式な額と基準を「年明け以降」に示すとしています。[47]",
             "自治体や代行業者が、氏名、生年月日、住所、マイナンバー、口座情報を電話やメールで聞くことはない、と公式サイトは説明しています。不審な連絡があったら、住んでいる自治体、最寄りの警察署、警察相談専用電話#9110のどれかに連絡してください。[47]"
           ]
         ],
@@ -63505,7 +63535,7 @@ module.exports = {
         [
           "2026-12-25",
           "2026年12月25日",
-          "2027年度予算案を閣議決定。財務省の資料に、最大2万7,000円、子ども5,000円、年収56万〜480万円の線が載る。[43]",
+          "2027年度予算案を閣議決定。財務省の資料に、最大2万7,000円、子ども5,000円、年収56万円超〜480万円の線が載る。[43]",
           "decided"
         ],
         [
@@ -63541,7 +63571,7 @@ module.exports = {
         [
           "2029-04",
           "2029年4月",
-          "税率が8%に戻り、支援金は本格導入へ（2029年度）。[2][3]",
+          "税率が8%に戻り、支援金は本格導入へ（2029年度）。[2][3]2029年度の支援金は、4月と秋ごろに半年分ずつ支給。[47]",
           "decided"
         ]
       ],
@@ -63557,7 +63587,7 @@ module.exports = {
         ],
         [
           "年収いくらまでが対象ですか？",
-          "2027年度は給与収入480万円までです。子ども2人を扶養していれば554万円まで、下限は56万円です（財務省の資料）。満額は169万〜280万円です。正式には政令で決まります。[43]"
+          "2027年度は給与収入480万円までです。子ども2人を扶養していれば554万円まで、56万円以下は対象外です（財務省の資料）。満額は169万〜280万円です。自営業の人は、事業所得などが20万円を超え、合計所得が340万円以下（子どもの数で上がります）かで決まります。正式には政令で決まります。[43][51]"
         ],
         [
           "いつから、いつ振り込まれますか？",
@@ -63573,7 +63603,7 @@ module.exports = {
         ],
         [
           "働いていない人や、年金だけの人は対象ですか？",
-          "前の年の勤労所得が条件なので、働いていない人は対象外です。年金を受け取っていても、働いていて現役並みの税・社会保険料を負担している人は対象になります。[2][3]"
+          "前の年の勤労所得が条件なので、働いていない人は対象外です。年金を受け取りながら働く人は、税と社会保険料の合計から年金の額を引いた額が1万円を超え、ほかの条件も満たせば対象です。[2][51]"
         ],
         [
           "支援金に税金はかかりますか？",
@@ -63592,7 +63622,7 @@ module.exports = {
       "calcIntro": "12月25日の財務省資料にある2027年度の最大額（1人2万7,000円、16歳未満の子ども1人5,000円）で計算します。大人は全員が満額と仮定しているので、年収によっては少なくなります。食料品の消費税が下がる分は、税込みの値段が税率の差の分だけ下がると仮定した計算です。入力した内容はどこにも送られません。[43]",
       "calc": {
         "family": "家族",
-        "workers": "対象になりうる働く大人",
+        "workers": "働いている大人",
         "workersHint": "前の年に働いて収入があった人。満額は年収169万〜280万円",
         "kids": "16歳未満の子ども",
         "kidsHint": "2027・2028年度の子どもの加算の対象",
@@ -63609,7 +63639,7 @@ module.exports = {
         "totalSub": "支援金と、食料品の消費税が下がる分の合計",
         "payH": "支援金（最大額）",
         "payF": "{a} × {w}人 ＋ {k} × {c}人",
-        "payNote": "1人あたりの最大額は年収169万〜280万円の人の額です。それ以外の年収では少なくなるか、対象外になります。上限などは正式には政令で決まります。",
+        "payNote": "1人あたりの最大額は、年収169万〜280万円の人と、年収112万〜169万円で社会保険料が13万円を超える人の額です。ほかの年収では少なくなるか、対象外になります。税と社会保険料の合計（年金がある人は、そこから年金の額を引いた額）が1万円以下の人も対象外です。上限などは正式には政令で決まります。",
         "foodH": "食料品の消費税が下がる分（8%→1%）",
         "foodF": "{f} × {d}/{b} × 12か月",
         "foodNote": "税込みの値段が、税率の差の分だけそのまま下がると仮定した計算です（税込み108円の品が101円に）。実際にどれだけ下がるかはお店しだいです。",
@@ -63620,7 +63650,10 @@ module.exports = {
         "biNote": "比べるための参考の行です。働いていない人も含めて家族全員が対象で、年収の線はありません。財源は考えていません。",
         "noJs": "JavaScript をオンにすると、人数と金額を変えて計算できます。下は、働く大人2人・16歳未満の子ども2人・食料品の支出が月6万円の例です。",
         "shareH": "結果をシェア",
-        "shareT": "わが家の就業者負担軽減支援金は、最大で{n}。あなたの家は？"
+        "shareT": "わが家の就業者負担軽減支援金は、最大で{n}。あなたの家は？",
+        "dep": "そのうち、扶養されている配偶者",
+        "depHint": "会社員や公務員に扶養されている配偶者（年金の第3号被保険者）。支援金は受け取れません",
+        "depRow": "扶養されている配偶者（第3号被保険者）{n}人は対象外なので、0円で計算しています。"
       },
       "relatedH": "関連ページ",
       "related": [
@@ -63680,7 +63713,7 @@ module.exports = {
         ],
         [
           "Questions",
-          "Call centre 0120-955-366, toll-free in Japan, weekdays 9:00–17:00.[49]",
+          "Call centre 0120-955-366, toll-free in Japan. Recorded answers 7:00–24:00, staff on weekdays 9:00–17:00.[50]",
           "decided"
         ]
       ],
@@ -63705,8 +63738,9 @@ module.exports = {
           "How much will people get?",
           [
             "The Finance Ministry’s papers of 25 December for the fiscal 2027 budget proposal give a maximum of ¥27,000 per person, a flat amount of ¥5,000 for low earners and ¥5,000 for each child under 16. On 13 November the Prime Minister had said up to about ¥25,000; Jiji Press reported the ¥2,000 increase on 23 December.[43][8][45]",
-            "It starts at the flat ¥5,000, rises once annual pay passes ¥1.19 million and reaches the maximum at ¥1.69 million. Above ¥2.8 million it shrinks, reaching zero at ¥4.8 million. People who have crossed the “income wall”, where social insurance premiums begin, get a top-up meant to bring them to the maximum.[43][2]",
+            "It starts at the flat ¥5,000, rises once annual pay passes ¥1.19 million and reaches the maximum at ¥1.69 million. Above ¥2.8 million it shrinks, reaching zero at ¥4.8 million. But people with a salary of ¥1.12 million to ¥1.69 million who pay more than ¥130,000 in social insurance premiums are topped up to ¥27,000, a measure for those who have crossed the “income wall” where premiums begin.[43][2][48]",
             "A couple who both get the full amount and have two children under 16 would receive ¥27,000 × 2 + ¥5,000 × 2 = ¥64,000 a year (our calculation).",
+            "The child add-on depends on the children you support on 31 December of the previous year: for fiscal 2027, on 31 December 2026. A child born later does not count for that year.[47]",
             "The total for fiscal 2027 is ¥646.4 billion across national and local government, of which the state pays ¥430.9 billion. Another ¥67 billion covers administration.[44]",
             "For the full scheme from fiscal 2029 the same papers show about ¥100,000 at most, a flat ¥40,000 or so, about ¥40,000 per child, about 35 million people plus 10 million children under 19, and a ceiling of ¥6.4 million with two dependent children.[43]"
           ]
@@ -63716,16 +63750,17 @@ module.exports = {
           "Amount by annual income (fiscal 2027)",
           [
             {
-              "t": "Salary in the previous year | Amount per person a year, without child add-on | Basis\n¥560,000 or less | Not eligible | Finance Ministry[43]\nOver ¥560,000 to ¥1.19 million | ¥5,000 (flat) | Finance Ministry[43]\n¥1.5 million | About ¥19,000 | Our estimate\n¥1.69 million to ¥2.8 million | ¥27,000 (maximum) | Finance Ministry[43]\n¥3 million | About ¥25,000 | Our estimate\n¥3.5 million | About ¥18,000 to ¥19,000 | Our estimate\n¥4 million | About ¥11,000 to ¥12,000 | Our estimate\n¥4.5 million | About ¥5,000 | Our estimate\nOver ¥4.8 million | Not eligible (up to ¥5.54 million with two dependent children) | Finance Ministry[43]"
+              "t": "Salary in the previous year | Amount per person a year, without child add-on | Basis\n¥560,000 or less | Not eligible | Finance Ministry[43]\nOver ¥560,000 to ¥1.19 million | ¥5,000 (flat) | Finance Ministry[43]\n¥1.5 million | About ¥19,000 (premiums of ¥130,000 or less) | Our estimate\n¥1.12 million to ¥1.69 million, with social insurance premiums over ¥130,000 | ¥27,000 (with the top-up) | Official site[48]\n¥1.69 million to ¥2.8 million | ¥27,000 (maximum) | Finance Ministry[43]\n¥3 million | About ¥25,000 | Our estimate\n¥3.5 million | About ¥18,000 to ¥19,000 | Our estimate\n¥4 million | About ¥11,000 to ¥12,000 | Our estimate\n¥4.5 million | About ¥5,000 | Our estimate\nOver ¥4.8 million | Not eligible (up to ¥5.54 million with two dependent children) | Finance Ministry[43]"
             },
-            "Our estimates draw a straight line between the published points and round up to the next ¥1,000, as the outline prescribes.[2] The ranges show the difference between drawing the line on salary and on income after the employment income deduction. They leave out the “income wall” top-up and the condition on taxes and premiums paid. They are not official amounts."
+            "Even if your salary is in this table, you are not eligible if you are the dependent spouse of a company employee or public servant (category 3 insured).[47] Nor are people whose taxes and premiums, minus any pension, come to ¥10,000 or less.[51]",
+            "Our estimates draw a straight line between the published points and round up to the next ¥1,000, as the outline prescribes.[2] The ranges show the difference between drawing the line on salary and on income after the employment income deduction. They leave out the top-up for people with premiums over ¥130,000. They are not official amounts."
           ]
         ],
         [
           "wr-who",
           "Who qualifies, and up to what income?",
           [
-            "Eligibility is individual, and single people are included. The conditions are: earned income in the previous year (wages, and business or work-related miscellaneous income above a set amount) above a floor; total income at or below a ceiling; and taxes and social insurance contributions above a set level. Pensioners who work and pay contributions like other workers also qualify.[2][3]",
+            "Eligibility is individual, and single people are included. There are three conditions: (1) in the previous year, a salary above ¥560,000, or business or work-related miscellaneous income above ¥200,000; (2) total income of ¥3.4 million or less (¥4.8 million as a salary), a limit that rises with dependent children; and (3) taxes plus social insurance premiums, minus public pension income, of more than ¥10,000. Age does not matter, and pensioners who work are judged by the same conditions. The lines are formally set by Cabinet order.[51][2][3]",
             "The lines for fiscal 2027 appear in the Finance Ministry’s papers of 25 December and are formally set by Cabinet order. This is how the figures developed.",
             [
               "October: as “one reference”, a ceiling somewhere in the ¥3 million range of individual annual income was reported as possible.[7]",
@@ -63747,7 +63782,7 @@ module.exports = {
               "qa": [
                 [
                   "Do pensioners get it?",
-                  "Not on a pension alone. People who work while drawing a pension qualify if their earnings pass the floor and they pay taxes and premiums like other workers. The test takes taxes plus premiums and subtracts the pension.[2]"
+                  "Not on a pension alone. People who work while drawing a pension qualify if their earnings pass the floor and their taxes plus social insurance premiums, minus the pension, come to more than ¥10,000. If the pension is larger than the taxes and premiums, there is no payment.[51][2]"
                 ],
                 [
                   "Do part-timers covered by a spouse’s insurance get it?",
@@ -63755,15 +63790,15 @@ module.exports = {
                 ],
                 [
                   "Do the self-employed and freelancers get it?",
-                  "They can. Business income and work-related miscellaneous income count as earnings once they pass a set amount. That amount is left to the Cabinet order and is not confirmed.[2][3]"
+                  "They can. The conditions are business income (sales minus expenses) or work-related miscellaneous income above ¥200,000, and total income of ¥3.4 million or less, a limit that rises with dependent children. Taxes and premiums must also exceed ¥10,000. The lines are formally set by Cabinet order.[51]"
                 ],
                 [
                   "Do public servants get it?",
-                  "Not confirmed. The conditions in the outline rest on income and burden, and we found nothing that excludes public servants, but no paper that mentions them either.[2]"
+                  "Neither the official conditions nor the outline excludes public servants. They are judged by the same conditions as company employees.[51][2]"
                 ],
                 [
                   "Do households exempt from residence tax get it?",
-                  "The test is per person, not per household, and being exempt does not settle it. The flat ¥5,000 is meant for workers up to the level where the income-based residence tax starts (a salary of ¥1.19 million for a single person). People who do not work are not covered.[2][43]"
+                  "The test is per person, not per household, and being exempt does not settle it. The flat ¥5,000 is meant for workers up to the level where the income-based residence tax starts (a salary of ¥1.19 million for a single person). People who do not work are not covered, nor are people whose taxes and premiums come to ¥10,000 or less.[2][43][51]"
                 ]
               ]
             }
@@ -63773,7 +63808,7 @@ module.exports = {
           "wr-when",
           "When does it start, and when is it paid?",
           [
-            "The 1% rate on food applies for two years, from 1 April 2027 to 31 March 2029. The payment scheme also starts in April 2027 and in fiscal 2027 and 2028 is paid once a year in principle. The full scheme starts in fiscal 2029, when the rate returns to 8%.[2][3]",
+            "The 1% rate on food applies for two years, from 1 April 2027 to 31 March 2029. The payment scheme also starts in April 2027 and in fiscal 2027 and 2028 is paid once a year in principle. The full scheme starts in fiscal 2029, when the rate returns to 8%.[2][3] Fiscal 2029 alone is split in two: half a year’s amount in April to those eligible for fiscal 2028, and half around autumn to those eligible for fiscal 2029.[47]",
             "Eligibility is based on the previous year’s income and certified by the municipality you live in on 1 January. For fiscal 2027 that means 2026 income and your address on 1 January 2027. Payment follows within two months of certification.[3] People living abroad on 1 January cannot receive it that year.[47]",
             "The official site says payment is planned for autumn 2027 or later and gives no date yet.[47] In November 2026 the Nikkei had reported a plan to make the first payment in autumn 2027.[13]"
           ]
@@ -63785,7 +63820,7 @@ module.exports = {
             "The municipality you live in certifies eligibility and pays into your account. For people who have registered a public-funds receipt account, the municipality certifies them on its own initiative, without an application, in principle.[2][3]",
             "No application is needed if your employer did your year-end tax adjustment, or you filed an income tax or residence tax return, and you have also registered a public-funds receipt account. A notice of the decision should arrive from the municipality by around autumn.[47] To be paid without applying, there are two deadlines:",
             [
-              "By 15 March: declare your income. Employees with only salary income from one employer and a year-end adjustment have nothing to do. People with business income or work-related miscellaneous income, side jobs included, must file an income tax return even if they owe no tax. If you have filed a residence tax return, no income tax return is needed.[46]",
+              "By 15 March: declare your income. Employees with only salary income from one employer and a year-end adjustment have nothing to do. People with business income or work-related miscellaneous income, side jobs included, must file an income tax return even if they owe no tax. So must family members working in a business that does not file a blue return. If you have filed a residence tax return, no income tax return is needed.[46]",
               "By 31 May: register a public-funds receipt account, on the Mynaportal website or at a bank. If you registered before, check the registration on Mynaportal.[46]"
             ],
             "Only about 50% of people have registered such an account so far, and the government says it will push to raise that. People without one can still receive the payment by applying to the municipality they live in.[1][47]",
@@ -63796,9 +63831,9 @@ module.exports = {
           "wr-official",
           "Official site, phone line and scam warning",
           [
-            "The official source is the Cabinet Office’s site, futankeigen-shienkin.go.jp (in Japanese). Its call centre opened on 18 December 2026: 0120-955-366, toll-free in Japan, weekdays 9:00 to 17:00, closed on weekends, public holidays and over the new year.[49]",
+            "The official source is the Cabinet Office’s site, futankeigen-shienkin.go.jp (in Japanese). Its call centre opened on 18 December 2026: 0120-955-366, toll-free in Japan. Recorded answers run from 7:00 to 24:00; staff answer on weekdays from 9:00 to 17:00, except public holidays and the new year.[49][50]",
             "An official simulator that estimates your payment is planned for around mid-January 2027. As of 2 January it was not available yet.[47][48]",
-            "As examples, the official site gives ¥5,000 for salaries of ¥560,000 to ¥1.19 million and ¥27,000 for ¥1.69 million to ¥2.8 million, the same as our table above. Above a total income of ¥1.88 million (a salary of ¥2.8 million) the amount shrinks gradually. An add-on brings it to ¥27,000 for people who pay more than ¥130,000 in social insurance and earn a salary of ¥1.12 million to ¥1.69 million.[48] The FAQ on the same site, however, says the final amounts and thresholds for fiscal 2027 will be shown after the new year.[47]",
+            "As examples, the official site gives ¥5,000 for salaries over ¥560,000 and up to ¥1.19 million and ¥27,000 for ¥1.69 million to ¥2.8 million, the same as our table above. Above a total income of ¥1.88 million (a salary of ¥2.8 million) the amount shrinks gradually. An add-on brings it to ¥27,000 for people who pay more than ¥130,000 in social insurance and earn a salary of ¥1.12 million to ¥1.69 million.[48] The FAQ on the same site, however, says the final amounts and thresholds for fiscal 2027 will be shown after the new year.[47]",
             "The official site says municipalities and filing agents never ask by phone or email for your name, date of birth, address, My Number or bank details. If you get a suspicious call or message, contact your municipality, the nearest police station or #9110 (the police advice line).[47]"
           ]
         ],
@@ -64004,7 +64039,7 @@ module.exports = {
         [
           "2026-12-25",
           "25 December 2026",
-          "The Cabinet approves the fiscal 2027 budget proposal. Finance Ministry papers show up to ¥27,000, ¥5,000 per child and income lines from ¥560,000 to ¥4.8 million.[43]",
+          "The Cabinet approves the fiscal 2027 budget proposal. Finance Ministry papers show up to ¥27,000, ¥5,000 per child and an income range of over ¥560,000 up to ¥4.8 million.[43]",
           "decided"
         ],
         [
@@ -64040,7 +64075,7 @@ module.exports = {
         [
           "2029-04",
           "April 2029",
-          "The rate returns to 8% and the full scheme starts (fiscal 2029).[2][3]",
+          "The rate returns to 8% and the full scheme starts (fiscal 2029).[2][3] The fiscal 2029 payment comes in two halves, in April and around autumn.[47]",
           "decided"
         ]
       ],
@@ -64056,7 +64091,7 @@ module.exports = {
         ],
         [
           "Up to what income does it apply?",
-          "For fiscal 2027, up to a salary of ¥4.8 million, or ¥5.54 million with two dependent children. The floor is ¥560,000, and the full amount runs from ¥1.69 million to ¥2.8 million. The lines are formally set by Cabinet order.[43]"
+          "For fiscal 2027, up to a salary of ¥4.8 million, or ¥5.54 million with two dependent children. A salary of ¥560,000 or less is not eligible, and the full amount runs from ¥1.69 million to ¥2.8 million. The self-employed need business income above ¥200,000 and total income of ¥3.4 million or less, a limit that rises with children. The lines are formally set by Cabinet order.[43][51]"
         ],
         [
           "When does it start, and when is it paid?",
@@ -64072,7 +64107,7 @@ module.exports = {
         ],
         [
           "Are people who do not work, or who live on a pension, covered?",
-          "Earned income in the previous year is required, so people who do not work are not covered. Pensioners who work and pay taxes and social insurance contributions like other workers do qualify.[2][3]"
+          "Earned income in the previous year is required, so people who do not work are not covered. Pensioners who work qualify if their taxes and social insurance premiums, minus the pension, come to more than ¥10,000 and they meet the other conditions.[2][51]"
         ],
         [
           "Is the payment taxed?",
@@ -64091,7 +64126,7 @@ module.exports = {
       "calcIntro": "This uses the fiscal 2027 maximums in the Finance Ministry’s papers of 25 December (¥27,000 per person and ¥5,000 per child under 16). It assumes every working adult gets the full amount, so you may get less depending on income. The food line assumes tax-inclusive prices fall by exactly the change in the tax rate. Nothing you enter is sent anywhere.[43]",
       "calc": {
         "family": "Household",
-        "workers": "Working adults who may qualify",
+        "workers": "Working adults",
         "workersHint": "People who worked and had earnings last year. Full amount: salary of ¥1.69 million to ¥2.8 million",
         "kids": "Children under 16",
         "kidsHint": "The age for the child add-on in fiscal 2027 and 2028",
@@ -64108,7 +64143,7 @@ module.exports = {
         "totalSub": "The relief payment plus the lower consumption tax on food",
         "payH": "Relief payment (maximum)",
         "payF": "{a} × {w} + {k} × {c}",
-        "payNote": "The maximum per person applies to salaries from ¥1.69 million to ¥2.8 million. Other incomes get less or nothing. The lines are formally set by Cabinet order.",
+        "payNote": "The maximum per person applies to salaries from ¥1.69 million to ¥2.8 million, and to salaries from ¥1.12 million to ¥1.69 million with more than ¥130,000 of social insurance premiums. Other incomes get less or nothing. Nobody whose taxes and premiums, minus any pension, come to ¥10,000 or less is eligible. The lines are formally set by Cabinet order.",
         "foodH": "Lower consumption tax on food (8% to 1%)",
         "foodF": "{f} × {d}/{b} × 12 months",
         "foodNote": "This assumes tax-inclusive prices fall by exactly the change in the tax rate (an item at ¥108 with tax becomes ¥101). How far prices actually fall depends on the shops.",
@@ -64119,7 +64154,10 @@ module.exports = {
         "biNote": "A reference line for comparison only. Everyone in the household counts, including people who do not work, and there is no income line. Funding is not considered.",
         "noJs": "Turn on JavaScript to change the numbers. Below is the example of two working adults, two children under 16 and ¥60,000 a month of food spending.",
         "shareH": "Share the result",
-        "shareT": "Japan’s new relief payment: my household could get up to {n}. How about yours?"
+        "shareT": "Japan’s new relief payment: my household could get up to {n}. How about yours?",
+        "dep": "Of these, dependent spouses",
+        "depHint": "Spouses supported by a company employee or public servant (category 3 insured). They cannot get the payment",
+        "depRow": "Dependent spouses (category 3 insured): {n}. They are not eligible and count as zero."
       },
       "relatedH": "Related pages",
       "related": [
@@ -64179,7 +64217,7 @@ module.exports = {
         ],
         [
           "咨询",
-          "呼叫中心0120-955-366（日本国内免费，工作日9点至17点）。[49]",
+          "呼叫中心0120-955-366（日本国内免费，自动语音7点至24点，人工为工作日9点至17点）。[50]",
           "decided"
         ]
       ],
@@ -64204,8 +64242,9 @@ module.exports = {
           "能领多少？",
           [
             "财务省12月25日公布的2027财年预算案资料显示，最高额（支援基本额）为每人2万7,000日元，低收入者的定额为5,000日元，每名未满16岁的孩子加5,000日元。11月13日首相答辩时说的是最多约2万5,000日元；时事通信12月23日报道了增加2,000日元的方向。[43][8][45]",
-            "金额从定额5,000日元起，年收入超过119万日元后递增，到169万日元达到最高；超过280万日元后递减，到480万日元为零。对越过“年收入之墙”（开始负担社会保险费的收入线）的人等，还有把金额补到最高额的加算。[43][2]",
+            "金额从定额5,000日元起，年收入超过119万日元后递增，到169万日元达到最高；超过280万日元后递减，到480万日元为零。但年收入112万至169万日元、社会保险费负担超过13万日元的人，可通过面向越过“年收入之墙”者等的加算领到2万7,000日元。[43][2][48]",
             "夫妇两人都领满额并有两个未满16岁的孩子，2万7,000日元×2＋5,000日元×2＝每年6万4,000日元（本站计算）。",
+            "儿童加算按上一年12月31日时抚养的孩子计算，2027财年即2026年12月31日。此后出生的孩子不计入该财年。[47]",
             "2027财年的发放总额为国家与地方合计6,464亿日元，其中国家负担4,309亿日元，另有事务费等670亿日元。[44]",
             "关于2029财年起的正式实施，同一资料列出最高约10万日元、定额约4万日元、每个孩子约4万日元，对象约3,500万人和约1,000万名未满19岁的孩子，抚养两个孩子时的上限为640万日元。[43]"
           ]
@@ -64215,16 +64254,17 @@ module.exports = {
           "按年收入对照（2027财年）",
           [
             {
-              "t": "上一年的工资收入 | 每人每年金额（不含儿童加算） | 依据\n56万日元及以下 | 不符合条件 | 财务省资料[43]\n超过56万至119万日元 | 5,000日元（定额） | 财务省资料[43]\n150万日元 | 约1万9,000日元 | 本站估算\n169万至280万日元 | 2万7,000日元（最高） | 财务省资料[43]\n300万日元 | 约2万5,000日元 | 本站估算\n350万日元 | 约1万8,000至1万9,000日元 | 本站估算\n400万日元 | 约1万1,000至1万2,000日元 | 本站估算\n450万日元 | 约5,000日元 | 本站估算\n超过480万日元 | 不符合条件（抚养两个孩子则到554万日元） | 财务省资料[43]"
+              "t": "上一年的工资收入 | 每人每年金额（不含儿童加算） | 依据\n56万日元及以下 | 不符合条件 | 财务省资料[43]\n超过56万至119万日元 | 5,000日元（定额） | 财务省资料[43]\n150万日元 | 约1万9,000日元（社会保险费不超过13万日元时） | 本站估算\n112万至169万日元，且社会保险费超过13万日元 | 2万7,000日元（有加算） | 官方网站[48]\n169万至280万日元 | 2万7,000日元（最高） | 财务省资料[43]\n300万日元 | 约2万5,000日元 | 本站估算\n350万日元 | 约1万8,000至1万9,000日元 | 本站估算\n400万日元 | 约1万1,000至1万2,000日元 | 本站估算\n450万日元 | 约5,000日元 | 本站估算\n超过480万日元 | 不符合条件（抚养两个孩子则到554万日元） | 财务省资料[43]"
             },
-            "估算是在资料公布的各点之间连直线，并按大纲规定以1,000日元为单位进位。[2]有的行给出范围，是因为按工资收入连线与按扣除后的所得连线结果不同。没有计入越过“年收入之墙”者的加算，也没有计入税和社会保险费负担的条件。这不是官方金额。"
+            "即使年收入在表中，由公司职员或公务员扶养的配偶（第3号被保险人）也不符合条件。[47]税和社会保险费合计（有养老金的人减去养老金）不超过1万日元的人同样不符合条件。[51]",
+            "估算是在资料公布的各点之间连直线，并按大纲规定以1,000日元为单位进位。[2]有的行给出范围，是因为按工资收入连线与按扣除后的所得连线结果不同。估算没有计入社会保险费超过13万日元者的加算。这不是官方金额。"
           ]
         ],
         [
           "wr-who",
           "谁能领？年收入多少以内？",
           [
-            "对象以个人为单位认定，单身者也包括在内。条件是：上一年的劳动所得（工资所得，以及超过一定金额的事业所得和与业务相关的杂项所得）高于下限；合计所得不超过上限；税和社会保险费的负担超过一定标准。仍在工作、负担与在职者相当的养老金领取者也属于对象。[2][3]",
+            "对象以个人为单位认定，单身者也包括在内。条件有三项：①上一年的工资收入超过56万日元，或经营所得、与业务相关的杂项所得超过20万日元；②合计所得不超过340万日元（按工资收入为480万日元，随抚养孩子的人数提高）；③税和社会保险费合计减去公共养老金等收入后，超过1万日元。不限年龄，边工作边领养老金的人也按这些条件判断。正式由政令决定。[51][2][3]",
             "2027财年的收入线载于12月25日的财务省资料，正式由政令决定。此前数字的变化如下。",
             [
               "10月：据报道，作为“一个参考”，上限可能定在个人年收入300多万日元。[7]",
@@ -64246,7 +64286,7 @@ module.exports = {
               "qa": [
                 [
                   "领养老金的人能领吗？",
-                  "只有养老金的人不能领。一边领养老金一边工作的人，如果工作收入超过下限，并且税和社会保险费的负担与在职一代相当，就可以领。判断时用税和保险费的合计减去养老金。[2]"
+                  "只有养老金的人不能领。边领养老金边工作的人，如果工作收入超过下限，并且税和社会保险费合计减去养老金后超过1万日元，就可以领。养老金多于税和保险费的人不能领。[51][2]"
                 ],
                 [
                   "在配偶抚养范围内兼职的人能领吗？",
@@ -64254,15 +64294,15 @@ module.exports = {
                 ],
                 [
                   "自营业者和自由职业者能领吗？",
-                  "有可能。经营所得和业务性杂项所得超过一定金额后计入工作收入。这个金额由政令决定，尚未确认。[2][3]"
+                  "有可能。条件是经营所得（销售额减去经费）或与业务相关的杂项所得超过20万日元，且合计所得不超过340万日元（随抚养孩子的人数提高）。税和社会保险费的负担也要超过1万日元。正式由政令决定。[51]"
                 ],
                 [
                   "公务员能领吗？",
-                  "尚未确认。大纲的条件看收入和负担，我们没有找到排除公务员的内容，但也没有找到提到公务员的资料。[2]"
+                  "官方网站的条件和大纲中都没有排除公务员的内容，按与公司职员相同的条件判断。[51][2]"
                 ],
                 [
                   "免缴居民税的家庭能领吗？",
-                  "按个人而不是按家庭判断，仅凭是否免税不能决定。5,000日元的定额面向收入未达到居民税所得部分起征水平（单身者工资收入119万日元）的在职者。没有工作的人不在对象之内。[2][43]"
+                  "按个人而不是按家庭判断，仅凭是否免税不能决定。5,000日元的定额面向收入未达到居民税所得部分起征水平（单身者工资收入119万日元）的在职者。没有工作的人，以及税和社会保险费合计不超过1万日元的人，不在对象之内。[2][43][51]"
                 ]
               ]
             }
@@ -64272,7 +64312,7 @@ module.exports = {
           "wr-when",
           "何时开始？何时到账？",
           [
-            "食品消费税率1%的适用期为两年，从2027年4月1日到2029年3月31日。支援金制度也从2027年4月开始，2027、2028财年原则上每财年发放一次。税率恢复为8%的2029财年起正式实施。[2][3]",
+            "食品消费税率1%的适用期为两年，从2027年4月1日到2029年3月31日。支援金制度也从2027年4月开始，2027、2028财年原则上每财年发放一次。税率恢复为8%的2029财年起正式实施。[2][3]只有2029财年分两次发放：4月向2028财年的对象、秋季前后向2029财年的对象，各发半年的金额。[47]",
             "领取资格按上一年的所得判断，由当年1月1日居住地的市区町村认定。以2027财年为例，依据的是2026年的所得和2027年1月1日的住址。认定后两个月内发放。[3]1月1日住在国外的人，当年不能领取。[47]",
             "官方网站称预定在2027年秋季以后发放，尚未给出日期。[47]日本经济新闻曾在2026年11月报道，计划于2027年秋季首次发放。[13]"
           ]
@@ -64284,7 +64324,7 @@ module.exports = {
             "由居住地的市区町村认定资格并打款到账户。已登记公款领取账户的人，原则上无需申请，由市区町村依职权认定。[2][3]",
             "由公司做过年末调整的职员，或已申报所得税或住民税的人，如果也登记了公款领取账户，就不需要申请。大约在秋季之前，市区町村会寄来认定通知。[47]想免申请领取，有两个期限：",
             [
-              "3月15日前：申报所得。只有工资收入、只在一家公司领工资并做过年末调整的职员无需办理。有经营所得或业务相关杂项所得（包括副业）的人，即使免税也要申报所得税。已申报住民税的，不必再申报所得税。[46]",
+              "3月15日前：申报所得。只有工资收入、只在一家公司领工资并做过年末调整的职员无需办理。有经营所得或业务相关杂项所得（包括副业）的人，即使免税也要申报所得税。在非蓝色申报（白色申报）的家庭事业中工作的家属也需要申报所得税。已申报住民税的，不必再申报所得税。[46]",
               "5月31日前：登记公款领取账户，可在Mynaportal网站或金融机构办理。以前登记过的人，请在Mynaportal上确认登记情况。[46]"
             ],
             "目前公款领取账户的登记率只有约50%，政府表示将推动增加登记。没有登记的人，向居住地的市区町村申请也可以领取。[1][47]",
@@ -64295,9 +64335,9 @@ module.exports = {
           "wr-official",
           "官方网站、咨询电话与防诈骗提醒",
           [
-            "官方信息以内阁府的专题网站（futankeigen-shienkin.go.jp，日语）为准。呼叫中心于2026年12月18日开通，电话0120-955-366（日本国内免费），工作日9点至17点受理，周末、节假日和年末年初休息。[49]",
+            "官方信息以内阁府的专题网站（futankeigen-shienkin.go.jp，日语）为准。呼叫中心于2026年12月18日开通，电话0120-955-366（日本国内免费），自动语音7点至24点，人工为工作日9点至17点（周末、节假日和年末年初休息）。[49][50]",
             "可以估算金额的官方模拟器预定在2027年1月中旬前后上线。截至1月2日还不能使用。[47][48]",
-            "官方网站举例说，工资收入56万至119万日元的人领5,000日元，169万至280万日元的人领2万7,000日元，与上面的对照表一致。合计所得超过188万日元（相当于工资收入280万日元）后，金额逐步减少。社会保险费负担超过13万日元、工资收入在112万至169万日元之间的人，通过加算领到2万7,000日元。[48]不过，同一网站的问答称，2027财年的正式金额和标准将在“新年以后”公布。[47]",
+            "官方网站举例说，工资收入超过56万至119万日元的人领5,000日元，169万至280万日元的人领2万7,000日元，与上面的对照表一致。合计所得超过188万日元（相当于工资收入280万日元）后，金额逐步减少。社会保险费负担超过13万日元、工资收入在112万至169万日元之间的人，通过加算领到2万7,000日元。[48]不过，同一网站的问答称，2027财年的正式金额和标准将在“新年以后”公布。[47]",
             "官方网站说明，地方政府和代办业者不会通过电话或邮件询问姓名、出生日期、住址、个人编号（My Number）或账户信息。遇到可疑联系，请联络居住地的地方政府、附近的警察署，或拨打警察咨询专线#9110。[47]"
           ]
         ],
@@ -64503,7 +64543,7 @@ module.exports = {
         [
           "2026-12-25",
           "2026年12月25日",
-          "内阁通过2027财年预算案。财务省资料列出最高2万7,000日元、每个孩子5,000日元和56万至480万日元的收入线。[43]",
+          "内阁通过2027财年预算案。财务省资料列出最高2万7,000日元、每个孩子5,000日元和超过56万至480万日元的收入线。[43]",
           "decided"
         ],
         [
@@ -64539,7 +64579,7 @@ module.exports = {
         [
           "2029-04",
           "2029年4月",
-          "税率恢复为8%，支援金正式实施（2029财年）。[2][3]",
+          "税率恢复为8%，支援金正式实施（2029财年）。[2][3]2029财年的支援金在4月和秋季前后各发半年的金额。[47]",
           "decided"
         ]
       ],
@@ -64555,7 +64595,7 @@ module.exports = {
         ],
         [
           "年收入多少以内可以领？",
-          "2027财年为工资收入480万日元以内，抚养两个孩子则到554万日元；下限为56万日元（财务省资料）。169万至280万日元可领满额。正式由政令决定。[43]"
+          "2027财年为工资收入480万日元以内，抚养两个孩子则到554万日元；56万日元及以下不符合条件（财务省资料）。169万至280万日元可领满额。自营业者则要求经营所得等超过20万日元、合计所得不超过340万日元（随孩子人数提高）。正式由政令决定。[43][51]"
         ],
         [
           "何时开始？何时到账？",
@@ -64571,7 +64611,7 @@ module.exports = {
         ],
         [
           "不工作的人，或只领养老金的人能领吗？",
-          "条件是上一年有劳动所得，所以不工作的人不属于对象。即使领取养老金，只要仍在工作并负担与在职者相当的税和社会保险费，也属于对象。[2][3]"
+          "条件是上一年有劳动所得，所以不工作的人不属于对象。边工作边领养老金的人，如果税和社会保险费合计减去养老金后超过1万日元，并满足其他条件，就可以领取。[2][51]"
         ],
         [
           "支援金要缴税吗？",
@@ -64590,7 +64630,7 @@ module.exports = {
       "calcIntro": "按12月25日财务省资料中的2027财年最高额计算（每人2万7,000日元，每名未满16岁的孩子5,000日元）。假设工作的成人都领满额，因此实际金额可能因年收入而减少。食品消费税部分假设含税价格正好按税率差下降。输入的内容不会发送到任何地方。[43]",
       "calc": {
         "family": "家庭",
-        "workers": "可能符合条件的劳动者（成人）",
+        "workers": "在工作的成人",
         "workersHint": "上一年工作并有收入的人。年收入169万至280万日元可领满额",
         "kids": "未满16岁的孩子",
         "kidsHint": "2027、2028财年儿童加算的对象",
@@ -64607,7 +64647,7 @@ module.exports = {
         "totalSub": "支援金加上食品消费税下降部分的合计",
         "payH": "支援金（最高额）",
         "payF": "{a} × {w}人 ＋ {k} × {c}人",
-        "payNote": "每人最高额适用于年收入169万至280万日元的人，其他收入会减少或不符合条件。收入线等正式由政令决定。",
+        "payNote": "每人最高额适用于年收入169万至280万日元的人，以及年收入112万至169万日元且社会保险费超过13万日元的人。其他收入会减少或不符合条件。税和社会保险费合计（有养老金的人减去养老金）不超过1万日元的人也不符合条件。收入线等正式由政令决定。",
         "foodH": "食品消费税下降的部分（8%→1%）",
         "foodF": "{f} × {d}/{b} × 12个月",
         "foodNote": "假设含税价格正好按税率差下降计算（含税108日元的商品变为101日元）。实际能降多少取决于商店。",
@@ -64618,7 +64658,10 @@ module.exports = {
         "biNote": "仅供比较的参考行。包括不工作的人在内，全家每个人都算，没有收入界线。不考虑财源。",
         "noJs": "开启JavaScript后，可以改变人数和金额来计算。下面是两名工作的成人、两名未满16岁的孩子、每月食品支出6万日元的示例。",
         "shareH": "分享结果",
-        "shareT": "日本的新支援金，我家最多能领{n}。你家呢？"
+        "shareT": "日本的新支援金，我家最多能领{n}。你家呢？",
+        "dep": "其中受扶养的配偶",
+        "depHint": "由公司职员或公务员扶养的配偶（第3号被保险人），不能领取支援金",
+        "depRow": "受扶养的配偶（第3号被保险人）{n}人不符合条件，按0日元计算。"
       },
       "relatedH": "相关页面",
       "related": [
@@ -64648,7 +64691,7 @@ module.exports = {
       "title": "जापान का वर्कर बर्डन रिलीफ़ पेमेंट: अधिकतम 27,000 येन, कब, किसे, आय के हिसाब से तालिका",
       "short": "वर्कर बर्डन रिलीफ़ पेमेंट",
       "eb": "नीति की व्याख्या",
-      "desc": "जापान का वर्कर बर्डन रिलीफ़ पेमेंट वित्त वर्ष 2027 में हर व्यक्ति को सालाना अधिकतम 27,000 येन है (वित्त मंत्रालय, 25 दिसंबर)। यह 560,000 से 4.8 मिलियन येन कमाने वालों के लिए है और अप्रैल 2027 में शुरू होगा। आय के हिसाब से तालिका, पेंशनभोगियों और फ़्रीलांसरों के जवाब, और कैलकुलेटर।",
+      "desc": "जापान का वर्कर बर्डन रिलीफ़ पेमेंट वित्त वर्ष 2027 में हर व्यक्ति को सालाना अधिकतम 27,000 येन है (वित्त मंत्रालय, 25 दिसंबर)। यह 560,000 येन से ज़्यादा और 4.8 मिलियन येन तक कमाने वालों के लिए है और अप्रैल 2027 में शुरू होगा। आय के हिसाब से तालिका, पेंशनभोगियों और फ़्रीलांसरों के जवाब, और कैलकुलेटर।",
       "asOf": "2 जनवरी 2027 तक की जानकारी। उसी दिन हमने कैबिनेट कार्यालय की आधिकारिक साइट देखी। वित्त वर्ष 2027 की रक़म और आय की सीमाएँ वित्त मंत्रालय के 25 दिसंबर 2026 के दस्तावेज़ों से हैं। औपचारिक रूप से ये मंत्रिमंडल के आदेश से तय होंगी।",
       "lead": [
         "वर्कर बर्डन रिलीफ़ पेमेंट (shūgyōsha futan keigen shienkin) जापान सरकार का एक नया नकद भुगतान है, जो काम करने वाले कम और मध्यम आय के लोगों को मिलेगा। यह उसी विधेयक से बनता है जो खाने-पीने की चीज़ों पर उपभोग कर दो साल के लिए 8% से घटाकर 1% करता है, और सरकार इसे रिफ़ंडेबल टैक्स क्रेडिट की ओर पहला क़दम कहती है।[2][4]",
@@ -64678,7 +64721,7 @@ module.exports = {
         ],
         [
           "पूछताछ",
-          "कॉल सेंटर 0120-955-366 (जापान में मुफ़्त, कामकाजी दिन 9:00–17:00)।[49]",
+          "कॉल सेंटर 0120-955-366 (जापान में मुफ़्त; स्वचालित जवाब 7:00–24:00, कर्मचारी कामकाजी दिन 9:00–17:00)।[50]",
           "decided"
         ]
       ],
@@ -64703,8 +64746,9 @@ module.exports = {
           "लोगों को कितना मिलेगा?",
           [
             "वित्त मंत्रालय के 25 दिसंबर के बजट दस्तावेज़ों के अनुसार वित्त वर्ष 2027 में अधिकतम रक़म हर व्यक्ति को 27,000 येन, कम आय वालों की एकमुश्त रक़म 5,000 येन और 16 साल से कम उम्र के हर बच्चे पर 5,000 येन है। 13 नवंबर को प्रधानमंत्री ने अधिकतम लगभग 25,000 येन बताया था; जीजी प्रेस ने 23 दिसंबर को 2,000 येन की बढ़ोतरी की ख़बर दी।[43][8][45]",
-            "रक़म 5,000 येन से शुरू होती है, सालाना वेतन 1.19 मिलियन येन पार करने पर बढ़ती है और 1.69 मिलियन येन पर अधिकतम हो जाती है। 2.8 मिलियन येन के ऊपर यह घटती है और 4.8 मिलियन येन पर शून्य हो जाती है। ‘आय की दीवार’ (जहाँ से सामाजिक बीमा का प्रीमियम शुरू होता है) पार करने वालों को अधिकतम रक़म तक पहुँचाने वाला अतिरिक्त भुगतान भी है।[43][2]",
+            "रक़म 5,000 येन से शुरू होती है, सालाना वेतन 1.19 मिलियन येन पार करने पर बढ़ती है और 1.69 मिलियन येन पर अधिकतम हो जाती है। 2.8 मिलियन येन के ऊपर यह घटती है और 4.8 मिलियन येन पर शून्य हो जाती है। लेकिन जिनका वेतन 1.12 से 1.69 मिलियन येन है और जो सामाजिक बीमा में 130,000 येन से ज़्यादा देते हैं, उनकी रक़म अतिरिक्त जोड़ से 27,000 येन हो जाती है। यह ‘आय की दीवार’ (जहाँ से प्रीमियम शुरू होता है) पार करने वालों के लिए है।[43][2][48]",
             "पूरी रक़म पाने वाले दंपति और 16 साल से कम उम्र के दो बच्चों को 27,000 × 2 + 5,000 × 2 = सालाना 64,000 येन मिलेंगे (हमारी गणना)।",
+            "बच्चों का जोड़ पिछले साल 31 दिसंबर को आश्रित बच्चों पर तय होता है: वित्त वर्ष 2027 के लिए 31 दिसंबर 2026 को। उसके बाद जन्मे बच्चे उस साल में नहीं गिने जाते।[47]",
             "वित्त वर्ष 2027 का कुल भुगतान केंद्र और स्थानीय सरकारों को मिलाकर 646.4 अरब येन है, जिसमें केंद्र का हिस्सा 430.9 अरब येन है। प्रशासन के लिए 67 अरब येन अलग हैं।[44]",
             "वित्त वर्ष 2029 से पूरी योजना के लिए वही दस्तावेज़ अधिकतम लगभग 100,000 येन, एकमुश्त लगभग 40,000 येन, हर बच्चे पर लगभग 40,000 येन, लगभग 35 मिलियन लोग और 19 साल से कम उम्र के 10 मिलियन बच्चे, और दो आश्रित बच्चों पर 6.4 मिलियन येन की ऊपरी सीमा दिखाते हैं।[43]"
           ]
@@ -64714,16 +64758,17 @@ module.exports = {
           "सालाना आय के हिसाब से रक़म (वित्त वर्ष 2027)",
           [
             {
-              "t": "पिछले साल का वेतन | हर व्यक्ति की सालाना रक़म (बच्चों के बिना) | आधार\n560,000 येन या कम | पात्र नहीं | वित्त मंत्रालय[43]\n560,000 से ज़्यादा, 1.19 मिलियन येन तक | 5,000 येन (एकमुश्त) | वित्त मंत्रालय[43]\n1.5 मिलियन येन | लगभग 19,000 येन | हमारा अनुमान\n1.69 से 2.8 मिलियन येन | 27,000 येन (अधिकतम) | वित्त मंत्रालय[43]\n3 मिलियन येन | लगभग 25,000 येन | हमारा अनुमान\n3.5 मिलियन येन | लगभग 18,000 से 19,000 येन | हमारा अनुमान\n4 मिलियन येन | लगभग 11,000 से 12,000 येन | हमारा अनुमान\n4.5 मिलियन येन | लगभग 5,000 येन | हमारा अनुमान\n4.8 मिलियन येन से ज़्यादा | पात्र नहीं (दो आश्रित बच्चों पर 5.54 मिलियन येन तक) | वित्त मंत्रालय[43]"
+              "t": "पिछले साल का वेतन | हर व्यक्ति की सालाना रक़म (बच्चों के बिना) | आधार\n560,000 येन या कम | पात्र नहीं | वित्त मंत्रालय[43]\n560,000 से ज़्यादा, 1.19 मिलियन येन तक | 5,000 येन (एकमुश्त) | वित्त मंत्रालय[43]\n1.5 मिलियन येन | लगभग 19,000 येन (प्रीमियम 130,000 येन या कम हो तो) | हमारा अनुमान\n1.12 से 1.69 मिलियन येन, और सामाजिक बीमा प्रीमियम 130,000 येन से ज़्यादा | 27,000 येन (अतिरिक्त जोड़ के साथ) | आधिकारिक साइट[48]\n1.69 से 2.8 मिलियन येन | 27,000 येन (अधिकतम) | वित्त मंत्रालय[43]\n3 मिलियन येन | लगभग 25,000 येन | हमारा अनुमान\n3.5 मिलियन येन | लगभग 18,000 से 19,000 येन | हमारा अनुमान\n4 मिलियन येन | लगभग 11,000 से 12,000 येन | हमारा अनुमान\n4.5 मिलियन येन | लगभग 5,000 येन | हमारा अनुमान\n4.8 मिलियन येन से ज़्यादा | पात्र नहीं (दो आश्रित बच्चों पर 5.54 मिलियन येन तक) | वित्त मंत्रालय[43]"
             },
-            "हमारे अनुमान प्रकाशित बिंदुओं के बीच सीधी रेखा खींचते हैं और रक़म को अगले 1,000 येन तक बढ़ाते हैं, जैसा रूपरेखा में लिखा है।[2] जहाँ दायरा दिया है, वहाँ वेतन पर और वेतन की कटौती के बाद की आय पर रेखा खींचने से नतीजा अलग आता है। ‘आय की दीवार’ वाला अतिरिक्त भुगतान और कर व प्रीमियम की शर्त इनमें शामिल नहीं हैं। ये सरकारी रक़में नहीं हैं।"
+            "वेतन इस तालिका में आता हो, तब भी कंपनी कर्मचारी या सरकारी कर्मचारी पर आश्रित जीवनसाथी (श्रेणी 3 के बीमित) पात्र नहीं हैं।[47] जिनका कर और प्रीमियम मिलाकर (पेंशन हो तो उसे घटाकर) 10,000 येन या कम है, वे भी पात्र नहीं हैं।[51]",
+            "हमारे अनुमान प्रकाशित बिंदुओं के बीच सीधी रेखा खींचते हैं और रक़म को अगले 1,000 येन तक बढ़ाते हैं, जैसा रूपरेखा में लिखा है।[2] जहाँ दायरा दिया है, वहाँ वेतन पर और वेतन की कटौती के बाद की आय पर रेखा खींचने से नतीजा अलग आता है। 130,000 येन से ज़्यादा प्रीमियम देने वालों का अतिरिक्त जोड़ इनमें शामिल नहीं है। ये सरकारी रक़में नहीं हैं।"
           ]
         ],
         [
           "wr-who",
           "कौन हक़दार है, और किस आय तक?",
           [
-            "पात्रता व्यक्तिगत है, और अकेले रहने वाले लोग भी शामिल हैं। शर्तें ये हैं: पिछले साल की कमाई से आय (वेतन, और एक तय राशि से ज़्यादा कारोबारी या काम से जुड़ी विविध आय) एक निचली सीमा से ऊपर हो; कुल आय एक ऊपरी सीमा तक या उससे कम हो; और टैक्स और सामाजिक बीमा अंशदान एक तय स्तर से ऊपर हों। जो पेंशनभोगी काम करते हैं और दूसरे कामगारों की तरह अंशदान देते हैं, वे भी हक़दार हैं।[2][3]",
+            "पात्रता व्यक्तिगत है, और अकेले रहने वाले लोग भी शामिल हैं। तीन शर्तें हैं: (1) पिछले साल वेतन 560,000 येन से ज़्यादा हो, या कारोबारी आय या काम से जुड़ी विविध आय 200,000 येन से ज़्यादा हो; (2) कुल आय 3.4 मिलियन येन या कम हो (वेतन के हिसाब से 4.8 मिलियन येन), और यह सीमा आश्रित बच्चों के साथ बढ़ती है; (3) कर और सामाजिक बीमा प्रीमियम का जोड़, सार्वजनिक पेंशन घटाकर, 10,000 येन से ज़्यादा हो। उम्र की कोई सीमा नहीं है, और काम करने वाले पेंशनभोगियों पर भी यही शर्तें लागू हैं। सीमाएँ औपचारिक रूप से मंत्रिमंडल के आदेश से तय होंगी।[51][2][3]",
             "वित्त वर्ष 2027 की सीमाएँ 25 दिसंबर के वित्त मंत्रालय के दस्तावेज़ों में हैं और औपचारिक रूप से मंत्रिमंडल के आदेश से तय होंगी। संख्याएँ इस तरह बदलीं।",
             [
               "अक्टूबर: “एक संदर्भ” के रूप में ख़बर आई कि ऊपरी सीमा व्यक्तिगत सालाना आय के 3 मिलियन येन वाले दायरे में कहीं हो सकती है।[7]",
@@ -64745,7 +64790,7 @@ module.exports = {
               "qa": [
                 [
                   "क्या पेंशनभोगियों को मिलेगा?",
-                  "सिर्फ़ पेंशन पाने वालों को नहीं। पेंशन के साथ काम करने वाले पात्र हैं अगर उनकी कमाई न्यूनतम सीमा से ऊपर है और वे दूसरे कामगारों जितना कर और प्रीमियम देते हैं। जाँच में कर और प्रीमियम के जोड़ से पेंशन घटाई जाती है।[2]"
+                  "सिर्फ़ पेंशन पाने वालों को नहीं। पेंशन के साथ काम करने वाले पात्र हैं अगर उनकी कमाई न्यूनतम सीमा से ऊपर है और उनका कर और सामाजिक बीमा प्रीमियम, पेंशन घटाकर, 10,000 येन से ज़्यादा है। पेंशन इस जोड़ से बड़ी हो तो भुगतान नहीं मिलता।[51][2]"
                 ],
                 [
                   "क्या जीवनसाथी के बीमे पर निर्भर पार्ट-टाइम कामगारों को मिलेगा?",
@@ -64753,15 +64798,15 @@ module.exports = {
                 ],
                 [
                   "क्या स्वरोज़गार और फ़्रीलांसरों को मिलेगा?",
-                  "मिल सकता है। कारोबार की आय और काम से जुड़ी विविध आय एक तय रक़म से ऊपर जाने पर कमाई में गिनी जाती है। वह रक़म मंत्रिमंडल के आदेश से तय होगी और अभी पुष्ट नहीं है।[2][3]"
+                  "मिल सकता है। शर्त यह है कि कारोबारी आय (बिक्री घटा ख़र्च) या काम से जुड़ी विविध आय 200,000 येन से ज़्यादा हो और कुल आय 3.4 मिलियन येन या कम हो; यह सीमा आश्रित बच्चों के साथ बढ़ती है। कर और प्रीमियम भी 10,000 येन से ज़्यादा होने चाहिए। सीमाएँ औपचारिक रूप से मंत्रिमंडल के आदेश से तय होंगी।[51]"
                 ],
                 [
                   "क्या सरकारी कर्मचारियों को मिलेगा?",
-                  "पुष्टि नहीं हुई। रूपरेखा की शर्तें आय और बोझ पर टिकी हैं। हमें सरकारी कर्मचारियों को बाहर रखने वाली कोई बात नहीं मिली, पर उनका ज़िक्र करने वाला कोई दस्तावेज़ भी नहीं मिला।[2]"
+                  "न आधिकारिक शर्तें सरकारी कर्मचारियों को बाहर रखती हैं, न रूपरेखा। उन पर कंपनी कर्मचारियों वाली ही शर्तें लागू होती हैं।[51][2]"
                 ],
                 [
                   "क्या निवासी कर से मुक्त परिवारों को मिलेगा?",
-                  "जाँच परिवार की नहीं, हर व्यक्ति की होती है, और सिर्फ़ करमुक्त होने से फ़ैसला नहीं होता। 5,000 येन की एकमुश्त रक़म उन कामगारों के लिए है जिनकी आय उस स्तर तक है जहाँ आय पर निवासी कर शुरू होता है (अकेले व्यक्ति के लिए 1.19 मिलियन येन वेतन)। काम न करने वाले इसमें शामिल नहीं हैं।[2][43]"
+                  "जाँच परिवार की नहीं, हर व्यक्ति की होती है, और सिर्फ़ करमुक्त होने से फ़ैसला नहीं होता। 5,000 येन की एकमुश्त रक़म उन कामगारों के लिए है जिनकी आय उस स्तर तक है जहाँ आय पर निवासी कर शुरू होता है (अकेले व्यक्ति के लिए 1.19 मिलियन येन वेतन)। काम न करने वाले, और जिनका कर और प्रीमियम मिलाकर 10,000 येन या कम है, इसमें शामिल नहीं हैं।[2][43][51]"
                 ]
               ]
             }
@@ -64771,7 +64816,7 @@ module.exports = {
           "wr-when",
           "यह कब शुरू होगा, और भुगतान कब होगा?",
           [
-            "खाने-पीने की चीज़ों पर 1% की दर दो साल लागू रहेगी, 1 अप्रैल 2027 से 31 मार्च 2029 तक। भुगतान योजना भी अप्रैल 2027 में शुरू होगी और वित्त वर्ष 2027 और 2028 में सिद्धांततः साल में एक बार भुगतान होगा। पूरी योजना वित्त वर्ष 2029 में शुरू होगी, जब दर वापस 8% हो जाएगी।[2][3]",
+            "खाने-पीने की चीज़ों पर 1% की दर दो साल लागू रहेगी, 1 अप्रैल 2027 से 31 मार्च 2029 तक। भुगतान योजना भी अप्रैल 2027 में शुरू होगी और वित्त वर्ष 2027 और 2028 में सिद्धांततः साल में एक बार भुगतान होगा। पूरी योजना वित्त वर्ष 2029 में शुरू होगी, जब दर वापस 8% हो जाएगी।[2][3] सिर्फ़ वित्त वर्ष 2029 में भुगतान दो हिस्सों में होगा: अप्रैल में 2028 के पात्र लोगों को और शरद के आसपास 2029 के पात्र लोगों को, आधे-आधे साल की रक़म।[47]",
             "पात्रता पिछले साल की आय पर आधारित है और उस नगरपालिका द्वारा प्रमाणित होती है जहाँ आप 1 जनवरी को रहते हैं। वित्त वर्ष 2027 के लिए इसका मतलब है 2026 की आय और 1 जनवरी 2027 का आपका पता। प्रमाणन के दो महीने के भीतर भुगतान होता है।[3] जो लोग 1 जनवरी को विदेश में रहते हैं, उन्हें उस साल यह नहीं मिलेगा।[47]",
             "आधिकारिक साइट के अनुसार भुगतान शरद 2027 या उसके बाद करने की योजना है; तारीख़ अभी नहीं दी गई।[47] नवंबर 2026 में निक्केई ने शरद 2027 में पहला भुगतान करने की योजना की ख़बर दी थी।[13]"
           ]
@@ -64783,7 +64828,7 @@ module.exports = {
             "आप जिस नगरपालिका में रहते हैं, वह पात्रता प्रमाणित करती है और आपके खाते में पैसे डालती है। जिन लोगों ने सार्वजनिक धन प्राप्ति खाता पंजीकृत किया है, उन्हें नगरपालिका सिद्धांततः बिना आवेदन के, अपनी ओर से प्रमाणित करती है।[2][3]",
             "आवेदन की ज़रूरत नहीं अगर कंपनी ने आपका साल के अंत का कर समायोजन किया है, या आपने आयकर या निवासी कर का रिटर्न भरा है, और साथ ही सरकारी भुगतान पाने वाला खाता भी पंजीकृत है। नगरपालिका की मंज़ूरी की सूचना लगभग शरद तक आ जाएगी।[47] बिना आवेदन भुगतान पाने के लिए दो समय-सीमाएँ हैं:",
             [
-              "15 मार्च तक: आय की घोषणा। जिन कर्मचारियों की आय सिर्फ़ एक नियोक्ता के वेतन से है और जिनका साल के अंत का समायोजन हो चुका है, उन्हें कुछ नहीं करना। जिन्हें कारोबार या साइड जॉब (काम से जुड़ी विविध आय) से आय है, उन्हें कर न बनने पर भी आयकर रिटर्न भरना होगा। निवासी कर का रिटर्न भर चुके हों तो आयकर रिटर्न की ज़रूरत नहीं।[46]",
+              "15 मार्च तक: आय की घोषणा। जिन कर्मचारियों की आय सिर्फ़ एक नियोक्ता के वेतन से है और जिनका साल के अंत का समायोजन हो चुका है, उन्हें कुछ नहीं करना। जिन्हें कारोबार या साइड जॉब (काम से जुड़ी विविध आय) से आय है, उन्हें कर न बनने पर भी आयकर रिटर्न भरना होगा। ‘ब्लू रिटर्न’ न भरने वाले कारोबार में काम करने वाले परिवार के सदस्यों को भी भरना होगा। निवासी कर का रिटर्न भर चुके हों तो आयकर रिटर्न की ज़रूरत नहीं।[46]",
               "31 मई तक: सरकारी भुगतान पाने वाला खाता पंजीकृत करें, Mynaportal वेबसाइट पर या बैंक में। पहले से पंजीकृत हों तो Mynaportal पर स्थिति जाँच लें।[46]"
             ],
             "अब तक केवल लगभग 50% लोगों ने ऐसा खाता पंजीकृत किया है, और सरकार कहती है कि वह इसे बढ़ाने पर ज़ोर देगी। जिनके पास ऐसा खाता नहीं, वे भी अपनी नगरपालिका में आवेदन करके भुगतान पा सकते हैं।[1][47]",
@@ -64794,9 +64839,9 @@ module.exports = {
           "wr-official",
           "आधिकारिक साइट, फ़ोन नंबर और ठगी से सावधानी",
           [
-            "आधिकारिक जानकारी कैबिनेट कार्यालय की साइट futankeigen-shienkin.go.jp पर है (जापानी में)। कॉल सेंटर 18 दिसंबर 2026 को खुला: 0120-955-366, जापान में मुफ़्त, कामकाजी दिन 9:00 से 17:00; सप्ताहांत, छुट्टियों और नए साल के आसपास बंद।[49]",
+            "आधिकारिक जानकारी कैबिनेट कार्यालय की साइट futankeigen-shienkin.go.jp पर है (जापानी में)। कॉल सेंटर 18 दिसंबर 2026 को खुला: 0120-955-366, जापान में मुफ़्त। स्वचालित जवाब 7:00 से 24:00 तक, कर्मचारी कामकाजी दिन 9:00 से 17:00 तक (छुट्टियों और नए साल को छोड़कर)।[49][50]",
             "भुगतान का अनुमान बताने वाला आधिकारिक सिम्युलेटर जनवरी 2027 के मध्य के आसपास आने की योजना है। 2 जनवरी तक वह उपलब्ध नहीं था।[47][48]",
-            "आधिकारिक साइट के उदाहरणों में 560,000 से 1.19 मिलियन येन के वेतन पर 5,000 येन और 1.69 से 2.8 मिलियन येन पर 27,000 येन हैं, यानी वही जो ऊपर की तालिका में है। कुल आय 1.88 मिलियन येन (वेतन में 2.8 मिलियन येन) से ऊपर जाने पर रक़म धीरे-धीरे घटती है। जो लोग सामाजिक बीमा में 130,000 येन से ज़्यादा देते हैं और जिनका वेतन 1.12 से 1.69 मिलियन येन है, उनकी रक़म अतिरिक्त जोड़ से 27,000 येन हो जाती है।[48] लेकिन उसी साइट के सवाल-जवाब में लिखा है कि वित्त वर्ष 2027 की अंतिम रक़म और सीमाएँ नए साल के बाद बताई जाएँगी।[47]",
+            "आधिकारिक साइट के उदाहरणों में 560,000 येन से ज़्यादा और 1.19 मिलियन येन तक के वेतन पर 5,000 येन और 1.69 से 2.8 मिलियन येन पर 27,000 येन हैं, यानी वही जो ऊपर की तालिका में है। कुल आय 1.88 मिलियन येन (वेतन में 2.8 मिलियन येन) से ऊपर जाने पर रक़म धीरे-धीरे घटती है। जो लोग सामाजिक बीमा में 130,000 येन से ज़्यादा देते हैं और जिनका वेतन 1.12 से 1.69 मिलियन येन है, उनकी रक़म अतिरिक्त जोड़ से 27,000 येन हो जाती है।[48] लेकिन उसी साइट के सवाल-जवाब में लिखा है कि वित्त वर्ष 2027 की अंतिम रक़म और सीमाएँ नए साल के बाद बताई जाएँगी।[47]",
             "आधिकारिक साइट के अनुसार नगरपालिकाएँ और एजेंट फ़ोन या ईमेल से नाम, जन्मतिथि, पता, My Number या बैंक खाते की जानकारी कभी नहीं पूछते। संदिग्ध फ़ोन या संदेश आए तो अपनी नगरपालिका, नज़दीकी पुलिस थाने या पुलिस सलाह लाइन #9110 से संपर्क करें।[47]"
           ]
         ],
@@ -65002,7 +65047,7 @@ module.exports = {
         [
           "2026-12-25",
           "25 दिसंबर 2026",
-          "मंत्रिमंडल ने वित्त वर्ष 2027 का बजट प्रस्ताव मंज़ूर किया। वित्त मंत्रालय के दस्तावेज़ों में अधिकतम 27,000 येन, हर बच्चे पर 5,000 येन और 560,000 से 4.8 मिलियन येन की आय सीमाएँ हैं।[43]",
+          "मंत्रिमंडल ने वित्त वर्ष 2027 का बजट प्रस्ताव मंज़ूर किया। वित्त मंत्रालय के दस्तावेज़ों में अधिकतम 27,000 येन, हर बच्चे पर 5,000 येन और 560,000 येन से ज़्यादा से 4.8 मिलियन येन तक की आय सीमा है।[43]",
           "decided"
         ],
         [
@@ -65038,7 +65083,7 @@ module.exports = {
         [
           "2029-04",
           "अप्रैल 2029",
-          "दर वापस 8% और पूरी योजना शुरू (वित्त वर्ष 2029)।[2][3]",
+          "दर वापस 8% और पूरी योजना शुरू (वित्त वर्ष 2029)।[2][3] वित्त वर्ष 2029 का भुगतान दो हिस्सों में, अप्रैल और शरद के आसपास।[47]",
           "decided"
         ]
       ],
@@ -65054,7 +65099,7 @@ module.exports = {
         ],
         [
           "यह किस आय तक लागू होता है?",
-          "वित्त वर्ष 2027 में 4.8 मिलियन येन के वेतन तक, या दो आश्रित बच्चों पर 5.54 मिलियन येन तक। न्यूनतम सीमा 560,000 येन है, और पूरी रक़म 1.69 से 2.8 मिलियन येन पर मिलती है। सीमाएँ औपचारिक रूप से मंत्रिमंडल के आदेश से तय होंगी।[43]"
+          "वित्त वर्ष 2027 में 4.8 मिलियन येन के वेतन तक, या दो आश्रित बच्चों पर 5.54 मिलियन येन तक। 560,000 येन या कम पर पात्रता नहीं है, और पूरी रक़म 1.69 से 2.8 मिलियन येन पर मिलती है। स्वरोज़गार वालों की कारोबारी आय 200,000 येन से ज़्यादा और कुल आय 3.4 मिलियन येन या कम होनी चाहिए; यह सीमा बच्चों के साथ बढ़ती है। सीमाएँ औपचारिक रूप से मंत्रिमंडल के आदेश से तय होंगी।[43][51]"
         ],
         [
           "यह कब शुरू होगा, और भुगतान कब होगा?",
@@ -65070,7 +65115,7 @@ module.exports = {
         ],
         [
           "क्या काम न करने वाले या पेंशन पर रहने वाले लोग शामिल हैं?",
-          "पिछले साल की कमाई से आय ज़रूरी है, इसलिए काम न करने वाले लोग शामिल नहीं हैं। जो पेंशनभोगी काम करते हैं और दूसरे कामगारों की तरह टैक्स और सामाजिक बीमा अंशदान देते हैं, वे हक़दार हैं।[2][3]"
+          "पिछले साल की कमाई से आय ज़रूरी है, इसलिए काम न करने वाले लोग शामिल नहीं हैं। काम करने वाले पेंशनभोगी तब हक़दार हैं जब उनका कर और सामाजिक बीमा प्रीमियम, पेंशन घटाकर, 10,000 येन से ज़्यादा हो और बाक़ी शर्तें भी पूरी हों।[2][51]"
         ],
         [
           "क्या इस भुगतान पर टैक्स लगता है?",
@@ -65089,7 +65134,7 @@ module.exports = {
       "calcIntro": "यह 25 दिसंबर के वित्त मंत्रालय के दस्तावेज़ों की वित्त वर्ष 2027 की अधिकतम रक़म इस्तेमाल करता है (हर व्यक्ति 27,000 येन, 16 साल से कम उम्र के हर बच्चे पर 5,000 येन)। माना गया है कि हर कामकाजी वयस्क को पूरी रक़म मिलती है, इसलिए आय के हिसाब से आपको कम मिल सकता है। खाने वाले हिस्से में माना गया है कि कर समेत क़ीमतें ठीक कर की दर के अंतर जितनी घटती हैं। आपका डाला हुआ कुछ भी कहीं नहीं भेजा जाता।[43]",
       "calc": {
         "family": "परिवार",
-        "workers": "काम करने वाले वयस्क जो हक़दार हो सकते हैं",
+        "workers": "काम करने वाले वयस्क",
         "workersHint": "जिन्होंने पिछले साल काम करके कमाई की। पूरी रक़म: 1.69 से 2.8 मिलियन येन वेतन",
         "kids": "16 साल से कम उम्र के बच्चे",
         "kidsHint": "वित्त वर्ष 2027 और 2028 में बच्चे वाली अतिरिक्त राशि की उम्र",
@@ -65106,7 +65151,7 @@ module.exports = {
         "totalSub": "रिलीफ़ पेमेंट और खाने पर घटा उपभोग कर",
         "payH": "रिलीफ़ पेमेंट (अधिकतम)",
         "payF": "{a} × {w} + {k} × {c}",
-        "payNote": "प्रति व्यक्ति अधिकतम रक़म 1.69 से 2.8 मिलियन येन के वेतन पर मिलती है। दूसरी आय पर कम या कुछ नहीं मिलता। सीमाएँ औपचारिक रूप से मंत्रिमंडल के आदेश से तय होंगी।",
+        "payNote": "प्रति व्यक्ति अधिकतम रक़म 1.69 से 2.8 मिलियन येन के वेतन पर मिलती है, और 1.12 से 1.69 मिलियन येन के वेतन पर भी अगर सामाजिक बीमा प्रीमियम 130,000 येन से ज़्यादा हो। दूसरी आय पर कम या कुछ नहीं मिलता। जिनका कर और प्रीमियम मिलाकर (पेंशन हो तो उसे घटाकर) 10,000 येन या कम है, वे भी पात्र नहीं हैं। सीमाएँ औपचारिक रूप से मंत्रिमंडल के आदेश से तय होंगी।",
         "foodH": "खाने पर घटा उपभोग कर (8% से 1%)",
         "foodF": "{f} × {d}/{b} × 12 महीने",
         "foodNote": "यह मानता है कि टैक्स सहित दाम ठीक कर दर के अंतर जितने घटते हैं (टैक्स सहित 108 येन की चीज़ 101 येन की हो जाती है)। दाम असल में कितने घटेंगे, यह दुकानों पर निर्भर है।",
@@ -65117,7 +65162,10 @@ module.exports = {
         "biNote": "सिर्फ़ तुलना के लिए एक संदर्भ पंक्ति। परिवार के सभी लोग गिने जाते हैं, काम न करने वाले भी, और आय की कोई सीमा नहीं। फ़ंडिंग पर विचार नहीं किया गया है।",
         "noJs": "आँकड़े बदलने के लिए JavaScript चालू करें। नीचे दो काम करने वाले वयस्कों, 16 साल से कम उम्र के दो बच्चों और महीने में 60,000 येन खाने पर ख़र्च का उदाहरण है।",
         "shareH": "नतीजा शेयर करें",
-        "shareT": "जापान का नया रिलीफ़ पेमेंट: मेरे परिवार को अधिकतम {n} मिल सकते हैं। आपके परिवार को?"
+        "shareT": "जापान का नया रिलीफ़ पेमेंट: मेरे परिवार को अधिकतम {n} मिल सकते हैं। आपके परिवार को?",
+        "dep": "इनमें आश्रित जीवनसाथी",
+        "depHint": "कंपनी कर्मचारी या सरकारी कर्मचारी पर आश्रित जीवनसाथी (श्रेणी 3 के बीमित)। इन्हें यह भुगतान नहीं मिलता",
+        "depRow": "आश्रित जीवनसाथी (श्रेणी 3): {n}। ये पात्र नहीं हैं, इसलिए शून्य गिने गए हैं।"
       },
       "relatedH": "संबंधित पेज",
       "related": [
@@ -65147,7 +65195,7 @@ module.exports = {
       "title": "Pago de alivio para trabajadores de Japón: hasta 27.000 yenes, cuándo y tabla por ingresos",
       "short": "Pago de alivio de cargas para trabajadores",
       "eb": "Explicación de una política",
-      "desc": "El pago de alivio de cargas para trabajadores de Japón es de hasta 27.000 yenes por persona en el año fiscal 2027 (Ministerio de Finanzas, 25 de diciembre). Cubre salarios de 560.000 a 4,8 millones de yenes y empieza en abril de 2027. Tabla por ingresos, respuestas para pensionistas y autónomos, y calculadora.",
+      "desc": "El pago de alivio de cargas para trabajadores de Japón es de hasta 27.000 yenes por persona en el año fiscal 2027 (Ministerio de Finanzas, 25 de diciembre). Cubre salarios de más de 560.000 y hasta 4,8 millones de yenes y empieza en abril de 2027. Tabla por ingresos, respuestas para pensionistas y autónomos, y calculadora.",
       "asOf": "Información a 2 de enero de 2027, día en que consultamos la web oficial de la Oficina del Gabinete. Los importes y umbrales del año fiscal 2027 proceden de los documentos del Ministerio de Finanzas del 25 de diciembre de 2026. Se fijan formalmente por decreto.",
       "lead": [
         "El pago de alivio de cargas para trabajadores (shūgyōsha futan keigen shienkin) es un nuevo pago en efectivo del Estado japonés a las personas que trabajan con ingresos bajos y medios. Lo crea el mismo proyecto de ley que baja el impuesto sobre el consumo de los alimentos del 8% al 1% durante dos años, y el Gobierno lo presenta como el primer paso hacia un crédito fiscal reembolsable.[2][4]",
@@ -65177,7 +65225,7 @@ module.exports = {
         ],
         [
           "Consultas",
-          "Teléfono 0120-955-366, gratuito en Japón, laborables de 9:00 a 17:00.[49]",
+          "Teléfono 0120-955-366, gratuito en Japón. Respuesta automática de 7:00 a 24:00; personal, laborables de 9:00 a 17:00.[50]",
           "decided"
         ]
       ],
@@ -65202,8 +65250,9 @@ module.exports = {
           "¿Cuánto se recibirá?",
           [
             "Los documentos del Ministerio de Finanzas del 25 de diciembre sobre el presupuesto del año fiscal 2027 fijan un máximo de 27.000 yenes por persona, una cantidad fija de 5.000 para ingresos bajos y 5.000 por cada hijo menor de 16 años. El 13 de noviembre la primera ministra había hablado de hasta unos 25.000; Jiji Press informó del aumento de 2.000 yenes el 23 de diciembre.[43][8][45]",
-            "Empieza en los 5.000 yenes fijos, sube cuando el salario anual supera 1,19 millones y llega al máximo en 1,69 millones. Por encima de 2,8 millones baja, hasta cero en 4,8 millones. Quienes han cruzado el «muro de ingresos», donde empiezan las cotizaciones sociales, reciben un complemento pensado para llegar al máximo.[43][2]",
+            "Empieza en los 5.000 yenes fijos, sube cuando el salario anual supera 1,19 millones y llega al máximo en 1,69 millones. Por encima de 2,8 millones baja, hasta cero en 4,8 millones. Pero quienes cobran un salario de 1,12 a 1,69 millones y pagan más de 130.000 yenes de cotizaciones sociales reciben un complemento que lo sube a 27.000 yenes, pensado para quienes han cruzado el «muro de ingresos» donde empiezan las cotizaciones.[43][2][48]",
             "Una pareja que cobre el máximo y tenga dos hijos menores de 16 años recibiría 27.000 × 2 + 5.000 × 2 = 64.000 yenes al año (cálculo nuestro).",
+            "El complemento por hijos depende de los hijos a cargo el 31 de diciembre del año anterior: para el año fiscal 2027, el 31 de diciembre de 2026. Los nacidos después no cuentan para ese año.[47]",
             "El total del año fiscal 2027 es de 646.400 millones de yenes entre el Estado y los gobiernos locales, de los que el Estado paga 430.900 millones. Otros 67.000 millones son para gestión.[44]",
             "Para el sistema completo desde el año fiscal 2029, los mismos documentos muestran un máximo de unos 100.000 yenes, una cantidad fija de unos 40.000, unos 40.000 por hijo, unos 35 millones de personas y 10 millones de menores de 19 años, y un tope de 6,4 millones con dos hijos a cargo.[43]"
           ]
@@ -65213,16 +65262,17 @@ module.exports = {
           "Importe según los ingresos anuales (año fiscal 2027)",
           [
             {
-              "t": "Salario del año anterior | Importe anual por persona, sin hijos | Base\n560.000 yenes o menos | Sin derecho | Ministerio de Finanzas[43]\nMás de 560.000 y hasta 1,19 millones | 5.000 yenes (fijo) | Ministerio de Finanzas[43]\n1,5 millones | Unos 19.000 yenes | Estimación nuestra\nDe 1,69 a 2,8 millones | 27.000 yenes (máximo) | Ministerio de Finanzas[43]\n3 millones | Unos 25.000 yenes | Estimación nuestra\n3,5 millones | Entre 18.000 y 19.000 yenes | Estimación nuestra\n4 millones | Entre 11.000 y 12.000 yenes | Estimación nuestra\n4,5 millones | Unos 5.000 yenes | Estimación nuestra\nMás de 4,8 millones | Sin derecho (hasta 5,54 millones con dos hijos a cargo) | Ministerio de Finanzas[43]"
+              "t": "Salario del año anterior | Importe anual por persona, sin hijos | Base\n560.000 yenes o menos | Sin derecho | Ministerio de Finanzas[43]\nMás de 560.000 y hasta 1,19 millones | 5.000 yenes (fijo) | Ministerio de Finanzas[43]\n1,5 millones | Unos 19.000 yenes (con cotizaciones de 130.000 o menos) | Estimación nuestra\nDe 1,12 a 1,69 millones, con más de 130.000 yenes de cotizaciones | 27.000 yenes (con el complemento) | Web oficial[48]\nDe 1,69 a 2,8 millones | 27.000 yenes (máximo) | Ministerio de Finanzas[43]\n3 millones | Unos 25.000 yenes | Estimación nuestra\n3,5 millones | Entre 18.000 y 19.000 yenes | Estimación nuestra\n4 millones | Entre 11.000 y 12.000 yenes | Estimación nuestra\n4,5 millones | Unos 5.000 yenes | Estimación nuestra\nMás de 4,8 millones | Sin derecho (hasta 5,54 millones con dos hijos a cargo) | Ministerio de Finanzas[43]"
             },
-            "Nuestras estimaciones trazan una línea recta entre los puntos publicados y redondean a los 1.000 yenes superiores, como indica el esquema oficial.[2] Los intervalos reflejan la diferencia entre trazarla sobre el salario o sobre la renta tras la deducción por trabajo. No incluyen el complemento del «muro de ingresos» ni la condición sobre impuestos y cotizaciones. No son importes oficiales."
+            "Aunque tu salario esté en la tabla, no tienes derecho si eres cónyuge a cargo de un asalariado o funcionario (asegurado de la categoría 3).[47] Tampoco si tus impuestos y cotizaciones, restada la pensión si la hay, suman 10.000 yenes o menos.[51]",
+            "Nuestras estimaciones trazan una línea recta entre los puntos publicados y redondean a los 1.000 yenes superiores, como indica el esquema oficial.[2] Los intervalos reflejan la diferencia entre trazarla sobre el salario o sobre la renta tras la deducción por trabajo. No incluyen el complemento para quienes pagan más de 130.000 yenes de cotizaciones. No son importes oficiales."
           ]
         ],
         [
           "wr-who",
           "¿Quién lo recibe y hasta qué ingresos?",
           [
-            "El derecho es individual, y las personas que viven solas también entran. Las condiciones son: ingresos del trabajo el año anterior (salarios, e ingresos de actividades económicas o ingresos varios ligados al trabajo por encima de una cantidad fijada) por encima de un mínimo; renta total igual o inferior a un máximo; e impuestos y cotizaciones sociales por encima de un nivel fijado. Los pensionistas que trabajan y cotizan como los demás trabajadores también lo reciben.[2][3]",
+            "El derecho es individual, y las personas que viven solas también entran. Hay tres condiciones: (1) el año anterior, un salario de más de 560.000 yenes, o rendimientos de un negocio o ingresos varios ligados al trabajo de más de 200.000 yenes; (2) una renta total de 3,4 millones o menos (4,8 millones como salario), límite que sube con los hijos a cargo; y (3) impuestos y cotizaciones sociales que, restadas las pensiones públicas, superen los 10.000 yenes. No hay límite de edad, y a los pensionistas que trabajan se les aplican las mismas condiciones. Los umbrales se fijan formalmente por decreto.[51][2][3]",
             "Los umbrales del año fiscal 2027 figuran en los documentos del Ministerio de Finanzas del 25 de diciembre y se fijan formalmente por decreto. Así fueron cambiando las cifras.",
             [
               "Octubre: como «una referencia», la prensa informó de que el máximo podría situarse en la franja de los 3 millones de yenes de renta individual anual.[7]",
@@ -65230,7 +65280,7 @@ module.exports = {
               "16 de noviembre: la ministra de Finanzas, Katayama, dijo que la «imagen aproximada» son unos 30 millones de personas con ingresos anuales de 1 a 4,5 millones de yenes.[11]",
               "19 de noviembre: en la comisión especial de la cámara alta, la ministra de Finanzas, Katayama, dijo que el Gobierno estudiará fijar en unos 560.000 yenes los ingresos anuales a partir de los cuales se cobra (el mínimo), una cifra recalculada con el salario mínimo del año fiscal 2026; las opciones anteriores eran unos 530.000, 740.000 y unos 1,06 millones de yenes. La NHK informó en el mismo sentido el 20 de noviembre.[18][12]",
               "4 de diciembre: para el sistema completo desde el año fiscal 2029 se informó de un tope de ingresos de unos 4,8 millones de yenes, más alto para quien tiene hijos a cargo (con dos hijos, 5,6 millones en la primera etapa y 6,4 millones en el sistema completo), y de unos 34 millones de perceptores, alrededor del 60% de quienes trabajan.[31][32]",
-              "25 de diciembre: los documentos del Ministerio de Finanzas muestran los umbrales del año fiscal 2027: mínimo de 560.000 yenes, subida desde 1,19 millones, importe íntegro desde 1,69 millones, reducción desde 2,8 millones y tope de 4,8 millones (5,54 millones con dos hijos).[43]"
+              "25 de diciembre: los documentos del Ministerio de Finanzas muestran los umbrales del año fiscal 2027: más de 560.000 yenes como mínimo, subida desde 1,19 millones, importe íntegro desde 1,69 millones, reducción desde 2,8 millones y tope de 4,8 millones (5,54 millones con dos hijos).[43]"
             ],
             "Para el año fiscal 2027 el ministerio calcula unos 34 millones de personas, cerca del 60% de quienes trabajan, más unos 6,5 millones de menores de 16 años a cargo.[43]",
             "Quien no trabajó el año anterior no está incluido. La respuesta para quienes no pueden trabajar por enfermedad, discapacidad o cuidados se estudiará y decidirá durante el año fiscal 2028. Para quienes reciben la asistencia pública, el pago cuenta como ingreso.[2][3]"
@@ -65244,7 +65294,7 @@ module.exports = {
               "qa": [
                 [
                   "¿Lo reciben los pensionistas?",
-                  "No si solo cobran una pensión. Quienes trabajan mientras la cobran tienen derecho si sus ingresos superan el mínimo y pagan impuestos y cotizaciones como los demás trabajadores. La prueba suma impuestos y cotizaciones y resta la pensión.[2]"
+                  "No si solo cobran una pensión. Quienes trabajan mientras la cobran tienen derecho si sus ingresos superan el mínimo y sus impuestos y cotizaciones, restada la pensión, superan los 10.000 yenes. Si la pensión es mayor que los impuestos y cotizaciones, no hay pago.[51][2]"
                 ],
                 [
                   "¿Lo recibe quien trabaja a tiempo parcial y depende del seguro de su cónyuge?",
@@ -65252,15 +65302,15 @@ module.exports = {
                 ],
                 [
                   "¿Lo reciben los autónomos?",
-                  "Pueden recibirlo. Los rendimientos de un negocio y otros ingresos por servicios cuentan a partir de cierta cantidad. Esa cantidad la fija el decreto y no está confirmada.[2][3]"
+                  "Pueden recibirlo. Las condiciones son unos rendimientos del negocio (ventas menos gastos) o ingresos varios ligados al trabajo de más de 200.000 yenes, y una renta total de 3,4 millones o menos, límite que sube con los hijos a cargo. Los impuestos y cotizaciones también deben superar los 10.000 yenes. Los umbrales se fijan formalmente por decreto.[51]"
                 ],
                 [
                   "¿Lo reciben los funcionarios?",
-                  "Sin confirmar. Las condiciones del esquema dependen de los ingresos y las cargas. No encontramos nada que excluya a los funcionarios, pero tampoco ningún documento que los mencione.[2]"
+                  "Ni las condiciones oficiales ni el esquema excluyen a los funcionarios. Se les aplican las mismas condiciones que a los asalariados.[51][2]"
                 ],
                 [
                   "¿Lo reciben los hogares exentos del impuesto de residencia?",
-                  "Se evalúa a cada persona, no al hogar, y estar exento no lo decide. Los 5.000 yenes fijos son para trabajadores hasta el nivel en que empieza el impuesto de residencia sobre la renta (salario de 1,19 millones para una persona sola). Quien no trabaja queda fuera.[2][43]"
+                  "Se evalúa a cada persona, no al hogar, y estar exento no lo decide. Los 5.000 yenes fijos son para trabajadores hasta el nivel en que empieza el impuesto de residencia sobre la renta (salario de 1,19 millones para una persona sola). Quedan fuera quienes no trabajan y quienes suman 10.000 yenes o menos de impuestos y cotizaciones.[2][43][51]"
                 ]
               ]
             }
@@ -65270,7 +65320,7 @@ module.exports = {
           "wr-when",
           "¿Cuándo empieza y cuándo se paga?",
           [
-            "El tipo del 1% para los alimentos se aplica durante dos años, del 1 de abril de 2027 al 31 de marzo de 2029. El sistema de pagos también empieza en abril de 2027 y en los años fiscales 2027 y 2028 se paga, en principio, una vez al año. El sistema completo empieza en el año fiscal 2029, cuando el tipo vuelve al 8%.[2][3]",
+            "El tipo del 1% para los alimentos se aplica durante dos años, del 1 de abril de 2027 al 31 de marzo de 2029. El sistema de pagos también empieza en abril de 2027 y en los años fiscales 2027 y 2028 se paga, en principio, una vez al año. El sistema completo empieza en el año fiscal 2029, cuando el tipo vuelve al 8%.[2][3] Solo el año fiscal 2029 se divide en dos pagos: medio año en abril para quienes tenían derecho en 2028 y medio año hacia el otoño para quienes lo tengan en 2029.[47]",
             "El derecho se basa en los ingresos del año anterior y lo reconoce el municipio donde vives el 1 de enero. Para el año fiscal 2027, eso significa los ingresos de 2026 y tu domicilio el 1 de enero de 2027. El pago llega en los dos meses siguientes al reconocimiento.[3] Quien viva en el extranjero el 1 de enero no puede recibirlo ese año.[47]",
             "La web oficial prevé pagar a partir del otoño de 2027 y aún no da una fecha.[47] En noviembre de 2026 el diario Nikkei había informado de un plan para hacer el primer pago en otoño de 2027.[13]"
           ]
@@ -65282,7 +65332,7 @@ module.exports = {
             "El municipio donde vives reconoce el derecho y paga en tu cuenta. A quienes han registrado una cuenta para recibir fondos públicos, el municipio los reconoce de oficio, en principio sin solicitud.[2][3]",
             "No hace falta solicitarlo si tu empresa te hizo el ajuste fiscal de fin de año, o si has declarado el impuesto sobre la renta o el de residencia, y además tienes registrada una cuenta para recibir fondos públicos. El municipio enviará la notificación hacia el otoño.[47] Para cobrar sin solicitud hay dos plazos:",
             [
-              "Hasta el 15 de marzo: declarar los ingresos. Los empleados con un solo pagador, solo ingresos de salario y ajuste de fin de año no tienen que hacer nada. Quien tenga ingresos de un negocio o ingresos varios por trabajo, incluido un segundo empleo, debe presentar la declaración de la renta aunque no le toque pagar. Si ya ha declarado el impuesto de residencia, no hace falta la de la renta.[46]",
+              "Hasta el 15 de marzo: declarar los ingresos. Los empleados con un solo pagador, solo ingresos de salario y ajuste de fin de año no tienen que hacer nada. Quien tenga ingresos de un negocio o ingresos varios por trabajo, incluido un segundo empleo, debe presentar la declaración de la renta aunque no le toque pagar. También los familiares que trabajan en un negocio que no presenta la declaración azul. Si ya ha declarado el impuesto de residencia, no hace falta la de la renta.[46]",
               "Hasta el 31 de mayo: registrar una cuenta para recibir fondos públicos, en la web Mynaportal o en un banco. Si ya la registraste, comprueba el registro en Mynaportal.[46]"
             ],
             "Hasta ahora solo alrededor del 50% de la población ha registrado esa cuenta, y el Gobierno dice que impulsará el registro. Quienes no la tengan también pueden recibirlo si lo solicitan en el municipio donde viven.[1][47]",
@@ -65293,9 +65343,9 @@ module.exports = {
           "wr-official",
           "Web oficial, teléfono y aviso sobre estafas",
           [
-            "La fuente oficial es la web de la Oficina del Gabinete, futankeigen-shienkin.go.jp (en japonés). Su centro de atención abrió el 18 de diciembre de 2026: 0120-955-366, gratuito en Japón, laborables de 9:00 a 17:00; cierra los fines de semana, los festivos y en Año Nuevo.[49]",
+            "La fuente oficial es la web de la Oficina del Gabinete, futankeigen-shienkin.go.jp (en japonés). Su centro de atención abrió el 18 de diciembre de 2026: 0120-955-366, gratuito en Japón. La respuesta automática funciona de 7:00 a 24:00 y el personal atiende los laborables de 9:00 a 17:00, salvo festivos y Año Nuevo.[49][50]",
             "Está previsto publicar hacia mediados de enero de 2027 un simulador oficial que calcula el importe aproximado. El 2 de enero aún no estaba disponible.[47][48]",
-            "Como ejemplo, la web oficial da 5.000 yenes para salarios de 560.000 a 1,19 millones y 27.000 yenes para salarios de 1,69 a 2,8 millones, lo mismo que nuestra tabla. Con unos ingresos totales superiores a 1,88 millones (un salario de 2,8 millones) el importe baja poco a poco. Un complemento lo sube a 27.000 yenes para quienes pagan más de 130.000 yenes de cotizaciones y cobran un salario de 1,12 a 1,69 millones.[48] Sin embargo, las preguntas frecuentes de la misma web dicen que los importes y umbrales definitivos del año fiscal 2027 se darán a conocer después de Año Nuevo.[47]",
+            "Como ejemplo, la web oficial da 5.000 yenes para salarios de más de 560.000 y hasta 1,19 millones y 27.000 yenes para salarios de 1,69 a 2,8 millones, lo mismo que nuestra tabla. Con unos ingresos totales superiores a 1,88 millones (un salario de 2,8 millones) el importe baja poco a poco. Un complemento lo sube a 27.000 yenes para quienes pagan más de 130.000 yenes de cotizaciones y cobran un salario de 1,12 a 1,69 millones.[48] Sin embargo, las preguntas frecuentes de la misma web dicen que los importes y umbrales definitivos del año fiscal 2027 se darán a conocer después de Año Nuevo.[47]",
             "La web oficial advierte de que los municipios y los gestores nunca piden por teléfono o correo electrónico el nombre, la fecha de nacimiento, la dirección, el número My Number ni los datos bancarios. Ante una llamada o un mensaje sospechoso, contacta con tu municipio, la comisaría más cercana o el #9110 (línea de consulta de la policía).[47]"
           ]
         ],
@@ -65501,7 +65551,7 @@ module.exports = {
         [
           "2026-12-25",
           "25 de diciembre de 2026",
-          "El Gabinete aprueba el proyecto de presupuesto del año fiscal 2027. Los documentos del Ministerio de Finanzas muestran hasta 27.000 yenes, 5.000 por hijo y umbrales de 560.000 a 4,8 millones de yenes.[43]",
+          "El Gabinete aprueba el proyecto de presupuesto del año fiscal 2027. Los documentos del Ministerio de Finanzas muestran hasta 27.000 yenes, 5.000 por hijo y unos ingresos de más de 560.000 y hasta 4,8 millones de yenes.[43]",
           "decided"
         ],
         [
@@ -65537,7 +65587,7 @@ module.exports = {
         [
           "2029-04",
           "Abril de 2029",
-          "El tipo vuelve al 8% y empieza el sistema completo (año fiscal 2029).[2][3]",
+          "El tipo vuelve al 8% y empieza el sistema completo (año fiscal 2029).[2][3] El pago del año fiscal 2029 llega en dos mitades, en abril y hacia el otoño.[47]",
           "decided"
         ]
       ],
@@ -65553,7 +65603,7 @@ module.exports = {
         ],
         [
           "¿Hasta qué ingresos se aplica?",
-          "En el año fiscal 2027, hasta un salario de 4,8 millones de yenes, o 5,54 millones con dos hijos a cargo. El mínimo es de 560.000 yenes, y el importe íntegro va de 1,69 a 2,8 millones. Los umbrales se fijan formalmente por decreto.[43]"
+          "En el año fiscal 2027, hasta un salario de 4,8 millones de yenes, o 5,54 millones con dos hijos a cargo. Con 560.000 yenes o menos no hay derecho, y el importe íntegro va de 1,69 a 2,8 millones. Los autónomos necesitan rendimientos del negocio de más de 200.000 yenes y una renta total de 3,4 millones o menos, límite que sube con los hijos. Los umbrales se fijan formalmente por decreto.[43][51]"
         ],
         [
           "¿Cuándo empieza y cuándo se paga?",
@@ -65569,7 +65619,7 @@ module.exports = {
         ],
         [
           "¿Están incluidas las personas que no trabajan o que viven de una pensión?",
-          "Hacen falta ingresos del trabajo el año anterior, así que quienes no trabajan no están incluidos. Los pensionistas que trabajan y pagan impuestos y cotizaciones sociales como los demás trabajadores sí lo reciben.[2][3]"
+          "Hacen falta ingresos del trabajo el año anterior, así que quienes no trabajan no están incluidos. Los pensionistas que trabajan sí lo reciben si sus impuestos y cotizaciones, restada la pensión, superan los 10.000 yenes y cumplen las demás condiciones.[2][51]"
         ],
         [
           "¿El pago tributa?",
@@ -65588,7 +65638,7 @@ module.exports = {
       "calcIntro": "Usa los máximos del año fiscal 2027 de los documentos del Ministerio de Finanzas del 25 de diciembre (27.000 yenes por persona y 5.000 por hijo menor de 16 años). Supone que cada adulto que trabaja cobra el importe íntegro, así que según los ingresos puede ser menos. En los alimentos supone que los precios con impuestos bajan exactamente lo que cambia el tipo. Nada de lo que introduzcas se envía a ningún sitio.[43]",
       "calc": {
         "family": "Hogar",
-        "workers": "Adultos que trabajan y podrían recibirlo",
+        "workers": "Adultos que trabajan",
         "workersHint": "Personas que trabajaron y tuvieron ingresos el año pasado. Íntegro: salario de 1,69 a 2,8 millones de yenes",
         "kids": "Hijos menores de 16 años",
         "kidsHint": "La edad para el suplemento por hijo en los años fiscales 2027 y 2028",
@@ -65605,7 +65655,7 @@ module.exports = {
         "totalSub": "El pago de alivio más la bajada del impuesto sobre el consumo de los alimentos",
         "payH": "Pago de alivio (máximo)",
         "payF": "{a} × {w} + {k} × {c}",
-        "payNote": "El máximo por persona corresponde a salarios de 1,69 a 2,8 millones de yenes. Con otros ingresos se cobra menos o nada. Los umbrales se fijan formalmente por decreto.",
+        "payNote": "El máximo por persona corresponde a salarios de 1,69 a 2,8 millones de yenes, y a salarios de 1,12 a 1,69 millones con más de 130.000 yenes de cotizaciones sociales. Con otros ingresos se cobra menos o nada. Tampoco tiene derecho quien suma 10.000 yenes o menos de impuestos y cotizaciones, una vez restada la pensión si la hay. Los umbrales se fijan formalmente por decreto.",
         "foodH": "Bajada del impuesto sobre el consumo de los alimentos (del 8% al 1%)",
         "foodF": "{f} × {d}/{b} × 12 meses",
         "foodNote": "Supone que los precios con impuestos bajan exactamente lo que cambia el tipo (un producto de 108 yenes con impuestos pasa a 101 yenes). Cuánto bajen de verdad los precios depende de las tiendas.",
@@ -65616,7 +65666,10 @@ module.exports = {
         "biNote": "Una línea de referencia solo para comparar. Cuentan todos los miembros del hogar, también quienes no trabajan, y no hay límite de ingresos. No se tiene en cuenta la financiación.",
         "noJs": "Activa JavaScript para cambiar los números. Abajo está el ejemplo de dos adultos que trabajan, dos hijos menores de 16 años y 60.000 yenes al mes de gasto en alimentos.",
         "shareH": "Comparte el resultado",
-        "shareT": "El nuevo pago de Japón: a mi hogar le tocarían hasta {n}. ¿Y al tuyo?"
+        "shareT": "El nuevo pago de Japón: a mi hogar le tocarían hasta {n}. ¿Y al tuyo?",
+        "dep": "De ellos, cónyuges a cargo",
+        "depHint": "Cónyuges a cargo de un asalariado o funcionario (asegurados de la categoría 3). No pueden recibir el pago",
+        "depRow": "Cónyuges a cargo (categoría 3): {n}. No tienen derecho y cuentan como cero."
       },
       "relatedH": "Páginas relacionadas",
       "related": [
@@ -65646,7 +65699,7 @@ module.exports = {
       "title": "Japans Entlastungszahlung für Erwerbstätige: bis 27.000 Yen, wann, für wen, Tabelle",
       "short": "Entlastungszahlung für Erwerbstätige",
       "eb": "Erklärt",
-      "desc": "Japans Entlastungszahlung für Erwerbstätige beträgt im Fiskaljahr 2027 bis zu 27.000 Yen pro Person (Finanzministerium, 25. Dezember). Sie gilt für Gehälter von 560.000 bis 4,8 Millionen Yen und startet im April 2027. Mit Tabelle nach Einkommen, Antworten für Rentner und Selbstständige und Rechner.",
+      "desc": "Japans Entlastungszahlung für Erwerbstätige beträgt im Fiskaljahr 2027 bis zu 27.000 Yen pro Person (Finanzministerium, 25. Dezember). Sie gilt für Gehälter über 560.000 und bis 4,8 Millionen Yen und startet im April 2027. Mit Tabelle nach Einkommen, Antworten für Rentner und Selbstständige und Rechner.",
       "asOf": "Stand 2. Januar 2027; an diesem Tag haben wir die offizielle Seite des Kabinettsbüros geprüft. Beträge und Einkommensgrenzen für das Fiskaljahr 2027 stammen aus den Unterlagen des Finanzministeriums vom 25. Dezember 2026. Förmlich legt sie eine Kabinettsverordnung fest.",
       "lead": [
         "Die Entlastungszahlung für Erwerbstätige (shūgyōsha futan keigen shienkin) ist eine neue Geldleistung des japanischen Staates an Menschen mit niedrigem und mittlerem Einkommen, die arbeiten. Sie wird mit demselben Gesetzentwurf eingeführt, der die Verbrauchsteuer auf Lebensmittel für zwei Jahre von 8 % auf 1 % senkt, und die Regierung nennt sie den ersten Schritt zu einer erstattungsfähigen Steuergutschrift.[2][4]",
@@ -65676,7 +65729,7 @@ module.exports = {
         ],
         [
           "Fragen",
-          "Callcenter 0120-955-366, in Japan gebührenfrei, werktags 9 bis 17 Uhr.[49]",
+          "Callcenter 0120-955-366, in Japan gebührenfrei. Automatische Ansage 7 bis 24 Uhr, Mitarbeiter werktags 9 bis 17 Uhr.[50]",
           "decided"
         ]
       ],
@@ -65701,8 +65754,9 @@ module.exports = {
           "Wie viel bekommt man?",
           [
             "Die Unterlagen des Finanzministeriums vom 25. Dezember zum Haushaltsentwurf 2027 nennen höchstens 27.000 Yen pro Person, einen Festbetrag von 5.000 Yen bei niedrigem Einkommen und 5.000 Yen für jedes Kind unter 16. Am 13. November hatte die Premierministerin von bis zu etwa 25.000 Yen gesprochen; Jiji Press berichtete am 23. Dezember über die Erhöhung um 2.000 Yen.[43][8][45]",
-            "Sie beginnt beim Festbetrag von 5.000 Yen, steigt ab einem Jahresgehalt von 1,19 Millionen und erreicht bei 1,69 Millionen den Höchstbetrag. Über 2,8 Millionen sinkt sie und endet bei 4,8 Millionen. Wer die „Einkommensmauer“ überschritten hat, ab der Sozialbeiträge fällig werden, erhält einen Zuschlag, der bis zum Höchstbetrag aufstocken soll.[43][2]",
+            "Sie beginnt beim Festbetrag von 5.000 Yen, steigt ab einem Jahresgehalt von 1,19 Millionen und erreicht bei 1,69 Millionen den Höchstbetrag. Über 2,8 Millionen sinkt sie und endet bei 4,8 Millionen. Wer aber 1,12 bis 1,69 Millionen Yen Gehalt bezieht und mehr als 130.000 Yen Sozialbeiträge zahlt, kommt durch einen Zuschlag auf 27.000 Yen. Er ist für Menschen gedacht, die die „Einkommensmauer“ überschritten haben, ab der Beiträge fällig werden.[43][2][48]",
             "Ein Paar, das zweimal den vollen Betrag erhält und zwei Kinder unter 16 hat, bekäme 27.000 × 2 + 5.000 × 2 = 64.000 Yen im Jahr (unsere Rechnung).",
+            "Für den Kinderzuschlag zählen die Kinder, die Sie am 31. Dezember des Vorjahres unterhalten, für das Fiskaljahr 2027 also am 31. Dezember 2026. Später geborene Kinder zählen für dieses Jahr nicht.[47]",
             "Insgesamt sind es im Fiskaljahr 2027 646,4 Milliarden Yen von Staat und Kommunen, davon trägt der Staat 430,9 Milliarden. Weitere 67 Milliarden entfallen auf die Verwaltung.[44]",
             "Für das volle System ab dem Fiskaljahr 2029 zeigen dieselben Unterlagen höchstens etwa 100.000 Yen, einen Festbetrag von etwa 40.000, etwa 40.000 pro Kind, rund 35 Millionen Menschen und 10 Millionen Kinder unter 19 sowie eine Obergrenze von 6,4 Millionen Yen mit zwei unterhaltenen Kindern.[43]"
           ]
@@ -65712,16 +65766,17 @@ module.exports = {
           "Betrag nach Jahreseinkommen (Fiskaljahr 2027)",
           [
             {
-              "t": "Gehalt im Vorjahr | Betrag pro Person und Jahr, ohne Kinder | Grundlage\n560.000 Yen oder weniger | Kein Anspruch | Finanzministerium[43]\nÜber 560.000 bis 1,19 Millionen | 5.000 Yen (Festbetrag) | Finanzministerium[43]\n1,5 Millionen | Etwa 19.000 Yen | Unsere Schätzung\n1,69 bis 2,8 Millionen | 27.000 Yen (Höchstbetrag) | Finanzministerium[43]\n3 Millionen | Etwa 25.000 Yen | Unsere Schätzung\n3,5 Millionen | Etwa 18.000 bis 19.000 Yen | Unsere Schätzung\n4 Millionen | Etwa 11.000 bis 12.000 Yen | Unsere Schätzung\n4,5 Millionen | Etwa 5.000 Yen | Unsere Schätzung\nÜber 4,8 Millionen | Kein Anspruch (bis 5,54 Millionen mit zwei unterhaltenen Kindern) | Finanzministerium[43]"
+              "t": "Gehalt im Vorjahr | Betrag pro Person und Jahr, ohne Kinder | Grundlage\n560.000 Yen oder weniger | Kein Anspruch | Finanzministerium[43]\nÜber 560.000 bis 1,19 Millionen | 5.000 Yen (Festbetrag) | Finanzministerium[43]\n1,5 Millionen | Etwa 19.000 Yen (bei höchstens 130.000 Yen Beiträgen) | Unsere Schätzung\n1,12 bis 1,69 Millionen bei mehr als 130.000 Yen Sozialbeiträgen | 27.000 Yen (mit Zuschlag) | Offizielle Seite[48]\n1,69 bis 2,8 Millionen | 27.000 Yen (Höchstbetrag) | Finanzministerium[43]\n3 Millionen | Etwa 25.000 Yen | Unsere Schätzung\n3,5 Millionen | Etwa 18.000 bis 19.000 Yen | Unsere Schätzung\n4 Millionen | Etwa 11.000 bis 12.000 Yen | Unsere Schätzung\n4,5 Millionen | Etwa 5.000 Yen | Unsere Schätzung\nÜber 4,8 Millionen | Kein Anspruch (bis 5,54 Millionen mit zwei unterhaltenen Kindern) | Finanzministerium[43]"
             },
-            "Unsere Schätzungen verbinden die veröffentlichten Punkte mit einer Geraden und runden auf die nächsten 1.000 Yen auf, wie es die Eckpunkte vorsehen.[2] Spannen zeigen den Unterschied, ob man die Gerade über das Gehalt oder über das Einkommen nach Werbungskostenabzug legt. Der Zuschlag an der „Einkommensmauer“ und die Bedingung zu Steuern und Beiträgen fehlen darin. Es sind keine amtlichen Beträge."
+            "Auch wenn Ihr Gehalt in der Tabelle steht: Ehepartner, die von Angestellten oder Beamten unterhalten werden (Kategorie 3), haben keinen Anspruch.[47] Dasselbe gilt, wenn Steuern und Beiträge nach Abzug einer Rente höchstens 10.000 Yen betragen.[51]",
+            "Unsere Schätzungen verbinden die veröffentlichten Punkte mit einer Geraden und runden auf die nächsten 1.000 Yen auf, wie es die Eckpunkte vorsehen.[2] Spannen zeigen den Unterschied, ob man die Gerade über das Gehalt oder über das Einkommen nach Werbungskostenabzug legt. Der Zuschlag bei mehr als 130.000 Yen Beiträgen fehlt darin. Es sind keine amtlichen Beträge."
           ]
         ],
         [
           "wr-who",
           "Wer ist berechtigt, und bis zu welchem Einkommen?",
           [
-            "Die Berechtigung gilt pro Person, Alleinstehende sind eingeschlossen. Die Bedingungen: Erwerbseinkommen im Vorjahr (Lohn sowie Einkünfte aus Gewerbe oder arbeitsbezogene sonstige Einkünfte über einem bestimmten Betrag) über einer Untergrenze; Gesamteinkommen höchstens bis zu einer Obergrenze; und Steuern und Sozialversicherungsbeiträge über einem bestimmten Niveau. Auch Rentnerinnen und Rentner, die arbeiten und Beiträge wie andere Erwerbstätige zahlen, sind berechtigt.[2][3]",
+            "Die Berechtigung gilt pro Person, Alleinstehende sind eingeschlossen. Es gibt drei Bedingungen: (1) im Vorjahr ein Gehalt über 560.000 Yen oder Einkünfte aus Gewerbe oder arbeitsbezogene sonstige Einkünfte über 200.000 Yen; (2) ein Gesamteinkommen von höchstens 3,4 Millionen Yen (als Gehalt 4,8 Millionen), wobei die Grenze mit unterhaltenen Kindern steigt; (3) Steuern und Sozialversicherungsbeiträge, die nach Abzug öffentlicher Renten über 10.000 Yen liegen. Das Alter spielt keine Rolle, und für arbeitende Rentner gelten dieselben Bedingungen. Förmlich legt eine Kabinettsverordnung die Grenzen fest.[51][2][3]",
             "Die Grenzen für das Fiskaljahr 2027 stehen in den Unterlagen des Finanzministeriums vom 25. Dezember und werden förmlich per Kabinettsverordnung festgelegt. So haben sich die Zahlen entwickelt.",
             [
               "Oktober: Als „eine Orientierung“ wurde eine mögliche Obergrenze bei einem individuellen Jahreseinkommen im Bereich von 3 Millionen Yen berichtet.[7]",
@@ -65743,7 +65798,7 @@ module.exports = {
               "qa": [
                 [
                   "Bekommen Rentner die Zahlung?",
-                  "Nicht, wer nur eine Rente bezieht. Wer neben der Rente arbeitet, ist berechtigt, wenn der Verdienst über der Untergrenze liegt und Steuern und Beiträge wie bei anderen Erwerbstätigen anfallen. Geprüft wird die Summe aus Steuern und Beiträgen abzüglich der Rente.[2]"
+                  "Nicht, wer nur eine Rente bezieht. Wer neben der Rente arbeitet, ist berechtigt, wenn der Verdienst über der Untergrenze liegt und Steuern und Sozialbeiträge abzüglich der Rente über 10.000 Yen liegen. Ist die Rente höher als Steuern und Beiträge, gibt es keine Zahlung.[51][2]"
                 ],
                 [
                   "Bekommen Teilzeitkräfte die Zahlung, die über den Ehepartner versichert sind?",
@@ -65751,15 +65806,15 @@ module.exports = {
                 ],
                 [
                   "Bekommen Selbstständige und Freiberufler die Zahlung?",
-                  "Das ist möglich. Einkünfte aus Gewerbe und sonstige Einkünfte aus Aufträgen zählen als Arbeitseinkommen, sobald sie einen bestimmten Betrag übersteigen. Diesen Betrag regelt die Kabinettsverordnung, er ist nicht bestätigt.[2][3]"
+                  "Das ist möglich. Bedingung sind Einkünfte aus Gewerbe (Umsatz minus Kosten) oder arbeitsbezogene sonstige Einkünfte über 200.000 Yen und ein Gesamteinkommen von höchstens 3,4 Millionen Yen; diese Grenze steigt mit unterhaltenen Kindern. Auch Steuern und Beiträge müssen über 10.000 Yen liegen. Förmlich legt eine Kabinettsverordnung die Grenzen fest.[51]"
                 ],
                 [
                   "Bekommen Beamte die Zahlung?",
-                  "Nicht bestätigt. Die Bedingungen in den Eckpunkten hängen an Einkommen und Belastung. Einen Ausschluss von Beamten haben wir nicht gefunden, aber auch keine Unterlage, die sie erwähnt.[2]"
+                  "Weder die offiziellen Bedingungen noch die Eckpunkte schließen Beamte aus. Für sie gelten dieselben Bedingungen wie für Angestellte.[51][2]"
                 ],
                 [
                   "Bekommen Haushalte die Zahlung, die von der Einwohnersteuer befreit sind?",
-                  "Geprüft wird die Person, nicht der Haushalt, und die Befreiung allein entscheidet nicht. Der Festbetrag von 5.000 Yen ist für Erwerbstätige bis zu dem Niveau gedacht, ab dem die einkommensabhängige Einwohnersteuer beginnt (1,19 Millionen Yen Gehalt bei Alleinstehenden). Wer nicht arbeitet, ist nicht erfasst.[2][43]"
+                  "Geprüft wird die Person, nicht der Haushalt, und die Befreiung allein entscheidet nicht. Der Festbetrag von 5.000 Yen ist für Erwerbstätige bis zu dem Niveau gedacht, ab dem die einkommensabhängige Einwohnersteuer beginnt (1,19 Millionen Yen Gehalt bei Alleinstehenden). Nicht erfasst ist, wer nicht arbeitet oder auf höchstens 10.000 Yen Steuern und Beiträge kommt.[2][43][51]"
                 ]
               ]
             }
@@ -65769,7 +65824,7 @@ module.exports = {
           "wr-when",
           "Wann beginnt sie, und wann wird gezahlt?",
           [
-            "Der Satz von 1 % auf Lebensmittel gilt zwei Jahre, vom 1. April 2027 bis zum 31. März 2029. Auch die Zahlung beginnt im April 2027 und wird in den Fiskaljahren 2027 und 2028 grundsätzlich einmal im Jahr geleistet. Die volle Regelung beginnt im Fiskaljahr 2029, wenn der Satz wieder auf 8 % steigt.[2][3]",
+            "Der Satz von 1 % auf Lebensmittel gilt zwei Jahre, vom 1. April 2027 bis zum 31. März 2029. Auch die Zahlung beginnt im April 2027 und wird in den Fiskaljahren 2027 und 2028 grundsätzlich einmal im Jahr geleistet. Die volle Regelung beginnt im Fiskaljahr 2029, wenn der Satz wieder auf 8 % steigt.[2][3] Nur das Fiskaljahr 2029 wird geteilt: je ein halber Jahresbetrag im April an die Berechtigten von 2028 und etwa im Herbst an die Berechtigten von 2029.[47]",
             "Die Berechtigung richtet sich nach dem Einkommen des Vorjahres und wird von der Gemeinde festgestellt, in der man am 1. Januar wohnt. Für das Fiskaljahr 2027 heißt das: Einkommen 2026 und Wohnsitz am 1. Januar 2027. Gezahlt wird innerhalb von zwei Monaten nach der Feststellung.[3] Wer am 1. Januar im Ausland wohnt, bekommt die Zahlung in diesem Jahr nicht.[47]",
             "Laut offizieller Seite ist die Zahlung ab Herbst 2027 geplant; ein Datum nennt sie noch nicht.[47] Die Nikkei hatte im November 2026 von einem Plan berichtet, erstmals im Herbst 2027 zu zahlen.[13]"
           ]
@@ -65781,7 +65836,7 @@ module.exports = {
             "Die Wohngemeinde stellt die Berechtigung fest und überweist auf Ihr Konto. Bei Menschen, die ein Konto für öffentliche Zahlungen registriert haben, stellt die Gemeinde die Berechtigung grundsätzlich von Amts wegen fest, ohne Antrag.[2][3]",
             "Kein Antrag ist nötig, wenn der Arbeitgeber den Lohnsteuerausgleich zum Jahresende gemacht hat oder Sie eine Einkommen- oder Einwohnersteuererklärung abgegeben haben und außerdem ein Konto für öffentliche Zahlungen registriert ist. Der Bescheid der Gemeinde soll bis etwa Herbst kommen.[47] Für die Zahlung ohne Antrag gelten zwei Fristen:",
             [
-              "Bis 15. März: Einkommen erklären. Angestellte mit nur einem Arbeitgeber, ausschließlich Lohneinkommen und Jahresausgleich müssen nichts tun. Wer Einkünfte aus einem Gewerbe oder sonstige Arbeitseinkünfte hat, auch aus einem Nebenjob, muss eine Einkommensteuererklärung abgeben, selbst wenn keine Steuer anfällt. Wer die Einwohnersteuer erklärt hat, braucht sie nicht.[46]",
+              "Bis 15. März: Einkommen erklären. Angestellte mit nur einem Arbeitgeber, ausschließlich Lohneinkommen und Jahresausgleich müssen nichts tun. Wer Einkünfte aus einem Gewerbe oder sonstige Arbeitseinkünfte hat, auch aus einem Nebenjob, muss eine Einkommensteuererklärung abgeben, selbst wenn keine Steuer anfällt. Das gilt auch für Angehörige, die in einem Betrieb ohne „blaue“ Steuererklärung mitarbeiten. Wer die Einwohnersteuer erklärt hat, braucht sie nicht.[46]",
               "Bis 31. Mai: ein Konto für öffentliche Zahlungen registrieren, auf der Website Mynaportal oder bei einer Bank. Wer schon eines registriert hat, prüft den Eintrag auf Mynaportal.[46]"
             ],
             "Bisher haben nur etwa 50 % der Menschen ein solches Konto registriert, und die Regierung will die Zahl erhöhen. Auch Menschen ohne ein solches Konto können die Zahlung bekommen, wenn sie sie bei ihrer Wohngemeinde beantragen.[1][47]",
@@ -65792,9 +65847,9 @@ module.exports = {
           "wr-official",
           "Offizielle Seite, Telefon und Warnung vor Betrug",
           [
-            "Offizielle Quelle ist die Seite des Kabinettsbüros, futankeigen-shienkin.go.jp (auf Japanisch). Das Callcenter ist seit dem 18. Dezember 2026 erreichbar: 0120-955-366, in Japan gebührenfrei, werktags 9 bis 17 Uhr; an Wochenenden, Feiertagen und über Neujahr geschlossen.[49]",
+            "Offizielle Quelle ist die Seite des Kabinettsbüros, futankeigen-shienkin.go.jp (auf Japanisch). Das Callcenter ist seit dem 18. Dezember 2026 erreichbar: 0120-955-366, in Japan gebührenfrei. Die automatische Ansage läuft von 7 bis 24 Uhr, Mitarbeiter sind werktags von 9 bis 17 Uhr erreichbar, außer an Feiertagen und über Neujahr.[49][50]",
             "Ein offizieller Rechner für den ungefähren Betrag soll etwa Mitte Januar 2027 erscheinen. Am 2. Januar war er noch nicht verfügbar.[47][48]",
-            "Als Beispiele nennt die offizielle Seite 5.000 Yen bei Gehältern von 560.000 bis 1,19 Millionen Yen und 27.000 Yen bei 1,69 bis 2,8 Millionen Yen, genau wie unsere Tabelle oben. Ab einem Gesamteinkommen von 1,88 Millionen Yen (Gehalt: 2,8 Millionen Yen) sinkt der Betrag allmählich. Wer mehr als 130.000 Yen Sozialbeiträge zahlt und 1,12 bis 1,69 Millionen Yen Gehalt bezieht, kommt durch einen Zuschlag auf 27.000 Yen.[48] In den häufigen Fragen derselben Seite heißt es allerdings, die endgültigen Beträge und Grenzen für das Fiskaljahr 2027 würden nach Neujahr bekannt gegeben.[47]",
+            "Als Beispiele nennt die offizielle Seite 5.000 Yen bei Gehältern über 560.000 und bis 1,19 Millionen Yen und 27.000 Yen bei 1,69 bis 2,8 Millionen Yen, genau wie unsere Tabelle oben. Ab einem Gesamteinkommen von 1,88 Millionen Yen (Gehalt: 2,8 Millionen Yen) sinkt der Betrag allmählich. Wer mehr als 130.000 Yen Sozialbeiträge zahlt und 1,12 bis 1,69 Millionen Yen Gehalt bezieht, kommt durch einen Zuschlag auf 27.000 Yen.[48] In den häufigen Fragen derselben Seite heißt es allerdings, die endgültigen Beträge und Grenzen für das Fiskaljahr 2027 würden nach Neujahr bekannt gegeben.[47]",
             "Gemeinden und Dienstleister fragen laut offizieller Seite nie per Telefon oder E-Mail nach Name, Geburtsdatum, Adresse, My Number oder Kontodaten. Bei verdächtigen Anrufen oder Nachrichten wenden Sie sich an Ihre Gemeinde, die nächste Polizeiwache oder die #9110 (Beratungsnummer der Polizei).[47]"
           ]
         ],
@@ -66000,7 +66055,7 @@ module.exports = {
         [
           "2026-12-25",
           "25. Dezember 2026",
-          "Das Kabinett beschließt den Haushaltsentwurf für das Fiskaljahr 2027. Unterlagen des Finanzministeriums zeigen bis zu 27.000 Yen, 5.000 pro Kind und Grenzen von 560.000 bis 4,8 Millionen Yen.[43]",
+          "Das Kabinett beschließt den Haushaltsentwurf für das Fiskaljahr 2027. Unterlagen des Finanzministeriums zeigen bis zu 27.000 Yen, 5.000 pro Kind und Einkommen von über 560.000 bis 4,8 Millionen Yen.[43]",
           "decided"
         ],
         [
@@ -66036,7 +66091,7 @@ module.exports = {
         [
           "2029-04",
           "April 2029",
-          "Der Satz steigt wieder auf 8 %, und die volle Regelung beginnt (Fiskaljahr 2029).[2][3]",
+          "Der Satz steigt wieder auf 8 %, und die volle Regelung beginnt (Fiskaljahr 2029).[2][3] Die Zahlung für das Fiskaljahr 2029 kommt in zwei Hälften, im April und etwa im Herbst.[47]",
           "decided"
         ]
       ],
@@ -66052,7 +66107,7 @@ module.exports = {
         ],
         [
           "Bis zu welchem Einkommen gilt sie?",
-          "Im Fiskaljahr 2027 bis zu einem Gehalt von 4,8 Millionen Yen, mit zwei unterhaltenen Kindern bis 5,54 Millionen. Die Untergrenze liegt bei 560.000 Yen, den vollen Betrag gibt es von 1,69 bis 2,8 Millionen. Förmlich legt eine Kabinettsverordnung die Grenzen fest.[43]"
+          "Im Fiskaljahr 2027 bis zu einem Gehalt von 4,8 Millionen Yen, mit zwei unterhaltenen Kindern bis 5,54 Millionen. Bei 560.000 Yen oder weniger besteht kein Anspruch, den vollen Betrag gibt es von 1,69 bis 2,8 Millionen. Selbstständige brauchen Einkünfte aus Gewerbe über 200.000 Yen und ein Gesamteinkommen von höchstens 3,4 Millionen; diese Grenze steigt mit Kindern. Förmlich legt eine Kabinettsverordnung die Grenzen fest.[43][51]"
         ],
         [
           "Wann beginnt sie, und wann wird gezahlt?",
@@ -66068,7 +66123,7 @@ module.exports = {
         ],
         [
           "Sind Menschen erfasst, die nicht arbeiten oder von einer Rente leben?",
-          "Voraussetzung ist Erwerbseinkommen im Vorjahr, daher sind Menschen, die nicht arbeiten, nicht erfasst. Rentnerinnen und Rentner, die arbeiten und Steuern und Sozialversicherungsbeiträge wie andere Erwerbstätige zahlen, sind berechtigt.[2][3]"
+          "Voraussetzung ist Erwerbseinkommen im Vorjahr, daher sind Menschen, die nicht arbeiten, nicht erfasst. Rentnerinnen und Rentner, die arbeiten, sind berechtigt, wenn ihre Steuern und Sozialbeiträge abzüglich der Rente über 10.000 Yen liegen und sie die übrigen Bedingungen erfüllen.[2][51]"
         ],
         [
           "Ist die Zahlung steuerpflichtig?",
@@ -66087,7 +66142,7 @@ module.exports = {
       "calcIntro": "Gerechnet wird mit den Höchstbeträgen für das Fiskaljahr 2027 aus den Unterlagen des Finanzministeriums vom 25. Dezember (27.000 Yen pro Person, 5.000 Yen pro Kind unter 16). Angenommen ist, dass alle erwerbstätigen Erwachsenen den vollen Betrag erhalten; je nach Einkommen kann es weniger sein. Bei Lebensmitteln ist angenommen, dass die Preise inklusive Steuer genau um die Änderung des Satzes sinken. Ihre Eingaben werden nirgendwohin gesendet.[43]",
       "calc": {
         "family": "Haushalt",
-        "workers": "Erwerbstätige Erwachsene, die berechtigt sein könnten",
+        "workers": "Erwerbstätige Erwachsene",
         "workersHint": "Personen, die im Vorjahr gearbeitet und verdient haben. Voller Betrag: Gehalt von 1,69 bis 2,8 Millionen Yen",
         "kids": "Kinder unter 16",
         "kidsHint": "Die Altersgrenze für den Kinderzuschlag in den Fiskaljahren 2027 und 2028",
@@ -66104,7 +66159,7 @@ module.exports = {
         "totalSub": "Entlastungszahlung plus niedrigere Verbrauchsteuer auf Lebensmittel",
         "payH": "Entlastungszahlung (Höchstbetrag)",
         "payF": "{a} × {w} + {k} × {c}",
-        "payNote": "Der Höchstbetrag pro Person gilt für Gehälter von 1,69 bis 2,8 Millionen Yen. Bei anderen Einkommen ist es weniger oder nichts. Die Grenzen legt förmlich eine Kabinettsverordnung fest.",
+        "payNote": "Der Höchstbetrag pro Person gilt für Gehälter von 1,69 bis 2,8 Millionen Yen und für Gehälter von 1,12 bis 1,69 Millionen Yen bei mehr als 130.000 Yen Sozialbeiträgen. Bei anderen Einkommen ist es weniger oder nichts. Keinen Anspruch hat auch, wer nach Abzug einer Rente auf höchstens 10.000 Yen Steuern und Beiträge kommt. Die Grenzen legt förmlich eine Kabinettsverordnung fest.",
         "foodH": "Niedrigere Verbrauchsteuer auf Lebensmittel (8 % auf 1 %)",
         "foodF": "{f} × {d}/{b} × 12 Monate",
         "foodNote": "Angenommen wird, dass die Bruttopreise genau um die Änderung des Steuersatzes sinken (ein Artikel für 108 Yen inklusive Steuer kostet dann 101 Yen). Wie stark die Preise tatsächlich sinken, hängt von den Geschäften ab.",
@@ -66115,7 +66170,10 @@ module.exports = {
         "biNote": "Nur eine Vergleichszeile. Alle im Haushalt zählen, auch wer nicht arbeitet, und es gibt keine Einkommensgrenze. Die Finanzierung ist nicht berücksichtigt.",
         "noJs": "Schalten Sie JavaScript ein, um die Zahlen zu ändern. Unten steht das Beispiel mit zwei erwerbstätigen Erwachsenen, zwei Kindern unter 16 und 60.000 Yen Lebensmittelausgaben im Monat.",
         "shareH": "Ergebnis teilen",
-        "shareT": "Japans neue Entlastungszahlung: Mein Haushalt bekäme bis zu {n}. Und Ihrer?"
+        "shareT": "Japans neue Entlastungszahlung: Mein Haushalt bekäme bis zu {n}. Und Ihrer?",
+        "dep": "Davon mitversicherte Ehepartner",
+        "depHint": "Ehepartner, die von Angestellten oder Beamten unterhalten werden (Versicherte der Kategorie 3). Sie können die Zahlung nicht bekommen",
+        "depRow": "Mitversicherte Ehepartner (Kategorie 3): {n}. Sie haben keinen Anspruch und zählen mit null."
       },
       "relatedH": "Verwandte Seiten",
       "related": [
@@ -66145,7 +66203,7 @@ module.exports = {
       "title": "دفعة تخفيف العبء عن العاملين في اليابان: حتى 27,000 ين، متى ولمن، مع جدول حسب الدخل",
       "short": "دفعة تخفيف العبء عن العاملين",
       "eb": "شرح سياسة",
-      "desc": "تبلغ دفعة تخفيف العبء عن العاملين في اليابان حتى 27,000 ين للفرد في السنة المالية 2027 (وزارة المالية، 25 ديسمبر). وتشمل من يكسبون من 560,000 إلى 4.8 ملايين ين، وتبدأ في أبريل 2027. مع جدول حسب الدخل وإجابات للمتقاعدين والعاملين لحسابهم وحاسبة.",
+      "desc": "تبلغ دفعة تخفيف العبء عن العاملين في اليابان حتى 27,000 ين للفرد في السنة المالية 2027 (وزارة المالية، 25 ديسمبر). وتشمل من يكسبون أكثر من 560,000 ين وحتى 4.8 ملايين ين، وتبدأ في أبريل 2027. مع جدول حسب الدخل وإجابات للمتقاعدين والعاملين لحسابهم وحاسبة.",
       "asOf": "المعلومات حتى 2 يناير 2027، وهو اليوم الذي راجعنا فيه الموقع الرسمي لمكتب مجلس الوزراء. أما مبالغ السنة المالية 2027 وحدود الدخل فمن وثائق وزارة المالية المؤرخة 25 ديسمبر 2026. وتُحدَّد رسميًا بمرسوم حكومي.",
       "lead": [
         "دفعة تخفيف العبء عن العاملين (باليابانية: شوغيوشا فوتان كيغين شيينكين) دفعة نقدية جديدة من الدولة اليابانية لذوي الدخل المنخفض والمتوسط الذين يعملون. ينشئها مشروع القانون نفسه الذي يخفّض ضريبة الاستهلاك على الغذاء من 8% إلى 1% لمدة عامين، وتصفها الحكومة بأنها الخطوة الأولى نحو ائتمان ضريبي قابل للاسترداد.[2][4]",
@@ -66175,7 +66233,7 @@ module.exports = {
         ],
         [
           "الاستفسار",
-          "مركز الاتصال ⁦0120-955-366⁩، مجاني داخل اليابان، أيام العمل من 9:00 إلى 17:00.[49]",
+          "مركز الاتصال ⁦0120-955-366⁩، مجاني داخل اليابان. الرد الآلي من 7:00 إلى 24:00، والموظفون أيام العمل من 9:00 إلى 17:00.[50]",
           "decided"
         ]
       ],
@@ -66200,8 +66258,9 @@ module.exports = {
           "كم سيحصل الناس؟",
           [
             "تنص وثائق وزارة المالية المؤرخة 25 ديسمبر بشأن مشروع ميزانية السنة المالية 2027 على حد أقصى قدره 27,000 ين للفرد، ومبلغ ثابت قدره 5,000 ين لذوي الدخل المنخفض، و5,000 ين لكل طفل دون 16 عامًا. وكانت رئيسة الوزراء قد تحدثت في 13 نوفمبر عن نحو 25,000 ين كحد أقصى، وأوردت وكالة جيجي في 23 ديسمبر خبر زيادة 2,000 ين.[43][8][45]",
-            "يبدأ المبلغ بـ5,000 ين ثابتة، ويرتفع حين يتجاوز الراتب السنوي 1.19 مليون ين، ويبلغ حده الأقصى عند 1.69 مليون ين. وفوق 2.8 مليون ين ينخفض حتى يصل إلى الصفر عند 4.8 ملايين ين. ومن تجاوز «جدار الدخل» الذي تبدأ عنده اشتراكات التأمين الاجتماعي يحصل على إضافة ترفع المبلغ إلى الحد الأقصى.[43][2]",
+            "يبدأ المبلغ بـ5,000 ين ثابتة، ويرتفع حين يتجاوز الراتب السنوي 1.19 مليون ين، ويبلغ حده الأقصى عند 1.69 مليون ين. وفوق 2.8 مليون ين ينخفض حتى يصل إلى الصفر عند 4.8 ملايين ين. لكن من يتراوح راتبه بين 1.12 و1.69 مليون ين ويدفع أكثر من 130,000 ين اشتراكات تأمين اجتماعي يصل مبلغه بإضافة إلى 27,000 ين، وهي موجهة إلى من تجاوز «جدار الدخل» الذي تبدأ عنده الاشتراكات.[43][2][48]",
             "الزوجان اللذان يحصلان على المبلغ كاملًا ولديهما طفلان دون 16 عامًا ينالان 27,000 × 2 + 5,000 × 2 = 64,000 ين سنويًا (حسابنا).",
+            "تعتمد إضافة الأطفال على الأطفال المعالين في 31 ديسمبر من السنة السابقة، أي 31 ديسمبر 2026 للسنة المالية 2027. ولا يُحتسب لتلك السنة من يولد بعد ذلك.[47]",
             "يبلغ الإجمالي في السنة المالية 2027 نحو 646.4 مليار ين من الدولة والحكومات المحلية، تتحمل الدولة منها 430.9 مليار ين. وهناك 67 مليار ين أخرى للإدارة.[44]",
             "بالنسبة إلى النظام الكامل من السنة المالية 2029، تعرض الوثائق نفسها حدًا أقصى بنحو 100,000 ين، ومبلغًا ثابتًا بنحو 40,000 ين، ونحو 40,000 ين لكل طفل، ونحو 35 مليون شخص و10 ملايين طفل دون 19 عامًا، وسقفًا قدره 6.4 ملايين ين مع طفلين معالين.[43]"
           ]
@@ -66211,16 +66270,17 @@ module.exports = {
           "المبلغ حسب الدخل السنوي (السنة المالية 2027)",
           [
             {
-              "t": "راتب السنة السابقة | المبلغ السنوي للفرد دون إضافة الأطفال | الأساس\n560,000 ين أو أقل | غير مستحق | وزارة المالية[43]\nأكثر من 560,000 وحتى 1.19 مليون ين | 5,000 ين (ثابت) | وزارة المالية[43]\n1.5 مليون ين | نحو 19,000 ين | تقديرنا\nمن 1.69 إلى 2.8 مليون ين | 27,000 ين (الحد الأقصى) | وزارة المالية[43]\n3 ملايين ين | نحو 25,000 ين | تقديرنا\n3.5 ملايين ين | من 18,000 إلى 19,000 ين تقريبًا | تقديرنا\n4 ملايين ين | من 11,000 إلى 12,000 ين تقريبًا | تقديرنا\n4.5 ملايين ين | نحو 5,000 ين | تقديرنا\nأكثر من 4.8 ملايين ين | غير مستحق (حتى 5.54 ملايين مع طفلين معالين) | وزارة المالية[43]"
+              "t": "راتب السنة السابقة | المبلغ السنوي للفرد دون إضافة الأطفال | الأساس\n560,000 ين أو أقل | غير مستحق | وزارة المالية[43]\nأكثر من 560,000 وحتى 1.19 مليون ين | 5,000 ين (ثابت) | وزارة المالية[43]\n1.5 مليون ين | نحو 19,000 ين (إذا كانت الاشتراكات 130,000 ين أو أقل) | تقديرنا\nمن 1.12 إلى 1.69 مليون ين مع اشتراكات تأمين اجتماعي تتجاوز 130,000 ين | 27,000 ين (مع الإضافة) | الموقع الرسمي[48]\nمن 1.69 إلى 2.8 مليون ين | 27,000 ين (الحد الأقصى) | وزارة المالية[43]\n3 ملايين ين | نحو 25,000 ين | تقديرنا\n3.5 ملايين ين | من 18,000 إلى 19,000 ين تقريبًا | تقديرنا\n4 ملايين ين | من 11,000 إلى 12,000 ين تقريبًا | تقديرنا\n4.5 ملايين ين | نحو 5,000 ين | تقديرنا\nأكثر من 4.8 ملايين ين | غير مستحق (حتى 5.54 ملايين مع طفلين معالين) | وزارة المالية[43]"
             },
-            "ترسم تقديراتنا خطًا مستقيمًا بين النقاط المنشورة وتقرّب إلى أعلى 1,000 ين كما ينص المخطط الرسمي.[2] ويعكس النطاق في بعض الصفوف الفرق بين رسم الخط على الراتب أو على الدخل بعد خصم العمل. ولا تشمل إضافة «جدار الدخل» ولا شرط الضرائب والاشتراكات المدفوعة. وهي ليست مبالغ رسمية."
+            "حتى لو كان راتبك ضمن الجدول، فلا تستحق الدفعة إذا كنت زوجًا أو زوجة معالًا من موظف شركة أو موظف حكومي (الفئة 3).[47] ولا يستحقها أيضًا من يبلغ مجموع ضرائبه واشتراكاته 10,000 ين أو أقل بعد طرح المعاش إن وُجد.[51]",
+            "ترسم تقديراتنا خطًا مستقيمًا بين النقاط المنشورة وتقرّب إلى أعلى 1,000 ين كما ينص المخطط الرسمي.[2] ويعكس النطاق في بعض الصفوف الفرق بين رسم الخط على الراتب أو على الدخل بعد خصم العمل. ولا تشمل الإضافة لمن تتجاوز اشتراكاتهم 130,000 ين. وهي ليست مبالغ رسمية."
           ]
         ],
         [
           "wr-who",
           "من يستحقها، وحتى أي دخل؟",
           [
-            "الأهلية فردية، ويشمل ذلك العُزّاب. والشروط هي: أن يتجاوز دخل العمل في العام السابق (الأجور، ودخل الأعمال أو الدخل المتنوع المرتبط بالعمل فوق مبلغ محدد) حدًا أدنى؛ وأن يكون الدخل الإجمالي عند حد أعلى أو دونه؛ وأن تتجاوز الضرائب واشتراكات التأمين الاجتماعي مستوى محددًا. ويستحقها أيضًا المتقاعدون الذين يعملون ويدفعون الاشتراكات مثل غيرهم من العاملين.[2][3]",
+            "الأهلية فردية، ويشمل ذلك العُزّاب. والشروط ثلاثة: (1) أن يتجاوز راتب السنة السابقة 560,000 ين، أو يتجاوز دخل الأعمال أو الدخل المتنوع المرتبط بالعمل 200,000 ين؛ (2) ألا يزيد مجموع الدخل على 3.4 ملايين ين (4.8 ملايين ين راتبًا)، وهو حد يرتفع مع الأطفال المعالين؛ (3) أن يتجاوز مجموع الضرائب واشتراكات التأمين الاجتماعي، بعد طرح المعاش العام، 10,000 ين. ولا يوجد شرط للسن، وتنطبق الشروط نفسها على المتقاعدين العاملين. وتُحدَّد الحدود رسميًا بمرسوم حكومي.[51][2][3]",
             "وردت حدود السنة المالية 2027 في وثائق وزارة المالية المؤرخة 25 ديسمبر، وتُحدَّد رسميًا بمرسوم حكومي. وهكذا تطورت الأرقام.",
             [
               "أكتوبر: بوصفه «مرجعًا واحدًا»، أفادت التقارير بإمكان أن يقع الحد الأعلى عند دخل فردي سنوي في حدود 3 ملايين ين وما فوقها بقليل.[7]",
@@ -66242,7 +66302,7 @@ module.exports = {
               "qa": [
                 [
                   "هل يحصل عليها المتقاعدون؟",
-                  "ليس من يعيش على المعاش وحده. أما من يعمل وهو يتقاضى معاشًا فيستحقها إذا تجاوز دخله من العمل الحد الأدنى وكان يدفع ضرائب واشتراكات كغيره من العاملين. ويُحسب ذلك بجمع الضرائب والاشتراكات ثم طرح المعاش.[2]"
+                  "ليس من يعيش على المعاش وحده. أما من يعمل وهو يتقاضى معاشًا فيستحقها إذا تجاوز دخله من العمل الحد الأدنى، وتجاوز مجموع ضرائبه واشتراكاته بعد طرح المعاش 10,000 ين. وإذا كان المعاش أكبر من هذا المجموع فلا تُصرف الدفعة.[51][2]"
                 ],
                 [
                   "هل يحصل عليها العامل بدوام جزئي المشمول بتأمين الزوج أو الزوجة؟",
@@ -66250,15 +66310,15 @@ module.exports = {
                 ],
                 [
                   "هل يحصل عليها العاملون لحسابهم؟",
-                  "هذا ممكن. فدخل الأعمال والدخل المتنوع المرتبط بالعمل يُحتسبان بعد تجاوز مبلغ معين. ويحدد المرسوم هذا المبلغ، ولم يتأكد بعد.[2][3]"
+                  "هذا ممكن. والشرط أن يتجاوز دخل الأعمال (المبيعات ناقص النفقات) أو الدخل المتنوع المرتبط بالعمل 200,000 ين، وألا يزيد مجموع الدخل على 3.4 ملايين ين، وهو حد يرتفع مع الأطفال المعالين. ويجب أيضًا أن تتجاوز الضرائب والاشتراكات 10,000 ين. وتُحدَّد الحدود رسميًا بمرسوم حكومي.[51]"
                 ],
                 [
                   "هل يحصل عليها الموظفون الحكوميون؟",
-                  "لم يتأكد ذلك. فشروط المخطط تقوم على الدخل والأعباء، ولم نجد ما يستبعد الموظفين الحكوميين، لكننا لم نجد أيضًا وثيقة تذكرهم.[2]"
+                  "لا تستبعد الشروط الرسمية ولا المخطط الموظفين الحكوميين، وتنطبق عليهم الشروط نفسها المطبقة على موظفي الشركات.[51][2]"
                 ],
                 [
                   "هل تحصل عليها الأسر المعفاة من ضريبة الإقامة؟",
-                  "يُقيَّم الفرد لا الأسرة، والإعفاء وحده لا يحسم الأمر. والمبلغ الثابت 5,000 ين مخصص للعاملين حتى المستوى الذي تبدأ عنده ضريبة الإقامة على الدخل (راتب 1.19 مليون ين لمن يعيش وحده). ومن لا يعمل غير مشمول.[2][43]"
+                  "يُقيَّم الفرد لا الأسرة، والإعفاء وحده لا يحسم الأمر. والمبلغ الثابت 5,000 ين مخصص للعاملين حتى المستوى الذي تبدأ عنده ضريبة الإقامة على الدخل (راتب 1.19 مليون ين لمن يعيش وحده). ولا يُشمل من لا يعمل، ولا من يبلغ مجموع ضرائبه واشتراكاته 10,000 ين أو أقل.[2][43][51]"
                 ]
               ]
             }
@@ -66268,7 +66328,7 @@ module.exports = {
           "wr-when",
           "متى تبدأ، ومتى تُصرف؟",
           [
-            "تُطبَّق نسبة الـ1% على الغذاء لمدة عامين، من 1 أبريل 2027 إلى 31 مارس 2029. ويبدأ نظام الدفعة أيضًا في أبريل 2027، ويُصرف في السنتين الماليتين 2027 و2028 مرة واحدة في السنة من حيث المبدأ. ويبدأ النظام الكامل في السنة المالية 2029، حين تعود النسبة إلى 8%.[2][3]",
+            "تُطبَّق نسبة الـ1% على الغذاء لمدة عامين، من 1 أبريل 2027 إلى 31 مارس 2029. ويبدأ نظام الدفعة أيضًا في أبريل 2027، ويُصرف في السنتين الماليتين 2027 و2028 مرة واحدة في السنة من حيث المبدأ. ويبدأ النظام الكامل في السنة المالية 2029، حين تعود النسبة إلى 8%.[2][3] وتُقسم السنة المالية 2029 وحدها إلى دفعتين: نصف المبلغ السنوي في أبريل لمستحقي 2028، ونصفه في الخريف تقريبًا لمستحقي 2029.[47]",
             "تقوم الأهلية على دخل العام السابق، وتعتمدها البلدية التي تسكن فيها في 1 يناير. وللسنة المالية 2027 يعني ذلك دخل عام 2026 وعنوانك في 1 يناير 2027. ويُصرف المبلغ خلال شهرين من الاعتماد.[3] ومن كان يسكن خارج اليابان في 1 يناير لا يحصل عليها في تلك السنة.[47]",
             "يقول الموقع الرسمي إن الصرف مقرر في خريف 2027 أو بعده، ولم يذكر تاريخًا بعد.[47] وكانت صحيفة نيكاي قد أفادت في نوفمبر 2026 بوجود خطة لصرف الدفعة الأولى في خريف 2027.[13]"
           ]
@@ -66280,7 +66340,7 @@ module.exports = {
             "تعتمد البلدية التي تسكن فيها الأهلية وتحوّل المبلغ إلى حسابك. ومن سجّلوا حسابًا لاستلام الأموال العامة تعتمدهم البلدية بمبادرة منها، دون طلب، من حيث المبدأ.[2][3]",
             "لا حاجة إلى طلب إذا أجرى صاحب العمل التسوية الضريبية لنهاية السنة، أو قدّمت إقرار ضريبة الدخل أو ضريبة السكن، وكنت قد سجّلت أيضًا حسابًا لاستلام الأموال العامة. ويصل إشعار البلدية بحلول الخريف تقريبًا.[47] وللحصول عليها دون طلب هناك موعدان:",
             [
-              "حتى 15 مارس: التصريح بالدخل. لا يلزم أي إجراء للموظف الذي يقتصر دخله على راتب من جهة واحدة وأُجريت له التسوية. أما من لديه دخل من عمل حر أو دخل متنوع من العمل، بما في ذلك العمل الإضافي، فعليه تقديم إقرار ضريبة الدخل حتى لو لم تكن عليه ضريبة. ومن قدّم إقرار ضريبة السكن لا يحتاج إلى إقرار ضريبة الدخل.[46]",
+              "حتى 15 مارس: التصريح بالدخل. لا يلزم أي إجراء للموظف الذي يقتصر دخله على راتب من جهة واحدة وأُجريت له التسوية. أما من لديه دخل من عمل حر أو دخل متنوع من العمل، بما في ذلك العمل الإضافي، فعليه تقديم إقرار ضريبة الدخل حتى لو لم تكن عليه ضريبة. وكذلك أفراد الأسرة العاملون في نشاط لا يقدّم «الإقرار الأزرق». ومن قدّم إقرار ضريبة السكن لا يحتاج إلى إقرار ضريبة الدخل.[46]",
               "حتى 31 مايو: تسجيل حساب لاستلام الأموال العامة عبر موقع ⁦Mynaportal⁩ أو في مصرف. ومن سجّل حسابًا من قبل فليتحقق من التسجيل على ⁦Mynaportal⁩.[46]"
             ],
             "لم يسجّل مثل هذا الحساب حتى الآن سوى نحو 50% من الناس، وتقول الحكومة إنها ستعمل على رفع هذه النسبة. ويمكن لمن ليس لديهم حساب الحصول عليها أيضًا بتقديم طلب إلى البلدية التي يسكنون فيها.[1][47]",
@@ -66291,9 +66351,9 @@ module.exports = {
           "wr-official",
           "الموقع الرسمي ورقم الهاتف والتحذير من الاحتيال",
           [
-            "المصدر الرسمي هو موقع مكتب مجلس الوزراء ⁦futankeigen-shienkin.go.jp⁩ (باليابانية). وقد افتُتح مركز الاتصال في 18 ديسمبر 2026: ⁦0120-955-366⁩، مجاني داخل اليابان، أيام العمل من 9:00 إلى 17:00، ويغلق في عطلة نهاية الأسبوع والعطل الرسمية ورأس السنة.[49]",
+            "المصدر الرسمي هو موقع مكتب مجلس الوزراء ⁦futankeigen-shienkin.go.jp⁩ (باليابانية). وقد افتُتح مركز الاتصال في 18 ديسمبر 2026: ⁦0120-955-366⁩، مجاني داخل اليابان. يعمل الرد الآلي من 7:00 إلى 24:00، ويرد الموظفون أيام العمل من 9:00 إلى 17:00 عدا العطل الرسمية ورأس السنة.[49][50]",
             "ومن المقرر نشر محاكٍ رسمي يقدّر المبلغ في منتصف يناير 2027 تقريبًا. ولم يكن متاحًا بعد في 2 يناير.[47][48]",
-            "يعطي الموقع الرسمي أمثلة: 5,000 ين للرواتب من 560,000 إلى 1.19 مليون ين، و27,000 ين للرواتب من 1.69 إلى 2.8 مليون ين، وهي مطابقة لجدولنا أعلاه. وإذا تجاوز مجموع الدخل 1.88 مليون ين (راتب 2.8 مليون ين) يقل المبلغ تدريجيًا. ومن يدفع أكثر من 130,000 ين اشتراكات تأمين اجتماعي ويتراوح راتبه بين 1.12 و1.69 مليون ين يصل مبلغه بعلاوة إلى 27,000 ين.[48] لكن الأسئلة الشائعة في الموقع نفسه تقول إن المبالغ والحدود النهائية للسنة المالية 2027 ستُعرض بعد رأس السنة.[47]",
+            "يعطي الموقع الرسمي أمثلة: 5,000 ين للرواتب فوق 560,000 وحتى 1.19 مليون ين، و27,000 ين للرواتب من 1.69 إلى 2.8 مليون ين، وهي مطابقة لجدولنا أعلاه. وإذا تجاوز مجموع الدخل 1.88 مليون ين (راتب 2.8 مليون ين) يقل المبلغ تدريجيًا. ومن يدفع أكثر من 130,000 ين اشتراكات تأمين اجتماعي ويتراوح راتبه بين 1.12 و1.69 مليون ين يصل مبلغه بعلاوة إلى 27,000 ين.[48] لكن الأسئلة الشائعة في الموقع نفسه تقول إن المبالغ والحدود النهائية للسنة المالية 2027 ستُعرض بعد رأس السنة.[47]",
             "يقول الموقع الرسمي إن البلديات ووكلاء تقديم الطلبات لا يسألون أبدًا بالهاتف أو البريد الإلكتروني عن الاسم أو تاريخ الميلاد أو العنوان أو رقم ⁦My Number⁩ أو بيانات الحساب. وعند تلقي اتصال أو رسالة مشبوهة، اتصل ببلديتك أو بأقرب مركز شرطة أو بالرقم ⁦#9110⁩ (خط استشارات الشرطة).[47]"
           ]
         ],
@@ -66499,7 +66559,7 @@ module.exports = {
         [
           "2026-12-25",
           "25 ديسمبر 2026",
-          "أقر مجلس الوزراء مشروع ميزانية السنة المالية 2027. وتعرض وثائق وزارة المالية حتى 27,000 ين، و5,000 ين لكل طفل، وحدود دخل من 560,000 إلى 4.8 ملايين ين.[43]",
+          "أقر مجلس الوزراء مشروع ميزانية السنة المالية 2027. وتعرض وثائق وزارة المالية حتى 27,000 ين، و5,000 ين لكل طفل، ودخلًا يزيد على 560,000 ين وحتى 4.8 ملايين ين.[43]",
           "decided"
         ],
         [
@@ -66535,7 +66595,7 @@ module.exports = {
         [
           "2029-04",
           "أبريل 2029",
-          "تعود النسبة إلى 8% ويبدأ النظام الكامل (السنة المالية 2029).[2][3]",
+          "تعود النسبة إلى 8% ويبدأ النظام الكامل (السنة المالية 2029).[2][3] وتُصرف دفعة السنة المالية 2029 على نصفين، في أبريل وفي الخريف تقريبًا.[47]",
           "decided"
         ]
       ],
@@ -66551,7 +66611,7 @@ module.exports = {
         ],
         [
           "حتى أي دخل تُطبَّق؟",
-          "في السنة المالية 2027 حتى راتب قدره 4.8 ملايين ين، أو 5.54 ملايين مع طفلين معالين. والحد الأدنى 560,000 ين، والمبلغ الكامل من 1.69 إلى 2.8 مليون ين. وتُحدَّد الحدود رسميًا بمرسوم حكومي.[43]"
+          "في السنة المالية 2027 حتى راتب قدره 4.8 ملايين ين، أو 5.54 ملايين مع طفلين معالين. ولا يُستحق عند 560,000 ين أو أقل، والمبلغ الكامل من 1.69 إلى 2.8 مليون ين. أما العاملون لحسابهم فيلزم أن يتجاوز دخل أعمالهم 200,000 ين وألا يزيد مجموع دخلهم على 3.4 ملايين ين، وهو حد يرتفع مع الأطفال. وتُحدَّد الحدود رسميًا بمرسوم حكومي.[43][51]"
         ],
         [
           "متى تبدأ، ومتى تُصرف؟",
@@ -66567,7 +66627,7 @@ module.exports = {
         ],
         [
           "هل يشمل ذلك من لا يعملون أو من يعيشون على معاش تقاعدي؟",
-          "يُشترط وجود دخل من العمل في العام السابق، فلا يشمل من لا يعملون. أما المتقاعدون الذين يعملون ويدفعون الضرائب واشتراكات التأمين الاجتماعي مثل غيرهم من العاملين فيستحقونها.[2][3]"
+          "يُشترط وجود دخل من العمل في العام السابق، فلا يشمل من لا يعملون. أما المتقاعدون الذين يعملون فيستحقونها إذا تجاوز مجموع ضرائبهم واشتراكاتهم بعد طرح المعاش 10,000 ين واستوفوا بقية الشروط.[2][51]"
         ],
         [
           "هل تخضع الدفعة للضريبة؟",
@@ -66586,7 +66646,7 @@ module.exports = {
       "calcIntro": "يستخدم الحساب الحد الأقصى للسنة المالية 2027 من وثائق وزارة المالية المؤرخة 25 ديسمبر (27,000 ين للفرد و5,000 ين لكل طفل دون 16 عامًا). ويفترض أن كل بالغ عامل يحصل على المبلغ كاملًا، لذا قد يقل المبلغ حسب الدخل. وفي الغذاء يفترض أن الأسعار شاملة الضريبة تنخفض بقدر تغير النسبة تمامًا. لا يُرسل أي شيء تدخله إلى أي مكان.[43]",
       "calc": {
         "family": "الأسرة",
-        "workers": "البالغون العاملون الذين قد يستحقونها",
+        "workers": "البالغون العاملون",
         "workersHint": "من عمل وكسب دخلًا في السنة الماضية. المبلغ الكامل: راتب من 1.69 إلى 2.8 مليون ين",
         "kids": "الأطفال دون 16 عامًا",
         "kidsHint": "سن الإضافة الخاصة بالأطفال في السنتين الماليتين 2027 و2028",
@@ -66603,7 +66663,7 @@ module.exports = {
         "totalSub": "دفعة تخفيف العبء مضافًا إليها خفض ضريبة الاستهلاك على الغذاء",
         "payH": "دفعة التخفيف (الحد الأقصى)",
         "payF": "{a} × {w} + {k} × {c}",
-        "payNote": "ينطبق الحد الأقصى للفرد على الرواتب من 1.69 إلى 2.8 مليون ين. وفي غيرها يقل المبلغ أو لا يُستحق. وتُحدَّد الحدود رسميًا بمرسوم حكومي.",
+        "payNote": "ينطبق الحد الأقصى للفرد على الرواتب من 1.69 إلى 2.8 مليون ين، وعلى الرواتب من 1.12 إلى 1.69 مليون ين إذا تجاوزت اشتراكات التأمين الاجتماعي 130,000 ين. وفي غيرها يقل المبلغ أو لا يُستحق. ولا يستحقها أيضًا من يبلغ مجموع ضرائبه واشتراكاته 10,000 ين أو أقل بعد طرح المعاش إن وُجد. وتُحدَّد الحدود رسميًا بمرسوم حكومي.",
         "foodH": "خفض ضريبة الاستهلاك على الغذاء (من 8% إلى 1%)",
         "foodF": "{f} × {d}/{b} × 12 شهرًا",
         "foodNote": "يفترض هذا أن الأسعار شاملة الضريبة تنخفض بمقدار تغيّر نسبة الضريبة بالضبط (سلعة بـ108 ين مع الضريبة تصبح بـ101 ين). أما مقدار انخفاض الأسعار فعلًا فيتوقف على المتاجر.",
@@ -66614,7 +66674,10 @@ module.exports = {
         "biNote": "سطر مرجعي للمقارنة فقط. يُحتسب فيه كل أفراد الأسرة، بمن فيهم من لا يعملون، ولا توجد حدود للدخل. ولا يُنظر في التمويل.",
         "noJs": "فعّل ⁦JavaScript⁩ لتغيير الأرقام. وفيما يلي مثال لبالغَين عاملَين وطفلين دون 16 عامًا وإنفاق 60,000 ين شهريًا على الغذاء.",
         "shareH": "شارك النتيجة",
-        "shareT": "الدفعة الجديدة في اليابان: قد تحصل أسرتي على {n} كحد أقصى. وماذا عن أسرتك؟"
+        "shareT": "الدفعة الجديدة في اليابان: قد تحصل أسرتي على {n} كحد أقصى. وماذا عن أسرتك؟",
+        "dep": "منهم أزواج مُعالون",
+        "depHint": "الزوج أو الزوجة المُعال من موظف شركة أو موظف حكومي (المؤمَّن عليهم من الفئة 3). لا يمكنهم الحصول على الدفعة",
+        "depRow": "الأزواج المُعالون (الفئة 3): {n}. لا يستحقون الدفعة ويُحسبون بصفر."
       },
       "relatedH": "صفحات ذات صلة",
       "related": [
@@ -66673,7 +66736,7 @@ module.exports = {
       {
         "id": "incometax",
         "status": "running",
-        "checked": "2026-11-23"
+        "checked": "2027-01-02"
       },
       {
         "id": "uniform",
@@ -66703,6 +66766,16 @@ module.exports = {
       }
     ],
     "log": [
+      {
+        "date": "2027-01-02",
+        "ja": "電気・ガス代の3月使用分とガソリンの175円の出典を、報道から首相官邸の会見録に替えました。支援金の条件（56万円超、自営業は20万円超、負担が1万円超）、最初の支給の予定、コールセンターの時間を公式サイトに合わせて直しました。「日付は未定」の札を足し、八代市の給付を「終了」に、年表に申告・口座登録の期限と最初の支給の予定を足しました。所得税の減税は、年末調整が終わったあとの書き方に直しました",
+        "en": "The source for power and gas support in March and for the ¥175 petrol base price is now the Prime Minister’s Office transcript instead of a press report. The conditions of the relief payment (above ¥560,000, above ¥200,000 for the self-employed, a burden above ¥10,000), the planned first payment and the call centre hours now follow the official site. Added a “Date not set” label, marked Yatsushiro’s payment as ended, and added the filing and account deadlines and the planned first payment to the timeline. The income tax cut is described as it stands after the year-end adjustment",
+        "zh": "3月用量的电费燃气费支援和175日元汽油基准价格的出处，由媒体报道改为首相官邸的记者会记录。支援金的条件（超过56万日元、自营业者超过20万日元、负担超过1万日元）、首次发放的计划和呼叫中心时间按官方网站修改。新增“日期未定”标签，将八代市的给付改为“已结束”，并在时间表中加入申报和账户登记的截止日以及首次发放的计划。所得税减税改为年末调整结束后的写法",
+        "hi": "मार्च की बिजली-गैस मदद और पेट्रोल की 175 येन आधार क़ीमत का स्रोत अब ख़बर की जगह प्रधानमंत्री कार्यालय का रिकॉर्ड है। राहत भुगतान की शर्तें (560,000 येन से ज़्यादा, स्वरोज़गार के लिए 200,000 से ज़्यादा, बोझ 10,000 से ज़्यादा), पहले भुगतान की योजना और कॉल सेंटर का समय अब आधिकारिक साइट के अनुसार हैं। ‘तारीख़ तय नहीं’ का लेबल जोड़ा, यात्सुशिरो का भुगतान ‘समाप्त’ किया, और समयरेखा में घोषणा व खाते की आख़िरी तारीख़ें और पहले भुगतान की योजना जोड़ी। आयकर कटौती का विवरण साल के अंत के समायोजन के बाद की स्थिति के अनुसार है",
+        "es": "La fuente de la ayuda de luz y gas de marzo y del precio base de 175 yenes de la gasolina pasa de la prensa a la transcripción de la Oficina de la Primera Ministra. Las condiciones del pago de alivio (más de 560.000 yenes, más de 200.000 para autónomos, una carga de más de 10.000), la previsión del primer pago y el horario telefónico siguen ahora la web oficial. Nueva etiqueta «Sin fecha», el pago de Yatsushiro figura como terminado y la cronología incluye los plazos de declaración y de registro de cuenta y el primer pago previsto. La rebaja del impuesto sobre la renta se describe tal como queda tras el ajuste de fin de año",
+        "de": "Quelle für die Strom- und Gashilfe im März und für den Benzin-Basispreis von 175 Yen ist jetzt das Protokoll des Amtssitzes der Premierministerin statt eines Presseberichts. Die Bedingungen der Entlastungszahlung (über 560.000 Yen, für Selbstständige über 200.000, Belastung über 10.000), die geplante erste Zahlung und die Zeiten des Callcenters folgen jetzt der offiziellen Seite. Neu sind die Kennzeichnung „Datum offen“, der Status „beendet“ für Yatsushiro und in der Zeitleiste die Fristen für Erklärung und Konto sowie die geplante erste Zahlung. Die Einkommensteuersenkung ist nach dem Stand nach dem Jahresausgleich beschrieben",
+        "ar": "صار مصدر دعم الكهرباء والغاز في مارس والسعر الأساسي للبنزين البالغ 175 ينًا محضر مكتب رئيسة الوزراء بدلًا من تقرير صحفي. وصارت شروط دفعة التخفيف (أكثر من 560,000 ين، وأكثر من 200,000 للعاملين لحسابهم، وعبء يتجاوز 10,000) وموعد الدفعة الأولى المقرر وساعات مركز الاتصال مطابقة للموقع الرسمي. وأضفنا علامة «الموعد غير محدد»، ووضعنا علامة «انتهت» على دفعة ياتسوشيرو، وأضفنا إلى الجدول الزمني موعدي التصريح وتسجيل الحساب والدفعة الأولى المقررة. ووُصف خفض ضريبة الدخل بحسب الوضع بعد تسوية آخر العام"
+      },
       {
         "date": "2027-01-02",
         "ja": "「あなたはどれ？」と「次にできること」を追加。ガソリンなどの補助を12月24日以降の17.2円（航空機燃料13.7円）に更新し、例に挙げていた八代市と桑名市の給付の受付終了を反映しました。電気・ガス代の支援も公式サイトで確認し直しました",
@@ -67212,10 +67285,10 @@ module.exports = {
       {
         "n": 49,
         "label": {
-          "ja": "共同通信（東京新聞）「電気ガス代支援３月まで、首相 ガソリン補助は据え置き」（2026年12月18日）",
-          "en": "Kyodo News via Tokyo Shimbun — Power and gas support to March, petrol subsidy base price held (18 Dec 2026, in Japanese)"
+          "ja": "首相官邸「安全保障関連「三文書」閣議決定等についての会見」（2026年12月18日。電気・ガス料金支援とガソリン補助の部分）",
+          "en": "Prime Minister’s Office — Press conference of 18 December 2026 (sections on power and gas support and the petrol subsidy, in Japanese)"
         },
-        "url": "https://www.tokyo-np.co.jp/article/535844"
+        "url": "https://www.kantei.go.jp/jp/105/statement/2026/1218kaiken.html"
       },
       {
         "n": 50,
@@ -67224,6 +67297,46 @@ module.exports = {
           "en": "Cabinet Office — official site of the Worker Burden Relief Payment: FAQ (checked 2 Jan 2027, in Japanese)"
         },
         "url": "https://futankeigen-shienkin.go.jp/faq.html"
+      },
+      {
+        "n": 51,
+        "label": {
+          "ja": "内閣府「就業者負担軽減支援金」特設サイト：制度のご案内（2027年1月2日確認）",
+          "en": "Cabinet Office — official site of the Worker Burden Relief Payment: about the scheme (checked 2 Jan 2027, in Japanese)"
+        },
+        "url": "https://futankeigen-shienkin.go.jp/about.html"
+      },
+      {
+        "n": 52,
+        "label": {
+          "ja": "日本年金機構「国民年金保険料の育児期間の免除制度」（2027年1月2日確認）",
+          "en": "Japan Pension Service — Waiver of National Pension premiums during child-rearing (checked 2 Jan 2027, in Japanese)"
+        },
+        "url": "https://www.nenkin.go.jp/service/kokunen/menjo/ikujimenjo.html"
+      },
+      {
+        "n": 53,
+        "label": {
+          "ja": "内閣府「就業者負担軽減支援金」特設サイト：お知らせのチラシ（PDF）",
+          "en": "Cabinet Office — official site of the Worker Burden Relief Payment: leaflet (PDF, in Japanese)"
+        },
+        "url": "https://futankeigen-shienkin.go.jp/pdf/flyer_ja.pdf"
+      },
+      {
+        "n": 54,
+        "label": {
+          "ja": "内閣府「就業者負担軽減支援金」特設サイト：受給手続のご案内（2027年1月2日確認）",
+          "en": "Cabinet Office — official site of the Worker Burden Relief Payment: how to receive it (checked 2 Jan 2027, in Japanese)"
+        },
+        "url": "https://futankeigen-shienkin.go.jp/procedure.html"
+      },
+      {
+        "n": 55,
+        "label": {
+          "ja": "国税庁「令和8年分 所得税及び復興特別所得税の確定申告の手引き」（PDF）",
+          "en": "National Tax Agency — Guide to the 2026 income tax return (PDF, in Japanese)"
+        },
+        "url": "https://www.nta.go.jp/taxes/shiraberu/shinkoku/tebiki/2026/pdf/060.pdf"
       }
     ],
     "ja": {
@@ -67234,13 +67347,13 @@ module.exports = {
       "asOf": "2027年1月2日時点の情報です（就業者負担軽減支援金、電気・ガス代、ガソリンの補助、市の給付の例は1月2日、一律給付の有無は12月25日、食料品の消費税は12月21日、ほかの項目は11月23日に確認）。",
       "lead": [
         "「給付金はいつ？」「一律給付はある？」に答えるため、国の給付金・支援金・補助金を、すでに決まって実施中のもの、法律が成立して実施前のもの、政府が検討中のもの、決まっていないもの、終わったものに分けて一覧にしました。項目ごとに金額、対象、時期、受け取り方、出典と確認日を示します。",
-        "結論から言うと、国民全員に一律に配る現金給付は決まっていません（12月25日に確認）。いま実施中なのは電気・都市ガス代の値引き、ガソリンなどの補助、年末調整での所得税の減税で、現金を配るものは市区町村ごとの給付が中心です。国の新しい現金給付である就業者負担軽減支援金は、12月14日に法律が成立し、2027年4月に始まります。12月25日の財務省資料に、最大2万7,000円という金額と年収の線が載りました。[17][1][7][45][46]"
+        "結論から言うと、国民全員に一律に配る現金給付は決まっていません（12月25日に確認）。いま実施中なのは電気・都市ガス代の値引き、ガソリンなどの補助、2026年分の所得税の減税で、現金を配るものは市区町村ごとの給付が中心です。国の新しい現金給付である就業者負担軽減支援金は、12月14日に法律が成立し、2027年4月に始まります。12月25日の財務省資料に、最大2万7,000円という金額と年収の線が載りました。[17][1][7][45][46]"
       ],
       "answerH": "答え：いま、給付金はある？",
       "answer": [
         [
           "いま実施中",
-          "電気・都市ガス代とガソリンの補助、年末調整での所得税の減税。[11][12][13][19]",
+          "電気・都市ガス代とガソリンの補助、2026年分の所得税の減税。[11][12][13][19]",
           "running"
         ],
         [
@@ -67256,7 +67369,7 @@ module.exports = {
         [
           "まだ未定",
           "支援金の正式な金額を決める政令と、最初の支給の日。[1][50]",
-          "none"
+          "undated"
         ]
       ],
       "legend": "：このページの札の意味です。",
@@ -67265,14 +67378,15 @@ module.exports = {
         "bill": "法律は成立・実施前",
         "considering": "政府が検討中",
         "reported": "報道のみ",
+        "undated": "日付は未定",
         "none": "未定・予定なし",
         "ended": "終了"
       },
       "openH": "まだ決まっていないこと",
       "open": [
         "就業者負担軽減支援金の政令（金額と年収の線の正式な決定）と、最初の支給の日。公式サイトは2027年秋以降の予定としています。[1][50]",
-        "2027年3月使用分の電気・ガス代の値引き幅。首相は12月18日に、支援を3月使用分まで続けると表明しましたが、幅は「今後の物価動向を踏まえて検討」としています（共同通信）。[49]",
-        "ガソリンなどの補助がいつ終わるか。首相は12月18日に、基準価格の毎月5円ずつの引上げをやめ、1月以降春先まで175円に据え置くと表明しました（共同通信）が、終わりの時期は示されていません。[49][13]",
+        "2027年3月使用分の電気・ガス代の値引き幅。首相は12月18日に、支援を3月使用分まで続けると表明しましたが、具体的な幅は「今後の物価動向を踏まえ、検討」としています。[49]",
+        "ガソリンなどの補助がいつ終わるか。首相は12月18日に、基準価格の毎月5円ずつの引上げをやめ、1月以降春先まで175円に据え置くと表明しましたが、終わりの時期は示されていません。[49][13]",
         "給付付き税額控除の具体的な制度。2029年度の導入を目指して検討が続いています。[18]"
       ],
       "toc": "目次",
@@ -67291,9 +67405,9 @@ module.exports = {
           "name": "就業者負担軽減支援金",
           "gist": "働く中低所得の人に年1回の現金。2027年度は1人最大2万7,000円、子ども1人5,000円。2027年4月開始。",
           "amount": "2027年度は1人あたり年最大2万7,000円、16歳未満の子ども1人につき5,000円の加算、所得が低い人への定額は5,000円です（12月25日の財務省資料）。11月の首相答弁では2万5,000円程度で、夫婦と子ども2人なら年6万円とされていました。2029年度からの本格導入は、1人10万円程度、子ども1人4万円程度とされています。[46][47][2][3][4]それより前には、世帯の合計で年27万円程度、のちに28万円程度という報道もありました。[29][35][36][37]",
-          "who": "前の年に働いて収入があった人（個人単位）。2027年度は給与収入56万円から480万円まで（子ども2人を扶養なら554万円まで）、約3,400万人です。[46]それまでの答弁では、年収100万〜450万円が「大づかみのイメージ」、下限は56万円程度でした。[5][6]",
+          "who": "前の年に働いて収入があった人（個人単位）。2027年度は給与収入が56万円を超え480万円まで（子ども2人を扶養なら554万円まで）、約3,400万人です。[46]自営業の人は、事業所得などが20万円を超え、合計所得が340万円以下であること。税と社会保険料の合計から年金などを引いた額が1万円を超えることも条件です。[51]会社員や公務員に扶養されている配偶者（第3号被保険者）は受け取れません。[50]それまでの答弁では、年収100万〜450万円が「大づかみのイメージ」、下限は56万円程度でした。[5][6]",
           "when": "2027年4月から。2027・2028年度は年度ごとに原則年1回です。最初の支給は2027年秋以降の予定で、日付は決まっていません。[50]法案は11月6日に衆議院を通過し、12月11日に参議院の特別委員会が賛成19、反対20で否決しましたが、12月14日の参議院本会議で賛成126、反対117（共同通信）で可決されて成立しました。12月18日に公布されています（法律第102号）。会期は12月23日まで延長されました。[7][45][13][42][43][1][39]",
-          "how": "年末調整を受けたか、確定申告または住民税の申告をしていて、公金受取口座も登録していれば、申請はいりません。口座の登録は支給される年の5月末までです。登録していない人は市区町村に申請します。問い合わせは公式のコールセンター0120-955-366（平日9時〜17時）へ。[1][50]"
+          "how": "年末調整を受けたか、確定申告または住民税の申告をしていて、公金受取口座も登録していれば、申請はいりません。口座の登録は支給される年の5月末までです。登録していない人は市区町村に申請します。問い合わせは公式のコールセンター0120-955-366（自動音声は7時〜24時、オペレーターは平日9時〜17時）へ。[1][50][53]"
         },
         {
           "id": "food",
@@ -67307,10 +67421,10 @@ module.exports = {
         {
           "id": "energy",
           "name": "電気・ガス料金の支援",
-          "gist": "2026年12月〜2027年2月使用分の電気・都市ガス代を値引き（3月分も続けると報じられています）。申請不要。",
+          "gist": "2026年12月〜2027年2月使用分の電気・都市ガス代を値引き（首相は3月分も続けると表明、額は未定）。申請不要。",
           "amount": "電気（低圧・家庭）は1kWhあたり、12月使用分1.0円、1・2月使用分4.5円。高圧は0.5円と2.3円です。都市ガスは1㎥あたり4.0円と18.0円です。首相は、標準的な家庭で3か月あわせて7,000円程度の負担引下げと説明しています。[11][12]",
           "who": "電気と都市ガスを使う家庭と企業（都市ガスは年間契約量1,000万㎥未満）。LPガス（プロパンガス）は対象外です。[11]",
-          "when": "2026年12月使用分から2027年2月使用分まで。12月使用分は、原則として12月中の検針日から1月中の検針日までの使用分です。首相は12月18日に、3月使用分まで続けると表明しました（共同通信）。3月分の値引き幅は決まっていません。[11][12][49]",
+          "when": "2026年12月使用分から2027年2月使用分まで。12月使用分は、原則として12月中の検針日から1月中の検針日までの使用分です。首相は12月18日に、3月使用分まで続けると表明しました。3月分の値引き幅は決まっていません。[11][12][49]",
           "how": "申請は要りません。電力・ガス会社が毎月の料金から値引きします。費用は予備費から約5,219億円です（11月13日閣議決定）。[11][25]"
         },
         {
@@ -67319,17 +67433,17 @@ module.exports = {
           "gist": "ガソリンの暫定税率は2025年末に廃止。いまは1リットルあたり17.2円の補助（12月24日以降）。基準価格は春先まで175円のままと首相が12月18日に表明。",
           "amount": "12月24日以降の補助は、ガソリン・軽油・灯油・重油が1リットルあたり17.2円、航空機燃料が13.7円です（12月17日以降は17.3円と13.8円、12月10日以降は23.2円と18.5円、12月3日以降は24.2円と19.3円、11月26日以降は27.3円と21.8円でした）。これとは別に、ガソリンの暫定税率（1リットルあたり25.1円）は2025年12月31日に廃止されています。[13][14]",
           "who": "燃料を買うすべての人。現金の給付ではなく、石油元売りなどに補助金を出して店頭の価格を抑える仕組みです。[13]",
-          "when": "今回の措置は2026年3月19日から。12月は補助を縮め、170円だった基準価格を3日に172円、10日に174円、17日に175円へ引き上げました。首相は12月18日に、毎月5円ずつ引き上げる方針をやめ、1月以降春先まで175円に据え置くと表明しました（共同通信）。終わりの時期は示されていません。[12][13][30][49]",
+          "when": "今回の措置は2026年3月19日から。12月は補助を縮め、170円だった基準価格を3日に172円、10日に174円、17日に175円へ引き上げました。首相は12月18日に、毎月5円ずつ引き上げる方針をやめ、1月以降春先まで175円に据え置くと表明しました。終わりの時期は示されていません。[12][13][30][49]",
           "how": "手続きは要りません。"
         },
         {
           "id": "incometax",
-          "name": "所得税の減税（年末調整）",
-          "gist": "基礎控除の引上げなどで、2026年12月の年末調整で精算。首相は納税者1人あたり3万〜6万円と説明。",
+          "name": "所得税の減税（2026年分）",
+          "gist": "基礎控除の引上げなどで、会社員は2026年12月の年末調整で精算済み。受けていない人は確定申告で。首相は納税者1人あたり3万〜6万円と説明。",
           "amount": "首相は、納税者1人あたり3万円から6万円の所得税負担の軽減と説明しています。基礎控除の引上げ、給与所得控除の最低保障額の引上げなどによるもので、実際の額は所得や家族構成で変わります。[12][15]",
           "who": "所得税を納めている人。",
-          "when": "改正は2026年12月1日に施行され、2026年分の所得税から適用されます。会社員は2026年12月の年末調整でまとめて精算され、11月までの毎月の源泉徴収は変わりません。[15]",
-          "how": "会社員は勤務先の年末調整で反映されます。確定申告をする人は、2026年分の確定申告で反映されます。[15]"
+          "when": "改正は2026年12月1日に施行され、2026年分の所得税から適用されます。会社員は2026年12月の年末調整でまとめて精算されました。11月までの毎月の源泉徴収は変わっていません。[15]",
+          "how": "年末調整を受けた会社員は手続きはいりません。年の途中で退職したなど、年末調整を受けていない人は、2026年分の確定申告で反映されます。[15][55]"
         },
         {
           "id": "uniform",
@@ -67536,8 +67650,8 @@ module.exports = {
         [
           "2026-12-18",
           "2026年12月18日",
-          "首相が、電気・ガス代の支援を3月使用分まで続ける（3月分の値引き幅は物価動向を踏まえて検討）、ガソリン補助は縮小をやめ基準価格を1月以降春先まで175円に据え置くと表明（共同通信）。[49]",
-          "reported"
+          "首相が、電気・ガス代の支援を3月使用分まで続ける（3月分の値引き幅は物価動向を踏まえて検討）、ガソリン補助は縮小をやめ基準価格を1月以降春先まで175円に据え置くと表明。[49]",
+          "running"
         ],
         [
           "2026-12-23",
@@ -67554,26 +67668,44 @@ module.exports = {
         [
           "2026-12-25",
           "2026年12月25日",
-          "2027年度予算案を閣議決定。財務省の資料に、最大2万7,000円、子ども5,000円、年収56万〜480万円の線が載る。[46]",
+          "2027年度予算案を閣議決定。財務省の資料に、最大2万7,000円、子ども5,000円、年収56万円超〜480万円の線が載る。[46]",
           "bill"
         ],
         [
           "2026-12-28",
           "2026年12月28日",
-          "熊本県八代市の1人1万円の申請期限（消印有効）。[21]",
-          "running"
+          "熊本県八代市の1人1万円の申請期限（消印有効）。受付は終わりました。[21]",
+          "ended"
         ],
         [
           "2027-03",
           "2027年3月",
-          "3月使用分の電気・ガス代の支援を続けると、首相が12月18日に表明（共同通信）。値引き幅は今後の物価動向を踏まえて検討。[49]",
-          "reported"
+          "3月使用分の電気・ガス代の支援を続けると、首相が12月18日に表明。値引き幅は今後の物価動向を踏まえて検討。[49]",
+          "running"
+        ],
+        [
+          "2027-03-15",
+          "2027年3月15日",
+          "支援金を受け取るための所得の申告の期限。年末調整を受けた会社員などは不要です。[54]",
+          "bill"
         ],
         [
           "2027-04",
           "2027年4月",
           "食料品の消費税1%と就業者負担軽減支援金の制度が始まる。[1]",
           "bill"
+        ],
+        [
+          "2027-05-31",
+          "2027年5月31日",
+          "支援金を申請なしで受け取る人の、公金受取口座の登録期限。[54]",
+          "bill"
+        ],
+        [
+          "2027-autumn",
+          "2027年秋以降",
+          "就業者負担軽減支援金の最初の支給（公式サイトの予定）。日付は決まっていません。[50]",
+          "undated"
         ]
       ],
       "faqH": "よくある質問",
@@ -67584,7 +67716,7 @@ module.exports = {
         ],
         [
           "給付金はいつもらえますか？",
-          "国の新しい現金給付である就業者負担軽減支援金は、2027年4月に制度が始まり、2027・2028年度は年1回の支給です（法律は12月14日に成立）。最初の支給の時期はまだ決まっていません。いま受け取れる現金の給付は、市区町村ごとの給付です。[1][21][7]"
+          "国の新しい現金給付である就業者負担軽減支援金は、2027年4月に制度が始まり、2027・2028年度は年1回の支給です（法律は12月14日に成立）。最初の支給は2027年秋以降の予定で、日付は決まっていません。いま受け取れる現金の給付は、市区町村ごとの給付です。[1][50][21][7]"
         ],
         [
           "就業者負担軽減支援金はいくらですか？",
@@ -67600,15 +67732,15 @@ module.exports = {
         ],
         [
           "電気代・ガス代の補助はいつから、いくらですか？",
-          "2026年12月使用分から2027年2月使用分までです。家庭の電気は1kWhあたり12月1.0円、1・2月4.5円、都市ガスは1㎥あたり4.0円と18.0円の値引きで、申請は要りません。[11]"
+          "2026年12月使用分から2027年2月使用分までです。家庭の電気は1kWhあたり12月1.0円、1・2月4.5円、都市ガスは1㎥あたり4.0円と18.0円の値引きで、申請は要りません。首相は3月使用分まで続けると表明しましたが、3月分の額は決まっていません。[11][49]"
         ],
         [
           "子育て応援手当（2万円）はまだもらえますか？",
           "国の手当は2026年3月末までに大半が支給され、国のコールセンターは7月31日に終わりました。申請の期限は市区町村ごとなので、受け取っていない場合は市区町村に問い合わせてください。[16]"
         ],
         [
-          "年末調整の減税はいくらですか？",
-          "首相は、納税者1人あたり3万円から6万円の所得税負担の軽減と説明しています。会社員は2026年12月の年末調整で精算されます。[12][15]"
+          "2026年分の所得税の減税はいくらですか？",
+          "首相は、納税者1人あたり3万円から6万円の所得税負担の軽減と説明しています。会社員は2026年12月の年末調整で精算済みです。年末調整を受けていない人は、2026年分の確定申告で反映されます。[12][15][55]"
         ],
         [
           "給付金の詐欺を見分けるには？",
@@ -67655,11 +67787,11 @@ module.exports = {
         [
           "2027年秋以降",
           "支援金の最初の支給（公式サイトの予定）。日付は未定で、2026年11月には2027年秋と報じられていました。[50][48]",
-          "bill"
+          "undated"
         ],
         [
           "2027年2月使用分まで",
-          "電気・都市ガス代の値引き。首相は12月18日に3月使用分まで続けると表明（報道）。幅は未定です。[11][49]",
+          "電気・都市ガス代の値引き。首相は12月18日に3月使用分まで続けると表明。3月分の幅は未定です。[11][49]",
           "running"
         ],
         [
@@ -67680,13 +67812,13 @@ module.exports = {
       "asOf": "Information as of 2 January 2027 (the Worker Burden Relief Payment, electricity and gas, the petrol subsidy and the city examples were checked on 2 January, the question of a payment to everyone on 25 December, the food tax on 21 December, the other items on 23 November).",
       "lead": [
         "To answer “when is the next payment?” and “is there a payment for everyone?”, this page lists the national payments, support and subsidies by stage: decided and running, passed into law but not yet in effect, under consideration, not decided, and ended. Each item gives the amount, who gets it, timing, how to receive it, its sources and the date they were checked.",
-        "In short: no uniform cash payment to every resident has been decided (checked on 25 December). Running now are discounts on electricity and city gas, a subsidy on petrol and other fuels, and an income tax cut settled in the year-end adjustment; cash comes mainly from municipalities. The new national payment, the Worker Burden Relief Payment, became law on 14 December and starts in April 2027. Finance Ministry papers of 25 December show a maximum of ¥27,000 and the income lines.[17][1][7][45][46]"
+        "In short: no uniform cash payment to every resident has been decided (checked on 25 December). Running now are discounts on electricity and city gas, a subsidy on petrol and other fuels, and an income tax cut for 2026; cash comes mainly from municipalities. The new national payment, the Worker Burden Relief Payment, became law on 14 December and starts in April 2027. Finance Ministry papers of 25 December show a maximum of ¥27,000 and the income lines.[17][1][7][45][46]"
       ],
       "answerH": "The answer: is there a payment now?",
       "answer": [
         [
           "Running now",
-          "Discounts on electricity, city gas and petrol, and an income tax cut in the year-end adjustment.[11][12][13][19]",
+          "Discounts on electricity, city gas and petrol, and an income tax cut for 2026.[11][12][13][19]",
           "running"
         ],
         [
@@ -67702,7 +67834,7 @@ module.exports = {
         [
           "Still open",
           "The Cabinet order that formally sets the relief payment, and its first payment date.[1][50]",
-          "none"
+          "undated"
         ]
       ],
       "legend": ": what the labels on this page mean.",
@@ -67711,14 +67843,15 @@ module.exports = {
         "bill": "Passed into law, not yet in effect",
         "considering": "Under consideration",
         "reported": "Reported only",
+        "undated": "Date not set",
         "none": "Not decided / not planned",
         "ended": "Ended"
       },
       "openH": "Not decided yet",
       "open": [
         "The Cabinet order that formally sets the amounts and income lines of the Worker Burden Relief Payment, and the date of the first payment, which the official site plans for autumn 2027 or later.[1][50]",
-        "The size of the discount for March 2027 power and gas use. On 18 December the Prime Minister said support will continue to March use, but that the amount will be considered in light of prices (Kyodo News).[49]",
-        "When the petrol and other fuel subsidy ends. On 18 December the Prime Minister said the planned rises of ¥5 a month in the base price are stopped and that it will stay at ¥175 from January until early spring (Kyodo News). No end date has been given.[49][13]",
+        "The size of the discount for March 2027 power and gas use. On 18 December the Prime Minister said support will continue to March use, but that the amount will be considered in light of prices.[49]",
+        "When the petrol and other fuel subsidy ends. On 18 December the Prime Minister said the planned rises of ¥5 a month in the base price are stopped and that it will stay at ¥175 from January until early spring. No end date has been given.[49][13]",
         "The design of a refundable tax credit, which the government aims to introduce in fiscal 2029.[18]"
       ],
       "toc": "Contents",
@@ -67737,9 +67870,9 @@ module.exports = {
           "name": "Worker Burden Relief Payment",
           "gist": "Cash once a year for workers on low and middle incomes. For fiscal 2027, up to ¥27,000 per person and ¥5,000 per child. Starts April 2027.",
           "amount": "For fiscal 2027: up to ¥27,000 a year per person, ¥5,000 more per child under 16 and a flat ¥5,000 for low earners (Finance Ministry, 25 December). In November the Prime Minister had said about ¥25,000, or ¥60,000 for a couple with two children. The full scheme from fiscal 2029 is put at about ¥100,000 per person and ¥40,000 per child.[46][47][2][3][4] Earlier reports had given household totals of about ¥270,000 and later ¥280,000 a year.[29][35][36][37]",
-          "who": "People who worked and had earnings the year before, one by one. For fiscal 2027, salaries from ¥560,000 to ¥4.8 million (¥5.54 million with two dependent children), about 34 million people.[46] Earlier answers gave ¥1 million to ¥4.5 million as a “rough image” and a floor of about ¥560,000.[5][6]",
+          "who": "People who worked and had earnings the year before, one by one. For fiscal 2027, salaries above ¥560,000 and up to ¥4.8 million (¥5.54 million with two dependent children), about 34 million people.[46] The self-employed need business income above ¥200,000 and total income of ¥3.4 million or less. Taxes and social insurance premiums, minus any pension, must also exceed ¥10,000.[51] Dependent spouses of company employees and public servants (category 3 insured) cannot get it.[50] Earlier answers gave ¥1 million to ¥4.5 million as a “rough image” and a floor of about ¥560,000.[5][6]",
           "when": "From April 2027. In fiscal 2027 and 2028 it pays once a year in principle. The first payment is planned for autumn 2027 or later, with no date yet.[50] The bill passed the House of Representatives on 6 November. The House of Councillors special committee rejected it on 11 December, 19 votes to 20, but the plenary passed it on 14 December, 126 to 117 (Kyodo News), and it became law. It was promulgated on 18 December (Act No. 102). The Diet session was extended to 23 December.[7][45][13][42][43][1][39]",
-          "how": "No application is needed if you had a year-end tax adjustment or filed an income tax or residence tax return, and have registered a public-funds receipt account by the end of May of the payment year. Others apply to their municipality. Official call centre: 0120-955-366, weekdays 9:00–17:00.[1][50]"
+          "how": "No application is needed if you had a year-end tax adjustment or filed an income tax or residence tax return, and have registered a public-funds receipt account by the end of May of the payment year. Others apply to their municipality. Official call centre: 0120-955-366, recorded answers 7:00–24:00, staff on weekdays 9:00–17:00.[1][50][53]"
         },
         {
           "id": "food",
@@ -67753,10 +67886,10 @@ module.exports = {
         {
           "id": "energy",
           "name": "Electricity and gas bill support",
-          "gist": "A discount on electricity and city gas used from December 2026 to February 2027, reportedly to be continued for March. No application.",
+          "gist": "A discount on electricity and city gas used from December 2026 to February 2027, to be continued for March, the Prime Minister says, at a rate not yet decided. No application.",
           "amount": "Low-voltage electricity (households): ¥1.0 per kWh for December use and ¥4.5 for January and February. High voltage: ¥0.5 and ¥2.3. City gas: ¥4.0 and ¥18.0 per m³. The Prime Minister put the saving for a standard household at about ¥7,000 over the three months.[11][12]",
           "who": "Households and businesses using electricity and city gas (for gas, annual contracts under 10 million m³). LP gas (propane) is not covered.[11]",
-          "when": "December 2026 use to February 2027 use. “December use” means, in principle, use between the December and January meter readings. On 18 December the Prime Minister said support will continue to March use (Kyodo News); the March discount has not been decided.[11][12][49]",
+          "when": "December 2026 use to February 2027 use. “December use” means, in principle, use between the December and January meter readings. On 18 December the Prime Minister said support will continue to March use; the March discount has not been decided.[11][12][49]",
           "how": "No application. The power and gas companies take the discount off each monthly bill. It costs about ¥521.9 billion from the reserve fund (cabinet decision of 13 November).[11][25]"
         },
         {
@@ -67765,17 +67898,17 @@ module.exports = {
           "gist": "The petrol surtax was abolished at the end of 2025. The subsidy is now ¥17.2 a litre (from 24 December). On 18 December the Prime Minister said the base price stays at ¥175 until early spring.",
           "amount": "From 24 December the subsidy is ¥17.2 a litre for petrol, diesel, kerosene and heavy oil and ¥13.7 for jet fuel (¥17.3 and ¥13.8 from 17 December, ¥23.2 and ¥18.5 from 10 December, ¥24.2 and ¥19.3 from 3 December, ¥27.3 and ¥21.8 from 26 November). Separately, the petrol surtax (¥25.1 a litre) was abolished on 31 December 2025.[13][14]",
           "who": "Everyone who buys fuel. It is not a cash payment: the subsidy goes to oil wholesalers to hold down pump prices.[13]",
-          "when": "This measure has run since 19 March 2026. In December the subsidy was reduced: the base price, ¥170 before, was raised to ¥172 on 3 December, ¥174 on 10 December and ¥175 on 17 December. On 18 December the Prime Minister said the planned rises of ¥5 a month are stopped and the base price stays at ¥175 from January until early spring (Kyodo News). No end date has been given.[12][13][30][49]",
+          "when": "This measure has run since 19 March 2026. In December the subsidy was reduced: the base price, ¥170 before, was raised to ¥172 on 3 December, ¥174 on 10 December and ¥175 on 17 December. On 18 December the Prime Minister said the planned rises of ¥5 a month are stopped and the base price stays at ¥175 from January until early spring. No end date has been given.[12][13][30][49]",
           "how": "Nothing to do."
         },
         {
           "id": "incometax",
-          "name": "Income tax cut (year-end adjustment)",
-          "gist": "A higher basic deduction and other changes, settled in the December 2026 year-end adjustment. ¥30,000 to ¥60,000 per taxpayer, as the Prime Minister put it.",
+          "name": "Income tax cut (for 2026)",
+          "gist": "A higher basic deduction and other changes, settled for employees in the December 2026 year-end adjustment; others get it by filing a return. ¥30,000 to ¥60,000 per taxpayer, as the Prime Minister put it.",
           "amount": "The Prime Minister described it as a cut in income tax of ¥30,000 to ¥60,000 per taxpayer. It comes from a higher basic deduction, a higher minimum employment income deduction and other changes; the actual amount depends on income and family.[12][15]",
           "who": "People who pay income tax.",
-          "when": "The changes take effect on 1 December 2026 and apply to income tax for 2026. Employees get it all at once in the December 2026 year-end adjustment; monthly withholding up to November does not change.[15]",
-          "how": "Employees get it through their employer’s year-end adjustment; people who file a tax return get it in their 2026 return.[15]"
+          "when": "The changes took effect on 1 December 2026 and apply to income tax for 2026. Employees got it all at once in the December 2026 year-end adjustment; monthly withholding up to November did not change.[15]",
+          "how": "Employees who had a year-end adjustment need do nothing. People without one, for example because they left a job during the year, get it by filing a 2026 tax return.[15][55]"
         },
         {
           "id": "uniform",
@@ -67982,8 +68115,8 @@ module.exports = {
         [
           "2026-12-18",
           "18 December 2026",
-          "The Prime Minister says power and gas support will continue to March use (the March discount to be considered in light of prices) and that the petrol subsidy will no longer be reduced: the base price stays at ¥175 from January until early spring (Kyodo News).[49]",
-          "reported"
+          "The Prime Minister says power and gas support will continue to March use (the March discount to be considered in light of prices) and that the petrol subsidy will no longer be reduced: the base price stays at ¥175 from January until early spring.[49]",
+          "running"
         ],
         [
           "2026-12-23",
@@ -68000,26 +68133,44 @@ module.exports = {
         [
           "2026-12-25",
           "25 December 2026",
-          "The Cabinet approves the fiscal 2027 budget proposal. Finance Ministry papers show up to ¥27,000, ¥5,000 per child and income lines from ¥560,000 to ¥4.8 million.[46]",
+          "The Cabinet approves the fiscal 2027 budget proposal. Finance Ministry papers show up to ¥27,000, ¥5,000 per child and an income range of over ¥560,000 up to ¥4.8 million.[46]",
           "bill"
         ],
         [
           "2026-12-28",
           "28 December 2026",
-          "Deadline for Yatsushiro City’s ¥10,000 per person (postmark).[21]",
-          "running"
+          "Deadline for Yatsushiro City’s ¥10,000 per person (postmark). It is now closed.[21]",
+          "ended"
         ],
         [
           "2027-03",
           "March 2027",
-          "The Prime Minister said on 18 December that support for March use will continue (Kyodo News). The size of the discount is to be considered in light of prices.[49]",
-          "reported"
+          "The Prime Minister said on 18 December that support for March use will continue. The size of the discount is to be considered in light of prices.[49]",
+          "running"
+        ],
+        [
+          "2027-03-15",
+          "15 March 2027",
+          "Deadline to declare income for the relief payment. Not needed for employees with a year-end adjustment, among others.[54]",
+          "bill"
         ],
         [
           "2027-04",
           "April 2027",
           "The 1% consumption tax on food and the Worker Burden Relief Payment scheme start.[1]",
           "bill"
+        ],
+        [
+          "2027-05-31",
+          "31 May 2027",
+          "Deadline to register a public-funds receipt account, to get the relief payment without applying.[54]",
+          "bill"
+        ],
+        [
+          "2027-autumn",
+          "Autumn 2027 or later",
+          "First Worker Burden Relief Payment, as planned on the official site. No date has been set.[50]",
+          "undated"
         ]
       ],
       "faqH": "Frequently asked questions",
@@ -68030,7 +68181,7 @@ module.exports = {
         ],
         [
           "When will benefits be paid?",
-          "The government’s new cash payment, the Worker Burden Relief Payment, starts in April 2027 and is paid once a year in fiscal 2027 and 2028 (the law passed on 14 December). The first payment date has not been set. The cash payments you can get now are the ones run by municipalities.[1][21][7]"
+          "The government’s new cash payment, the Worker Burden Relief Payment, starts in April 2027 and is paid once a year in fiscal 2027 and 2028 (the law passed on 14 December). The first payment is planned for autumn 2027 or later; no date has been set. The cash payments you can get now are the ones run by municipalities.[1][50][21][7]"
         ],
         [
           "How much is the Worker Burden Relief Payment?",
@@ -68046,15 +68197,15 @@ module.exports = {
         ],
         [
           "When does the electricity and gas support start, and how much is it?",
-          "It covers December 2026 to February 2027 use: household electricity ¥1.0 per kWh in December and ¥4.5 in January and February, city gas ¥4.0 and ¥18.0 per m³. No application is needed.[11]"
+          "It covers December 2026 to February 2027 use: household electricity ¥1.0 per kWh in December and ¥4.5 in January and February, city gas ¥4.0 and ¥18.0 per m³. No application is needed. The Prime Minister said it will continue to March use, but the March rate is not decided.[11][49]"
         ],
         [
           "Can I still get the ¥20,000 child-rearing support allowance?",
           "Most of it was paid by the end of March 2026 and the national call centre closed on 31 July. Deadlines were set by each municipality, so if you were not paid, ask your municipality.[16]"
         ],
         [
-          "How big is the year-end tax cut?",
-          "The Prime Minister described it as ¥30,000 to ¥60,000 of income tax per taxpayer. Employees get it in the December 2026 year-end adjustment.[12][15]"
+          "How big is the income tax cut for 2026?",
+          "The Prime Minister described it as ¥30,000 to ¥60,000 of income tax per taxpayer. Employees got it in the December 2026 year-end adjustment; people without one get it by filing a 2026 return.[12][15][55]"
         ],
         [
           "How can I spot a benefit scam?",
@@ -68101,11 +68252,11 @@ module.exports = {
         [
           "Autumn 2027 or later",
           "First relief payment, as planned on the official site. There is no date yet; in November 2026 the press had reported autumn 2027.[50][48]",
-          "bill"
+          "undated"
         ],
         [
           "Until February 2027",
-          "Discounts on electricity and city gas. On 18 December the Prime Minister said they will continue to March use (reported); the amount is not decided.[11][49]",
+          "Discounts on electricity and city gas. On 18 December the Prime Minister said they will continue to March use; the March amount is not decided.[11][49]",
           "running"
         ],
         [
@@ -68126,13 +68277,13 @@ module.exports = {
       "asOf": "信息截至2027年1月2日（就业者负担减轻支援金、电费燃气费、汽油补贴和城市给付的例子于1月2日核对，有无统一给付于12月25日核对，食品消费税于12月21日核对，其他项目于11月23日核对）。",
       "lead": [
         "为回答“给付金什么时候发”“有没有全民统一给付”，本页把国家的给付金、支援金和补贴按阶段整理：已决定并实施中、法律已成立但尚未实施、政府研究中、未决定、已结束。每个项目注明金额、对象、时间、领取方式、出处和核对日期。",
-        "先说结论：面向全体国民的统一现金给付尚未决定（12月25日核对）。目前实施中的是电费和城市燃气费减免、汽油等燃料补贴，以及在年末调整中结算的所得税减税；发放现金的主要是各市区町村自己的给付。国家新的现金给付“就业者负担减轻支援金”已于12月14日由法律确定，2027年4月开始。12月25日的财务省资料载明了最高2万7,000日元的金额和收入线。[17][1][7][45][46]"
+        "先说结论：面向全体国民的统一现金给付尚未决定（12月25日核对）。目前实施中的是电费和城市燃气费减免、汽油等燃料补贴，以及2026年度的所得税减税；发放现金的主要是各市区町村自己的给付。国家新的现金给付“就业者负担减轻支援金”已于12月14日由法律确定，2027年4月开始。12月25日的财务省资料载明了最高2万7,000日元的金额和收入线。[17][1][7][45][46]"
       ],
       "answerH": "答案：现在有给付金吗？",
       "answer": [
         [
           "现在实施中",
-          "电费、城市燃气费和汽油的补贴，以及年末调整中的所得税减税。[11][12][13][19]",
+          "电费、城市燃气费和汽油的补贴，以及2026年度的所得税减税。[11][12][13][19]",
           "running"
         ],
         [
@@ -68148,7 +68299,7 @@ module.exports = {
         [
           "尚未决定",
           "正式决定支援金金额的政令，以及首次发放日。[1][50]",
-          "none"
+          "undated"
         ]
       ],
       "legend": "：本页标签的含义。",
@@ -68157,14 +68308,15 @@ module.exports = {
         "bill": "法律已成立，尚未实施",
         "considering": "政府研究中",
         "reported": "仅有报道",
+        "undated": "日期未定",
         "none": "未定・无计划",
         "ended": "已结束"
       },
       "openH": "尚未确定的事项",
       "open": [
         "就业者负担减轻支援金的政令（正式决定金额和收入线），以及首次发放的日期。官方网站称预定在2027年秋季以后。[1][50]",
-        "2027年3月用量的电费燃气费减免幅度。首相12月18日表示支援将持续到3月用量，但幅度将视物价动向研究（共同社）。[49]",
-        "汽油等补贴何时结束。首相12月18日表示停止每月提高5日元基准价格的做法，1月起至春季前一直维持175日元（共同社），但没有给出结束时间。[49][13]",
+        "2027年3月用量的电费燃气费减免幅度。首相12月18日表示支援将持续到3月用量，但幅度将视物价动向研究。[49]",
+        "汽油等补贴何时结束。首相12月18日表示停止每月提高5日元基准价格的做法，1月起至春季前一直维持175日元，但没有给出结束时间。[49][13]",
         "可退还税收抵免（给付付税额控除）的具体制度。目标是2029财年导入，仍在研究中。[18]"
       ],
       "toc": "目录",
@@ -68183,9 +68335,9 @@ module.exports = {
           "name": "就业者负担减轻支援金",
           "gist": "每年一次发给在职中低收入者的现金。2027财年每人最多2万7,000日元，每个孩子5,000日元。2027年4月开始。",
           "amount": "2027财年每人每年最多2万7,000日元，每名未满16岁的孩子加5,000日元，低收入者的定额为5,000日元（12月25日财务省资料）。11月首相答辩时为约2万5,000日元，夫妇加两个孩子每年共6万日元。2029财年起的正式实施写的是每人约10万日元、每个孩子约4万日元。[46][47][2][3][4]更早的报道还提到家庭合计每年约27万日元，后来为约28万日元。[29][35][36][37]",
-          "who": "上一年工作并有收入的人（以个人为单位）。2027财年为工资收入56万至480万日元（抚养两个孩子则到554万日元），约3,400万人。[46]此前的答辩称，年收入100万至450万日元是“大致的印象”，下限约为56万日元。[5][6]",
+          "who": "上一年工作并有收入的人（以个人为单位）。2027财年为工资收入超过56万、不超过480万日元（抚养两个孩子则到554万日元），约3,400万人。[46]自营业者须经营所得等超过20万日元、合计所得不超过340万日元。税和社会保险费合计减去养老金等后还须超过1万日元。[51]由公司职员或公务员扶养的配偶（第3号被保险人）不能领取。[50]此前的答辩称，年收入100万至450万日元是“大致的印象”，下限约为56万日元。[5][6]",
           "when": "2027年4月开始。2027、2028财年原则上每年发放一次。首次发放预定在2027年秋季以后，日期未定。[50]法案11月6日通过众议院；12月11日参议院特别委员会以19票对20票否决，但12月14日参议院全体会议以126票对117票（共同社）通过，法律成立。12月18日公布（法律第102号）。会期已延长至12月23日。[7][45][13][42][43][1][39]",
-          "how": "做过年末调整，或已申报所得税或住民税，并在发放当年5月底前登记公款领取账户的人，无需申请。其他人向市区町村申请。官方呼叫中心：0120-955-366（工作日9点至17点）。[1][50]"
+          "how": "做过年末调整，或已申报所得税或住民税，并在发放当年5月底前登记公款领取账户的人，无需申请。其他人向市区町村申请。官方呼叫中心：0120-955-366（自动语音7点至24点，人工为工作日9点至17点）。[1][50][53]"
         },
         {
           "id": "food",
@@ -68199,10 +68351,10 @@ module.exports = {
         {
           "id": "energy",
           "name": "电费和燃气费支援",
-          "gist": "2026年12月至2027年2月用量的电费和城市燃气费减免（据报道3月用量也将继续），无需申请。",
+          "gist": "2026年12月至2027年2月用量的电费和城市燃气费减免（首相称3月用量也将继续，金额未定），无需申请。",
           "amount": "电（低压、家庭）每千瓦时：12月用量减1.0日元，1、2月用量减4.5日元。高压为0.5日元和2.3日元。城市燃气每立方米减4.0日元和18.0日元。首相称标准家庭三个月合计减负约7,000日元。[11][12]",
           "who": "使用电和城市燃气的家庭和企业（燃气为年合同量不到1,000万立方米）。液化石油气（丙烷）不在对象内。[11]",
-          "when": "2026年12月用量至2027年2月用量。12月用量原则上指12月抄表日至1月抄表日之间的用量。首相12月18日表示支援将持续到3月用量（共同社）；3月的减免幅度尚未决定。[11][12][49]",
+          "when": "2026年12月用量至2027年2月用量。12月用量原则上指12月抄表日至1月抄表日之间的用量。首相12月18日表示支援将持续到3月用量；3月的减免幅度尚未决定。[11][12][49]",
           "how": "无需申请，由电力和燃气公司从每月费用中直接减免。费用来自预备费，约5,219亿日元（11月13日内阁决定）。[11][25]"
         },
         {
@@ -68211,17 +68363,17 @@ module.exports = {
           "gist": "汽油暂定税率已于2025年底废除。目前补贴为每升17.2日元（12月24日起）。首相12月18日表示基准价格在春季前维持175日元。",
           "amount": "12月24日起的补贴为：汽油、轻油、灯油、重油每升17.2日元，航空燃料每升13.7日元（12月17日起为17.3日元和13.8日元，12月10日起为23.2日元和18.5日元，12月3日起为24.2日元和19.3日元，11月26日起为27.3日元和21.8日元）。另外，汽油暂定税率（每升25.1日元）已于2025年12月31日废除。[13][14]",
           "who": "所有购买燃料的人。这不是现金给付，而是向石油批发商等发补贴，压低零售价格。[13]",
-          "when": "本次措施自2026年3月19日开始。12月补贴有所缩减：基准价格从170日元起，3日升至172日元，10日升至174日元，17日升至175日元。首相12月18日表示停止每月提高5日元的计划，1月起至春季前维持175日元（共同社）。没有给出结束时间。[12][13][30][49]",
+          "when": "本次措施自2026年3月19日开始。12月补贴有所缩减：基准价格从170日元起，3日升至172日元，10日升至174日元，17日升至175日元。首相12月18日表示停止每月提高5日元的计划，1月起至春季前维持175日元。没有给出结束时间。[12][13][30][49]",
           "how": "无需任何手续。"
         },
         {
           "id": "incometax",
-          "name": "所得税减税（年末调整）",
-          "gist": "提高基础扣除等，在2026年12月年末调整中结算。首相称每位纳税人3万至6万日元。",
+          "name": "所得税减税（2026年度）",
+          "gist": "提高基础扣除等，上班族已在2026年12月年末调整中结算，其他人通过确定申报。首相称每位纳税人3万至6万日元。",
           "amount": "首相称，每位纳税人的所得税负担减轻3万至6万日元。这来自提高基础扣除、提高工资所得扣除最低保障额等，实际金额因收入和家庭情况而异。[12][15]",
           "who": "缴纳所得税的人。",
-          "when": "修改于2026年12月1日施行，适用于2026年度所得税。上班族在2026年12月的年末调整中一并结算，11月以前每月的预扣不变。[15]",
-          "how": "上班族通过单位的年末调整获得；自行报税的人在2026年度的确定申报中反映。[15]"
+          "when": "修改于2026年12月1日施行，适用于2026年度所得税。上班族在2026年12月的年末调整中一并结算完毕，11月以前每月的预扣没有变化。[15]",
+          "how": "做过年末调整的上班族无需办理手续。年中离职等没有做年末调整的人，在2026年度的确定申报中反映。[15][55]"
         },
         {
           "id": "uniform",
@@ -68428,8 +68580,8 @@ module.exports = {
         [
           "2026-12-18",
           "2026年12月18日",
-          "首相表示电费燃气费支援将持续到3月用量（3月的减免幅度视物价动向研究），汽油补贴也不再缩减：基准价格1月起至春季前维持175日元（共同社）。[49]",
-          "reported"
+          "首相表示电费燃气费支援将持续到3月用量（3月的减免幅度视物价动向研究），汽油补贴也不再缩减：基准价格1月起至春季前维持175日元。[49]",
+          "running"
         ],
         [
           "2026-12-23",
@@ -68446,26 +68598,44 @@ module.exports = {
         [
           "2026-12-25",
           "2026年12月25日",
-          "内阁通过2027财年预算案。财务省资料列出最高2万7,000日元、每个孩子5,000日元和56万至480万日元的收入线。[46]",
+          "内阁通过2027财年预算案。财务省资料列出最高2万7,000日元、每个孩子5,000日元和超过56万至480万日元的收入线。[46]",
           "bill"
         ],
         [
           "2026-12-28",
           "2026年12月28日",
-          "熊本县八代市每人1万日元的申请截止（以邮戳为准）。[21]",
-          "running"
+          "熊本县八代市每人1万日元的申请截止（以邮戳为准）。受理已结束。[21]",
+          "ended"
         ],
         [
           "2027-03",
           "2027年3月",
-          "首相12月18日表示将继续3月用量的电费燃气费支援（共同社）。减免幅度视物价动向研究。[49]",
-          "reported"
+          "首相12月18日表示将继续3月用量的电费燃气费支援。减免幅度视物价动向研究。[49]",
+          "running"
+        ],
+        [
+          "2027-03-15",
+          "2027年3月15日",
+          "为领取支援金而申报所得的截止日。做过年末调整的公司职员等无需申报。[54]",
+          "bill"
         ],
         [
           "2027-04",
           "2027年4月",
           "食品消费税1%和就业者负担减轻支援金制度开始。[1]",
           "bill"
+        ],
+        [
+          "2027-05-31",
+          "2027年5月31日",
+          "登记公款领取账户的截止日，登记后无需申请即可领取支援金。[54]",
+          "bill"
+        ],
+        [
+          "2027-autumn",
+          "2027年秋季以后",
+          "就业者负担减轻支援金首次发放（官方网站的计划）。日期未定。[50]",
+          "undated"
         ]
       ],
       "faqH": "常见问题",
@@ -68476,7 +68646,7 @@ module.exports = {
         ],
         [
           "给付金什么时候发？",
-          "政府新的现金给付“就业者负担减轻支援金”2027年4月开始，2027、2028财年每年发放一次（法律12月14日成立）；首次发放时间尚未确定。现在能领到的现金给付是各市区町村的给付。[1][21][7]"
+          "政府新的现金给付“就业者负担减轻支援金”2027年4月开始，2027、2028财年每年发放一次（法律12月14日成立）；首次发放预定在2027年秋季以后，日期未定。现在能领到的现金给付是各市区町村的给付。[1][50][21][7]"
         ],
         [
           "就业者负担减轻支援金是多少？",
@@ -68492,15 +68662,15 @@ module.exports = {
         ],
         [
           "电费燃气费补贴从什么时候开始，多少？",
-          "对象是2026年12月至2027年2月的用量：家庭用电每千瓦时12月减1.0日元，1、2月减4.5日元；城市燃气每立方米减4.0日元和18.0日元。无需申请。[11]"
+          "对象是2026年12月至2027年2月的用量：家庭用电每千瓦时12月减1.0日元，1、2月减4.5日元；城市燃气每立方米减4.0日元和18.0日元。无需申请。首相表示将持续到3月用量，但3月的金额尚未决定。[11][49]"
         ],
         [
           "育儿支援津贴（2万日元）还能领吗？",
           "大部分已在2026年3月底前发放，国家呼叫中心已于7月31日结束。申请期限由各市区町村决定，如果还没领到，请向市区町村咨询。[16]"
         ],
         [
-          "年末调整减税有多少？",
-          "首相称每位纳税人的所得税减轻3万至6万日元。上班族在2026年12月的年末调整中结算。[12][15]"
+          "2026年度的所得税减税有多少？",
+          "首相称每位纳税人的所得税减轻3万至6万日元。上班族已在2026年12月的年末调整中结算；没有做年末调整的人在2026年度的确定申报中反映。[12][15][55]"
         ],
         [
           "怎样识别给付金诈骗？",
@@ -68547,11 +68717,11 @@ module.exports = {
         [
           "2027年秋季以后",
           "支援金首次发放（官方网站的计划）。日期未定；2026年11月曾有媒体报道为2027年秋季。[50][48]",
-          "bill"
+          "undated"
         ],
         [
           "到2027年2月",
-          "电费和城市燃气费减免。首相12月18日表示将持续到3月用量（据报道），幅度尚未决定。[11][49]",
+          "电费和城市燃气费减免。首相12月18日表示将持续到3月用量，3月的幅度尚未决定。[11][49]",
           "running"
         ],
         [
@@ -68572,13 +68742,13 @@ module.exports = {
       "asOf": "2 जनवरी 2027 तक की जानकारी (वर्कर बर्डन रिलीफ़ पेमेंट, बिजली-गैस, पेट्रोल सब्सिडी और शहरों के उदाहरणों की जाँच 2 जनवरी को, सबको भुगतान के सवाल की 25 दिसंबर को, खाने पर उपभोग कर की 21 दिसंबर को, बाक़ी मदों की 23 नवंबर को)।",
       "lead": [
         "“भुगतान कब मिलेगा?” और “क्या सबके लिए कोई भुगतान है?” का जवाब देने के लिए यह पेज राष्ट्रीय भुगतान, सहायता और सब्सिडी को चरण के हिसाब से सजाता है: तय और लागू, क़ानून बन चुका पर अभी लागू नहीं, सरकार के विचाराधीन, तय नहीं, और समाप्त। हर मद में रक़म, पात्रता, समय, पाने का तरीक़ा, स्रोत और जाँच की तारीख़ दी गई है।",
-        "संक्षेप में: सबको एक जैसा नकद भुगतान देने का कोई फ़ैसला नहीं हुआ है (25 दिसंबर को जाँचा)। अभी लागू हैं बिजली और शहरी गैस के बिलों पर छूट, पेट्रोल और दूसरे ईंधनों पर सब्सिडी, और साल के अंत के समायोजन में मिलने वाली आयकर कटौती; नकद भुगतान मुख्य रूप से नगरपालिकाएँ देती हैं। नया राष्ट्रीय भुगतान, वर्कर बर्डन रिलीफ़ पेमेंट, 14 दिसंबर को क़ानून बना और अप्रैल 2027 में शुरू होगा। 25 दिसंबर के वित्त मंत्रालय के दस्तावेज़ अधिकतम 27,000 येन और आय की सीमाएँ दिखाते हैं।[17][1][7][45][46]"
+        "संक्षेप में: सबको एक जैसा नकद भुगतान देने का कोई फ़ैसला नहीं हुआ है (25 दिसंबर को जाँचा)। अभी लागू हैं बिजली और शहरी गैस के बिलों पर छूट, पेट्रोल और दूसरे ईंधनों पर सब्सिडी, और 2026 के आयकर में कटौती; नकद भुगतान मुख्य रूप से नगरपालिकाएँ देती हैं। नया राष्ट्रीय भुगतान, वर्कर बर्डन रिलीफ़ पेमेंट, 14 दिसंबर को क़ानून बना और अप्रैल 2027 में शुरू होगा। 25 दिसंबर के वित्त मंत्रालय के दस्तावेज़ अधिकतम 27,000 येन और आय की सीमाएँ दिखाते हैं।[17][1][7][45][46]"
       ],
       "answerH": "जवाब: क्या अभी कोई भुगतान है?",
       "answer": [
         [
           "अभी लागू",
-          "बिजली, शहरी गैस और पेट्रोल पर छूट, और साल के अंत के समायोजन में आयकर में कटौती।[11][12][13][19]",
+          "बिजली, शहरी गैस और पेट्रोल पर छूट, और 2026 के आयकर में कटौती।[11][12][13][19]",
           "running"
         ],
         [
@@ -68594,7 +68764,7 @@ module.exports = {
         [
           "अभी तय नहीं",
           "राहत भुगतान की रक़म औपचारिक रूप से तय करने वाला कैबिनेट आदेश, और पहले भुगतान की तारीख़।[1][50]",
-          "none"
+          "undated"
         ]
       ],
       "legend": ": इस पेज के लेबल का मतलब।",
@@ -68603,14 +68773,15 @@ module.exports = {
         "bill": "क़ानून बना, अभी लागू नहीं",
         "considering": "विचाराधीन",
         "reported": "सिर्फ़ ख़बर",
+        "undated": "तारीख़ तय नहीं",
         "none": "तय नहीं / योजना नहीं",
         "ended": "समाप्त"
       },
       "openH": "अभी तय नहीं",
       "open": [
         "वर्कर बर्डन रिलीफ़ पेमेंट की रक़म और आय की सीमाएँ औपचारिक रूप से तय करने वाला मंत्रिमंडल का आदेश, और पहले भुगतान की तारीख़; आधिकारिक साइट शरद 2027 या उसके बाद की योजना बताती है।[1][50]",
-        "मार्च 2027 की बिजली और गैस खपत पर छूट कितनी होगी। प्रधानमंत्री ने 18 दिसंबर को कहा कि मदद मार्च की खपत तक जारी रहेगी, पर रक़म क़ीमतों की स्थिति देखकर तय की जाएगी (क्योदो न्यूज़)।[49]",
-        "पेट्रोल आदि की सब्सिडी कब ख़त्म होगी। प्रधानमंत्री ने 18 दिसंबर को कहा कि आधार क़ीमत हर महीने 5 येन बढ़ाने की योजना रोकी गई है और वह जनवरी से वसंत की शुरुआत तक 175 येन पर रहेगी (क्योदो न्यूज़)। समाप्ति का कोई समय नहीं बताया गया है।[49][13]",
+        "मार्च 2027 की बिजली और गैस खपत पर छूट कितनी होगी। प्रधानमंत्री ने 18 दिसंबर को कहा कि मदद मार्च की खपत तक जारी रहेगी, पर रक़म क़ीमतों की स्थिति देखकर तय की जाएगी।[49]",
+        "पेट्रोल आदि की सब्सिडी कब ख़त्म होगी। प्रधानमंत्री ने 18 दिसंबर को कहा कि आधार क़ीमत हर महीने 5 येन बढ़ाने की योजना रोकी गई है और वह जनवरी से वसंत की शुरुआत तक 175 येन पर रहेगी। समाप्ति का कोई समय नहीं बताया गया है।[49][13]",
         "रिफ़ंडेबल टैक्स क्रेडिट का ढाँचा, जिसे सरकार वित्त वर्ष 2029 में लाना चाहती है।[18]"
       ],
       "toc": "विषय-सूची",
@@ -68629,9 +68800,9 @@ module.exports = {
           "name": "वर्कर बर्डन रिलीफ़ पेमेंट",
           "gist": "कामकाजी कम और मध्यम आय वालों को साल में एक बार नकद। वित्त वर्ष 2027 में हर व्यक्ति को अधिकतम 27,000 येन, हर बच्चे पर 5,000 येन। अप्रैल 2027 से।",
           "amount": "वित्त वर्ष 2027 में हर व्यक्ति को सालाना अधिकतम 27,000 येन, 16 साल से कम उम्र के हर बच्चे पर 5,000 येन और, तथा कम आय वालों को एकमुश्त 5,000 येन (वित्त मंत्रालय, 25 दिसंबर)। नवंबर में प्रधानमंत्री ने लगभग 25,000 येन बताए थे, यानी दो बच्चों वाले दंपति को 60,000 येन। वित्त वर्ष 2029 से पूरी योजना में हर व्यक्ति को लगभग 100,000 येन और हर बच्चे पर 40,000 येन बताए गए हैं।[46][47][2][3][4] इससे पहले की ख़बरों में परिवार का सालाना जोड़ लगभग 270,000 और बाद में 280,000 येन था।[29][35][36][37]",
-          "who": "वे लोग जिन्होंने पिछले साल काम करके कमाई की (हर व्यक्ति अलग)। वित्त वर्ष 2027 में वेतन 560,000 से 4.8 मिलियन येन तक (दो आश्रित बच्चों पर 5.54 मिलियन येन तक), लगभग 34 मिलियन लोग।[46] पहले के जवाबों में 1 मिलियन से 4.5 मिलियन येन को ‘मोटी तस्वीर’ और लगभग 560,000 येन को न्यूनतम सीमा बताया गया था।[5][6]",
+          "who": "वे लोग जिन्होंने पिछले साल काम करके कमाई की (हर व्यक्ति अलग)। वित्त वर्ष 2027 में वेतन 560,000 येन से ज़्यादा और 4.8 मिलियन येन तक (दो आश्रित बच्चों पर 5.54 मिलियन येन तक), लगभग 34 मिलियन लोग।[46] स्वरोज़गार वालों की कारोबारी आय 200,000 येन से ज़्यादा और कुल आय 3.4 मिलियन येन या कम होनी चाहिए। कर और सामाजिक बीमा प्रीमियम, पेंशन घटाकर, 10,000 येन से ज़्यादा होना भी ज़रूरी है।[51] कंपनी कर्मचारी या सरकारी कर्मचारी पर आश्रित जीवनसाथी (श्रेणी 3) को यह नहीं मिलता।[50] पहले के जवाबों में 1 मिलियन से 4.5 मिलियन येन को ‘मोटी तस्वीर’ और लगभग 560,000 येन को न्यूनतम सीमा बताया गया था।[5][6]",
           "when": "अप्रैल 2027 से। वित्त वर्ष 2027 और 2028 में सिद्धांततः साल में एक बार। पहला भुगतान शरद 2027 या उसके बाद करने की योजना है; तारीख़ तय नहीं है।[50] विधेयक 6 नवंबर को प्रतिनिधि सभा से पास हुआ; 11 दिसंबर को पार्षद सभा की विशेष समिति ने इसे पक्ष में 19 और विरोध में 20 मतों से ख़ारिज किया, पर 14 दिसंबर को पूर्ण सदन ने इसे 126 बनाम 117 (क्योदो न्यूज़) से पारित किया और यह क़ानून बना। 18 दिसंबर को प्रख्यापित हुआ (अधिनियम संख्या 102)। सत्र 23 दिसंबर तक बढ़ाया गया था।[7][45][13][42][43][1][39]",
-          "how": "आवेदन की ज़रूरत नहीं अगर साल के अंत का कर समायोजन हो चुका है या आपने आयकर या निवासी कर का रिटर्न भरा है, और भुगतान वाले साल के मई के अंत तक सरकारी भुगतान पाने वाला खाता पंजीकृत कर लिया है। बाक़ी लोग अपनी नगरपालिका में आवेदन करते हैं। आधिकारिक कॉल सेंटर: 0120-955-366, कामकाजी दिन 9:00–17:00।[1][50]"
+          "how": "आवेदन की ज़रूरत नहीं अगर साल के अंत का कर समायोजन हो चुका है या आपने आयकर या निवासी कर का रिटर्न भरा है, और भुगतान वाले साल के मई के अंत तक सरकारी भुगतान पाने वाला खाता पंजीकृत कर लिया है। बाक़ी लोग अपनी नगरपालिका में आवेदन करते हैं। आधिकारिक कॉल सेंटर: 0120-955-366, स्वचालित जवाब 7:00–24:00, कर्मचारी कामकाजी दिन 9:00–17:00।[1][50][53]"
         },
         {
           "id": "food",
@@ -68645,10 +68816,10 @@ module.exports = {
         {
           "id": "energy",
           "name": "बिजली और गैस बिल में मदद",
-          "gist": "दिसंबर 2026 से फ़रवरी 2027 तक की बिजली और शहरी गैस खपत पर छूट (ख़बरों के अनुसार मार्च की खपत पर भी जारी रहेगी)। आवेदन की ज़रूरत नहीं।",
+          "gist": "दिसंबर 2026 से फ़रवरी 2027 तक की बिजली और शहरी गैस खपत पर छूट (प्रधानमंत्री के अनुसार मार्च में भी जारी रहेगी, रक़म तय नहीं)। आवेदन की ज़रूरत नहीं।",
           "amount": "कम वोल्टेज बिजली (घर): दिसंबर की खपत पर 1.0 येन प्रति किलोवाट-घंटा, जनवरी और फ़रवरी पर 4.5 येन। उच्च वोल्टेज: 0.5 और 2.3 येन। शहरी गैस: 4.0 और 18.0 येन प्रति घन मीटर। प्रधानमंत्री के अनुसार एक सामान्य परिवार की तीन महीने में लगभग 7,000 येन की बचत होगी।[11][12]",
           "who": "बिजली और शहरी गैस इस्तेमाल करने वाले घर और कारोबार (गैस के लिए सालाना 1 करोड़ घन मीटर से कम का अनुबंध)। एलपी गैस (प्रोपेन) शामिल नहीं है।[11]",
-          "when": "दिसंबर 2026 की खपत से फ़रवरी 2027 की खपत तक। “दिसंबर की खपत” का मतलब सिद्धांत रूप में दिसंबर और जनवरी की मीटर रीडिंग के बीच की खपत है। प्रधानमंत्री ने 18 दिसंबर को कहा कि मदद मार्च की खपत तक जारी रहेगी (क्योदो न्यूज़); मार्च की छूट की रक़म तय नहीं है।[11][12][49]",
+          "when": "दिसंबर 2026 की खपत से फ़रवरी 2027 की खपत तक। “दिसंबर की खपत” का मतलब सिद्धांत रूप में दिसंबर और जनवरी की मीटर रीडिंग के बीच की खपत है। प्रधानमंत्री ने 18 दिसंबर को कहा कि मदद मार्च की खपत तक जारी रहेगी; मार्च की छूट की रक़म तय नहीं है।[11][12][49]",
           "how": "आवेदन नहीं करना। बिजली और गैस कंपनियाँ हर महीने के बिल से छूट घटाती हैं। इसका ख़र्च आरक्षित कोष से लगभग 521.9 अरब येन है (13 नवंबर का मंत्रिमंडल फ़ैसला)।[11][25]"
         },
         {
@@ -68657,17 +68828,17 @@ module.exports = {
           "gist": "पेट्रोल का अस्थायी कर 2025 के अंत में ख़त्म कर दिया गया। अभी सब्सिडी 17.2 येन प्रति लीटर है (24 दिसंबर से)। प्रधानमंत्री ने 18 दिसंबर को कहा कि आधार क़ीमत वसंत की शुरुआत तक 175 येन पर रहेगी।",
           "amount": "24 दिसंबर से सब्सिडी पेट्रोल, डीज़ल, केरोसिन और भारी तेल पर 17.2 येन प्रति लीटर और विमान ईंधन पर 13.7 येन है (17 दिसंबर से 17.3 और 13.8 येन, 10 दिसंबर से 23.2 और 18.5 येन, 3 दिसंबर से 24.2 और 19.3 येन, 26 नवंबर से 27.3 और 21.8 येन थी)। इससे अलग, पेट्रोल का अस्थायी कर (25.1 येन प्रति लीटर) 31 दिसंबर 2025 को ख़त्म कर दिया गया।[13][14]",
           "who": "ईंधन ख़रीदने वाले सभी लोग। यह नकद भुगतान नहीं है: सब्सिडी तेल थोक विक्रेताओं को जाती है ताकि पंप पर दाम कम रहें।[13]",
-          "when": "यह उपाय 19 मार्च 2026 से चल रहा है। दिसंबर में सब्सिडी घटाई गई: 170 येन वाली आधार क़ीमत 3 दिसंबर को 172 येन, 10 दिसंबर को 174 येन और 17 दिसंबर को 175 येन की गई। प्रधानमंत्री ने 18 दिसंबर को कहा कि हर महीने 5 येन बढ़ाने की योजना रोकी गई है और आधार क़ीमत जनवरी से वसंत की शुरुआत तक 175 येन पर रहेगी (क्योदो न्यूज़)। समाप्ति का कोई समय नहीं बताया गया है।[12][13][30][49]",
+          "when": "यह उपाय 19 मार्च 2026 से चल रहा है। दिसंबर में सब्सिडी घटाई गई: 170 येन वाली आधार क़ीमत 3 दिसंबर को 172 येन, 10 दिसंबर को 174 येन और 17 दिसंबर को 175 येन की गई। प्रधानमंत्री ने 18 दिसंबर को कहा कि हर महीने 5 येन बढ़ाने की योजना रोकी गई है और आधार क़ीमत जनवरी से वसंत की शुरुआत तक 175 येन पर रहेगी। समाप्ति का कोई समय नहीं बताया गया है।[12][13][30][49]",
           "how": "कुछ करने की ज़रूरत नहीं।"
         },
         {
           "id": "incometax",
-          "name": "आयकर कटौती (साल के अंत का समायोजन)",
-          "gist": "बढ़ी हुई बुनियादी कटौती और दूसरे बदलाव, दिसंबर 2026 के साल के अंत के समायोजन में। प्रधानमंत्री के अनुसार हर करदाता के लिए 30,000 से 60,000 येन।",
+          "name": "आयकर कटौती (2026 के लिए)",
+          "gist": "बढ़ी हुई बुनियादी कटौती और दूसरे बदलाव, कर्मचारियों को दिसंबर 2026 के साल के अंत के समायोजन में मिल चुके, बाक़ी को रिटर्न भरने पर। प्रधानमंत्री के अनुसार हर करदाता के लिए 30,000 से 60,000 येन।",
           "amount": "प्रधानमंत्री ने इसे हर करदाता के लिए 30,000 से 60,000 येन की आयकर कटौती बताया। यह बढ़ी हुई बुनियादी कटौती, वेतन आय कटौती की बढ़ी न्यूनतम रकम और दूसरे बदलावों से आती है; असल रकम आय और परिवार पर निर्भर है।[12][15]",
           "who": "आयकर देने वाले लोग।",
-          "when": "बदलाव 1 दिसंबर 2026 से लागू हैं और 2026 के आयकर पर लगते हैं। कर्मचारियों को यह दिसंबर 2026 के साल के अंत के समायोजन में एक साथ मिलता है; नवंबर तक की मासिक कटौती नहीं बदलती।[15]",
-          "how": "कर्मचारियों को नियोक्ता के साल के अंत के समायोजन से; रिटर्न भरने वालों को 2026 के रिटर्न में।[15]"
+          "when": "बदलाव 1 दिसंबर 2026 से लागू हैं और 2026 के आयकर पर लगते हैं। कर्मचारियों को यह दिसंबर 2026 के साल के अंत के समायोजन में एक साथ मिला; नवंबर तक की मासिक कटौती नहीं बदली।[15]",
+          "how": "जिन कर्मचारियों का समायोजन हो चुका है, उन्हें कुछ नहीं करना। जिनका नहीं हुआ, जैसे साल के बीच नौकरी छोड़ने वाले, उन्हें 2026 का रिटर्न भरने पर मिलता है।[15][55]"
         },
         {
           "id": "uniform",
@@ -68874,8 +69045,8 @@ module.exports = {
         [
           "2026-12-18",
           "18 दिसंबर 2026",
-          "प्रधानमंत्री ने कहा कि बिजली-गैस मदद मार्च की खपत तक जारी रहेगी (मार्च की छूट की रक़म क़ीमतों को देखकर तय होगी) और पेट्रोल सब्सिडी अब और नहीं घटेगी: आधार क़ीमत जनवरी से वसंत की शुरुआत तक 175 येन पर रहेगी (क्योदो न्यूज़)।[49]",
-          "reported"
+          "प्रधानमंत्री ने कहा कि बिजली-गैस मदद मार्च की खपत तक जारी रहेगी (मार्च की छूट की रक़म क़ीमतों को देखकर तय होगी) और पेट्रोल सब्सिडी अब और नहीं घटेगी: आधार क़ीमत जनवरी से वसंत की शुरुआत तक 175 येन पर रहेगी।[49]",
+          "running"
         ],
         [
           "2026-12-23",
@@ -68892,26 +69063,44 @@ module.exports = {
         [
           "2026-12-25",
           "25 दिसंबर 2026",
-          "मंत्रिमंडल ने वित्त वर्ष 2027 का बजट प्रस्ताव मंज़ूर किया। वित्त मंत्रालय के दस्तावेज़ों में अधिकतम 27,000 येन, हर बच्चे पर 5,000 येन और 560,000 से 4.8 मिलियन येन की आय सीमाएँ हैं।[46]",
+          "मंत्रिमंडल ने वित्त वर्ष 2027 का बजट प्रस्ताव मंज़ूर किया। वित्त मंत्रालय के दस्तावेज़ों में अधिकतम 27,000 येन, हर बच्चे पर 5,000 येन और 560,000 येन से ज़्यादा से 4.8 मिलियन येन तक की आय सीमा है।[46]",
           "bill"
         ],
         [
           "2026-12-28",
           "28 दिसंबर 2026",
-          "यात्सुशिरो शहर के प्रति व्यक्ति 10,000 येन के आवेदन की आख़िरी तारीख़ (डाक मुहर)।[21]",
-          "running"
+          "यात्सुशिरो शहर के प्रति व्यक्ति 10,000 येन के आवेदन की आख़िरी तारीख़ (डाक मुहर)। अब आवेदन बंद हैं।[21]",
+          "ended"
         ],
         [
           "2027-03",
           "मार्च 2027",
-          "प्रधानमंत्री ने 18 दिसंबर को कहा कि मार्च की खपत के लिए बिजली-गैस मदद जारी रहेगी (क्योदो न्यूज़)। छूट की रक़म क़ीमतों को देखकर तय होगी।[49]",
-          "reported"
+          "प्रधानमंत्री ने 18 दिसंबर को कहा कि मार्च की खपत के लिए बिजली-गैस मदद जारी रहेगी। छूट की रक़म क़ीमतों को देखकर तय होगी।[49]",
+          "running"
+        ],
+        [
+          "2027-03-15",
+          "15 मार्च 2027",
+          "राहत भुगतान पाने के लिए आय घोषित करने की आख़िरी तारीख़। जिन कर्मचारियों का साल के अंत का समायोजन हो चुका है, उन्हें इसकी ज़रूरत नहीं।[54]",
+          "bill"
         ],
         [
           "2027-04",
           "अप्रैल 2027",
           "खाने-पीने की चीज़ों पर 1% उपभोग कर और वर्कर बर्डन रिलीफ़ पेमेंट योजना शुरू।[1]",
           "bill"
+        ],
+        [
+          "2027-05-31",
+          "31 मई 2027",
+          "बिना आवेदन राहत भुगतान पाने के लिए सरकारी भुगतान वाला खाता पंजीकृत करने की आख़िरी तारीख़।[54]",
+          "bill"
+        ],
+        [
+          "2027-autumn",
+          "शरद 2027 या उसके बाद",
+          "वर्कर बर्डन रिलीफ़ पेमेंट का पहला भुगतान (आधिकारिक साइट की योजना)। तारीख़ तय नहीं है।[50]",
+          "undated"
         ]
       ],
       "faqH": "अक्सर पूछे जाने वाले सवाल",
@@ -68922,7 +69111,7 @@ module.exports = {
         ],
         [
           "भुगतान कब होंगे?",
-          "सरकार का नया नकद भुगतान, वर्कर बर्डन रिलीफ़ पेमेंट, अप्रैल 2027 में शुरू होगा और वित्त वर्ष 2027 और 2028 में साल में एक बार मिलेगा (क़ानून 14 दिसंबर को पारित हुआ); पहले भुगतान की तारीख़ तय नहीं है। अभी मिलने वाले नकद भुगतान नगरपालिकाओं के हैं।[1][21][7]"
+          "सरकार का नया नकद भुगतान, वर्कर बर्डन रिलीफ़ पेमेंट, अप्रैल 2027 में शुरू होगा और वित्त वर्ष 2027 और 2028 में साल में एक बार मिलेगा (क़ानून 14 दिसंबर को पारित हुआ); पहला भुगतान शरद 2027 या उसके बाद होने की योजना है, तारीख़ तय नहीं है। अभी मिलने वाले नकद भुगतान नगरपालिकाओं के हैं।[1][50][21][7]"
         ],
         [
           "वर्कर बर्डन रिलीफ़ पेमेंट कितना है?",
@@ -68938,15 +69127,15 @@ module.exports = {
         ],
         [
           "बिजली और गैस मदद कब से और कितनी?",
-          "यह दिसंबर 2026 से फ़रवरी 2027 की खपत पर है: घरेलू बिजली पर दिसंबर में 1.0 येन और जनवरी-फ़रवरी में 4.5 येन प्रति किलोवाट-घंटा, शहरी गैस पर 4.0 और 18.0 येन प्रति घन मीटर। आवेदन की ज़रूरत नहीं।[11]"
+          "यह दिसंबर 2026 से फ़रवरी 2027 की खपत पर है: घरेलू बिजली पर दिसंबर में 1.0 येन और जनवरी-फ़रवरी में 4.5 येन प्रति किलोवाट-घंटा, शहरी गैस पर 4.0 और 18.0 येन प्रति घन मीटर। आवेदन की ज़रूरत नहीं। प्रधानमंत्री ने कहा कि यह मार्च की खपत तक जारी रहेगी, पर मार्च की रक़म तय नहीं है।[11][49]"
         ],
         [
           "क्या 20,000 येन का बाल-पालन सहायता भत्ता अब भी मिल सकता है?",
           "ज़्यादातर भुगतान मार्च 2026 के अंत तक हो गया और राष्ट्रीय कॉल सेंटर 31 जुलाई को बंद हुआ। आख़िरी तारीख़ें हर नगरपालिका ने तय कीं, इसलिए अगर भुगतान नहीं मिला तो अपनी नगरपालिका से पूछें।[16]"
         ],
         [
-          "साल के अंत की कर कटौती कितनी है?",
-          "प्रधानमंत्री ने इसे हर करदाता के लिए 30,000 से 60,000 येन की आयकर कटौती बताया। कर्मचारियों को यह दिसंबर 2026 के साल के अंत के समायोजन में मिलती है।[12][15]"
+          "2026 की आयकर कटौती कितनी है?",
+          "प्रधानमंत्री ने इसे हर करदाता के लिए 30,000 से 60,000 येन की आयकर कटौती बताया। कर्मचारियों को यह दिसंबर 2026 के साल के अंत के समायोजन में मिल चुकी है; जिनका समायोजन नहीं हुआ, उन्हें 2026 का रिटर्न भरने पर मिलती है।[12][15][55]"
         ],
         [
           "भुगतान वाले धोखे को कैसे पहचानें?",
@@ -68993,11 +69182,11 @@ module.exports = {
         [
           "शरद 2027 या उसके बाद",
           "पहला भुगतान (आधिकारिक साइट की योजना)। तारीख़ तय नहीं; नवंबर 2026 में ख़बरों ने शरद 2027 बताया था।[50][48]",
-          "bill"
+          "undated"
         ],
         [
           "फ़रवरी 2027 तक",
-          "बिजली और शहरी गैस पर छूट। प्रधानमंत्री ने 18 दिसंबर को कहा कि यह मार्च की खपत तक जारी रहेगी (ख़बर); रक़म तय नहीं है।[11][49]",
+          "बिजली और शहरी गैस पर छूट। प्रधानमंत्री ने 18 दिसंबर को कहा कि यह मार्च की खपत तक जारी रहेगी; मार्च की रक़म तय नहीं है।[11][49]",
           "running"
         ],
         [
@@ -69018,13 +69207,13 @@ module.exports = {
       "asOf": "Información a 2 de enero de 2027 (el pago de alivio de cargas para trabajadores, la electricidad y el gas, el subsidio a la gasolina y los ejemplos municipales se comprobaron el 2 de enero; si hay un pago para todos, el 25 de diciembre; el impuesto sobre alimentos, el 21 de diciembre; el resto, el 23 de noviembre).",
       "lead": [
         "Para responder a «¿cuándo es el próximo pago?» y «¿hay un pago para todos?», esta página ordena los pagos, ayudas y subsidios nacionales por fase: decididos y en marcha, aprobados como ley pero aún sin efecto, en estudio, sin decidir y terminados. Cada punto indica el importe, quién lo recibe, el plazo, cómo cobrarlo, sus fuentes y la fecha de comprobación.",
-        "En resumen: no se ha decidido ningún pago en efectivo igual para todos (comprobado el 25 de diciembre). Están en vigor un descuento en las facturas de electricidad y gas ciudad, un subsidio a la gasolina y otros combustibles y una rebaja del impuesto sobre la renta que se liquida en el ajuste de fin de año; el dinero en efectivo viene sobre todo de los municipios. El nuevo pago estatal, el pago de alivio de cargas para trabajadores, es ley desde el 14 de diciembre y empieza en abril de 2027. Los documentos del Ministerio de Finanzas del 25 de diciembre muestran un máximo de 27.000 yenes y los umbrales de ingresos.[17][1][7][45][46]"
+        "En resumen: no se ha decidido ningún pago en efectivo igual para todos (comprobado el 25 de diciembre). Están en vigor un descuento en las facturas de electricidad y gas ciudad, un subsidio a la gasolina y otros combustibles y una rebaja del impuesto sobre la renta de 2026; el dinero en efectivo viene sobre todo de los municipios. El nuevo pago estatal, el pago de alivio de cargas para trabajadores, es ley desde el 14 de diciembre y empieza en abril de 2027. Los documentos del Ministerio de Finanzas del 25 de diciembre muestran un máximo de 27.000 yenes y los umbrales de ingresos.[17][1][7][45][46]"
       ],
       "answerH": "La respuesta: ¿hay algún pago ahora?",
       "answer": [
         [
           "En vigor",
-          "Descuentos en la luz, el gas ciudad y la gasolina, y una rebaja del impuesto sobre la renta en el ajuste de fin de año.[11][12][13][19]",
+          "Descuentos en la luz, el gas ciudad y la gasolina, y una rebaja del impuesto sobre la renta de 2026.[11][12][13][19]",
           "running"
         ],
         [
@@ -69040,7 +69229,7 @@ module.exports = {
         [
           "Sin decidir",
           "El decreto que fija formalmente el pago de alivio y la fecha del primer pago.[1][50]",
-          "none"
+          "undated"
         ]
       ],
       "legend": ": qué significan las etiquetas de esta página.",
@@ -69049,14 +69238,15 @@ module.exports = {
         "bill": "Aprobado como ley, aún sin efecto",
         "considering": "En estudio",
         "reported": "Solo en la prensa",
+        "undated": "Sin fecha",
         "none": "Sin decidir / no previsto",
         "ended": "Terminado"
       },
       "openH": "Lo que aún no está decidido",
       "open": [
         "El decreto que fija formalmente los importes y umbrales del pago de alivio de cargas para trabajadores, y la fecha del primer pago, que la web oficial prevé a partir del otoño de 2027.[1][50]",
-        "Cuánto será el descuento de luz y gas del consumo de marzo de 2027. El 18 de diciembre la primera ministra dijo que la ayuda seguirá hasta el consumo de marzo, pero que el importe se estudiará según la evolución de los precios (Kyodo).[49]",
-        "Cuándo termina el subsidio a la gasolina y otros combustibles. El 18 de diciembre la primera ministra dijo que se detienen las subidas mensuales de 5 yenes del precio base y que este seguirá en 175 yenes desde enero hasta principios de primavera (Kyodo). No se ha dado fecha de fin.[49][13]",
+        "Cuánto será el descuento de luz y gas del consumo de marzo de 2027. El 18 de diciembre la primera ministra dijo que la ayuda seguirá hasta el consumo de marzo, pero que el importe se estudiará según la evolución de los precios.[49]",
+        "Cuándo termina el subsidio a la gasolina y otros combustibles. El 18 de diciembre la primera ministra dijo que se detienen las subidas mensuales de 5 yenes del precio base y que este seguirá en 175 yenes desde enero hasta principios de primavera. No se ha dado fecha de fin.[49][13]",
         "El diseño de un crédito fiscal reembolsable, que el Gobierno quiere introducir en el año fiscal 2029.[18]"
       ],
       "toc": "Índice",
@@ -69075,9 +69265,9 @@ module.exports = {
           "name": "Pago de alivio de cargas para trabajadores",
           "gist": "Dinero una vez al año para trabajadores de ingresos bajos y medios. En el año fiscal 2027, hasta 27.000 yenes por persona y 5.000 por hijo. Desde abril de 2027.",
           "amount": "Año fiscal 2027: hasta 27.000 yenes al año por persona, 5.000 más por hijo menor de 16 años y 5.000 fijos para ingresos bajos (Ministerio de Finanzas, 25 de diciembre). En noviembre la primera ministra había dicho unos 25.000, es decir, 60.000 para una pareja con dos hijos. El sistema completo desde el año fiscal 2029 se cifra en unos 100.000 yenes por persona y 40.000 por hijo.[46][47][2][3][4] Noticias anteriores daban totales por hogar de unos 270.000 y después 280.000 yenes al año.[29][35][36][37]",
-          "who": "Quienes trabajaron y tuvieron ingresos el año anterior (cada persona por separado). En el año fiscal 2027, salarios de 560.000 a 4,8 millones de yenes (5,54 millones con dos hijos a cargo), unos 34 millones de personas.[46] Respuestas anteriores daban de 1 a 4,5 millones como «imagen aproximada» y un mínimo de unos 560.000 yenes.[5][6]",
+          "who": "Quienes trabajaron y tuvieron ingresos el año anterior (cada persona por separado). En el año fiscal 2027, salarios de más de 560.000 y hasta 4,8 millones de yenes (5,54 millones con dos hijos a cargo), unos 34 millones de personas.[46] Los autónomos necesitan rendimientos de más de 200.000 yenes y una renta total de 3,4 millones o menos. Además, los impuestos y cotizaciones, restada la pensión, deben superar los 10.000 yenes.[51] No lo reciben los cónyuges a cargo de un asalariado o funcionario (categoría 3).[50] Respuestas anteriores daban de 1 a 4,5 millones como «imagen aproximada» y un mínimo de unos 560.000 yenes.[5][6]",
           "when": "Desde abril de 2027. En los años fiscales 2027 y 2028 se paga, en principio, una vez al año. El primer pago está previsto a partir del otoño de 2027, aún sin fecha.[50] El proyecto pasó la Cámara de Representantes el 6 de noviembre. La comisión especial de la Cámara de Consejeros lo rechazó el 11 de diciembre por 19 votos contra 20, pero el pleno lo aprobó el 14 de diciembre por 126 contra 117 (Kyodo) y es ley. Se promulgó el 18 de diciembre (ley n.º 102). El periodo de sesiones se prorrogó hasta el 23 de diciembre.[7][45][13][42][43][1][39]",
-          "how": "No hace falta solicitarlo si te hicieron el ajuste fiscal de fin de año o has declarado el impuesto sobre la renta o el de residencia, y registras una cuenta para cobros públicos antes de que acabe mayo del año del pago. Los demás lo solicitan en su municipio. Teléfono oficial: 0120-955-366, laborables de 9:00 a 17:00.[1][50]"
+          "how": "No hace falta solicitarlo si te hicieron el ajuste fiscal de fin de año o has declarado el impuesto sobre la renta o el de residencia, y registras una cuenta para cobros públicos antes de que acabe mayo del año del pago. Los demás lo solicitan en su municipio. Teléfono oficial: 0120-955-366, respuesta automática de 7:00 a 24:00 y personal los laborables de 9:00 a 17:00.[1][50][53]"
         },
         {
           "id": "food",
@@ -69091,10 +69281,10 @@ module.exports = {
         {
           "id": "energy",
           "name": "Ayuda en las facturas de luz y gas",
-          "gist": "Descuento en la electricidad y el gas ciudad consumidos de diciembre de 2026 a febrero de 2027 (según la prensa, se mantendrá también en marzo). Sin solicitud.",
+          "gist": "Descuento en la electricidad y el gas ciudad consumidos de diciembre de 2026 a febrero de 2027 (la primera ministra dice que seguirá en marzo, con un importe aún sin decidir). Sin solicitud.",
           "amount": "Electricidad de baja tensión (hogares): 1,0 yenes por kWh en el consumo de diciembre y 4,5 yenes en enero y febrero. Alta tensión: 0,5 y 2,3 yenes. Gas ciudad: 4,0 y 18,0 yenes por m³. La primera ministra cifró el ahorro de un hogar tipo en unos 7.000 yenes en los tres meses.[11][12]",
           "who": "Hogares y empresas que usan electricidad y gas ciudad (para el gas, contratos anuales de menos de 10 millones de m³). El gas licuado (propano) no está incluido.[11]",
-          "when": "Del consumo de diciembre de 2026 al de febrero de 2027. «Consumo de diciembre» es, en principio, el que hay entre las lecturas del contador de diciembre y de enero. El 18 de diciembre la primera ministra dijo que la ayuda seguirá hasta el consumo de marzo (Kyodo); el descuento de marzo no está decidido.[11][12][49]",
+          "when": "Del consumo de diciembre de 2026 al de febrero de 2027. «Consumo de diciembre» es, en principio, el que hay entre las lecturas del contador de diciembre y de enero. El 18 de diciembre la primera ministra dijo que la ayuda seguirá hasta el consumo de marzo; el descuento de marzo no está decidido.[11][12][49]",
           "how": "Sin solicitud. Las compañías de luz y gas descuentan la ayuda de cada factura mensual. Cuesta unos 521.900 millones de yenes del fondo de reserva (decisión del Gobierno del 13 de noviembre).[11][25]"
         },
         {
@@ -69103,17 +69293,17 @@ module.exports = {
           "gist": "La sobretasa de la gasolina se eliminó a finales de 2025. El subsidio es ahora de 17,2 yenes por litro (desde el 24 de diciembre). El 18 de diciembre la primera ministra dijo que el precio base se queda en 175 yenes hasta principios de primavera.",
           "amount": "Desde el 24 de diciembre el subsidio es de 17,2 yenes por litro para gasolina, gasóleo, queroseno y fueloil y de 13,7 yenes para el combustible de aviación (17,3 y 13,8 desde el 17 de diciembre; 23,2 y 18,5 desde el 10 de diciembre; 24,2 y 19,3 desde el 3 de diciembre; 27,3 y 21,8 desde el 26 de noviembre). Aparte, la sobretasa de la gasolina (25,1 yenes por litro) se eliminó el 31 de diciembre de 2025.[13][14]",
           "who": "Todo el que compra combustible. No es un pago en efectivo: el subsidio va a los mayoristas de petróleo para contener los precios en el surtidor.[13]",
-          "when": "Esta medida rige desde el 19 de marzo de 2026. En diciembre se redujo el subsidio: el precio base, que era de 170 yenes, subió a 172 el 3 de diciembre, a 174 el 10 y a 175 el 17. El 18 de diciembre la primera ministra dijo que se detienen las subidas previstas de 5 yenes al mes y que el precio base seguirá en 175 yenes desde enero hasta principios de primavera (Kyodo). No se ha dado fecha de fin.[12][13][30][49]",
+          "when": "Esta medida rige desde el 19 de marzo de 2026. En diciembre se redujo el subsidio: el precio base, que era de 170 yenes, subió a 172 el 3 de diciembre, a 174 el 10 y a 175 el 17. El 18 de diciembre la primera ministra dijo que se detienen las subidas previstas de 5 yenes al mes y que el precio base seguirá en 175 yenes desde enero hasta principios de primavera. No se ha dado fecha de fin.[12][13][30][49]",
           "how": "No hay que hacer nada."
         },
         {
           "id": "incometax",
-          "name": "Rebaja del impuesto sobre la renta (ajuste de fin de año)",
-          "gist": "Una deducción básica más alta y otros cambios, liquidados en el ajuste de fin de año de diciembre de 2026. De 30.000 a 60.000 yenes por contribuyente, según la primera ministra.",
+          "name": "Rebaja del impuesto sobre la renta (de 2026)",
+          "gist": "Una deducción básica más alta y otros cambios, ya liquidados para los asalariados en el ajuste de fin de año de diciembre de 2026; los demás, en la declaración. De 30.000 a 60.000 yenes por contribuyente, según la primera ministra.",
           "amount": "La primera ministra la describió como una rebaja del impuesto sobre la renta de 30.000 a 60.000 yenes por contribuyente. Viene de una deducción básica más alta, un mínimo más alto en la deducción por rendimientos del trabajo y otros cambios; la cantidad real depende de los ingresos y la familia.[12][15]",
           "who": "Quienes pagan el impuesto sobre la renta.",
-          "when": "Los cambios entran en vigor el 1 de diciembre de 2026 y se aplican al impuesto de 2026. Los asalariados la reciben de una vez en el ajuste de fin de año de diciembre de 2026; la retención mensual hasta noviembre no cambia.[15]",
-          "how": "Los asalariados, en el ajuste de fin de año de su empresa; quienes hacen la declaración, en la de 2026.[15]"
+          "when": "Los cambios entraron en vigor el 1 de diciembre de 2026 y se aplican al impuesto de 2026. Los asalariados la recibieron de una vez en el ajuste de fin de año de diciembre de 2026; la retención mensual hasta noviembre no cambió.[15]",
+          "how": "Los asalariados con ajuste de fin de año no tienen que hacer nada. Quienes no lo tuvieron, por ejemplo por dejar su empleo durante el año, la reciben al presentar la declaración de 2026.[15][55]"
         },
         {
           "id": "uniform",
@@ -69320,8 +69510,8 @@ module.exports = {
         [
           "2026-12-18",
           "18 de diciembre de 2026",
-          "La primera ministra dice que la ayuda de luz y gas seguirá hasta el consumo de marzo (el descuento de marzo se estudiará según los precios) y que el subsidio a la gasolina ya no se reduce: el precio base se queda en 175 yenes desde enero hasta principios de primavera (Kyodo).[49]",
-          "reported"
+          "La primera ministra dice que la ayuda de luz y gas seguirá hasta el consumo de marzo (el descuento de marzo se estudiará según los precios) y que el subsidio a la gasolina ya no se reduce: el precio base se queda en 175 yenes desde enero hasta principios de primavera.[49]",
+          "running"
         ],
         [
           "2026-12-23",
@@ -69338,26 +69528,44 @@ module.exports = {
         [
           "2026-12-25",
           "25 de diciembre de 2026",
-          "El Gabinete aprueba el proyecto de presupuesto del año fiscal 2027. Los documentos del Ministerio de Finanzas muestran hasta 27.000 yenes, 5.000 por hijo y umbrales de 560.000 a 4,8 millones de yenes.[46]",
+          "El Gabinete aprueba el proyecto de presupuesto del año fiscal 2027. Los documentos del Ministerio de Finanzas muestran hasta 27.000 yenes, 5.000 por hijo y unos ingresos de más de 560.000 y hasta 4,8 millones de yenes.[46]",
           "bill"
         ],
         [
           "2026-12-28",
           "28 de diciembre de 2026",
-          "Fin del plazo de los 10.000 yenes por persona de Yatsushiro (matasellos).[21]",
-          "running"
+          "Fin del plazo de los 10.000 yenes por persona de Yatsushiro (matasellos). Ya está cerrado.[21]",
+          "ended"
         ],
         [
           "2027-03",
           "Marzo de 2027",
-          "El 18 de diciembre la primera ministra dijo que la ayuda de luz y gas del consumo de marzo continuará (Kyodo). El importe del descuento se estudiará según los precios.[49]",
-          "reported"
+          "El 18 de diciembre la primera ministra dijo que la ayuda de luz y gas del consumo de marzo continuará. El importe del descuento se estudiará según los precios.[49]",
+          "running"
+        ],
+        [
+          "2027-03-15",
+          "15 de marzo de 2027",
+          "Fin del plazo para declarar los ingresos y poder cobrar el pago de alivio. No hace falta para los asalariados con ajuste de fin de año, entre otros.[54]",
+          "bill"
         ],
         [
           "2027-04",
           "Abril de 2027",
           "Empiezan el impuesto al consumo del 1 % sobre alimentos y el pago de alivio de cargas para trabajadores.[1]",
           "bill"
+        ],
+        [
+          "2027-05-31",
+          "31 de mayo de 2027",
+          "Fin del plazo para registrar la cuenta de cobros públicos y recibir el pago de alivio sin solicitarlo.[54]",
+          "bill"
+        ],
+        [
+          "2027-autumn",
+          "Desde otoño de 2027",
+          "Primer pago de alivio de cargas para trabajadores, según lo previsto en la web oficial. Sin fecha fijada.[50]",
+          "undated"
         ]
       ],
       "faqH": "Preguntas frecuentes",
@@ -69368,7 +69576,7 @@ module.exports = {
         ],
         [
           "¿Cuándo se cobran las ayudas?",
-          "El nuevo pago del Gobierno, el pago de alivio para trabajadores, empieza en abril de 2027 y se cobra una vez al año en 2027 y 2028 (la ley se aprobó el 14 de diciembre); la fecha del primer pago no está fijada. Los pagos en efectivo que se pueden cobrar ahora son los de los municipios.[1][21][7]"
+          "El nuevo pago del Gobierno, el pago de alivio para trabajadores, empieza en abril de 2027 y se cobra una vez al año en 2027 y 2028 (la ley se aprobó el 14 de diciembre); el primer pago está previsto a partir del otoño de 2027, sin fecha fijada. Los pagos en efectivo que se pueden cobrar ahora son los de los municipios.[1][50][21][7]"
         ],
         [
           "¿Cuánto es el pago de alivio para trabajadores?",
@@ -69384,15 +69592,15 @@ module.exports = {
         ],
         [
           "¿Cuándo empieza la ayuda de luz y gas y cuánto es?",
-          "Cubre el consumo de diciembre de 2026 a febrero de 2027: electricidad doméstica 1,0 yenes por kWh en diciembre y 4,5 en enero y febrero; gas ciudad 4,0 y 18,0 yenes por m³. No hay que solicitarla.[11]"
+          "Cubre el consumo de diciembre de 2026 a febrero de 2027: electricidad doméstica 1,0 yenes por kWh en diciembre y 4,5 en enero y febrero; gas ciudad 4,0 y 18,0 yenes por m³. No hay que solicitarla. La primera ministra dijo que seguirá hasta el consumo de marzo, pero el importe de marzo no está decidido.[11][49]"
         ],
         [
           "¿Todavía puedo cobrar la ayuda por crianza de 20.000 yenes?",
           "La mayor parte se pagó antes de finales de marzo de 2026 y el centro de atención estatal cerró el 31 de julio. Los plazos los fijó cada municipio, así que si no la cobraste, pregunta en el tuyo.[16]"
         ],
         [
-          "¿De cuánto es la rebaja fiscal de fin de año?",
-          "La primera ministra la describió como de 30.000 a 60.000 yenes de impuesto sobre la renta por contribuyente. Los asalariados la reciben en el ajuste de fin de año de diciembre de 2026.[12][15]"
+          "¿De cuánto es la rebaja del impuesto sobre la renta de 2026?",
+          "La primera ministra la describió como de 30.000 a 60.000 yenes de impuesto sobre la renta por contribuyente. Los asalariados la recibieron en el ajuste de fin de año de diciembre de 2026; quienes no lo tuvieron, al presentar la declaración de 2026.[12][15][55]"
         ],
         [
           "¿Cómo reconocer una estafa con ayudas?",
@@ -69439,11 +69647,11 @@ module.exports = {
         [
           "Desde otoño de 2027",
           "Primer pago de alivio, según lo previsto en la web oficial. Aún sin fecha; en noviembre de 2026 la prensa hablaba del otoño de 2027.[50][48]",
-          "bill"
+          "undated"
         ],
         [
           "Hasta febrero de 2027",
-          "Descuentos en electricidad y gas ciudad. El 18 de diciembre la primera ministra dijo que seguirán hasta el consumo de marzo (según la prensa); el importe no está decidido.[11][49]",
+          "Descuentos en electricidad y gas ciudad. El 18 de diciembre la primera ministra dijo que seguirán hasta el consumo de marzo; el importe de marzo no está decidido.[11][49]",
           "running"
         ],
         [
@@ -69464,13 +69672,13 @@ module.exports = {
       "asOf": "Stand 2. Januar 2027 (Entlastungszahlung für Erwerbstätige, Strom und Gas, Benzinzuschuss und die Beispiele der Städte am 2. Januar geprüft, die Frage einer Zahlung an alle am 25. Dezember, Lebensmittelsteuer am 21. Dezember, die übrigen Punkte am 23. November).",
       "lead": [
         "Um „Wann kommt die nächste Zahlung?“ und „Gibt es eine Zahlung für alle?“ zu beantworten, ordnet diese Seite die staatlichen Zahlungen, Hilfen und Zuschüsse nach Stand: beschlossen und laufend, als Gesetz verabschiedet aber noch nicht in Kraft, in Prüfung, nicht entschieden und beendet. Jeder Punkt nennt Betrag, Berechtigte, Zeitpunkt, Antragsweg, Quellen und Prüfdatum.",
-        "Kurz gesagt: Eine einheitliche Geldzahlung an alle ist nicht beschlossen (geprüft am 25. Dezember). Laufend sind ein Rabatt auf Strom- und Stadtgasrechnungen, ein Zuschuss auf Benzin und andere Kraftstoffe und eine Senkung der Einkommensteuer, die im Lohnsteuer-Jahresausgleich verrechnet wird; Geld zahlen vor allem die Gemeinden aus. Die neue staatliche Geldleistung, die Entlastungszahlung für Erwerbstätige, wurde am 14. Dezember Gesetz und startet im April 2027. Unterlagen des Finanzministeriums vom 25. Dezember zeigen höchstens 27.000 Yen und die Einkommensgrenzen.[17][1][7][45][46]"
+        "Kurz gesagt: Eine einheitliche Geldzahlung an alle ist nicht beschlossen (geprüft am 25. Dezember). Laufend sind ein Rabatt auf Strom- und Stadtgasrechnungen, ein Zuschuss auf Benzin und andere Kraftstoffe und eine Senkung der Einkommensteuer für 2026; Geld zahlen vor allem die Gemeinden aus. Die neue staatliche Geldleistung, die Entlastungszahlung für Erwerbstätige, wurde am 14. Dezember Gesetz und startet im April 2027. Unterlagen des Finanzministeriums vom 25. Dezember zeigen höchstens 27.000 Yen und die Einkommensgrenzen.[17][1][7][45][46]"
       ],
       "answerH": "Die Antwort: Gibt es jetzt eine Zahlung?",
       "answer": [
         [
           "Läuft gerade",
-          "Rabatte auf Strom, Stadtgas und Benzin und eine Einkommensteuersenkung im Jahresausgleich.[11][12][13][19]",
+          "Rabatte auf Strom, Stadtgas und Benzin und eine Einkommensteuersenkung für 2026.[11][12][13][19]",
           "running"
         ],
         [
@@ -69486,7 +69694,7 @@ module.exports = {
         [
           "Noch offen",
           "Die Verordnung, die die Entlastungszahlung förmlich festlegt, und der erste Zahltag.[1][50]",
-          "none"
+          "undated"
         ]
       ],
       "legend": ": was die Markierungen auf dieser Seite bedeuten.",
@@ -69495,14 +69703,15 @@ module.exports = {
         "bill": "Als Gesetz beschlossen, noch nicht in Kraft",
         "considering": "In Prüfung",
         "reported": "Nur gemeldet",
+        "undated": "Datum offen",
         "none": "Offen / nicht geplant",
         "ended": "Beendet"
       },
       "openH": "Noch nicht entschieden",
       "open": [
         "Die Kabinettsverordnung, die Beträge und Einkommensgrenzen der Entlastungszahlung für Erwerbstätige förmlich festlegt, und der Termin der ersten Zahlung, die laut offizieller Seite ab Herbst 2027 geplant ist.[1][50]",
-        "Wie hoch der Rabatt auf Strom und Gas im März 2027 ausfällt. Die Premierministerin sagte am 18. Dezember, die Hilfe laufe bis zum Märzverbrauch weiter, die Höhe werde aber anhand der Preisentwicklung geprüft (Kyodo).[49]",
-        "Wann der Zuschuss auf Benzin und andere Kraftstoffe endet. Die Premierministerin sagte am 18. Dezember, die monatlichen Anhebungen des Basispreises um 5 Yen würden gestoppt; er bleibe von Januar bis zum Frühjahrsbeginn bei 175 Yen (Kyodo). Ein Ende ist nicht genannt.[49][13]",
+        "Wie hoch der Rabatt auf Strom und Gas im März 2027 ausfällt. Die Premierministerin sagte am 18. Dezember, die Hilfe laufe bis zum Märzverbrauch weiter, die Höhe werde aber anhand der Preisentwicklung geprüft.[49]",
+        "Wann der Zuschuss auf Benzin und andere Kraftstoffe endet. Die Premierministerin sagte am 18. Dezember, die monatlichen Anhebungen des Basispreises um 5 Yen würden gestoppt; er bleibe von Januar bis zum Frühjahrsbeginn bei 175 Yen. Ein Ende ist nicht genannt.[49][13]",
         "Die Ausgestaltung einer erstattungsfähigen Steuergutschrift, die die Regierung im Fiskaljahr 2029 einführen will.[18]"
       ],
       "toc": "Inhalt",
@@ -69521,9 +69730,9 @@ module.exports = {
           "name": "Entlastungszahlung für Erwerbstätige",
           "gist": "Geld einmal im Jahr für Erwerbstätige mit niedrigem und mittlerem Einkommen. Im Fiskaljahr 2027 bis zu 27.000 Yen pro Person und 5.000 pro Kind. Ab April 2027.",
           "amount": "Fiskaljahr 2027: bis zu 27.000 Yen pro Person und Jahr, 5.000 Yen mehr pro Kind unter 16 und ein Festbetrag von 5.000 Yen bei niedrigem Einkommen (Finanzministerium, 25. Dezember). Im November hatte die Premierministerin etwa 25.000 Yen genannt, also 60.000 für ein Paar mit zwei Kindern. Das volle System ab dem Fiskaljahr 2029 wird mit etwa 100.000 Yen pro Person und 40.000 pro Kind angegeben.[46][47][2][3][4] Frühere Berichte nannten Haushaltssummen von etwa 270.000 und später 280.000 Yen im Jahr.[29][35][36][37]",
-          "who": "Wer im Vorjahr gearbeitet und verdient hat (jede Person für sich). Im Fiskaljahr 2027 Gehälter von 560.000 bis 4,8 Millionen Yen (5,54 Millionen mit zwei unterhaltenen Kindern), etwa 34 Millionen Menschen.[46] Frühere Antworten nannten 1 Million bis 4,5 Millionen als „grobes Bild“ und eine Untergrenze von etwa 560.000 Yen.[5][6]",
+          "who": "Wer im Vorjahr gearbeitet und verdient hat (jede Person für sich). Im Fiskaljahr 2027 Gehälter über 560.000 und bis 4,8 Millionen Yen (5,54 Millionen mit zwei unterhaltenen Kindern), etwa 34 Millionen Menschen.[46] Selbstständige brauchen Einkünfte über 200.000 Yen und ein Gesamteinkommen von höchstens 3,4 Millionen. Steuern und Sozialbeiträge müssen nach Abzug einer Rente außerdem über 10.000 Yen liegen.[51] Ehepartner, die von Angestellten oder Beamten unterhalten werden (Kategorie 3), bekommen sie nicht.[50] Frühere Antworten nannten 1 Million bis 4,5 Millionen als „grobes Bild“ und eine Untergrenze von etwa 560.000 Yen.[5][6]",
           "when": "Ab April 2027. In den Fiskaljahren 2027 und 2028 wird grundsätzlich einmal im Jahr gezahlt. Die erste Zahlung ist ab Herbst 2027 geplant, ein Datum steht noch aus.[50] Der Entwurf passierte am 6. November das Unterhaus. Der Sonderausschuss des Oberhauses lehnte ihn am 11. Dezember mit 19 zu 20 Stimmen ab, das Plenum nahm ihn aber am 14. Dezember mit 126 zu 117 an (Kyodo), er ist Gesetz. Verkündet am 18. Dezember (Gesetz Nr. 102). Die Sitzungsperiode wurde bis zum 23. Dezember verlängert.[7][45][13][42][43][1][39]",
-          "how": "Kein Antrag ist nötig, wenn der Lohnsteuerausgleich zum Jahresende gemacht oder eine Einkommen- oder Einwohnersteuererklärung abgegeben wurde und bis Ende Mai des Zahlungsjahres ein Konto für öffentliche Zahlungen registriert ist. Alle anderen stellen den Antrag bei der Wohngemeinde. Offizielles Callcenter: 0120-955-366, werktags 9 bis 17 Uhr.[1][50]"
+          "how": "Kein Antrag ist nötig, wenn der Lohnsteuerausgleich zum Jahresende gemacht oder eine Einkommen- oder Einwohnersteuererklärung abgegeben wurde und bis Ende Mai des Zahlungsjahres ein Konto für öffentliche Zahlungen registriert ist. Alle anderen stellen den Antrag bei der Wohngemeinde. Offizielles Callcenter: 0120-955-366, automatische Ansage 7 bis 24 Uhr, Mitarbeiter werktags 9 bis 17 Uhr.[1][50][53]"
         },
         {
           "id": "food",
@@ -69537,10 +69746,10 @@ module.exports = {
         {
           "id": "energy",
           "name": "Hilfe bei Strom- und Gasrechnungen",
-          "gist": "Rabatt auf Strom und Stadtgas, verbraucht von Dezember 2026 bis Februar 2027 (laut Berichten gilt er auch für März). Ohne Antrag.",
+          "gist": "Rabatt auf Strom und Stadtgas, verbraucht von Dezember 2026 bis Februar 2027 (laut Premierministerin auch für März, Höhe noch offen). Ohne Antrag.",
           "amount": "Niederspannungsstrom (Haushalte): 1,0 Yen pro kWh für den Verbrauch im Dezember, 4,5 Yen für Januar und Februar. Hochspannung: 0,5 und 2,3 Yen. Stadtgas: 4,0 und 18,0 Yen pro m³. Die Premierministerin bezifferte die Ersparnis eines Standardhaushalts auf etwa 7.000 Yen in den drei Monaten.[11][12]",
           "who": "Haushalte und Unternehmen mit Strom und Stadtgas (beim Gas Jahresverträge unter 10 Millionen m³). Flüssiggas (Propan) ist nicht erfasst.[11]",
-          "when": "Verbrauch Dezember 2026 bis Februar 2027. „Verbrauch im Dezember“ ist grundsätzlich der Verbrauch zwischen der Zählerablesung im Dezember und der im Januar. Die Premierministerin sagte am 18. Dezember, die Hilfe laufe bis zum Märzverbrauch weiter (Kyodo); der Rabatt für März ist nicht entschieden.[11][12][49]",
+          "when": "Verbrauch Dezember 2026 bis Februar 2027. „Verbrauch im Dezember“ ist grundsätzlich der Verbrauch zwischen der Zählerablesung im Dezember und der im Januar. Die Premierministerin sagte am 18. Dezember, die Hilfe laufe bis zum Märzverbrauch weiter; der Rabatt für März ist nicht entschieden.[11][12][49]",
           "how": "Kein Antrag. Die Strom- und Gasversorger ziehen den Rabatt von jeder Monatsrechnung ab. Kosten: etwa 521,9 Milliarden Yen aus der Reserve (Kabinettsbeschluss vom 13. November).[11][25]"
         },
         {
@@ -69549,17 +69758,17 @@ module.exports = {
           "gist": "Die Benzin-Sondersteuer wurde Ende 2025 abgeschafft. Der Zuschuss beträgt jetzt 17,2 Yen je Liter (seit 24. Dezember). Die Premierministerin sagte am 18. Dezember, der Basispreis bleibe bis zum Frühjahrsbeginn bei 175 Yen.",
           "amount": "Seit dem 24. Dezember beträgt der Zuschuss 17,2 Yen je Liter für Benzin, Diesel, Kerosin und Schweröl und 13,7 Yen für Flugkraftstoff (ab 17. Dezember 17,3 und 13,8 Yen, ab 10. Dezember 23,2 und 18,5 Yen, ab 3. Dezember 24,2 und 19,3 Yen, ab 26. November 27,3 und 21,8 Yen). Unabhängig davon wurde die Benzin-Sondersteuer (25,1 Yen je Liter) am 31. Dezember 2025 abgeschafft.[13][14]",
           "who": "Alle, die Kraftstoff kaufen. Es ist keine Geldzahlung: Der Zuschuss geht an Ölgroßhändler, um die Preise an der Zapfsäule zu dämpfen.[13]",
-          "when": "Die Maßnahme läuft seit dem 19. März 2026. Im Dezember wurde der Zuschuss gekürzt: Der Basispreis von 170 Yen wurde am 3. Dezember auf 172, am 10. auf 174 und am 17. auf 175 Yen angehoben. Am 18. Dezember sagte die Premierministerin, die geplanten Anhebungen um 5 Yen im Monat würden gestoppt, der Basispreis bleibe von Januar bis zum Frühjahrsbeginn bei 175 Yen (Kyodo). Ein Ende ist nicht genannt.[12][13][30][49]",
+          "when": "Die Maßnahme läuft seit dem 19. März 2026. Im Dezember wurde der Zuschuss gekürzt: Der Basispreis von 170 Yen wurde am 3. Dezember auf 172, am 10. auf 174 und am 17. auf 175 Yen angehoben. Am 18. Dezember sagte die Premierministerin, die geplanten Anhebungen um 5 Yen im Monat würden gestoppt, der Basispreis bleibe von Januar bis zum Frühjahrsbeginn bei 175 Yen. Ein Ende ist nicht genannt.[12][13][30][49]",
           "how": "Nichts zu tun."
         },
         {
           "id": "incometax",
-          "name": "Einkommensteuersenkung (Jahresausgleich)",
-          "gist": "Ein höherer Grundfreibetrag und weitere Änderungen, verrechnet im Jahresausgleich im Dezember 2026. Laut Premierministerin 30.000 bis 60.000 Yen pro Steuerzahler.",
+          "name": "Einkommensteuersenkung (für 2026)",
+          "gist": "Ein höherer Grundfreibetrag und weitere Änderungen, für Angestellte im Jahresausgleich im Dezember 2026 verrechnet, für andere über die Steuererklärung. Laut Premierministerin 30.000 bis 60.000 Yen pro Steuerzahler.",
           "amount": "Die Premierministerin beschrieb sie als Senkung der Einkommensteuer um 30.000 bis 60.000 Yen pro Steuerzahler. Sie ergibt sich aus einem höheren Grundfreibetrag, einem höheren Mindestabzug für Arbeitseinkommen und weiteren Änderungen; der tatsächliche Betrag hängt von Einkommen und Familie ab.[12][15]",
           "who": "Wer Einkommensteuer zahlt.",
-          "when": "Die Änderungen gelten ab 1. Dezember 2026 für die Einkommensteuer 2026. Angestellte erhalten sie auf einmal im Jahresausgleich im Dezember 2026; der monatliche Lohnsteuerabzug bis November ändert sich nicht.[15]",
-          "how": "Angestellte über den Jahresausgleich des Arbeitgebers, wer eine Steuererklärung abgibt, in der Erklärung für 2026.[15]"
+          "when": "Die Änderungen gelten seit 1. Dezember 2026 für die Einkommensteuer 2026. Angestellte erhielten sie auf einmal im Jahresausgleich im Dezember 2026; der monatliche Lohnsteuerabzug bis November änderte sich nicht.[15]",
+          "how": "Angestellte mit Jahresausgleich müssen nichts tun. Wer keinen hatte, etwa nach einer Kündigung im Lauf des Jahres, erhält sie über die Steuererklärung für 2026.[15][55]"
         },
         {
           "id": "uniform",
@@ -69766,8 +69975,8 @@ module.exports = {
         [
           "2026-12-18",
           "18. Dezember 2026",
-          "Die Premierministerin sagt, die Strom- und Gashilfe laufe bis zum Märzverbrauch weiter (die Höhe des Märzrabatts werde anhand der Preise geprüft) und der Benzinzuschuss werde nicht weiter gekürzt: Der Basispreis bleibe von Januar bis zum Frühjahrsbeginn bei 175 Yen (Kyodo).[49]",
-          "reported"
+          "Die Premierministerin sagt, die Strom- und Gashilfe laufe bis zum Märzverbrauch weiter (die Höhe des Märzrabatts werde anhand der Preise geprüft) und der Benzinzuschuss werde nicht weiter gekürzt: Der Basispreis bleibe von Januar bis zum Frühjahrsbeginn bei 175 Yen.[49]",
+          "running"
         ],
         [
           "2026-12-23",
@@ -69784,26 +69993,44 @@ module.exports = {
         [
           "2026-12-25",
           "25. Dezember 2026",
-          "Das Kabinett beschließt den Haushaltsentwurf für das Fiskaljahr 2027. Unterlagen des Finanzministeriums zeigen bis zu 27.000 Yen, 5.000 pro Kind und Grenzen von 560.000 bis 4,8 Millionen Yen.[46]",
+          "Das Kabinett beschließt den Haushaltsentwurf für das Fiskaljahr 2027. Unterlagen des Finanzministeriums zeigen bis zu 27.000 Yen, 5.000 pro Kind und Einkommen von über 560.000 bis 4,8 Millionen Yen.[46]",
           "bill"
         ],
         [
           "2026-12-28",
           "28. Dezember 2026",
-          "Antragsfrist für die 10.000 Yen pro Person in Yatsushiro (Poststempel).[21]",
-          "running"
+          "Antragsfrist für die 10.000 Yen pro Person in Yatsushiro (Poststempel). Die Annahme ist beendet.[21]",
+          "ended"
         ],
         [
           "2027-03",
           "März 2027",
-          "Die Premierministerin sagte am 18. Dezember, die Strom- und Gashilfe für den Märzverbrauch laufe weiter (Kyodo). Die Höhe des Rabatts werde anhand der Preise geprüft.[49]",
-          "reported"
+          "Die Premierministerin sagte am 18. Dezember, die Strom- und Gashilfe für den Märzverbrauch laufe weiter. Die Höhe des Rabatts werde anhand der Preise geprüft.[49]",
+          "running"
+        ],
+        [
+          "2027-03-15",
+          "15. März 2027",
+          "Frist für die Einkommenserklärung, um die Entlastungszahlung zu bekommen. Angestellte mit Jahresausgleich und einige andere brauchen sie nicht.[54]",
+          "bill"
         ],
         [
           "2027-04",
           "April 2027",
           "Die Verbrauchsteuer von 1 % auf Lebensmittel und die Entlastungszahlung für Erwerbstätige starten.[1]",
           "bill"
+        ],
+        [
+          "2027-05-31",
+          "31. Mai 2027",
+          "Frist, um ein Konto für öffentliche Zahlungen zu registrieren und die Entlastungszahlung ohne Antrag zu bekommen.[54]",
+          "bill"
+        ],
+        [
+          "2027-autumn",
+          "Ab Herbst 2027",
+          "Erste Entlastungszahlung für Erwerbstätige, geplant laut offizieller Seite. Ein Datum steht nicht fest.[50]",
+          "undated"
         ]
       ],
       "faqH": "Häufige Fragen",
@@ -69814,7 +70041,7 @@ module.exports = {
         ],
         [
           "Wann werden Leistungen ausgezahlt?",
-          "Die neue Geldleistung der Regierung, die Entlastungszahlung für Erwerbstätige, beginnt im April 2027 und wird in den Fiskaljahren 2027 und 2028 je einmal gezahlt (das Gesetz wurde am 14. Dezember verabschiedet); ein Termin für die erste Zahlung steht nicht fest. Geld, das man jetzt bekommen kann, zahlen die Gemeinden.[1][21][7]"
+          "Die neue Geldleistung der Regierung, die Entlastungszahlung für Erwerbstätige, beginnt im April 2027 und wird in den Fiskaljahren 2027 und 2028 je einmal gezahlt (das Gesetz wurde am 14. Dezember verabschiedet); die erste Zahlung ist ab Herbst 2027 geplant, ein Datum steht nicht fest. Geld, das man jetzt bekommen kann, zahlen die Gemeinden.[1][50][21][7]"
         ],
         [
           "Wie hoch ist die Entlastungszahlung für Erwerbstätige?",
@@ -69830,15 +70057,15 @@ module.exports = {
         ],
         [
           "Ab wann gibt es die Strom- und Gashilfe, und wie viel?",
-          "Sie gilt für den Verbrauch von Dezember 2026 bis Februar 2027: Haushaltsstrom 1,0 Yen pro kWh im Dezember und 4,5 Yen im Januar und Februar, Stadtgas 4,0 und 18,0 Yen pro m³. Ein Antrag ist nicht nötig.[11]"
+          "Sie gilt für den Verbrauch von Dezember 2026 bis Februar 2027: Haushaltsstrom 1,0 Yen pro kWh im Dezember und 4,5 Yen im Januar und Februar, Stadtgas 4,0 und 18,0 Yen pro m³. Ein Antrag ist nicht nötig. Laut Premierministerin läuft sie bis zum Märzverbrauch weiter, die Höhe für März ist aber nicht entschieden.[11][49]"
         ],
         [
           "Kann ich den Kinderzuschlag von 20.000 Yen noch bekommen?",
           "Das meiste wurde bis Ende März 2026 gezahlt, und die staatliche Hotline schloss am 31. Juli. Die Fristen legte jede Gemeinde fest; wer nichts bekommen hat, fragt bei seiner Gemeinde nach.[16]"
         ],
         [
-          "Wie groß ist die Steuersenkung im Jahresausgleich?",
-          "Die Premierministerin nannte 30.000 bis 60.000 Yen Einkommensteuer pro Steuerzahler. Angestellte erhalten sie im Jahresausgleich im Dezember 2026.[12][15]"
+          "Wie groß ist die Einkommensteuersenkung für 2026?",
+          "Die Premierministerin nannte 30.000 bis 60.000 Yen Einkommensteuer pro Steuerzahler. Angestellte erhielten sie im Jahresausgleich im Dezember 2026; wer keinen hatte, erhält sie über die Steuererklärung für 2026.[12][15][55]"
         ],
         [
           "Woran erkenne ich Betrug mit Leistungen?",
@@ -69885,11 +70112,11 @@ module.exports = {
         [
           "Ab Herbst 2027",
           "Erste Entlastungszahlung, geplant laut offizieller Seite. Ein Datum gibt es noch nicht; im November 2026 hatte die Presse den Herbst 2027 genannt.[50][48]",
-          "bill"
+          "undated"
         ],
         [
           "Bis Februar 2027",
-          "Rabatte auf Strom und Stadtgas. Die Premierministerin sagte am 18. Dezember, sie liefen bis zum Märzverbrauch weiter (berichtet); die Höhe ist nicht entschieden.[11][49]",
+          "Rabatte auf Strom und Stadtgas. Die Premierministerin sagte am 18. Dezember, sie liefen bis zum Märzverbrauch weiter; die Höhe für März ist nicht entschieden.[11][49]",
           "running"
         ],
         [
@@ -69910,13 +70137,13 @@ module.exports = {
       "asOf": "المعلومات حتى 2 يناير 2027 (روجعت دفعة تخفيف العبء عن العاملين والكهرباء والغاز ودعم البنزين ومثالا المدينتين في 2 يناير، ومسألة وجود دفعة للجميع في 25 ديسمبر، وضريبة الغذاء في 21 ديسمبر، وبقية البنود في 23 نوفمبر).",
       "lead": [
         "للإجابة عن «متى الدفعة القادمة؟» و«هل هناك دفعة للجميع؟» تُرتّب هذه الصفحة المدفوعات والدعم والإعانات الوطنية بحسب المرحلة: محسومة ومطبَّقة، وأُقرّت قانونًا ولم تسرِ بعد، وقيد الدراسة، ولم تُحسم، وانتهت. ويذكر كل بند المبلغ والمستحقين والتوقيت وطريقة الاستلام ومصادره وتاريخ مراجعته.",
-        "باختصار: لم تُقرَّر أي دفعة نقدية موحدة للجميع (روجع في 25 ديسمبر). المطبَّق الآن هو خصم على فواتير الكهرباء وغاز المدن، ودعم للبنزين وأنواع الوقود الأخرى، وخفض لضريبة الدخل يُسوّى في التسوية الضريبية آخر العام؛ أما النقد فتدفعه البلديات أساسًا. والدفعة الحكومية الجديدة، أي دفعة تخفيف العبء عن العاملين، أصبحت قانونًا في 14 ديسمبر وتبدأ في أبريل 2027. وتعرض وثائق وزارة المالية المؤرخة 25 ديسمبر حدًا أقصى قدره 27,000 ين وحدود الدخل.[17][1][7][45][46]"
+        "باختصار: لم تُقرَّر أي دفعة نقدية موحدة للجميع (روجع في 25 ديسمبر). المطبَّق الآن هو خصم على فواتير الكهرباء وغاز المدن، ودعم للبنزين وأنواع الوقود الأخرى، وخفض لضريبة دخل 2026؛ أما النقد فتدفعه البلديات أساسًا. والدفعة الحكومية الجديدة، أي دفعة تخفيف العبء عن العاملين، أصبحت قانونًا في 14 ديسمبر وتبدأ في أبريل 2027. وتعرض وثائق وزارة المالية المؤرخة 25 ديسمبر حدًا أقصى قدره 27,000 ين وحدود الدخل.[17][1][7][45][46]"
       ],
       "answerH": "الجواب: هل هناك دفعة الآن؟",
       "answer": [
         [
           "المطبَّق الآن",
-          "خصومات على الكهرباء وغاز المدن والبنزين، وخفض لضريبة الدخل في تسوية آخر العام.[11][12][13][19]",
+          "خصومات على الكهرباء وغاز المدن والبنزين، وخفض لضريبة دخل 2026.[11][12][13][19]",
           "running"
         ],
         [
@@ -69932,7 +70159,7 @@ module.exports = {
         [
           "لم يُحسم بعد",
           "المرسوم الذي يحدد رسميًا مبلغ دفعة التخفيف، وموعد أول دفعة.[1][50]",
-          "none"
+          "undated"
         ]
       ],
       "legend": ": معنى العلامات في هذه الصفحة.",
@@ -69941,14 +70168,15 @@ module.exports = {
         "bill": "أُقرّ قانونًا ولم يسرِ بعد",
         "considering": "قيد الدراسة",
         "reported": "تقارير فقط",
+        "undated": "الموعد غير محدد",
         "none": "لم يُحسم / غير مخطط",
         "ended": "انتهى"
       },
       "openH": "ما لم يُحسم بعد",
       "open": [
         "المرسوم الذي يحدد رسميًا مبالغ دفعة تخفيف العبء عن العاملين وحدود دخلها، وموعد الدفعة الأولى، المقرر في خريف 2027 أو بعده بحسب الموقع الرسمي.[1][50]",
-        "مقدار الخصم على الكهرباء والغاز لاستهلاك مارس 2027. قالت رئيسة الوزراء في 18 ديسمبر إن الدعم سيستمر حتى استهلاك مارس، وإن المقدار سيُدرس في ضوء الأسعار (كيودو).[49]",
-        "متى ينتهي دعم البنزين وأنواع الوقود الأخرى. قالت رئيسة الوزراء في 18 ديسمبر إن الزيادات الشهرية في السعر الأساسي بمقدار 5 ينات توقفت، وإنه سيبقى عند 175 ينًا من يناير حتى بداية الربيع (كيودو). ولم يُحدَّد موعد للنهاية.[49][13]",
+        "مقدار الخصم على الكهرباء والغاز لاستهلاك مارس 2027. قالت رئيسة الوزراء في 18 ديسمبر إن الدعم سيستمر حتى استهلاك مارس، وإن المقدار سيُدرس في ضوء الأسعار.[49]",
+        "متى ينتهي دعم البنزين وأنواع الوقود الأخرى. قالت رئيسة الوزراء في 18 ديسمبر إن الزيادات الشهرية في السعر الأساسي بمقدار 5 ينات توقفت، وإنه سيبقى عند 175 ينًا من يناير حتى بداية الربيع. ولم يُحدَّد موعد للنهاية.[49][13]",
         "تصميم الائتمان الضريبي القابل للاسترداد، الذي تريد الحكومة تطبيقه في السنة المالية 2029.[18]"
       ],
       "toc": "المحتويات",
@@ -69967,9 +70195,9 @@ module.exports = {
           "name": "دفعة تخفيف العبء عن العاملين",
           "gist": "مبلغ نقدي مرة في السنة للعاملين من ذوي الدخل المنخفض والمتوسط. في السنة المالية 2027 حتى 27,000 ين للفرد و5,000 ين لكل طفل. من أبريل 2027.",
           "amount": "السنة المالية 2027: حتى 27,000 ين سنويًا للفرد، و5,000 ين إضافية لكل طفل دون 16 عامًا، و5,000 ين ثابتة لذوي الدخل المنخفض (وزارة المالية، 25 ديسمبر). وفي نوفمبر ذكرت رئيسة الوزراء نحو 25,000 ين، أي 60,000 ين لزوجين مع طفلين. ويُقدَّر النظام الكامل من السنة المالية 2029 بنحو 100,000 ين للفرد و40,000 ين لكل طفل.[46][47][2][3][4] وكانت تقارير أسبق قد ذكرت مجموعًا للأسرة بنحو 270,000 ثم 280,000 ين سنويًا.[29][35][36][37]",
-          "who": "من عمل وكسب دخلًا في السنة السابقة (كل فرد على حدة). في السنة المالية 2027 الرواتب من 560,000 إلى 4.8 ملايين ين (5.54 ملايين مع طفلين معالين)، أي نحو 34 مليون شخص.[46] وكانت إجابات سابقة قد ذكرت من مليون إلى 4.5 ملايين ين بوصفه «التصور التقريبي» وحدًا أدنى بنحو 560,000 ين.[5][6]",
+          "who": "من عمل وكسب دخلًا في السنة السابقة (كل فرد على حدة). في السنة المالية 2027 الرواتب فوق 560,000 ين وحتى 4.8 ملايين ين (5.54 ملايين مع طفلين معالين)، أي نحو 34 مليون شخص.[46] ويلزم العاملين لحسابهم دخل أعمال فوق 200,000 ين ومجموع دخل لا يزيد على 3.4 ملايين ين. ويجب أيضًا أن يتجاوز مجموع الضرائب والاشتراكات بعد طرح المعاش 10,000 ين.[51] ولا يحصل عليها الزوج أو الزوجة المُعال من موظف شركة أو موظف حكومي (الفئة 3).[50] وكانت إجابات سابقة قد ذكرت من مليون إلى 4.5 ملايين ين بوصفه «التصور التقريبي» وحدًا أدنى بنحو 560,000 ين.[5][6]",
           "when": "من أبريل 2027. وفي السنتين الماليتين 2027 و2028 تُصرف مرة في السنة من حيث المبدأ. ومن المقرر صرف الدفعة الأولى في خريف 2027 أو بعده، دون تاريخ محدد بعد.[50] أقرّ مجلس النواب المشروع في 6 نوفمبر. ورفضته اللجنة الخاصة في مجلس المستشارين في 11 ديسمبر بـ 19 صوتًا مقابل 20، لكن الجلسة العامة أقرّته في 14 ديسمبر بـ 126 صوتًا مقابل 117 (كيودو) فأصبح قانونًا. وصدر في 18 ديسمبر (القانون رقم 102). وكانت الدورة قد مُدّدت حتى 23 ديسمبر.[7][45][13][42][43][1][39]",
-          "how": "لا حاجة إلى طلب إذا أُجريت لك تسوية نهاية السنة أو قدّمت إقرار ضريبة الدخل أو ضريبة السكن، وسجّلت حسابًا لاستلام الأموال العامة قبل نهاية مايو من سنة الصرف. وغيرهم يقدّمون الطلب إلى بلديتهم. مركز الاتصال الرسمي: ⁦0120-955-366⁩، أيام العمل من 9:00 إلى 17:00.[1][50]"
+          "how": "لا حاجة إلى طلب إذا أُجريت لك تسوية نهاية السنة أو قدّمت إقرار ضريبة الدخل أو ضريبة السكن، وسجّلت حسابًا لاستلام الأموال العامة قبل نهاية مايو من سنة الصرف. وغيرهم يقدّمون الطلب إلى بلديتهم. مركز الاتصال الرسمي: ⁦0120-955-366⁩، الرد الآلي من 7:00 إلى 24:00، والموظفون أيام العمل من 9:00 إلى 17:00.[1][50][53]"
         },
         {
           "id": "food",
@@ -69983,10 +70211,10 @@ module.exports = {
         {
           "id": "energy",
           "name": "دعم فواتير الكهرباء والغاز",
-          "gist": "خصم على الكهرباء وغاز المدن المستهلكين من ديسمبر 2026 إلى فبراير 2027 (وبحسب التقارير يمتد إلى مارس). دون طلب.",
+          "gist": "خصم على الكهرباء وغاز المدن المستهلكين من ديسمبر 2026 إلى فبراير 2027 (وتقول رئيسة الوزراء إنه سيستمر في مارس، والمقدار لم يُحسم). دون طلب.",
           "amount": "كهرباء الجهد المنخفض (المنازل): 1.0 ين لكل كيلوواط ساعة عن استهلاك ديسمبر، و4.5 ين عن يناير وفبراير. الجهد العالي: 0.5 ين و2.3 ين. غاز المدن: 4.0 ين و18.0 ين لكل متر مكعب. وقدّرت رئيسة الوزراء التوفير لأسرة نموذجية بنحو 7,000 ين على مدى الأشهر الثلاثة.[11][12]",
           "who": "المنازل والشركات التي تستخدم الكهرباء وغاز المدن (للغاز: عقود سنوية دون 10 ملايين متر مكعب). ولا يشمل غاز البترول المسال (البروبان).[11]",
-          "when": "من استهلاك ديسمبر 2026 إلى استهلاك فبراير 2027. و«استهلاك ديسمبر» هو من حيث المبدأ الاستهلاك بين قراءة العداد في ديسمبر وقراءته في يناير. وقالت رئيسة الوزراء في 18 ديسمبر إن الدعم سيستمر حتى استهلاك مارس (كيودو)، ولم يُحسم مقدار خصم مارس.[11][12][49]",
+          "when": "من استهلاك ديسمبر 2026 إلى استهلاك فبراير 2027. و«استهلاك ديسمبر» هو من حيث المبدأ الاستهلاك بين قراءة العداد في ديسمبر وقراءته في يناير. وقالت رئيسة الوزراء في 18 ديسمبر إن الدعم سيستمر حتى استهلاك مارس، ولم يُحسم مقدار خصم مارس.[11][12][49]",
           "how": "دون طلب. تخصم شركات الكهرباء والغاز الدعم من كل فاتورة شهرية. وتبلغ الكلفة نحو 521.9 مليار ين من الاحتياطي (قرار مجلس الوزراء في 13 نوفمبر).[11][25]"
         },
         {
@@ -69995,17 +70223,17 @@ module.exports = {
           "gist": "أُلغيت الضريبة المؤقتة على البنزين في نهاية 2025. والدعم الآن 17.2 ينًا للتر (من 24 ديسمبر). وقالت رئيسة الوزراء في 18 ديسمبر إن السعر الأساسي سيبقى عند 175 ينًا حتى بداية الربيع.",
           "amount": "الدعم من 24 ديسمبر هو 17.2 ينًا للتر للبنزين والديزل والكيروسين وزيت الوقود الثقيل، و13.7 ينًا لوقود الطائرات (وكان 17.3 و13.8 ينًا من 17 ديسمبر، و23.2 و18.5 ينًا من 10 ديسمبر، و24.2 و19.3 ينًا من 3 ديسمبر، و27.3 و21.8 ينًا من 26 نوفمبر). وبمعزل عن ذلك أُلغيت الضريبة المؤقتة على البنزين (25.1 ينًا للتر) في 31 ديسمبر 2025.[13][14]",
           "who": "كل من يشتري الوقود. وهو ليس دفعة نقدية: يذهب الدعم إلى تجار الجملة لكبح الأسعار في المحطات.[13]",
-          "when": "تسري هذه الإجراءات منذ 19 مارس 2026. وفي ديسمبر جرى تقليص الدعم: رُفع السعر الأساسي من 170 ينًا إلى 172 في 3 ديسمبر، ثم 174 في 10 ديسمبر، ثم 175 في 17 ديسمبر. وفي 18 ديسمبر قالت رئيسة الوزراء إن الزيادات المقررة بمقدار 5 ينات كل شهر توقفت، وإن السعر الأساسي سيبقى عند 175 ينًا من يناير حتى بداية الربيع (كيودو). ولم يُحدَّد موعد للنهاية.[12][13][30][49]",
+          "when": "تسري هذه الإجراءات منذ 19 مارس 2026. وفي ديسمبر جرى تقليص الدعم: رُفع السعر الأساسي من 170 ينًا إلى 172 في 3 ديسمبر، ثم 174 في 10 ديسمبر، ثم 175 في 17 ديسمبر. وفي 18 ديسمبر قالت رئيسة الوزراء إن الزيادات المقررة بمقدار 5 ينات كل شهر توقفت، وإن السعر الأساسي سيبقى عند 175 ينًا من يناير حتى بداية الربيع. ولم يُحدَّد موعد للنهاية.[12][13][30][49]",
           "how": "لا شيء يلزم فعله."
         },
         {
           "id": "incometax",
-          "name": "خفض ضريبة الدخل (تسوية آخر العام)",
-          "gist": "رفع الخصم الأساسي وتغييرات أخرى تُسوّى في تسوية آخر العام في ديسمبر 2026. من 30,000 إلى 60,000 ين لكل دافع ضرائب بحسب رئيسة الوزراء.",
+          "name": "خفض ضريبة الدخل (لعام 2026)",
+          "gist": "رفع الخصم الأساسي وتغييرات أخرى سُوّيت للموظفين في تسوية آخر العام في ديسمبر 2026، ولغيرهم عبر الإقرار الضريبي. من 30,000 إلى 60,000 ين لكل دافع ضرائب بحسب رئيسة الوزراء.",
           "amount": "وصفته رئيسة الوزراء بأنه خفض لضريبة الدخل من 30,000 إلى 60,000 ين لكل دافع ضرائب. وينتج عن رفع الخصم الأساسي ورفع الحد الأدنى لخصم دخل العمل وتغييرات أخرى؛ والمبلغ الفعلي يتوقف على الدخل والأسرة.[12][15]",
           "who": "من يدفعون ضريبة الدخل.",
-          "when": "تسري التغييرات من 1 ديسمبر 2026 على ضريبة دخل 2026. ويحصل الموظفون عليه دفعة واحدة في تسوية آخر العام في ديسمبر 2026؛ ولا يتغير الاقتطاع الشهري حتى نوفمبر.[15]",
-          "how": "الموظفون عبر تسوية آخر العام لدى جهة العمل؛ ومن يقدّمون إقرارًا ضريبيًا في إقرار 2026.[15]"
+          "when": "تسري التغييرات من 1 ديسمبر 2026 على ضريبة دخل 2026. وحصل الموظفون عليه دفعة واحدة في تسوية آخر العام في ديسمبر 2026؛ ولم يتغير الاقتطاع الشهري حتى نوفمبر.[15]",
+          "how": "لا يلزم الموظفين الذين أُجريت لهم التسوية أي إجراء. ومن لم تُجرَ له، كمن ترك عمله خلال السنة، يحصل عليه بتقديم إقرار 2026.[15][55]"
         },
         {
           "id": "uniform",
@@ -70212,8 +70440,8 @@ module.exports = {
         [
           "2026-12-18",
           "18 ديسمبر 2026",
-          "تقول رئيسة الوزراء إن دعم الكهرباء والغاز سيستمر حتى استهلاك مارس (ويُدرس مقدار خصم مارس في ضوء الأسعار)، وإن دعم البنزين لن يُقلَّص بعد الآن: فالسعر الأساسي يبقى عند 175 ينًا من يناير حتى بداية الربيع (كيودو).[49]",
-          "reported"
+          "تقول رئيسة الوزراء إن دعم الكهرباء والغاز سيستمر حتى استهلاك مارس (ويُدرس مقدار خصم مارس في ضوء الأسعار)، وإن دعم البنزين لن يُقلَّص بعد الآن: فالسعر الأساسي يبقى عند 175 ينًا من يناير حتى بداية الربيع.[49]",
+          "running"
         ],
         [
           "2026-12-23",
@@ -70230,26 +70458,44 @@ module.exports = {
         [
           "2026-12-25",
           "25 ديسمبر 2026",
-          "أقر مجلس الوزراء مشروع ميزانية السنة المالية 2027. وتعرض وثائق وزارة المالية حتى 27,000 ين، و5,000 ين لكل طفل، وحدود دخل من 560,000 إلى 4.8 ملايين ين.[46]",
+          "أقر مجلس الوزراء مشروع ميزانية السنة المالية 2027. وتعرض وثائق وزارة المالية حتى 27,000 ين، و5,000 ين لكل طفل، ودخلًا يزيد على 560,000 ين وحتى 4.8 ملايين ين.[46]",
           "bill"
         ],
         [
           "2026-12-28",
           "28 ديسمبر 2026",
-          "آخر موعد لطلب الـ10,000 ين للفرد في ياتسوشيرو (بختم البريد).[21]",
-          "running"
+          "آخر موعد لطلب الـ10,000 ين للفرد في ياتسوشيرو (بختم البريد). وقد انتهى التقديم.[21]",
+          "ended"
         ],
         [
           "2027-03",
           "مارس 2027",
-          "قالت رئيسة الوزراء في 18 ديسمبر إن دعم الكهرباء والغاز لاستهلاك مارس سيستمر (كيودو). وسيُدرس مقدار الخصم في ضوء الأسعار.[49]",
-          "reported"
+          "قالت رئيسة الوزراء في 18 ديسمبر إن دعم الكهرباء والغاز لاستهلاك مارس سيستمر. وسيُدرس مقدار الخصم في ضوء الأسعار.[49]",
+          "running"
+        ],
+        [
+          "2027-03-15",
+          "15 مارس 2027",
+          "آخر موعد للتصريح بالدخل للحصول على دفعة التخفيف. ولا يلزم ذلك الموظفين الذين أُجريت لهم تسوية آخر العام وبعض غيرهم.[54]",
+          "bill"
         ],
         [
           "2027-04",
           "أبريل 2027",
           "تبدأ ضريبة الاستهلاك بنسبة 1% على الغذاء ونظام دفعة تخفيف العبء عن العاملين.[1]",
           "bill"
+        ],
+        [
+          "2027-05-31",
+          "31 مايو 2027",
+          "آخر موعد لتسجيل حساب استلام الأموال العامة للحصول على دفعة التخفيف دون طلب.[54]",
+          "bill"
+        ],
+        [
+          "2027-autumn",
+          "خريف 2027 أو بعده",
+          "أول دفعة لتخفيف العبء عن العاملين بحسب خطة الموقع الرسمي. ولم يُحدَّد التاريخ.[50]",
+          "undated"
         ]
       ],
       "faqH": "أسئلة شائعة",
@@ -70260,7 +70506,7 @@ module.exports = {
         ],
         [
           "متى تُصرف الإعانات؟",
-          "الدفعة النقدية الجديدة للحكومة، دفعة تخفيف العبء عن العاملين، تبدأ في أبريل 2027 وتُصرف مرة في السنة في 2027 و2028 (أُقرّ القانون في 14 ديسمبر)؛ ولم يُحدَّد موعد الدفعة الأولى. أما المدفوعات النقدية المتاحة الآن فهي مدفوعات البلديات.[1][21][7]"
+          "الدفعة النقدية الجديدة للحكومة، دفعة تخفيف العبء عن العاملين، تبدأ في أبريل 2027 وتُصرف مرة في السنة في 2027 و2028 (أُقرّ القانون في 14 ديسمبر)؛ والدفعة الأولى مقررة في خريف 2027 أو بعده، ولم يُحدَّد تاريخها. أما المدفوعات النقدية المتاحة الآن فهي مدفوعات البلديات.[1][50][21][7]"
         ],
         [
           "كم تبلغ دفعة تخفيف العبء عن العاملين؟",
@@ -70276,15 +70522,15 @@ module.exports = {
         ],
         [
           "متى يبدأ دعم الكهرباء والغاز وكم يبلغ؟",
-          "يغطي استهلاك ديسمبر 2026 إلى فبراير 2027: كهرباء المنازل 1.0 ين لكل كيلوواط ساعة في ديسمبر و4.5 ين في يناير وفبراير، وغاز المدن 4.0 ين و18.0 ين لكل متر مكعب. ولا حاجة إلى طلب.[11]"
+          "يغطي استهلاك ديسمبر 2026 إلى فبراير 2027: كهرباء المنازل 1.0 ين لكل كيلوواط ساعة في ديسمبر و4.5 ين في يناير وفبراير، وغاز المدن 4.0 ين و18.0 ين لكل متر مكعب. ولا حاجة إلى طلب. وقالت رئيسة الوزراء إنه سيستمر حتى استهلاك مارس، لكن مقدار مارس لم يُحسم.[11][49]"
         ],
         [
           "هل ما زال بإمكاني الحصول على بدل تربية الأطفال البالغ 20,000 ين؟",
           "صُرف معظمه حتى نهاية مارس 2026، وأُغلق مركز الاتصال الحكومي في 31 يوليو. وحددت كل بلدية مواعيدها، فإن لم تحصل عليه فاسأل بلديتك.[16]"
         ],
         [
-          "كم يبلغ خفض الضريبة في آخر العام؟",
-          "وصفته رئيسة الوزراء بأنه من 30,000 إلى 60,000 ين من ضريبة الدخل لكل دافع ضرائب. ويحصل عليه الموظفون في تسوية آخر العام في ديسمبر 2026.[12][15]"
+          "كم يبلغ خفض ضريبة دخل 2026؟",
+          "وصفته رئيسة الوزراء بأنه من 30,000 إلى 60,000 ين من ضريبة الدخل لكل دافع ضرائب. وحصل عليه الموظفون في تسوية آخر العام في ديسمبر 2026؛ ومن لم تُجرَ له التسوية يحصل عليه بتقديم إقرار 2026.[12][15][55]"
         ],
         [
           "كيف أكشف احتيال الإعانات؟",
@@ -70331,11 +70577,11 @@ module.exports = {
         [
           "خريف 2027 أو بعده",
           "أول دفعة تخفيف بحسب خطة الموقع الرسمي. لا يوجد تاريخ بعد، وكانت الصحافة قد ذكرت في نوفمبر 2026 خريف 2027.[50][48]",
-          "bill"
+          "undated"
         ],
         [
           "حتى فبراير 2027",
-          "خصم على الكهرباء وغاز المدن. قالت رئيسة الوزراء في 18 ديسمبر إنه سيستمر حتى استهلاك مارس (بحسب التقارير)، ولم يُحدَّد المقدار.[11][49]",
+          "خصم على الكهرباء وغاز المدن. قالت رئيسة الوزراء في 18 ديسمبر إنه سيستمر حتى استهلاك مارس، ولم يُحدَّد مقدار مارس.[11][49]",
           "running"
         ],
         [

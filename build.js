@@ -2814,7 +2814,7 @@ const updTitle = (title, iso, lang) => UPD_TAG[lang] ? title + UPD_TAG[lang](new
 const WR_STATUS = ['decided', 'considering', 'reported', 'open'];
 const WR_DAY = /^\d{4}-\d\d-\d\d$/;
 const WR_FIELDS = ['title', 'short', 'eb', 'desc', 'asOf', 'tldr', 'lead', 'answerH', 'answer', 'legend', 'openH', 'open', 'toc', 'sections', 'timelineH', 'timeline', 'faqH', 'faq', 'calcH', 'calcIntro', 'calc', 'relatedH', 'related', 'logH', 'updatedL', 'statusL', 'essayLink', 'hhLink', 'hhBack', 'about'];
-const WR_CALC_KEYS = ['family', 'workers', 'workersHint', 'kids', 'kidsHint', 'others', 'othersHint', 'food', 'foodL', 'foodHint', 'minus', 'plus', 'resEb', 'status', 'year', 'totalSub', 'payH', 'payF', 'payNote', 'foodH', 'foodF', 'foodNote', 'totalH', 'biH', 'biRow', 'biF', 'biNote', 'noJs', 'shareH', 'shareT'];
+const WR_CALC_KEYS = ['family', 'workers', 'workersHint', 'dep', 'depHint', 'depRow', 'kids', 'kidsHint', 'others', 'othersHint', 'food', 'foodL', 'foodHint', 'minus', 'plus', 'resEb', 'status', 'year', 'totalSub', 'payH', 'payF', 'payNote', 'foodH', 'foodF', 'foodNote', 'totalH', 'biH', 'biRow', 'biF', 'biNote', 'noJs', 'shareH', 'shareT'];
 const WRF_BY = Object.fromEntries(WRF.facts.map(f => [f.id, f]));
 // calc の値は事実の id か comparison.{key}（比較の行だけに使う、政策ではない数字）
 const wrVal = k => (k.startsWith('comparison.') ? WRF.comparison[k.slice(11)] : (WRF_BY[k] || {}).value);
@@ -2853,17 +2853,18 @@ const WR_D = Object.fromEntries(LANGS.map(l => [l, { def: WRP.def, fmt: HOUSEHOL
 const WR_CTX = Object.fromEntries(LANGS.map(l => [l, wrJs.context(l, WR_D[l], WRP[l].calc)]));
 // 節の中身: 文字列は段落、配列は箇条書き、{t} は表（行は改行、セルは " | "）、{qa} は小見出しつきの問いと答え
 const wrBlock = fn => p => Array.isArray(p) ? `<ul class="g-list">${p.map(x => `<li>${fn(x)}</li>`).join('')}</ul>`
-  : p.t ? (() => { const [head, ...rows] = p.t.split('\n').map(r => r.split(' | ')); return `<div class="wr-tab"><table><thead><tr>${head.map(c => `<th scope="col">${fn(c)}</th>`).join('')}</tr></thead><tbody>${rows.map((r, i) => `<tr${i === 3 ? ' class="wr-max"' : ''}><th scope="row">${fn(r[0])}</th>${r.slice(1).map(c => `<td>${fn(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`; })()
+  : p.t ? (() => { const [head, ...rows] = p.t.split('\n').map(r => r.split(' | ')); return `<div class="wr-tab"><table><thead><tr>${head.map(c => `<th scope="col">${fn(c)}</th>`).join('')}</tr></thead><tbody>${rows.map((r, i) => `<tr${i === 4 ? ' class="wr-max"' : ''}><th scope="row">${fn(r[0])}</th>${r.slice(1).map(c => `<td>${fn(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`; })()
   : p.qa ? `<div class="wr-qa">${p.qa.map(([q, a]) => `<h3>${fn(q)}</h3><p>${fn(a)}</p>`).join('')}</div>` : `<p>${fn(p)}</p>`;
 // 計算機の結果のシェア: 投稿文に入るのは結果の金額だけ。URL は入力を含まないページの URL（?s=wrr-経路）
 const wrShare = (lang, s) => { const C = WRP[lang].calc, head = C.shareT.replace('{n}', WR_CTX[lang].yen(WR_CTX[lang].calc(s).pay)); return channelShare(lang, head, k => `${wrpAbs(lang)}?s=wrr-${k}`, { primary: T[lang].calcShareX, label: C.shareH, id: 'wrShare', order: CH_ORDER[lang].filter(k => k !== 'hb') }).replace('id="wrShare"', `id="wrShare" data-head="${esc(head)}"`); };
 // ビルド時の照合: 計算機の結果を、データファイルの数字から別に計算した値とくらべる（入力の組み合わせをいくつか）
 {
   const v = id => wrVal(WRF.calc[id]), bad = [];
-  for (const w of [0, 1, 2, 3]) for (const c of [0, 1, 4]) for (const o of [0, 2]) for (const f of [0, 1, 45000, 83333]) {
-    const r = WR_CTX.en.calc({ w, c, o, f });
-    const pay = w ? v('perWorker') * w + v('perChild') * c : 0, food = Math.round(f * 12 * (v('rateNow') - v('rateCut')) / (100 + v('rateNow'))), bi = v('bi') * 12 * (w + c + o);
-    if (r.pay !== pay || r.food !== food || r.total !== pay + food || r.bi !== bi) bad.push(JSON.stringify({ w, c, o, f, r }));
+  for (const w of [0, 1, 2, 3]) for (const d of [0, 1, 3]) for (const c of [0, 1, 4]) for (const o of [0, 2]) for (const f of [0, 1, 45000, 83333]) {
+    if (d > w) continue;
+    const r = WR_CTX.en.calc({ w, d, c, o, f }), k = w - d; // d: 第3号被保険者（対象外）
+    const pay = k ? v('perWorker') * k + v('perChild') * c : 0, food = Math.round(f * 12 * (v('rateNow') - v('rateCut')) / (100 + v('rateNow'))), bi = v('bi') * 12 * (w + c + o);
+    if (r.pay !== pay || r.food !== food || r.total !== pay + food || r.bi !== bi) bad.push(JSON.stringify({ w, d, c, o, f, r }));
   }
   if (bad.length) throw new Error(`worker relief calculator differs from data/worker-relief-2026.json: ${bad.slice(0, 3).join('; ')}`);
   if (/\b(25000|5000|108)\b|\b[0-9] ?\/ ?108/.test(wrJs.CLIENT)) throw new Error('src/worker-relief.js: amounts and rates come from data/worker-relief-2026.json, not the code');
@@ -2994,20 +2995,25 @@ ${gFold('wr-src', L.essaySources, `<div class="fn"><ol>${sources}</ol></div>`)}
 // ---- /calc/2027/ のページ（上の H27）。支援金の数字は WR_D（data/worker-relief-2026.json の calc）、食費の初期値は data/household-food-2025.json
 const H27_FOOD = require('./data/household-food-2025.json').rows;
 const h27Avg = H27_FOOD.map((r, i) => { if (r.size !== i + 1) throw new Error('household-food-2025.json: sizes must run 1, 2, 3…'); return Math.round((r.food - r.alcohol - r.eatingOut) / 1000) * 1000; });
-const H27_D = Object.fromEntries(H27.LANGS.map(l => [l, { ...WR_D[l], def: { w: 2, c: 2, o: 0, inc: [4000000, 2000000], k: 0, f: null }, fmt: undefined, bi: undefined, food: h27Avg, months: 9, top: H27.TOP, newInc: 3000000, man: l === 'ja', unit: l === 'ja' ? 10000 : 1, step: l === 'ja' ? 1 : 10000 }]));
+const H27_D = Object.fromEntries(H27.LANGS.map(l => [l, { ...WR_D[l], def: { w: 2, c: 2, o: 0, inc: [4000000, 2000000], dep: [0, 0], sp: ['', ''], k: 0, f: null }, fmt: undefined, bi: undefined, food: h27Avg, months: 9, top: H27.TOP, newInc: 3000000, man: l === 'ja', unit: l === 'ja' ? 10000 : 1, step: l === 'ja' ? 1 : 10000 }]));
 const H27_CTX = Object.fromEntries(H27.LANGS.map(l => [l, H27.context(l, H27_D[l], H27.TEXT[l])]));
 // 照合: 資料の線（しきい値の前後）・子ども2人の上限・ガイドの年収別の表・食料品の計算を、別に計算した値とくらべる
 {
   const X = H27_CTX.en, f = id => WRF_BY[id].value, bad = [], eq = (n, a, b) => { if (a !== b) bad.push(`${n}: ${a} (want ${b})`); };
   const [flat, max, child] = [f('fy2027Flat'), f('fy2027MaxPerWorker'), f('fy2027PerChild')];
   for (const [inc, want] of [[0, 0], [f('fy2027Floor'), 0], [f('fy2027Floor') + 1, flat], [f('fy2027PhaseInStart'), flat], [f('fy2027PhaseInEnd'), max], [f('fy2027PhaseOutStart'), max], [f('fy2027Ceiling'), 0], [f('fy2027Ceiling') - 1, 1000], [2e7, 0]]) eq(`support(${inc}, 0)`, X.support(inc, 0), want);
+  // 特例加算: 112万〜169万円で社会保険料が13万円を超える人は最大額。答えがなければ両方（幅）、第3号被保険者は0円
+  { const a = f('fy2027TopUpFrom'), z = f('fy2027PhaseInEnd'), st = (inc, sp, dep, c = 0) => X.calc({ w: 1, c, o: 0, inc: [inc], sp: [sp], dep: [dep], k: 0, f: 0 });
+    for (const [inc, want] of [[a - 1, flat], [a, max], [1500000, max], [z, max], [z + 1, max]]) eq(`top-up ${inc}`, X.support(inc, 0, true), want);
+    for (const c of [0, 1, 2]) { const low = X.support(1500000, c), add = c * child; eq(`1.5M yes ${c}`, st(1500000, 'y', 0, c).pay, max + add); eq(`1.5M no ${c}`, st(1500000, 'n', 0, c).payHi, low); const u = st(1500000, '', 0, c); eq(`1.5M unknown ${c}`, `${u.pay}-${u.payHi}`, `${low}-${max + add}`); eq(`category 3 ${c}`, st(1500000, 'y', 1, c).payHi, 0); }
+    for (const inc of [a - 1, z, 4000000]) eq(`no question at ${inc}`, X.ask({ inc: [inc], dep: [0] }, 0), false); }
   eq('support(0, 2)', X.support(0, 2), 0); eq('support(max, 2)', X.support(f('fy2027PhaseInEnd'), 2), max + 2 * child);
   if (!(X.support(f('fy2027CeilingTwoKids'), 2) > 0 && X.support(f('fy2027CeilingTwoKids') + 10000, 2) === 0)) bad.push('the limit with two children is not fy2027CeilingTwoKids');
   const tab = WRP.ja.sections.find(s => s[0] === 'wr-table')[2].find(p => p.t).t.split('\n').map(r => r.split(' | '));
   for (const r of tab) { const m = r[0].match(/^(\d+)万円$/); if (m) { const n = r[1].match(/約(\d+)万?([\d,]*)/), v = /^約\d+万/.test(r[1]) ? n[1] * 1e4 + (+n[2].replace(/,/g, '') || 0) : +r[1].match(/約([\d,]+)円/)[1].replace(/,/g, ''); eq(`guide table ${r[0]}`, X.support(m[1] * 1e4, 0), v); } }
-  for (const food of [0, 33000, 80000, 1000000]) { const r = X.calc({ w: 0, c: 3, o: 1, inc: [], k: 0, f: food }), y = food / 1.08 * 0.07; eq(`food ${food}`, r.food, Math.round(y * 12 / 1000) * 1000); eq(`food Apr-Dec ${food}`, r.food9, Math.round(y * 9 / 1000) * 1000); eq('no earner', r.pay, 0); }
+  for (const food of [0, 33000, 80000, 1000000]) { const r = X.calc({ w: 0, c: 3, o: 1, inc: [], dep: [], sp: [], k: 0, f: food }), y = food / 1.08 * 0.07; eq(`food ${food}`, r.food, Math.round(y * 12 / 1000) * 1000); eq(`food Apr-Dec ${food}`, r.food9, Math.round(y * 9 / 1000) * 1000); eq('no earner', r.pay, 0); }
   if (bad.length) throw new Error(`/calc/2027/: ${bad.join('; ')}`);
-  if (/\b(5000|27000|25000|560000|1190000|1690000|2800000|4800000|108)\b/.test(H27.CLIENT + wrJs.SUPPORT)) throw new Error('src/home-2027.js: amounts and rates come from the data files, not the code');
+  if (/\b(5000|27000|25000|560000|1190000|1690000|2800000|4800000|1120000|130000|108)\b/.test(H27.CLIENT + wrJs.SUPPORT)) throw new Error('src/home-2027.js: amounts and rates come from the data files, not the code');
   for (const l of H27.LANGS) { const t = JSON.stringify(H27.TEXT[l]); for (const k of Object.keys(H27.TEXT.ja)) if (!H27.TEXT[l][k] || (Array.isArray(H27.TEXT.ja[k]) && H27.TEXT[l][k].length !== H27.TEXT.ja[k].length)) throw new Error(`home-2027: ${l}.${k}`); H27.SOURCES.forEach((_, i) => { if (!t.includes(`[${i + 1}]`)) throw new Error(`home-2027: ${l}: source ${i + 1} is not cited`); }); }
 }
 // 結果のカード（合計を1万円単位に丸めた数だけ。0〜TOP）: [題, 説明, カードの3行]。og.js が画像に、src/worker.js が /calc/2027/?r={数} で使う
@@ -3017,7 +3023,7 @@ const h27Card = (l, k) => { const X = H27_CTX[l], M = H27.TEXT[l], o = { n: X.ab
   const file = path.join(__dirname, 'src/home-2027-cards.json'), json = JSON.stringify(list) + '\n';
   if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== json) fs.writeFileSync(file, json);
 }
-const H27_CSS = `<style>.h7-sp{flex-basis:100%;margin:0;font-size:.9rem;line-height:1.5;font-weight:700}#h7Ctl input{scroll-margin-top:210px}.h7-h{margin:0;font-family:var(--f-body);font-size:1.05rem}.h7-cal{margin-top:-6px}.h7-st{margin:0;padding:10px 14px;border-inline-start:4px solid var(--amber);border-radius:10px;background:var(--surface);font-size:.92rem;line-height:1.7}.h7-re{min-height:44px;padding:0 6px;border:0;background:none;color:var(--accent);font:inherit;font-weight:700;text-decoration:underline;cursor:pointer}#h7Ctl .cx-own+.cx-own{margin-top:10px}#h7Top{gap:0 14px}#h7Top .cx-total{font-size:clamp(1.7rem,8vw,2.7rem)}</style>`;
+const H27_CSS = `<style>.h7-sp{flex-basis:100%;margin:0;font-size:.9rem;line-height:1.5;font-weight:700}#h7Ctl input{scroll-margin-top:210px}.h7-h{margin:0;font-family:var(--f-body);font-size:1.05rem}.h7-cal{margin-top:-6px}.h7-st{margin:0;padding:10px 14px;border-inline-start:4px solid var(--amber);border-radius:10px;background:var(--surface);font-size:.92rem;line-height:1.7}.h7-re{min-height:44px;padding:0 6px;border:0;background:none;color:var(--accent);font:inherit;font-weight:700;text-decoration:underline;cursor:pointer}#h7Ctl .cx-own+.cx-own{margin-top:10px}#h7Top{gap:0 14px}#h7Top .cx-total{font-size:clamp(1.7rem,8vw,2.7rem)}.h7-dep{display:flex;align-items:center;gap:10px;min-height:44px;font-size:.9rem;line-height:1.5;cursor:pointer}.h7-dep input{flex:none;width:20px;height:20px;accent-color:var(--accent)}.h7-q{display:grid;gap:8px;margin:4px 0 8px;padding:12px 14px;border-inline-start:4px solid var(--amber);border-radius:10px;background:var(--surface);font-size:.94rem;line-height:1.6}.h7-q p{margin:0}</style>`;
 function h27Page(lang) {
   const L = T[lang], M = H27.TEXT[lang], X = H27_CTX[lang], s0 = H27_D[lang].def, home = urlPath(lang), url = h27Abs(lang), head = X.shareText(s0), r0 = X.card(s0), seen = new Set();
   const fn = t => esc(t).replace(/\{([^|}]+)\|([^}]+)\}/g, (_, x, p) => `<a href="${home}${p.slice(1)}">${x}</a>`).replace(/\[(\d+)\]/g, (_, n) => { const first = !seen.has(n); seen.add(n); return `<sup class="fnref"><a href="#fn-${n}"${first ? ` id="ref-${n}"` : ''}>${n}</a></sup>`; });
@@ -3037,7 +3043,7 @@ function h27Page(lang) {
 ${readNext(lang, ['wrp', 'jb', 'hh'], 'h27')}
 <p class="back"><a class="btn line" href="${calcPath(lang)}">← ${esc(L.calcTitle)}</a></p>
 </main>`;
-  const keep = ['famH', 'w', 'wH', 'c', 'cH', 'o', 'oH', 'incH', 'payer', 'incUnit', 'yen', 'incN', 'depH', 'depN', 'foodH', 'foodL', 'foodN', 'avg', 'avgTop', 'avgBack', 'minus', 'plus', 'topEb', 'year', 'split', 'resH', 'payL', 'eachL', 'none', 'noW', 'saveL', 'saveF', 'fyL', 'fyS', 'calL', 'calS', 'resN', 'about', 'under', 'over', 'shareT'];
+  const keep = ['famH', 'w', 'wH', 'c', 'cH', 'o', 'oH', 'incH', 'payer', 'incUnit', 'yen', 'incN', 'depH', 'depN', 'foodH', 'foodL', 'foodN', 'avg', 'avgTop', 'avgBack', 'minus', 'plus', 'topEb', 'year', 'split', 'resH', 'payL', 'eachL', 'none', 'noW', 'saveL', 'saveF', 'fyL', 'fyS', 'calL', 'calS', 'resN', 'dep3', 'spQ', 'spY', 'spN', 'spU', 'spH', 'range', 'rangeN', 'depW', 'payN', 'about', 'under', 'over', 'shareT'];
   const script = `<script>(function(){var D=${jsonScript(H27_D[lang])},L=${jsonScript(Object.fromEntries(keep.map(k => [k, M[k]])))},LANG=${JSON.stringify(lang)};${H27.CLIENT}${H27.BOOT}})()</script>${shareScript(L)}`;
   return shell(lang, { title: `${M.title} | ${L.title}`, desc: clip(M.desc, lang), hrefFor: h27Abs, pathFor: h27Path, ld, ogType: 'website', body, script, image: ogImage(`h27/${lang}/index.jpg`), extraHead: HH_CSS + '\n' + WR_CSS + '\n' + AID_CSS + '\n' + H27_CSS + '\n' });
 }
@@ -3103,16 +3109,16 @@ const wrpDrift = () => {
   return bad.length ? `WARNING: ${WRP.id}: numbers differ from data/worker-relief-2026.json: ${bad.join('; ')}; update WRP (all languages)` : '';
 };
 
-// ---- 国の給付金・支援金・補助金の一覧（/guides/japan-benefits-2026/）。「給付金はいつ・いくら？」に答える、いまあるもの・審議中のもの・未定のものの一覧
+// ---- 国の給付金・支援金・補助金の一覧（/guides/japan-benefits-2026/）。「給付金はいつ・いくら？」に答える、いまあるもの・これから始まるもの・未定のものの一覧
 // 中身は JB（data.js）、数字は data/japan-benefits-2026.json（事実ごとに出典・出典名（日英）・日付・確認日・status）。updated と log は WRP と同じ決まり。
-// status: running（決定・実施中）、bill（法案を国会で審議中）、considering（政府が検討中）、reported（報道のみ）、none（未定・予定なし）、ended（終了）。
+// status: running（決定・実施中）、bill（法律は成立・実施前）、considering（政府が検討中）、reported（報道のみ）、undated（決まっているが日付は未定）、none（未定・予定なし）、ended（終了）。
 // 就業者負担軽減支援金の数字は data/worker-relief-2026.json と同じ値にする（事実の wrp に WRF の id を書くと、ビルドが値と出典をくらべる）
 const jbPath = l => `${urlPath(l)}guides/${JB.id}/`;
 const jbAbs = l => SITE_URL + jbPath(l);
 const JBF = require('./data/japan-benefits-2026.json');
 const PICK = require('./src/benefits-pick.js');
 for (const l of LANGS) { JB[l].pick = PICK[l]; if (PICK[l].items.length !== PICK.IDS.length) throw new Error(`benefits-pick ${l}: ${PICK.IDS.length} items`); }
-const JB_STATUS = ['running', 'bill', 'considering', 'reported', 'none', 'ended'];
+const JB_STATUS = ['running', 'bill', 'considering', 'reported', 'undated', 'none', 'ended'];
 const JB_FIELDS = ['title', 'short', 'eb', 'desc', 'asOf', 'tldr', 'nextH', 'next', 'calcH', 'calcIntro', 'calcMore', 'lead', 'answerH', 'answer', 'legend', 'openH', 'open', 'toc', 'listH', 'items', 'fieldL', 'scamH', 'scam', 'localH', 'local', 'timelineH', 'timeline', 'faqH', 'faq', 'relatedH', 'related', 'logH', 'updatedL', 'statusL', 'wrpLink', 'hhLink', 'about'];
 const JB_ITEM_FIELDS = ['name', 'gist', 'amount', 'who', 'when', 'how'];
 const JB_FIELD_L = ['amount', 'who', 'when', 'how', 'checked', 'more'];
@@ -3156,7 +3162,7 @@ const JB_FIELD_L = ['amount', 'who', 'when', 'how', 'checked', 'more'];
     for (const m of JSON.stringify(J).matchAll(ESSAY_LINK)) if (!/^\/(essays|calc|guides|timeline|data|pilots)\//.test(m[2])) throw new Error(`JB.${l}: odd link ${m[2]}`);
     const strs = []; (function walk(v) { if (typeof v === 'string') strs.push(v); else if (v && typeof v === 'object') Object.values(v).forEach(walk); })(J);
     if (l === 'hi') for (const t of strs) if (/[　-鿿＀-￯⁦-⁩]/.test(t)) throw new Error(`JB.hi: CJK or isolate characters: ${t.slice(0, 60)}`);
-    if (l === 'ar') for (const t of strs) if (/[A-Za-z$¥]/.test(t.replace(ESSAY_LINK, '$1').replace(/\{\w+\}/g, '').replace(/\[\d+\]/g, '').replace(/⁦[^⁩]*⁩/g, '').replace(/^(running|bill|considering|reported|none|ended|[a-z]+(-[a-z0-9]+)*)$/, '').replace(/^\/[a-z0-9\/?=&.-]*$/, ''))) throw new Error(`JB.ar: Latin letters or digits outside LRI/PDI: ${t.slice(0, 60)}`);
+    if (l === 'ar') for (const t of strs) if (/[A-Za-z$¥]/.test(t.replace(ESSAY_LINK, '$1').replace(/\{\w+\}/g, '').replace(/\[\d+\]/g, '').replace(/⁦[^⁩]*⁩/g, '').replace(/^(running|bill|considering|reported|undated|none|ended|\d{4}-autumn|[a-z]+(-[a-z0-9]+)*)$/, '').replace(/^\/[a-z0-9\/?=&.-]*$/, ''))) throw new Error(`JB.ar: Latin letters or digits outside LRI/PDI: ${t.slice(0, 60)}`);
   }
   for (const s of JB.sources) if (!s.n || !/^https:\/\//.test(s.url) || !s.label || !s.label.ja || !s.label.en) throw new Error(`JB.sources ${s.n}: needs n, an https url and ja/en labels`);
   // 本文で使わない出典は載せない（ja で）
@@ -3165,7 +3171,7 @@ const JB_FIELD_L = ['amount', 'who', 'when', 'how', 'checked', 'more'];
   for (const f of JBF.facts) if (!JB.sources.some(s => s.url === f.source)) throw new Error(`japan-benefits-2026.json ${f.id}: source ${f.source} is not in JB.sources`);
 }
 const JB_CSS = `<style>
-.wr-st.running{color:var(--pos)}.wr-st.bill{color:var(--accent)}.wr-st.none{color:var(--stamp)}.wr-st.ended{color:var(--muted);border-style:dashed}
+.wr-st.running{color:var(--pos)}.wr-st.bill{color:var(--accent)}.wr-st.undated{color:var(--amber)}.wr-st.none{color:var(--stamp)}.wr-st.ended{color:var(--muted);border-style:dashed}
 .jb-ov{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:0;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}
 .jb-ov li{padding:12px 16px;border-top:1px solid var(--line);display:grid;gap:4px;min-width:0}
 .jb-ov li:first-child{border-top:0}
@@ -5283,7 +5289,7 @@ ${verifyPages.map(m => `- [${mdLink(VERIFY[m].title.en)}](${verifyAbs(DEFAULT_LA
 ${ESSAYS.map(e => `- [Essay: ${mdLink(e.title.en)}](${essayAbs(DEFAULT_LANG, e)}): ${md(e.desc.en)}`).join('\n')}
 ${GUIDES.map(g => `- [${mdLink(g.en.title)}](${guideAbs(DEFAULT_LANG, g)}): ${md(g.en.desc)} Last updated ${g.updated}.`).join('\n')}
 - [${mdLink(WRP.en.title)}](${wrpAbs(DEFAULT_LANG)}) ([日本語](${wrpAbs('ja')})): ${md(WRP.en.desc)} Every figure is dated and marked as in the bill, under consideration, reported or not yet decided; the figures are in [worker-relief-2026.json](${SITE_URL}/worker-relief-2026.json). Household calculator inputs are reproducible from the URL: \`?w={working adults who may qualify}&c={children under 16}&o={other household members}&f={monthly food spending at home, yen, tax included}\`. Last updated ${WRP.updated}.
-- [${mdLink(JB.en.title)}](${jbAbs(DEFAULT_LANG)}) ([日本語](${jbAbs('ja')})): ${md(JB.en.desc)} Each benefit is marked as decided and running, in a bill before the Diet, under consideration, reported only, not decided or not planned, or ended, with its amount, who gets it, when, how to receive it and a dated source; the figures are in [japan-benefits-2026.json](${SITE_URL}/japan-benefits-2026.json). Last updated ${JB.updated}.
+- [${mdLink(JB.en.title)}](${jbAbs(DEFAULT_LANG)}) ([日本語](${jbAbs('ja')})): ${md(JB.en.desc)} Each benefit is marked as decided and running, passed into law but not yet in force, under consideration, reported only, without a date yet, not decided or not planned, or ended, with its amount, who gets it, when, how to receive it and a dated source; the figures are in [japan-benefits-2026.json](${SITE_URL}/japan-benefits-2026.json). Last updated ${JB.updated}.
 - [${md(T.en.shindanH1)}](${qzAbs(DEFAULT_LANG)}): ${md(T.en.shindanDesc)} Result types: ${QUIZ.types.map(t => `[${mdLink(t.name.en)}](${qzTypeAbs(DEFAULT_LANG, t)}) (${servicesFor(t, live).length} services)`).join(', ')}.
 - [${md(T.en.calcH1)}](${calcAbs(DEFAULT_LANG)}): ${md(T.en.calcDesc)} ${CALC_WORLD.length} countries and territories (${CALC.countries.map(c => `${c.name.en} (${c.id})`).join(', ')} with national figures; the rest from World Bank data). Inputs are reproducible from the URL: \`?c={country id}&w=all|adults|kids&m={monthly amount in local currency}\`. Each country also has its own page at \`/calc/{country id}/\` (e.g. ${calcCtyAbs(DEFAULT_LANG, CALC_WORLD.find(c => c.id === 'br'))}), and [all countries are compared](${calcIdxAbs(DEFAULT_LANG)}) by the yearly cost of paying everyone the World Bank's $3.00-a-day poverty line, as a share of GDP. Figures: ${Object.values(CALC.sources).map(x => `[${mdLink(x.en.split('. ')[0])}](${x.url}) (${x.year})`).join('; ')}.
 - [${md(T.en.hhH1)}](${hhAbs(DEFAULT_LANG)}): ${md(T.en.hhDesc)} For households in Japan, monthly, before any tax rise to fund it, with the assumptions of the essay [${mdLink(HH_ESSAY.title.en)}](${essayAbs(DEFAULT_LANG, HH_ESSAY)}) (child allowance under the FY2026 rules, pensions kept / only the basic pension replaced / replaced entirely, public assistance topping up or abolished, clawback from households earning ¥10 million or more). Inputs are reproducible from the URL: \`?a={adults}&u={of whom university-age children}&k={children 0-2}&c={children 3 to high-school age}&i={income band 0-${HOUSEHOLD.income.length - 1}: ${HOUSEHOLD.income.map(x => `¥${x / 100}m`).join(', ')}}&p={pension: 0 none, 1 one National Pension, 2 two, 3 model couple, 4 custom with pb= and pu=}&h=1&hs={monthly public assistance}&m={${HOUSEHOLD.amounts.join('|')}}\`, with optional assumptions \`sp=A|B|C\`, \`sh=A|B\`, \`sc=0|1\`, \`sk=0|1\`. The essay's five households: ${hhEssayRows('en').map((r, i) => { const X = HH_CTX.en, sm = X.summary(X.parse(HOUSEHOLD.check[i].q)); return `${md(r[0])}: ${md(X.sgn(sm.r.net))} a month by default (${md(sm.g.min === sm.g.max ? X.sgn(sm.g.min) : X.rangeText(sm.g))})`; }).join('; ')}.

@@ -1052,10 +1052,10 @@
     {
       "id": "officialCallCentre",
       "value": "0120-955-366",
-      "unit": "official call centre for the payment (toll-free), weekdays 9:00-17:00, closed on weekends, public holidays and over the new year; opened on 18 Dec 2026",
+      "unit": "official call centre for the payment (toll-free), recorded answers 7:00-24:00, operators weekdays 9:00-17:00 (closed on weekends, public holidays and over the new year); opened on 18 Dec 2026",
       "status": "decided",
       "date": "2027-01-02",
-      "note": "Cabinet Office, official site, contact page; the opening date is on the home page",
+      "note": "Cabinet Office, official site, contact page and leaflet (pdf/flyer_ja.pdf, which gives the hours of the recorded answers); the opening date is on the home page",
       "source": "https://futankeigen-shienkin.go.jp/consultation.html",
       "asOf": "2027-01-02",
       "digits": [
@@ -1230,6 +1230,102 @@
           "9110"
         ]
       ]
+    },
+    {
+      "id": "fy2027TopUpFrom",
+      "value": 1120000,
+      "unit": "yen of annual salary: from here to fy2027PhaseInEnd, people with social insurance premiums above fy2027TopUpPremium are topped up to fy2027MaxPerWorker",
+      "status": "decided",
+      "date": "2027-01-02",
+      "note": "same as officialWorkAddOn; the site gives no publication date; read on 2 Jan 2027",
+      "source": "https://futankeigen-shienkin.go.jp/amount.html",
+      "asOf": "2027-01-02",
+      "digits": [
+        [
+          "1120000",
+          "112"
+        ]
+      ]
+    },
+    {
+      "id": "fy2027TopUpPremium",
+      "value": 130000,
+      "unit": "yen of social insurance premiums a year that must be exceeded for the top-up",
+      "status": "decided",
+      "date": "2027-01-02",
+      "note": "same as officialWorkAddOn; read on 2 Jan 2027",
+      "source": "https://futankeigen-shienkin.go.jp/amount.html",
+      "asOf": "2027-01-02",
+      "digits": [
+        [
+          "130000",
+          "13"
+        ]
+      ]
+    },
+    {
+      "id": "officialSelfEmployedFloor",
+      "value": 200000,
+      "unit": "yen of business income or work-related miscellaneous income that must be exceeded (instead of a salary above 560,000 yen)",
+      "status": "decided",
+      "date": "2027-01-02",
+      "note": "about page; formally set by Cabinet order; read on 2 Jan 2027",
+      "source": "https://futankeigen-shienkin.go.jp/about.html",
+      "asOf": "2027-01-02",
+      "digits": [
+        [
+          "200000",
+          "20"
+        ]
+      ]
+    },
+    {
+      "id": "officialTotalIncomeCap",
+      "value": 3400000,
+      "unit": "yen of total income, upper limit (4,800,000 yen as salary); rises with the number of dependent children",
+      "status": "decided",
+      "date": "2027-01-02",
+      "note": "about page; formally set by Cabinet order; read on 2 Jan 2027",
+      "source": "https://futankeigen-shienkin.go.jp/about.html",
+      "asOf": "2027-01-02",
+      "digits": [
+        [
+          "3400000",
+          "340",
+          "34"
+        ]
+      ]
+    },
+    {
+      "id": "officialNetBurden",
+      "value": 10000,
+      "unit": "yen that taxes plus social insurance premiums, minus public pension and similar income, must exceed",
+      "status": "decided",
+      "date": "2027-01-02",
+      "note": "about page; formally set by Cabinet order; read on 2 Jan 2027",
+      "source": "https://futankeigen-shienkin.go.jp/about.html",
+      "asOf": "2027-01-02",
+      "digits": [
+        [
+          "10000",
+          "1"
+        ]
+      ]
+    },
+    {
+      "id": "officialCategory3",
+      "value": 0,
+      "unit": "yen for category 3 insured people (dependent spouses of company employees and public servants): they cannot receive the payment",
+      "status": "decided",
+      "date": "2027-01-02",
+      "note": "FAQ 2-33; read on 2 Jan 2027",
+      "source": "https://futankeigen-shienkin.go.jp/faq.html",
+      "asOf": "2027-01-02",
+      "digits": [
+        [
+          "3"
+        ]
+      ]
     }
   ],
   "calc": {
@@ -1239,6 +1335,7 @@
     "floor": "fy2027Floor",
     "inStart": "fy2027PhaseInStart",
     "inEnd": "fy2027PhaseInEnd",
+    "wallStart": "fy2027TopUpFrom",
     "outStart": "fy2027PhaseOutStart",
     "ceiling": "fy2027Ceiling",
     "rateNow": "foodRateNow",

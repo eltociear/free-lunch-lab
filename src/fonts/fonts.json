@@ -563,6 +563,10 @@
    {
     "file": "zen-kaku-gothic-new-400-en-4c9de36bc3.woff2",
     "chars": "庁融"
+   },
+   {
+    "file": "zen-kaku-gothic-new-400-en-74233b0807.woff2",
+    "chars": "料等険"
    }
   ],
   "en:body:700": [
@@ -665,6 +669,10 @@
    {
     "file": "zen-kaku-gothic-new-700-en-76fcc74db3.woff2",
     "chars": "庁融"
+   },
+   {
+    "file": "zen-kaku-gothic-new-700-en-3f90c64a67.woff2",
+    "chars": "料等険"
    }
   ],
   "en:display": [
@@ -1519,6 +1527,10 @@
    {
     "file": "zen-kaku-gothic-new-400-ja-f67ae9fcc1.woff2",
     "chars": "Ⅰ園寡封曜皆筒"
+   },
+   {
+    "file": "zen-kaku-gothic-new-400-ja-d7822407b0.woff2",
+    "chars": "①②③奇"
    }
   ],
   "ja:body:700": [
@@ -1861,6 +1873,10 @@
    {
     "file": "zen-kaku-gothic-new-700-ja-9a49da4805.woff2",
     "chars": "Ⅰ園寡封曜皆筒"
+   },
+   {
+    "file": "zen-kaku-gothic-new-700-ja-499114dff2.woff2",
+    "chars": "①②③奇"
    }
   ],
   "ja:display": [
@@ -2115,6 +2131,10 @@
    {
     "file": "dela-gothic-one-400-ja-faf4d4ccfa.woff2",
     "chars": "与個専己忘格秋"
+   },
+   {
+    "file": "dela-gothic-one-400-ja-e081c542f9.woff2",
+    "chars": "囲授範"
    }
   ],
   "ja:dot": [
@@ -2607,6 +2627,10 @@
    {
     "file": "noto-sans-sc-400-zh-1ac99240e4.woff2",
     "chars": "乃忆"
+   },
+   {
+    "file": "noto-sans-sc-400-zh-b7d4312ed7.woff2",
+    "chars": "①②③蓝邸"
    }
   ],
   "zh:body:700": [
@@ -2973,6 +2997,10 @@
    {
     "file": "noto-sans-sc-700-zh-6499cfaf37.woff2",
     "chars": "乃忆"
+   },
+   {
+    "file": "noto-sans-sc-700-zh-0f11b544d7.woff2",
+    "chars": "①②③蓝邸"
    }
   ],
   "zh:display": [
