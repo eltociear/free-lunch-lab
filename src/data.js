@@ -4325,6 +4325,88 @@ module.exports = {
   },
   "BI_NEWS": [
     {
+      "updated": "2026-12-28",
+      "items": [
+        {
+          "id": "kr-basic-society-forum-seoul",
+          "date": "2026-12-14",
+          "region": "kr",
+          "tag": "policy",
+          "sources": [
+            {
+              "name": "FN News",
+              "url": "https://en.fnnews.com/news/202612141839448052"
+            },
+            {
+              "name": "BIEN",
+              "url": "https://basicincome.org/news/2026/12/south-korea-is-debating-a-new-social-contract-for-the-age-of-ai/"
+            }
+          ],
+          "timeline": [
+            "korea-rural"
+          ],
+          "essays": [
+            "ai-unemployment-basic-income"
+          ],
+          "title": {
+            "en": "Seoul forum on a “basic society” discusses rural basic income, AI dividends and basic services",
+            "ja": "ソウルで「基本社会」国際フォーラム、農漁村の基本所得やAI配当、基本サービスを議論",
+            "zh": "首尔“基本社会”国际论坛讨论农渔村基本收入、AI红利与基本服务",
+            "hi": "सियोल के “बेसिक सोसाइटी” फ़ोरम में ग्रामीण बेसिक इनकम, AI लाभांश और बुनियादी सेवाओं पर चर्चा",
+            "es": "Un foro en Seúl sobre la «sociedad básica» debate la renta básica rural, los dividendos de la IA y los servicios básicos",
+            "de": "Seouler Forum zur „Basisgesellschaft“ diskutiert ländliches Grundeinkommen, KI-Dividenden und Basisdienste",
+            "ar": "منتدى في سيول حول «المجتمع الأساسي» يناقش الدخل الأساسي الريفي وأرباح الذكاء الاصطناعي والخدمات الأساسية"
+          },
+          "summary": {
+            "en": "The 2026 Basic Society International Forum took place on 14 December at the Korea Press Center in Seoul, organized by the Presidential Committee on Basic Society and two advisory bodies. Speakers including Guy Standing looked at the first year of rural basic income, shared-wealth dividends from AI and universal basic services. No new payments were announced.",
+            "ja": "12月14日、ソウルで「基本社会」国際フォーラムが開かれ、大統領直属の基本社会委員会などが主催しました。スタンディング氏らが農漁村の基本所得の初年度やAI利益の分配を論じました。新しい給付の発表はありません。",
+            "zh": "12月14日，“基本社会”国际论坛在首尔韩国新闻中心举行。盖伊·斯坦丁等发言者探讨了农渔村基本收入的第一年、AI带来的共享财富红利和全民基本服务。委员会表示将参考讨论内容制定政策。会上没有公布新的发放或金额。",
+            "hi": "14 दिसंबर को सियोल के कोरिया प्रेस सेंटर में “बेसिक सोसाइटी” अंतरराष्ट्रीय फ़ोरम हुआ, जिसे राष्ट्रपति की बेसिक सोसाइटी समिति और दो सलाहकार निकायों ने आयोजित किया। गाय स्टैंडिंग समेत वक्ताओं ने ग्रामीण बेसिक इनकम के पहले साल, AI से मिले साझा धन के लाभांश और सार्वभौमिक बुनियादी सेवाओं पर बात की। समिति इन सुझावों को नीति बनाने में इस्तेमाल करेगी। नए भुगतान या आँकड़ों की घोषणा नहीं हुई।",
+            "es": "El Foro Internacional de la Sociedad Básica 2026 se celebró el 14 de diciembre en el Korea Press Center de Seúl, organizado por el Comité Presidencial de Sociedad Básica y dos órganos asesores. Guy Standing y otros ponentes trataron el primer año de la renta básica rural, los dividendos de riqueza compartida de la IA y los servicios básicos universales. El comité dice que usará las aportaciones para su política. No se anunciaron nuevos pagos ni cifras.",
+            "de": "Das internationale Forum zur Basisgesellschaft 2026 fand am 14. Dezember im Korea Press Center in Seoul statt, veranstaltet vom Präsidialausschuss für die Basisgesellschaft und zwei Beratungsgremien. Guy Standing und andere sprachen über das erste Jahr des ländlichen Grundeinkommens, Dividenden aus KI-Gewinnen und universelle Basisdienste. Der Ausschuss will die Beiträge für seine Politik nutzen. Neue Zahlungen oder Zahlen wurden nicht genannt.",
+            "ar": "عُقد المنتدى الدولي «المجتمع الأساسي» 2026 في 14 ديسمبر في مركز الصحافة الكوري بسيول، بتنظيم اللجنة الرئاسية للمجتمع الأساسي وهيئتين استشاريتين. ناقش متحدثون، منهم ⁦Guy Standing⁩، السنة الأولى من الدخل الأساسي الريفي وأرباح الثروة المشتركة من الذكاء الاصطناعي والخدمات الأساسية الشاملة. وتقول اللجنة إنها ستستفيد من المداخلات في سياستها. ولم تُعلن مدفوعات أو أرقام جديدة."
+          }
+        },
+        {
+          "id": "ca-food-bank-ceos-call-for-gbi",
+          "date": "2026-12-10",
+          "region": "ca",
+          "tag": "policy",
+          "sources": [
+            {
+              "name": "Halifax Examiner",
+              "url": "https://www.halifaxexaminer.ca/morning-file/canadian-food-bank-ceos-call-for-a-guaranteed-basic-income/"
+            },
+            {
+              "name": "BIEN",
+              "url": "https://basicincome.org/news/2026/12/canadas-food-bank-leaders-are-calling-for-guaranteed-basic-income/"
+            }
+          ],
+          "timeline": [
+            "ontario"
+          ],
+          "title": {
+            "en": "Canadian food bank leaders call on governments for a guaranteed basic income",
+            "ja": "カナダのフードバンク代表ら、政府に保障所得の導入を要請",
+            "zh": "加拿大食物银行负责人呼吁政府实行保障性基本收入",
+            "hi": "कनाडा के फ़ूड बैंक प्रमुखों ने सरकारों से गारंटीशुदा बेसिक इनकम की माँग की",
+            "es": "Responsables de bancos de alimentos de Canadá piden a los gobiernos una renta básica garantizada",
+            "de": "Kanadas Food-Bank-Chefs fordern von den Regierungen ein garantiertes Grundeinkommen",
+            "ar": "قادة بنوك الطعام في كندا يطالبون الحكومات بدخل أساسي مضمون"
+          },
+          "summary": {
+            "en": "Food bank leaders, among them Feed Nova Scotia, joined the “Put Food Banks Out Of Business” campaign, which asks all levels of government for a liveable guaranteed income floor. The Halifax Examiner reported it on 10 December. It is a campaign demand, not a government decision.",
+            "ja": "フードバンクの代表者たち（フィード・ノバスコシアなど）が、あらゆるレベルの政府に生活できる水準の保障所得を求める「フードバンクを不要に」キャンペーンに加わりました。12月10日付の報道で、政府の決定ではなく団体の要求です。",
+            "zh": "包括新斯科舍饲料站（Feed Nova Scotia）在内的食物银行负责人加入“让食物银行无需存在”倡议，要求各级政府设立可维持生活的保障收入底线。哈利法克斯审查者报于12月10日报道。倡议还希望到2030年消除严重粮食不安全。这是倡议团体的诉求，并非政府决定，并提到S-206和C-253号法案。",
+            "hi": "Feed Nova Scotia समेत फ़ूड बैंक प्रमुख “Put Food Banks Out Of Business” अभियान से जुड़े हैं, जो सरकार के हर स्तर से जीने लायक गारंटीशुदा आय का न्यूनतम स्तर माँगता है। Halifax Examiner ने 10 दिसंबर को यह ख़बर दी। अभियान 2030 तक गंभीर खाद्य असुरक्षा ख़त्म करने की भी माँग करता है। यह अभियान की माँग है, सरकारी फ़ैसला नहीं; इसमें विधेयक S-206 और C-253 का ज़िक्र है।",
+            "es": "Responsables de bancos de alimentos, entre ellos Feed Nova Scotia, se sumaron a la campaña «Put Food Banks Out Of Business», que pide a todos los niveles de gobierno un piso de ingresos garantizado suficiente para vivir. Lo publicó el Halifax Examiner el 10 de diciembre. También piden acabar con la inseguridad alimentaria grave para 2030. Es una demanda de campaña, no una decisión del gobierno; menciona los proyectos S-206 y C-253.",
+            "de": "Leiter von Tafeln und Food Banks, darunter Feed Nova Scotia, schlossen sich der Kampagne „Put Food Banks Out Of Business“ an, die von allen Regierungsebenen eine existenzsichernde Einkommensuntergrenze fordert. Der Halifax Examiner berichtete am 10. Dezember. Bis 2030 soll zudem schwere Ernährungsunsicherheit enden. Das ist eine Forderung der Kampagne, kein Regierungsbeschluss; sie verweist auf die Gesetzentwürfe S-206 und C-253.",
+            "ar": "انضم قادة بنوك الطعام، ومنهم ⁦Feed Nova Scotia⁩، إلى حملة ⁦«Put Food Banks Out Of Business»⁩ التي تطالب كل مستويات الحكومة بحدٍّ أدنى مضمون للدخل يكفي للعيش. نشرت ⁦Halifax Examiner⁩ الخبر في 10 ديسمبر. وتطالب الحملة أيضًا بإنهاء انعدام الأمن الغذائي الشديد بحلول 2030. هذا مطلب حملة وليس قرارًا حكوميًا، وتشير إلى مشروعي القانون ⁦S-206⁩ و⁦C-253⁩."
+          }
+        }
+      ]
+    },
+    {
       "updated": "2026-12-27",
       "items": [
         {
