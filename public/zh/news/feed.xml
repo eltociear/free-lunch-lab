@@ -5,15 +5,71 @@
     <link>https://neteru-nyukin.eltociear.workers.dev/zh/news/</link>
     <description>每周汇总全球基本收入、保障收入和现金转移的新闻：试点、政策、研究以及 AI 与资金的动向。每条新闻都经人工核实来源，用我们自己的话概括，并附上原文链接，方便查证。</description>
     <language>zh-Hans</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://neteru-nyukin.eltociear.workers.dev/zh/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>台湾普发1万元预计1月26日首批入账，财政部提醒防范假登记网站</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/news/#n-tw-cash-first-payments</link>
+      <guid isPermaLink="false">bi-news-tw-cash-first-payments</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>政策</category>
+      <description>这是一次性发放，不是基本收入。按初步规划，1月20日至24日网上预先登记，约458万名已有年金等账户的人26日直接入账。目前尚未开放登记；财政部发现假登记网站并已封锁，如有疑问可拨165。2027年度总预算尚未全部通过。 来源: UDN https://udn.com/news/story/7238/9974577, Ministry of Finance, 23 Dec https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=6064a7b95432499a8fb315d761036e33, Ministry of Finance, 30 Dec https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=3acdfc6682b547dda665d00e4f5b6c8d</description>
+    </item>
+    <item>
+      <title>爱尔兰艺术家基本收入的申请者：视觉艺术和音乐最多</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/news/#n-ie-arts-who-applied</link>
+      <guid isPermaLink="false">bi-news-ie-arts-who-applied</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>政策</category>
+      <description>据The Journal报道，2,000个名额共收到10,035份申请，其中视觉艺术占32%，音乐占27.1%。女性占50.4%，都柏林的申请者占37.9%。这些数字描述的是申请者，不是每周领取325欧元的人。 来源: The Journal https://www.thejournal.ie/data-applicants-basic-income-for-arts-7250866-Jan2027/</description>
+    </item>
+    <item>
+      <title>韩国农渔村基本收入：新加入的郡1月开始受理申请</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/news/#n-kr-rural-january-applications</link>
+      <guid isPermaLink="false">bi-news-kr-rural-january-applications</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>试点</category>
+      <description>2027年有19个郡加入。槐山郡1月6日起受理（含郡加发，每月20万韩元），高兴郡11日起（15万韩元），永同郡18日起（16万韩元，2月26日首次发放）。以当地使用的地区货币等形式发给居住满30天的居民。 来源: CC Today (Goesan) https://www.cctoday.co.kr/news/articleView.html?idxno=2242885, Newspim (Yeongdong) https://www.newspim.com/news/view/20261229000235, Nate News (Goheung) https://m.news.nate.com/view/20261230n23344</description>
+    </item>
+    <item>
+      <title>观点：鲁比尼称AI创造的财富可能需要分享，UBI是选项之一</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/news/#n-roubini-marx-ubi</link>
+      <guid isPermaLink="false">bi-news-roubini-marx-ubi</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI 与资金</category>
+      <description>这位经济学家在评论中认为，AI可能降低劳动收入占比，导致需求不足。据BIEN概括，他提出两条路：用累进税为社会保障、公共服务乃至UBI提供资金；或由公共部门持有科技公司股份。这是个人观点，不是政策，他也没有主张取代资本主义。 来源: The Japan Times https://www.japantimes.co.jp/commentary/2026/12/28/world/ai-karl-marx/, BIEN https://basicincome.org/news/2026/12/ai-karl-marx-and-the-future-of-basic-income-even-nouriel-roubini-sees-the-need-to-redistribute-wealth/</description>
+    </item>
+    <item>
+      <title>日本就业者负担减轻支援金官方网站：说明领取方法和咨询电话</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/news/#n-jp-relief-official-site</link>
+      <guid isPermaLink="false">bi-news-jp-relief-official-site</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <category>政策</category>
+      <description>预定2027年秋季以后发放。完成年末调整或在3月15日前申报，并在5月31日前登记公款领取账户的人无需申请，其他人向市区町村申请。咨询电话0120-955-366。金额模拟器预定1月中旬上线。对象是在职者，不是基本收入。 来源: Cabinet Office (official site) https://futankeigen-shienkin.go.jp/, Cabinet Office (FAQ) https://futankeigen-shienkin.go.jp/faq.html</description>
+    </item>
+    <item>
+      <title>首尔“基本社会”国际论坛讨论农渔村基本收入、AI红利与基本服务</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/news/#n-kr-basic-society-forum-seoul</link>
+      <guid isPermaLink="false">bi-news-kr-basic-society-forum-seoul</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>政策</category>
+      <description>12月14日，“基本社会”国际论坛在首尔韩国新闻中心举行。盖伊·斯坦丁等发言者探讨了农渔村基本收入的第一年、AI带来的共享财富红利和全民基本服务。委员会表示将参考讨论内容制定政策。报道中没有提到新的发放。 来源: FN News https://en.fnnews.com/news/202612141839448052, BIEN https://basicincome.org/news/2026/12/south-korea-is-debating-a-new-social-contract-for-the-age-of-ai/</description>
+    </item>
+    <item>
+      <title>加拿大食物银行负责人呼吁政府实行保障性基本收入</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/zh/news/#n-ca-food-bank-ceos-call-for-gbi</link>
+      <guid isPermaLink="false">bi-news-ca-food-bank-ceos-call-for-gbi</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category>政策</category>
+      <description>包括 Feed Nova Scotia 在内的食物银行负责人加入“让食物银行无需存在”倡议，要求各级政府设立可维持生活的保障收入底线。Halifax Examiner 于12月10日报道。倡议还希望到2030年消除严重粮食不安全。这是倡议团体的诉求，并非政府决定，并提到S-206和C-253号法案。 来源: Halifax Examiner https://www.halifaxexaminer.ca/morning-file/canadian-food-bank-ceos-call-for-a-guaranteed-basic-income/, BIEN https://basicincome.org/news/2026/12/canadas-food-bank-leaders-are-calling-for-guaranteed-basic-income/</description>
+    </item>
     <item>
       <title>UBI4ALL定于12月27日举行第11次基本收入抽奖</title>
       <link>https://neteru-nyukin.eltociear.workers.dev/zh/news/#n-ubi4all-11th-raffle</link>
       <guid isPermaLink="false">bi-news-ubi4all-11th-raffle</guid>
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <category>其他</category>
-      <description>抽奖原定于协调世界时14:00在YouTube直播。奖金为9600欧元无条件现金，按中奖者所在国家分1至5年发放。年满16岁可免费参加，资金来自捐款。截至12月28日，我们在官网上还没有看到结果。 来源: UBI4ALL https://www.ubi4all.org/, BIEN https://basicincome.org/news/2026/12/e9600-in-unconditional-income-ubi4all-announces-its-11th-basic-income-raffle/</description>
+      <description>抽奖原定于协调世界时14:00在YouTube直播。奖金为9600欧元无条件现金，按中奖者所在国家分1至5年发放。年满16岁可免费参加，资金来自捐款。截至1月2日，官网已在为第12次抽奖募款，我们还没有看到第11次的结果。 来源: UBI4ALL https://www.ubi4all.org/, BIEN https://basicincome.org/news/2026/12/e9600-in-unconditional-income-ubi4all-announces-its-11th-basic-income-raffle/</description>
     </item>
     <item>
       <title>意大利反对派联盟提出面向贫困家庭的“保障性最低收入”</title>

@@ -5,8 +5,22 @@
     <link>https://neteru-nyukin.eltociear.workers.dev/ja/</link>
     <description>国の給付金がいつ・いくらかの最新まとめ、わが家や211の国・地域のベーシックインカム計算機、登録するだけでお金やトークンがもらえるアプリの一覧。出典とリスクつき。一部は紹介リンクです。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://neteru-nyukin.eltociear.workers.dev/ja/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>就業者負担軽減支援金のガイドに内閣府の公式サイトの内容（受け取り方、期限、電話窓口、詐欺への注意）を追加。ニュース5件、アルバカーキの保証所得、アイルランドの応募者の内訳、AIエージェントに「ベーシックインカム」を渡した研究を追加。UBI4ALLの記述を更新</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/guides/worker-relief-payment/</link>
+      <guid isPermaLink="false">news-2027-01-02-7461cc789007</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description>就業者負担軽減支援金のガイドに内閣府の公式サイトの内容（受け取り方、期限、電話窓口、詐欺への注意）を追加。ニュース5件、アルバカーキの保証所得、アイルランドの応募者の内訳、AIエージェントに「ベーシックインカム」を渡した研究を追加。UBI4ALLの記述を更新</description>
+    </item>
+    <item>
+      <title>国の給付金・補助金の一覧を更新：電気・ガス代の支援は3月使用分まで続ける方針、ガソリン補助の基準価格は1月以降春先まで175円に据え置き（12月18日の首相の表明、共同通信）</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/</link>
+      <guid isPermaLink="false">news-2026-12-28-2606cafc5615</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>国の給付金・補助金の一覧を更新：電気・ガス代の支援は3月使用分まで続ける方針、ガソリン補助の基準価格は1月以降春先まで175円に据え置き（12月18日の首相の表明、共同通信）</description>
+    </item>
     <item>
       <title>「まず入れるならこの3つ」の2つ目をPawns.appからHoneygainに変更。Pawns.appの掲載は続けています</title>
       <link>https://neteru-nyukin.eltociear.workers.dev/ja/services/honeygain/</link>

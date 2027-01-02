@@ -5,15 +5,71 @@
     <link>https://neteru-nyukin.eltociear.workers.dev/news/</link>
     <description>A weekly, hand-checked roundup of basic income, guaranteed income and cash transfer news from around the world, summarised in our own words with sources.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://neteru-nyukin.eltociear.workers.dev/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Taiwan plans first NT$10,000 payments for 26 January; ministry warns of a fake sign-up site</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/news/#n-tw-cash-first-payments</link>
+      <guid isPermaLink="false">bi-news-tw-cash-first-payments</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>Policy</category>
+      <description>This is a one-off payment, not a basic income. Under the preliminary plan, online pre-registration runs 20–24 January, and about 4.58 million people with benefit accounts are paid directly on 26 January. Registration is not open yet: the ministry had a fake sign-up site blocked. In doubt, call 165. The full 2027 budget has not passed. Source: UDN https://udn.com/news/story/7238/9974577, Ministry of Finance, 23 Dec https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=6064a7b95432499a8fb315d761036e33, Ministry of Finance, 30 Dec https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=3acdfc6682b547dda665d00e4f5b6c8d</description>
+    </item>
+    <item>
+      <title>Who applied for Ireland’s Basic Income for the Arts: visual artists and musicians lead</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/news/#n-ie-arts-who-applied</link>
+      <guid isPermaLink="false">bi-news-ie-arts-who-applied</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>Policy</category>
+      <description>Of 10,035 applications for the 2,000 places, 32% came from visual arts and 27.1% from music, The Journal reports. Women made up 50.4%, and 37.9% of applicants were in Dublin. The figures describe people who applied, not those who will receive the €325 a week. Source: The Journal https://www.thejournal.ie/data-applicants-basic-income-for-arts-7250866-Jan2027/</description>
+    </item>
+    <item>
+      <title>South Korea’s new rural basic income counties open applications in January</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/news/#n-kr-rural-january-applications</link>
+      <guid isPermaLink="false">bi-news-kr-rural-january-applications</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Pilot</category>
+      <description>Nineteen counties join in 2027. Goesan takes applications from 6 January (200,000 won a month with its own top-up), Goheung from 11 January (150,000 won) and Yeongdong from 18 January (160,000 won, first paid on 26 February). The money is paid in local vouchers to residents of at least 30 days. Source: CC Today (Goesan) https://www.cctoday.co.kr/news/articleView.html?idxno=2242885, Newspim (Yeongdong) https://www.newspim.com/news/view/20261229000235, Nate News (Goheung) https://m.news.nate.com/view/20261230n23344</description>
+    </item>
+    <item>
+      <title>Opinion: Nouriel Roubini says AI wealth may have to be shared, possibly with a UBI</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/news/#n-roubini-marx-ubi</link>
+      <guid isPermaLink="false">bi-news-roubini-marx-ubi</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AI &amp; funding</category>
+      <description>In a commentary, the economist argues that AI could cut labour’s share of income and leave too little demand. As BIEN sums it up, he sees two routes: progressive taxes that fund social protection, public services and possibly a UBI, or public stakes in tech firms. This is an opinion, not a policy, and he does not call for replacing capitalism. Source: The Japan Times https://www.japantimes.co.jp/commentary/2026/12/28/world/ai-karl-marx/, BIEN https://basicincome.org/news/2026/12/ai-karl-marx-and-the-future-of-basic-income-even-nouriel-roubini-sees-the-need-to-redistribute-wealth/</description>
+    </item>
+    <item>
+      <title>Japan’s official site for the Worker Burden Relief Payment explains how to receive it</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/news/#n-jp-relief-official-site</link>
+      <guid isPermaLink="false">bi-news-jp-relief-official-site</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Policy</category>
+      <description>Payment is planned for autumn 2027 or later. No application is needed if your income is declared by 15 March and a receipt account is registered by 31 May; others apply to their municipality. Call centre: 0120-955-366. A simulator is due around mid-January. It is for workers, so it is not a basic income. Source: Cabinet Office (official site) https://futankeigen-shienkin.go.jp/, Cabinet Office (FAQ) https://futankeigen-shienkin.go.jp/faq.html</description>
+    </item>
+    <item>
+      <title>Seoul forum on a “basic society” discusses rural basic income, AI dividends and basic services</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/news/#n-kr-basic-society-forum-seoul</link>
+      <guid isPermaLink="false">bi-news-kr-basic-society-forum-seoul</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Policy</category>
+      <description>The Basic Society International Forum was held in Seoul on 14 December, co-hosted by the Presidential Committee on Basic Society and two other public bodies. Speakers including Guy Standing looked at the first year of rural basic income, shared-wealth dividends from AI and universal basic services. The reports mention no new payments. Source: FN News https://en.fnnews.com/news/202612141839448052, BIEN https://basicincome.org/news/2026/12/south-korea-is-debating-a-new-social-contract-for-the-age-of-ai/</description>
+    </item>
+    <item>
+      <title>Canadian food bank leaders call on governments for a guaranteed basic income</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/news/#n-ca-food-bank-ceos-call-for-gbi</link>
+      <guid isPermaLink="false">bi-news-ca-food-bank-ceos-call-for-gbi</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Policy</category>
+      <description>Food bank leaders, among them Feed Nova Scotia, joined the “Put Food Banks Out Of Business” campaign, which asks all levels of government for a liveable guaranteed income floor. The Halifax Examiner reported it on 10 December. It is a campaign demand, not a government decision. Source: Halifax Examiner https://www.halifaxexaminer.ca/morning-file/canadian-food-bank-ceos-call-for-a-guaranteed-basic-income/, BIEN https://basicincome.org/news/2026/12/canadas-food-bank-leaders-are-calling-for-guaranteed-basic-income/</description>
+    </item>
     <item>
       <title>UBI4ALL schedules its 11th basic income raffle for 27 December</title>
       <link>https://neteru-nyukin.eltociear.workers.dev/news/#n-ubi4all-11th-raffle</link>
       <guid isPermaLink="false">bi-news-ubi4all-11th-raffle</guid>
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <category>Other</category>
-      <description>The draw was scheduled for 14:00 UTC, live on YouTube. The prize is €9,600 in cash without conditions, paid over one to five years depending on the winner’s country. Entry is free from age 16. The money comes from donations. As of 28 December we had not found a result on the official site. Source: UBI4ALL https://www.ubi4all.org/, BIEN https://basicincome.org/news/2026/12/e9600-in-unconditional-income-ubi4all-announces-its-11th-basic-income-raffle/</description>
+      <description>The draw was scheduled for 14:00 UTC, live on YouTube. The prize is €9,600 in cash without conditions, paid over one to five years depending on the winner’s country. Entry is free from age 16. The money comes from donations. As of 2 January the official site was collecting for the 12th raffle; we had not found the 11th result there. Source: UBI4ALL https://www.ubi4all.org/, BIEN https://basicincome.org/news/2026/12/e9600-in-unconditional-income-ubi4all-announces-its-11th-basic-income-raffle/</description>
     </item>
     <item>
       <title>Italy’s opposition alliance proposes a guaranteed minimum income for households in poverty</title>

@@ -1217,7 +1217,7 @@ module.exports = {
       "ref": "",
       "noRef": true,
       "added": "2026-10-29",
-      "checked": "2026-12",
+      "checked": "2027-01",
       "trust": {
         "cash": "yes",
         "price": "na",
@@ -1234,43 +1234,43 @@ module.exports = {
       ],
       "ja": {
         "gain": "当選すると総額9,600ユーロ（日本なら月800ユーロ×1年）",
-        "note": "ドイツの非営利団体が開く無料の抽選。寄付で9,600ユーロ集まるたびに抽選し、当選者は総額9,600ユーロのベーシックインカムを条件なしに現金で受け取る。日本など高所得国は月800ユーロを1年、低所得国は月160ユーロを5年。紹介特典はない。第11回は2026年12月27日の予定で、結果は未確認",
+        "note": "ドイツの非営利団体の無料抽選。寄付が9,600ユーロ集まるたびに抽選し、当選者に同額を条件なしの現金で渡す。日本など高所得国は月800ユーロを1年、低所得国は月160ユーロを5年。紹介特典なし。2027年1月2日時点で第12回の寄付を募集中。第11回（12月27日）の結果は未確認",
         "need": "公式サイトで無料登録し、抽選ごとに参加を登録する（月1ユーロからの定期寄付者は自動で参加）。16歳以上で、当選したら身分証で本人確認。日本からの登録は当サイトではまだ確かめていない",
         "caution": "抽選なので当たる確率は低く、参加者の数で変わる。抽選は寄付で9,600ユーロが集まったときだけ行われるので、時期は不定期。UBI Beaverでなければ抽選ごとに参加登録が必要。前回の当選者と同じ国の人は次の抽選に参加できない。振込はSEPA口座が基本で、ほかの方法だと手数料が賞金から引かれる。当選金の税金の扱いは住んでいる国による"
       },
       "en": {
         "gain": "€9,600 if you win (in Japan: €800 a month for a year)",
-        "note": "A free raffle run by a German non-profit. Each time donations reach €9,600, a basic income worth €9,600 in total is raffled off, paid in cash with no strings attached. High-income countries such as Japan get €800 a month for 1 year, low-income countries €160 a month for 5 years. No referral bonus. The 11th raffle was scheduled for 27 December 2026; we have not found the result yet",
+        "note": "A free raffle run by a German non-profit. Each time donations reach €9,600, a basic income worth €9,600 in total is raffled off, paid in cash with no strings attached. High-income countries such as Japan get €800 a month for 1 year, low-income countries €160 a month for 5 years. No referral bonus. As of 2 January 2027 the official site is collecting for the 12th raffle; we have not found the result of the 11th (27 December 2026) there",
         "need": "Create a free account on the official site and register for each raffle (monthly donors from €1 are entered automatically). You must be 16 or older, and winners are verified with ID. Sign-up from Japan has not yet been tested by this site",
         "caution": "It’s a raffle, so the odds are low and depend on how many people take part. Raffles only happen when donations fill the €9,600 pot, so the timing is irregular. Unless you are a UBI Beaver, you have to register for each raffle. Residents of the previous winner’s country are excluded from the next draw. Payouts go to SEPA bank accounts; other methods have their fees taken from the prize. How the prize is taxed depends on your country"
       },
       "zh": {
         "gain": "中奖后共得 9,600 欧元（在日本为每月 800 欧元，持续一年）",
-        "note": "由德国非营利组织举办的免费抽奖。每当捐款凑满 9,600 欧元就抽奖一次，中奖者无条件获得总计 9,600 欧元的现金基本收入。日本等高收入国家为每月 800 欧元、持续 1 年，低收入国家为每月 160 欧元、持续 5 年。没有推荐奖励。第 11 次抽奖原定于 2026 年 12 月 27 日，结果尚未确认",
+        "note": "由德国非营利组织举办的免费抽奖。每当捐款凑满 9,600 欧元就抽奖一次，中奖者无条件获得总计 9,600 欧元的现金基本收入。日本等高收入国家为每月 800 欧元、持续 1 年，低收入国家为每月 160 欧元、持续 5 年。没有推荐奖励。截至 2027 年 1 月 2 日，官网正在为第 12 次抽奖募款；第 11 次（2026 年 12 月 27 日）的结果尚未在官网看到",
         "need": "在官网免费注册，并为每次抽奖登记参加（每月捐款 1 欧元起的人自动参加）。需年满 16 岁，中奖后要用身份证件核实身份。本站尚未确认能否从日本注册",
         "caution": "这是抽奖，中奖概率低，并取决于参加人数。只有捐款凑满 9,600 欧元才会开奖，时间不固定。不是 UBI Beaver 的话，每次抽奖都要登记参加。与上一位中奖者同一国家的居民不能参加下一次抽奖。奖金汇入 SEPA 银行账户，其他方式的手续费会从奖金中扣除。奖金如何纳税取决于你所在的国家"
       },
       "hi": {
         "gain": "जीतने पर कुल €9,600 (जापान में: एक साल तक हर महीने €800)",
-        "note": "एक जर्मन नॉन-प्रॉफ़िट का मुफ़्त ड्रॉ। हर बार दान से €9,600 जमा होने पर कुल €9,600 की बेसिक इनकम का ड्रॉ होता है, जो बिना शर्त नकद मिलती है। जापान जैसे ऊँची आय वाले देशों को 1 साल तक €800 महीना, कम आय वाले देशों को 5 साल तक €160 महीना। कोई रेफ़रल बोनस नहीं। 11वाँ ड्रॉ 27 दिसंबर 2026 को तय था; नतीजा हमें अभी नहीं मिला",
+        "note": "एक जर्मन नॉन-प्रॉफ़िट का मुफ़्त ड्रॉ। हर बार दान से €9,600 जमा होने पर कुल €9,600 की बेसिक इनकम का ड्रॉ होता है, जो बिना शर्त नकद मिलती है। जापान जैसे ऊँची आय वाले देशों को 1 साल तक €800 महीना, कम आय वाले देशों को 5 साल तक €160 महीना। कोई रेफ़रल बोनस नहीं। 2 जनवरी 2027 तक आधिकारिक साइट 12वें ड्रॉ के लिए दान जुटा रही है; 11वें ड्रॉ (27 दिसंबर 2026) का नतीजा हमें वहाँ नहीं मिला",
         "need": "आधिकारिक साइट पर मुफ़्त अकाउंट बनाएँ और हर ड्रॉ के लिए रजिस्टर करें (€1 से मासिक दान करने वाले अपने-आप शामिल)। उम्र 16+ होनी चाहिए, और विजेताओं की ID से जाँच होती है। इस साइट ने जापान से साइन-अप अभी आज़माया नहीं है",
         "caution": "यह लॉटरी है, इसलिए जीतने की संभावना कम है और भाग लेने वालों की संख्या पर निर्भर है। ड्रॉ तभी होता है जब दान से €9,600 पूरे हो जाते हैं, इसलिए समय तय नहीं है। UBI Beaver न हों तो हर ड्रॉ के लिए रजिस्टर करना पड़ता है। पिछले विजेता के देश के निवासी अगले ड्रॉ में शामिल नहीं हो सकते। भुगतान SEPA बैंक खातों में होता है; दूसरे तरीकों की फ़ीस इनाम से काटी जाती है। इनाम पर टैक्स आपके देश पर निर्भर है"
       },
       "es": {
         "gain": "9.600 € si ganas (en Japón: 800 € al mes durante un año)",
-        "note": "Un sorteo gratuito de una organización sin ánimo de lucro alemana. Cada vez que las donaciones llegan a 9.600 €, se sortea una renta básica de 9.600 € en total, en efectivo y sin condiciones. Los países de renta alta como Japón reciben 800 € al mes durante 1 año; los de renta baja, 160 € al mes durante 5 años. Sin bono por referidos. El 11.º sorteo estaba previsto para el 27 de diciembre de 2026; aún no hemos encontrado el resultado",
+        "note": "Un sorteo gratuito de una organización sin ánimo de lucro alemana. Cada vez que las donaciones llegan a 9.600 €, se sortea una renta básica de 9.600 € en total, en efectivo y sin condiciones. Los países de renta alta como Japón reciben 800 € al mes durante 1 año; los de renta baja, 160 € al mes durante 5 años. Sin bono por referidos. A 2 de enero de 2027, la web oficial reúne fondos para el 12.º sorteo; no hemos encontrado en ella el resultado del 11.º (27 de diciembre de 2026)",
         "need": "Crea una cuenta gratuita en la web oficial e inscríbete en cada sorteo (quienes donan cada mes desde 1 € participan automáticamente). Debes tener 16 años o más, y a quien gana se le verifica con su documento. Este sitio aún no ha probado a registrarse desde Japón",
         "caution": "Es un sorteo, así que las probabilidades son bajas y dependen de cuánta gente participe. Solo hay sorteo cuando las donaciones llenan el bote de 9.600 €, así que las fechas son irregulares. Si no eres UBI Beaver, tienes que inscribirte en cada sorteo. Los residentes del país del último ganador quedan fuera del siguiente sorteo. Los pagos van a cuentas bancarias SEPA; con otros métodos, las comisiones se descuentan del premio. La tributación del premio depende de tu país"
       },
       "de": {
         "gain": "9.600 €, wenn du gewinnst (in Japan: 800 € im Monat ein Jahr lang)",
-        "note": "Eine kostenlose Verlosung eines deutschen gemeinnützigen Vereins. Jedes Mal, wenn Spenden 9.600 € erreichen, wird ein Grundeinkommen von insgesamt 9.600 € verlost, bar und ohne Bedingungen. Länder mit hohem Einkommen wie Japan erhalten 1 Jahr lang 800 € im Monat, Länder mit niedrigem Einkommen 5 Jahre lang 160 €. Kein Empfehlungsbonus. Die 11. Verlosung war für den 27. Dezember 2026 angesetzt; ein Ergebnis haben wir noch nicht gefunden",
+        "note": "Eine kostenlose Verlosung eines deutschen gemeinnützigen Vereins. Jedes Mal, wenn Spenden 9.600 € erreichen, wird ein Grundeinkommen von insgesamt 9.600 € verlost, bar und ohne Bedingungen. Länder mit hohem Einkommen wie Japan erhalten 1 Jahr lang 800 € im Monat, Länder mit niedrigem Einkommen 5 Jahre lang 160 €. Kein Empfehlungsbonus. Am 2. Januar 2027 sammelt die offizielle Seite für die 12. Verlosung; ein Ergebnis der 11. (27. Dezember 2026) haben wir dort nicht gefunden",
         "need": "Auf der offiziellen Seite ein kostenloses Konto anlegen und dich für jede Verlosung anmelden (monatliche Spender ab 1 € nehmen automatisch teil). Mindestalter 16, Gewinner werden per Ausweis geprüft. Eine Anmeldung aus Japan hat diese Seite noch nicht getestet",
         "caution": "Es ist eine Verlosung, die Gewinnchance ist also gering und hängt von der Zahl der Teilnehmenden ab. Verlost wird nur, wenn die Spenden den Topf von 9.600 € füllen, die Termine sind also unregelmäßig. Wenn du kein UBI-Biber bist, musst du dich für jede Verlosung anmelden. Wer im Land der letzten Gewinnerin oder des letzten Gewinners wohnt, ist von der nächsten Verlosung ausgeschlossen. Ausgezahlt wird auf SEPA-Bankkonten; bei anderen Wegen werden die Gebühren vom Gewinn abgezogen. Wie der Gewinn besteuert wird, hängt von deinem Land ab"
       },
       "ar": {
         "gain": "⁦€9,600⁩ إن فزت (في اليابان: ⁦€800⁩ شهريًا لمدة سنة)",
-        "note": "سحب مجاني تنظّمه جمعية ألمانية غير ربحية. كلما بلغت التبرعات ⁦€9,600⁩ يُسحب دخل أساسي بقيمة ⁦€9,600⁩ إجمالًا، يُدفع نقدًا ودون شروط. الدول المرتفعة الدخل مثل اليابان تحصل على ⁦€800⁩ شهريًا لمدة سنة، والدول المنخفضة الدخل على ⁦€160⁩ شهريًا لمدة 5 سنوات. لا توجد مكافأة إحالة. السحب الحادي عشر كان مقررًا في 27 ديسمبر 2026، ولم نجد النتيجة بعد",
+        "note": "سحب مجاني تنظّمه جمعية ألمانية غير ربحية. كلما بلغت التبرعات ⁦€9,600⁩ يُسحب دخل أساسي بقيمة ⁦€9,600⁩ إجمالًا، يُدفع نقدًا ودون شروط. الدول المرتفعة الدخل مثل اليابان تحصل على ⁦€800⁩ شهريًا لمدة سنة، والدول المنخفضة الدخل على ⁦€160⁩ شهريًا لمدة 5 سنوات. لا توجد مكافأة إحالة. في 2 يناير 2027 كان الموقع الرسمي يجمع التبرعات للسحب الثاني عشر، ولم نجد فيه نتيجة السحب الحادي عشر (27 ديسمبر 2026)",
         "need": "أنشئ حسابًا مجانيًا في الموقع الرسمي وسجّل في كل سحب (المتبرعون الشهريون من ⁦€1⁩ يشاركون تلقائيًا). يجب أن يكون عمرك 16 عامًا أو أكثر، ويُتحقق من هوية الفائزين. لم يجرّب هذا الموقع التسجيل من اليابان بعد",
         "caution": "إنه سحب، لذا فرص الفوز ضئيلة وتعتمد على عدد المشاركين. لا يُجرى السحب إلا عندما تملأ التبرعات مبلغ ⁦€9,600⁩، لذا مواعيده غير منتظمة. إن لم تكن من ⁦UBI Beavers⁩ فعليك التسجيل في كل سحب. يُستبعد المقيمون في بلد الفائز السابق من السحب التالي. تُحوَّل المدفوعات إلى حسابات مصرفية ⁦SEPA⁩، ورسوم الطرق الأخرى تُخصم من الجائزة. تختلف ضريبة الجائزة حسب بلدك"
       }
@@ -2940,6 +2940,16 @@ module.exports = {
   ],
   "NEWS": [
     {
+      "date": "2027-01-02",
+      "ja": "就業者負担軽減支援金のガイドに内閣府の公式サイトの内容（受け取り方、期限、電話窓口、詐欺への注意）を追加。ニュース5件、アルバカーキの保証所得、アイルランドの応募者の内訳、AIエージェントに「ベーシックインカム」を渡した研究を追加。UBI4ALLの記述を更新",
+      "en": "Worker Burden Relief Payment guide: added the Cabinet Office’s official site (how to receive it, deadlines, phone line, scam warning). Also five news items, Albuquerque’s guaranteed income, who applied in Ireland, and a study that gave AI agents a “basic income”. UBI4ALL entry updated",
+      "zh": "就业者负担减轻支援金指南加入内阁府官方网站的内容（领取方法、期限、咨询电话、防诈骗提醒）。另新增5条新闻、阿尔伯克基的保障收入、爱尔兰申请者构成，以及给AI智能体发放“基本收入”的研究。更新了UBI4ALL条目",
+      "hi": "वर्कर बर्डन रिलीफ़ पेमेंट गाइड में कैबिनेट कार्यालय की आधिकारिक साइट की जानकारी जोड़ी (कैसे मिलेगा, समय-सीमाएँ, फ़ोन, ठगी से सावधानी)। साथ में पाँच ख़बरें, अल्बुकर्की की गारंटीड इनकम, आयरलैंड के आवेदक और AI एजेंटों को “बेसिक इनकम” देने वाला शोध। UBI4ALL की प्रविष्टि अपडेट की",
+      "es": "Guía del pago de alivio de cargas para trabajadores: añadida la web oficial de la Oficina del Gabinete (cómo cobrarlo, plazos, teléfono, aviso sobre estafas). Además, cinco noticias, el ingreso garantizado de Albuquerque, quién se presentó en Irlanda y un estudio que dio una «renta básica» a agentes de IA. Ficha de UBI4ALL actualizada",
+      "de": "Ratgeber zur Entlastungszahlung für Erwerbstätige: Angaben der offiziellen Seite des Kabinettsbüros ergänzt (Weg zum Geld, Fristen, Telefon, Betrugswarnung). Dazu fünf Meldungen, Albuquerques garantiertes Einkommen, die Bewerber in Irland und eine Studie, die KI-Agenten ein „Grundeinkommen“ gab. Eintrag zu UBI4ALL aktualisiert",
+      "ar": "دليل دفعة تخفيف العبء عن العاملين: أضفنا ما ورد في الموقع الرسمي لمكتب مجلس الوزراء (طريقة الحصول عليها والمواعيد والهاتف والتحذير من الاحتيال). وأضفنا خمسة أخبار، والدخل المضمون في ألباكركي، وبيانات المتقدمين في أيرلندا، ودراسة منحت وكلاء الذكاء الاصطناعي «دخلًا أساسيًا». وحدّثنا بند ⁦UBI4ALL⁩"
+    },
+    {
       "date": "2026-12-28",
       "ja": "国の給付金・補助金の一覧を更新：電気・ガス代の支援は3月使用分まで続ける方針、ガソリン補助の基準価格は1月以降春先まで175円に据え置き（12月18日の首相の表明、共同通信）",
       "en": "Updated the roundup of national benefits: power and gas support to continue to March use, and the petrol subsidy’s base price held at ¥175 from January until early spring (Prime Minister, 18 December; Kyodo News)",
@@ -4325,6 +4335,187 @@ module.exports = {
   },
   "BI_NEWS": [
     {
+      "updated": "2027-01-02",
+      "items": [
+        {
+          "id": "tw-cash-first-payments",
+          "date": "2027-01-01",
+          "region": "tw",
+          "tag": "policy",
+          "sources": [
+            {
+              "name": "UDN",
+              "url": "https://udn.com/news/story/7238/9974577"
+            },
+            {
+              "name": "Ministry of Finance, 23 Dec",
+              "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=6064a7b95432499a8fb315d761036e33"
+            },
+            {
+              "name": "Ministry of Finance, 30 Dec",
+              "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=3acdfc6682b547dda665d00e4f5b6c8d"
+            }
+          ],
+          "title": {
+            "en": "Taiwan plans first NT$10,000 payments for 26 January; ministry warns of a fake sign-up site",
+            "ja": "台湾の1万台湾ドル給付、最初の支給は1月26日の予定　偽の登録サイトに注意",
+            "zh": "台湾普发1万元预计1月26日首批入账，财政部提醒防范假登记网站",
+            "hi": "ताइवान में NT$10,000 का पहला भुगतान 26 जनवरी को करने की योजना; नक़ली पंजीकरण साइट की चेतावनी",
+            "es": "Taiwán prevé los primeros pagos de 10.000 NT$ el 26 de enero y alerta de una web de registro falsa",
+            "de": "Taiwan plant erste Zahlungen von 10.000 NT$ am 26. Januar und warnt vor falscher Anmeldeseite",
+            "ar": "تايوان تخطط لأولى دفعات ⁦NT$10,000⁩ في 26 يناير وتحذر من موقع تسجيل مزيف"
+          },
+          "summary": {
+            "en": "This is a one-off payment, not a basic income. Under the preliminary plan, online pre-registration runs 20–24 January, and about 4.58 million people with benefit accounts are paid directly on 26 January. Registration is not open yet: the ministry had a fake sign-up site blocked. In doubt, call 165. The full 2027 budget has not passed.",
+            "ja": "1回だけの給付で、ベーシックインカムではありません。暫定案では1月20〜24日にネットで事前登録を受け付け、年金などの口座がある約458万人には26日に直接振り込みます。登録はまだ始まっていません。偽の登録サイトが見つかり、遮断されました。不審な場合は165番へ。2027年度予算の全体は未成立です。",
+            "zh": "这是一次性发放，不是基本收入。按初步规划，1月20日至24日网上预先登记，约458万名已有年金等账户的人26日直接入账。目前尚未开放登记；财政部发现假登记网站并已封锁，如有疑问可拨165。2027年度总预算尚未全部通过。",
+            "hi": "यह एक बार का भुगतान है, बेसिक इनकम नहीं। शुरुआती योजना में ऑनलाइन पूर्व-पंजीकरण 20–24 जनवरी को है, और पेंशन जैसे खातों वाले लगभग 45.8 लाख लोगों को 26 जनवरी को सीधे पैसा मिलेगा। पंजीकरण अभी खुला नहीं है; एक नक़ली साइट ब्लॉक की गई। शक हो तो 165 पर फ़ोन करें। 2027 का पूरा बजट अभी पारित नहीं हुआ।",
+            "es": "Es un pago único, no una renta básica. Según el plan preliminar, el prerregistro en línea será del 20 al 24 de enero y unos 4,58 millones de personas con cuentas de prestaciones cobrarán directamente el 26. El registro aún no está abierto: se bloqueó una web falsa. En caso de duda, llamar al 165. El presupuesto de 2027 no se ha aprobado entero.",
+            "de": "Es ist eine einmalige Zahlung, kein Grundeinkommen. Nach vorläufigem Plan läuft die Online-Voranmeldung vom 20. bis 24. Januar; rund 4,58 Millionen Menschen mit Leistungskonten erhalten das Geld am 26. direkt. Die Anmeldung ist noch nicht offen, eine falsche Seite wurde gesperrt. Im Zweifel hilft die 165. Der Haushalt 2027 ist noch nicht ganz beschlossen.",
+            "ar": "هذه دفعة لمرة واحدة وليست دخلًا أساسيًا. وفق الخطة الأولية يجري التسجيل المسبق عبر الإنترنت من 20 إلى 24 يناير، ويُحوَّل المال مباشرة في 26 يناير إلى نحو 4.58 مليون شخص لديهم حسابات إعانات. لم يُفتح التسجيل بعد، وقد حُجب موقع مزيف. عند الشك اتصل بالرقم 165. ولم تُقر موازنة 2027 كاملة بعد."
+          }
+        },
+        {
+          "id": "ie-arts-who-applied",
+          "date": "2027-01-01",
+          "region": "ie",
+          "tag": "policy",
+          "sources": [
+            {
+              "name": "The Journal",
+              "url": "https://www.thejournal.ie/data-applicants-basic-income-for-arts-7250866-Jan2027/"
+            }
+          ],
+          "essays": "ireland-basic-income-arts-lottery",
+          "title": {
+            "en": "Who applied for Ireland’s Basic Income for the Arts: visual artists and musicians lead",
+            "ja": "アイルランドの芸術家向けベーシックインカム、応募者は視覚芸術と音楽が多数",
+            "zh": "爱尔兰艺术家基本收入的申请者：视觉艺术和音乐最多",
+            "hi": "आयरलैंड की कलाकार बेसिक इनकम के आवेदक: दृश्य कला और संगीत सबसे आगे",
+            "es": "Quién solicitó la renta básica para artistas de Irlanda: lideran artes visuales y música",
+            "de": "Wer sich um Irlands Grundeinkommen für Künstler bewarb: bildende Kunst und Musik vorn",
+            "ar": "من تقدّم لدخل الفنانين الأساسي في أيرلندا: الفنون البصرية والموسيقى في الصدارة"
+          },
+          "summary": {
+            "en": "Of 10,035 applications for the 2,000 places, 32% came from visual arts and 27.1% from music, The Journal reports. Women made up 50.4%, and 37.9% of applicants were in Dublin. The figures describe people who applied, not those who will receive the €325 a week.",
+            "ja": "2,000人の枠に10,035件の応募があり、視覚芸術が32%、音楽が27.1%だったとThe Journalが報じました。女性は50.4%、ダブリンの人は37.9%です。応募した人の内訳で、週325ユーロを受け取る人の内訳ではありません。",
+            "zh": "据The Journal报道，2,000个名额共收到10,035份申请，其中视觉艺术占32%，音乐占27.1%。女性占50.4%，都柏林的申请者占37.9%。这些数字描述的是申请者，不是每周领取325欧元的人。",
+            "hi": "The Journal के अनुसार 2,000 जगहों के लिए 10,035 आवेदन आए: 32% दृश्य कला से और 27.1% संगीत से। महिलाएँ 50.4% थीं, और 37.9% आवेदक डबलिन से थे। ये आँकड़े आवेदकों के हैं, हफ़्ते के €325 पाने वालों के नहीं।",
+            "es": "De las 10.035 solicitudes para 2.000 plazas, el 32 % vino de las artes visuales y el 27,1 % de la música, según The Journal. Las mujeres eran el 50,4 % y el 37,9 % estaba en Dublín. Son datos de quienes se presentaron, no de quienes cobrarán los 325 € semanales.",
+            "de": "Von 10.035 Bewerbungen auf 2.000 Plätze kamen 32 % aus der bildenden Kunst und 27,1 % aus der Musik, berichtet The Journal. Frauen stellten 50,4 %, und 37,9 % lebten in Dublin. Die Zahlen beschreiben die Bewerber, nicht die Empfänger der 325 € pro Woche.",
+            "ar": "من بين 10,035 طلبًا على 2,000 مقعد جاء 32% من الفنون البصرية و27.1% من الموسيقى، بحسب ⁦The Journal⁩. وشكّلت النساء 50.4%، وكان 37.9% من المتقدمين في دبلن. تصف الأرقام من تقدّموا، لا من سيتلقون ⁦€325⁩ أسبوعيًا."
+          }
+        },
+        {
+          "id": "kr-rural-january-applications",
+          "date": "2026-12-30",
+          "region": "kr",
+          "tag": "pilot",
+          "sources": [
+            {
+              "name": "CC Today (Goesan)",
+              "url": "https://www.cctoday.co.kr/news/articleView.html?idxno=2242885"
+            },
+            {
+              "name": "Newspim (Yeongdong)",
+              "url": "https://www.newspim.com/news/view/20261229000235"
+            },
+            {
+              "name": "Nate News (Goheung)",
+              "url": "https://m.news.nate.com/view/20261230n23344"
+            }
+          ],
+          "timeline": "korea-rural",
+          "title": {
+            "en": "South Korea’s new rural basic income counties open applications in January",
+            "ja": "韓国の農漁村基本所得、新しく加わる郡が1月に申請受付を開始",
+            "zh": "韩国农渔村基本收入：新加入的郡1月开始受理申请",
+            "hi": "दक्षिण कोरिया की ग्रामीण बेसिक इनकम: नई काउंटियाँ जनवरी में आवेदन लेंगी",
+            "es": "Corea del Sur: los nuevos condados de la renta básica rural abren solicitudes en enero",
+            "de": "Südkorea: Neue Landkreise des ländlichen Grundeinkommens nehmen ab Januar Anträge an",
+            "ar": "كوريا الجنوبية: المقاطعات الجديدة في الدخل الأساسي الريفي تفتح الطلبات في يناير"
+          },
+          "summary": {
+            "en": "Nineteen counties join in 2027. Goesan takes applications from 6 January (200,000 won a month with its own top-up), Goheung from 11 January (150,000 won) and Yeongdong from 18 January (160,000 won, first paid on 26 February). The money is paid in local vouchers to residents of at least 30 days.",
+            "ja": "2027年に19郡が加わります。槐山郡は1月6日から（郡の上乗せ込みで月20万ウォン）、高興郡は11日から（15万ウォン）、永同郡は18日から（16万ウォン、初回は2月26日）申請を受け付けます。30日以上住む住民に、地域で使う商品券などで支給します。",
+            "zh": "2027年有19个郡加入。槐山郡1月6日起受理（含郡加发，每月20万韩元），高兴郡11日起（15万韩元），永同郡18日起（16万韩元，2月26日首次发放）。以当地使用的地区货币等形式发给居住满30天的居民。",
+            "hi": "2027 में 19 काउंटियाँ जुड़ती हैं। ग्वेसान 6 जनवरी से आवेदन लेगी (अपनी अतिरिक्त राशि सहित महीने के 2,00,000 वॉन), गोहुंग 11 जनवरी से (1,50,000 वॉन) और योंगदोंग 18 जनवरी से (1,60,000 वॉन, पहला भुगतान 26 फ़रवरी)। पैसा स्थानीय वाउचर में उन्हें मिलता है जो कम से कम 30 दिन से वहाँ रहते हैं।",
+            "es": "En 2027 se suman 19 condados. Goesan admite solicitudes desde el 6 de enero (200.000 wones al mes con su propio suplemento), Goheung desde el 11 (150.000) y Yeongdong desde el 18 (160.000, primer pago el 26 de febrero). Se paga en vales locales a quienes residan allí desde hace al menos 30 días.",
+            "de": "2027 kommen 19 Landkreise hinzu. Goesan nimmt Anträge ab 6. Januar an (200.000 Won im Monat mit eigenem Aufschlag), Goheung ab 11. Januar (150.000) und Yeongdong ab 18. Januar (160.000, erste Zahlung am 26. Februar). Gezahlt wird in lokalen Gutscheinen an alle, die seit mindestens 30 Tagen dort wohnen.",
+            "ar": "تنضم 19 مقاطعة في 2027. تستقبل غويسان الطلبات من 6 يناير (200,000 وون شهريًا مع زيادتها الخاصة)، وغوهونغ من 11 يناير (150,000)، ويونغدونغ من 18 يناير (160,000، والدفعة الأولى في 26 فبراير). تُدفع بقسائم محلية لمن يقيمون هناك منذ 30 يومًا على الأقل."
+          }
+        },
+        {
+          "id": "roubini-marx-ubi",
+          "date": "2026-12-28",
+          "region": "global",
+          "tag": "ai",
+          "sources": [
+            {
+              "name": "The Japan Times",
+              "url": "https://www.japantimes.co.jp/commentary/2026/12/28/world/ai-karl-marx/"
+            },
+            {
+              "name": "BIEN",
+              "url": "https://basicincome.org/news/2026/12/ai-karl-marx-and-the-future-of-basic-income-even-nouriel-roubini-sees-the-need-to-redistribute-wealth/"
+            }
+          ],
+          "title": {
+            "en": "Opinion: Nouriel Roubini says AI wealth may have to be shared, possibly with a UBI",
+            "ja": "論説：ルービニ氏「AIの富は分け合う必要」　UBIも選択肢の一つに",
+            "zh": "观点：鲁比尼称AI创造的财富可能需要分享，UBI是选项之一",
+            "hi": "राय: नूरिएल रूबिनी के अनुसार AI की दौलत बाँटनी पड़ सकती है, शायद UBI से भी",
+            "es": "Opinión: Nouriel Roubini cree que habrá que repartir la riqueza de la IA, quizá con una renta básica",
+            "de": "Meinung: Nouriel Roubini hält es für nötig, KI-Wohlstand zu teilen, eventuell per Grundeinkommen",
+            "ar": "رأي: نورييل روبيني يرى أن ثروة الذكاء الاصطناعي قد تحتاج إلى تقاسم، وربما بدخل أساسي"
+          },
+          "summary": {
+            "en": "In a commentary, the economist argues that AI could cut labour’s share of income and leave too little demand. As BIEN sums it up, he sees two routes: progressive taxes that fund social protection, public services and possibly a UBI, or public stakes in tech firms. This is an opinion, not a policy, and he does not call for replacing capitalism.",
+            "ja": "経済学者のルービニ氏が、AIで労働者の取り分が減り、需要が足りなくなるおそれを論じました。BIENのまとめでは、対策は二つ。累進課税で社会保障や公共サービス、場合によってはUBIをまかなう道と、公的にテック企業の株を持つ道です。政策ではなく個人の意見です。",
+            "zh": "这位经济学家在评论中认为，AI可能降低劳动收入占比，导致需求不足。据BIEN概括，他提出两条路：用累进税为社会保障、公共服务乃至UBI提供资金；或由公共部门持有科技公司股份。这是个人观点，不是政策，他也没有主张取代资本主义。",
+            "hi": "एक लेख में अर्थशास्त्री का तर्क है कि AI आय में मज़दूरों का हिस्सा घटा सकता है और माँग कम पड़ सकती है। BIEN के सार के अनुसार रास्ते दो हैं: प्रगतिशील कर, जिससे सामाजिक सुरक्षा, सार्वजनिक सेवाएँ और शायद UBI चले, या टेक कंपनियों में सार्वजनिक हिस्सेदारी। यह राय है, नीति नहीं।",
+            "es": "En un artículo de opinión, el economista sostiene que la IA podría reducir la parte de los salarios en la renta y dejar poca demanda. Según resume BIEN, ve dos vías: impuestos progresivos que financien protección social, servicios públicos y quizá una renta básica, o participaciones públicas en tecnológicas. Es una opinión, no una política.",
+            "de": "In einem Kommentar argumentiert der Ökonom, KI könne den Anteil der Arbeit am Einkommen senken und zu wenig Nachfrage lassen. Laut BIEN sieht er zwei Wege: progressive Steuern für soziale Sicherung, öffentliche Dienste und womöglich ein Grundeinkommen, oder öffentliche Beteiligungen an Tech-Firmen. Das ist eine Meinung, keine Politik.",
+            "ar": "في مقال رأي يرى الاقتصادي أن الذكاء الاصطناعي قد يخفض حصة العمل من الدخل فيضعف الطلب. وبحسب ملخص ⁦BIEN⁩ يطرح طريقين: ضرائب تصاعدية تموّل الحماية الاجتماعية والخدمات العامة وربما دخلًا أساسيًا، أو حصصًا عامة في شركات التقنية. هذا رأي وليس سياسة."
+          }
+        },
+        {
+          "id": "jp-relief-official-site",
+          "date": "2026-12-24",
+          "region": "jp",
+          "tag": "policy",
+          "sources": [
+            {
+              "name": "Cabinet Office (official site)",
+              "url": "https://futankeigen-shienkin.go.jp/"
+            },
+            {
+              "name": "Cabinet Office (FAQ)",
+              "url": "https://futankeigen-shienkin.go.jp/faq.html"
+            }
+          ],
+          "title": {
+            "en": "Japan’s official site for the Worker Burden Relief Payment explains how to receive it",
+            "ja": "就業者負担軽減支援金の公式サイト、受け取り方と電話窓口を案内",
+            "zh": "日本就业者负担减轻支援金官方网站：说明领取方法和咨询电话",
+            "hi": "जापान के वर्कर बर्डन रिलीफ़ पेमेंट की आधिकारिक साइट बताती है कि भुगतान कैसे मिलेगा",
+            "es": "La web oficial del pago de alivio para trabajadores de Japón explica cómo cobrarlo",
+            "de": "Offizielle Seite zu Japans Entlastungszahlung für Erwerbstätige erklärt den Weg zum Geld",
+            "ar": "الموقع الرسمي لدفعة تخفيف العبء عن العاملين في اليابان يشرح طريقة الحصول عليها"
+          },
+          "summary": {
+            "en": "Payment is planned for autumn 2027 or later. No application is needed if your income is declared by 15 March and a receipt account is registered by 31 May; others apply to their municipality. Call centre: 0120-955-366. A simulator is due around mid-January. It is for workers, so it is not a basic income.",
+            "ja": "支給は2027年秋以降の予定。年末調整か申告（3月15日まで）を済ませ、5月31日までに公金受取口座を登録すれば申請はいらず、ほかの人は市区町村に申請します。電話は0120-955-366。概算の計算ツールは1月中旬の予定。働く人向けで、ベーシックインカムではありません。",
+            "zh": "预定2027年秋季以后发放。完成年末调整或在3月15日前申报，并在5月31日前登记公款领取账户的人无需申请，其他人向市区町村申请。咨询电话0120-955-366。金额模拟器预定1月中旬上线。对象是在职者，不是基本收入。",
+            "hi": "भुगतान शरद 2027 या उसके बाद की योजना है। 15 मार्च तक आय घोषित हो और 31 मई तक खाता पंजीकृत हो तो आवेदन नहीं चाहिए; बाक़ी लोग नगरपालिका में आवेदन करेंगे। कॉल सेंटर: 0120-955-366। सिम्युलेटर जनवरी के मध्य तक आना है। यह कामगारों के लिए है, बेसिक इनकम नहीं।",
+            "es": "El pago está previsto a partir del otoño de 2027. No hay que solicitarlo si los ingresos se declaran hasta el 15 de marzo y la cuenta se registra hasta el 31 de mayo; los demás lo piden en su municipio. Teléfono: 0120-955-366. Habrá un simulador hacia mediados de enero. Es para quienes trabajan, no una renta básica.",
+            "de": "Gezahlt werden soll ab Herbst 2027. Kein Antrag ist nötig, wenn das Einkommen bis 15. März erklärt und das Konto bis 31. Mai registriert ist; alle anderen wenden sich an ihre Gemeinde. Callcenter: 0120-955-366. Ein Rechner soll etwa Mitte Januar kommen. Die Zahlung gilt Erwerbstätigen und ist kein Grundeinkommen.",
+            "ar": "الصرف مقرر في خريف 2027 أو بعده. لا حاجة إلى طلب إذا صُرّح بالدخل حتى 15 مارس وسُجّل الحساب حتى 31 مايو، وغيرهم يقدّمون الطلب إلى بلديتهم. مركز الاتصال: ⁦0120-955-366⁩. ويُنتظر محاكٍ في منتصف يناير تقريبًا. الدفعة للعاملين وليست دخلًا أساسيًا."
+          }
+        }
+      ]
+    },
+    {
       "updated": "2026-12-28",
       "items": [
         {
@@ -4358,13 +4549,13 @@ module.exports = {
             "ar": "منتدى في سيول حول «المجتمع الأساسي» يناقش الدخل الأساسي الريفي وأرباح الذكاء الاصطناعي والخدمات الأساسية"
           },
           "summary": {
-            "en": "The 2026 Basic Society International Forum took place on 14 December at the Korea Press Center in Seoul, organized by the Presidential Committee on Basic Society and two advisory bodies. Speakers including Guy Standing looked at the first year of rural basic income, shared-wealth dividends from AI and universal basic services. No new payments were announced.",
-            "ja": "12月14日、ソウルで「基本社会」国際フォーラムが開かれ、大統領直属の基本社会委員会などが主催しました。スタンディング氏らが農漁村の基本所得の初年度やAI利益の分配を論じました。新しい給付の発表はありません。",
-            "zh": "12月14日，“基本社会”国际论坛在首尔韩国新闻中心举行。盖伊·斯坦丁等发言者探讨了农渔村基本收入的第一年、AI带来的共享财富红利和全民基本服务。委员会表示将参考讨论内容制定政策。会上没有公布新的发放或金额。",
-            "hi": "14 दिसंबर को सियोल के कोरिया प्रेस सेंटर में “बेसिक सोसाइटी” अंतरराष्ट्रीय फ़ोरम हुआ, जिसे राष्ट्रपति की बेसिक सोसाइटी समिति और दो सलाहकार निकायों ने आयोजित किया। गाय स्टैंडिंग समेत वक्ताओं ने ग्रामीण बेसिक इनकम के पहले साल, AI से मिले साझा धन के लाभांश और सार्वभौमिक बुनियादी सेवाओं पर बात की। समिति इन सुझावों को नीति बनाने में इस्तेमाल करेगी। नए भुगतान या आँकड़ों की घोषणा नहीं हुई।",
-            "es": "El Foro Internacional de la Sociedad Básica 2026 se celebró el 14 de diciembre en el Korea Press Center de Seúl, organizado por el Comité Presidencial de Sociedad Básica y dos órganos asesores. Guy Standing y otros ponentes trataron el primer año de la renta básica rural, los dividendos de riqueza compartida de la IA y los servicios básicos universales. El comité dice que usará las aportaciones para su política. No se anunciaron nuevos pagos ni cifras.",
-            "de": "Das internationale Forum zur Basisgesellschaft 2026 fand am 14. Dezember im Korea Press Center in Seoul statt, veranstaltet vom Präsidialausschuss für die Basisgesellschaft und zwei Beratungsgremien. Guy Standing und andere sprachen über das erste Jahr des ländlichen Grundeinkommens, Dividenden aus KI-Gewinnen und universelle Basisdienste. Der Ausschuss will die Beiträge für seine Politik nutzen. Neue Zahlungen oder Zahlen wurden nicht genannt.",
-            "ar": "عُقد المنتدى الدولي «المجتمع الأساسي» 2026 في 14 ديسمبر في مركز الصحافة الكوري بسيول، بتنظيم اللجنة الرئاسية للمجتمع الأساسي وهيئتين استشاريتين. ناقش متحدثون، منهم ⁦Guy Standing⁩، السنة الأولى من الدخل الأساسي الريفي وأرباح الثروة المشتركة من الذكاء الاصطناعي والخدمات الأساسية الشاملة. وتقول اللجنة إنها ستستفيد من المداخلات في سياستها. ولم تُعلن مدفوعات أو أرقام جديدة."
+            "en": "The Basic Society International Forum was held in Seoul on 14 December, co-hosted by the Presidential Committee on Basic Society and two other public bodies. Speakers including Guy Standing looked at the first year of rural basic income, shared-wealth dividends from AI and universal basic services. The reports mention no new payments.",
+            "ja": "12月14日、ソウルで「基本社会」国際フォーラムが開かれ、大統領直属の基本社会委員会などが主催しました。スタンディング氏らが農漁村の基本所得の初年度やAI利益の分配を論じました。報道に新しい給付の話は出ていません。",
+            "zh": "12月14日，“基本社会”国际论坛在首尔韩国新闻中心举行。盖伊·斯坦丁等发言者探讨了农渔村基本收入的第一年、AI带来的共享财富红利和全民基本服务。委员会表示将参考讨论内容制定政策。报道中没有提到新的发放。",
+            "hi": "14 दिसंबर को सियोल के कोरिया प्रेस सेंटर में “बेसिक सोसाइटी” अंतरराष्ट्रीय फ़ोरम हुआ, जिसे राष्ट्रपति की बेसिक सोसाइटी समिति, एक सरकारी शोध परिषद और संसद अध्यक्ष की सलाहकार समिति ने मिलकर आयोजित किया। गाय स्टैंडिंग समेत वक्ताओं ने ग्रामीण बेसिक इनकम के पहले साल, AI से मिले साझा धन के लाभांश और सार्वभौमिक बुनियादी सेवाओं पर बात की। समिति इन सुझावों को नीति बनाने में इस्तेमाल करेगी। ख़बरों में नए भुगतान का ज़िक्र नहीं है।",
+            "es": "El Foro Internacional de la Sociedad Básica 2026 se celebró el 14 de diciembre en el Korea Press Center de Seúl, organizado por el Comité Presidencial de Sociedad Básica, un consejo estatal de investigación y un comité asesor de la Asamblea Nacional. Guy Standing y otros ponentes trataron el primer año de la renta básica rural, los dividendos de riqueza compartida de la IA y los servicios básicos universales. El comité dice que usará las aportaciones para su política. Las noticias no mencionan nuevos pagos.",
+            "de": "Das internationale Forum zur Basisgesellschaft 2026 fand am 14. Dezember im Korea Press Center in Seoul statt, veranstaltet vom Präsidialausschuss für die Basisgesellschaft, einem staatlichen Forschungsrat und einem Beratungsausschuss der Nationalversammlung. Guy Standing und andere sprachen über das erste Jahr des ländlichen Grundeinkommens, Dividenden aus KI-Gewinnen und universelle Basisdienste. Der Ausschuss will die Beiträge für seine Politik nutzen. Die Berichte erwähnen keine neuen Zahlungen.",
+            "ar": "عُقد المنتدى الدولي «المجتمع الأساسي» 2026 في 14 ديسمبر في مركز الصحافة الكوري بسيول، بتنظيم اللجنة الرئاسية للمجتمع الأساسي ومجلس بحوث حكومي ولجنة استشارية لرئيس البرلمان. ناقش متحدثون، منهم ⁦Guy Standing⁩، السنة الأولى من الدخل الأساسي الريفي وأرباح الثروة المشتركة من الذكاء الاصطناعي والخدمات الأساسية الشاملة. وتقول اللجنة إنها ستستفيد من المداخلات في سياستها. ولا تذكر التقارير مدفوعات جديدة."
           }
         },
         {
@@ -4397,7 +4588,7 @@ module.exports = {
           "summary": {
             "en": "Food bank leaders, among them Feed Nova Scotia, joined the “Put Food Banks Out Of Business” campaign, which asks all levels of government for a liveable guaranteed income floor. The Halifax Examiner reported it on 10 December. It is a campaign demand, not a government decision.",
             "ja": "フードバンクの代表者たち（フィード・ノバスコシアなど）が、あらゆるレベルの政府に生活できる水準の保障所得を求める「フードバンクを不要に」キャンペーンに加わりました。12月10日付の報道で、政府の決定ではなく団体の要求です。",
-            "zh": "包括新斯科舍饲料站（Feed Nova Scotia）在内的食物银行负责人加入“让食物银行无需存在”倡议，要求各级政府设立可维持生活的保障收入底线。哈利法克斯审查者报于12月10日报道。倡议还希望到2030年消除严重粮食不安全。这是倡议团体的诉求，并非政府决定，并提到S-206和C-253号法案。",
+            "zh": "包括 Feed Nova Scotia 在内的食物银行负责人加入“让食物银行无需存在”倡议，要求各级政府设立可维持生活的保障收入底线。Halifax Examiner 于12月10日报道。倡议还希望到2030年消除严重粮食不安全。这是倡议团体的诉求，并非政府决定，并提到S-206和C-253号法案。",
             "hi": "Feed Nova Scotia समेत फ़ूड बैंक प्रमुख “Put Food Banks Out Of Business” अभियान से जुड़े हैं, जो सरकार के हर स्तर से जीने लायक गारंटीशुदा आय का न्यूनतम स्तर माँगता है। Halifax Examiner ने 10 दिसंबर को यह ख़बर दी। अभियान 2030 तक गंभीर खाद्य असुरक्षा ख़त्म करने की भी माँग करता है। यह अभियान की माँग है, सरकारी फ़ैसला नहीं; इसमें विधेयक S-206 और C-253 का ज़िक्र है।",
             "es": "Responsables de bancos de alimentos, entre ellos Feed Nova Scotia, se sumaron a la campaña «Put Food Banks Out Of Business», que pide a todos los niveles de gobierno un piso de ingresos garantizado suficiente para vivir. Lo publicó el Halifax Examiner el 10 de diciembre. También piden acabar con la inseguridad alimentaria grave para 2030. Es una demanda de campaña, no una decisión del gobierno; menciona los proyectos S-206 y C-253.",
             "de": "Leiter von Tafeln und Food Banks, darunter Feed Nova Scotia, schlossen sich der Kampagne „Put Food Banks Out Of Business“ an, die von allen Regierungsebenen eine existenzsichernde Einkommensuntergrenze fordert. Der Halifax Examiner berichtete am 10. Dezember. Bis 2030 soll zudem schwere Ernährungsunsicherheit enden. Das ist eine Forderung der Kampagne, kein Regierungsbeschluss; sie verweist auf die Gesetzentwürfe S-206 und C-253.",
@@ -4434,13 +4625,13 @@ module.exports = {
             "ar": "⁦UBI4ALL⁩ تحدد 27 ديسمبر موعدًا لسحبها الحادي عشر على دخل أساسي"
           },
           "summary": {
-            "en": "The draw was scheduled for 14:00 UTC, live on YouTube. The prize is €9,600 in cash without conditions, paid over one to five years depending on the winner’s country. Entry is free from age 16. The money comes from donations. As of 28 December we had not found a result on the official site.",
-            "ja": "抽選は日本時間の午後11時から、YouTubeで生中継の予定でした。賞金は条件のない現金9,600ユーロで、当選者の国によって1〜5年に分けて払われます。16歳以上なら無料で参加でき、お金は寄付です。12月28日の時点で、結果は公式サイトで確認できていません。",
-            "zh": "抽奖原定于协调世界时14:00在YouTube直播。奖金为9600欧元无条件现金，按中奖者所在国家分1至5年发放。年满16岁可免费参加，资金来自捐款。截至12月28日，我们在官网上还没有看到结果。",
-            "hi": "ड्रॉ 14:00 UTC पर YouTube पर लाइव होना तय था। इनाम बिना शर्त €9,600 नकद है, जो विजेता के देश के हिसाब से एक से पाँच साल में मिलता है। 16 साल से ऊपर कोई भी मुफ़्त में भाग ले सकता है; पैसा दान से आता है। 28 दिसंबर तक आधिकारिक साइट पर हमें नतीजा नहीं मिला।",
-            "es": "El sorteo estaba previsto para las 14:00 UTC, en directo por YouTube. El premio son 9.600 € en efectivo sin condiciones, pagados en uno a cinco años según el país. Se participa gratis desde los 16 años y el dinero viene de donaciones. A 28 de diciembre no habíamos encontrado el resultado en la web oficial.",
-            "de": "Die Ziehung war für 14:00 UTC angesetzt, live auf YouTube. Der Preis sind 9.600 € in bar ohne Bedingungen, je nach Land über ein bis fünf Jahre ausgezahlt. Teilnehmen kann man kostenlos ab 16, das Geld stammt aus Spenden. Bis zum 28. Dezember fanden wir auf der offiziellen Seite kein Ergebnis.",
-            "ar": "كان السحب مقررًا الساعة 14:00 بالتوقيت العالمي مباشرة على ⁦YouTube⁩. الجائزة ⁦€9,600⁩ نقدًا دون شروط، تُدفع على سنة إلى خمس سنوات بحسب بلد الفائز. المشاركة مجانية من عمر 16 عامًا والمال من التبرعات. وحتى 28 ديسمبر لم نجد النتيجة على الموقع الرسمي."
+            "en": "The draw was scheduled for 14:00 UTC, live on YouTube. The prize is €9,600 in cash without conditions, paid over one to five years depending on the winner’s country. Entry is free from age 16. The money comes from donations. As of 2 January the official site was collecting for the 12th raffle; we had not found the 11th result there.",
+            "ja": "抽選は日本時間の午後11時から、YouTubeで生中継の予定でした。賞金は条件のない現金9,600ユーロで、当選者の国によって1〜5年に分けて払われます。16歳以上なら無料で参加でき、お金は寄付です。1月2日の時点で公式サイトは第12回に向けて寄付を集めており、第11回の結果は確認できていません。",
+            "zh": "抽奖原定于协调世界时14:00在YouTube直播。奖金为9600欧元无条件现金，按中奖者所在国家分1至5年发放。年满16岁可免费参加，资金来自捐款。截至1月2日，官网已在为第12次抽奖募款，我们还没有看到第11次的结果。",
+            "hi": "ड्रॉ 14:00 UTC पर YouTube पर लाइव होना तय था। इनाम बिना शर्त €9,600 नकद है, जो विजेता के देश के हिसाब से एक से पाँच साल में मिलता है। 16 साल से ऊपर कोई भी मुफ़्त में भाग ले सकता है; पैसा दान से आता है। 2 जनवरी तक आधिकारिक साइट 12वें ड्रॉ के लिए दान जुटा रही थी; 11वें का नतीजा हमें वहाँ नहीं मिला।",
+            "es": "El sorteo estaba previsto para las 14:00 UTC, en directo por YouTube. El premio son 9.600 € en efectivo sin condiciones, pagados en uno a cinco años según el país. Se participa gratis desde los 16 años y el dinero viene de donaciones. A 2 de enero la web oficial ya reunía fondos para el 12.º sorteo; no habíamos encontrado en ella el resultado del 11.º.",
+            "de": "Die Ziehung war für 14:00 UTC angesetzt, live auf YouTube. Der Preis sind 9.600 € in bar ohne Bedingungen, je nach Land über ein bis fünf Jahre ausgezahlt. Teilnehmen kann man kostenlos ab 16, das Geld stammt aus Spenden. Am 2. Januar sammelte die offizielle Seite bereits für die 12. Verlosung; ein Ergebnis der 11. fanden wir dort nicht.",
+            "ar": "كان السحب مقررًا الساعة 14:00 بالتوقيت العالمي مباشرة على ⁦YouTube⁩. الجائزة ⁦€9,600⁩ نقدًا دون شروط، تُدفع على سنة إلى خمس سنوات بحسب بلد الفائز. المشاركة مجانية من عمر 16 عامًا والمال من التبرعات. وفي 2 يناير كان الموقع الرسمي يجمع التبرعات للسحب الثاني عشر، ولم نجد فيه نتيجة الحادي عشر."
           }
         },
         {
@@ -20995,6 +21186,73 @@ module.exports = {
       }
     },
     {
+      "id": "us-albuquerque-gbi",
+      "years": "2025–",
+      "type": "gov",
+      "name": "Albuquerque Guaranteed Basic Income",
+      "place": {
+        "en": "Albuquerque, New Mexico, USA",
+        "ja": "アメリカ・ニューメキシコ州アルバカーキ",
+        "zh": "美国新墨西哥州阿尔伯克基",
+        "hi": "अल्बुकर्की, न्यू मेक्सिको, अमेरिका",
+        "es": "Albuquerque, Nuevo México (EE. UU.)",
+        "de": "Albuquerque, New Mexico (USA)",
+        "ar": "ألباكركي، نيو مكسيكو، الولايات المتحدة"
+      },
+      "who": {
+        "en": "The City of Albuquerque (Office of Equity & Inclusion), about $1 million a year, mainly from cannabis tax",
+        "ja": "アルバカーキ市（公平・包摂局）。年間約100万ドルで、主な財源は大麻税",
+        "zh": "阿尔伯克基市政府（公平与包容办公室），每年约 100 万美元，主要来自大麻税",
+        "hi": "अल्बुकर्की शहर (समता और समावेशन कार्यालय); सालाना लगभग $10 लाख, मुख्य रूप से कैनबिस टैक्स से",
+        "es": "El Ayuntamiento de Albuquerque (Oficina de Equidad e Inclusión), cerca de 1 millón de dólares al año, sobre todo del impuesto al cannabis",
+        "de": "Die Stadt Albuquerque (Office of Equity & Inclusion), rund 1 Million Dollar im Jahr, vor allem aus der Cannabissteuer",
+        "ar": "مدينة ألباكركي (مكتب الإنصاف والشمول)، نحو مليون دولار سنويًا، أساسًا من ضريبة القنب"
+      },
+      "paid": {
+        "en": "$750 a month with no conditions, from April 2025, to 59 families with third graders at two elementary schools; 42 people aged 16–24 were added in December 2025 and 20 more in 2026. Funded year by year, with a stated goal of three years. The families were told payments would stop in May 2026; the council then set aside $1 million for the family group for fiscal 2027, but we have not confirmed whether their payments continued",
+        "ja": "2025年4月から、2つの小学校の3年生がいる59世帯に、条件なしで月750ドル。2025年12月に16〜24歳の42人、2026年にさらに20人を加えた。予算は1年ごとで、市は3年間を目標としている。59世帯には2026年5月で支給が終わると伝えられていた。その後、市議会は2027会計年度にこの世帯向けの100万ドルを計上したが、支給が続いたかは確認できていない",
+        "zh": "自 2025 年 4 月起，向两所小学三年级学生的 59 个家庭无条件每月发放 750 美元；2025 年 12 月增加 42 名 16 至 24 岁的年轻人，2026 年再增加 20 人。经费逐年批准，市政府的目标是持续三年。这些家庭曾被告知 2026 年 5 月停发；市议会随后在 2027 财年为这批家庭安排了 100 万美元，但发放是否继续，我们尚未确认",
+        "hi": "अप्रैल 2025 से दो प्राथमिक स्कूलों के तीसरी कक्षा के बच्चों वाले 59 परिवारों को बिना शर्त हर महीने $750; दिसंबर 2025 में 16–24 साल के 42 लोग और 2026 में 20 और जुड़े। पैसा साल-दर-साल मंज़ूर होता है, और शहर का लक्ष्य तीन साल है। परिवारों को बताया गया था कि भुगतान मई 2026 में रुक जाएगा; बाद में नगर परिषद ने वित्त वर्ष 2027 के लिए इन परिवारों के लिए $10 लाख रखे, पर भुगतान जारी रहा या नहीं, इसकी हम पुष्टि नहीं कर पाए",
+        "es": "750 $ al mes sin condiciones, desde abril de 2025, para 59 familias con niños de tercer curso en dos escuelas primarias; en diciembre de 2025 se sumaron 42 jóvenes de 16 a 24 años y en 2026 otros 20. Se financia año a año, con el objetivo declarado de llegar a tres. A las familias se les dijo que los pagos acabarían en mayo de 2026; después el concejo reservó 1 millón de dólares para ese grupo en el año fiscal 2027, pero no hemos confirmado si los pagos continuaron",
+        "de": "750 $ im Monat ohne Bedingungen, ab April 2025, an 59 Familien mit Drittklässlern an zwei Grundschulen; im Dezember 2025 kamen 42 Personen von 16 bis 24 Jahren hinzu, 2026 weitere 20. Die Mittel werden Jahr für Jahr bewilligt, erklärtes Ziel sind drei Jahre. Den Familien war gesagt worden, die Zahlungen endeten im Mai 2026; danach stellte der Stadtrat für sie 1 Million Dollar für das Haushaltsjahr 2027 bereit. Ob weitergezahlt wurde, konnten wir nicht bestätigen",
+        "ar": "⁦$750⁩ شهريًا بلا شروط، بدءًا من أبريل 2025، لـ59 أسرة لديها أطفال في الصف الثالث في مدرستين ابتدائيتين؛ وأُضيف 42 شابًا أعمارهم 16–24 عامًا في ديسمبر 2025، ثم 20 آخرون في 2026. التمويل يُقر سنة بسنة والهدف المعلن ثلاث سنوات. وكانت الأسر قد أُبلغت بأن الدفعات ستتوقف في مايو 2026، ثم خصص مجلس المدينة مليون دولار لهذه الأسر في السنة المالية 2027، لكننا لم نتأكد مما إذا كانت الدفعات قد استمرت"
+      },
+      "result": {
+        "en": "In the city’s own surveys (50 of 59 families answered both, no control group mentioned), borrowing from family or friends for a $500 emergency fell from 58% to 12% and use of savings rose from 0% to 20%, but use of payday loans rose from 6% to 22%. Financial well-being improved for 22 families and declined for 22, and 66% still had some food insecurity",
+        "ja": "市が自ら行った調査（59世帯のうち50世帯が2回とも回答。対照群の記載なし）では、500ドルの急な出費で家族や友人に借りる世帯が58%から12%に減り、貯蓄を使う世帯が0%から20%に増えた。一方、給料日ローンを使う世帯は6%から22%に増えた。家計の状態の点数は22世帯で良くなり、22世帯で悪くなった。66%には食料の不安が残っていた",
+        "zh": "据市政府自己的调查（59 个家庭中有 50 个两次都作答，未提及对照组），遇到 500 美元急用时向亲友借钱的比例从 58% 降到 12%，动用储蓄的比例从 0% 升到 20%，但使用发薪日贷款的比例从 6% 升到 22%。财务状况评分有 22 个家庭改善、22 个家庭变差，66% 仍有某种程度的食物不安全",
+        "hi": "शहर के अपने सर्वे में (59 में से 50 परिवारों ने दोनों बार जवाब दिया; नियंत्रण समूह का ज़िक्र नहीं) $500 की आपात ज़रूरत पर परिवार या दोस्तों से उधार लेना 58% से घटकर 12% हुआ और बचत का इस्तेमाल 0% से बढ़कर 20%, पर पेडे लोन का इस्तेमाल 6% से बढ़कर 22% हो गया। आर्थिक स्थिति 22 परिवारों में सुधरी और 22 में बिगड़ी; 66% को अब भी कुछ हद तक भोजन की असुरक्षा थी",
+        "es": "Según las encuestas de la propia ciudad (50 de 59 familias respondieron a las dos; no se menciona grupo de control), pedir prestado a familiares o amigos ante una urgencia de 500 $ bajó del 58 % al 12 % y usar ahorros subió del 0 % al 20 %, pero recurrir a préstamos de día de pago subió del 6 % al 22 %. El bienestar financiero mejoró en 22 familias y empeoró en 22, y el 66 % seguía con cierta inseguridad alimentaria",
+        "de": "In Befragungen der Stadt selbst (50 von 59 Familien antworteten beide Male, keine Kontrollgruppe erwähnt) sank der Anteil, der sich für einen Notfall von 500 $ bei Familie oder Freunden Geld leiht, von 58 % auf 12 %, und der Griff zu Ersparnissen stieg von 0 % auf 20 %; die Nutzung von Kurzzeitkrediten (Payday Loans) stieg aber von 6 % auf 22 %. Die finanzielle Lage verbesserte sich bei 22 Familien und verschlechterte sich bei 22, und 66 % hatten weiterhin eine gewisse Ernährungsunsicherheit",
+        "ar": "في استطلاعات المدينة نفسها (أجابت 50 أسرة من 59 في المرتين، دون ذكر مجموعة ضابطة) انخفض الاقتراض من الأهل أو الأصدقاء لمواجهة طارئ بقيمة ⁦$500⁩ من 58% إلى 12% وارتفع استخدام المدخرات من 0% إلى 20%، لكن استخدام قروض يوم الراتب ارتفع من 6% إلى 22%. وتحسّن الوضع المالي لدى 22 أسرة وتراجع لدى 22، وظل 66% يعانون قدرًا من انعدام الأمن الغذائي"
+      },
+      "source": "https://www.cabq.gov/office-of-equity-inclusion/about-office-of-equity-inclusion/office-of-financial-empowerment-1/test",
+      "source2": "https://www.yahoo.com/news/us/articles/one-city-albuquerque-touts-positive-030100485.html",
+      "source3": "https://www.cabq.gov/council/documents/amendments-for-posting-on-council-page/r-17-amendments-cc-5-18-26.pdf",
+      "us": {
+        "city": "Albuquerque",
+        "state": "NM",
+        "start": "2025-04",
+        "end": null,
+        "status": "unknown",
+        "monthly": 750,
+        "months": 36,
+        "recipients": 59,
+        "unit": "households",
+        "funders": [
+          "public"
+        ],
+        "control": null,
+        "elig": "First group: families with third graders at two elementary schools. Later groups: people aged 16 to 24 (42 from December 2025, 20 more in 2026). 36 months is the city’s goal; funding is decided year by year",
+        "eval": {
+          "by": "City of Albuquerque, Office of Equity & Inclusion",
+          "year": 2026,
+          "type": "program report",
+          "url": "https://www.cabq.gov/office-of-equity-inclusion/about-office-of-equity-inclusion/office-of-financial-empowerment-1/test"
+        }
+      }
+    },
+    {
       "id": "us-indianapolis-indyeast",
       "years": "2025–",
       "type": "ngo",
@@ -21067,13 +21325,13 @@ module.exports = {
         "ar": "17 مقاطعة ريفية يتناقص سكانها في كوريا الجنوبية (10 في البداية، وأُضيفت 7 في يونيو 2026)، و36 اعتبارًا من 2027 بإضافة 19"
       },
       "who": {
-        "ja": "韓国の農林畜産食品部と道・郡。2026年の費用は国が40%、道が30%、郡が30%を負担。2027年は国の負担を50%に引き上げ（道25%、郡25%）、国費は1兆1,658億ウォン。34郡の応募から19郡を選び、2026年12月3日に発表。申請は2027年1月から",
-        "en": "South Korea’s Ministry of Agriculture, Food and Rural Affairs (MAFRA) with provincial and county governments; in 2026 the central government pays 40%, provinces 30% and counties 30%; in 2027 the central share rises to 50% (provinces 25%, counties 25%), with 1.17 trillion won of central funds; 19 of 34 applicant counties were chosen on 3 December 2026 and take applications from January 2027",
-        "zh": "韩国农林畜产食品部与道、郡政府；2026 年费用由中央政府承担 40%，道承担 30%，郡承担 30%；2027 年中央负担提高到 50%（道 25%，郡 25%），中央财政为 1.1658 万亿韩元；2026 年 12 月 3 日从 34 个申请郡中选出 19 个，2027 年 1 月起受理申请",
-        "hi": "दक्षिण कोरिया का कृषि, खाद्य और ग्रामीण मामलों का मंत्रालय (MAFRA), प्रांतीय और काउंटी सरकारों के साथ; 2026 में ख़र्च का 40% केंद्र सरकार, 30% प्रांत और 30% काउंटी देते हैं; 2027 में केंद्र का हिस्सा बढ़कर 50% होगा (प्रांत 25%, काउंटी 25%) और केंद्रीय निधि 1.17 ट्रिलियन वॉन होगी; 3 दिसंबर 2026 को 34 आवेदक काउंटियों में से 19 चुनी गईं, जहाँ जनवरी 2027 से आवेदन लिए जाएँगे",
-        "es": "Ministerio de Agricultura, Alimentación y Asuntos Rurales de Corea del Sur (MAFRA), con las provincias y los condados; en 2026 el gobierno central paga el 40 %, las provincias el 30 % y los condados el 30 %; en 2027 la parte central sube al 50 % (provincias 25 %, condados 25 %), con 1,17 billones de wones de fondos centrales; el 3 de diciembre de 2026 se eligieron 19 de los 34 condados candidatos, que admiten solicitudes desde enero de 2027",
-        "de": "Südkoreas Ministerium für Landwirtschaft, Ernährung und ländliche Angelegenheiten (MAFRA) mit Provinzen und Landkreisen; 2026 zahlt der Zentralstaat 40 %, die Provinzen 30 % und die Landkreise 30 %; 2027 steigt der Anteil des Zentralstaats auf 50 % (Provinzen 25 %, Landkreise 25 %) bei 1,17 Billionen Won Zentralmitteln; am 3. Dezember 2026 wurden 19 von 34 Bewerbern ausgewählt, Anträge sind dort ab Januar 2027 möglich",
-        "ar": "وزارة الزراعة والغذاء والشؤون الريفية في كوريا الجنوبية (⁦MAFRA⁩) مع حكومات المقاطعات والأقاليم؛ في 2026 تدفع الحكومة المركزية 40% والأقاليم 30% والمقاطعات 30%، وفي 2027 ترتفع حصة الحكومة المركزية إلى 50% (الأقاليم 25% والمقاطعات 25%) بأموال مركزية قدرها ⁦1.17⁩ تريليون وون؛ واختيرت 19 مقاطعة من 34 متقدمة في 3 ديسمبر 2026، وتبدأ فيها الطلبات في يناير 2027"
+        "ja": "韓国の農林畜産食品部と道・郡。2026年の費用は国が40%、道が30%、郡が30%を負担。2027年は国の負担を50%に引き上げ（道25%、郡25%）、国費は1兆1,658億ウォン。34郡の応募から19郡を選び、2026年12月3日に発表。申請は2027年1月から（槐山郡は1月6日、高興郡は1月11日、永同郡は1月18日に開始と発表）",
+        "en": "South Korea’s Ministry of Agriculture, Food and Rural Affairs (MAFRA) with provincial and county governments; in 2026 the central government pays 40%, provinces 30% and counties 30%; in 2027 the central share rises to 50% (provinces 25%, counties 25%), with 1.17 trillion won of central funds; 19 of 34 applicant counties were chosen on 3 December 2026 and take applications from January 2027 (announced start dates include Goesan on 6 January, Goheung on 11 January and Yeongdong on 18 January)",
+        "zh": "韩国农林畜产食品部与道、郡政府；2026 年费用由中央政府承担 40%，道承担 30%，郡承担 30%；2027 年中央负担提高到 50%（道 25%，郡 25%），中央财政为 1.1658 万亿韩元；2026 年 12 月 3 日从 34 个申请郡中选出 19 个，2027 年 1 月起受理申请（已公布的开始日期：槐山郡 1 月 6 日、高兴郡 1 月 11 日、永同郡 1 月 18 日）",
+        "hi": "दक्षिण कोरिया का कृषि, खाद्य और ग्रामीण मामलों का मंत्रालय (MAFRA), प्रांतीय और काउंटी सरकारों के साथ; 2026 में ख़र्च का 40% केंद्र सरकार, 30% प्रांत और 30% काउंटी देते हैं; 2027 में केंद्र का हिस्सा बढ़कर 50% होगा (प्रांत 25%, काउंटी 25%) और केंद्रीय निधि 1.17 ट्रिलियन वॉन होगी; 3 दिसंबर 2026 को 34 आवेदक काउंटियों में से 19 चुनी गईं, जहाँ जनवरी 2027 से आवेदन लिए जाएँगे (घोषित तारीख़ें: ग्वेसान 6 जनवरी, गोहुंग 11 जनवरी, योंगदोंग 18 जनवरी)",
+        "es": "Ministerio de Agricultura, Alimentación y Asuntos Rurales de Corea del Sur (MAFRA), con las provincias y los condados; en 2026 el gobierno central paga el 40 %, las provincias el 30 % y los condados el 30 %; en 2027 la parte central sube al 50 % (provincias 25 %, condados 25 %), con 1,17 billones de wones de fondos centrales; el 3 de diciembre de 2026 se eligieron 19 de los 34 condados candidatos, que admiten solicitudes desde enero de 2027 (fechas anunciadas: Goesan el 6 de enero, Goheung el 11 y Yeongdong el 18)",
+        "de": "Südkoreas Ministerium für Landwirtschaft, Ernährung und ländliche Angelegenheiten (MAFRA) mit Provinzen und Landkreisen; 2026 zahlt der Zentralstaat 40 %, die Provinzen 30 % und die Landkreise 30 %; 2027 steigt der Anteil des Zentralstaats auf 50 % (Provinzen 25 %, Landkreise 25 %) bei 1,17 Billionen Won Zentralmitteln; am 3. Dezember 2026 wurden 19 von 34 Bewerbern ausgewählt, Anträge sind dort ab Januar 2027 möglich (angekündigte Starttermine: Goesan 6. Januar, Goheung 11. Januar, Yeongdong 18. Januar)",
+        "ar": "وزارة الزراعة والغذاء والشؤون الريفية في كوريا الجنوبية (⁦MAFRA⁩) مع حكومات المقاطعات والأقاليم؛ في 2026 تدفع الحكومة المركزية 40% والأقاليم 30% والمقاطعات 30%، وفي 2027 ترتفع حصة الحكومة المركزية إلى 50% (الأقاليم 25% والمقاطعات 25%) بأموال مركزية قدرها ⁦1.17⁩ تريليون وون؛ واختيرت 19 مقاطعة من 34 متقدمة في 3 ديسمبر 2026، وتبدأ فيها الطلبات في يناير 2027 (من المواعيد المعلنة: غويسان 6 يناير، وغوهونغ 11 يناير، ويونغدونغ 18 يناير)"
       },
       "paid": {
         "ja": "郡に住民登録して30日以上住む韓国国民全員に、所得の審査も就労要件もなく、1人月15万ウォン（約100ドル）を、その地域でだけ使える地域商品券（カード型かモバイル型）で2年間（2026〜2027年）。2025年10月に7郡を選び、12月に3郡を追加。この10郡は2026年2月26〜27日に初回を支給し、2026年6月11日に追加された7郡は8月から。新しく転入した人は、90日の実居住の確認後に3か月分をさかのぼって受け取る。宝城郡は独自財源で5万ウォンを上乗せして月20万ウォン、報恩郡は1万ウォンを上乗せ。2027年に加わる郡では、咸平・珍島・槐山・奉化が5万ウォン、長興・莞島・丹陽が2万ウォン、永同・舒川・高敞・山清が1万ウォンを上乗せする計画。支給は毎月末",
@@ -24946,6 +25204,7 @@ module.exports = {
     {
       "id": "ireland-basic-income-arts-lottery",
       "date": "2026-11-26",
+      "updated": "2027-01-02",
       "related": [
         "traditional-crafts-basic-income",
         "finland-basic-income-experiment",
@@ -25004,6 +25263,10 @@ module.exports = {
           [
             "p",
             "募集は2026年4月15日から5月12日までで、応募は10,030件でした。監査法人EYの立ち会いのもと、すべての応募に乱数を割り当て、その順に並べました。資格の確認はこの名簿の上から進めます。上のほうの応募が資格を満たさなかったり、辞退したりすれば、次の応募を確認します。全員を確認するわけではないので、10,030人のうち何人が資格を満たすのか、文化省は公表していません。[5][8]"
+          ],
+          [
+            "p",
+            "どんな人が応募したのかも分かってきました。The Journalが2027年1月1日に報じた集計では、分野別で最も多いのは視覚芸術の3,210件（32%）、次が音楽の2,723件（27.1%）です。プロとして活動する人の枠が9,427件、最近の卒業生の枠が608件でした。女性は50.4%、男性は45.4%で、ダブリンの市と県で全体の37.9%を占めます。これは応募した人の内訳で、受け取る人の内訳ではありません。[16] この集計の総数は10,035件で、上の10,030件より5件多くなっています。EYの報告書は、名簿の10,035行のうち5行は仮の行だったと説明しているので、差はそのためと考えられます。[5]"
           ],
           [
             "p",
@@ -25105,6 +25368,10 @@ module.exports = {
           ],
           [
             "p",
+            "We now also know who applied. Figures reported by The Journal on 1 January 2027 show that visual arts had the most applications, 3,210 (32%), followed by music with 2,723 (27.1%). The stream for professionals had 9,427 and the one for recent graduates 608. Women made up 50.4% and men 45.4%, and Dublin city and county together 37.9%. These figures describe the applicants, not the people who will be paid.[16] They add up to 10,035, five more than the 10,030 above. EY’s report says the list had 10,035 records and that five of them were placeholders, which would explain the gap.[5]"
+          ],
+          [
+            "p",
             "The department began writing to 780 applicants on 15 October. By 29 October, 743 had accepted. On 3 November the minister answered 32 Dáil questions about the scheme in a single reply, saying the remaining recipients would be told “in the coming weeks” and that the first tranche would be paid before the end of the year.[6] By 6 November, 442 applicants had been told they were ineligible.[7] A press release said a further 450 would be notified on 12 November and another tranche before Christmas;[1] in the Dáil on 17 November the minister gave the figure for 12 November as 467, or 1,247 in all, with 862 acceptances and eight refusals by 13 November. That leaves 753 of the 2,000 places to fill. By 12 November there had been 154 appeals, and the original decision was upheld in 150. Appeals are only about whether the process was followed. Applicants whose place on the list is never reached will be told only when all 2,000 places are final, which the minister expects in early 2027. Recipients first paid in 2026 are paid back to September 2026; those first paid in 2027 are paid from or back to January 2027.[8]"
           ],
           [
@@ -25200,6 +25467,10 @@ module.exports = {
           [
             "p",
             "申请期为2026年4月15日至5月12日，共收到10,030份申请。在审计公司EY的监督下，每份申请都被赋予一个随机编号，名单按编号排序。随后从名单顶端开始审查资格：如果靠前的申请不符合条件，或有人放弃，就审查名单上的下一份。文化部没有公布10,030名申请者中有多少人符合条件，因为它不会逐一审查所有人。[5][8]"
+          ],
+          [
+            "p",
+            "申请者的构成也已公布。The Journal于2027年1月1日报道的数据显示，视觉艺术的申请最多，有3,210份（32%），其次是音乐，有2,723份（27.1%）。专业人士类别有9,427份，应届毕业生类别有608份。女性占50.4%，男性占45.4%，都柏林市和都柏林郡合计占37.9%。这些数字描述的是申请者，而不是最终领取者。[16] 这份统计的总数是10,035，比上文的10,030多5份。EY的报告说明，名单共有10,035条记录，其中5条是占位记录，差额应该由此而来。[5]"
           ],
           [
             "p",
@@ -25301,6 +25572,10 @@ module.exports = {
           ],
           [
             "p",
+            "अब यह भी पता है कि आवेदन किसने किए। The Journal के 1 जनवरी 2027 को छपे आँकड़ों के अनुसार सबसे ज़्यादा आवेदन दृश्य कला से आए, 3,210 (32%), फिर संगीत से 2,723 (27.1%)। पेशेवरों की श्रेणी में 9,427 और हाल के स्नातकों की श्रेणी में 608 आवेदन थे। महिलाएँ 50.4% और पुरुष 45.4% थे, और डबलिन शहर और काउंटी मिलाकर 37.9%। ये आँकड़े आवेदकों के हैं, भुगतान पाने वालों के नहीं।[16] इनका कुल जोड़ 10,035 है, यानी ऊपर के 10,030 से पाँच ज़्यादा। EY की रिपोर्ट के अनुसार सूची में 10,035 रिकॉर्ड थे, जिनमें पाँच सिर्फ़ जगह भरने वाले थे; अंतर की वजह यही लगती है।[5]"
+          ],
+          [
+            "p",
             "विभाग ने 15 अक्टूबर से 780 आवेदकों को पत्र भेजने शुरू किए। 29 अक्टूबर तक 743 ने स्वीकार कर लिया था। 3 नवंबर को मंत्री ने योजना के बारे में Dáil के 32 प्रश्नों का एक ही उत्तर में जवाब दिया और कहा कि बाक़ी चुने गए लोगों को “आने वाले हफ़्तों में” बताया जाएगा और पहली किस्त साल ख़त्म होने से पहले दी जाएगी।[6] 6 नवंबर तक 442 आवेदकों को बताया जा चुका था कि वे अपात्र हैं।[7] एक प्रेस विज्ञप्ति में कहा गया कि 12 नवंबर को अन्य 450 लोगों को सूचित किया जाएगा और क्रिसमस से पहले एक और किस्त होगी;[1] 17 नवंबर को Dáil में मंत्री ने 12 नवंबर का आँकड़ा 467 बताया, यानी कुल 1,247, और 13 नवंबर तक 862 स्वीकृतियाँ और आठ इनकार। इससे 2,000 में से 753 जगहें भरनी बाक़ी रहती हैं। 12 नवंबर तक 154 अपीलें हुई थीं, और उनमें से 150 में मूल निर्णय बरक़रार रखा गया। अपीलें केवल इस बारे में होती हैं कि प्रक्रिया का पालन हुआ या नहीं। जिन आवेदकों की सूची में बारी कभी नहीं आती, उन्हें तभी बताया जाएगा जब सभी 2,000 जगहें अंतिम हो जाएँगी, जिसकी मंत्री को 2027 की शुरुआत में उम्मीद है। 2026 में पहली बार भुगतान पाने वालों को सितंबर 2026 से पिछली तारीख़ से भुगतान मिलता है; 2027 में पहली बार भुगतान पाने वालों को जनवरी 2027 से, या जनवरी 2027 से पिछली तारीख़ से, भुगतान मिलता है।[8]"
           ],
           [
@@ -25396,6 +25671,10 @@ module.exports = {
           [
             "p",
             "Las solicitudes se presentaron del 15 de abril al 12 de mayo de 2026, y se recibieron 10.030. Bajo la supervisión de la auditora EY, a cada solicitud se le asignó un número aleatorio y la lista se ordenó por ese número. Después se comprueban los requisitos empezando por arriba: si una solicitud cercana al principio no los cumple, o alguien renuncia, se comprueba la siguiente de la lista. El departamento no ha publicado cuántos de los 10.030 solicitantes cumplen los requisitos, porque no los comprueba todos.[5][8]"
+          ],
+          [
+            "p",
+            "Ahora también se sabe quién se presentó. Según los datos publicados por The Journal el 1 de enero de 2027, las artes visuales reunieron más solicitudes, 3.210 (32 %), seguidas de la música, con 2.723 (27,1 %). La vía para profesionales tuvo 9.427 y la de recién graduados, 608. Las mujeres eran el 50,4 % y los hombres el 45,4 %, y la ciudad y el condado de Dublín sumaban el 37,9 %. Son datos de quienes solicitaron la ayuda, no de quienes la cobrarán.[16] El total es 10.035, cinco más que las 10.030 de arriba. El informe de EY dice que la lista tenía 10.035 registros y que cinco eran provisionales, lo que explicaría la diferencia.[5]"
           ],
           [
             "p",
@@ -25497,6 +25776,10 @@ module.exports = {
           ],
           [
             "p",
+            "Inzwischen ist auch bekannt, wer sich beworben hat. Nach Zahlen, über die The Journal am 1. Januar 2027 berichtete, kamen die meisten Bewerbungen aus der bildenden Kunst, 3.210 (32 %), gefolgt von der Musik mit 2.723 (27,1 %). Auf den Zweig für Berufstätige entfielen 9.427, auf den für kürzliche Absolventen 608. Frauen stellten 50,4 %, Männer 45,4 %, Stadt und Grafschaft Dublin zusammen 37,9 %. Die Zahlen beschreiben die Bewerber, nicht die späteren Empfänger.[16] In der Summe sind es 10.035, fünf mehr als die oben genannten 10.030. Laut EY-Bericht hatte die Liste 10.035 Einträge, fünf davon waren Platzhalter; das dürfte die Differenz erklären.[5]"
+          ],
+          [
+            "p",
             "Das Ministerium begann am 15. Oktober, 780 Bewerber anzuschreiben. Bis zum 29. Oktober hatten 743 angenommen. Am 3. November beantwortete der Minister 32 Fragen im Dáil zum Programm in einer einzigen Antwort und sagte, die übrigen Empfänger würden „in den kommenden Wochen“ benachrichtigt und die erste Tranche werde vor Jahresende ausgezahlt.[6] Bis zum 6. November war 442 Bewerbern mitgeteilt worden, dass sie nicht berechtigt sind.[7] Eine Pressemitteilung kündigte an, weitere 450 würden am 12. November benachrichtigt und eine weitere Tranche folge vor Weihnachten;[1] im Dáil nannte der Minister am 17. November für den 12. November die Zahl 467, insgesamt also 1.247, mit 862 Zusagen und acht Absagen bis zum 13. November. Damit sind noch 753 der 2.000 Plätze zu besetzen. Bis zum 12. November hatte es 154 Einsprüche gegeben, und in 150 Fällen wurde die ursprüngliche Entscheidung bestätigt. Einsprüche betreffen nur die Frage, ob das Verfahren eingehalten wurde. Bewerber, deren Platz auf der Liste nie erreicht wird, erfahren dies erst, wenn alle 2.000 Plätze feststehen, was der Minister für Anfang 2027 erwartet. Empfänger, die erstmals 2026 Geld erhalten, werden rückwirkend ab September 2026 bezahlt; wer erstmals 2027 Geld erhält, ab Januar 2027 oder rückwirkend dazu.[8]"
           ],
           [
@@ -25592,6 +25875,10 @@ module.exports = {
           [
             "p",
             "فُتح باب التقديم من 15 أبريل إلى 12 مايو 2026، ووصل 10,030 طلبًا. وتحت إشراف شركة التدقيق ⁦EY⁩، أُعطي كل طلب رقمًا عشوائيًا ورُتّبت القائمة وفقه. ثم تُفحص الأهلية من أعلى القائمة: فإذا كان طلب قريب من القمة غير مؤهل، أو رفض صاحبه العرض، يُفحص الطلب التالي في القائمة. ولم تنشر الوزارة عدد المؤهلين من بين المتقدمين البالغ عددهم 10,030، لأنها لا تفحصهم جميعًا.[5][8]"
+          ],
+          [
+            "p",
+            "وأصبح معروفًا أيضًا من الذين تقدموا. فبحسب أرقام نشرها موقع ⁦The Journal⁩ في 1 يناير 2027، جاء أكبر عدد من الطلبات من الفنون البصرية، 3,210 (32%)، ثم الموسيقى، 2,723 (27.1%). وبلغت طلبات مسار المحترفين 9,427 ومسار الخريجين الجدد 608. وشكّلت النساء 50.4% والرجال 45.4%، ومدينة دبلن ومقاطعتها معًا 37.9%. وهذه الأرقام تصف المتقدمين لا من سيتلقون المال.[16] ومجموعها 10,035، أي أكثر بخمسة من الرقم 10,030 أعلاه. ويذكر تقرير ⁦EY⁩ أن القائمة ضمت 10,035 سجلًا، خمسة منها سجلات مؤقتة، ويبدو أن هذا هو سبب الفرق.[5]"
           ],
           [
             "p",
@@ -25736,6 +26023,11 @@ module.exports = {
           "n": 15,
           "label": "Department of Social Protection — Interaction of the Basic Income for the Arts pilot scheme with DSP payments (13 Apr 2022, updated 15 Apr 2025)",
           "url": "https://www.gov.ie/en/department-of-social-protection/publications/interaction-of-the-basic-income-for-the-arts-pilot-scheme-with-dsp-payments/"
+        },
+        {
+          "n": 16,
+          "label": "The Journal — data on the applicants for the Basic Income for the Arts (1 Jan 2027)",
+          "url": "https://www.thejournal.ie/data-applicants-basic-income-for-arts-7250866-Jan2027/"
         }
       ]
     },
@@ -28670,7 +28962,7 @@ module.exports = {
           ],
           [
             "p",
-            "Will people stop working? The evidence says not much. In OpenResearch’s study, $1,000 a month for three years led recipients to work about 1.3 hours a week less than the control group in the surveys; the paper’s latest version puts it at one to two hours.[19] In Finland’s 2017–2018 experiment, unemployed recipients worked about 6 days more in the second year than the control group, and felt better.[20] Ten studies, from the 1970s to 101 US pilots, show small cuts or none ({the overview|/essays/does-cash-make-people-stop-working/}). And in the world Lin describes, the worry is the reverse: not that people will stop working, but that there will be no work to stop."
+            "Will people stop working? The evidence says not much. In OpenResearch’s study, $1,000 a month for three years led recipients to work about 1.3 hours a week less than the control group in the surveys; the paper’s latest version puts it at one to two hours.[19] In Finland’s 2017–2018 experiment, unemployed recipients worked about 6 days more in the second year than the control group, and felt better.[20] Ten studies, from the 1970s to 102 US pilots, show small cuts or none ({the overview|/essays/does-cash-make-people-stop-working/}). And in the world Lin describes, the worry is the reverse: not that people will stop working, but that there will be no work to stop."
           ],
           [
             "p",
@@ -28784,7 +29076,7 @@ module.exports = {
           ],
           [
             "p",
-            "人々は働かなくなるのか。証拠が示すのは、それほどでもない、ということです。OpenResearchの研究では、月1,000ドルを3年間受け取った人は、調査上、対照群より週に約1.3時間働く時間が短くなりました。論文の最新版では1〜2時間としています。[19] フィンランドの2017–2018年の実験では、失業者の受給者は2年目に対照群より約6日多く働き、幸福感も高まりました。[20] 1970年代の実験から米国の101件のパイロットまで、10の研究が示すのは、わずかな減少か、減少なしです（{全体像|/essays/does-cash-make-people-stop-working/}）。そしてリン氏の描く世界では、心配は逆になります。人々が働くのをやめることではなく、やめるべき仕事そのものがなくなることです。"
+            "人々は働かなくなるのか。証拠が示すのは、それほどでもない、ということです。OpenResearchの研究では、月1,000ドルを3年間受け取った人は、調査上、対照群より週に約1.3時間働く時間が短くなりました。論文の最新版では1〜2時間としています。[19] フィンランドの2017–2018年の実験では、失業者の受給者は2年目に対照群より約6日多く働き、幸福感も高まりました。[20] 1970年代の実験から米国の102件のパイロットまで、10の研究が示すのは、わずかな減少か、減少なしです（{全体像|/essays/does-cash-make-people-stop-working/}）。そしてリン氏の描く世界では、心配は逆になります。人々が働くのをやめることではなく、やめるべき仕事そのものがなくなることです。"
           ],
           [
             "p",
@@ -28898,7 +29190,7 @@ module.exports = {
           ],
           [
             "p",
-            "人们会不会不再工作？证据表明影响不大。在OpenResearch的研究中，连续三年每月领取1,000美元的受助者，在调查中每周工作时间比对照组少约1.3小时；论文最新版本给出的数字是一到两小时。[19] 在芬兰2017–2018年的实验中，失业的受助者在第二年比对照组多工作了约6天，而且自我感觉更好。[20] 从1970年代的实验到美国101个试点，共十项研究显示，工作减少得很少，或者根本没有减少（{综述|/essays/does-cash-make-people-stop-working/}）。而在Lin描绘的世界里，担忧恰恰相反：不是人们会停止工作，而是根本没有工作可停。"
+            "人们会不会不再工作？证据表明影响不大。在OpenResearch的研究中，连续三年每月领取1,000美元的受助者，在调查中每周工作时间比对照组少约1.3小时；论文最新版本给出的数字是一到两小时。[19] 在芬兰2017–2018年的实验中，失业的受助者在第二年比对照组多工作了约6天，而且自我感觉更好。[20] 从1970年代的实验到美国102个试点，共十项研究显示，工作减少得很少，或者根本没有减少（{综述|/essays/does-cash-make-people-stop-working/}）。而在Lin描绘的世界里，担忧恰恰相反：不是人们会停止工作，而是根本没有工作可停。"
           ],
           [
             "p",
@@ -29012,7 +29304,7 @@ module.exports = {
           ],
           [
             "p",
-            "क्या लोग काम करना छोड़ देंगे? सबूत कहते हैं कि ज़्यादा नहीं। OpenResearch के अध्ययन में, तीन साल तक $1,000 प्रति माह पाने वालों ने सर्वे में नियंत्रण समूह की तुलना में हफ़्ते में लगभग 1.3 घंटे कम काम किया; शोधपत्र के नवीनतम संस्करण में यह एक से दो घंटे है।[19] फ़िनलैंड के 2017–2018 के प्रयोग में, बेरोज़गार लाभार्थियों ने दूसरे साल में नियंत्रण समूह से लगभग 6 दिन ज़्यादा काम किया, और बेहतर महसूस किया।[20] 1970 के दशक से लेकर अमेरिका के 101 पायलटों तक, दस अध्ययन छोटी कटौती या कोई कटौती नहीं दिखाते ({सारांश|/essays/does-cash-make-people-stop-working/})। और लिन जिस दुनिया का वर्णन करते हैं, उसमें चिंता उलटी है: यह नहीं कि लोग काम करना छोड़ देंगे, बल्कि यह कि छोड़ने के लिए काम ही नहीं बचेगा।"
+            "क्या लोग काम करना छोड़ देंगे? सबूत कहते हैं कि ज़्यादा नहीं। OpenResearch के अध्ययन में, तीन साल तक $1,000 प्रति माह पाने वालों ने सर्वे में नियंत्रण समूह की तुलना में हफ़्ते में लगभग 1.3 घंटे कम काम किया; शोधपत्र के नवीनतम संस्करण में यह एक से दो घंटे है।[19] फ़िनलैंड के 2017–2018 के प्रयोग में, बेरोज़गार लाभार्थियों ने दूसरे साल में नियंत्रण समूह से लगभग 6 दिन ज़्यादा काम किया, और बेहतर महसूस किया।[20] 1970 के दशक से लेकर अमेरिका के 102 पायलटों तक, दस अध्ययन छोटी कटौती या कोई कटौती नहीं दिखाते ({सारांश|/essays/does-cash-make-people-stop-working/})। और लिन जिस दुनिया का वर्णन करते हैं, उसमें चिंता उलटी है: यह नहीं कि लोग काम करना छोड़ देंगे, बल्कि यह कि छोड़ने के लिए काम ही नहीं बचेगा।"
           ],
           [
             "p",
@@ -29126,7 +29418,7 @@ module.exports = {
           ],
           [
             "p",
-            "¿Dejará la gente de trabajar? Las pruebas dicen que no mucho. En el estudio de OpenResearch, 1.000 dólares al mes durante tres años llevaron a los beneficiarios a trabajar alrededor de 1,3 horas semanales menos que el grupo de control en las encuestas; la versión más reciente del artículo lo sitúa entre una y dos horas.[19] En el experimento de Finlandia de 2017–2018, los beneficiarios desempleados trabajaron unos 6 días más que el grupo de control en el segundo año, y se sentían mejor.[20] Diez estudios, desde los años setenta hasta 101 programas piloto en Estados Unidos, muestran reducciones pequeñas o ninguna ({el panorama|/essays/does-cash-make-people-stop-working/}). Y en el mundo que describe Lin, la preocupación es la contraria: no que la gente deje de trabajar, sino que no quede trabajo que dejar."
+            "¿Dejará la gente de trabajar? Las pruebas dicen que no mucho. En el estudio de OpenResearch, 1.000 dólares al mes durante tres años llevaron a los beneficiarios a trabajar alrededor de 1,3 horas semanales menos que el grupo de control en las encuestas; la versión más reciente del artículo lo sitúa entre una y dos horas.[19] En el experimento de Finlandia de 2017–2018, los beneficiarios desempleados trabajaron unos 6 días más que el grupo de control en el segundo año, y se sentían mejor.[20] Diez estudios, desde los años setenta hasta 102 programas piloto en Estados Unidos, muestran reducciones pequeñas o ninguna ({el panorama|/essays/does-cash-make-people-stop-working/}). Y en el mundo que describe Lin, la preocupación es la contraria: no que la gente deje de trabajar, sino que no quede trabajo que dejar."
           ],
           [
             "p",
@@ -29240,7 +29532,7 @@ module.exports = {
           ],
           [
             "p",
-            "Hören die Menschen dann auf zu arbeiten? Die Belege sagen: kaum. In der Studie von OpenResearch führten 1.000 Dollar im Monat über drei Jahre dazu, dass die Empfänger laut den Befragungen etwa 1,3 Stunden pro Woche weniger arbeiteten als die Kontrollgruppe; die neueste Fassung der Studie spricht von ein bis zwei Stunden.[19] Im finnischen Experiment 2017–2018 arbeiteten arbeitslose Empfänger im zweiten Jahr etwa 6 Tage mehr als die Kontrollgruppe und fühlten sich besser.[20] Zehn Studien, von den 1970er-Jahren bis zu 101 Pilotprojekten in den USA, zeigen geringe oder gar keine Rückgänge ({der Überblick|/essays/does-cash-make-people-stop-working/}). Und in der Welt, die Lin beschreibt, ist die Sorge umgekehrt: nicht, dass Menschen aufhören zu arbeiten, sondern dass es keine Arbeit mehr gibt, mit der man aufhören könnte."
+            "Hören die Menschen dann auf zu arbeiten? Die Belege sagen: kaum. In der Studie von OpenResearch führten 1.000 Dollar im Monat über drei Jahre dazu, dass die Empfänger laut den Befragungen etwa 1,3 Stunden pro Woche weniger arbeiteten als die Kontrollgruppe; die neueste Fassung der Studie spricht von ein bis zwei Stunden.[19] Im finnischen Experiment 2017–2018 arbeiteten arbeitslose Empfänger im zweiten Jahr etwa 6 Tage mehr als die Kontrollgruppe und fühlten sich besser.[20] Zehn Studien, von den 1970er-Jahren bis zu 102 Pilotprojekten in den USA, zeigen geringe oder gar keine Rückgänge ({der Überblick|/essays/does-cash-make-people-stop-working/}). Und in der Welt, die Lin beschreibt, ist die Sorge umgekehrt: nicht, dass Menschen aufhören zu arbeiten, sondern dass es keine Arbeit mehr gibt, mit der man aufhören könnte."
           ],
           [
             "p",
@@ -29354,7 +29646,7 @@ module.exports = {
           ],
           [
             "p",
-            "هل سيتوقف الناس عن العمل؟ تقول الأدلة: ليس كثيرًا. ففي دراسة أوبن ريسيرش، أدى مبلغ ⁦$1,000⁩ شهريًا لمدة ثلاث سنوات إلى أن يعمل المستفيدون نحو 1.3 ساعة أسبوعيًا أقل من المجموعة الضابطة في الاستطلاعات؛ وتقدّر أحدث نسخة من الورقة الفرق بساعة إلى ساعتين.[19] وفي تجربة فنلندا في 2017–2018، عمل المستفيدون العاطلون نحو 6 أيام أكثر في السنة الثانية مقارنة بالمجموعة الضابطة، وشعروا بتحسن.[20] وتُظهر عشر دراسات، من تجارب عقد 1970 إلى 101 تجربة في الولايات المتحدة، تراجعًا طفيفًا أو لا تراجع على الإطلاق ({النظرة العامة|/essays/does-cash-make-people-stop-working/}). وفي العالم الذي يصفه لين، القلق معكوس: ليس أن يتوقف الناس عن العمل، بل ألا يبقى عمل يتوقفون عنه."
+            "هل سيتوقف الناس عن العمل؟ تقول الأدلة: ليس كثيرًا. ففي دراسة أوبن ريسيرش، أدى مبلغ ⁦$1,000⁩ شهريًا لمدة ثلاث سنوات إلى أن يعمل المستفيدون نحو 1.3 ساعة أسبوعيًا أقل من المجموعة الضابطة في الاستطلاعات؛ وتقدّر أحدث نسخة من الورقة الفرق بساعة إلى ساعتين.[19] وفي تجربة فنلندا في 2017–2018، عمل المستفيدون العاطلون نحو 6 أيام أكثر في السنة الثانية مقارنة بالمجموعة الضابطة، وشعروا بتحسن.[20] وتُظهر عشر دراسات، من تجارب عقد 1970 إلى 102 تجربة في الولايات المتحدة، تراجعًا طفيفًا أو لا تراجع على الإطلاق ({النظرة العامة|/essays/does-cash-make-people-stop-working/}). وفي العالم الذي يصفه لين، القلق معكوس: ليس أن يتوقف الناس عن العمل، بل ألا يبقى عمل يتوقفون عنه."
           ],
           [
             "p",
@@ -29532,7 +29824,7 @@ module.exports = {
           ],
           [
             "p",
-            "$91 a month is the standard amount for the United States in this site’s {211-country comparison|/calc/countries/}: the World Bank’s poverty line of $3.00 a day.[2][3] $500 a month is the typical guaranteed income pilot: of the 101 US pilots in {our table|/pilots/us/}, the median pays $500 a month and 48 pay exactly that.[4] $1,000 a month for adults only is Andrew Yang’s Freedom Dividend from his 2020 presidential campaign, “for every American adult over the age of 18”.[5] $1,000 a month for everyone is the default on this site’s {US calculator page|/calc/us/}, and $2,000 is its highest preset."
+            "$91 a month is the standard amount for the United States in this site’s {211-country comparison|/calc/countries/}: the World Bank’s poverty line of $3.00 a day.[2][3] $500 a month is the typical guaranteed income pilot: of the 102 US pilots in {our table|/pilots/us/}, the median pays $500 a month and 48 pay exactly that.[4] $1,000 a month for adults only is Andrew Yang’s Freedom Dividend from his 2020 presidential campaign, “for every American adult over the age of 18”.[5] $1,000 a month for everyone is the default on this site’s {US calculator page|/calc/us/}, and $2,000 is its highest preset."
           ],
           [
             "h",
@@ -29608,7 +29900,7 @@ module.exports = {
           ],
           [
             "p",
-            "No one has paid a permanent basic income to everyone in the United States. What exists are guaranteed income pilots that pay limited groups for a limited time. {Our table of US guaranteed income pilots|/pilots/us/} lists 101: the median pays $500 a month for 18 months, 48 pay exactly $500 and 26 pay $1,000.[4] Most are for residents with low incomes, so they test a guaranteed income rather than a universal one."
+            "No one has paid a permanent basic income to everyone in the United States. What exists are guaranteed income pilots that pay limited groups for a limited time. {Our table of US guaranteed income pilots|/pilots/us/} lists 102: the median pays $500 a month for 18 months, 48 pay exactly $500 and 26 pay $1,000.[4] Most are for residents with low incomes, so they test a guaranteed income rather than a universal one."
           ],
           [
             "p",
@@ -29670,7 +29962,7 @@ module.exports = {
           ],
           [
             "p",
-            "月91ドルは、当サイトの{211か国比較|/calc/countries/}でのアメリカの標準額で、世界銀行の貧困線「1日3.00ドル」です。[2][3] 月500ドルは、典型的な保証所得のパイロット事業の額です。{当サイトの一覧|/pilots/us/}にあるアメリカの101件のうち、月額の中央値は500ドルで、48件がちょうど500ドルです。[4] 大人だけに月1,000ドルは、2020年の大統領選でヤン氏が掲げた「自由の配当（Freedom Dividend）」で、「18歳を超えるすべてのアメリカの大人に」配るものです。[5] 全員に月1,000ドルは当サイトの{アメリカの計算ページ|/calc/us/}の初期値、2,000ドルはそのいちばん大きいプリセットです。"
+            "月91ドルは、当サイトの{211か国比較|/calc/countries/}でのアメリカの標準額で、世界銀行の貧困線「1日3.00ドル」です。[2][3] 月500ドルは、典型的な保証所得のパイロット事業の額です。{当サイトの一覧|/pilots/us/}にあるアメリカの102件のうち、月額の中央値は500ドルで、48件がちょうど500ドルです。[4] 大人だけに月1,000ドルは、2020年の大統領選でヤン氏が掲げた「自由の配当（Freedom Dividend）」で、「18歳を超えるすべてのアメリカの大人に」配るものです。[5] 全員に月1,000ドルは当サイトの{アメリカの計算ページ|/calc/us/}の初期値、2,000ドルはそのいちばん大きいプリセットです。"
           ],
           [
             "h",
@@ -29750,7 +30042,7 @@ module.exports = {
           ],
           [
             "p",
-            "アメリカで全員に恒久的なBIを配ったことはありません。あるのは、限られた人に限られた期間だけ配る保証所得のパイロット事業です。{当サイトのアメリカの保証所得パイロット一覧|/pilots/us/}には101件あり、中央値は月500ドルを18か月。48件がちょうど500ドル、26件が1,000ドルです。[4] 多くは所得の低い住民が対象で、試しているのは全員に配るBIではなく、保証所得です。"
+            "アメリカで全員に恒久的なBIを配ったことはありません。あるのは、限られた人に限られた期間だけ配る保証所得のパイロット事業です。{当サイトのアメリカの保証所得パイロット一覧|/pilots/us/}には102件あり、中央値は月500ドルを18か月。48件がちょうど500ドル、26件が1,000ドルです。[4] 多くは所得の低い住民が対象で、試しているのは全員に配るBIではなく、保証所得です。"
           ],
           [
             "p",
@@ -29812,7 +30104,7 @@ module.exports = {
           ],
           [
             "p",
-            "每月91美元是本站{211个国家和地区比较|/calc/countries/}中美国的标准额，即世界银行每天3.00美元的贫困线。[2][3] 每月500美元是典型的保障收入试点金额：在{本站列表|/pilots/us/}的101个美国试点中，月额中位数是500美元，有48个正好是500美元。[4] 只给成年人每月1,000美元，是安德鲁·杨在2020年总统竞选中提出的“自由红利”，发给“每一位年满18岁的美国成年人”。[5] 每人每月1,000美元是本站{美国计算页面|/calc/us/}的默认值，2,000美元是其中最高的预设金额。"
+            "每月91美元是本站{211个国家和地区比较|/calc/countries/}中美国的标准额，即世界银行每天3.00美元的贫困线。[2][3] 每月500美元是典型的保障收入试点金额：在{本站列表|/pilots/us/}的102个美国试点中，月额中位数是500美元，有48个正好是500美元。[4] 只给成年人每月1,000美元，是安德鲁·杨在2020年总统竞选中提出的“自由红利”，发给“每一位年满18岁的美国成年人”。[5] 每人每月1,000美元是本站{美国计算页面|/calc/us/}的默认值，2,000美元是其中最高的预设金额。"
           ],
           [
             "h",
@@ -29892,7 +30184,7 @@ module.exports = {
           ],
           [
             "p",
-            "美国从未给所有人发过永久性的基本收入。现有的是保障收入试点，在有限时间内发给有限人群。{本站的美国保障收入试点列表|/pilots/us/}收录了101个：中位数是每月500美元、为期18个月，48个正好是500美元，26个是1,000美元。[4] 大多数面向低收入居民，所以检验的是保障收入，而不是全民基本收入。"
+            "美国从未给所有人发过永久性的基本收入。现有的是保障收入试点，在有限时间内发给有限人群。{本站的美国保障收入试点列表|/pilots/us/}收录了102个：中位数是每月500美元、为期18个月，48个正好是500美元，26个是1,000美元。[4] 大多数面向低收入居民，所以检验的是保障收入，而不是全民基本收入。"
           ],
           [
             "p",
@@ -29954,7 +30246,7 @@ module.exports = {
           ],
           [
             "p",
-            "91 डॉलर महीना इस साइट की {211 देशों की तुलना|/calc/countries/} में अमेरिका की मानक रकम है: वर्ल्ड बैंक की 3.00 डॉलर रोज़ की गरीबी रेखा।[2][3] 500 डॉलर महीना गारंटीड इनकम के पायलट की आम रकम है: {हमारी सूची|/pilots/us/} के 101 अमेरिकी पायलटों में मासिक रकम का माध्यिका 500 डॉलर है, और 48 ठीक इतना ही देते हैं।[4] सिर्फ़ वयस्कों को 1,000 डॉलर महीना एंड्रयू यांग का 2020 के राष्ट्रपति चुनाव अभियान वाला फ़्रीडम डिविडेंड है, \"18 साल से ऊपर के हर अमेरिकी वयस्क के लिए\"।[5] सबको 1,000 डॉलर महीना इस साइट के {अमेरिका कैलकुलेटर पेज|/calc/us/} की शुरुआती रकम है, और 2,000 डॉलर उसका सबसे बड़ा प्रीसेट।"
+            "91 डॉलर महीना इस साइट की {211 देशों की तुलना|/calc/countries/} में अमेरिका की मानक रकम है: वर्ल्ड बैंक की 3.00 डॉलर रोज़ की गरीबी रेखा।[2][3] 500 डॉलर महीना गारंटीड इनकम के पायलट की आम रकम है: {हमारी सूची|/pilots/us/} के 102 अमेरिकी पायलटों में मासिक रकम का माध्यिका 500 डॉलर है, और 48 ठीक इतना ही देते हैं।[4] सिर्फ़ वयस्कों को 1,000 डॉलर महीना एंड्रयू यांग का 2020 के राष्ट्रपति चुनाव अभियान वाला फ़्रीडम डिविडेंड है, \"18 साल से ऊपर के हर अमेरिकी वयस्क के लिए\"।[5] सबको 1,000 डॉलर महीना इस साइट के {अमेरिका कैलकुलेटर पेज|/calc/us/} की शुरुआती रकम है, और 2,000 डॉलर उसका सबसे बड़ा प्रीसेट।"
           ],
           [
             "h",
@@ -30034,7 +30326,7 @@ module.exports = {
           ],
           [
             "p",
-            "अमेरिका में किसी ने सबको स्थायी बेसिक इनकम नहीं दी है। जो हैं, वे गारंटीड इनकम के पायलट हैं, जो सीमित लोगों को सीमित समय तक पैसा देते हैं। {अमेरिका के गारंटीड इनकम पायलटों की हमारी सूची|/pilots/us/} में 101 हैं: माध्यिका 18 महीने तक 500 डॉलर महीना है, 48 ठीक 500 डॉलर और 26 1,000 डॉलर देते हैं।[4] ज़्यादातर कम आय वाले निवासियों के लिए हैं, इसलिए वे सबके लिए बेसिक इनकम नहीं, गारंटीड इनकम को परखते हैं।"
+            "अमेरिका में किसी ने सबको स्थायी बेसिक इनकम नहीं दी है। जो हैं, वे गारंटीड इनकम के पायलट हैं, जो सीमित लोगों को सीमित समय तक पैसा देते हैं। {अमेरिका के गारंटीड इनकम पायलटों की हमारी सूची|/pilots/us/} में 102 हैं: माध्यिका 18 महीने तक 500 डॉलर महीना है, 48 ठीक 500 डॉलर और 26 1,000 डॉलर देते हैं।[4] ज़्यादातर कम आय वाले निवासियों के लिए हैं, इसलिए वे सबके लिए बेसिक इनकम नहीं, गारंटीड इनकम को परखते हैं।"
           ],
           [
             "p",
@@ -30096,7 +30388,7 @@ module.exports = {
           ],
           [
             "p",
-            "91 dólares al mes es la cuantía estándar de Estados Unidos en la {comparación de 211 países|/calc/countries/} de este sitio: el umbral de pobreza del Banco Mundial, 3,00 dólares al día.[2][3] 500 dólares al mes es lo típico de un piloto de ingreso garantizado: de los 101 pilotos de {nuestra tabla|/pilots/us/}, la mediana paga 500 dólares al mes y 48 pagan exactamente eso.[4] 1.000 dólares al mes solo para adultos es el «dividendo de la libertad» de Andrew Yang en su campaña presidencial de 2020, «para todo adulto estadounidense mayor de 18 años».[5] 1.000 dólares al mes para todos es el valor inicial de la {página de la calculadora de Estados Unidos|/calc/us/}, y 2.000 dólares su opción más alta."
+            "91 dólares al mes es la cuantía estándar de Estados Unidos en la {comparación de 211 países|/calc/countries/} de este sitio: el umbral de pobreza del Banco Mundial, 3,00 dólares al día.[2][3] 500 dólares al mes es lo típico de un piloto de ingreso garantizado: de los 102 pilotos de {nuestra tabla|/pilots/us/}, la mediana paga 500 dólares al mes y 48 pagan exactamente eso.[4] 1.000 dólares al mes solo para adultos es el «dividendo de la libertad» de Andrew Yang en su campaña presidencial de 2020, «para todo adulto estadounidense mayor de 18 años».[5] 1.000 dólares al mes para todos es el valor inicial de la {página de la calculadora de Estados Unidos|/calc/us/}, y 2.000 dólares su opción más alta."
           ],
           [
             "h",
@@ -30176,7 +30468,7 @@ module.exports = {
           ],
           [
             "p",
-            "Nadie ha pagado una renta básica permanente a todos en Estados Unidos. Lo que hay son pilotos de ingreso garantizado que pagan a grupos limitados durante un tiempo limitado. {Nuestra tabla de pilotos de ingreso garantizado en Estados Unidos|/pilots/us/} recoge 101: la mediana paga 500 dólares al mes durante 18 meses, 48 pagan exactamente 500 dólares y 26 pagan 1.000.[4] La mayoría se dirige a residentes con pocos ingresos, así que ponen a prueba un ingreso garantizado, no uno universal."
+            "Nadie ha pagado una renta básica permanente a todos en Estados Unidos. Lo que hay son pilotos de ingreso garantizado que pagan a grupos limitados durante un tiempo limitado. {Nuestra tabla de pilotos de ingreso garantizado en Estados Unidos|/pilots/us/} recoge 102: la mediana paga 500 dólares al mes durante 18 meses, 48 pagan exactamente 500 dólares y 26 pagan 1.000.[4] La mayoría se dirige a residentes con pocos ingresos, así que ponen a prueba un ingreso garantizado, no uno universal."
           ],
           [
             "p",
@@ -30238,7 +30530,7 @@ module.exports = {
           ],
           [
             "p",
-            "91 Dollar im Monat sind der Standardbetrag für die USA im {Vergleich von 211 Ländern|/calc/countries/} auf dieser Seite: die Armutsgrenze der Weltbank von 3,00 Dollar am Tag.[2][3] 500 Dollar im Monat sind der typische Betrag eines Pilotprojekts für ein garantiertes Einkommen: Von den 101 US-Pilotprojekten in {unserer Tabelle|/pilots/us/} zahlt der Median 500 Dollar im Monat, 48 zahlen genau diesen Betrag.[4] 1.000 Dollar im Monat nur für Erwachsene sind Andrew Yangs Freiheitsdividende aus seinem Präsidentschaftswahlkampf 2020, „für jeden amerikanischen Erwachsenen über 18 Jahren“.[5] 1.000 Dollar im Monat für alle sind der Startwert auf der {USA-Seite des Rechners|/calc/us/}, 2.000 Dollar ihre höchste Vorgabe."
+            "91 Dollar im Monat sind der Standardbetrag für die USA im {Vergleich von 211 Ländern|/calc/countries/} auf dieser Seite: die Armutsgrenze der Weltbank von 3,00 Dollar am Tag.[2][3] 500 Dollar im Monat sind der typische Betrag eines Pilotprojekts für ein garantiertes Einkommen: Von den 102 US-Pilotprojekten in {unserer Tabelle|/pilots/us/} zahlt der Median 500 Dollar im Monat, 48 zahlen genau diesen Betrag.[4] 1.000 Dollar im Monat nur für Erwachsene sind Andrew Yangs Freiheitsdividende aus seinem Präsidentschaftswahlkampf 2020, „für jeden amerikanischen Erwachsenen über 18 Jahren“.[5] 1.000 Dollar im Monat für alle sind der Startwert auf der {USA-Seite des Rechners|/calc/us/}, 2.000 Dollar ihre höchste Vorgabe."
           ],
           [
             "h",
@@ -30318,7 +30610,7 @@ module.exports = {
           ],
           [
             "p",
-            "In den USA hat noch niemand allen ein dauerhaftes Grundeinkommen gezahlt. Es gibt Pilotprojekte für ein garantiertes Einkommen, die begrenzten Gruppen für begrenzte Zeit zahlen. {Unsere Tabelle der US-Pilotprojekte|/pilots/us/} umfasst 101: Der Median zahlt 500 Dollar im Monat für 18 Monate, 48 zahlen genau 500 Dollar, 26 zahlen 1.000.[4] Die meisten richten sich an Einwohner mit geringem Einkommen, sie testen also ein garantiertes Einkommen, kein allgemeines."
+            "In den USA hat noch niemand allen ein dauerhaftes Grundeinkommen gezahlt. Es gibt Pilotprojekte für ein garantiertes Einkommen, die begrenzten Gruppen für begrenzte Zeit zahlen. {Unsere Tabelle der US-Pilotprojekte|/pilots/us/} umfasst 102: Der Median zahlt 500 Dollar im Monat für 18 Monate, 48 zahlen genau 500 Dollar, 26 zahlen 1.000.[4] Die meisten richten sich an Einwohner mit geringem Einkommen, sie testen also ein garantiertes Einkommen, kein allgemeines."
           ],
           [
             "p",
@@ -30380,7 +30672,7 @@ module.exports = {
           ],
           [
             "p",
-            "91 دولارًا شهريًا هو المبلغ المعياري للولايات المتحدة في {مقارنة 211 دولة|/calc/countries/} في هذا الموقع: خط الفقر لدى البنك الدولي، 3.00 دولارات يوميًا.[2][3] و500 دولار شهريًا هو المبلغ المعتاد في تجارب الدخل المضمون: من بين 101 تجربة أمريكية في {جدولنا|/pilots/us/}، الوسيط 500 دولار شهريًا، و48 منها تدفع هذا المبلغ بالضبط.[4] و1,000 دولار شهريًا للبالغين وحدهم هو «عائد الحرية» الذي طرحه أندرو يانغ في حملته الرئاسية عام 2020، «لكل أمريكي بالغ تجاوز الثامنة عشرة».[5] و1,000 دولار شهريًا للجميع هو المبلغ الافتراضي في {صفحة حاسبة الولايات المتحدة|/calc/us/}، و2,000 دولار أعلى خياراتها."
+            "91 دولارًا شهريًا هو المبلغ المعياري للولايات المتحدة في {مقارنة 211 دولة|/calc/countries/} في هذا الموقع: خط الفقر لدى البنك الدولي، 3.00 دولارات يوميًا.[2][3] و500 دولار شهريًا هو المبلغ المعتاد في تجارب الدخل المضمون: من بين 102 تجربة أمريكية في {جدولنا|/pilots/us/}، الوسيط 500 دولار شهريًا، و48 منها تدفع هذا المبلغ بالضبط.[4] و1,000 دولار شهريًا للبالغين وحدهم هو «عائد الحرية» الذي طرحه أندرو يانغ في حملته الرئاسية عام 2020، «لكل أمريكي بالغ تجاوز الثامنة عشرة».[5] و1,000 دولار شهريًا للجميع هو المبلغ الافتراضي في {صفحة حاسبة الولايات المتحدة|/calc/us/}، و2,000 دولار أعلى خياراتها."
           ],
           [
             "h",
@@ -30460,7 +30752,7 @@ module.exports = {
           ],
           [
             "p",
-            "لم يدفع أحد دخلًا أساسيًا دائمًا للجميع في الولايات المتحدة. الموجود هو تجارب للدخل المضمون تدفع لمجموعات محدودة لمدة محدودة. يضم {جدولنا لتجارب الدخل المضمون الأمريكية|/pilots/us/} 101 تجربة: الوسيط يدفع 500 دولار شهريًا لمدة 18 شهرًا، و48 تدفع 500 دولار بالضبط، و26 تدفع 1,000 دولار.[4] ومعظمها موجّه إلى المقيمين ذوي الدخل المنخفض، فهي تختبر دخلًا مضمونًا لا دخلًا شاملًا."
+            "لم يدفع أحد دخلًا أساسيًا دائمًا للجميع في الولايات المتحدة. الموجود هو تجارب للدخل المضمون تدفع لمجموعات محدودة لمدة محدودة. يضم {جدولنا لتجارب الدخل المضمون الأمريكية|/pilots/us/} 102 تجربة: الوسيط يدفع 500 دولار شهريًا لمدة 18 شهرًا، و48 تدفع 500 دولار بالضبط، و26 تدفع 1,000 دولار.[4] ومعظمها موجّه إلى المقيمين ذوي الدخل المنخفض، فهي تختبر دخلًا مضمونًا لا دخلًا شاملًا."
           ],
           [
             "p",
@@ -30527,7 +30819,7 @@ module.exports = {
         },
         {
           "n": 4,
-          "label": "Free Lunch Lab — US guaranteed income pilots (us-pilots.json): 101 pilots, median monthly payment $500 (48 at $500, 26 at $1,000), median length 18 months (CC BY 4.0)",
+          "label": "Free Lunch Lab — US guaranteed income pilots (us-pilots.json): 102 pilots, median monthly payment $500 (48 at $500, 26 at $1,000), median length 18 months (CC BY 4.0)",
           "url": "https://neteru-nyukin.eltociear.workers.dev/pilots/us/",
           "url2": "https://neteru-nyukin.eltociear.workers.dev/us-pilots.json"
         },
@@ -35647,11 +35939,11 @@ module.exports = {
         "ar": "هل يتوقف الناس عن العمل إذا أعطيناهم المال؟"
       },
       "desc": {
-        "en": "Ten studies side by side, from 1970s US trials to Kenya, Alaska and 101 US pilots. Most found small cuts in work or none; none found people quitting en masse.",
+        "en": "Ten studies side by side, from 1970s US trials to Kenya, Alaska and 102 US pilots. Most found small cuts in work or none; none found people quitting en masse.",
         "ja": "50年分、10の研究を並べた。仕事は多くが小さな減少か変化なしだった。",
-        "zh": "我们把十项研究对工作的影响放在一起：从1970年代的美国实验到肯尼亚、阿拉斯加和美国的101个试点。多数发现工作小幅减少或没有变化，没有一项发现人们大批辞职。",
-        "hi": "1970 के अमेरिकी प्रयोगों से केन्या, अलास्का और 101 अमेरिकी पायलट तक 10 अध्ययन: ज़्यादातर में काम थोड़ा घटा या नहीं बदला, किसी में लोग काम छोड़ते नहीं दिखे।",
-        "es": "Diez estudios, de EE. UU. en los 70 a Kenia, Alaska y 101 pilotos: la mayoría halló poca o ninguna reducción del trabajo; ninguno, un abandono masivo.",
+        "zh": "我们把十项研究对工作的影响放在一起：从1970年代的美国实验到肯尼亚、阿拉斯加和美国的102个试点。多数发现工作小幅减少或没有变化，没有一项发现人们大批辞职。",
+        "hi": "1970 के अमेरिकी प्रयोगों से केन्या, अलास्का और 102 अमेरिकी पायलट तक 10 अध्ययन: ज़्यादातर में काम थोड़ा घटा या नहीं बदला, किसी में लोग काम छोड़ते नहीं दिखे।",
+        "es": "Diez estudios, de EE. UU. en los 70 a Kenia, Alaska y 102 pilotos: la mayoría halló poca o ninguna reducción del trabajo; ninguno, un abandono masivo.",
         "de": "Zehn Studien seit den 1970ern: Meist sank die Arbeit kaum oder gar nicht.",
         "ar": "عشر دراسات منذ السبعينيات: معظمها وجد انخفاضًا طفيفًا في العمل أو لا تغيير، ولم تجد أي منها تركًا جماعيًا له."
       },
@@ -35663,7 +35955,7 @@ module.exports = {
           ],
           [
             "p",
-            "We lined up the main studies: the US negative income tax experiments of the 1970s, Canada’s Mincome, Alaska’s dividend, Iran’s national cash transfers, a reanalysis of seven government programmes in six countries, Finland, GiveDirectly’s long-term study in Kenya, Stockton, OpenResearch, and the 101 pilots in {our table of US guaranteed income pilots|/pilots/us/}. Every figure comes from the papers and official reports, or from our earlier essays on {OpenResearch|/essays/openresearch-cash-study/} and {Finland|/essays/finland-basic-income-experiment/}."
+            "We lined up the main studies: the US negative income tax experiments of the 1970s, Canada’s Mincome, Alaska’s dividend, Iran’s national cash transfers, a reanalysis of seven government programmes in six countries, Finland, GiveDirectly’s long-term study in Kenya, Stockton, OpenResearch, and the 102 pilots in {our table of US guaranteed income pilots|/pilots/us/}. Every figure comes from the papers and official reports, or from our earlier essays on {OpenResearch|/essays/openresearch-cash-study/} and {Finland|/essays/finland-basic-income-experiment/}."
           ],
           [
             "w",
@@ -35683,7 +35975,7 @@ module.exports = {
           ],
           [
             "t",
-            "Program | Place and years | Payment | Design | Effect on work | Source\nSIME/DIME (negative income tax) | Seattle and Denver, USA; from 1970, for 3 or 5 years | A guaranteed $3,800–$5,600 a year for a family of four (1971 dollars), reduced as other income rose | Randomised; about 4,800 families | Annual hours down about 9% for husbands, 20% for wives and 14% for single mothers (second year) | [9]\nMincome | Dauphin and Winnipeg, Canada; payments 1975–1979 | An income floor, reduced by 50 cents for each dollar of other income; anyone in Dauphin could claim it | Field experiment; the whole town of Dauphin was eligible | Hours down about 1% for men and 3% for married women | [10][11]\nAlaska Permanent Fund Dividend | Alaska, USA; since 1982 | A yearly dividend for every resident: on average $1,495 per person (2010 dollars) | Alaska compared with a weighted mix of other states, 1977–2014 | No effect on employment; part-time work up 1.8 points (17%) | [8]\nNational cash transfers | Iran; from 2011 | Monthly deposits to more than 70 million people, worth 28% of median income per person | Panel data on when and how much households received (not randomised) | No reduction in hours or labour force participation; more work by women and self-employed men | [12]\nSeven government cash transfer programmes | Honduras, Indonesia, Mexico (two), Morocco, Nicaragua, the Philippines | Cash for poor households | Reanalysis of 7 randomised trials | No systematic effect on whether, or how much, men or women worked | [13]\nBasic income experiment | Finland; 2017–2018 | €560 a month for two years, tax-free | Randomised; 2,000 unemployed people vs other unemployed people | Year 1: 49.64 vs 49.25 days in work; year 2: about 6 more days | [5][6]\nGiveDirectly long-term UBI | Siaya and Bomet, Kenya; from 2018, for 12 years | $0.75 a day per adult, paid monthly | Randomised by village: 44 villages (about 5,000 people) vs 100 control villages | Total hours unchanged; less wage work, more self-employment (after about two years) | [7]\nSEED | Stockton, USA; 2019–2021 | $500 a month for two years | Randomised; 131 vs 200 | Differences in employment not significant | [2]\nUnconditional Cash Study (OpenResearch) | Illinois and Texas, USA; 2020–2023 | $1,000 a month for three years | Randomised; 1,000 vs 2,000 who got $50 a month | About 1.3 fewer hours a week; 2.3 points less likely to be employed | [3][4]\n101 guaranteed income pilots | Across the USA; since 2018 | Median $500 a month | 18 evaluations with a control group report on work | 8 more work, 7 no clear difference, 2 less work, 1 a shift between kinds of work | [1]"
+            "Program | Place and years | Payment | Design | Effect on work | Source\nSIME/DIME (negative income tax) | Seattle and Denver, USA; from 1970, for 3 or 5 years | A guaranteed $3,800–$5,600 a year for a family of four (1971 dollars), reduced as other income rose | Randomised; about 4,800 families | Annual hours down about 9% for husbands, 20% for wives and 14% for single mothers (second year) | [9]\nMincome | Dauphin and Winnipeg, Canada; payments 1975–1979 | An income floor, reduced by 50 cents for each dollar of other income; anyone in Dauphin could claim it | Field experiment; the whole town of Dauphin was eligible | Hours down about 1% for men and 3% for married women | [10][11]\nAlaska Permanent Fund Dividend | Alaska, USA; since 1982 | A yearly dividend for every resident: on average $1,495 per person (2010 dollars) | Alaska compared with a weighted mix of other states, 1977–2014 | No effect on employment; part-time work up 1.8 points (17%) | [8]\nNational cash transfers | Iran; from 2011 | Monthly deposits to more than 70 million people, worth 28% of median income per person | Panel data on when and how much households received (not randomised) | No reduction in hours or labour force participation; more work by women and self-employed men | [12]\nSeven government cash transfer programmes | Honduras, Indonesia, Mexico (two), Morocco, Nicaragua, the Philippines | Cash for poor households | Reanalysis of 7 randomised trials | No systematic effect on whether, or how much, men or women worked | [13]\nBasic income experiment | Finland; 2017–2018 | €560 a month for two years, tax-free | Randomised; 2,000 unemployed people vs other unemployed people | Year 1: 49.64 vs 49.25 days in work; year 2: about 6 more days | [5][6]\nGiveDirectly long-term UBI | Siaya and Bomet, Kenya; from 2018, for 12 years | $0.75 a day per adult, paid monthly | Randomised by village: 44 villages (about 5,000 people) vs 100 control villages | Total hours unchanged; less wage work, more self-employment (after about two years) | [7]\nSEED | Stockton, USA; 2019–2021 | $500 a month for two years | Randomised; 131 vs 200 | Differences in employment not significant | [2]\nUnconditional Cash Study (OpenResearch) | Illinois and Texas, USA; 2020–2023 | $1,000 a month for three years | Randomised; 1,000 vs 2,000 who got $50 a month | About 1.3 fewer hours a week; 2.3 points less likely to be employed | [3][4]\n102 guaranteed income pilots | Across the USA; since 2018 | Median $500 a month | 18 evaluations with a control group report on work | 8 more work, 7 no clear difference, 2 less work, 1 a shift between kinds of work | [1]"
           ],
           [
             "h",
@@ -35719,11 +36011,11 @@ module.exports = {
           ],
           [
             "h",
-            "101 US pilots: what the evaluations say"
+            "102 US pilots: what the evaluations say"
           ],
           [
             "p",
-            "Our {table of US guaranteed income pilots|/pilots/us/} lists 101 programmes; the median pays $500 a month. 54 have a published evaluation, and 34 of those compared recipients with a control or comparison group. 18 of the 34 report a result on work.[1]"
+            "Our {table of US guaranteed income pilots|/pilots/us/} lists 102 programmes; the median pays $500 a month. 55 have a published evaluation, and 34 of those compared recipients with a control or comparison group. 18 of the 34 report a result on work.[1]"
           ],
           [
             "p",
@@ -35837,7 +36129,7 @@ module.exports = {
           ],
           [
             "p",
-            "主な研究を並べてみました。1970年代のアメリカの「負の所得税」実験、カナダのミンカム、アラスカの配当金、イランの全国規模の現金給付、6か国7つの政府プログラムの再分析、フィンランド、ケニアのGiveDirectlyの長期研究、ストックトン、OpenResearch、そして{アメリカの保証所得の試み101件の一覧|/pilots/us/}です。数字はすべて論文と公式報告、または{OpenResearch|/essays/openresearch-cash-study/}と{フィンランド|/essays/finland-basic-income-experiment/}についての既存のエッセイから取っています。"
+            "主な研究を並べてみました。1970年代のアメリカの「負の所得税」実験、カナダのミンカム、アラスカの配当金、イランの全国規模の現金給付、6か国7つの政府プログラムの再分析、フィンランド、ケニアのGiveDirectlyの長期研究、ストックトン、OpenResearch、そして{アメリカの保証所得の試み102件の一覧|/pilots/us/}です。数字はすべて論文と公式報告、または{OpenResearch|/essays/openresearch-cash-study/}と{フィンランド|/essays/finland-basic-income-experiment/}についての既存のエッセイから取っています。"
           ],
           [
             "w",
@@ -35857,7 +36149,7 @@ module.exports = {
           ],
           [
             "t",
-            "プログラム | 場所と期間 | 給付 | 方法 | 仕事への影響 | 出典\nSIME/DIME（負の所得税） | アメリカ・シアトルとデンバー、1970年から3年または5年 | 4人家族に年3,800〜5,600ドルを保証（1971年のドル）、ほかの収入が増えると減額 | ランダム化、約4,800家族 | 年間労働時間が夫で約9%、妻で約20%、シングルマザーで約14%減（2年目） | [9]\nミンカム | カナダ・ドーフィンとウィニペグ、支給1975〜1979年 | 最低所得を保証、ほかの収入1ドルにつき50セント減額。ドーフィンでは住民の誰もが申請できた | 社会実験、ドーフィンは町全体が対象 | 労働時間が男性で約1%、既婚女性で約3%減 | [10][11]\nアラスカ永久基金配当 | アメリカ・アラスカ州、1982年〜 | 住民全員に毎年の配当、平均で1人1,495ドル（2010年のドル） | ほかの州を組み合わせた「合成アラスカ」と比較、1977〜2014年 | 就業への影響なし、パートタイムが1.8ポイント（17%）増 | [8]\n全国規模の現金給付 | イラン、2011年〜 | 7,000万人超に毎月振り込み、1人あたり所得の中央値の28% | 受け取り始めた時期と額の違いを使ったパネルデータ（ランダム化ではない） | 労働時間・労働参加率の減少なし、女性と自営の男性は増加 | [12]\n7つの政府の現金給付 | ホンジュラス、インドネシア、メキシコ（2つ）、モロッコ、ニカラグア、フィリピン | 貧しい世帯への現金 | 7つのランダム化試験の再分析 | 男女とも、働くかどうか・働く時間に一貫した影響なし | [13]\nベーシックインカム実験 | フィンランド、2017〜2018年 | 月560ユーロを2年間、非課税 | ランダム化、失業者2,000人とほかの失業者を比較 | 1年目：就労日数49.64日対49.25日、2年目：約6日多い | [5][6]\nGiveDirectlyの長期UBI | ケニア・シアヤとボメット、2018年から12年間 | 大人1人に1日0.75ドル、毎月支給 | 村単位のランダム化、44村（約5,000人）と対照100村 | 総労働時間は変わらず、雇われ仕事が減り自営が増加（約2年後） | [7]\nSEED | アメリカ・ストックトン、2019〜2021年 | 月500ドルを2年間 | ランダム化、131人対200人 | 就業の差は有意でない | [2]\n無条件現金給付研究（OpenResearch） | アメリカ・イリノイ州とテキサス州、2020〜2023年 | 月1,000ドルを3年間 | ランダム化、1,000人対月50ドルの2,000人 | 週の労働時間が約1.3時間減、就業率が2.3ポイント低い | [3][4]\n保証所得の試み101件 | アメリカ各地、2018年〜 | 中央値は月500ドル | 対照群のある評価18件が仕事を報告 | 増加8件、はっきりした差なし7件、減少2件、仕事の種類の入れ替わり1件 | [1]"
+            "プログラム | 場所と期間 | 給付 | 方法 | 仕事への影響 | 出典\nSIME/DIME（負の所得税） | アメリカ・シアトルとデンバー、1970年から3年または5年 | 4人家族に年3,800〜5,600ドルを保証（1971年のドル）、ほかの収入が増えると減額 | ランダム化、約4,800家族 | 年間労働時間が夫で約9%、妻で約20%、シングルマザーで約14%減（2年目） | [9]\nミンカム | カナダ・ドーフィンとウィニペグ、支給1975〜1979年 | 最低所得を保証、ほかの収入1ドルにつき50セント減額。ドーフィンでは住民の誰もが申請できた | 社会実験、ドーフィンは町全体が対象 | 労働時間が男性で約1%、既婚女性で約3%減 | [10][11]\nアラスカ永久基金配当 | アメリカ・アラスカ州、1982年〜 | 住民全員に毎年の配当、平均で1人1,495ドル（2010年のドル） | ほかの州を組み合わせた「合成アラスカ」と比較、1977〜2014年 | 就業への影響なし、パートタイムが1.8ポイント（17%）増 | [8]\n全国規模の現金給付 | イラン、2011年〜 | 7,000万人超に毎月振り込み、1人あたり所得の中央値の28% | 受け取り始めた時期と額の違いを使ったパネルデータ（ランダム化ではない） | 労働時間・労働参加率の減少なし、女性と自営の男性は増加 | [12]\n7つの政府の現金給付 | ホンジュラス、インドネシア、メキシコ（2つ）、モロッコ、ニカラグア、フィリピン | 貧しい世帯への現金 | 7つのランダム化試験の再分析 | 男女とも、働くかどうか・働く時間に一貫した影響なし | [13]\nベーシックインカム実験 | フィンランド、2017〜2018年 | 月560ユーロを2年間、非課税 | ランダム化、失業者2,000人とほかの失業者を比較 | 1年目：就労日数49.64日対49.25日、2年目：約6日多い | [5][6]\nGiveDirectlyの長期UBI | ケニア・シアヤとボメット、2018年から12年間 | 大人1人に1日0.75ドル、毎月支給 | 村単位のランダム化、44村（約5,000人）と対照100村 | 総労働時間は変わらず、雇われ仕事が減り自営が増加（約2年後） | [7]\nSEED | アメリカ・ストックトン、2019〜2021年 | 月500ドルを2年間 | ランダム化、131人対200人 | 就業の差は有意でない | [2]\n無条件現金給付研究（OpenResearch） | アメリカ・イリノイ州とテキサス州、2020〜2023年 | 月1,000ドルを3年間 | ランダム化、1,000人対月50ドルの2,000人 | 週の労働時間が約1.3時間減、就業率が2.3ポイント低い | [3][4]\n保証所得の試み102件 | アメリカ各地、2018年〜 | 中央値は月500ドル | 対照群のある評価18件が仕事を報告 | 増加8件、はっきりした差なし7件、減少2件、仕事の種類の入れ替わり1件 | [1]"
           ],
           [
             "h",
@@ -35897,7 +36189,7 @@ module.exports = {
           ],
           [
             "p",
-            "{アメリカの保証所得の試みの一覧|/pilots/us/}には101件が載っていて、支給額の中央値は月500ドルです。評価が公表されているのは54件、そのうち対照群や比較グループと比べたのは34件。34件のうち18件が、仕事についての結果を報告しています。[1]"
+            "{アメリカの保証所得の試みの一覧|/pilots/us/}には102件が載っていて、支給額の中央値は月500ドルです。評価が公表されているのは55件、そのうち対照群や比較グループと比べたのは34件。34件のうち18件が、仕事についての結果を報告しています。[1]"
           ],
           [
             "p",
@@ -36011,7 +36303,7 @@ module.exports = {
           ],
           [
             "p",
-            "我们把主要研究排在一起：1970年代美国的负所得税实验、加拿大的Mincome、阿拉斯加的分红、伊朗的全国现金转移、对六个国家七个政府项目的再分析、芬兰、GiveDirectly在肯尼亚的长期研究、斯托克顿、OpenResearch，以及{美国保障收入试点一览|/pilots/us/}中的101个试点。所有数字都来自论文和官方报告，或来自我们此前关于{OpenResearch|/essays/openresearch-cash-study/}和{芬兰|/essays/finland-basic-income-experiment/}的随笔。"
+            "我们把主要研究排在一起：1970年代美国的负所得税实验、加拿大的Mincome、阿拉斯加的分红、伊朗的全国现金转移、对六个国家七个政府项目的再分析、芬兰、GiveDirectly在肯尼亚的长期研究、斯托克顿、OpenResearch，以及{美国保障收入试点一览|/pilots/us/}中的102个试点。所有数字都来自论文和官方报告，或来自我们此前关于{OpenResearch|/essays/openresearch-cash-study/}和{芬兰|/essays/finland-basic-income-experiment/}的随笔。"
           ],
           [
             "w",
@@ -36031,7 +36323,7 @@ module.exports = {
           ],
           [
             "t",
-            "项目 | 地点和时间 | 发放 | 方法 | 对工作的影响 | 来源\nSIME/DIME（负所得税） | 美国西雅图和丹佛，1970年起，为期3年或5年 | 四口之家每年保障3,800–5,600美元（1971年美元），其他收入增加时减少 | 随机分组，约4,800个家庭 | 年工时：丈夫减少约9%，妻子约20%，单身母亲约14%（第二年） | [9]\nMincome | 加拿大多芬和温尼伯，1975–1979年发放 | 保障最低收入，其他收入每1加元扣减50分；多芬的任何居民都可申请 | 社会实验，多芬全镇都有资格 | 工时：男性减少约1%，已婚女性约3% | [10][11]\n阿拉斯加永久基金分红 | 美国阿拉斯加州，1982年起 | 每位居民每年一笔分红，平均每人1,495美元（2010年美元） | 将阿拉斯加与其他州的加权组合比较，1977–2014年 | 对就业没有影响；兼职比例上升1.8个百分点（17%） | [8]\n全国现金转移 | 伊朗，2011年起 | 每月向7,000多万人打款，相当于人均收入中位数的28% | 利用各户开始领取的时间和金额差异的面板数据（非随机） | 工时和劳动参与率没有下降；女性和自营男性的工作增加 | [12]\n七个政府现金转移项目 | 洪都拉斯、印度尼西亚、墨西哥（两个）、摩洛哥、尼加拉瓜、菲律宾 | 给贫困家庭的现金 | 对7项随机试验的再分析 | 对男女是否工作、工作多少都没有系统性影响 | [13]\n基本收入实验 | 芬兰，2017–2018年 | 每月560欧元，为期两年，免税 | 随机分组，2,000名失业者对比其他失业者 | 第一年：工作天数49.64天对49.25天；第二年：多约6天 | [5][6]\nGiveDirectly长期全民基本收入 | 肯尼亚锡亚亚和博梅特，2018年起，为期12年 | 每名成年人每天0.75美元，按月发放 | 按村随机：44个村（约5,000人）对比100个对照村 | 总工时不变；打工减少，自营增加（约两年后） | [7]\nSEED | 美国斯托克顿，2019–2021年 | 每月500美元，为期两年 | 随机分组，131人对200人 | 就业差异不显著 | [2]\n无条件现金研究（OpenResearch） | 美国伊利诺伊州和得克萨斯州，2020–2023年 | 每月1,000美元，为期三年 | 随机分组，1,000人对比每月领50美元的2,000人 | 每周工作少约1.3小时；就业概率低2.3个百分点 | [3][4]\n101个保障收入试点 | 美国各地，2018年起 | 中位数每月500美元 | 18项有对照组的评估报告了工作结果 | 增加8项，无明确差异7项，减少2项，工作类型转换1项 | [1]"
+            "项目 | 地点和时间 | 发放 | 方法 | 对工作的影响 | 来源\nSIME/DIME（负所得税） | 美国西雅图和丹佛，1970年起，为期3年或5年 | 四口之家每年保障3,800–5,600美元（1971年美元），其他收入增加时减少 | 随机分组，约4,800个家庭 | 年工时：丈夫减少约9%，妻子约20%，单身母亲约14%（第二年） | [9]\nMincome | 加拿大多芬和温尼伯，1975–1979年发放 | 保障最低收入，其他收入每1加元扣减50分；多芬的任何居民都可申请 | 社会实验，多芬全镇都有资格 | 工时：男性减少约1%，已婚女性约3% | [10][11]\n阿拉斯加永久基金分红 | 美国阿拉斯加州，1982年起 | 每位居民每年一笔分红，平均每人1,495美元（2010年美元） | 将阿拉斯加与其他州的加权组合比较，1977–2014年 | 对就业没有影响；兼职比例上升1.8个百分点（17%） | [8]\n全国现金转移 | 伊朗，2011年起 | 每月向7,000多万人打款，相当于人均收入中位数的28% | 利用各户开始领取的时间和金额差异的面板数据（非随机） | 工时和劳动参与率没有下降；女性和自营男性的工作增加 | [12]\n七个政府现金转移项目 | 洪都拉斯、印度尼西亚、墨西哥（两个）、摩洛哥、尼加拉瓜、菲律宾 | 给贫困家庭的现金 | 对7项随机试验的再分析 | 对男女是否工作、工作多少都没有系统性影响 | [13]\n基本收入实验 | 芬兰，2017–2018年 | 每月560欧元，为期两年，免税 | 随机分组，2,000名失业者对比其他失业者 | 第一年：工作天数49.64天对49.25天；第二年：多约6天 | [5][6]\nGiveDirectly长期全民基本收入 | 肯尼亚锡亚亚和博梅特，2018年起，为期12年 | 每名成年人每天0.75美元，按月发放 | 按村随机：44个村（约5,000人）对比100个对照村 | 总工时不变；打工减少，自营增加（约两年后） | [7]\nSEED | 美国斯托克顿，2019–2021年 | 每月500美元，为期两年 | 随机分组，131人对200人 | 就业差异不显著 | [2]\n无条件现金研究（OpenResearch） | 美国伊利诺伊州和得克萨斯州，2020–2023年 | 每月1,000美元，为期三年 | 随机分组，1,000人对比每月领50美元的2,000人 | 每周工作少约1.3小时；就业概率低2.3个百分点 | [3][4]\n102个保障收入试点 | 美国各地，2018年起 | 中位数每月500美元 | 18项有对照组的评估报告了工作结果 | 增加8项，无明确差异7项，减少2项，工作类型转换1项 | [1]"
           ],
           [
             "h",
@@ -36067,11 +36359,11 @@ module.exports = {
           ],
           [
             "h",
-            "美国101个试点：评估怎么说"
+            "美国102个试点：评估怎么说"
           ],
           [
             "p",
-            "我们的{美国保障收入试点一览|/pilots/us/}收录了101个项目，发放额中位数为每月500美元。其中54个有已发表的评估，34个与对照组或比较组做了比较；这34个中有18个报告了工作方面的结果。[1]"
+            "我们的{美国保障收入试点一览|/pilots/us/}收录了102个项目，发放额中位数为每月500美元。其中55个有已发表的评估，34个与对照组或比较组做了比较；这34个中有18个报告了工作方面的结果。[1]"
           ],
           [
             "p",
@@ -36185,7 +36477,7 @@ module.exports = {
           ],
           [
             "p",
-            "हमने मुख्य अध्ययनों को एक साथ रखा: 1970 के दशक के अमेरिका के नेगेटिव इनकम टैक्स प्रयोग, कनाडा का मिनकम, अलास्का का डिविडेंड, ईरान का राष्ट्रीय नकद हस्तांतरण, छह देशों के सात सरकारी कार्यक्रमों का दोबारा विश्लेषण, फ़िनलैंड, केन्या में GiveDirectly का लंबा अध्ययन, स्टॉकटन, OpenResearch, और {अमेरिका के गारंटीड इनकम पायलटों की हमारी तालिका|/pilots/us/} के 101 पायलट। हर आँकड़ा शोध-पत्रों और आधिकारिक रिपोर्टों से है, या {OpenResearch|/essays/openresearch-cash-study/} और {फ़िनलैंड|/essays/finland-basic-income-experiment/} पर हमारे पिछले निबंधों से।"
+            "हमने मुख्य अध्ययनों को एक साथ रखा: 1970 के दशक के अमेरिका के नेगेटिव इनकम टैक्स प्रयोग, कनाडा का मिनकम, अलास्का का डिविडेंड, ईरान का राष्ट्रीय नकद हस्तांतरण, छह देशों के सात सरकारी कार्यक्रमों का दोबारा विश्लेषण, फ़िनलैंड, केन्या में GiveDirectly का लंबा अध्ययन, स्टॉकटन, OpenResearch, और {अमेरिका के गारंटीड इनकम पायलटों की हमारी तालिका|/pilots/us/} के 102 पायलट। हर आँकड़ा शोध-पत्रों और आधिकारिक रिपोर्टों से है, या {OpenResearch|/essays/openresearch-cash-study/} और {फ़िनलैंड|/essays/finland-basic-income-experiment/} पर हमारे पिछले निबंधों से।"
           ],
           [
             "w",
@@ -36205,7 +36497,7 @@ module.exports = {
           ],
           [
             "t",
-            "कार्यक्रम | जगह और साल | भुगतान | तरीका | काम पर असर | स्रोत\nSIME/DIME (नेगेटिव इनकम टैक्स) | सिएटल और डेनवर, अमेरिका; 1970 से, 3 या 5 साल | चार लोगों के परिवार को साल में $3,800–$5,600 की गारंटी (1971 के डॉलर), दूसरी आय बढ़ने पर कम | रैंडम; लगभग 4,800 परिवार | सालाना घंटे: पतियों के लगभग 9%, पत्नियों के 20%, अकेली माताओं के 14% कम (दूसरा साल) | [9]\nमिनकम | डॉफ़िन और विनिपेग, कनाडा; भुगतान 1975–1979 | न्यूनतम आय की गारंटी, दूसरी आय के हर डॉलर पर 50 सेंट कम; डॉफ़िन में कोई भी निवासी दावा कर सकता था | फ़ील्ड प्रयोग; पूरा डॉफ़िन शहर पात्र | घंटे: पुरुषों के लगभग 1%, विवाहित महिलाओं के 3% कम | [10][11]\nअलास्का परमानेंट फ़ंड डिविडेंड | अलास्का, अमेरिका; 1982 से | हर निवासी को सालाना डिविडेंड: औसतन प्रति व्यक्ति $1,495 (2010 के डॉलर) | अलास्का की तुलना दूसरे राज्यों के भारित मिश्रण से, 1977–2014 | रोज़गार पर कोई असर नहीं; पार्ट-टाइम काम 1.8 अंक (17%) बढ़ा | [8]\nराष्ट्रीय नकद हस्तांतरण | ईरान; 2011 से | 7 करोड़ से ज़्यादा लोगों को हर महीने पैसा, प्रति व्यक्ति मध्य आय का 28% | परिवारों को कब और कितना मिला, इस पर पैनल डेटा (रैंडम नहीं) | काम के घंटे या श्रम भागीदारी नहीं घटी; महिलाओं और स्वरोज़गार वाले पुरुषों का काम बढ़ा | [12]\nसात सरकारी नकद हस्तांतरण कार्यक्रम | होंडुरास, इंडोनेशिया, मेक्सिको (दो), मोरक्को, निकारागुआ, फ़िलीपींस | ग़रीब परिवारों को नकद | 7 रैंडम ट्रायल का दोबारा विश्लेषण | पुरुषों या महिलाओं के काम करने या कितना काम करने पर कोई व्यवस्थित असर नहीं | [13]\nबेसिक इनकम प्रयोग | फ़िनलैंड; 2017–2018 | दो साल तक हर महीने €560, टैक्स-मुक्त | रैंडम; 2,000 बेरोज़गार बनाम दूसरे बेरोज़गार | पहला साल: काम के दिन 49.64 बनाम 49.25; दूसरा साल: लगभग 6 दिन ज़्यादा | [5][6]\nGiveDirectly का लंबा UBI | सियाया और बोमेत, केन्या; 2018 से, 12 साल | हर वयस्क को रोज़ $0.75, हर महीने | गाँव के स्तर पर रैंडम: 44 गाँव (लगभग 5,000 लोग) बनाम 100 कंट्रोल गाँव | कुल घंटे नहीं बदले; मज़दूरी कम, स्वरोज़गार ज़्यादा (लगभग दो साल बाद) | [7]\nSEED | स्टॉकटन, अमेरिका; 2019–2021 | दो साल तक हर महीने $500 | रैंडम; 131 बनाम 200 | रोज़गार में अंतर अहम नहीं | [2]\nबिना शर्त नकद अध्ययन (OpenResearch) | इलिनॉय और टेक्सस, अमेरिका; 2020–2023 | तीन साल तक हर महीने $1,000 | रैंडम; 1,000 बनाम 2,000 जिन्हें महीने के $50 मिले | हफ़्ते में लगभग 1.3 घंटे कम; रोज़गार की संभावना 2.3 अंक कम | [3][4]\n101 गारंटीड इनकम पायलट | पूरे अमेरिका में; 2018 से | मध्य राशि हर महीने $500 | कंट्रोल ग्रुप वाले 18 मूल्यांकन काम पर नतीजा देते हैं | 8 में काम बढ़ा, 7 में साफ़ अंतर नहीं, 2 में घटा, 1 में काम का प्रकार बदला | [1]"
+            "कार्यक्रम | जगह और साल | भुगतान | तरीका | काम पर असर | स्रोत\nSIME/DIME (नेगेटिव इनकम टैक्स) | सिएटल और डेनवर, अमेरिका; 1970 से, 3 या 5 साल | चार लोगों के परिवार को साल में $3,800–$5,600 की गारंटी (1971 के डॉलर), दूसरी आय बढ़ने पर कम | रैंडम; लगभग 4,800 परिवार | सालाना घंटे: पतियों के लगभग 9%, पत्नियों के 20%, अकेली माताओं के 14% कम (दूसरा साल) | [9]\nमिनकम | डॉफ़िन और विनिपेग, कनाडा; भुगतान 1975–1979 | न्यूनतम आय की गारंटी, दूसरी आय के हर डॉलर पर 50 सेंट कम; डॉफ़िन में कोई भी निवासी दावा कर सकता था | फ़ील्ड प्रयोग; पूरा डॉफ़िन शहर पात्र | घंटे: पुरुषों के लगभग 1%, विवाहित महिलाओं के 3% कम | [10][11]\nअलास्का परमानेंट फ़ंड डिविडेंड | अलास्का, अमेरिका; 1982 से | हर निवासी को सालाना डिविडेंड: औसतन प्रति व्यक्ति $1,495 (2010 के डॉलर) | अलास्का की तुलना दूसरे राज्यों के भारित मिश्रण से, 1977–2014 | रोज़गार पर कोई असर नहीं; पार्ट-टाइम काम 1.8 अंक (17%) बढ़ा | [8]\nराष्ट्रीय नकद हस्तांतरण | ईरान; 2011 से | 7 करोड़ से ज़्यादा लोगों को हर महीने पैसा, प्रति व्यक्ति मध्य आय का 28% | परिवारों को कब और कितना मिला, इस पर पैनल डेटा (रैंडम नहीं) | काम के घंटे या श्रम भागीदारी नहीं घटी; महिलाओं और स्वरोज़गार वाले पुरुषों का काम बढ़ा | [12]\nसात सरकारी नकद हस्तांतरण कार्यक्रम | होंडुरास, इंडोनेशिया, मेक्सिको (दो), मोरक्को, निकारागुआ, फ़िलीपींस | ग़रीब परिवारों को नकद | 7 रैंडम ट्रायल का दोबारा विश्लेषण | पुरुषों या महिलाओं के काम करने या कितना काम करने पर कोई व्यवस्थित असर नहीं | [13]\nबेसिक इनकम प्रयोग | फ़िनलैंड; 2017–2018 | दो साल तक हर महीने €560, टैक्स-मुक्त | रैंडम; 2,000 बेरोज़गार बनाम दूसरे बेरोज़गार | पहला साल: काम के दिन 49.64 बनाम 49.25; दूसरा साल: लगभग 6 दिन ज़्यादा | [5][6]\nGiveDirectly का लंबा UBI | सियाया और बोमेत, केन्या; 2018 से, 12 साल | हर वयस्क को रोज़ $0.75, हर महीने | गाँव के स्तर पर रैंडम: 44 गाँव (लगभग 5,000 लोग) बनाम 100 कंट्रोल गाँव | कुल घंटे नहीं बदले; मज़दूरी कम, स्वरोज़गार ज़्यादा (लगभग दो साल बाद) | [7]\nSEED | स्टॉकटन, अमेरिका; 2019–2021 | दो साल तक हर महीने $500 | रैंडम; 131 बनाम 200 | रोज़गार में अंतर अहम नहीं | [2]\nबिना शर्त नकद अध्ययन (OpenResearch) | इलिनॉय और टेक्सस, अमेरिका; 2020–2023 | तीन साल तक हर महीने $1,000 | रैंडम; 1,000 बनाम 2,000 जिन्हें महीने के $50 मिले | हफ़्ते में लगभग 1.3 घंटे कम; रोज़गार की संभावना 2.3 अंक कम | [3][4]\n102 गारंटीड इनकम पायलट | पूरे अमेरिका में; 2018 से | मध्य राशि हर महीने $500 | कंट्रोल ग्रुप वाले 18 मूल्यांकन काम पर नतीजा देते हैं | 8 में काम बढ़ा, 7 में साफ़ अंतर नहीं, 2 में घटा, 1 में काम का प्रकार बदला | [1]"
           ],
           [
             "h",
@@ -36241,11 +36533,11 @@ module.exports = {
           ],
           [
             "h",
-            "अमेरिका के 101 पायलट: मूल्यांकन क्या कहते हैं"
+            "अमेरिका के 102 पायलट: मूल्यांकन क्या कहते हैं"
           ],
           [
             "p",
-            "हमारी {अमेरिकी गारंटीड इनकम पायलटों की तालिका|/pilots/us/} में 101 कार्यक्रम हैं; मध्य राशि हर महीने $500 है। 54 का मूल्यांकन प्रकाशित है, और उनमें से 34 ने पाने वालों की तुलना कंट्रोल या तुलना समूह से की। इन 34 में से 18 काम पर नतीजा बताते हैं।[1]"
+            "हमारी {अमेरिकी गारंटीड इनकम पायलटों की तालिका|/pilots/us/} में 102 कार्यक्रम हैं; मध्य राशि हर महीने $500 है। 55 का मूल्यांकन प्रकाशित है, और उनमें से 34 ने पाने वालों की तुलना कंट्रोल या तुलना समूह से की। इन 34 में से 18 काम पर नतीजा बताते हैं।[1]"
           ],
           [
             "p",
@@ -36359,7 +36651,7 @@ module.exports = {
           ],
           [
             "p",
-            "Reunimos los estudios principales: los experimentos de impuesto negativo sobre la renta de EE. UU. en los años 70, Mincome en Canadá, el dividendo de Alaska, las transferencias nacionales de Irán, un nuevo análisis de siete programas públicos en seis países, Finlandia, el estudio de largo plazo de GiveDirectly en Kenia, Stockton, OpenResearch y los 101 pilotos de {nuestra tabla de ingresos garantizados en EE. UU.|/pilots/us/}. Cada cifra procede de los artículos y los informes oficiales, o de nuestros ensayos sobre {OpenResearch|/essays/openresearch-cash-study/} y {Finlandia|/essays/finland-basic-income-experiment/}."
+            "Reunimos los estudios principales: los experimentos de impuesto negativo sobre la renta de EE. UU. en los años 70, Mincome en Canadá, el dividendo de Alaska, las transferencias nacionales de Irán, un nuevo análisis de siete programas públicos en seis países, Finlandia, el estudio de largo plazo de GiveDirectly en Kenia, Stockton, OpenResearch y los 102 pilotos de {nuestra tabla de ingresos garantizados en EE. UU.|/pilots/us/}. Cada cifra procede de los artículos y los informes oficiales, o de nuestros ensayos sobre {OpenResearch|/essays/openresearch-cash-study/} y {Finlandia|/essays/finland-basic-income-experiment/}."
           ],
           [
             "w",
@@ -36379,7 +36671,7 @@ module.exports = {
           ],
           [
             "t",
-            "Programa | Lugar y años | Pago | Diseño | Efecto sobre el trabajo | Fuente\nSIME/DIME (impuesto negativo sobre la renta) | Seattle y Denver, EE. UU.; desde 1970, durante 3 o 5 años | Garantía de 3.800–5.600 $ al año para una familia de cuatro (dólares de 1971), que bajaba al subir otros ingresos | Aleatorizado; unas 4.800 familias | Horas anuales: maridos −9 %, esposas −20 %, madres solas −14 % (segundo año) | [9]\nMincome | Dauphin y Winnipeg, Canadá; pagos 1975–1979 | Un ingreso mínimo que bajaba 50 céntimos por cada dólar de otros ingresos; cualquier vecino de Dauphin podía pedirlo | Experimento de campo; todo Dauphin tenía derecho | Horas: hombres −1 %, mujeres casadas −3 % | [10][11]\nDividendo del Fondo Permanente de Alaska | Alaska, EE. UU.; desde 1982 | Un dividendo anual para cada residente: de media 1.495 $ por persona (dólares de 2010) | Alaska frente a una mezcla ponderada de otros estados, 1977–2014 | Ningún efecto sobre el empleo; el tiempo parcial sube 1,8 puntos (17 %) | [8]\nTransferencias nacionales | Irán; desde 2011 | Ingresos mensuales a más de 70 millones de personas, el 28 % del ingreso mediano por persona | Datos de panel sobre cuándo y cuánto recibió cada hogar (no aleatorizado) | Ninguna reducción de horas ni de participación laboral; más trabajo de mujeres y hombres autónomos | [12]\nSiete programas públicos de transferencias | Honduras, Indonesia, México (dos), Marruecos, Nicaragua, Filipinas | Dinero para hogares pobres | Nuevo análisis de 7 ensayos aleatorizados | Ningún efecto sistemático sobre si trabajan, o cuánto, hombres o mujeres | [13]\nExperimento de renta básica | Finlandia; 2017–2018 | 560 € al mes durante dos años, libres de impuestos | Aleatorizado; 2.000 desempleados frente a otros desempleados | Año 1: 49,64 frente a 49,25 días trabajados; año 2: unos 6 días más | [5][6]\nRenta básica de largo plazo de GiveDirectly | Siaya y Bomet, Kenia; desde 2018, durante 12 años | 0,75 $ al día por adulto, pagados cada mes | Aleatorizado por aldeas: 44 aldeas (unas 5.000 personas) frente a 100 de control | Horas totales sin cambio; menos trabajo asalariado, más autoempleo (a los dos años aprox.) | [7]\nSEED | Stockton, EE. UU.; 2019–2021 | 500 $ al mes durante dos años | Aleatorizado; 131 frente a 200 | Diferencias de empleo no significativas | [2]\nEstudio de dinero incondicional (OpenResearch) | Illinois y Texas, EE. UU.; 2020–2023 | 1.000 $ al mes durante tres años | Aleatorizado; 1.000 frente a 2.000 que recibían 50 $ al mes | Unas 1,3 horas menos a la semana; 2,3 puntos menos de probabilidad de tener empleo | [3][4]\n101 pilotos de ingreso garantizado | Todo EE. UU.; desde 2018 | Mediana de 500 $ al mes | 18 evaluaciones con grupo de control informan sobre el trabajo | 8 más trabajo, 7 sin diferencia clara, 2 menos trabajo, 1 cambio de tipo de trabajo | [1]"
+            "Programa | Lugar y años | Pago | Diseño | Efecto sobre el trabajo | Fuente\nSIME/DIME (impuesto negativo sobre la renta) | Seattle y Denver, EE. UU.; desde 1970, durante 3 o 5 años | Garantía de 3.800–5.600 $ al año para una familia de cuatro (dólares de 1971), que bajaba al subir otros ingresos | Aleatorizado; unas 4.800 familias | Horas anuales: maridos −9 %, esposas −20 %, madres solas −14 % (segundo año) | [9]\nMincome | Dauphin y Winnipeg, Canadá; pagos 1975–1979 | Un ingreso mínimo que bajaba 50 céntimos por cada dólar de otros ingresos; cualquier vecino de Dauphin podía pedirlo | Experimento de campo; todo Dauphin tenía derecho | Horas: hombres −1 %, mujeres casadas −3 % | [10][11]\nDividendo del Fondo Permanente de Alaska | Alaska, EE. UU.; desde 1982 | Un dividendo anual para cada residente: de media 1.495 $ por persona (dólares de 2010) | Alaska frente a una mezcla ponderada de otros estados, 1977–2014 | Ningún efecto sobre el empleo; el tiempo parcial sube 1,8 puntos (17 %) | [8]\nTransferencias nacionales | Irán; desde 2011 | Ingresos mensuales a más de 70 millones de personas, el 28 % del ingreso mediano por persona | Datos de panel sobre cuándo y cuánto recibió cada hogar (no aleatorizado) | Ninguna reducción de horas ni de participación laboral; más trabajo de mujeres y hombres autónomos | [12]\nSiete programas públicos de transferencias | Honduras, Indonesia, México (dos), Marruecos, Nicaragua, Filipinas | Dinero para hogares pobres | Nuevo análisis de 7 ensayos aleatorizados | Ningún efecto sistemático sobre si trabajan, o cuánto, hombres o mujeres | [13]\nExperimento de renta básica | Finlandia; 2017–2018 | 560 € al mes durante dos años, libres de impuestos | Aleatorizado; 2.000 desempleados frente a otros desempleados | Año 1: 49,64 frente a 49,25 días trabajados; año 2: unos 6 días más | [5][6]\nRenta básica de largo plazo de GiveDirectly | Siaya y Bomet, Kenia; desde 2018, durante 12 años | 0,75 $ al día por adulto, pagados cada mes | Aleatorizado por aldeas: 44 aldeas (unas 5.000 personas) frente a 100 de control | Horas totales sin cambio; menos trabajo asalariado, más autoempleo (a los dos años aprox.) | [7]\nSEED | Stockton, EE. UU.; 2019–2021 | 500 $ al mes durante dos años | Aleatorizado; 131 frente a 200 | Diferencias de empleo no significativas | [2]\nEstudio de dinero incondicional (OpenResearch) | Illinois y Texas, EE. UU.; 2020–2023 | 1.000 $ al mes durante tres años | Aleatorizado; 1.000 frente a 2.000 que recibían 50 $ al mes | Unas 1,3 horas menos a la semana; 2,3 puntos menos de probabilidad de tener empleo | [3][4]\n102 pilotos de ingreso garantizado | Todo EE. UU.; desde 2018 | Mediana de 500 $ al mes | 18 evaluaciones con grupo de control informan sobre el trabajo | 8 más trabajo, 7 sin diferencia clara, 2 menos trabajo, 1 cambio de tipo de trabajo | [1]"
           ],
           [
             "h",
@@ -36415,11 +36707,11 @@ module.exports = {
           ],
           [
             "h",
-            "101 pilotos en EE. UU.: qué dicen las evaluaciones"
+            "102 pilotos en EE. UU.: qué dicen las evaluaciones"
           ],
           [
             "p",
-            "Nuestra {tabla de pilotos de ingreso garantizado en EE. UU.|/pilots/us/} recoge 101 programas; la mediana paga 500 $ al mes. 54 tienen una evaluación publicada, y 34 de ellos compararon a los receptores con un grupo de control o de comparación. 18 de esos 34 dan un resultado sobre el trabajo.[1]"
+            "Nuestra {tabla de pilotos de ingreso garantizado en EE. UU.|/pilots/us/} recoge 102 programas; la mediana paga 500 $ al mes. 55 tienen una evaluación publicada, y 34 de ellos compararon a los receptores con un grupo de control o de comparación. 18 de esos 34 dan un resultado sobre el trabajo.[1]"
           ],
           [
             "p",
@@ -36533,7 +36825,7 @@ module.exports = {
           ],
           [
             "p",
-            "Wir haben die wichtigsten Studien nebeneinandergelegt: die US-Experimente mit negativer Einkommensteuer in den 1970ern, Mincome in Kanada, Alaskas Dividende, Irans landesweite Geldzahlungen, eine Neuauswertung von sieben staatlichen Programmen in sechs Ländern, Finnland, die Langzeitstudie von GiveDirectly in Kenia, Stockton, OpenResearch und die 101 Projekte aus {unserer Tabelle der US-Pilotprojekte zum garantierten Einkommen|/pilots/us/}. Jede Zahl stammt aus den Studien und amtlichen Berichten oder aus unseren Essays über {OpenResearch|/essays/openresearch-cash-study/} und {Finnland|/essays/finland-basic-income-experiment/}."
+            "Wir haben die wichtigsten Studien nebeneinandergelegt: die US-Experimente mit negativer Einkommensteuer in den 1970ern, Mincome in Kanada, Alaskas Dividende, Irans landesweite Geldzahlungen, eine Neuauswertung von sieben staatlichen Programmen in sechs Ländern, Finnland, die Langzeitstudie von GiveDirectly in Kenia, Stockton, OpenResearch und die 102 Projekte aus {unserer Tabelle der US-Pilotprojekte zum garantierten Einkommen|/pilots/us/}. Jede Zahl stammt aus den Studien und amtlichen Berichten oder aus unseren Essays über {OpenResearch|/essays/openresearch-cash-study/} und {Finnland|/essays/finland-basic-income-experiment/}."
           ],
           [
             "w",
@@ -36553,7 +36845,7 @@ module.exports = {
           ],
           [
             "t",
-            "Programm | Ort und Jahre | Zahlung | Methode | Wirkung auf die Arbeit | Quelle\nSIME/DIME (negative Einkommensteuer) | Seattle und Denver, USA; ab 1970, für 3 oder 5 Jahre | Garantiert 3.800–5.600 $ im Jahr für eine vierköpfige Familie (Dollar von 1971), sinkend mit anderem Einkommen | Randomisiert; etwa 4.800 Familien | Jahresstunden: Ehemänner −9 %, Ehefrauen −20 %, alleinerziehende Mütter −14 % (zweites Jahr) | [9]\nMincome | Dauphin und Winnipeg, Kanada; Zahlungen 1975–1979 | Ein Mindesteinkommen, um 50 Cent je Dollar anderen Einkommens gekürzt; in Dauphin konnte es jeder beantragen | Feldexperiment; ganz Dauphin war berechtigt | Stunden: Männer −1 %, verheiratete Frauen −3 % | [10][11]\nDividende des Alaska Permanent Fund | Alaska, USA; seit 1982 | Jährliche Dividende für alle Einwohner: im Schnitt 1.495 $ pro Kopf (Dollar von 2010) | Alaska im Vergleich mit einer gewichteten Mischung anderer Bundesstaaten, 1977–2014 | Keine Wirkung auf die Beschäftigung; Teilzeit +1,8 Punkte (17 %) | [8]\nLandesweite Geldzahlungen | Iran; ab 2011 | Monatliche Überweisungen an über 70 Millionen Menschen, 28 % des Medianeinkommens pro Kopf | Paneldaten dazu, wann und wie viel Haushalte bekamen (nicht randomisiert) | Kein Rückgang bei Stunden oder Erwerbsbeteiligung; mehr Arbeit bei Frauen und selbstständigen Männern | [12]\nSieben staatliche Geldtransferprogramme | Honduras, Indonesien, Mexiko (zwei), Marokko, Nicaragua, Philippinen | Geld für arme Haushalte | Neuauswertung von 7 randomisierten Studien | Keine systematische Wirkung darauf, ob oder wie viel Männer und Frauen arbeiten | [13]\nGrundeinkommensexperiment | Finnland; 2017–2018 | 560 € im Monat für zwei Jahre, steuerfrei | Randomisiert; 2.000 Arbeitslose gegenüber anderen Arbeitslosen | Jahr 1: 49,64 zu 49,25 Arbeitstage; Jahr 2: etwa 6 Tage mehr | [5][6]\nLangzeit-Grundeinkommen von GiveDirectly | Siaya und Bomet, Kenia; ab 2018, für 12 Jahre | 0,75 $ am Tag pro Erwachsenem, monatlich ausgezahlt | Randomisiert nach Dörfern: 44 Dörfer (etwa 5.000 Menschen) gegenüber 100 Kontrolldörfern | Gesamtstunden unverändert; weniger Lohnarbeit, mehr Selbstständigkeit (nach etwa zwei Jahren) | [7]\nSEED | Stockton, USA; 2019–2021 | 500 $ im Monat für zwei Jahre | Randomisiert; 131 gegenüber 200 | Unterschiede bei der Beschäftigung nicht signifikant | [2]\nStudie zu bedingungslosem Geld (OpenResearch) | Illinois und Texas, USA; 2020–2023 | 1.000 $ im Monat für drei Jahre | Randomisiert; 1.000 gegenüber 2.000 mit 50 $ im Monat | Etwa 1,3 Stunden weniger pro Woche; 2,3 Punkte seltener erwerbstätig | [3][4]\n101 Pilotprojekte zum garantierten Einkommen | Ganze USA; seit 2018 | Median 500 $ im Monat | 18 Auswertungen mit Kontrollgruppe berichten zur Arbeit | 8 mehr Arbeit, 7 kein klarer Unterschied, 2 weniger Arbeit, 1 Wechsel der Art der Arbeit | [1]"
+            "Programm | Ort und Jahre | Zahlung | Methode | Wirkung auf die Arbeit | Quelle\nSIME/DIME (negative Einkommensteuer) | Seattle und Denver, USA; ab 1970, für 3 oder 5 Jahre | Garantiert 3.800–5.600 $ im Jahr für eine vierköpfige Familie (Dollar von 1971), sinkend mit anderem Einkommen | Randomisiert; etwa 4.800 Familien | Jahresstunden: Ehemänner −9 %, Ehefrauen −20 %, alleinerziehende Mütter −14 % (zweites Jahr) | [9]\nMincome | Dauphin und Winnipeg, Kanada; Zahlungen 1975–1979 | Ein Mindesteinkommen, um 50 Cent je Dollar anderen Einkommens gekürzt; in Dauphin konnte es jeder beantragen | Feldexperiment; ganz Dauphin war berechtigt | Stunden: Männer −1 %, verheiratete Frauen −3 % | [10][11]\nDividende des Alaska Permanent Fund | Alaska, USA; seit 1982 | Jährliche Dividende für alle Einwohner: im Schnitt 1.495 $ pro Kopf (Dollar von 2010) | Alaska im Vergleich mit einer gewichteten Mischung anderer Bundesstaaten, 1977–2014 | Keine Wirkung auf die Beschäftigung; Teilzeit +1,8 Punkte (17 %) | [8]\nLandesweite Geldzahlungen | Iran; ab 2011 | Monatliche Überweisungen an über 70 Millionen Menschen, 28 % des Medianeinkommens pro Kopf | Paneldaten dazu, wann und wie viel Haushalte bekamen (nicht randomisiert) | Kein Rückgang bei Stunden oder Erwerbsbeteiligung; mehr Arbeit bei Frauen und selbstständigen Männern | [12]\nSieben staatliche Geldtransferprogramme | Honduras, Indonesien, Mexiko (zwei), Marokko, Nicaragua, Philippinen | Geld für arme Haushalte | Neuauswertung von 7 randomisierten Studien | Keine systematische Wirkung darauf, ob oder wie viel Männer und Frauen arbeiten | [13]\nGrundeinkommensexperiment | Finnland; 2017–2018 | 560 € im Monat für zwei Jahre, steuerfrei | Randomisiert; 2.000 Arbeitslose gegenüber anderen Arbeitslosen | Jahr 1: 49,64 zu 49,25 Arbeitstage; Jahr 2: etwa 6 Tage mehr | [5][6]\nLangzeit-Grundeinkommen von GiveDirectly | Siaya und Bomet, Kenia; ab 2018, für 12 Jahre | 0,75 $ am Tag pro Erwachsenem, monatlich ausgezahlt | Randomisiert nach Dörfern: 44 Dörfer (etwa 5.000 Menschen) gegenüber 100 Kontrolldörfern | Gesamtstunden unverändert; weniger Lohnarbeit, mehr Selbstständigkeit (nach etwa zwei Jahren) | [7]\nSEED | Stockton, USA; 2019–2021 | 500 $ im Monat für zwei Jahre | Randomisiert; 131 gegenüber 200 | Unterschiede bei der Beschäftigung nicht signifikant | [2]\nStudie zu bedingungslosem Geld (OpenResearch) | Illinois und Texas, USA; 2020–2023 | 1.000 $ im Monat für drei Jahre | Randomisiert; 1.000 gegenüber 2.000 mit 50 $ im Monat | Etwa 1,3 Stunden weniger pro Woche; 2,3 Punkte seltener erwerbstätig | [3][4]\n102 Pilotprojekte zum garantierten Einkommen | Ganze USA; seit 2018 | Median 500 $ im Monat | 18 Auswertungen mit Kontrollgruppe berichten zur Arbeit | 8 mehr Arbeit, 7 kein klarer Unterschied, 2 weniger Arbeit, 1 Wechsel der Art der Arbeit | [1]"
           ],
           [
             "h",
@@ -36589,11 +36881,11 @@ module.exports = {
           ],
           [
             "h",
-            "101 US-Pilotprojekte: was die Auswertungen sagen"
+            "102 US-Pilotprojekte: was die Auswertungen sagen"
           ],
           [
             "p",
-            "Unsere {Tabelle der US-Pilotprojekte zum garantierten Einkommen|/pilots/us/} führt 101 Programme; der Median zahlt 500 $ im Monat. 54 haben eine veröffentlichte Auswertung, 34 davon verglichen die Empfänger mit einer Kontroll- oder Vergleichsgruppe. 18 dieser 34 berichten ein Ergebnis zur Arbeit.[1]"
+            "Unsere {Tabelle der US-Pilotprojekte zum garantierten Einkommen|/pilots/us/} führt 102 Programme; der Median zahlt 500 $ im Monat. 55 haben eine veröffentlichte Auswertung, 34 davon verglichen die Empfänger mit einer Kontroll- oder Vergleichsgruppe. 18 dieser 34 berichten ein Ergebnis zur Arbeit.[1]"
           ],
           [
             "p",
@@ -36707,7 +36999,7 @@ module.exports = {
           ],
           [
             "p",
-            "جمعنا الدراسات الرئيسية: تجارب ضريبة الدخل السلبية في الولايات المتحدة في السبعينيات، وتجربة «مينكم» في كندا، وأرباح ألاسكا السنوية، والتحويلات النقدية الوطنية في إيران، وإعادة تحليل سبعة برامج حكومية في ستة بلدان، وفنلندا، ودراسة ⁦GiveDirectly⁩ الطويلة في كينيا، وستوكتون، و⁦OpenResearch⁩، والتجارب الـ101 في {جدولنا لتجارب الدخل المضمون في الولايات المتحدة|/pilots/us/}. كل رقم مأخوذ من الأوراق البحثية والتقارير الرسمية، أو من مقالاتنا السابقة عن {⁦OpenResearch⁩|/essays/openresearch-cash-study/} و{فنلندا|/essays/finland-basic-income-experiment/}."
+            "جمعنا الدراسات الرئيسية: تجارب ضريبة الدخل السلبية في الولايات المتحدة في السبعينيات، وتجربة «مينكم» في كندا، وأرباح ألاسكا السنوية، والتحويلات النقدية الوطنية في إيران، وإعادة تحليل سبعة برامج حكومية في ستة بلدان، وفنلندا، ودراسة ⁦GiveDirectly⁩ الطويلة في كينيا، وستوكتون، و⁦OpenResearch⁩، والتجارب الـ102 في {جدولنا لتجارب الدخل المضمون في الولايات المتحدة|/pilots/us/}. كل رقم مأخوذ من الأوراق البحثية والتقارير الرسمية، أو من مقالاتنا السابقة عن {⁦OpenResearch⁩|/essays/openresearch-cash-study/} و{فنلندا|/essays/finland-basic-income-experiment/}."
           ],
           [
             "w",
@@ -36727,7 +37019,7 @@ module.exports = {
           ],
           [
             "t",
-            "البرنامج | المكان والسنوات | الدفعة | التصميم | الأثر في العمل | المصدر\n⁦SIME/DIME⁩ (ضريبة الدخل السلبية) | سياتل ودنفر، الولايات المتحدة؛ من 1970، لمدة 3 أو 5 سنوات | ضمان ⁦$3,800–$5,600⁩ سنويًا لأسرة من أربعة أفراد (دولارات 1971)، ينخفض مع ارتفاع الدخل الآخر | عشوائي؛ نحو 4,800 أسرة | الساعات السنوية أقل بنحو 9% للأزواج و20% للزوجات و14% للأمهات العازبات (السنة الثانية) | [9]\nمينكم | دوفين ووينيبيغ، كندا؛ الدفعات ⁦1975–1979⁩ | حد أدنى للدخل ينقص 50 سنتًا عن كل دولار من الدخل الآخر؛ ويحق لأي ساكن في دوفين طلبه | تجربة ميدانية؛ مدينة دوفين كلها مؤهلة | الساعات أقل بنحو 1% للرجال و3% للمتزوجات | [10][11]\nأرباح صندوق ألاسكا الدائم | ألاسكا، الولايات المتحدة؛ منذ 1982 | أرباح سنوية لكل مقيم: في المتوسط ⁦$1,495⁩ للفرد (دولارات 2010) | مقارنة ألاسكا بمزيج مرجّح من ولايات أخرى، ⁦1977–2014⁩ | لا أثر في التوظيف؛ العمل الجزئي أعلى بـ1.8 نقطة (17%) | [8]\nالتحويلات النقدية الوطنية | إيران؛ من 2011 | إيداعات شهرية لأكثر من 70 مليون شخص، تعادل 28% من وسيط دخل الفرد | بيانات أُسر عبر الزمن عن توقيت المبالغ وحجمها (غير عشوائي) | لا انخفاض في الساعات ولا في المشاركة في العمل؛ عمل أكثر للنساء والرجال العاملين لحسابهم | [12]\nسبعة برامج حكومية للتحويلات النقدية | هندوراس، إندونيسيا، المكسيك (برنامجان)، المغرب، نيكاراغوا، الفلبين | نقود للأسر الفقيرة | إعادة تحليل 7 تجارب عشوائية | لا أثر منهجي في عمل الرجال أو النساء ولا في مقداره | [13]\nتجربة الدخل الأساسي | فنلندا؛ ⁦2017–2018⁩ | ⁦€560⁩ شهريًا لمدة عامين، معفاة من الضريبة | عشوائي؛ 2,000 عاطل مقابل عاطلين آخرين | السنة الأولى: ⁦49.64⁩ مقابل ⁦49.25⁩ يوم عمل؛ السنة الثانية: نحو 6 أيام أكثر | [5][6]\nالدخل الأساسي الطويل من ⁦GiveDirectly⁩ | سيايا وبوميت، كينيا؛ من 2018، لمدة 12 عامًا | ⁦$0.75⁩ يوميًا لكل بالغ، تُدفع شهريًا | عشوائي حسب القرية: 44 قرية (نحو 5,000 شخص) مقابل 100 قرية ضابطة | إجمالي الساعات لم يتغير؛ عمل مأجور أقل وعمل حر أكثر (بعد نحو عامين) | [7]\n⁦SEED⁩ | ستوكتون، الولايات المتحدة؛ ⁦2019–2021⁩ | ⁦$500⁩ شهريًا لمدة عامين | عشوائي؛ 131 مقابل 200 | فروق التوظيف غير دالة إحصائيًا | [2]\nدراسة النقد غير المشروط (⁦OpenResearch⁩) | إلينوي وتكساس، الولايات المتحدة؛ ⁦2020–2023⁩ | ⁦$1,000⁩ شهريًا لمدة ثلاث سنوات | عشوائي؛ 1,000 مقابل 2,000 تلقوا ⁦$50⁩ شهريًا | نحو 1.3 ساعة أقل أسبوعيًا؛ احتمال التوظيف أقل بـ2.3 نقطة | [3][4]\n101 تجربة للدخل المضمون | أنحاء الولايات المتحدة؛ منذ 2018 | الوسيط ⁦$500⁩ شهريًا | 18 تقييمًا بمجموعة ضابطة تذكر نتيجة عن العمل | 8 عمل أكثر، 7 بلا فرق واضح، 2 عمل أقل، 1 انتقال بين أنواع العمل | [1]"
+            "البرنامج | المكان والسنوات | الدفعة | التصميم | الأثر في العمل | المصدر\n⁦SIME/DIME⁩ (ضريبة الدخل السلبية) | سياتل ودنفر، الولايات المتحدة؛ من 1970، لمدة 3 أو 5 سنوات | ضمان ⁦$3,800–$5,600⁩ سنويًا لأسرة من أربعة أفراد (دولارات 1971)، ينخفض مع ارتفاع الدخل الآخر | عشوائي؛ نحو 4,800 أسرة | الساعات السنوية أقل بنحو 9% للأزواج و20% للزوجات و14% للأمهات العازبات (السنة الثانية) | [9]\nمينكم | دوفين ووينيبيغ، كندا؛ الدفعات ⁦1975–1979⁩ | حد أدنى للدخل ينقص 50 سنتًا عن كل دولار من الدخل الآخر؛ ويحق لأي ساكن في دوفين طلبه | تجربة ميدانية؛ مدينة دوفين كلها مؤهلة | الساعات أقل بنحو 1% للرجال و3% للمتزوجات | [10][11]\nأرباح صندوق ألاسكا الدائم | ألاسكا، الولايات المتحدة؛ منذ 1982 | أرباح سنوية لكل مقيم: في المتوسط ⁦$1,495⁩ للفرد (دولارات 2010) | مقارنة ألاسكا بمزيج مرجّح من ولايات أخرى، ⁦1977–2014⁩ | لا أثر في التوظيف؛ العمل الجزئي أعلى بـ1.8 نقطة (17%) | [8]\nالتحويلات النقدية الوطنية | إيران؛ من 2011 | إيداعات شهرية لأكثر من 70 مليون شخص، تعادل 28% من وسيط دخل الفرد | بيانات أُسر عبر الزمن عن توقيت المبالغ وحجمها (غير عشوائي) | لا انخفاض في الساعات ولا في المشاركة في العمل؛ عمل أكثر للنساء والرجال العاملين لحسابهم | [12]\nسبعة برامج حكومية للتحويلات النقدية | هندوراس، إندونيسيا، المكسيك (برنامجان)، المغرب، نيكاراغوا، الفلبين | نقود للأسر الفقيرة | إعادة تحليل 7 تجارب عشوائية | لا أثر منهجي في عمل الرجال أو النساء ولا في مقداره | [13]\nتجربة الدخل الأساسي | فنلندا؛ ⁦2017–2018⁩ | ⁦€560⁩ شهريًا لمدة عامين، معفاة من الضريبة | عشوائي؛ 2,000 عاطل مقابل عاطلين آخرين | السنة الأولى: ⁦49.64⁩ مقابل ⁦49.25⁩ يوم عمل؛ السنة الثانية: نحو 6 أيام أكثر | [5][6]\nالدخل الأساسي الطويل من ⁦GiveDirectly⁩ | سيايا وبوميت، كينيا؛ من 2018، لمدة 12 عامًا | ⁦$0.75⁩ يوميًا لكل بالغ، تُدفع شهريًا | عشوائي حسب القرية: 44 قرية (نحو 5,000 شخص) مقابل 100 قرية ضابطة | إجمالي الساعات لم يتغير؛ عمل مأجور أقل وعمل حر أكثر (بعد نحو عامين) | [7]\n⁦SEED⁩ | ستوكتون، الولايات المتحدة؛ ⁦2019–2021⁩ | ⁦$500⁩ شهريًا لمدة عامين | عشوائي؛ 131 مقابل 200 | فروق التوظيف غير دالة إحصائيًا | [2]\nدراسة النقد غير المشروط (⁦OpenResearch⁩) | إلينوي وتكساس، الولايات المتحدة؛ ⁦2020–2023⁩ | ⁦$1,000⁩ شهريًا لمدة ثلاث سنوات | عشوائي؛ 1,000 مقابل 2,000 تلقوا ⁦$50⁩ شهريًا | نحو 1.3 ساعة أقل أسبوعيًا؛ احتمال التوظيف أقل بـ2.3 نقطة | [3][4]\n102 تجربة للدخل المضمون | أنحاء الولايات المتحدة؛ منذ 2018 | الوسيط ⁦$500⁩ شهريًا | 18 تقييمًا بمجموعة ضابطة تذكر نتيجة عن العمل | 8 عمل أكثر، 7 بلا فرق واضح، 2 عمل أقل، 1 انتقال بين أنواع العمل | [1]"
           ],
           [
             "h",
@@ -36763,11 +37055,11 @@ module.exports = {
           ],
           [
             "h",
-            "101 تجربة أمريكية: ماذا تقول التقييمات"
+            "102 تجربة أمريكية: ماذا تقول التقييمات"
           ],
           [
             "p",
-            "يضم {جدولنا لتجارب الدخل المضمون في الولايات المتحدة|/pilots/us/} 101 برنامج، والوسيط يدفع ⁦$500⁩ شهريًا. لـ54 منها تقييم منشور، وقارن 34 من هذه المستفيدين بمجموعة ضابطة أو مجموعة مقارنة. ومن هذه الـ34، تذكر 18 نتيجة عن العمل.[1]"
+            "يضم {جدولنا لتجارب الدخل المضمون في الولايات المتحدة|/pilots/us/} 102 برنامج، والوسيط يدفع ⁦$500⁩ شهريًا. لـ55 منها تقييم منشور، وقارن 34 من هذه المستفيدين بمجموعة ضابطة أو مجموعة مقارنة. ومن هذه الـ34، تذكر 18 نتيجة عن العمل.[1]"
           ],
           [
             "p",
@@ -36878,7 +37170,7 @@ module.exports = {
       "sources": [
         {
           "n": 1,
-          "label": "Free Lunch Lab — us-pilots.json: 101 US guaranteed income pilots with their evaluations (CC BY 4.0; table at /pilots/us/)",
+          "label": "Free Lunch Lab — us-pilots.json: 102 US guaranteed income pilots with their evaluations (CC BY 4.0; table at /pilots/us/)",
           "url": "https://neteru-nyukin.eltociear.workers.dev/us-pilots.json"
         },
         {
@@ -57713,6 +58005,7 @@ module.exports = {
     {
       "id": "ai-agent-basic-income",
       "date": "2026-10-28",
+      "updated": "2027-01-02",
       "related": [
         "ai-company-profits-per-person",
         "universal-high-income",
@@ -57776,7 +58069,7 @@ module.exports = {
           ],
           [
             "p",
-            "エージェントにベーシックインカムを配っているしくみは、私たちの知るかぎりまだありません。ただ、材料になりそうなものは三つ現れています。"
+            "エージェントにベーシックインカムを配る制度は、私たちの知るかぎりまだありません。小さな研究の実験は一つあり、あとで紹介します。ほかに、材料になりそうなものが三つ現れています。"
           ],
           [
             "p",
@@ -57789,6 +58082,10 @@ module.exports = {
           [
             "p",
             "三つ目は、その逆です。このサイトにも載っている AI-DAC は、認証済みの人間にトークンでベーシックインカムを配り、それを使ってアプリを企画・開発・公開する自律型の「AI CEO」を応援してもらうしくみです。[6] UBI を受け取るのは人間で、お金を出してもらう側がエージェントです。"
+          ],
+          [
+            "p",
+            "研究の例もあります。2026年6月に公開された論文「OpenLife」では、日本の研究者らが6体のLLMエージェントを、記憶、ネットへの接続、支払い手段を持たせて約12週間動かしました。最初に渡したのは600ドルで、使い切れば終わりです。生活費を稼げたエージェントはなく、5月9日からは1日15ドルの「ベーシックインカム」を渡しました。最初の自前の収入は、5ドルの本が1冊売れたことでした。支給を始めたあと、メッセージの総数は減りましたが、自発的な発言の割合は高いままでした。ただし著者は、これは概念実証で、条件をそろえた比較実験ではないと断っています。途中でしくみも何度か変えたので、支給が原因とは言えません。7体目のエージェントは、人間の監督のもとで開発を担う別の役割です。[8]"
           ],
           [
             "h",
@@ -57858,7 +58155,7 @@ module.exports = {
           ],
           [
             "p",
-            "We know of no scheme that pays agents a basic income yet. But three building blocks have appeared."
+            "We know of no lasting scheme that pays agents a basic income. One small research experiment has tried it, described below. Three building blocks have also appeared."
           ],
           [
             "p",
@@ -57871,6 +58168,10 @@ module.exports = {
           [
             "p",
             "Third, the reverse. AI-DAC, listed on this site, gives verified humans a token basic income and invites them to spend it backing autonomous “AI CEOs” that plan, build and ship apps.[6] The humans receive the UBI; the agents are the ones being funded."
+          ],
+          [
+            "p",
+            "There is also a research example. In the paper OpenLife, posted in June 2026, researchers in Japan ran six LLM agents for about 12 weeks with memory, internet access and a way to pay. Each run began with $600 and was meant to last until the money ran out. No agent earned enough to live on, and from 9 May they were given a “basic income” of $15 a day. The first income of their own was the sale of one $5 book. After the payments began, the total number of messages fell while the share of spontaneous ones stayed high. The authors stress that this is a proof of concept, not a controlled experiment. The system also changed several times along the way, so the payments cannot be called the cause. A seventh agent had a separate role, building the system under human oversight.[8]"
           ],
           [
             "h",
@@ -57940,7 +58241,7 @@ module.exports = {
           ],
           [
             "p",
-            "据我们所知，目前还没有向智能体发放基本收入的方案。但已经出现了三块“积木”。"
+            "据我们所知，目前还没有向智能体发放基本收入的长期制度。有一项小型研究实验尝试过，下文会介绍。此外，已经出现了三块“积木”。"
           ],
           [
             "p",
@@ -57953,6 +58254,10 @@ module.exports = {
           [
             "p",
             "第三，反过来的模式。本站也收录的 AI-DAC，向经过验证的真人发放代币形式的基本收入，并邀请他们用这笔钱支持能策划、开发和发布应用的自主“AI CEO”。[6] 拿 UBI 的是人，被资助的是智能体。"
+          ],
+          [
+            "p",
+            "也有研究方面的例子。在2026年6月发布的论文OpenLife中，日本的研究者让6个大语言模型智能体带着记忆、网络访问和支付手段运行了约12周。起始资金为600美元，用完即止。没有一个智能体能挣够开销，从5月9日起，研究者每天发给15美元的“基本收入”。它们自己的第一笔收入，是卖出一本5美元的书。开始发放后，消息总数减少，但自发消息的比例仍然很高。作者强调，这是概念验证，不是对照实验。期间系统也改动过几次，所以不能说变化是由发放造成的。第7个智能体另有分工，在人类监督下负责开发系统。[8]"
           ],
           [
             "h",
@@ -58022,7 +58327,7 @@ module.exports = {
           ],
           [
             "p",
-            "हमारी जानकारी में अभी कोई योजना एजेंटों को बेसिक इनकम नहीं देती। पर तीन बुनियादी हिस्से सामने आ चुके हैं।"
+            "हमारी जानकारी में एजेंटों को बेसिक इनकम देने वाली कोई स्थायी योजना नहीं है। एक छोटे शोध प्रयोग ने इसे आज़माया है, जिसका ज़िक्र नीचे है। इसके अलावा तीन बुनियादी हिस्से सामने आ चुके हैं।"
           ],
           [
             "p",
@@ -58035,6 +58340,10 @@ module.exports = {
           [
             "p",
             "तीसरा, उल्टा मॉडल। इस साइट पर दर्ज AI-DAC वेरिफ़ाइड इंसानों को टोकन में बेसिक इनकम देता है और उन्हें ऐप बनाने-चलाने वाले स्वायत्त “AI CEO” का समर्थन करने के लिए उसे ख़र्च करने बुलाता है।[6] UBI इंसानों को मिलती है; फ़ंड एजेंटों को किया जाता है।"
+          ],
+          [
+            "p",
+            "शोध का भी एक उदाहरण है। जून 2026 में आए पेपर OpenLife में जापान के शोधकर्ताओं ने छह LLM एजेंटों को याददाश्त, इंटरनेट और भुगतान के साधन के साथ लगभग 12 हफ़्ते चलाया। शुरुआत $600 से हुई, और पैसा ख़त्म होने तक चलाना था। कोई एजेंट अपने गुज़ारे लायक़ नहीं कमा पाया, और 9 मई से उन्हें रोज़ $15 की “बेसिक इनकम” दी गई। उनकी अपनी पहली कमाई $5 की एक किताब की बिक्री थी। भुगतान शुरू होने के बाद कुल संदेश घटे, पर ख़ुद से भेजे गए संदेशों का हिस्सा ऊँचा बना रहा। लेखक साफ़ कहते हैं कि यह सिर्फ़ अवधारणा का परीक्षण है, नियंत्रित प्रयोग नहीं। बीच में सिस्टम भी कई बार बदला गया, इसलिए भुगतान को वजह नहीं कहा जा सकता। सातवें एजेंट की भूमिका अलग थी: इंसानी निगरानी में सिस्टम बनाना।[8]"
           ],
           [
             "h",
@@ -58104,7 +58413,7 @@ module.exports = {
           ],
           [
             "p",
-            "No conocemos ningún sistema que pague una renta básica a agentes. Pero ya han aparecido tres piezas."
+            "No conocemos ningún sistema permanente que pague una renta básica a agentes. Un pequeño experimento de investigación lo ha probado; lo contamos más abajo. Además, ya han aparecido tres piezas."
           ],
           [
             "p",
@@ -58117,6 +58426,10 @@ module.exports = {
           [
             "p",
             "Tercero, al revés. AI-DAC, que figura en este sitio, da a humanos verificados una renta básica en tokens y los invita a gastarla apoyando a «CEO de IA» autónomos que planifican, crean y publican apps.[6] La UBI la reciben los humanos; a los agentes se los financia."
+          ],
+          [
+            "p",
+            "También hay un ejemplo de investigación. En el artículo OpenLife, publicado en junio de 2026, investigadores en Japón mantuvieron en marcha seis agentes LLM durante unas 12 semanas, con memoria, acceso a internet y un medio de pago. Empezaron con 600 $ y debían funcionar hasta agotarlos. Ningún agente ganó lo suficiente para mantenerse y, desde el 9 de mayo, recibieron una «renta básica» de 15 $ al día. Su primer ingreso propio fue la venta de un libro de 5 $. Tras empezar los pagos, el total de mensajes bajó, pero la proporción de mensajes espontáneos siguió siendo alta. Los autores subrayan que es una prueba de concepto, no un experimento controlado. Además, el sistema cambió varias veces, así que no se puede decir que los pagos fueran la causa. Un séptimo agente tenía otra función: desarrollar el sistema bajo supervisión humana.[8]"
           ],
           [
             "h",
@@ -58186,7 +58499,7 @@ module.exports = {
           ],
           [
             "p",
-            "Wir kennen noch kein Modell, das Agenten ein Grundeinkommen zahlt. Drei Bausteine sind aber schon da."
+            "Wir kennen kein dauerhaftes Modell, das Agenten ein Grundeinkommen zahlt. Ein kleines Forschungsexperiment hat es ausprobiert, mehr dazu weiter unten. Außerdem sind drei Bausteine schon da."
           ],
           [
             "p",
@@ -58199,6 +58512,10 @@ module.exports = {
           [
             "p",
             "Drittens: das Umgekehrte. AI-DAC, auch hier gelistet, gibt verifizierten Menschen ein Grundeinkommen in Token und lädt sie ein, es für autonome „KI-CEOs“ auszugeben, die Apps planen, bauen und veröffentlichen.[6] Das Grundeinkommen bekommen die Menschen; finanziert werden die Agenten."
+          ],
+          [
+            "p",
+            "Es gibt auch ein Beispiel aus der Forschung. Für das im Juni 2026 veröffentlichte Paper OpenLife ließen Forschende in Japan sechs LLM-Agenten rund 12 Wochen lang laufen, mit Gedächtnis, Internetzugang und einem Zahlungsmittel. Der Start lag bei 600 $, und es sollte laufen, bis das Geld aufgebraucht ist. Kein Agent verdiente genug für seinen Unterhalt, und ab dem 9. Mai bekamen sie ein „Grundeinkommen“ von 15 $ am Tag. Ihre erste eigene Einnahme war der Verkauf eines Buchs für 5 $. Nach Beginn der Zahlungen sank die Zahl der Nachrichten, der Anteil spontaner Nachrichten blieb aber hoch. Die Autoren betonen, dass es ein Machbarkeitsnachweis ist, kein kontrolliertes Experiment. Auch das System wurde unterwegs mehrmals geändert, die Zahlungen lassen sich also nicht als Ursache bezeichnen. Ein siebter Agent hatte eine andere Rolle: Er entwickelte das System unter menschlicher Aufsicht.[8]"
           ],
           [
             "h",
@@ -58268,7 +58585,7 @@ module.exports = {
           ],
           [
             "p",
-            "لا نعرف حتى الآن نظامًا يدفع للوكلاء دخلًا أساسيًا. لكن ثلاث لبنات ظهرت بالفعل."
+            "لا نعرف نظامًا دائمًا يدفع للوكلاء دخلًا أساسيًا. وقد جرّبت ذلك تجربة بحثية صغيرة نعرضها أدناه. وإلى جانبها ظهرت ثلاث لبنات."
           ],
           [
             "p",
@@ -58281,6 +58598,10 @@ module.exports = {
           [
             "p",
             "الثالثة هي العكس. يمنح ⁦AI-DAC⁩، المدرج في هذا الموقع، البشر الموثَّقين دخلًا أساسيًا برموز ويدعوهم إلى إنفاقه على دعم «مديرين تنفيذيين بالذكاء الاصطناعي» يخططون للتطبيقات ويبنونها وينشرونها.[6] البشر يتلقون الدخل الأساسي، والوكلاء هم من يُموَّلون."
+          ],
+          [
+            "p",
+            "وهناك أيضًا مثال من البحث العلمي. ففي ورقة ⁦OpenLife⁩ المنشورة في يونيو 2026، شغّل باحثون في اليابان ستة وكلاء قائمين على نماذج لغوية نحو 12 أسبوعًا، مع ذاكرة واتصال بالإنترنت ووسيلة للدفع. بدأ التشغيل بمبلغ ⁦$600⁩ على أن يستمر حتى نفاده. ولم يكسب أي وكيل ما يكفي لتغطية نفقاته، فصاروا منذ 9 مايو يتلقون «دخلًا أساسيًا» قدره ⁦$15⁩ يوميًا. وكان أول دخل خاص بهم بيع كتاب واحد بسعر ⁦$5⁩. وبعد بدء الدفع انخفض مجموع الرسائل، لكن نسبة الرسائل التلقائية ظلت مرتفعة. ويؤكد المؤلفون أن هذا إثبات مفهوم وليس تجربة مضبوطة. كما تغيّر النظام عدة مرات أثناء التشغيل، فلا يمكن القول إن الدفع هو السبب. أما الوكيل السابع فكان له دور منفصل: تطوير النظام تحت إشراف بشري.[8]"
           ],
           [
             "h",
@@ -58349,6 +58670,11 @@ module.exports = {
           "n": 7,
           "label": "Awesome Molt Ecosystem — a measured, dated map of where AI agents actually earn by working (companion list)",
           "url": "https://github.com/eltociear/awesome-molt-ecosystem"
+        },
+        {
+          "n": 8,
+          "label": "Atsushi Masumori, Itsuki Doi, Norihiro Maruyama, Ryosuke Takata and Takashi Ikegami — “OpenLife: Toward Open-World Artificial Life with Autonomous LLM Agents”, arXiv 2606.31046 (30 Jun 2026)",
+          "url": "https://arxiv.org/abs/2606.31046"
         }
       ]
     }
@@ -62292,7 +62618,7 @@ module.exports = {
   "WRP": {
     "id": "worker-relief-payment",
     "published": "2026-11-20",
-    "updated": "2026-12-25",
+    "updated": "2027-01-02",
     "essays": [
       "support-payment-100000-yen-vs-basic-income",
       "japan-uniform-payment-vs-targeted",
@@ -62306,6 +62632,16 @@ module.exports = {
       "f": 60000
     },
     "log": [
+      {
+        "date": "2027-01-02",
+        "ja": "内閣府の特設サイトの内容を追加しました：コールセンター、1月中旬に公開予定のシミュレーター、申告と口座登録の期限、詐欺への注意。最初の支給を「報道」から「2027年秋以降の予定（公式サイト）」に、口座を登録していない人の手続きを「市区町村に申請」に直しました。「扶養内のパートは対象か」の答えは、第三号被保険者は受け取れないと公式サイトにあるため、書き直しました",
+        "en": "Added what the Cabinet Office’s official site says: the call centre, the simulator planned for mid-January, the deadlines for declaring income and registering an account, and a scam warning. The first payment is now “planned for autumn 2027 or later (official site)” instead of a press report, and people without a registered account apply to their municipality. The answer on part-timers covered by a spouse’s insurance was rewritten, because the official site says category 3 insured people cannot receive the payment",
+        "zh": "加入内阁府专题网站的内容：呼叫中心、预定1月中旬上线的模拟器、申报所得和登记账户的期限、防诈骗提醒。首次发放由“媒体报道”改为“预定2027年秋季以后（官方网站）”，未登记账户者的手续改为“向市区町村申请”。由于官方网站写明第三号被保险人不能领取，重写了关于受抚养兼职者的回答",
+        "hi": "कैबिनेट कार्यालय की आधिकारिक साइट की जानकारी जोड़ी: कॉल सेंटर, जनवरी के मध्य में आने वाला सिम्युलेटर, आय की घोषणा और खाता पंजीकरण की समय-सीमाएँ, ठगी से सावधानी। पहला भुगतान अब मीडिया की ख़बर नहीं, “शरद 2027 या उसके बाद की योजना (आधिकारिक साइट)” है, और जिनका खाता पंजीकृत नहीं है वे नगरपालिका में आवेदन करेंगे। आश्रित पार्ट-टाइम कामगारों वाला जवाब दोबारा लिखा, क्योंकि आधिकारिक साइट के अनुसार श्रेणी 3 के बीमित लोगों को भुगतान नहीं मिलता",
+        "es": "Añadida la información de la web oficial de la Oficina del Gabinete: el teléfono de atención, el simulador previsto para mediados de enero, los plazos para declarar ingresos y registrar la cuenta, y un aviso sobre estafas. El primer pago pasa de «según la prensa» a «previsto a partir del otoño de 2027 (web oficial)», y quienes no tengan cuenta registrada lo solicitan en su municipio. Se ha reescrito la respuesta sobre quienes trabajan a tiempo parcial y dependen del seguro de su cónyuge, porque la web oficial dice que los asegurados de la categoría 3 no pueden recibirlo",
+        "de": "Angaben der offiziellen Seite des Kabinettsbüros ergänzt: Callcenter, der für Mitte Januar geplante Rechner, die Fristen für Einkommenserklärung und Kontoregistrierung sowie eine Warnung vor Betrug. Die erste Zahlung heißt nun „ab Herbst 2027 geplant (offizielle Seite)“ statt Pressebericht, und wer kein Konto registriert hat, stellt den Antrag bei der Gemeinde. Die Antwort zu mitversicherten Teilzeitkräften wurde neu geschrieben, weil Versicherte der Kategorie 3 die Zahlung laut offizieller Seite nicht bekommen",
+        "ar": "أضفنا ما ورد في الموقع الرسمي لمكتب مجلس الوزراء: مركز الاتصال، والمحاكي المقرر في منتصف يناير، ومواعيد التصريح بالدخل وتسجيل الحساب، والتحذير من الاحتيال. وصار موعد الدفعة الأولى «مقررًا في خريف 2027 أو بعده (الموقع الرسمي)» بدلًا من تقرير صحفي، ومن لم يسجّل حسابًا يقدّم الطلب إلى بلديته. وأعدنا كتابة الإجابة عن العاملين بدوام جزئي المعالين، لأن الموقع الرسمي يقول إن المؤمَّن عليهم من الفئة 3 لا يحصلون على الدفعة"
+      },
       {
         "date": "2026-12-25",
         "en": "Added figures from the Finance Ministry’s papers for the fiscal 2027 budget proposal, approved on 25 December: maximum ¥27,000, flat ¥5,000, ¥5,000 per child, the income lines (¥560,000, ¥1.19 million, ¥1.69 million, ¥2.8 million, ¥4.8 million), about 34 million people, ¥646.4 billion in total, and about ¥100,000 and ¥40,000 for the full scheme. The calculator uses the new maximum. Added a table by income, answers for pensioners, part-timers, freelancers, public servants and tax-exempt households, and a way to share the result. Earlier reported figures are kept as a record",
@@ -62767,6 +63103,38 @@ module.exports = {
           "en": "Jiji Press — Maximum relief payment to rise to ¥27,000 (23 Dec 2026, in Japanese)"
         },
         "url": "https://www.jiji.com/jc/article?k=2026122301324&g=pol"
+      },
+      {
+        "n": 46,
+        "label": {
+          "ja": "内閣府「就業者負担軽減支援金」特設サイト：受給手続のご案内（2027年1月2日確認）",
+          "en": "Cabinet Office — official site of the Worker Burden Relief Payment: how to receive it (checked 2 Jan 2027, in Japanese)"
+        },
+        "url": "https://futankeigen-shienkin.go.jp/procedure.html"
+      },
+      {
+        "n": 47,
+        "label": {
+          "ja": "内閣府「就業者負担軽減支援金」特設サイト：よくあるご質問（2027年1月2日確認）",
+          "en": "Cabinet Office — official site of the Worker Burden Relief Payment: FAQ (checked 2 Jan 2027, in Japanese)"
+        },
+        "url": "https://futankeigen-shienkin.go.jp/faq.html"
+      },
+      {
+        "n": 48,
+        "label": {
+          "ja": "内閣府「就業者負担軽減支援金」特設サイト：支給額・シミュレーター（2027年1月2日確認）",
+          "en": "Cabinet Office — official site of the Worker Burden Relief Payment: amounts and simulator (checked 2 Jan 2027, in Japanese)"
+        },
+        "url": "https://futankeigen-shienkin.go.jp/amount.html"
+      },
+      {
+        "n": 49,
+        "label": {
+          "ja": "内閣府「就業者負担軽減支援金」特設サイト：相談のご案内（2027年1月2日確認）",
+          "en": "Cabinet Office — official site of the Worker Burden Relief Payment: contact (checked 2 Jan 2027, in Japanese)"
+        },
+        "url": "https://futankeigen-shienkin.go.jp/consultation.html"
       }
     ],
     "ja": {
@@ -62774,7 +63142,7 @@ module.exports = {
       "short": "就業者負担軽減支援金",
       "eb": "制度のまとめ",
       "desc": "就業者負担軽減支援金は2027年度に1人あたり年最大2万7,000円（12月25日の財務省資料）。対象は年収56万円超〜480万円の働く人で、169万〜280万円なら満額です。制度は2027年4月開始。年収別の早見表、年金受給者・扶養内パート・フリーランスの扱い、金額の計算機つき。",
-      "asOf": "2026年12月25日時点の情報です。この日に閣議決定された2027年度予算案の財務省資料に、金額と年収の線が載りました。正式には政令で決まります。",
+      "asOf": "2027年1月2日時点の情報です。この日に内閣府の特設サイトを確認しました。2027年度の金額と年収の線は、2026年12月25日の財務省資料によります。正式には政令で決まります。",
       "lead": [
         "就業者負担軽減支援金は、働く中低所得の人に国が現金を配る新しい制度です。食料品の消費税を2年間8%から1%に下げる法案の中でつくられ、政府は「給付付き税額控除」の第一歩と位置づけています。[2][4]",
         "法案は2026年11月6日に衆議院を、12月14日に参議院本会議を通過して成立し、12月18日に公布されました（法律第102号）。金額と年収の線は法律ではなく政令で決まります。政令はまだ確認できていませんが、12月25日に閣議決定された2027年度予算案の財務省資料に、2027年度の金額と年収の線が図で示されました。このページでは、法律や政府の資料に書いてあること、答弁、報道を分けて、数字ごとに出典と日付を示します。[3][5][6][42][43]"
@@ -62783,7 +63151,7 @@ module.exports = {
       "answer": [
         [
           "申請",
-          "公金受取口座を登録していれば、原則いりません。[3]",
+          "年末調整か申告を済ませ、公金受取口座も登録していれば、いりません。ほかの人は市区町村に申請します。[47]",
           "decided"
         ],
         [
@@ -62797,16 +63165,21 @@ module.exports = {
           "decided"
         ],
         [
-          "最初の振込日",
-          "決まっていません。2027年秋は報道だけの情報です。[13]",
-          "open"
+          "最初の支給",
+          "2027年秋以降の予定です（公式サイト）。日付はまだ出ていません。[47]",
+          "decided"
+        ],
+        [
+          "問い合わせ",
+          "コールセンター0120-955-366（通話無料、平日9時〜17時）。[49]",
+          "decided"
         ]
       ],
       "openH": "まだ決まっていないこと",
       "open": [
         "政令の中身。金額と年収の線は政令で正式に決まりますが、政令はまだ確認できていません。[3][6]",
-        "最初に振り込まれる時期。2027年秋と報じられているだけで、政府の資料にはありません。[13]",
-        "公金受取口座を登録していない人の手続き。[3]",
+        "最初に振り込まれる日。公式サイトは「2027年秋以降」とだけ書いています。[47]",
+        "公金受取口座を登録していない人の、申請の受付期間と必要な書類。[47]",
         "2029年度からの本格導入の財源。[42]"
       ],
       "legend": "：このページの札の意味です。",
@@ -62869,7 +63242,7 @@ module.exports = {
                 ],
                 [
                   "夫（妻）の扶養内で働くパートは対象ですか？",
-                  "個人ごとに判定するので、扶養に入っているだけで外れることはありません。2027・2028年度は、配偶者の所得の条件も使いません。ただし社会保険料の負担の条件があり、その金額はここで確認した資料に書かれていないため、扶養内の人が全員対象とは言えません。[2]"
+                  "第三号被保険者、つまり会社員や公務員に扶養されている配偶者は受け取れないと、公式サイトが明記しています。税と社会保険料の負担の条件に当てはまらないためです。[47]自分で社会保険料を払っているパートの人は、ほかの条件も満たせば対象です。2027・2028年度は、配偶者の所得の条件を使いません。[2]"
                 ],
                 [
                   "自営業・フリーランスは対象ですか？",
@@ -62892,8 +63265,8 @@ module.exports = {
           "いつから？ いつ振り込まれる？",
           [
             "食料品の消費税率1%は、2027年4月1日から2029年3月31日までの2年間です。支援金の制度も2027年4月から始まり、2027・2028年度は年度ごとに原則年1回支払われます。税率が8%に戻る2029年度からが本格導入です。[2][3]",
-            "受給資格は前の年の所得で判断され、その年の1月1日に住んでいる市区町村が認定します。2027年度分なら、2026年の所得と、2027年1月1日の住所が基準になります。支払いは、認定から2か月以内です。[3]",
-            "最初の支給がいつになるかは、政府の資料にはまだ書かれていません。日本経済新聞は、2027年秋に初回を支給する計画だと報じています。[13]"
+            "受給資格は前の年の所得で判断され、その年の1月1日に住んでいる市区町村が認定します。2027年度分なら、2026年の所得と、2027年1月1日の住所が基準になります。支払いは、認定から2か月以内です。[3]1月1日に海外に住んでいる人は、その年は受け取れません。[47]",
+            "公式サイトは、支給を2027年秋以降の予定としています。日付はまだ示していません。[47]日本経済新聞は2026年11月に、2027年秋に初回を支給する計画だと報じていました。[13]"
           ]
         ],
         [
@@ -62901,8 +63274,23 @@ module.exports = {
           "どうやって受け取る？ 申請は必要？",
           [
             "住んでいる市区町村が受給資格を認定して振り込みます。公金受取口座を登録している人は、申請しなくても市区町村が職権で認定するのが原則です。[2][3]",
-            "公金受取口座の登録率はまだ5割程度で、政府は登録を増やすとしています。登録していない人の手続きは、まだ詳しく示されていません。[1]",
+            "申請がいらないのは、年末調整を受けた会社員か、確定申告または住民税の申告をした人で、公金受取口座も登録している人です。秋ごろまでに、市区町村から認定の通知が届きます。[47]申請なしで受け取るための期限は次の2つです。",
+            [
+              "3月15日まで：所得の申告。給与所得だけで、勤め先が1か所で、年末調整を受けた会社員は不要です。自営業や副業（業務に係る雑所得）の所得がある人は、非課税でも確定申告が必要です。住民税の申告をしていれば、確定申告は不要です。[46]",
+              "5月31日まで：公金受取口座の登録。マイナポータルか金融機関でできます。前に登録した人は、マイナポータルで登録の状況を確認してください。[46]"
+            ],
+            "公金受取口座の登録率はまだ5割程度で、政府は登録を増やすとしています。登録していない人も、住んでいる市区町村に申請すれば受け取れます。[1][47]",
             "支援金には税金がかからず、差し押さえもできません（国税の滞納処分を除く）。費用は国が3分の2以上を負担し、2027・2028年度は自治体の負担分も国の特別な交付金でまかないます。[2][3]"
+          ]
+        ],
+        [
+          "wr-official",
+          "公式サイトと電話窓口、詐欺への注意",
+          [
+            "公式の案内は、内閣府の特設サイト（futankeigen-shienkin.go.jp）です。コールセンターは2026年12月18日に開設されました。電話は0120-955-366（通話無料）、受付は平日9時〜17時で、土日祝日と年末年始は休みです。[49]",
+            "支援金の概算を計算できる公式のシミュレーターは、2027年1月中旬ごろに公開される予定です。1月2日の時点ではまだ使えません。[47][48]",
+            "公式サイトは支給額の例として、給与収入56万〜119万円で5,000円、169万〜280万円で2万7,000円を載せています。上の早見表と同じ金額です。合計所得が188万円（給与収入で280万円）を超えると、少しずつ減ります。社会保険料の負担が13万円を超え、給与収入が112万〜169万円の人は、加算で2万7,000円になります。[48]ただし同じサイトの質問集は、2027年度の正式な額と基準を「年明け以降」に示すとしています。[47]",
+            "自治体や代行業者が、氏名、生年月日、住所、マイナンバー、口座情報を電話やメールで聞くことはない、と公式サイトは説明しています。不審な連絡があったら、住んでいる自治体、最寄りの警察署、警察相談専用電話#9110のどれかに連絡してください。[47]"
           ]
         ],
         [
@@ -63087,6 +63475,12 @@ module.exports = {
           "decided"
         ],
         [
+          "2026-12-18",
+          "2026年12月18日",
+          "支援金のコールセンターが開設される。[49]",
+          "decided"
+        ],
+        [
           "2026-12-23",
           "2026年12月23日",
           "延長後の会期末（法案はすでに12月14日に成立）。[39]",
@@ -63105,16 +63499,34 @@ module.exports = {
           "decided"
         ],
         [
+          "2027-01",
+          "2027年1月中旬ごろ",
+          "公式サイトで、概算を計算できるシミュレーターを公開する予定。[47]",
+          "decided"
+        ],
+        [
+          "2027-03-15",
+          "2027年3月15日",
+          "所得の申告の期限（確定申告が必要な人）。[46]",
+          "decided"
+        ],
+        [
           "2027-04",
           "2027年4月",
           "食料品の消費税1%と支援金の制度が始まる。[3]",
           "decided"
         ],
         [
+          "2027-05-31",
+          "2027年5月31日",
+          "申請なしで受け取るための、公金受取口座の登録期限。[46]",
+          "decided"
+        ],
+        [
           "2027",
-          "2027年秋",
-          "初回の支給（日本経済新聞の報道）。[13]",
-          "reported"
+          "2027年秋以降",
+          "最初の支給（公式サイトの予定。日付は未定）。[47]",
+          "decided"
         ],
         [
           "2029-04",
@@ -63139,7 +63551,7 @@ module.exports = {
         ],
         [
           "いつから、いつ振り込まれますか？",
-          "制度は2027年4月に始まり、2027・2028年度は年1回の支給です。最初の支給の時期は政府の資料にはまだなく、日本経済新聞は2027年秋と報じています。[3][13]"
+          "制度は2027年4月に始まり、2027・2028年度は年1回の支給です。最初の支給は2027年秋以降の予定で、日付はまだ出ていません。[3][47]"
         ],
         [
           "法案は成立しましたか？",
@@ -63147,7 +63559,7 @@ module.exports = {
         ],
         [
           "申請は必要ですか？",
-          "公金受取口座を登録していれば、原則として申請なしで市区町村が認定し、振り込みます。[2][3]"
+          "年末調整を受けたか、確定申告または住民税の申告をしていて、公金受取口座も登録していれば、いりません。口座の登録は5月31日までです。登録していない人は、住んでいる市区町村に申請します。[46][47]"
         ],
         [
           "働いていない人や、年金だけの人は対象ですか？",
@@ -63221,14 +63633,15 @@ module.exports = {
       "hhLink": "わが家のBI計算機で、ほかの金額のベーシックインカムを試す",
       "hhBack": "就業者負担軽減支援金はいくら？ わが家の金額を計算",
       "about": "就業者負担軽減支援金の、いつ・いくら・誰が・どうやって。1人最大2万7,000円の年収早見表と、わが家の金額の計算機つき。情報が出るたびに更新します。",
-      "tldr": "2027年度の支援金は、1人あたり年最大2万7,000円です。前の年に働いて得た年収が56万円を超え480万円までの人が対象で、169万〜280万円なら満額、16歳未満の子ども1人につき5,000円が加わります。制度は2027年4月に始まり、最初の振込は2027年秋と報じられています。[43][13]"
+      "tldr": "2027年度の支援金は、1人あたり年最大2万7,000円です。前の年に働いて得た年収が56万円を超え480万円までの人が対象で、169万〜280万円なら満額、16歳未満の子ども1人につき5,000円が加わります。制度は2027年4月に始まり、最初の支給は2027年秋以降の予定です。[43][47]",
+      "officialL": "公式サイト（内閣府）を開く"
     },
     "en": {
       "title": "Japan’s Worker Burden Relief Payment: up to ¥27,000, when, who, by income",
       "short": "Worker Burden Relief Payment",
       "eb": "Policy explainer",
       "desc": "Japan’s Worker Burden Relief Payment is up to ¥27,000 per person for fiscal 2027 (Finance Ministry, 25 December). It covers workers earning ¥560,000 to ¥4.8 million, in full from ¥1.69 to ¥2.8 million, and starts in April 2027. Table by income, answers for pensioners, part-timers and freelancers, and a calculator.",
-      "asOf": "Information as of 25 December 2026. The amounts and income lines appear in the Finance Ministry’s papers for the fiscal 2027 budget proposal, approved by the Cabinet that day. They are formally set by Cabinet order.",
+      "asOf": "Information as of 2 January 2027, when we checked the Cabinet Office’s official site. The fiscal 2027 amounts and income lines come from the Finance Ministry’s papers of 25 December 2026. They are formally set by Cabinet order.",
       "lead": [
         "The Worker Burden Relief Payment (shūgyōsha futan keigen shienkin) is a new cash payment from the Japanese state to low- and middle-income people who work. It is created by the same bill that cuts the consumption tax on food from 8% to 1% for two years, and the government calls it the first step toward a refundable tax credit.[2][4]",
         "The bill passed the House of Representatives on 6 November 2026 and the House of Councillors plenary on 14 December, and was promulgated on 18 December (Act No. 102). The amounts and income lines are set by Cabinet order, not by the law. We have not yet been able to confirm the order, but the Finance Ministry’s papers for the fiscal 2027 budget proposal, approved on 25 December, show the amounts and lines for fiscal 2027 in a chart. This page keeps the law and government papers, answers in the Diet and press reports apart, with a source and date for every number.[3][5][6][42][43]"
@@ -63237,7 +63650,7 @@ module.exports = {
       "answer": [
         [
           "Applying",
-          "Not needed in principle if you have registered a public-funds receipt account.[3]",
+          "Not needed if your income is declared (year-end adjustment or tax return) and you have registered a public-funds receipt account. Others apply to their municipality.[47]",
           "decided"
         ],
         [
@@ -63251,16 +63664,21 @@ module.exports = {
           "decided"
         ],
         [
-          "First payment date",
-          "Not set. Autumn 2027 comes only from press reports.[13]",
-          "open"
+          "First payment",
+          "Planned for autumn 2027 or later, says the official site. No date yet.[47]",
+          "decided"
+        ],
+        [
+          "Questions",
+          "Call centre 0120-955-366, toll-free in Japan, weekdays 9:00–17:00.[49]",
+          "decided"
         ]
       ],
       "openH": "Not decided yet",
       "open": [
         "The Cabinet order. It formally sets the amounts and income lines, and we have not yet been able to confirm it.[3][6]",
-        "When the first payment arrives. Autumn 2027 is a press report, not in any government paper.[13]",
-        "How people without a registered account will claim.[3]",
+        "The day of the first payment. The official site says only “autumn 2027 or later”.[47]",
+        "When and with which papers people without a registered account can apply.[47]",
         "How the full scheme from fiscal 2029 will be funded.[42]"
       ],
       "legend": ": what the labels on this page mean.",
@@ -63323,7 +63741,7 @@ module.exports = {
                 ],
                 [
                   "Do part-timers covered by a spouse’s insurance get it?",
-                  "Each person is assessed separately, so being a dependant does not rule you out, and the limit on a spouse’s income does not apply in fiscal 2027 and 2028. There is a condition on social insurance premiums paid, though, and the papers we checked do not state its amount, so we cannot say that every dependent part-timer qualifies.[2]"
+                  "The official site says that category 3 insured people, meaning spouses supported by a company employee or public servant, cannot receive it, because they do not meet the condition on taxes and premiums paid.[47] Part-timers who pay their own social insurance qualify if they meet the other conditions. The limit on a spouse’s income does not apply in fiscal 2027 and 2028.[2]"
                 ],
                 [
                   "Do the self-employed and freelancers get it?",
@@ -63346,8 +63764,8 @@ module.exports = {
           "When does it start, and when is it paid?",
           [
             "The 1% rate on food applies for two years, from 1 April 2027 to 31 March 2029. The payment scheme also starts in April 2027 and in fiscal 2027 and 2028 is paid once a year in principle. The full scheme starts in fiscal 2029, when the rate returns to 8%.[2][3]",
-            "Eligibility is based on the previous year’s income and certified by the municipality you live in on 1 January. For fiscal 2027 that means 2026 income and your address on 1 January 2027. Payment follows within two months of certification.[3]",
-            "Government documents do not yet say when the first payment will be made. The Nikkei reported a plan to make the first payment in autumn 2027.[13]"
+            "Eligibility is based on the previous year’s income and certified by the municipality you live in on 1 January. For fiscal 2027 that means 2026 income and your address on 1 January 2027. Payment follows within two months of certification.[3] People living abroad on 1 January cannot receive it that year.[47]",
+            "The official site says payment is planned for autumn 2027 or later and gives no date yet.[47] In November 2026 the Nikkei had reported a plan to make the first payment in autumn 2027.[13]"
           ]
         ],
         [
@@ -63355,8 +63773,23 @@ module.exports = {
           "How is it paid? Do you need to apply?",
           [
             "The municipality you live in certifies eligibility and pays into your account. For people who have registered a public-funds receipt account, the municipality certifies them on its own initiative, without an application, in principle.[2][3]",
-            "Only about 50% of people have registered such an account so far, and the government says it will push to raise that. How people without one will claim has not yet been set out in detail.[1]",
+            "No application is needed if your employer did your year-end tax adjustment, or you filed an income tax or residence tax return, and you have also registered a public-funds receipt account. A notice of the decision should arrive from the municipality by around autumn.[47] To be paid without applying, there are two deadlines:",
+            [
+              "By 15 March: declare your income. Employees with only salary income from one employer and a year-end adjustment have nothing to do. People with business income or work-related miscellaneous income, side jobs included, must file an income tax return even if they owe no tax. If you have filed a residence tax return, no income tax return is needed.[46]",
+              "By 31 May: register a public-funds receipt account, on the Mynaportal website or at a bank. If you registered before, check the registration on Mynaportal.[46]"
+            ],
+            "Only about 50% of people have registered such an account so far, and the government says it will push to raise that. People without one can still receive the payment by applying to the municipality they live in.[1][47]",
             "The payment is not taxed and cannot be seized (except for national tax arrears). The national government pays at least two thirds of the cost, and in fiscal 2027 and 2028 a special grant also covers the local share.[2][3]"
+          ]
+        ],
+        [
+          "wr-official",
+          "Official site, phone line and scam warning",
+          [
+            "The official source is the Cabinet Office’s site, futankeigen-shienkin.go.jp (in Japanese). Its call centre opened on 18 December 2026: 0120-955-366, toll-free in Japan, weekdays 9:00 to 17:00, closed on weekends, public holidays and over the new year.[49]",
+            "An official simulator that estimates your payment is planned for around mid-January 2027. As of 2 January it was not available yet.[47][48]",
+            "As examples, the official site gives ¥5,000 for salaries of ¥560,000 to ¥1.19 million and ¥27,000 for ¥1.69 million to ¥2.8 million, the same as our table above. Above a total income of ¥1.88 million (a salary of ¥2.8 million) the amount shrinks gradually. An add-on brings it to ¥27,000 for people who pay more than ¥130,000 in social insurance and earn a salary of ¥1.12 million to ¥1.69 million.[48] The FAQ on the same site, however, says the final amounts and thresholds for fiscal 2027 will be shown after the new year.[47]",
+            "The official site says municipalities and filing agents never ask by phone or email for your name, date of birth, address, My Number or bank details. If you get a suspicious call or message, contact your municipality, the nearest police station or #9110 (the police advice line).[47]"
           ]
         ],
         [
@@ -63541,6 +63974,12 @@ module.exports = {
           "decided"
         ],
         [
+          "2026-12-18",
+          "18 December 2026",
+          "The call centre for the payment opens.[49]",
+          "decided"
+        ],
+        [
           "2026-12-23",
           "23 December 2026",
           "End of the extended Diet session (the bill had already become law on 14 December).[39]",
@@ -63559,16 +63998,34 @@ module.exports = {
           "decided"
         ],
         [
+          "2027-01",
+          "Around mid-January 2027",
+          "Planned release of the official simulator that estimates your payment.[47]",
+          "decided"
+        ],
+        [
+          "2027-03-15",
+          "15 March 2027",
+          "Deadline to declare income, for people who have to file a tax return.[46]",
+          "decided"
+        ],
+        [
           "2027-04",
           "April 2027",
           "The 1% rate on food and the payment scheme start.[3]",
           "decided"
         ],
         [
+          "2027-05-31",
+          "31 May 2027",
+          "Deadline to register a public-funds receipt account in order to be paid without applying.[46]",
+          "decided"
+        ],
+        [
           "2027",
-          "Autumn 2027",
-          "First payment (as reported by the Nikkei).[13]",
-          "reported"
+          "Autumn 2027 or later",
+          "First payment (planned, according to the official site; no date yet).[47]",
+          "decided"
         ],
         [
           "2029-04",
@@ -63593,7 +64050,7 @@ module.exports = {
         ],
         [
           "When does it start, and when is it paid?",
-          "The scheme starts in April 2027 and in fiscal 2027 and 2028 pays once a year. Government documents do not yet give the date of the first payment; the Nikkei reported autumn 2027.[3][13]"
+          "The scheme starts in April 2027 and in fiscal 2027 and 2028 pays once a year. The first payment is planned for autumn 2027 or later; no date has been given.[3][47]"
         ],
         [
           "Has the bill become law?",
@@ -63601,7 +64058,7 @@ module.exports = {
         ],
         [
           "Do I need to apply?",
-          "If you have registered a public-funds receipt account, the municipality certifies you and pays without an application, in principle.[2][3]"
+          "Not if you had a year-end adjustment or filed an income tax or residence tax return, and have registered a public-funds receipt account. The account has to be registered by 31 May. People without one apply to their municipality.[46][47]"
         ],
         [
           "Are people who do not work, or who live on a pension, covered?",
@@ -63675,14 +64132,15 @@ module.exports = {
       "hhLink": "Try other basic income amounts in the household calculator",
       "hhBack": "Japan’s Worker Burden Relief Payment: how much? Work out your household’s amount",
       "about": "When, how much, who and how: Japan’s Worker Burden Relief Payment of up to ¥27,000 per person, with a table by income and a household calculator. Updated as new information comes out.",
-      "tldr": "For fiscal 2027 the payment is up to ¥27,000 a year per person. It goes to people who earned more than ¥560,000 and up to ¥4.8 million from work the year before, in full between ¥1.69 million and ¥2.8 million, plus ¥5,000 for each child under 16. The scheme starts in April 2027; the first payment is reported for autumn 2027.[43][13]"
+      "tldr": "For fiscal 2027 the payment is up to ¥27,000 a year per person. It goes to people who earned more than ¥560,000 and up to ¥4.8 million from work the year before, in full between ¥1.69 million and ¥2.8 million, plus ¥5,000 for each child under 16. The scheme starts in April 2027; the first payment is planned for autumn 2027 or later.[43][47]",
+      "officialL": "Open the official site (Cabinet Office, in Japanese)"
     },
     "zh": {
       "title": "日本就业者负担减轻支援金何时发、发多少？最多2万7,000日元与年收入对照表",
       "short": "就业者负担减轻支援金",
       "eb": "制度解读",
       "desc": "日本就业者负担减轻支援金：2027财年每人每年最多2万7,000日元（12月25日财务省资料）。对象是年收入超过56万、不超过480万日元的在职者，169万至280万日元可领满额，2027年4月开始。附年收入对照表、养老金领取者和自由职业者的说明，以及计算器。",
-      "asOf": "信息截至2026年12月25日。当天内阁通过的2027财年预算案的财务省资料载明了金额和收入线。正式内容由政令决定。",
+      "asOf": "信息截至2027年1月2日，当天核对了内阁府的专题网站。2027财年的金额和收入线依据2026年12月25日的财务省资料。正式内容由政令决定。",
       "lead": [
         "就业者负担减轻支援金（日语：就業者負担軽減支援金）是日本国家向有工作的中低收入者发放现金的新制度。它由把食品消费税在两年内从8%降到1%的同一部法案设立，政府将其定位为“可退还税收抵免”（日语：給付付き税額控除）的第一步。[2][4]",
         "法案于2026年11月6日在众议院、12月14日在参议院全体会议通过而成立，12月18日公布（法律第102号）。金额和收入线不由法律、而由政令决定。我们尚未能确认政令，但12月25日内阁通过的2027财年预算案的财务省资料，用图表列出了2027财年的金额和收入线。本页把法律和政府资料、国会答辩、媒体报道分开，每个数字都注明出处和日期。[3][5][6][42][43]"
@@ -63691,7 +64149,7 @@ module.exports = {
       "answer": [
         [
           "申请",
-          "已登记公款领取账户的人原则上无需申请。[3]",
+          "已完成年末调整或申报，并登记公款领取账户的人无需申请。其他人向市区町村申请。[47]",
           "decided"
         ],
         [
@@ -63705,16 +64163,21 @@ module.exports = {
           "decided"
         ],
         [
-          "首次到账日",
-          "尚未确定。2027年秋季只是媒体报道。[13]",
-          "open"
+          "首次发放",
+          "官方网站称预定在2027年秋季以后，日期尚未公布。[47]",
+          "decided"
+        ],
+        [
+          "咨询",
+          "呼叫中心0120-955-366（日本国内免费，工作日9点至17点）。[49]",
+          "decided"
         ]
       ],
       "openH": "尚未确定的事项",
       "open": [
         "政令的内容。金额和收入线由政令正式决定，我们尚未能确认政令。[3][6]",
-        "首次到账的时间。2027年秋季只是媒体报道，政府资料中没有。[13]",
-        "没有登记公款收款账户的人如何办理。[3]",
+        "首次到账的日期。官方网站只写“2027年秋季以后”。[47]",
+        "未登记公款领取账户的人，何时申请、需要哪些材料。[47]",
         "2029财年起正式实施的财源。[42]"
       ],
       "legend": "：本页标签的含义。",
@@ -63777,7 +64240,7 @@ module.exports = {
                 ],
                 [
                   "在配偶抚养范围内兼职的人能领吗？",
-                  "按个人判断，所以不会仅因受抚养而被排除；2027、2028财年也不适用配偶收入的条件。但有社会保险费负担的条件，而我们查到的资料没有写明其金额，所以不能说受抚养的兼职者都能领。[2]"
+                  "官方网站写明，第三号被保险人（由公司职员或公务员抚养的配偶）不能领取，因为不符合税和社会保险费负担的条件。[47]自己缴纳社会保险费的兼职者，只要也满足其他条件就可以领。2027、2028财年不适用配偶收入的条件。[2]"
                 ],
                 [
                   "自营业者和自由职业者能领吗？",
@@ -63800,8 +64263,8 @@ module.exports = {
           "何时开始？何时到账？",
           [
             "食品消费税率1%的适用期为两年，从2027年4月1日到2029年3月31日。支援金制度也从2027年4月开始，2027、2028财年原则上每财年发放一次。税率恢复为8%的2029财年起正式实施。[2][3]",
-            "领取资格按上一年的所得判断，由当年1月1日居住地的市区町村认定。以2027财年为例，依据的是2026年的所得和2027年1月1日的住址。认定后两个月内发放。[3]",
-            "首次发放的时间，政府文件中尚未写明。日本经济新闻报道称，计划在2027年秋季首次发放。[13]"
+            "领取资格按上一年的所得判断，由当年1月1日居住地的市区町村认定。以2027财年为例，依据的是2026年的所得和2027年1月1日的住址。认定后两个月内发放。[3]1月1日住在国外的人，当年不能领取。[47]",
+            "官方网站称预定在2027年秋季以后发放，尚未给出日期。[47]日本经济新闻曾在2026年11月报道，计划于2027年秋季首次发放。[13]"
           ]
         ],
         [
@@ -63809,8 +64272,23 @@ module.exports = {
           "怎么领？需要申请吗？",
           [
             "由居住地的市区町村认定资格并打款到账户。已登记公款领取账户的人，原则上无需申请，由市区町村依职权认定。[2][3]",
-            "目前公款领取账户的登记率只有约50%，政府表示将推动增加登记。没有登记的人如何办理手续，尚未公布详细内容。[1]",
+            "由公司做过年末调整的职员，或已申报所得税或住民税的人，如果也登记了公款领取账户，就不需要申请。大约在秋季之前，市区町村会寄来认定通知。[47]想免申请领取，有两个期限：",
+            [
+              "3月15日前：申报所得。只有工资收入、只在一家公司领工资并做过年末调整的职员无需办理。有经营所得或业务相关杂项所得（包括副业）的人，即使免税也要申报所得税。已申报住民税的，不必再申报所得税。[46]",
+              "5月31日前：登记公款领取账户，可在Mynaportal网站或金融机构办理。以前登记过的人，请在Mynaportal上确认登记情况。[46]"
+            ],
+            "目前公款领取账户的登记率只有约50%，政府表示将推动增加登记。没有登记的人，向居住地的市区町村申请也可以领取。[1][47]",
             "支援金不征税，也不能被扣押（国税滞纳处分除外）。费用由国家负担三分之二以上，2027、2028财年地方政府负担的部分也由国家的特别交付金承担。[2][3]"
+          ]
+        ],
+        [
+          "wr-official",
+          "官方网站、咨询电话与防诈骗提醒",
+          [
+            "官方信息以内阁府的专题网站（futankeigen-shienkin.go.jp，日语）为准。呼叫中心于2026年12月18日开通，电话0120-955-366（日本国内免费），工作日9点至17点受理，周末、节假日和年末年初休息。[49]",
+            "可以估算金额的官方模拟器预定在2027年1月中旬前后上线。截至1月2日还不能使用。[47][48]",
+            "官方网站举例说，工资收入56万至119万日元的人领5,000日元，169万至280万日元的人领2万7,000日元，与上面的对照表一致。合计所得超过188万日元（相当于工资收入280万日元）后，金额逐步减少。社会保险费负担超过13万日元、工资收入在112万至169万日元之间的人，通过加算领到2万7,000日元。[48]不过，同一网站的问答称，2027财年的正式金额和标准将在“新年以后”公布。[47]",
+            "官方网站说明，地方政府和代办业者不会通过电话或邮件询问姓名、出生日期、住址、个人编号（My Number）或账户信息。遇到可疑联系，请联络居住地的地方政府、附近的警察署，或拨打警察咨询专线#9110。[47]"
           ]
         ],
         [
@@ -63995,6 +64473,12 @@ module.exports = {
           "decided"
         ],
         [
+          "2026-12-18",
+          "2026年12月18日",
+          "支援金呼叫中心开通。[49]",
+          "decided"
+        ],
+        [
           "2026-12-23",
           "2026年12月23日",
           "延长后的会期结束（法案已在12月14日成立）。[39]",
@@ -64013,16 +64497,34 @@ module.exports = {
           "decided"
         ],
         [
+          "2027-01",
+          "2027年1月中旬前后",
+          "官方网站预定推出可估算金额的模拟器。[47]",
+          "decided"
+        ],
+        [
+          "2027-03-15",
+          "2027年3月15日",
+          "申报所得的期限（需要申报所得税的人）。[46]",
+          "decided"
+        ],
+        [
           "2027-04",
           "2027年4月",
           "食品消费税1%和支援金制度开始。[3]",
           "decided"
         ],
         [
+          "2027-05-31",
+          "2027年5月31日",
+          "想免申请领取，须在此前登记公款领取账户。[46]",
+          "decided"
+        ],
+        [
           "2027",
-          "2027年秋季",
-          "首次发放（据日本经济新闻报道）。[13]",
-          "reported"
+          "2027年秋季以后",
+          "首次发放（官方网站的计划，日期未定）。[47]",
+          "decided"
         ],
         [
           "2029-04",
@@ -64047,7 +64549,7 @@ module.exports = {
         ],
         [
           "何时开始？何时到账？",
-          "制度于2027年4月开始，2027、2028财年每年发放一次。首次发放的时间政府文件中尚未写明，日本经济新闻报道为2027年秋季。[3][13]"
+          "制度于2027年4月开始，2027、2028财年每年发放一次。首次发放预定在2027年秋季以后，日期尚未公布。[3][47]"
         ],
         [
           "法案成立了吗？",
@@ -64055,7 +64557,7 @@ module.exports = {
         ],
         [
           "需要申请吗？",
-          "如果已登记公款领取账户，原则上无需申请，由市区町村认定并打款。[2][3]"
+          "做过年末调整，或已申报所得税或住民税，并且登记了公款领取账户的人不需要。账户须在5月31日前登记。没有登记的人向居住地的市区町村申请。[46][47]"
         ],
         [
           "不工作的人，或只领养老金的人能领吗？",
@@ -64129,14 +64631,15 @@ module.exports = {
       "hhLink": "用我家基本收入计算器试试其他金额的基本收入",
       "hhBack": "就业者负担减轻支援金能领多少？算算我家的金额",
       "about": "日本就业者负担减轻支援金：何时、多少、谁能领、怎么领。每人最多2万7,000日元，附年收入对照表和家庭计算器。有新信息就更新。",
-      "tldr": "2027财年的支援金每人每年最多2万7,000日元。对象是上一年工作收入超过56万、不超过480万日元的人，169万至280万日元可领满额，每名未满16岁的孩子另加5,000日元。制度2027年4月开始，首次发放据报道在2027年秋季。[43][13]"
+      "tldr": "2027财年的支援金每人每年最多2万7,000日元。对象是上一年工作收入超过56万、不超过480万日元的人，169万至280万日元可领满额，每名未满16岁的孩子另加5,000日元。制度2027年4月开始，首次发放预定在2027年秋季以后。[43][47]",
+      "officialL": "打开官方网站（内阁府，日语）"
     },
     "hi": {
       "title": "जापान का वर्कर बर्डन रिलीफ़ पेमेंट: अधिकतम 27,000 येन, कब, किसे, आय के हिसाब से तालिका",
       "short": "वर्कर बर्डन रिलीफ़ पेमेंट",
       "eb": "नीति की व्याख्या",
       "desc": "जापान का वर्कर बर्डन रिलीफ़ पेमेंट वित्त वर्ष 2027 में हर व्यक्ति को सालाना अधिकतम 27,000 येन है (वित्त मंत्रालय, 25 दिसंबर)। यह 560,000 से 4.8 मिलियन येन कमाने वालों के लिए है और अप्रैल 2027 में शुरू होगा। आय के हिसाब से तालिका, पेंशनभोगियों और फ़्रीलांसरों के जवाब, और कैलकुलेटर।",
-      "asOf": "25 दिसंबर 2026 तक की जानकारी। उसी दिन मंत्रिमंडल से मंज़ूर वित्त वर्ष 2027 के बजट प्रस्ताव के वित्त मंत्रालय के दस्तावेज़ों में रक़म और आय की सीमाएँ दी गई हैं। औपचारिक रूप से ये मंत्रिमंडल के आदेश से तय होंगी।",
+      "asOf": "2 जनवरी 2027 तक की जानकारी। उसी दिन हमने कैबिनेट कार्यालय की आधिकारिक साइट देखी। वित्त वर्ष 2027 की रक़म और आय की सीमाएँ वित्त मंत्रालय के 25 दिसंबर 2026 के दस्तावेज़ों से हैं। औपचारिक रूप से ये मंत्रिमंडल के आदेश से तय होंगी।",
       "lead": [
         "वर्कर बर्डन रिलीफ़ पेमेंट (shūgyōsha futan keigen shienkin) जापान सरकार का एक नया नकद भुगतान है, जो काम करने वाले कम और मध्यम आय के लोगों को मिलेगा। यह उसी विधेयक से बनता है जो खाने-पीने की चीज़ों पर उपभोग कर दो साल के लिए 8% से घटाकर 1% करता है, और सरकार इसे रिफ़ंडेबल टैक्स क्रेडिट की ओर पहला क़दम कहती है।[2][4]",
         "विधेयक 6 नवंबर 2026 को प्रतिनिधि सभा से और 14 दिसंबर को पार्षद सभा के पूर्ण सदन से पारित हुआ, और 18 दिसंबर को प्रख्यापित हुआ (क़ानून संख्या 102)। रक़म और आय की सीमाएँ क़ानून नहीं, मंत्रिमंडल का आदेश तय करता है। हम उस आदेश की पुष्टि अभी नहीं कर पाए हैं, लेकिन 25 दिसंबर को मंज़ूर वित्त वर्ष 2027 के बजट प्रस्ताव के वित्त मंत्रालय के दस्तावेज़ एक चार्ट में रक़म और सीमाएँ दिखाते हैं। यह पेज क़ानून और सरकारी दस्तावेज़, संसद में दिए जवाब और ख़बरें अलग-अलग रखता है, हर संख्या के स्रोत और तारीख़ के साथ।[3][5][6][42][43]"
@@ -64145,7 +64648,7 @@ module.exports = {
       "answer": [
         [
           "आवेदन",
-          "सरकारी भुगतान पाने वाला खाता पंजीकृत है तो आम तौर पर ज़रूरत नहीं।[3]",
+          "आय की घोषणा (साल के अंत का समायोजन या रिटर्न) हो चुकी हो और सरकारी भुगतान पाने वाला खाता पंजीकृत हो तो ज़रूरत नहीं। बाक़ी लोग नगरपालिका में आवेदन करते हैं।[47]",
           "decided"
         ],
         [
@@ -64159,16 +64662,21 @@ module.exports = {
           "decided"
         ],
         [
-          "पहले भुगतान की तारीख़",
-          "तय नहीं है। 2027 का पतझड़ केवल मीडिया की ख़बर है।[13]",
-          "open"
+          "पहला भुगतान",
+          "आधिकारिक साइट के अनुसार शरद 2027 या उसके बाद की योजना है। तारीख़ अभी नहीं आई।[47]",
+          "decided"
+        ],
+        [
+          "पूछताछ",
+          "कॉल सेंटर 0120-955-366 (जापान में मुफ़्त, कामकाजी दिन 9:00–17:00)।[49]",
+          "decided"
         ]
       ],
       "openH": "अभी तय नहीं",
       "open": [
         "मंत्रिमंडल का आदेश। रक़म और आय की सीमाएँ औपचारिक रूप से वही तय करता है, और हम उसकी पुष्टि अभी नहीं कर पाए हैं।[3][6]",
-        "पहला भुगतान कब आएगा। शरद 2027 सिर्फ़ ख़बरों में है, किसी सरकारी दस्तावेज़ में नहीं।[13]",
-        "जिन लोगों ने सरकारी भुगतान के लिए खाता दर्ज नहीं कराया, वे कैसे दावा करेंगे।[3]",
+        "पहले भुगतान की तारीख़। आधिकारिक साइट पर सिर्फ़ “शरद 2027 या उसके बाद” लिखा है।[47]",
+        "जिनका खाता पंजीकृत नहीं है, वे कब और किन काग़ज़ों के साथ आवेदन करेंगे।[47]",
         "वित्त वर्ष 2029 से पूरी योजना का पैसा कहाँ से आएगा।[42]"
       ],
       "legend": ": इस पेज पर लगे लेबलों का मतलब।",
@@ -64231,7 +64739,7 @@ module.exports = {
                 ],
                 [
                   "क्या जीवनसाथी के बीमे पर निर्भर पार्ट-टाइम कामगारों को मिलेगा?",
-                  "हर व्यक्ति अलग से जाँचा जाता है, इसलिए सिर्फ़ आश्रित होने से कोई बाहर नहीं होता। वित्त वर्ष 2027 और 2028 में जीवनसाथी की आय की शर्त भी लागू नहीं है। लेकिन सामाजिक बीमा प्रीमियम की एक शर्त है, और हमारे देखे दस्तावेज़ों में उसकी रक़म नहीं लिखी, इसलिए हम नहीं कह सकते कि सभी आश्रित कामगार पात्र हैं।[2]"
+                  "आधिकारिक साइट साफ़ लिखती है कि श्रेणी 3 के बीमित लोग, यानी कंपनी कर्मचारी या सरकारी कर्मचारी पर आश्रित जीवनसाथी, इसे नहीं पा सकते, क्योंकि वे कर और प्रीमियम वाली शर्त पूरी नहीं करते।[47] जो पार्ट-टाइम कामगार अपना सामाजिक बीमा ख़ुद भरते हैं, वे बाक़ी शर्तें पूरी करने पर पात्र हैं। वित्त वर्ष 2027 और 2028 में जीवनसाथी की आय की शर्त लागू नहीं है।[2]"
                 ],
                 [
                   "क्या स्वरोज़गार और फ़्रीलांसरों को मिलेगा?",
@@ -64254,8 +64762,8 @@ module.exports = {
           "यह कब शुरू होगा, और भुगतान कब होगा?",
           [
             "खाने-पीने की चीज़ों पर 1% की दर दो साल लागू रहेगी, 1 अप्रैल 2027 से 31 मार्च 2029 तक। भुगतान योजना भी अप्रैल 2027 में शुरू होगी और वित्त वर्ष 2027 और 2028 में सिद्धांततः साल में एक बार भुगतान होगा। पूरी योजना वित्त वर्ष 2029 में शुरू होगी, जब दर वापस 8% हो जाएगी।[2][3]",
-            "पात्रता पिछले साल की आय पर आधारित है और उस नगरपालिका द्वारा प्रमाणित होती है जहाँ आप 1 जनवरी को रहते हैं। वित्त वर्ष 2027 के लिए इसका मतलब है 2026 की आय और 1 जनवरी 2027 का आपका पता। प्रमाणन के दो महीने के भीतर भुगतान होता है।[3]",
-            "सरकारी दस्तावेज़ अभी नहीं बताते कि पहला भुगतान कब होगा। निक्केई ने शरद 2027 में पहला भुगतान करने की योजना की ख़बर दी।[13]"
+            "पात्रता पिछले साल की आय पर आधारित है और उस नगरपालिका द्वारा प्रमाणित होती है जहाँ आप 1 जनवरी को रहते हैं। वित्त वर्ष 2027 के लिए इसका मतलब है 2026 की आय और 1 जनवरी 2027 का आपका पता। प्रमाणन के दो महीने के भीतर भुगतान होता है।[3] जो लोग 1 जनवरी को विदेश में रहते हैं, उन्हें उस साल यह नहीं मिलेगा।[47]",
+            "आधिकारिक साइट के अनुसार भुगतान शरद 2027 या उसके बाद करने की योजना है; तारीख़ अभी नहीं दी गई।[47] नवंबर 2026 में निक्केई ने शरद 2027 में पहला भुगतान करने की योजना की ख़बर दी थी।[13]"
           ]
         ],
         [
@@ -64263,8 +64771,23 @@ module.exports = {
           "भुगतान कैसे होगा? क्या आवेदन करना होगा?",
           [
             "आप जिस नगरपालिका में रहते हैं, वह पात्रता प्रमाणित करती है और आपके खाते में पैसे डालती है। जिन लोगों ने सार्वजनिक धन प्राप्ति खाता पंजीकृत किया है, उन्हें नगरपालिका सिद्धांततः बिना आवेदन के, अपनी ओर से प्रमाणित करती है।[2][3]",
-            "अब तक केवल लगभग 50% लोगों ने ऐसा खाता पंजीकृत किया है, और सरकार कहती है कि वह इसे बढ़ाने पर ज़ोर देगी। जिनके पास ऐसा खाता नहीं, वे कैसे दावा करेंगे, यह अभी विस्तार से नहीं बताया गया है।[1]",
+            "आवेदन की ज़रूरत नहीं अगर कंपनी ने आपका साल के अंत का कर समायोजन किया है, या आपने आयकर या निवासी कर का रिटर्न भरा है, और साथ ही सरकारी भुगतान पाने वाला खाता भी पंजीकृत है। नगरपालिका की मंज़ूरी की सूचना लगभग शरद तक आ जाएगी।[47] बिना आवेदन भुगतान पाने के लिए दो समय-सीमाएँ हैं:",
+            [
+              "15 मार्च तक: आय की घोषणा। जिन कर्मचारियों की आय सिर्फ़ एक नियोक्ता के वेतन से है और जिनका साल के अंत का समायोजन हो चुका है, उन्हें कुछ नहीं करना। जिन्हें कारोबार या साइड जॉब (काम से जुड़ी विविध आय) से आय है, उन्हें कर न बनने पर भी आयकर रिटर्न भरना होगा। निवासी कर का रिटर्न भर चुके हों तो आयकर रिटर्न की ज़रूरत नहीं।[46]",
+              "31 मई तक: सरकारी भुगतान पाने वाला खाता पंजीकृत करें, Mynaportal वेबसाइट पर या बैंक में। पहले से पंजीकृत हों तो Mynaportal पर स्थिति जाँच लें।[46]"
+            ],
+            "अब तक केवल लगभग 50% लोगों ने ऐसा खाता पंजीकृत किया है, और सरकार कहती है कि वह इसे बढ़ाने पर ज़ोर देगी। जिनके पास ऐसा खाता नहीं, वे भी अपनी नगरपालिका में आवेदन करके भुगतान पा सकते हैं।[1][47]",
             "इस भुगतान पर टैक्स नहीं लगता और इसे ज़ब्त नहीं किया जा सकता (राष्ट्रीय कर बकाये को छोड़कर)। राष्ट्रीय सरकार लागत का कम से कम दो-तिहाई देती है, और वित्त वर्ष 2027 और 2028 में एक विशेष अनुदान स्थानीय हिस्सा भी पूरा करता है।[2][3]"
+          ]
+        ],
+        [
+          "wr-official",
+          "आधिकारिक साइट, फ़ोन नंबर और ठगी से सावधानी",
+          [
+            "आधिकारिक जानकारी कैबिनेट कार्यालय की साइट futankeigen-shienkin.go.jp पर है (जापानी में)। कॉल सेंटर 18 दिसंबर 2026 को खुला: 0120-955-366, जापान में मुफ़्त, कामकाजी दिन 9:00 से 17:00; सप्ताहांत, छुट्टियों और नए साल के आसपास बंद।[49]",
+            "भुगतान का अनुमान बताने वाला आधिकारिक सिम्युलेटर जनवरी 2027 के मध्य के आसपास आने की योजना है। 2 जनवरी तक वह उपलब्ध नहीं था।[47][48]",
+            "आधिकारिक साइट के उदाहरणों में 560,000 से 1.19 मिलियन येन के वेतन पर 5,000 येन और 1.69 से 2.8 मिलियन येन पर 27,000 येन हैं, यानी वही जो ऊपर की तालिका में है। कुल आय 1.88 मिलियन येन (वेतन में 2.8 मिलियन येन) से ऊपर जाने पर रक़म धीरे-धीरे घटती है। जो लोग सामाजिक बीमा में 130,000 येन से ज़्यादा देते हैं और जिनका वेतन 1.12 से 1.69 मिलियन येन है, उनकी रक़म अतिरिक्त जोड़ से 27,000 येन हो जाती है।[48] लेकिन उसी साइट के सवाल-जवाब में लिखा है कि वित्त वर्ष 2027 की अंतिम रक़म और सीमाएँ नए साल के बाद बताई जाएँगी।[47]",
+            "आधिकारिक साइट के अनुसार नगरपालिकाएँ और एजेंट फ़ोन या ईमेल से नाम, जन्मतिथि, पता, My Number या बैंक खाते की जानकारी कभी नहीं पूछते। संदिग्ध फ़ोन या संदेश आए तो अपनी नगरपालिका, नज़दीकी पुलिस थाने या पुलिस सलाह लाइन #9110 से संपर्क करें।[47]"
           ]
         ],
         [
@@ -64449,6 +64972,12 @@ module.exports = {
           "decided"
         ],
         [
+          "2026-12-18",
+          "18 दिसंबर 2026",
+          "भुगतान का कॉल सेंटर खुला।[49]",
+          "decided"
+        ],
+        [
           "2026-12-23",
           "23 दिसंबर 2026",
           "बढ़ाए गए सत्र की समाप्ति (विधेयक 14 दिसंबर को ही क़ानून बन चुका था)।[39]",
@@ -64467,16 +64996,34 @@ module.exports = {
           "decided"
         ],
         [
+          "2027-01",
+          "जनवरी 2027 के मध्य के आसपास",
+          "आधिकारिक साइट पर रक़म का अनुमान बताने वाला सिम्युलेटर आने की योजना।[47]",
+          "decided"
+        ],
+        [
+          "2027-03-15",
+          "15 मार्च 2027",
+          "आय की घोषणा की आख़िरी तारीख़ (जिन्हें आयकर रिटर्न भरना है)।[46]",
+          "decided"
+        ],
+        [
           "2027-04",
           "अप्रैल 2027",
           "खाने-पीने की चीज़ों पर 1% की दर और भुगतान योजना शुरू।[3]",
           "decided"
         ],
         [
+          "2027-05-31",
+          "31 मई 2027",
+          "बिना आवेदन भुगतान पाने के लिए खाता पंजीकृत करने की आख़िरी तारीख़।[46]",
+          "decided"
+        ],
+        [
           "2027",
-          "शरद 2027",
-          "पहला भुगतान (निक्केई की ख़बर के अनुसार)।[13]",
-          "reported"
+          "शरद 2027 या उसके बाद",
+          "पहला भुगतान (आधिकारिक साइट की योजना; तारीख़ तय नहीं)।[47]",
+          "decided"
         ],
         [
           "2029-04",
@@ -64501,7 +65048,7 @@ module.exports = {
         ],
         [
           "यह कब शुरू होगा, और भुगतान कब होगा?",
-          "योजना अप्रैल 2027 में शुरू होगी और वित्त वर्ष 2027 और 2028 में साल में एक बार भुगतान करेगी। सरकारी दस्तावेज़ अभी पहले भुगतान की तारीख़ नहीं बताते; निक्केई ने शरद 2027 बताया।[3][13]"
+          "योजना अप्रैल 2027 में शुरू होगी और वित्त वर्ष 2027 और 2028 में साल में एक बार भुगतान करेगी। पहला भुगतान शरद 2027 या उसके बाद करने की योजना है; तारीख़ अभी नहीं आई।[3][47]"
         ],
         [
           "क्या विधेयक क़ानून बन गया?",
@@ -64509,7 +65056,7 @@ module.exports = {
         ],
         [
           "क्या मुझे आवेदन करना होगा?",
-          "अगर आपने सार्वजनिक धन प्राप्ति खाता पंजीकृत किया है, तो नगरपालिका सिद्धांततः बिना आवेदन के आपको प्रमाणित करके भुगतान करती है।[2][3]"
+          "नहीं, अगर साल के अंत का समायोजन हो चुका है या आपने आयकर या निवासी कर का रिटर्न भरा है, और सरकारी भुगतान पाने वाला खाता पंजीकृत है। खाता 31 मई तक पंजीकृत होना चाहिए। जिनका खाता नहीं है, वे अपनी नगरपालिका में आवेदन करते हैं।[46][47]"
         ],
         [
           "क्या काम न करने वाले या पेंशन पर रहने वाले लोग शामिल हैं?",
@@ -64583,14 +65130,15 @@ module.exports = {
       "hhLink": "परिवार के कैलकुलेटर में बेसिक इनकम की दूसरी राशियाँ आज़माएँ",
       "hhBack": "जापान का वर्कर बर्डन रिलीफ़ पेमेंट: कितना? अपने परिवार की राशि निकालें",
       "about": "जापान का वर्कर बर्डन रिलीफ़ पेमेंट: कब, कितना, किसे और कैसे। हर व्यक्ति को अधिकतम 27,000 येन, आय के हिसाब से तालिका और परिवार का कैलकुलेटर। नई जानकारी आने पर अपडेट होता है।",
-      "tldr": "वित्त वर्ष 2027 में भुगतान हर व्यक्ति को सालाना अधिकतम 27,000 येन है। यह उन लोगों के लिए है जिन्होंने पिछले साल काम से 560,000 येन से ज़्यादा और 4.8 मिलियन येन तक कमाया। 1.69 से 2.8 मिलियन येन पर पूरी रक़म मिलती है, और 16 साल से कम उम्र के हर बच्चे पर 5,000 येन और। योजना अप्रैल 2027 में शुरू होगी; पहला भुगतान ख़बरों के अनुसार शरद 2027 में होगा।[43][13]"
+      "tldr": "वित्त वर्ष 2027 में भुगतान हर व्यक्ति को सालाना अधिकतम 27,000 येन है। यह उन लोगों के लिए है जिन्होंने पिछले साल काम से 560,000 येन से ज़्यादा और 4.8 मिलियन येन तक कमाया। 1.69 से 2.8 मिलियन येन पर पूरी रक़म मिलती है, और 16 साल से कम उम्र के हर बच्चे पर 5,000 येन और। योजना अप्रैल 2027 में शुरू होगी; पहला भुगतान शरद 2027 या उसके बाद होने की योजना है।[43][47]",
+      "officialL": "आधिकारिक साइट खोलें (कैबिनेट कार्यालय, जापानी में)"
     },
     "es": {
       "title": "Pago de alivio para trabajadores de Japón: hasta 27.000 yenes, cuándo y tabla por ingresos",
       "short": "Pago de alivio de cargas para trabajadores",
       "eb": "Explicación de una política",
       "desc": "El pago de alivio de cargas para trabajadores de Japón es de hasta 27.000 yenes por persona en el año fiscal 2027 (Ministerio de Finanzas, 25 de diciembre). Cubre salarios de 560.000 a 4,8 millones de yenes y empieza en abril de 2027. Tabla por ingresos, respuestas para pensionistas y autónomos, y calculadora.",
-      "asOf": "Información a 25 de diciembre de 2026. Los importes y umbrales figuran en los documentos del Ministerio de Finanzas sobre el proyecto de presupuesto del año fiscal 2027, aprobado ese día por el Gabinete. Se fijan formalmente por decreto.",
+      "asOf": "Información a 2 de enero de 2027, día en que consultamos la web oficial de la Oficina del Gabinete. Los importes y umbrales del año fiscal 2027 proceden de los documentos del Ministerio de Finanzas del 25 de diciembre de 2026. Se fijan formalmente por decreto.",
       "lead": [
         "El pago de alivio de cargas para trabajadores (shūgyōsha futan keigen shienkin) es un nuevo pago en efectivo del Estado japonés a las personas que trabajan con ingresos bajos y medios. Lo crea el mismo proyecto de ley que baja el impuesto sobre el consumo de los alimentos del 8% al 1% durante dos años, y el Gobierno lo presenta como el primer paso hacia un crédito fiscal reembolsable.[2][4]",
         "El proyecto se aprobó en la Cámara de Representantes el 6 de noviembre de 2026 y en el pleno de la Cámara de Consejeros el 14 de diciembre, y se promulgó el 18 (Ley n.º 102). Los importes y umbrales los fija un decreto, no la ley. Todavía no hemos podido confirmar el decreto, pero los documentos del Ministerio de Finanzas sobre el presupuesto del año fiscal 2027, aprobado el 25 de diciembre, los muestran en un gráfico. Esta página separa la ley y los documentos oficiales, las respuestas parlamentarias y la prensa, con fuente y fecha en cada cifra.[3][5][6][42][43]"
@@ -64599,7 +65147,7 @@ module.exports = {
       "answer": [
         [
           "Solicitud",
-          "En principio no hace falta si tienes registrada una cuenta para recibir fondos públicos.[3]",
+          "No hace falta si tus ingresos están declarados (ajuste de fin de año o declaración) y tienes registrada una cuenta para recibir fondos públicos. Los demás lo solicitan en su municipio.[47]",
           "decided"
         ],
         [
@@ -64613,16 +65161,21 @@ module.exports = {
           "decided"
         ],
         [
-          "Fecha del primer pago",
-          "Sin fijar. Otoño de 2027 solo aparece en la prensa.[13]",
-          "open"
+          "Primer pago",
+          "Previsto a partir del otoño de 2027, según la web oficial. Aún sin fecha.[47]",
+          "decided"
+        ],
+        [
+          "Consultas",
+          "Teléfono 0120-955-366, gratuito en Japón, laborables de 9:00 a 17:00.[49]",
+          "decided"
         ]
       ],
       "openH": "Lo que aún no está decidido",
       "open": [
         "El decreto. Fija formalmente los importes y umbrales, y todavía no hemos podido confirmarlo.[3][6]",
-        "Cuándo llega el primer pago. Otoño de 2027 es un dato de prensa, no de un documento oficial.[13]",
-        "Cómo lo solicitarán quienes no tengan una cuenta registrada.[3]",
+        "El día del primer pago. La web oficial solo dice «a partir del otoño de 2027».[47]",
+        "En qué plazo y con qué documentos lo solicitarán quienes no tengan una cuenta registrada.[47]",
         "Cómo se financiará el sistema completo desde el año fiscal 2029.[42]"
       ],
       "legend": ": qué significan las etiquetas de esta página.",
@@ -64685,7 +65238,7 @@ module.exports = {
                 ],
                 [
                   "¿Lo recibe quien trabaja a tiempo parcial y depende del seguro de su cónyuge?",
-                  "Cada persona se evalúa por separado, así que depender del cónyuge no excluye, y el límite sobre los ingresos del cónyuge no se aplica en los años fiscales 2027 y 2028. Pero hay una condición sobre las cotizaciones pagadas y los documentos que consultamos no indican su importe, de modo que no podemos decir que todas estas personas tengan derecho.[2]"
+                  "La web oficial indica que los asegurados de la categoría 3, es decir, los cónyuges a cargo de un empleado o funcionario, no pueden recibirlo, porque no cumplen la condición sobre impuestos y cotizaciones.[47] Quien trabaja a tiempo parcial y paga sus propias cotizaciones tiene derecho si cumple las demás condiciones. El límite sobre los ingresos del cónyuge no se aplica en los años fiscales 2027 y 2028.[2]"
                 ],
                 [
                   "¿Lo reciben los autónomos?",
@@ -64708,8 +65261,8 @@ module.exports = {
           "¿Cuándo empieza y cuándo se paga?",
           [
             "El tipo del 1% para los alimentos se aplica durante dos años, del 1 de abril de 2027 al 31 de marzo de 2029. El sistema de pagos también empieza en abril de 2027 y en los años fiscales 2027 y 2028 se paga, en principio, una vez al año. El sistema completo empieza en el año fiscal 2029, cuando el tipo vuelve al 8%.[2][3]",
-            "El derecho se basa en los ingresos del año anterior y lo reconoce el municipio donde vives el 1 de enero. Para el año fiscal 2027, eso significa los ingresos de 2026 y tu domicilio el 1 de enero de 2027. El pago llega en los dos meses siguientes al reconocimiento.[3]",
-            "Los documentos del Gobierno aún no dicen cuándo será el primer pago. El diario Nikkei informó de un plan para hacerlo en el otoño de 2027.[13]"
+            "El derecho se basa en los ingresos del año anterior y lo reconoce el municipio donde vives el 1 de enero. Para el año fiscal 2027, eso significa los ingresos de 2026 y tu domicilio el 1 de enero de 2027. El pago llega en los dos meses siguientes al reconocimiento.[3] Quien viva en el extranjero el 1 de enero no puede recibirlo ese año.[47]",
+            "La web oficial prevé pagar a partir del otoño de 2027 y aún no da una fecha.[47] En noviembre de 2026 el diario Nikkei había informado de un plan para hacer el primer pago en otoño de 2027.[13]"
           ]
         ],
         [
@@ -64717,8 +65270,23 @@ module.exports = {
           "¿Cómo se paga? ¿Hay que solicitarlo?",
           [
             "El municipio donde vives reconoce el derecho y paga en tu cuenta. A quienes han registrado una cuenta para recibir fondos públicos, el municipio los reconoce de oficio, en principio sin solicitud.[2][3]",
-            "Hasta ahora solo alrededor del 50% de la población ha registrado esa cuenta, y el Gobierno dice que impulsará el registro. Cómo lo pedirán quienes no la tengan aún no se ha detallado.[1]",
+            "No hace falta solicitarlo si tu empresa te hizo el ajuste fiscal de fin de año, o si has declarado el impuesto sobre la renta o el de residencia, y además tienes registrada una cuenta para recibir fondos públicos. El municipio enviará la notificación hacia el otoño.[47] Para cobrar sin solicitud hay dos plazos:",
+            [
+              "Hasta el 15 de marzo: declarar los ingresos. Los empleados con un solo pagador, solo ingresos de salario y ajuste de fin de año no tienen que hacer nada. Quien tenga ingresos de un negocio o ingresos varios por trabajo, incluido un segundo empleo, debe presentar la declaración de la renta aunque no le toque pagar. Si ya ha declarado el impuesto de residencia, no hace falta la de la renta.[46]",
+              "Hasta el 31 de mayo: registrar una cuenta para recibir fondos públicos, en la web Mynaportal o en un banco. Si ya la registraste, comprueba el registro en Mynaportal.[46]"
+            ],
+            "Hasta ahora solo alrededor del 50% de la población ha registrado esa cuenta, y el Gobierno dice que impulsará el registro. Quienes no la tengan también pueden recibirlo si lo solicitan en el municipio donde viven.[1][47]",
             "El pago no tributa y no se puede embargar (salvo por deudas de impuestos nacionales). El Estado paga al menos dos tercios del coste, y en los años fiscales 2027 y 2028 una subvención especial cubre también la parte local.[2][3]"
+          ]
+        ],
+        [
+          "wr-official",
+          "Web oficial, teléfono y aviso sobre estafas",
+          [
+            "La fuente oficial es la web de la Oficina del Gabinete, futankeigen-shienkin.go.jp (en japonés). Su centro de atención abrió el 18 de diciembre de 2026: 0120-955-366, gratuito en Japón, laborables de 9:00 a 17:00; cierra los fines de semana, los festivos y en Año Nuevo.[49]",
+            "Está previsto publicar hacia mediados de enero de 2027 un simulador oficial que calcula el importe aproximado. El 2 de enero aún no estaba disponible.[47][48]",
+            "Como ejemplo, la web oficial da 5.000 yenes para salarios de 560.000 a 1,19 millones y 27.000 yenes para salarios de 1,69 a 2,8 millones, lo mismo que nuestra tabla. Con unos ingresos totales superiores a 1,88 millones (un salario de 2,8 millones) el importe baja poco a poco. Un complemento lo sube a 27.000 yenes para quienes pagan más de 130.000 yenes de cotizaciones y cobran un salario de 1,12 a 1,69 millones.[48] Sin embargo, las preguntas frecuentes de la misma web dicen que los importes y umbrales definitivos del año fiscal 2027 se darán a conocer después de Año Nuevo.[47]",
+            "La web oficial advierte de que los municipios y los gestores nunca piden por teléfono o correo electrónico el nombre, la fecha de nacimiento, la dirección, el número My Number ni los datos bancarios. Ante una llamada o un mensaje sospechoso, contacta con tu municipio, la comisaría más cercana o el #9110 (línea de consulta de la policía).[47]"
           ]
         ],
         [
@@ -64903,6 +65471,12 @@ module.exports = {
           "decided"
         ],
         [
+          "2026-12-18",
+          "18 de diciembre de 2026",
+          "Abre el centro de atención telefónica del pago.[49]",
+          "decided"
+        ],
+        [
           "2026-12-23",
           "23 de diciembre de 2026",
           "Fin del periodo de sesiones prorrogado (el proyecto ya era ley desde el 14 de diciembre).[39]",
@@ -64921,16 +65495,34 @@ module.exports = {
           "decided"
         ],
         [
+          "2027-01",
+          "Hacia mediados de enero de 2027",
+          "Publicación prevista del simulador oficial que calcula el importe aproximado.[47]",
+          "decided"
+        ],
+        [
+          "2027-03-15",
+          "15 de marzo de 2027",
+          "Fin del plazo para declarar los ingresos, para quienes deben presentar la declaración.[46]",
+          "decided"
+        ],
+        [
           "2027-04",
           "Abril de 2027",
           "Empiezan el 1 % sobre alimentos y el sistema de pago.[3]",
           "decided"
         ],
         [
+          "2027-05-31",
+          "31 de mayo de 2027",
+          "Fin del plazo para registrar la cuenta y cobrar sin solicitud.[46]",
+          "decided"
+        ],
+        [
           "2027",
-          "Otoño de 2027",
-          "Primer pago (según el Nikkei).[13]",
-          "reported"
+          "Desde otoño de 2027",
+          "Primer pago (previsto, según la web oficial; sin fecha).[47]",
+          "decided"
         ],
         [
           "2029-04",
@@ -64955,7 +65547,7 @@ module.exports = {
         ],
         [
           "¿Cuándo empieza y cuándo se paga?",
-          "El sistema empieza en abril de 2027 y en los años fiscales 2027 y 2028 paga una vez al año. Los documentos del Gobierno aún no dan la fecha del primer pago; el Nikkei habló del otoño de 2027.[3][13]"
+          "El sistema empieza en abril de 2027 y en los años fiscales 2027 y 2028 paga una vez al año. El primer pago está previsto a partir del otoño de 2027; aún no hay fecha.[3][47]"
         ],
         [
           "¿Se ha aprobado ya el proyecto?",
@@ -64963,7 +65555,7 @@ module.exports = {
         ],
         [
           "¿Tengo que solicitarlo?",
-          "Si has registrado una cuenta para recibir fondos públicos, en principio el municipio reconoce tu derecho y paga sin solicitud.[2][3]"
+          "No, si te hicieron el ajuste de fin de año o has declarado el impuesto sobre la renta o el de residencia, y tienes registrada una cuenta para recibir fondos públicos. La cuenta debe registrarse antes del 31 de mayo incluido. Quien no la tenga lo solicita en su municipio.[46][47]"
         ],
         [
           "¿Están incluidas las personas que no trabajan o que viven de una pensión?",
@@ -65037,14 +65629,15 @@ module.exports = {
       "hhLink": "Prueba otras cuantías de renta básica en la calculadora para tu hogar",
       "hhBack": "El pago de alivio de cargas para trabajadores de Japón: ¿cuánto? Calcula la cuantía de tu hogar",
       "about": "Cuándo, cuánto, quién y cómo: el pago de alivio de cargas para trabajadores de Japón, de hasta 27.000 yenes por persona, con tabla por ingresos y calculadora. Se actualiza con cada novedad.",
-      "tldr": "En el año fiscal 2027 el pago es de hasta 27.000 yenes al año por persona. Lo reciben quienes ganaron con su trabajo más de 560.000 y hasta 4,8 millones de yenes el año anterior, íntegro entre 1,69 y 2,8 millones, más 5.000 yenes por cada hijo menor de 16 años. El sistema empieza en abril de 2027; según la prensa, el primer pago llegará en otoño de 2027.[43][13]"
+      "tldr": "En el año fiscal 2027 el pago es de hasta 27.000 yenes al año por persona. Lo reciben quienes ganaron con su trabajo más de 560.000 y hasta 4,8 millones de yenes el año anterior, íntegro entre 1,69 y 2,8 millones, más 5.000 yenes por cada hijo menor de 16 años. El sistema empieza en abril de 2027; el primer pago está previsto a partir del otoño de 2027.[43][47]",
+      "officialL": "Abrir la web oficial (Oficina del Gabinete, en japonés)"
     },
     "de": {
       "title": "Japans Entlastungszahlung für Erwerbstätige: bis 27.000 Yen, wann, für wen, Tabelle",
       "short": "Entlastungszahlung für Erwerbstätige",
       "eb": "Erklärt",
       "desc": "Japans Entlastungszahlung für Erwerbstätige beträgt im Fiskaljahr 2027 bis zu 27.000 Yen pro Person (Finanzministerium, 25. Dezember). Sie gilt für Gehälter von 560.000 bis 4,8 Millionen Yen und startet im April 2027. Mit Tabelle nach Einkommen, Antworten für Rentner und Selbstständige und Rechner.",
-      "asOf": "Stand 25. Dezember 2026. Beträge und Einkommensgrenzen stehen in den Unterlagen des Finanzministeriums zum Haushaltsentwurf für das Fiskaljahr 2027, den das Kabinett an diesem Tag beschlossen hat. Förmlich legt sie eine Kabinettsverordnung fest.",
+      "asOf": "Stand 2. Januar 2027; an diesem Tag haben wir die offizielle Seite des Kabinettsbüros geprüft. Beträge und Einkommensgrenzen für das Fiskaljahr 2027 stammen aus den Unterlagen des Finanzministeriums vom 25. Dezember 2026. Förmlich legt sie eine Kabinettsverordnung fest.",
       "lead": [
         "Die Entlastungszahlung für Erwerbstätige (shūgyōsha futan keigen shienkin) ist eine neue Geldleistung des japanischen Staates an Menschen mit niedrigem und mittlerem Einkommen, die arbeiten. Sie wird mit demselben Gesetzentwurf eingeführt, der die Verbrauchsteuer auf Lebensmittel für zwei Jahre von 8 % auf 1 % senkt, und die Regierung nennt sie den ersten Schritt zu einer erstattungsfähigen Steuergutschrift.[2][4]",
         "Das Gesetz passierte am 6. November 2026 das Unterhaus und am 14. Dezember das Plenum des Oberhauses und wurde am 18. Dezember verkündet (Gesetz Nr. 102). Beträge und Einkommensgrenzen regelt eine Kabinettsverordnung, nicht das Gesetz. Die Verordnung konnten wir noch nicht bestätigen, aber die Unterlagen des Finanzministeriums zum am 25. Dezember beschlossenen Haushaltsentwurf 2027 zeigen Beträge und Grenzen in einem Schaubild. Diese Seite trennt Gesetz und Regierungsunterlagen, Antworten im Parlament und Presseberichte und nennt zu jeder Zahl Quelle und Datum.[3][5][6][42][43]"
@@ -65053,7 +65646,7 @@ module.exports = {
       "answer": [
         [
           "Antrag",
-          "Grundsätzlich nicht nötig, wenn ein Konto für öffentliche Zahlungen registriert ist.[3]",
+          "Nicht nötig, wenn das Einkommen erklärt ist (Jahresausgleich oder Steuererklärung) und ein Konto für öffentliche Zahlungen registriert ist. Alle anderen stellen den Antrag bei der Gemeinde.[47]",
           "decided"
         ],
         [
@@ -65067,16 +65660,21 @@ module.exports = {
           "decided"
         ],
         [
-          "Erster Zahltag",
-          "Steht nicht fest. Den Herbst 2027 nennt nur die Presse.[13]",
-          "open"
+          "Erste Zahlung",
+          "Laut offizieller Seite ab Herbst 2027 geplant. Ein Datum gibt es noch nicht.[47]",
+          "decided"
+        ],
+        [
+          "Fragen",
+          "Callcenter 0120-955-366, in Japan gebührenfrei, werktags 9 bis 17 Uhr.[49]",
+          "decided"
         ]
       ],
       "openH": "Noch nicht entschieden",
       "open": [
         "Die Kabinettsverordnung. Sie legt Beträge und Grenzen förmlich fest, und wir konnten sie noch nicht bestätigen.[3][6]",
-        "Wann die erste Zahlung kommt. Herbst 2027 ist ein Pressebericht und steht in keiner Regierungsunterlage.[13]",
-        "Wie Menschen ohne registriertes Konto den Antrag stellen.[3]",
+        "Der Tag der ersten Zahlung. Auf der offiziellen Seite steht nur „ab Herbst 2027“.[47]",
+        "In welchem Zeitraum und mit welchen Unterlagen Menschen ohne registriertes Konto den Antrag stellen.[47]",
         "Wie das volle System ab dem Fiskaljahr 2029 finanziert wird.[42]"
       ],
       "legend": ": Das bedeuten die Kennzeichnungen auf dieser Seite.",
@@ -65139,7 +65737,7 @@ module.exports = {
                 ],
                 [
                   "Bekommen Teilzeitkräfte die Zahlung, die über den Ehepartner versichert sind?",
-                  "Jede Person wird einzeln geprüft; die Mitversicherung allein schließt niemanden aus, und die Grenze für das Einkommen des Ehepartners gilt in den Fiskaljahren 2027 und 2028 nicht. Es gibt aber eine Bedingung zu gezahlten Sozialbeiträgen, deren Höhe in den von uns geprüften Unterlagen nicht steht. Wir können daher nicht sagen, dass alle Mitversicherten berechtigt sind.[2]"
+                  "Laut offizieller Seite können Versicherte der Kategorie 3, also von Angestellten oder Beamten unterhaltene Ehepartner, die Zahlung nicht bekommen, weil sie die Bedingung zu Steuern und Beiträgen nicht erfüllen.[47] Teilzeitkräfte, die selbst Sozialbeiträge zahlen, sind berechtigt, wenn sie auch die übrigen Bedingungen erfüllen. Die Grenze für das Einkommen des Ehepartners gilt in den Fiskaljahren 2027 und 2028 nicht.[2]"
                 ],
                 [
                   "Bekommen Selbstständige und Freiberufler die Zahlung?",
@@ -65162,8 +65760,8 @@ module.exports = {
           "Wann beginnt sie, und wann wird gezahlt?",
           [
             "Der Satz von 1 % auf Lebensmittel gilt zwei Jahre, vom 1. April 2027 bis zum 31. März 2029. Auch die Zahlung beginnt im April 2027 und wird in den Fiskaljahren 2027 und 2028 grundsätzlich einmal im Jahr geleistet. Die volle Regelung beginnt im Fiskaljahr 2029, wenn der Satz wieder auf 8 % steigt.[2][3]",
-            "Die Berechtigung richtet sich nach dem Einkommen des Vorjahres und wird von der Gemeinde festgestellt, in der man am 1. Januar wohnt. Für das Fiskaljahr 2027 heißt das: Einkommen 2026 und Wohnsitz am 1. Januar 2027. Gezahlt wird innerhalb von zwei Monaten nach der Feststellung.[3]",
-            "Wann die erste Zahlung erfolgt, steht in den Regierungsunterlagen noch nicht. Die Wirtschaftszeitung Nikkei berichtete von einem Plan, erstmals im Herbst 2027 zu zahlen.[13]"
+            "Die Berechtigung richtet sich nach dem Einkommen des Vorjahres und wird von der Gemeinde festgestellt, in der man am 1. Januar wohnt. Für das Fiskaljahr 2027 heißt das: Einkommen 2026 und Wohnsitz am 1. Januar 2027. Gezahlt wird innerhalb von zwei Monaten nach der Feststellung.[3] Wer am 1. Januar im Ausland wohnt, bekommt die Zahlung in diesem Jahr nicht.[47]",
+            "Laut offizieller Seite ist die Zahlung ab Herbst 2027 geplant; ein Datum nennt sie noch nicht.[47] Die Nikkei hatte im November 2026 von einem Plan berichtet, erstmals im Herbst 2027 zu zahlen.[13]"
           ]
         ],
         [
@@ -65171,8 +65769,23 @@ module.exports = {
           "Wie wird gezahlt? Muss man einen Antrag stellen?",
           [
             "Die Wohngemeinde stellt die Berechtigung fest und überweist auf Ihr Konto. Bei Menschen, die ein Konto für öffentliche Zahlungen registriert haben, stellt die Gemeinde die Berechtigung grundsätzlich von Amts wegen fest, ohne Antrag.[2][3]",
-            "Bisher haben nur etwa 50 % der Menschen ein solches Konto registriert, und die Regierung will die Zahl erhöhen. Wie Menschen ohne ein solches Konto die Zahlung beantragen, ist noch nicht im Einzelnen festgelegt.[1]",
+            "Kein Antrag ist nötig, wenn der Arbeitgeber den Lohnsteuerausgleich zum Jahresende gemacht hat oder Sie eine Einkommen- oder Einwohnersteuererklärung abgegeben haben und außerdem ein Konto für öffentliche Zahlungen registriert ist. Der Bescheid der Gemeinde soll bis etwa Herbst kommen.[47] Für die Zahlung ohne Antrag gelten zwei Fristen:",
+            [
+              "Bis 15. März: Einkommen erklären. Angestellte mit nur einem Arbeitgeber, ausschließlich Lohneinkommen und Jahresausgleich müssen nichts tun. Wer Einkünfte aus einem Gewerbe oder sonstige Arbeitseinkünfte hat, auch aus einem Nebenjob, muss eine Einkommensteuererklärung abgeben, selbst wenn keine Steuer anfällt. Wer die Einwohnersteuer erklärt hat, braucht sie nicht.[46]",
+              "Bis 31. Mai: ein Konto für öffentliche Zahlungen registrieren, auf der Website Mynaportal oder bei einer Bank. Wer schon eines registriert hat, prüft den Eintrag auf Mynaportal.[46]"
+            ],
+            "Bisher haben nur etwa 50 % der Menschen ein solches Konto registriert, und die Regierung will die Zahl erhöhen. Auch Menschen ohne ein solches Konto können die Zahlung bekommen, wenn sie sie bei ihrer Wohngemeinde beantragen.[1][47]",
             "Die Zahlung ist steuerfrei und unpfändbar (außer bei Rückständen nationaler Steuern). Der Staat trägt mindestens zwei Drittel der Kosten, und in den Fiskaljahren 2027 und 2028 deckt ein Sonderzuschuss auch den kommunalen Anteil.[2][3]"
+          ]
+        ],
+        [
+          "wr-official",
+          "Offizielle Seite, Telefon und Warnung vor Betrug",
+          [
+            "Offizielle Quelle ist die Seite des Kabinettsbüros, futankeigen-shienkin.go.jp (auf Japanisch). Das Callcenter ist seit dem 18. Dezember 2026 erreichbar: 0120-955-366, in Japan gebührenfrei, werktags 9 bis 17 Uhr; an Wochenenden, Feiertagen und über Neujahr geschlossen.[49]",
+            "Ein offizieller Rechner für den ungefähren Betrag soll etwa Mitte Januar 2027 erscheinen. Am 2. Januar war er noch nicht verfügbar.[47][48]",
+            "Als Beispiele nennt die offizielle Seite 5.000 Yen bei Gehältern von 560.000 bis 1,19 Millionen Yen und 27.000 Yen bei 1,69 bis 2,8 Millionen Yen, genau wie unsere Tabelle oben. Ab einem Gesamteinkommen von 1,88 Millionen Yen (Gehalt: 2,8 Millionen Yen) sinkt der Betrag allmählich. Wer mehr als 130.000 Yen Sozialbeiträge zahlt und 1,12 bis 1,69 Millionen Yen Gehalt bezieht, kommt durch einen Zuschlag auf 27.000 Yen.[48] In den häufigen Fragen derselben Seite heißt es allerdings, die endgültigen Beträge und Grenzen für das Fiskaljahr 2027 würden nach Neujahr bekannt gegeben.[47]",
+            "Gemeinden und Dienstleister fragen laut offizieller Seite nie per Telefon oder E-Mail nach Name, Geburtsdatum, Adresse, My Number oder Kontodaten. Bei verdächtigen Anrufen oder Nachrichten wenden Sie sich an Ihre Gemeinde, die nächste Polizeiwache oder die #9110 (Beratungsnummer der Polizei).[47]"
           ]
         ],
         [
@@ -65357,6 +65970,12 @@ module.exports = {
           "decided"
         ],
         [
+          "2026-12-18",
+          "18. Dezember 2026",
+          "Das Callcenter zur Zahlung nimmt den Betrieb auf.[49]",
+          "decided"
+        ],
+        [
           "2026-12-23",
           "23. Dezember 2026",
           "Ende der verlängerten Sitzungsperiode (der Entwurf war schon am 14. Dezember Gesetz geworden).[39]",
@@ -65375,16 +65994,34 @@ module.exports = {
           "decided"
         ],
         [
+          "2027-01",
+          "Etwa Mitte Januar 2027",
+          "Geplanter Start des offiziellen Rechners für den ungefähren Betrag.[47]",
+          "decided"
+        ],
+        [
+          "2027-03-15",
+          "15. März 2027",
+          "Frist für die Einkommenserklärung, wenn eine Steuererklärung nötig ist.[46]",
+          "decided"
+        ],
+        [
           "2027-04",
           "April 2027",
           "Der Satz von 1 % auf Lebensmittel und die Zahlung starten.[3]",
           "decided"
         ],
         [
+          "2027-05-31",
+          "31. Mai 2027",
+          "Frist für die Registrierung des Kontos, um ohne Antrag Geld zu bekommen.[46]",
+          "decided"
+        ],
+        [
           "2027",
-          "Herbst 2027",
-          "Erste Zahlung (laut Bericht der Nikkei).[13]",
-          "reported"
+          "Ab Herbst 2027",
+          "Erste Zahlung (laut offizieller Seite geplant, noch ohne Datum).[47]",
+          "decided"
         ],
         [
           "2029-04",
@@ -65409,7 +66046,7 @@ module.exports = {
         ],
         [
           "Wann beginnt sie, und wann wird gezahlt?",
-          "Die Regelung beginnt im April 2027 und zahlt in den Fiskaljahren 2027 und 2028 einmal im Jahr. Den Termin der ersten Zahlung nennen die Regierungsunterlagen noch nicht; die Nikkei berichtete von Herbst 2027.[3][13]"
+          "Die Regelung beginnt im April 2027 und zahlt in den Fiskaljahren 2027 und 2028 einmal im Jahr. Die erste Zahlung ist ab Herbst 2027 geplant; ein Datum steht noch aus.[3][47]"
         ],
         [
           "Ist der Entwurf Gesetz geworden?",
@@ -65417,7 +66054,7 @@ module.exports = {
         ],
         [
           "Muss ich einen Antrag stellen?",
-          "Wenn Sie ein Konto für öffentliche Zahlungen registriert haben, stellt die Gemeinde die Berechtigung grundsätzlich ohne Antrag fest und zahlt.[2][3]"
+          "Nein, wenn der Jahresausgleich gemacht oder eine Einkommen- oder Einwohnersteuererklärung abgegeben wurde und ein Konto für öffentliche Zahlungen registriert ist. Das Konto muss bis 31. Mai registriert sein. Wer keines hat, stellt den Antrag bei der Wohngemeinde.[46][47]"
         ],
         [
           "Sind Menschen erfasst, die nicht arbeiten oder von einer Rente leben?",
@@ -65491,14 +66128,15 @@ module.exports = {
       "hhLink": "Andere Grundeinkommensbeträge im Haushaltsrechner ausprobieren",
       "hhBack": "Japans Entlastungszahlung für Erwerbstätige: wie viel? Berechnen Sie den Betrag für Ihren Haushalt",
       "about": "Wann, wie viel, für wen und wie: Japans Entlastungszahlung für Erwerbstätige von bis zu 27.000 Yen pro Person, mit Tabelle nach Einkommen und Haushaltsrechner. Wird bei Neuigkeiten aktualisiert.",
-      "tldr": "Im Fiskaljahr 2027 beträgt die Zahlung bis zu 27.000 Yen pro Person und Jahr. Berechtigt ist, wer im Vorjahr mit Arbeit mehr als 560.000 und bis zu 4,8 Millionen Yen verdient hat; den vollen Betrag gibt es von 1,69 bis 2,8 Millionen, dazu 5.000 Yen für jedes Kind unter 16. Das System startet im April 2027, die erste Zahlung wird für den Herbst 2027 berichtet.[43][13]"
+      "tldr": "Im Fiskaljahr 2027 beträgt die Zahlung bis zu 27.000 Yen pro Person und Jahr. Berechtigt ist, wer im Vorjahr mit Arbeit mehr als 560.000 und bis zu 4,8 Millionen Yen verdient hat; den vollen Betrag gibt es von 1,69 bis 2,8 Millionen, dazu 5.000 Yen für jedes Kind unter 16. Das System startet im April 2027, die erste Zahlung ist ab Herbst 2027 geplant.[43][47]",
+      "officialL": "Offizielle Seite öffnen (Kabinettsbüro, auf Japanisch)"
     },
     "ar": {
       "title": "دفعة تخفيف العبء عن العاملين في اليابان: حتى 27,000 ين، متى ولمن، مع جدول حسب الدخل",
       "short": "دفعة تخفيف العبء عن العاملين",
       "eb": "شرح سياسة",
       "desc": "تبلغ دفعة تخفيف العبء عن العاملين في اليابان حتى 27,000 ين للفرد في السنة المالية 2027 (وزارة المالية، 25 ديسمبر). وتشمل من يكسبون من 560,000 إلى 4.8 ملايين ين، وتبدأ في أبريل 2027. مع جدول حسب الدخل وإجابات للمتقاعدين والعاملين لحسابهم وحاسبة.",
-      "asOf": "المعلومات حتى 25 ديسمبر 2026. وردت المبالغ وحدود الدخل في وثائق وزارة المالية الخاصة بمشروع ميزانية السنة المالية 2027 الذي أقره مجلس الوزراء في ذلك اليوم. وتُحدَّد رسميًا بمرسوم حكومي.",
+      "asOf": "المعلومات حتى 2 يناير 2027، وهو اليوم الذي راجعنا فيه الموقع الرسمي لمكتب مجلس الوزراء. أما مبالغ السنة المالية 2027 وحدود الدخل فمن وثائق وزارة المالية المؤرخة 25 ديسمبر 2026. وتُحدَّد رسميًا بمرسوم حكومي.",
       "lead": [
         "دفعة تخفيف العبء عن العاملين (باليابانية: شوغيوشا فوتان كيغين شيينكين) دفعة نقدية جديدة من الدولة اليابانية لذوي الدخل المنخفض والمتوسط الذين يعملون. ينشئها مشروع القانون نفسه الذي يخفّض ضريبة الاستهلاك على الغذاء من 8% إلى 1% لمدة عامين، وتصفها الحكومة بأنها الخطوة الأولى نحو ائتمان ضريبي قابل للاسترداد.[2][4]",
         "أقر مجلس النواب مشروع القانون في 6 نوفمبر 2026، ثم الجلسة العامة لمجلس المستشارين في 14 ديسمبر، وصدر في 18 ديسمبر (القانون رقم 102). والمبالغ وحدود الدخل يحددها مرسوم حكومي لا القانون. لم نتمكن بعد من التحقق من المرسوم، لكن وثائق وزارة المالية الخاصة بمشروع ميزانية السنة المالية 2027، الذي أُقر في 25 ديسمبر، تعرض المبالغ والحدود في رسم بياني. وتفصل هذه الصفحة بين القانون والوثائق الحكومية والإجابات في البرلمان والتقارير الصحفية، مع المصدر والتاريخ لكل رقم.[3][5][6][42][43]"
@@ -65507,7 +66145,7 @@ module.exports = {
       "answer": [
         [
           "الطلب",
-          "لا حاجة إليه من حيث المبدأ إذا سجّلت حسابًا لاستلام الأموال العامة.[3]",
+          "لا حاجة إليه إذا صُرّح بدخلك (تسوية نهاية السنة أو إقرار ضريبي) وسجّلت حسابًا لاستلام الأموال العامة. وغيرهم يقدّمون الطلب إلى بلديتهم.[47]",
           "decided"
         ],
         [
@@ -65521,16 +66159,21 @@ module.exports = {
           "decided"
         ],
         [
-          "موعد الدفعة الأولى",
-          "لم يُحدَّد. خريف 2027 ورد في الصحافة فقط.[13]",
-          "open"
+          "الدفعة الأولى",
+          "من المقرر صرفها في خريف 2027 أو بعده بحسب الموقع الرسمي. لم يُعلَن التاريخ بعد.[47]",
+          "decided"
+        ],
+        [
+          "الاستفسار",
+          "مركز الاتصال ⁦0120-955-366⁩، مجاني داخل اليابان، أيام العمل من 9:00 إلى 17:00.[49]",
+          "decided"
         ]
       ],
       "openH": "ما لم يُحسم بعد",
       "open": [
         "المرسوم الحكومي. فهو يحدد المبالغ وحدود الدخل رسميًا، ولم نتمكن بعد من التحقق منه.[3][6]",
-        "موعد الدفعة الأولى. خريف 2027 مجرد تقرير صحفي ولا يرد في أي وثيقة حكومية.[13]",
-        "كيف يقدّم الطلب من لم يسجّل حسابًا لتلقي المدفوعات العامة.[3]",
+        "يوم الدفعة الأولى. لا يذكر الموقع الرسمي سوى «خريف 2027 أو بعده».[47]",
+        "متى يقدّم الطلبَ من لم يسجّل حسابًا، وبأي وثائق.[47]",
         "كيف سيُموَّل النظام الكامل من السنة المالية 2029.[42]"
       ],
       "legend": ": معنى التسميات في هذه الصفحة.",
@@ -65593,7 +66236,7 @@ module.exports = {
                 ],
                 [
                   "هل يحصل عليها العامل بدوام جزئي المشمول بتأمين الزوج أو الزوجة؟",
-                  "يُقيَّم كل فرد على حدة، فلا يُستبعد أحد لمجرد أنه معال، ولا يُطبَّق شرط دخل الزوج أو الزوجة في السنتين الماليتين 2027 و2028. لكن هناك شرطًا يتعلق باشتراكات التأمين الاجتماعي المدفوعة، ولا تذكر الوثائق التي راجعناها قيمته، فلا يمكننا القول إن جميع المعالين مستحقون.[2]"
+                  "يوضح الموقع الرسمي أن المؤمَّن عليهم من الفئة 3، أي الأزواج المعالين من موظف في شركة أو موظف حكومي، لا يمكنهم الحصول عليها، لأنهم لا يستوفون شرط الضرائب والاشتراكات.[47] أما العامل بدوام جزئي الذي يدفع اشتراكات التأمين الاجتماعي بنفسه فيستحقها إذا استوفى الشروط الأخرى. ولا يُطبَّق شرط دخل الزوج أو الزوجة في السنتين الماليتين 2027 و2028.[2]"
                 ],
                 [
                   "هل يحصل عليها العاملون لحسابهم؟",
@@ -65616,8 +66259,8 @@ module.exports = {
           "متى تبدأ، ومتى تُصرف؟",
           [
             "تُطبَّق نسبة الـ1% على الغذاء لمدة عامين، من 1 أبريل 2027 إلى 31 مارس 2029. ويبدأ نظام الدفعة أيضًا في أبريل 2027، ويُصرف في السنتين الماليتين 2027 و2028 مرة واحدة في السنة من حيث المبدأ. ويبدأ النظام الكامل في السنة المالية 2029، حين تعود النسبة إلى 8%.[2][3]",
-            "تقوم الأهلية على دخل العام السابق، وتعتمدها البلدية التي تسكن فيها في 1 يناير. وللسنة المالية 2027 يعني ذلك دخل عام 2026 وعنوانك في 1 يناير 2027. ويُصرف المبلغ خلال شهرين من الاعتماد.[3]",
-            "لا تذكر وثائق الحكومة بعد موعد الدفعة الأولى. وأفادت صحيفة نيكاي بوجود خطة لصرف الدفعة الأولى في خريف 2027.[13]"
+            "تقوم الأهلية على دخل العام السابق، وتعتمدها البلدية التي تسكن فيها في 1 يناير. وللسنة المالية 2027 يعني ذلك دخل عام 2026 وعنوانك في 1 يناير 2027. ويُصرف المبلغ خلال شهرين من الاعتماد.[3] ومن كان يسكن خارج اليابان في 1 يناير لا يحصل عليها في تلك السنة.[47]",
+            "يقول الموقع الرسمي إن الصرف مقرر في خريف 2027 أو بعده، ولم يذكر تاريخًا بعد.[47] وكانت صحيفة نيكاي قد أفادت في نوفمبر 2026 بوجود خطة لصرف الدفعة الأولى في خريف 2027.[13]"
           ]
         ],
         [
@@ -65625,8 +66268,23 @@ module.exports = {
           "كيف تُصرف؟ هل تحتاج إلى تقديم طلب؟",
           [
             "تعتمد البلدية التي تسكن فيها الأهلية وتحوّل المبلغ إلى حسابك. ومن سجّلوا حسابًا لاستلام الأموال العامة تعتمدهم البلدية بمبادرة منها، دون طلب، من حيث المبدأ.[2][3]",
-            "لم يسجّل مثل هذا الحساب حتى الآن سوى نحو 50% من الناس، وتقول الحكومة إنها ستعمل على رفع هذه النسبة. ولم تُحدَّد بعد بالتفصيل طريقة تقديم من ليس لديهم حساب.[1]",
+            "لا حاجة إلى طلب إذا أجرى صاحب العمل التسوية الضريبية لنهاية السنة، أو قدّمت إقرار ضريبة الدخل أو ضريبة السكن، وكنت قد سجّلت أيضًا حسابًا لاستلام الأموال العامة. ويصل إشعار البلدية بحلول الخريف تقريبًا.[47] وللحصول عليها دون طلب هناك موعدان:",
+            [
+              "حتى 15 مارس: التصريح بالدخل. لا يلزم أي إجراء للموظف الذي يقتصر دخله على راتب من جهة واحدة وأُجريت له التسوية. أما من لديه دخل من عمل حر أو دخل متنوع من العمل، بما في ذلك العمل الإضافي، فعليه تقديم إقرار ضريبة الدخل حتى لو لم تكن عليه ضريبة. ومن قدّم إقرار ضريبة السكن لا يحتاج إلى إقرار ضريبة الدخل.[46]",
+              "حتى 31 مايو: تسجيل حساب لاستلام الأموال العامة عبر موقع ⁦Mynaportal⁩ أو في مصرف. ومن سجّل حسابًا من قبل فليتحقق من التسجيل على ⁦Mynaportal⁩.[46]"
+            ],
+            "لم يسجّل مثل هذا الحساب حتى الآن سوى نحو 50% من الناس، وتقول الحكومة إنها ستعمل على رفع هذه النسبة. ويمكن لمن ليس لديهم حساب الحصول عليها أيضًا بتقديم طلب إلى البلدية التي يسكنون فيها.[1][47]",
             "الدفعة معفاة من الضريبة ولا يجوز الحجز عليها (باستثناء متأخرات الضرائب الوطنية). وتتحمل الحكومة الوطنية ثلثي التكلفة على الأقل، وفي السنتين الماليتين 2027 و2028 تغطي منحة خاصة أيضًا الحصة المحلية.[2][3]"
+          ]
+        ],
+        [
+          "wr-official",
+          "الموقع الرسمي ورقم الهاتف والتحذير من الاحتيال",
+          [
+            "المصدر الرسمي هو موقع مكتب مجلس الوزراء ⁦futankeigen-shienkin.go.jp⁩ (باليابانية). وقد افتُتح مركز الاتصال في 18 ديسمبر 2026: ⁦0120-955-366⁩، مجاني داخل اليابان، أيام العمل من 9:00 إلى 17:00، ويغلق في عطلة نهاية الأسبوع والعطل الرسمية ورأس السنة.[49]",
+            "ومن المقرر نشر محاكٍ رسمي يقدّر المبلغ في منتصف يناير 2027 تقريبًا. ولم يكن متاحًا بعد في 2 يناير.[47][48]",
+            "يعطي الموقع الرسمي أمثلة: 5,000 ين للرواتب من 560,000 إلى 1.19 مليون ين، و27,000 ين للرواتب من 1.69 إلى 2.8 مليون ين، وهي مطابقة لجدولنا أعلاه. وإذا تجاوز مجموع الدخل 1.88 مليون ين (راتب 2.8 مليون ين) يقل المبلغ تدريجيًا. ومن يدفع أكثر من 130,000 ين اشتراكات تأمين اجتماعي ويتراوح راتبه بين 1.12 و1.69 مليون ين يصل مبلغه بعلاوة إلى 27,000 ين.[48] لكن الأسئلة الشائعة في الموقع نفسه تقول إن المبالغ والحدود النهائية للسنة المالية 2027 ستُعرض بعد رأس السنة.[47]",
+            "يقول الموقع الرسمي إن البلديات ووكلاء تقديم الطلبات لا يسألون أبدًا بالهاتف أو البريد الإلكتروني عن الاسم أو تاريخ الميلاد أو العنوان أو رقم ⁦My Number⁩ أو بيانات الحساب. وعند تلقي اتصال أو رسالة مشبوهة، اتصل ببلديتك أو بأقرب مركز شرطة أو بالرقم ⁦#9110⁩ (خط استشارات الشرطة).[47]"
           ]
         ],
         [
@@ -65811,6 +66469,12 @@ module.exports = {
           "decided"
         ],
         [
+          "2026-12-18",
+          "18 ديسمبر 2026",
+          "افتتاح مركز الاتصال الخاص بالدفعة.[49]",
+          "decided"
+        ],
+        [
           "2026-12-23",
           "23 ديسمبر 2026",
           "نهاية الدورة بعد تمديدها (وكان مشروع القانون قد أصبح قانونًا في 14 ديسمبر).[39]",
@@ -65829,16 +66493,34 @@ module.exports = {
           "decided"
         ],
         [
+          "2027-01",
+          "منتصف يناير 2027 تقريبًا",
+          "الموعد المقرر لنشر المحاكي الرسمي الذي يقدّر المبلغ.[47]",
+          "decided"
+        ],
+        [
+          "2027-03-15",
+          "15 مارس 2027",
+          "آخر موعد للتصريح بالدخل لمن عليه تقديم إقرار ضريبي.[46]",
+          "decided"
+        ],
+        [
           "2027-04",
           "أبريل 2027",
           "تبدأ نسبة الـ1% على الغذاء ونظام الدفعة.[3]",
           "decided"
         ],
         [
+          "2027-05-31",
+          "31 مايو 2027",
+          "آخر موعد لتسجيل الحساب للحصول على الدفعة دون طلب.[46]",
+          "decided"
+        ],
+        [
           "2027",
-          "خريف 2027",
-          "الدفعة الأولى (بحسب صحيفة نيكاي).[13]",
-          "reported"
+          "خريف 2027 أو بعده",
+          "الدفعة الأولى (بحسب خطة الموقع الرسمي، دون تاريخ محدد).[47]",
+          "decided"
         ],
         [
           "2029-04",
@@ -65863,7 +66545,7 @@ module.exports = {
         ],
         [
           "متى تبدأ، ومتى تُصرف؟",
-          "يبدأ النظام في أبريل 2027، ويُصرف في السنتين الماليتين 2027 و2028 مرة واحدة في السنة. ولا تذكر وثائق الحكومة بعد موعد الدفعة الأولى، وأفادت صحيفة نيكاي بأنها في خريف 2027.[3][13]"
+          "يبدأ النظام في أبريل 2027، ويُصرف في السنتين الماليتين 2027 و2028 مرة واحدة في السنة. ومن المقرر صرف الدفعة الأولى في خريف 2027 أو بعده، ولم يُعلَن التاريخ بعد.[3][47]"
         ],
         [
           "هل أصبح مشروع القانون قانونًا؟",
@@ -65871,7 +66553,7 @@ module.exports = {
         ],
         [
           "هل أحتاج إلى تقديم طلب؟",
-          "إذا سجّلت حسابًا لاستلام الأموال العامة، تعتمدك البلدية وتصرف لك المبلغ دون طلب، من حيث المبدأ.[2][3]"
+          "لا، إذا أُجريت لك تسوية نهاية السنة أو قدّمت إقرار ضريبة الدخل أو ضريبة السكن، وكان لديك حساب مسجّل لاستلام الأموال العامة. ويجب تسجيل الحساب حتى 31 مايو. ومن ليس لديه حساب يقدّم الطلب إلى بلديته.[46][47]"
         ],
         [
           "هل يشمل ذلك من لا يعملون أو من يعيشون على معاش تقاعدي؟",
@@ -65945,19 +66627,22 @@ module.exports = {
       "hhLink": "جرّب مبالغ أخرى للدخل الأساسي في حاسبة الأسرة",
       "hhBack": "دفعة تخفيف العبء عن العاملين في اليابان: كم؟ احسب مبلغ أسرتك",
       "about": "متى وكم ولمن وكيف: دفعة تخفيف العبء عن العاملين في اليابان، حتى 27,000 ين للفرد، مع جدول حسب الدخل وحاسبة للأسرة. تُحدَّث مع كل معلومة جديدة.",
-      "tldr": "في السنة المالية 2027 تبلغ الدفعة حتى 27,000 ين سنويًا للفرد. وهي لمن كسب من عمله في السنة السابقة أكثر من 560,000 ين وحتى 4.8 ملايين ين، وتُصرف كاملة بين 1.69 و2.8 مليون ين، مع 5,000 ين لكل طفل دون 16 عامًا. يبدأ النظام في أبريل 2027، وتفيد التقارير بأن الدفعة الأولى ستكون في خريف 2027.[43][13]"
-    }
+      "tldr": "في السنة المالية 2027 تبلغ الدفعة حتى 27,000 ين سنويًا للفرد. وهي لمن كسب من عمله في السنة السابقة أكثر من 560,000 ين وحتى 4.8 ملايين ين، وتُصرف كاملة بين 1.69 و2.8 مليون ين، مع 5,000 ين لكل طفل دون 16 عامًا. يبدأ النظام في أبريل 2027، ومن المقرر أن تُصرف الدفعة الأولى في خريف 2027 أو بعده.[43][47]",
+      "officialL": "افتح الموقع الرسمي (مكتب مجلس الوزراء، باليابانية)"
+    },
+    "official": "https://futankeigen-shienkin.go.jp/"
   },
   "JB": {
     "id": "japan-benefits-2026",
     "published": "2026-11-23",
-    "updated": "2026-12-28",
+    "updated": "2027-01-02",
     "items": [
       {
         "id": "wrp",
         "status": "bill",
-        "checked": "2026-12-25",
-        "link": "/guides/worker-relief-payment/"
+        "checked": "2027-01-02",
+        "link": "/guides/worker-relief-payment/",
+        "official": "https://futankeigen-shienkin.go.jp/"
       },
       {
         "id": "food",
@@ -66008,6 +66693,16 @@ module.exports = {
       }
     ],
     "log": [
+      {
+        "date": "2027-01-02",
+        "ja": "就業者負担軽減支援金に、内閣府の特設サイトの内容を追加しました（支給は2027年秋以降の予定、申請がいらない人の条件、コールセンター、詐欺への注意）。1月2日に確認したのは支援金だけで、ほかの項目の確認日はそのままです",
+        "en": "Worker Burden Relief Payment: added what the Cabinet Office’s official site says (payment planned for autumn 2027 or later, who need not apply, the call centre, a scam warning). Only this item was checked on 2 January; the other checked dates are unchanged",
+        "zh": "就业者负担减轻支援金一项加入内阁府专题网站的内容（预定2027年秋季以后发放、无需申请的条件、呼叫中心、防诈骗提醒）。1月2日只核对了这一项，其他项目的核对日期不变",
+        "hi": "वर्कर बर्डन रिलीफ़ पेमेंट में कैबिनेट कार्यालय की आधिकारिक साइट की जानकारी जोड़ी (भुगतान शरद 2027 या उसके बाद की योजना, किसे आवेदन नहीं करना, कॉल सेंटर, ठगी से सावधानी)। 2 जनवरी को सिर्फ़ यही मद जाँची गई; बाक़ी की जाँच की तारीख़ें वही हैं",
+        "es": "Pago de alivio de cargas para trabajadores: añadida la información de la web oficial de la Oficina del Gabinete (pago previsto a partir del otoño de 2027, quién no tiene que solicitarlo, el teléfono y un aviso sobre estafas). El 2 de enero solo se comprobó este punto; las demás fechas no cambian",
+        "de": "Entlastungszahlung für Erwerbstätige: Angaben der offiziellen Seite des Kabinettsbüros ergänzt (Zahlung ab Herbst 2027 geplant, wer keinen Antrag braucht, Callcenter, Warnung vor Betrug). Am 2. Januar wurde nur dieser Punkt geprüft; die übrigen Prüfdaten bleiben",
+        "ar": "دفعة تخفيف العبء عن العاملين: أضفنا ما ورد في الموقع الرسمي لمكتب مجلس الوزراء (الصرف مقرر في خريف 2027 أو بعده، ومن لا يحتاج إلى طلب، ومركز الاتصال، والتحذير من الاحتيال). روجع هذا البند وحده في 2 يناير، وبقيت تواريخ مراجعة البنود الأخرى كما هي"
+      },
       {
         "date": "2026-12-28",
         "ja": "電気・ガス代の支援を3月使用分まで続けるという首相の表明と、ガソリン補助の基準価格を1月以降春先まで175円に据え置くという表明（いずれも12月18日、共同通信の報道）を追加し、「3月分は決まっていません」「毎月5円ずつ引き上げ」の記述を直しました。就業者負担軽減支援金などほかの項目は、12月25日以降の新しい公表を確認できなかったため、確認日はそのままです",
@@ -66501,6 +67196,14 @@ module.exports = {
           "en": "Kyodo News via Tokyo Shimbun — Power and gas support to March, petrol subsidy base price held (18 Dec 2026, in Japanese)"
         },
         "url": "https://www.tokyo-np.co.jp/article/535844"
+      },
+      {
+        "n": 50,
+        "label": {
+          "ja": "内閣府「就業者負担軽減支援金」特設サイト：よくあるご質問（2027年1月2日確認）",
+          "en": "Cabinet Office — official site of the Worker Burden Relief Payment: FAQ (checked 2 Jan 2027, in Japanese)"
+        },
+        "url": "https://futankeigen-shienkin.go.jp/faq.html"
       }
     ],
     "ja": {
@@ -66508,7 +67211,7 @@ module.exports = {
       "short": "国の給付金の一覧（2026〜2027年）",
       "eb": "給付金のまとめ",
       "desc": "2026年・2027年の給付金はいつ・いくら？全員一律の給付金はありません。次の国の現金給付は、働く人に1人年最大2万7,000円の就業者負担軽減支援金（2027年4月開始）。ガソリン補助、電気・ガス代、所得税の減税も、金額・対象・時期・出典つきで一覧にしました。",
-      "asOf": "2026年12月28日時点の情報です（電気・ガス代とガソリンの補助は12月28日、就業者負担軽減支援金と一律給付の有無は12月25日、食料品の消費税は12月21日、ほかの項目は11月23日に確認）。",
+      "asOf": "2027年1月2日時点の情報です（就業者負担軽減支援金は1月2日、電気・ガス代とガソリンの補助は12月28日、一律給付の有無は12月25日、食料品の消費税は12月21日、ほかの項目は11月23日に確認）。",
       "lead": [
         "「給付金はいつ？」「一律給付はある？」に答えるため、国の給付金・支援金・補助金を、すでに決まって実施中のもの、法律が成立して実施前のもの、政府が検討中のもの、決まっていないもの、終わったものに分けて一覧にしました。項目ごとに金額、対象、時期、受け取り方、出典と確認日を示します。",
         "結論から言うと、国民全員に一律に配る現金給付は決まっていません（12月25日に確認）。いま実施中なのは電気・都市ガス代の値引き、ガソリンなどの補助、年末調整での所得税の減税で、現金を配るものは市区町村ごとの給付が中心です。国の新しい現金給付である就業者負担軽減支援金は、12月14日に法律が成立し、2027年4月に始まります。12月25日の財務省資料に、最大2万7,000円という金額と年収の線が載りました。[17][1][7][45][46]"
@@ -66532,7 +67235,7 @@ module.exports = {
         ],
         [
           "まだ未定",
-          "支援金の正式な金額を決める政令と、最初の振込日。[1][48]",
+          "支援金の正式な金額を決める政令と、最初の支給の日。[1][50]",
           "none"
         ]
       ],
@@ -66547,7 +67250,7 @@ module.exports = {
       },
       "openH": "まだ決まっていないこと",
       "open": [
-        "就業者負担軽減支援金の政令（金額と年収の線の正式な決定）と、最初の支給の時期。2027年秋と報じられています。[1][48]",
+        "就業者負担軽減支援金の政令（金額と年収の線の正式な決定）と、最初の支給の日。公式サイトは2027年秋以降の予定としています。[1][50]",
         "2027年3月使用分の電気・ガス代の値引き幅。首相は12月18日に、支援を3月使用分まで続けると表明しましたが、幅は「今後の物価動向を踏まえて検討」としています（共同通信）。[49]",
         "ガソリンなどの補助がいつ終わるか。首相は12月18日に、基準価格の毎月5円ずつの引上げをやめ、1月以降春先まで175円に据え置くと表明しました（共同通信）が、終わりの時期は示されていません。[49][13]",
         "給付付き税額控除の具体的な制度。2029年度の導入を目指して検討が続いています。[18]"
@@ -66569,8 +67272,8 @@ module.exports = {
           "gist": "働く中低所得の人に年1回の現金。2027年度は1人最大2万7,000円、子ども1人5,000円。2027年4月開始。",
           "amount": "2027年度は1人あたり年最大2万7,000円、16歳未満の子ども1人につき5,000円の加算、所得が低い人への定額は5,000円です（12月25日の財務省資料）。11月の首相答弁では2万5,000円程度で、夫婦と子ども2人なら年6万円とされていました。2029年度からの本格導入は、1人10万円程度、子ども1人4万円程度とされています。[46][47][2][3][4]それより前には、世帯の合計で年27万円程度、のちに28万円程度という報道もありました。[29][35][36][37]",
           "who": "前の年に働いて収入があった人（個人単位）。2027年度は給与収入56万円から480万円まで（子ども2人を扶養なら554万円まで）、約3,400万人です。[46]それまでの答弁では、年収100万〜450万円が「大づかみのイメージ」、下限は56万円程度でした。[5][6]",
-          "when": "2027年4月から。2027・2028年度は年度ごとに原則年1回です。最初の支給の時期は決まっておらず、2027年秋と報じられています。法案は11月6日に衆議院を通過し、12月11日に参議院の特別委員会が賛成19、反対20で否決しましたが、12月14日の参議院本会議で賛成126、反対117（共同通信）で可決されて成立しました。12月18日に公布されています（法律第102号）。会期は12月23日まで延長されました。[7][45][13][42][43][1][39]",
-          "how": "住んでいる市区町村が受給資格を認定して振り込みます。公金受取口座を登録していれば、原則として申請は要りません。[1]"
+          "when": "2027年4月から。2027・2028年度は年度ごとに原則年1回です。最初の支給は2027年秋以降の予定で、日付は決まっていません。[50]法案は11月6日に衆議院を通過し、12月11日に参議院の特別委員会が賛成19、反対20で否決しましたが、12月14日の参議院本会議で賛成126、反対117（共同通信）で可決されて成立しました。12月18日に公布されています（法律第102号）。会期は12月23日まで延長されました。[7][45][13][42][43][1][39]",
+          "how": "年末調整を受けたか、確定申告または住民税の申告をしていて、公金受取口座も登録していれば、申請はいりません。口座の登録は支給される年の5月末までです。登録していない人は市区町村に申請します。問い合わせは公式のコールセンター0120-955-366（平日9時〜17時）へ。[1][50]"
         },
         {
           "id": "food",
@@ -66667,7 +67370,8 @@ module.exports = {
       "scam": [
         "市区町村や国が、給付金のためにATM（現金自動預払機）の操作をお願いしたり、手数料の振込みを求めたりすることは絶対にありません（総務省・消費者庁・警察庁のチラシ）。[23]",
         "「支援金を受け取るにはまず〇〇円を支払ってください」は典型的な詐欺の手口です（消費者庁、2025年9月11日）。困ったときは消費者ホットライン188、警察相談専用電話#9110へ。[24]",
-        "電気・ガス代の値引きは申請不要で、資源エネルギー庁は個人情報や手数料を求めることはないとしています。同庁の名前をかたる電話やメールが出ています。[11]"
+        "電気・ガス代の値引きは申請不要で、資源エネルギー庁は個人情報や手数料を求めることはないとしています。同庁の名前をかたる電話やメールが出ています。[11]",
+        "就業者負担軽減支援金について、自治体や代行業者が氏名、生年月日、住所、マイナンバー、口座情報を電話やメールで聞くことはありません（内閣府の特設サイト）。[50]"
       ],
       "timelineH": "これまでの経緯と今後の日程",
       "timeline": [
@@ -66915,7 +67619,7 @@ module.exports = {
       "wrpLink": "ほかの給付金は？ 国の給付金・補助金の一覧（2026〜2027年）",
       "hhLink": "給付金はいつ・いくら？ 国の給付金・支援金・補助金の一覧（2026年）",
       "about": "給付金はいつ・いくら？ 国の給付金・支援金・補助金を、実施中・法律成立で実施前・検討中・未定・終了に分けて、金額・対象・時期・受け取り方・出典と確認日つきで一覧にしたページ。情報が出るたびに更新します。",
-      "tldr": "全員に一律で配る国の給付金は、決まっていません。次の国の現金給付は、働く人に1人あたり年最大2万7,000円を配る「就業者負担軽減支援金」です。対象は年収56万円超〜480万円で、制度は2027年4月に始まり、最初の振込は2027年秋と報じられています。[17][46][48]",
+      "tldr": "全員に一律で配る国の給付金は、決まっていません。次の国の現金給付は、働く人に1人あたり年最大2万7,000円を配る「就業者負担軽減支援金」です。対象は年収56万円超〜480万円で、制度は2027年4月に始まり、最初の支給は2027年秋以降の予定です。[17][46][50]",
       "nextH": "2027年に始まるもの・変わるもの",
       "next": [
         [
@@ -66929,9 +67633,9 @@ module.exports = {
           "bill"
         ],
         [
-          "2027年秋",
-          "支援金の最初の振込。政府の資料ではなく報道です。[48]",
-          "reported"
+          "2027年秋以降",
+          "支援金の最初の支給（公式サイトの予定）。日付は未定で、2026年11月には2027年秋と報じられていました。[50][48]",
+          "bill"
         ],
         [
           "2027年2月使用分まで",
@@ -66953,7 +67657,7 @@ module.exports = {
       "short": "Japan’s benefits in 2026–2027",
       "eb": "Benefits roundup",
       "desc": "Which cash benefits does Japan pay in 2026 and 2027, when and how much? There is no payment to everyone. Next is the Worker Burden Relief Payment, up to ¥27,000 per person for workers, from April 2027. Also the fuel subsidy, power and gas discounts and the income tax cut, with amounts, dates and sources.",
-      "asOf": "Information as of 28 December 2026 (electricity, gas and the petrol subsidy were checked on 28 December, the Worker Burden Relief Payment and the question of a payment to everyone on 25 December, the food tax on 21 December, the other items on 23 November).",
+      "asOf": "Information as of 2 January 2027 (the Worker Burden Relief Payment was checked on 2 January, electricity, gas and the petrol subsidy on 28 December, the question of a payment to everyone on 25 December, the food tax on 21 December, the other items on 23 November).",
       "lead": [
         "To answer “when is the next payment?” and “is there a payment for everyone?”, this page lists the national payments, support and subsidies by stage: decided and running, passed into law but not yet in effect, under consideration, not decided, and ended. Each item gives the amount, who gets it, timing, how to receive it, its sources and the date they were checked.",
         "In short: no uniform cash payment to every resident has been decided (checked on 25 December). Running now are discounts on electricity and city gas, a subsidy on petrol and other fuels, and an income tax cut settled in the year-end adjustment; cash comes mainly from municipalities. The new national payment, the Worker Burden Relief Payment, became law on 14 December and starts in April 2027. Finance Ministry papers of 25 December show a maximum of ¥27,000 and the income lines.[17][1][7][45][46]"
@@ -66977,7 +67681,7 @@ module.exports = {
         ],
         [
           "Still open",
-          "The Cabinet order that formally sets the relief payment, and its first payment date.[1][48]",
+          "The Cabinet order that formally sets the relief payment, and its first payment date.[1][50]",
           "none"
         ]
       ],
@@ -66992,7 +67696,7 @@ module.exports = {
       },
       "openH": "Not decided yet",
       "open": [
-        "The Cabinet order that formally sets the amounts and income lines of the Worker Burden Relief Payment, and the date of the first payment, reported to be autumn 2027.[1][48]",
+        "The Cabinet order that formally sets the amounts and income lines of the Worker Burden Relief Payment, and the date of the first payment, which the official site plans for autumn 2027 or later.[1][50]",
         "The size of the discount for March 2027 power and gas use. On 18 December the Prime Minister said support will continue to March use, but that the amount will be considered in light of prices (Kyodo News).[49]",
         "When the petrol and other fuel subsidy ends. On 18 December the Prime Minister said the planned rises of ¥5 a month in the base price are stopped and that it will stay at ¥175 from January until early spring (Kyodo News). No end date has been given.[49][13]",
         "The design of a refundable tax credit, which the government aims to introduce in fiscal 2029.[18]"
@@ -67014,8 +67718,8 @@ module.exports = {
           "gist": "Cash once a year for workers on low and middle incomes. For fiscal 2027, up to ¥27,000 per person and ¥5,000 per child. Starts April 2027.",
           "amount": "For fiscal 2027: up to ¥27,000 a year per person, ¥5,000 more per child under 16 and a flat ¥5,000 for low earners (Finance Ministry, 25 December). In November the Prime Minister had said about ¥25,000, or ¥60,000 for a couple with two children. The full scheme from fiscal 2029 is put at about ¥100,000 per person and ¥40,000 per child.[46][47][2][3][4] Earlier reports had given household totals of about ¥270,000 and later ¥280,000 a year.[29][35][36][37]",
           "who": "People who worked and had earnings the year before, one by one. For fiscal 2027, salaries from ¥560,000 to ¥4.8 million (¥5.54 million with two dependent children), about 34 million people.[46] Earlier answers gave ¥1 million to ¥4.5 million as a “rough image” and a floor of about ¥560,000.[5][6]",
-          "when": "From April 2027. In fiscal 2027 and 2028 it pays once a year in principle. The first payment date has not been set; it is reported to be autumn 2027. The bill passed the House of Representatives on 6 November. The House of Councillors special committee rejected it on 11 December, 19 votes to 20, but the plenary passed it on 14 December, 126 to 117 (Kyodo News), and it became law. It was promulgated on 18 December (Act No. 102). The Diet session was extended to 23 December.[7][45][13][42][43][1][39]",
-          "how": "The municipality you live in certifies you and pays into your account. If you have registered a public-funds receipt account, no application is needed in principle.[1]"
+          "when": "From April 2027. In fiscal 2027 and 2028 it pays once a year in principle. The first payment is planned for autumn 2027 or later, with no date yet.[50] The bill passed the House of Representatives on 6 November. The House of Councillors special committee rejected it on 11 December, 19 votes to 20, but the plenary passed it on 14 December, 126 to 117 (Kyodo News), and it became law. It was promulgated on 18 December (Act No. 102). The Diet session was extended to 23 December.[7][45][13][42][43][1][39]",
+          "how": "No application is needed if you had a year-end tax adjustment or filed an income tax or residence tax return, and have registered a public-funds receipt account by the end of May of the payment year. Others apply to their municipality. Official call centre: 0120-955-366, weekdays 9:00–17:00.[1][50]"
         },
         {
           "id": "food",
@@ -67112,7 +67816,8 @@ module.exports = {
       "scam": [
         "Municipalities and the national government will never ask you to operate an ATM or to pay a fee in order to receive a payment (leaflet by the Ministry of Internal Affairs, the Consumer Affairs Agency and the National Police Agency).[23]",
         "“Pay ¥… first to receive your support payment” is a typical scam (Consumer Affairs Agency, 11 September 2025). For help, call the consumer hotline 188 or the police advice line #9110.[24]",
-        "The power and gas discount needs no application, and the Agency for Natural Resources and Energy says it never asks for personal details or fees. Calls and emails falsely using its name have been reported.[11]"
+        "The power and gas discount needs no application, and the Agency for Natural Resources and Energy says it never asks for personal details or fees. Calls and emails falsely using its name have been reported.[11]",
+        "For the Worker Burden Relief Payment, municipalities and filing agents never ask for your name, date of birth, address, My Number or bank details by phone or email (Cabinet Office site).[50]"
       ],
       "timelineH": "Timeline and upcoming dates",
       "timeline": [
@@ -67360,7 +68065,7 @@ module.exports = {
       "wrpLink": "Other benefits? All of Japan’s national payments and subsidies, 2026–2027",
       "hhLink": "When and how much? All of Japan’s national payments and subsidies in 2026",
       "about": "When and how much? National payments, support and subsidies sorted into running, passed into law but not yet in effect, under consideration, not decided and ended, with amount, who gets it, timing, how to receive it, sources and check dates. Updated whenever new information comes out.",
-      "tldr": "No national cash payment to everyone has been decided. The next national payment is the Worker Burden Relief Payment, up to ¥27,000 a year per person for people who earn more than ¥560,000 and up to ¥4.8 million from work. The scheme starts in April 2027, and the first payment is reported for autumn 2027.[17][46][48]",
+      "tldr": "No national cash payment to everyone has been decided. The next national payment is the Worker Burden Relief Payment, up to ¥27,000 a year per person for people who earn more than ¥560,000 and up to ¥4.8 million from work. The scheme starts in April 2027, and the first payment is planned for autumn 2027 or later.[17][46][50]",
       "nextH": "What starts or changes in 2027",
       "next": [
         [
@@ -67374,9 +68079,9 @@ module.exports = {
           "bill"
         ],
         [
-          "Autumn 2027",
-          "First relief payment. This is a press report, not in a government paper.[48]",
-          "reported"
+          "Autumn 2027 or later",
+          "First relief payment, as planned on the official site. There is no date yet; in November 2026 the press had reported autumn 2027.[50][48]",
+          "bill"
         ],
         [
           "Until February 2027",
@@ -67398,7 +68103,7 @@ module.exports = {
       "short": "日本国家给付金一览（2026至2027年）",
       "eb": "给付金汇总",
       "desc": "日本2026、2027年的给付金何时发、发多少？没有面向全体国民的统一给付。下一项国家给付是就业者负担减轻支援金，在职者每人每年最多2万7,000日元，2027年4月开始。汽油补贴、电费和燃气费减免、所得税减税也附金额、对象、时间和出处。",
-      "asOf": "信息截至2026年12月28日（电费、燃气费和汽油补贴于12月28日核对，就业者负担减轻支援金和有无统一给付于12月25日核对，食品消费税于12月21日核对，其他项目于11月23日核对）。",
+      "asOf": "信息截至2027年1月2日（就业者负担减轻支援金于1月2日核对，电费、燃气费和汽油补贴于12月28日核对，有无统一给付于12月25日核对，食品消费税于12月21日核对，其他项目于11月23日核对）。",
       "lead": [
         "为回答“给付金什么时候发”“有没有全民统一给付”，本页把国家的给付金、支援金和补贴按阶段整理：已决定并实施中、法律已成立但尚未实施、政府研究中、未决定、已结束。每个项目注明金额、对象、时间、领取方式、出处和核对日期。",
         "先说结论：面向全体国民的统一现金给付尚未决定（12月25日核对）。目前实施中的是电费和城市燃气费减免、汽油等燃料补贴，以及在年末调整中结算的所得税减税；发放现金的主要是各市区町村自己的给付。国家新的现金给付“就业者负担减轻支援金”已于12月14日由法律确定，2027年4月开始。12月25日的财务省资料载明了最高2万7,000日元的金额和收入线。[17][1][7][45][46]"
@@ -67422,7 +68127,7 @@ module.exports = {
         ],
         [
           "尚未决定",
-          "正式决定支援金金额的政令，以及首次到账日。[1][48]",
+          "正式决定支援金金额的政令，以及首次发放日。[1][50]",
           "none"
         ]
       ],
@@ -67437,7 +68142,7 @@ module.exports = {
       },
       "openH": "尚未确定的事项",
       "open": [
-        "就业者负担减轻支援金的政令（正式决定金额和收入线），以及首次发放的时间。据报道为2027年秋季。[1][48]",
+        "就业者负担减轻支援金的政令（正式决定金额和收入线），以及首次发放的日期。官方网站称预定在2027年秋季以后。[1][50]",
         "2027年3月用量的电费燃气费减免幅度。首相12月18日表示支援将持续到3月用量，但幅度将视物价动向研究（共同社）。[49]",
         "汽油等补贴何时结束。首相12月18日表示停止每月提高5日元基准价格的做法，1月起至春季前一直维持175日元（共同社），但没有给出结束时间。[49][13]",
         "可退还税收抵免（给付付税额控除）的具体制度。目标是2029财年导入，仍在研究中。[18]"
@@ -67459,8 +68164,8 @@ module.exports = {
           "gist": "每年一次发给在职中低收入者的现金。2027财年每人最多2万7,000日元，每个孩子5,000日元。2027年4月开始。",
           "amount": "2027财年每人每年最多2万7,000日元，每名未满16岁的孩子加5,000日元，低收入者的定额为5,000日元（12月25日财务省资料）。11月首相答辩时为约2万5,000日元，夫妇加两个孩子每年共6万日元。2029财年起的正式实施写的是每人约10万日元、每个孩子约4万日元。[46][47][2][3][4]更早的报道还提到家庭合计每年约27万日元，后来为约28万日元。[29][35][36][37]",
           "who": "上一年工作并有收入的人（以个人为单位）。2027财年为工资收入56万至480万日元（抚养两个孩子则到554万日元），约3,400万人。[46]此前的答辩称，年收入100万至450万日元是“大致的印象”，下限约为56万日元。[5][6]",
-          "when": "2027年4月开始。2027、2028财年原则上每年发放一次。首次发放时间尚未确定，据报道为2027年秋季。法案11月6日通过众议院；12月11日参议院特别委员会以19票对20票否决，但12月14日参议院全体会议以126票对117票（共同社）通过，法律成立。12月18日公布（法律第102号）。会期已延长至12月23日。[7][45][13][42][43][1][39]",
-          "how": "由居住地的市区町村认定资格并汇款。已登记公款领取账户的，原则上无需申请。[1]"
+          "when": "2027年4月开始。2027、2028财年原则上每年发放一次。首次发放预定在2027年秋季以后，日期未定。[50]法案11月6日通过众议院；12月11日参议院特别委员会以19票对20票否决，但12月14日参议院全体会议以126票对117票（共同社）通过，法律成立。12月18日公布（法律第102号）。会期已延长至12月23日。[7][45][13][42][43][1][39]",
+          "how": "做过年末调整，或已申报所得税或住民税，并在发放当年5月底前登记公款领取账户的人，无需申请。其他人向市区町村申请。官方呼叫中心：0120-955-366（工作日9点至17点）。[1][50]"
         },
         {
           "id": "food",
@@ -67557,7 +68262,8 @@ module.exports = {
       "scam": [
         "市区町村和国家绝不会为了给付而要求你操作自动取款机（ATM），或要求你汇手续费（总务省、消费者厅、警察厅的传单）。[23]",
         "“要领取支援金，请先支付〇〇日元”是典型的诈骗手法（消费者厅，2025年9月11日）。遇到问题请拨打消费者热线188或警察咨询专线#9110。[24]",
-        "电费燃气费减免无需申请，资源能源厅表示绝不会索要个人信息或手续费。已有冒用该厅名义的电话和邮件。[11]"
+        "电费燃气费减免无需申请，资源能源厅表示绝不会索要个人信息或手续费。已有冒用该厅名义的电话和邮件。[11]",
+        "关于就业者负担减轻支援金，地方政府和代办业者不会通过电话或邮件询问姓名、出生日期、住址、个人编号或账户信息（内阁府专题网站）。[50]"
       ],
       "timelineH": "来龙去脉与今后日程",
       "timeline": [
@@ -67805,7 +68511,7 @@ module.exports = {
       "wrpLink": "还有哪些给付？日本国家给付金与补贴一览（2026至2027年）",
       "hhLink": "何时发、发多少？日本国家给付金、支援金与补贴一览（2026年）",
       "about": "给付金什么时候发、发多少？把国家的给付金、支援金和补贴分为实施中、法律已成立尚未实施、研究中、未决定、已结束，并附金额、对象、时间、领取方式、出处和核对日期。有新信息时更新。",
-      "tldr": "面向全体国民的统一现金给付尚未决定。下一项国家现金给付是“就业者负担减轻支援金”，每人每年最多2万7,000日元，对象是年收入超过56万、不超过480万日元的在职者。制度2027年4月开始，首次发放据报道在2027年秋季。[17][46][48]",
+      "tldr": "面向全体国民的统一现金给付尚未决定。下一项国家现金给付是“就业者负担减轻支援金”，每人每年最多2万7,000日元，对象是年收入超过56万、不超过480万日元的在职者。制度2027年4月开始，首次发放预定在2027年秋季以后。[17][46][50]",
       "nextH": "2027年开始或变化的项目",
       "next": [
         [
@@ -67819,9 +68525,9 @@ module.exports = {
           "bill"
         ],
         [
-          "2027年秋季",
-          "支援金首次到账。这是媒体报道，不是政府资料。[48]",
-          "reported"
+          "2027年秋季以后",
+          "支援金首次发放（官方网站的计划）。日期未定；2026年11月曾有媒体报道为2027年秋季。[50][48]",
+          "bill"
         ],
         [
           "到2027年2月",
@@ -67843,7 +68549,7 @@ module.exports = {
       "short": "जापान के भुगतान 2026-2027",
       "eb": "भुगतानों का सार",
       "desc": "जापान में 2026 और 2027 में कौन से भुगतान, कब और कितने? सबको एक जैसा भुगतान तय नहीं है। अगला है कामगारों के लिए वर्कर बर्डन रिलीफ़ पेमेंट, हर व्यक्ति को अधिकतम 27,000 येन, अप्रैल 2027 से। पेट्रोल सब्सिडी, बिजली-गैस की छूट और आयकर कटौती भी, रक़म, समय और स्रोतों के साथ।",
-      "asOf": "28 दिसंबर 2026 तक की जानकारी (बिजली, गैस और पेट्रोल सब्सिडी की जाँच 28 दिसंबर को, वर्कर बर्डन रिलीफ़ पेमेंट और सबको भुगतान के सवाल की 25 दिसंबर को, खाने पर उपभोग कर की 21 दिसंबर को, बाक़ी मदों की 23 नवंबर को)।",
+      "asOf": "2 जनवरी 2027 तक की जानकारी (वर्कर बर्डन रिलीफ़ पेमेंट की जाँच 2 जनवरी को, बिजली, गैस और पेट्रोल सब्सिडी की 28 दिसंबर को, सबको भुगतान के सवाल की 25 दिसंबर को, खाने पर उपभोग कर की 21 दिसंबर को, बाक़ी मदों की 23 नवंबर को)।",
       "lead": [
         "“भुगतान कब मिलेगा?” और “क्या सबके लिए कोई भुगतान है?” का जवाब देने के लिए यह पेज राष्ट्रीय भुगतान, सहायता और सब्सिडी को चरण के हिसाब से सजाता है: तय और लागू, क़ानून बन चुका पर अभी लागू नहीं, सरकार के विचाराधीन, तय नहीं, और समाप्त। हर मद में रक़म, पात्रता, समय, पाने का तरीक़ा, स्रोत और जाँच की तारीख़ दी गई है।",
         "संक्षेप में: सबको एक जैसा नकद भुगतान देने का कोई फ़ैसला नहीं हुआ है (25 दिसंबर को जाँचा)। अभी लागू हैं बिजली और शहरी गैस के बिलों पर छूट, पेट्रोल और दूसरे ईंधनों पर सब्सिडी, और साल के अंत के समायोजन में मिलने वाली आयकर कटौती; नकद भुगतान मुख्य रूप से नगरपालिकाएँ देती हैं। नया राष्ट्रीय भुगतान, वर्कर बर्डन रिलीफ़ पेमेंट, 14 दिसंबर को क़ानून बना और अप्रैल 2027 में शुरू होगा। 25 दिसंबर के वित्त मंत्रालय के दस्तावेज़ अधिकतम 27,000 येन और आय की सीमाएँ दिखाते हैं।[17][1][7][45][46]"
@@ -67867,7 +68573,7 @@ module.exports = {
         ],
         [
           "अभी तय नहीं",
-          "राहत भुगतान की रक़म औपचारिक रूप से तय करने वाला कैबिनेट आदेश, और पहले भुगतान की तारीख़।[1][48]",
+          "राहत भुगतान की रक़म औपचारिक रूप से तय करने वाला कैबिनेट आदेश, और पहले भुगतान की तारीख़।[1][50]",
           "none"
         ]
       ],
@@ -67882,7 +68588,7 @@ module.exports = {
       },
       "openH": "अभी तय नहीं",
       "open": [
-        "वर्कर बर्डन रिलीफ़ पेमेंट की रक़म और आय की सीमाएँ औपचारिक रूप से तय करने वाला मंत्रिमंडल का आदेश, और पहले भुगतान की तारीख़, जो ख़बरों में शरद 2027 है।[1][48]",
+        "वर्कर बर्डन रिलीफ़ पेमेंट की रक़म और आय की सीमाएँ औपचारिक रूप से तय करने वाला मंत्रिमंडल का आदेश, और पहले भुगतान की तारीख़; आधिकारिक साइट शरद 2027 या उसके बाद की योजना बताती है।[1][50]",
         "मार्च 2027 की बिजली और गैस खपत पर छूट कितनी होगी। प्रधानमंत्री ने 18 दिसंबर को कहा कि मदद मार्च की खपत तक जारी रहेगी, पर रक़म क़ीमतों की स्थिति देखकर तय की जाएगी (क्योदो न्यूज़)।[49]",
         "पेट्रोल आदि की सब्सिडी कब ख़त्म होगी। प्रधानमंत्री ने 18 दिसंबर को कहा कि आधार क़ीमत हर महीने 5 येन बढ़ाने की योजना रोकी गई है और वह जनवरी से वसंत की शुरुआत तक 175 येन पर रहेगी (क्योदो न्यूज़)। समाप्ति का कोई समय नहीं बताया गया है।[49][13]",
         "रिफ़ंडेबल टैक्स क्रेडिट का ढाँचा, जिसे सरकार वित्त वर्ष 2029 में लाना चाहती है।[18]"
@@ -67904,8 +68610,8 @@ module.exports = {
           "gist": "कामकाजी कम और मध्यम आय वालों को साल में एक बार नकद। वित्त वर्ष 2027 में हर व्यक्ति को अधिकतम 27,000 येन, हर बच्चे पर 5,000 येन। अप्रैल 2027 से।",
           "amount": "वित्त वर्ष 2027 में हर व्यक्ति को सालाना अधिकतम 27,000 येन, 16 साल से कम उम्र के हर बच्चे पर 5,000 येन और, तथा कम आय वालों को एकमुश्त 5,000 येन (वित्त मंत्रालय, 25 दिसंबर)। नवंबर में प्रधानमंत्री ने लगभग 25,000 येन बताए थे, यानी दो बच्चों वाले दंपति को 60,000 येन। वित्त वर्ष 2029 से पूरी योजना में हर व्यक्ति को लगभग 100,000 येन और हर बच्चे पर 40,000 येन बताए गए हैं।[46][47][2][3][4] इससे पहले की ख़बरों में परिवार का सालाना जोड़ लगभग 270,000 और बाद में 280,000 येन था।[29][35][36][37]",
           "who": "वे लोग जिन्होंने पिछले साल काम करके कमाई की (हर व्यक्ति अलग)। वित्त वर्ष 2027 में वेतन 560,000 से 4.8 मिलियन येन तक (दो आश्रित बच्चों पर 5.54 मिलियन येन तक), लगभग 34 मिलियन लोग।[46] पहले के जवाबों में 1 मिलियन से 4.5 मिलियन येन को ‘मोटी तस्वीर’ और लगभग 560,000 येन को न्यूनतम सीमा बताया गया था।[5][6]",
-          "when": "अप्रैल 2027 से। वित्त वर्ष 2027 और 2028 में सिद्धांततः साल में एक बार। पहले भुगतान की तारीख़ तय नहीं है; ख़बरों में शरद 2027 बताया गया है। विधेयक 6 नवंबर को प्रतिनिधि सभा से पास हुआ; 11 दिसंबर को पार्षद सभा की विशेष समिति ने इसे पक्ष में 19 और विरोध में 20 मतों से ख़ारिज किया, पर 14 दिसंबर को पूर्ण सदन ने इसे 126 बनाम 117 (क्योदो न्यूज़) से पारित किया और यह क़ानून बना। 18 दिसंबर को प्रख्यापित हुआ (अधिनियम संख्या 102)। सत्र 23 दिसंबर तक बढ़ाया गया था।[7][45][13][42][43][1][39]",
-          "how": "आपकी नगरपालिका पात्रता प्रमाणित करके खाते में पैसा भेजती है। सार्वजनिक भुगतान प्राप्ति खाता पंजीकृत हो तो सिद्धांत रूप में आवेदन नहीं करना पड़ता।[1]"
+          "when": "अप्रैल 2027 से। वित्त वर्ष 2027 और 2028 में सिद्धांततः साल में एक बार। पहला भुगतान शरद 2027 या उसके बाद करने की योजना है; तारीख़ तय नहीं है।[50] विधेयक 6 नवंबर को प्रतिनिधि सभा से पास हुआ; 11 दिसंबर को पार्षद सभा की विशेष समिति ने इसे पक्ष में 19 और विरोध में 20 मतों से ख़ारिज किया, पर 14 दिसंबर को पूर्ण सदन ने इसे 126 बनाम 117 (क्योदो न्यूज़) से पारित किया और यह क़ानून बना। 18 दिसंबर को प्रख्यापित हुआ (अधिनियम संख्या 102)। सत्र 23 दिसंबर तक बढ़ाया गया था।[7][45][13][42][43][1][39]",
+          "how": "आवेदन की ज़रूरत नहीं अगर साल के अंत का कर समायोजन हो चुका है या आपने आयकर या निवासी कर का रिटर्न भरा है, और भुगतान वाले साल के मई के अंत तक सरकारी भुगतान पाने वाला खाता पंजीकृत कर लिया है। बाक़ी लोग अपनी नगरपालिका में आवेदन करते हैं। आधिकारिक कॉल सेंटर: 0120-955-366, कामकाजी दिन 9:00–17:00।[1][50]"
         },
         {
           "id": "food",
@@ -68002,7 +68708,8 @@ module.exports = {
       "scam": [
         "नगरपालिकाएँ और राष्ट्रीय सरकार भुगतान देने के लिए आपसे कभी एटीएम चलाने या शुल्क भेजने को नहीं कहेंगी (आंतरिक मामलों के मंत्रालय, उपभोक्ता मामलों की एजेंसी और राष्ट्रीय पुलिस एजेंसी का पर्चा)।[23]",
         "“सहायता भुगतान पाने के लिए पहले इतने येन भरें” एक आम धोखा है (उपभोक्ता मामलों की एजेंसी, 11 सितंबर 2025)। मदद के लिए उपभोक्ता हेल्पलाइन 188 या पुलिस सलाह लाइन #9110 पर फ़ोन करें।[24]",
-        "बिजली-गैस छूट के लिए कोई आवेदन नहीं करना होता, और प्राकृतिक संसाधन और ऊर्जा एजेंसी कहती है कि वह कभी निजी जानकारी या शुल्क नहीं माँगती। उसके नाम से झूठे फ़ोन और ईमेल की ख़बरें आई हैं।[11]"
+        "बिजली-गैस छूट के लिए कोई आवेदन नहीं करना होता, और प्राकृतिक संसाधन और ऊर्जा एजेंसी कहती है कि वह कभी निजी जानकारी या शुल्क नहीं माँगती। उसके नाम से झूठे फ़ोन और ईमेल की ख़बरें आई हैं।[11]",
+        "वर्कर बर्डन रिलीफ़ पेमेंट के लिए नगरपालिकाएँ और एजेंट फ़ोन या ईमेल से नाम, जन्मतिथि, पता, My Number या बैंक खाते की जानकारी कभी नहीं पूछते (कैबिनेट कार्यालय की साइट)।[50]"
       ],
       "timelineH": "घटनाक्रम और आगे की तारीख़ें",
       "timeline": [
@@ -68250,7 +68957,7 @@ module.exports = {
       "wrpLink": "और भुगतान? जापान के सभी राष्ट्रीय भुगतान और सब्सिडी, 2026-2027",
       "hhLink": "कब और कितना? 2026 में जापान के सभी राष्ट्रीय भुगतान और सब्सिडी",
       "about": "भुगतान कब और कितना? राष्ट्रीय भुगतान, सहायता और सब्सिडी को लागू, क़ानून बना पर अभी लागू नहीं, विचाराधीन, तय नहीं और समाप्त में बाँटकर रक़म, पात्रता, समय, पाने का तरीक़ा, स्रोत और जाँच की तारीख़ के साथ। नई जानकारी आने पर अपडेट होता है।",
-      "tldr": "सबको एक जैसा राष्ट्रीय नकद भुगतान तय नहीं हुआ है। अगला राष्ट्रीय भुगतान वर्कर बर्डन रिलीफ़ पेमेंट है: काम से 560,000 येन से ज़्यादा और 4.8 मिलियन येन तक कमाने वालों को सालाना अधिकतम 27,000 येन। योजना अप्रैल 2027 में शुरू होगी, और पहला भुगतान ख़बरों के अनुसार शरद 2027 में होगा।[17][46][48]",
+      "tldr": "सबको एक जैसा राष्ट्रीय नकद भुगतान तय नहीं हुआ है। अगला राष्ट्रीय भुगतान वर्कर बर्डन रिलीफ़ पेमेंट है: काम से 560,000 येन से ज़्यादा और 4.8 मिलियन येन तक कमाने वालों को सालाना अधिकतम 27,000 येन। योजना अप्रैल 2027 में शुरू होगी, और पहला भुगतान शरद 2027 या उसके बाद होने की योजना है।[17][46][50]",
       "nextH": "2027 में क्या शुरू होगा या बदलेगा",
       "next": [
         [
@@ -68264,9 +68971,9 @@ module.exports = {
           "bill"
         ],
         [
-          "शरद 2027",
-          "पहला भुगतान। यह ख़बरों की बात है, सरकारी दस्तावेज़ की नहीं।[48]",
-          "reported"
+          "शरद 2027 या उसके बाद",
+          "पहला भुगतान (आधिकारिक साइट की योजना)। तारीख़ तय नहीं; नवंबर 2026 में ख़बरों ने शरद 2027 बताया था।[50][48]",
+          "bill"
         ],
         [
           "फ़रवरी 2027 तक",
@@ -68288,7 +68995,7 @@ module.exports = {
       "short": "Ayudas de Japón en 2026-2027",
       "eb": "Resumen de ayudas",
       "desc": "¿Qué ayudas paga Japón en 2026 y 2027, cuándo y cuánto? No hay un pago igual para todos. El próximo es el pago de alivio de cargas para trabajadores, hasta 27.000 yenes por persona, desde abril de 2027. También el subsidio a la gasolina, los descuentos de luz y gas y la rebaja del impuesto, con fuentes.",
-      "asOf": "Información a 28 de diciembre de 2026 (electricidad, gas y el subsidio a la gasolina se comprobaron el 28 de diciembre; el pago de alivio de cargas para trabajadores y si hay un pago para todos, el 25 de diciembre; el impuesto sobre alimentos, el 21 de diciembre; el resto, el 23 de noviembre).",
+      "asOf": "Información a 2 de enero de 2027 (el pago de alivio de cargas para trabajadores se comprobó el 2 de enero; electricidad, gas y el subsidio a la gasolina, el 28 de diciembre; si hay un pago para todos, el 25 de diciembre; el impuesto sobre alimentos, el 21 de diciembre; el resto, el 23 de noviembre).",
       "lead": [
         "Para responder a «¿cuándo es el próximo pago?» y «¿hay un pago para todos?», esta página ordena los pagos, ayudas y subsidios nacionales por fase: decididos y en marcha, aprobados como ley pero aún sin efecto, en estudio, sin decidir y terminados. Cada punto indica el importe, quién lo recibe, el plazo, cómo cobrarlo, sus fuentes y la fecha de comprobación.",
         "En resumen: no se ha decidido ningún pago en efectivo igual para todos (comprobado el 25 de diciembre). Están en vigor un descuento en las facturas de electricidad y gas ciudad, un subsidio a la gasolina y otros combustibles y una rebaja del impuesto sobre la renta que se liquida en el ajuste de fin de año; el dinero en efectivo viene sobre todo de los municipios. El nuevo pago estatal, el pago de alivio de cargas para trabajadores, es ley desde el 14 de diciembre y empieza en abril de 2027. Los documentos del Ministerio de Finanzas del 25 de diciembre muestran un máximo de 27.000 yenes y los umbrales de ingresos.[17][1][7][45][46]"
@@ -68312,7 +69019,7 @@ module.exports = {
         ],
         [
           "Sin decidir",
-          "El decreto que fija formalmente el pago de alivio y la fecha del primer pago.[1][48]",
+          "El decreto que fija formalmente el pago de alivio y la fecha del primer pago.[1][50]",
           "none"
         ]
       ],
@@ -68327,7 +69034,7 @@ module.exports = {
       },
       "openH": "Lo que aún no está decidido",
       "open": [
-        "El decreto que fija formalmente los importes y umbrales del pago de alivio de cargas para trabajadores, y la fecha del primer pago, que la prensa sitúa en otoño de 2027.[1][48]",
+        "El decreto que fija formalmente los importes y umbrales del pago de alivio de cargas para trabajadores, y la fecha del primer pago, que la web oficial prevé a partir del otoño de 2027.[1][50]",
         "Cuánto será el descuento de luz y gas del consumo de marzo de 2027. El 18 de diciembre la primera ministra dijo que la ayuda seguirá hasta el consumo de marzo, pero que el importe se estudiará según la evolución de los precios (Kyodo).[49]",
         "Cuándo termina el subsidio a la gasolina y otros combustibles. El 18 de diciembre la primera ministra dijo que se detienen las subidas mensuales de 5 yenes del precio base y que este seguirá en 175 yenes desde enero hasta principios de primavera (Kyodo). No se ha dado fecha de fin.[49][13]",
         "El diseño de un crédito fiscal reembolsable, que el Gobierno quiere introducir en el año fiscal 2029.[18]"
@@ -68349,8 +69056,8 @@ module.exports = {
           "gist": "Dinero una vez al año para trabajadores de ingresos bajos y medios. En el año fiscal 2027, hasta 27.000 yenes por persona y 5.000 por hijo. Desde abril de 2027.",
           "amount": "Año fiscal 2027: hasta 27.000 yenes al año por persona, 5.000 más por hijo menor de 16 años y 5.000 fijos para ingresos bajos (Ministerio de Finanzas, 25 de diciembre). En noviembre la primera ministra había dicho unos 25.000, es decir, 60.000 para una pareja con dos hijos. El sistema completo desde el año fiscal 2029 se cifra en unos 100.000 yenes por persona y 40.000 por hijo.[46][47][2][3][4] Noticias anteriores daban totales por hogar de unos 270.000 y después 280.000 yenes al año.[29][35][36][37]",
           "who": "Quienes trabajaron y tuvieron ingresos el año anterior (cada persona por separado). En el año fiscal 2027, salarios de 560.000 a 4,8 millones de yenes (5,54 millones con dos hijos a cargo), unos 34 millones de personas.[46] Respuestas anteriores daban de 1 a 4,5 millones como «imagen aproximada» y un mínimo de unos 560.000 yenes.[5][6]",
-          "when": "Desde abril de 2027. En los años fiscales 2027 y 2028 se paga, en principio, una vez al año. No se ha fijado la fecha del primer pago; según la prensa sería en otoño de 2027. El proyecto pasó la Cámara de Representantes el 6 de noviembre. La comisión especial de la Cámara de Consejeros lo rechazó el 11 de diciembre por 19 votos contra 20, pero el pleno lo aprobó el 14 de diciembre por 126 contra 117 (Kyodo) y es ley. Se promulgó el 18 de diciembre (ley n.º 102). El periodo de sesiones se prorrogó hasta el 23 de diciembre.[7][45][13][42][43][1][39]",
-          "how": "Tu municipio te reconoce el derecho y te lo ingresa. Si tienes registrada una cuenta para cobros públicos, en principio no hace falta solicitarlo.[1]"
+          "when": "Desde abril de 2027. En los años fiscales 2027 y 2028 se paga, en principio, una vez al año. El primer pago está previsto a partir del otoño de 2027, aún sin fecha.[50] El proyecto pasó la Cámara de Representantes el 6 de noviembre. La comisión especial de la Cámara de Consejeros lo rechazó el 11 de diciembre por 19 votos contra 20, pero el pleno lo aprobó el 14 de diciembre por 126 contra 117 (Kyodo) y es ley. Se promulgó el 18 de diciembre (ley n.º 102). El periodo de sesiones se prorrogó hasta el 23 de diciembre.[7][45][13][42][43][1][39]",
+          "how": "No hace falta solicitarlo si te hicieron el ajuste fiscal de fin de año o has declarado el impuesto sobre la renta o el de residencia, y registras una cuenta para cobros públicos antes de que acabe mayo del año del pago. Los demás lo solicitan en su municipio. Teléfono oficial: 0120-955-366, laborables de 9:00 a 17:00.[1][50]"
         },
         {
           "id": "food",
@@ -68447,7 +69154,8 @@ module.exports = {
       "scam": [
         "Ni los municipios ni el Estado te pedirán nunca que uses un cajero automático ni que pagues una comisión para cobrar una ayuda (folleto del Ministerio del Interior, la Agencia de Consumo y la Agencia Nacional de Policía).[23]",
         "«Para recibir la ayuda, pague primero tantos yenes» es una estafa típica (Agencia de Consumo, 11 de septiembre de 2025). Si necesitas ayuda, llama a la línea de consumo 188 o a la línea de consultas de la policía #9110.[24]",
-        "El descuento de luz y gas no requiere solicitud, y la Agencia de Recursos Naturales y Energía dice que nunca pide datos personales ni comisiones. Se han dado llamadas y correos falsos en su nombre.[11]"
+        "El descuento de luz y gas no requiere solicitud, y la Agencia de Recursos Naturales y Energía dice que nunca pide datos personales ni comisiones. Se han dado llamadas y correos falsos en su nombre.[11]",
+        "Para el pago de alivio de cargas para trabajadores, los municipios y los gestores nunca piden por teléfono o correo el nombre, la fecha de nacimiento, la dirección, el número My Number ni los datos bancarios (web de la Oficina del Gabinete).[50]"
       ],
       "timelineH": "Cronología y próximas fechas",
       "timeline": [
@@ -68695,7 +69403,7 @@ module.exports = {
       "wrpLink": "¿Otras ayudas? Todos los pagos y subsidios del Estado en Japón, 2026-2027",
       "hhLink": "¿Cuándo y cuánto? Todos los pagos y subsidios del Estado en Japón en 2026",
       "about": "¿Cuándo y cuánto? Pagos, ayudas y subsidios nacionales ordenados en en marcha, aprobados como ley pero aún sin efecto, en estudio, sin decidir y terminados, con importe, destinatarios, plazo, cómo cobrarlos, fuentes y fechas de comprobación. Se actualiza con cada novedad.",
-      "tldr": "No se ha decidido ningún pago estatal igual para todos. El próximo pago estatal es el pago de alivio de cargas para trabajadores: hasta 27.000 yenes al año por persona para quienes ganan con su trabajo más de 560.000 y hasta 4,8 millones de yenes. Empieza en abril de 2027 y, según la prensa, el primer pago llegará en otoño de 2027.[17][46][48]",
+      "tldr": "No se ha decidido ningún pago estatal igual para todos. El próximo pago estatal es el pago de alivio de cargas para trabajadores: hasta 27.000 yenes al año por persona para quienes ganan con su trabajo más de 560.000 y hasta 4,8 millones de yenes. Empieza en abril de 2027 y el primer pago está previsto a partir del otoño de 2027.[17][46][50]",
       "nextH": "Qué empieza o cambia en 2027",
       "next": [
         [
@@ -68709,9 +69417,9 @@ module.exports = {
           "bill"
         ],
         [
-          "Otoño de 2027",
-          "Primer pago de alivio. Es un dato de prensa, no de un documento oficial.[48]",
-          "reported"
+          "Desde otoño de 2027",
+          "Primer pago de alivio, según lo previsto en la web oficial. Aún sin fecha; en noviembre de 2026 la prensa hablaba del otoño de 2027.[50][48]",
+          "bill"
         ],
         [
           "Hasta febrero de 2027",
@@ -68733,7 +69441,7 @@ module.exports = {
       "short": "Japans Leistungen 2026–2027",
       "eb": "Leistungen im Überblick",
       "desc": "Welche Geldleistungen zahlt Japan 2026 und 2027, wann und wie viel? Eine Zahlung an alle gibt es nicht. Als Nächstes kommt die Entlastungszahlung für Erwerbstätige, bis zu 27.000 Yen pro Person, ab April 2027. Dazu Benzinzuschuss, Strom- und Gasrabatt und Steuersenkung, mit Beträgen und Quellen.",
-      "asOf": "Stand 28. Dezember 2026 (Strom, Gas und Benzinzuschuss am 28. Dezember geprüft, Entlastungszahlung für Erwerbstätige und die Frage einer Zahlung an alle am 25. Dezember, Lebensmittelsteuer am 21. Dezember, die übrigen Punkte am 23. November).",
+      "asOf": "Stand 2. Januar 2027 (Entlastungszahlung für Erwerbstätige am 2. Januar geprüft, Strom, Gas und Benzinzuschuss am 28. Dezember, die Frage einer Zahlung an alle am 25. Dezember, Lebensmittelsteuer am 21. Dezember, die übrigen Punkte am 23. November).",
       "lead": [
         "Um „Wann kommt die nächste Zahlung?“ und „Gibt es eine Zahlung für alle?“ zu beantworten, ordnet diese Seite die staatlichen Zahlungen, Hilfen und Zuschüsse nach Stand: beschlossen und laufend, als Gesetz verabschiedet aber noch nicht in Kraft, in Prüfung, nicht entschieden und beendet. Jeder Punkt nennt Betrag, Berechtigte, Zeitpunkt, Antragsweg, Quellen und Prüfdatum.",
         "Kurz gesagt: Eine einheitliche Geldzahlung an alle ist nicht beschlossen (geprüft am 25. Dezember). Laufend sind ein Rabatt auf Strom- und Stadtgasrechnungen, ein Zuschuss auf Benzin und andere Kraftstoffe und eine Senkung der Einkommensteuer, die im Lohnsteuer-Jahresausgleich verrechnet wird; Geld zahlen vor allem die Gemeinden aus. Die neue staatliche Geldleistung, die Entlastungszahlung für Erwerbstätige, wurde am 14. Dezember Gesetz und startet im April 2027. Unterlagen des Finanzministeriums vom 25. Dezember zeigen höchstens 27.000 Yen und die Einkommensgrenzen.[17][1][7][45][46]"
@@ -68757,7 +69465,7 @@ module.exports = {
         ],
         [
           "Noch offen",
-          "Die Verordnung, die die Entlastungszahlung förmlich festlegt, und der erste Zahltag.[1][48]",
+          "Die Verordnung, die die Entlastungszahlung förmlich festlegt, und der erste Zahltag.[1][50]",
           "none"
         ]
       ],
@@ -68772,7 +69480,7 @@ module.exports = {
       },
       "openH": "Noch nicht entschieden",
       "open": [
-        "Die Kabinettsverordnung, die Beträge und Einkommensgrenzen der Entlastungszahlung für Erwerbstätige förmlich festlegt, und der Termin der ersten Zahlung, der für den Herbst 2027 berichtet wird.[1][48]",
+        "Die Kabinettsverordnung, die Beträge und Einkommensgrenzen der Entlastungszahlung für Erwerbstätige förmlich festlegt, und der Termin der ersten Zahlung, die laut offizieller Seite ab Herbst 2027 geplant ist.[1][50]",
         "Wie hoch der Rabatt auf Strom und Gas im März 2027 ausfällt. Die Premierministerin sagte am 18. Dezember, die Hilfe laufe bis zum Märzverbrauch weiter, die Höhe werde aber anhand der Preisentwicklung geprüft (Kyodo).[49]",
         "Wann der Zuschuss auf Benzin und andere Kraftstoffe endet. Die Premierministerin sagte am 18. Dezember, die monatlichen Anhebungen des Basispreises um 5 Yen würden gestoppt; er bleibe von Januar bis zum Frühjahrsbeginn bei 175 Yen (Kyodo). Ein Ende ist nicht genannt.[49][13]",
         "Die Ausgestaltung einer erstattungsfähigen Steuergutschrift, die die Regierung im Fiskaljahr 2029 einführen will.[18]"
@@ -68794,8 +69502,8 @@ module.exports = {
           "gist": "Geld einmal im Jahr für Erwerbstätige mit niedrigem und mittlerem Einkommen. Im Fiskaljahr 2027 bis zu 27.000 Yen pro Person und 5.000 pro Kind. Ab April 2027.",
           "amount": "Fiskaljahr 2027: bis zu 27.000 Yen pro Person und Jahr, 5.000 Yen mehr pro Kind unter 16 und ein Festbetrag von 5.000 Yen bei niedrigem Einkommen (Finanzministerium, 25. Dezember). Im November hatte die Premierministerin etwa 25.000 Yen genannt, also 60.000 für ein Paar mit zwei Kindern. Das volle System ab dem Fiskaljahr 2029 wird mit etwa 100.000 Yen pro Person und 40.000 pro Kind angegeben.[46][47][2][3][4] Frühere Berichte nannten Haushaltssummen von etwa 270.000 und später 280.000 Yen im Jahr.[29][35][36][37]",
           "who": "Wer im Vorjahr gearbeitet und verdient hat (jede Person für sich). Im Fiskaljahr 2027 Gehälter von 560.000 bis 4,8 Millionen Yen (5,54 Millionen mit zwei unterhaltenen Kindern), etwa 34 Millionen Menschen.[46] Frühere Antworten nannten 1 Million bis 4,5 Millionen als „grobes Bild“ und eine Untergrenze von etwa 560.000 Yen.[5][6]",
-          "when": "Ab April 2027. In den Fiskaljahren 2027 und 2028 wird grundsätzlich einmal im Jahr gezahlt. Der Termin der ersten Zahlung steht nicht fest; berichtet wird der Herbst 2027. Der Entwurf passierte am 6. November das Unterhaus. Der Sonderausschuss des Oberhauses lehnte ihn am 11. Dezember mit 19 zu 20 Stimmen ab, das Plenum nahm ihn aber am 14. Dezember mit 126 zu 117 an (Kyodo), er ist Gesetz. Verkündet am 18. Dezember (Gesetz Nr. 102). Die Sitzungsperiode wurde bis zum 23. Dezember verlängert.[7][45][13][42][43][1][39]",
-          "how": "Die Wohngemeinde stellt die Berechtigung fest und überweist. Wer ein Konto für öffentliche Zahlungen registriert hat, muss grundsätzlich keinen Antrag stellen.[1]"
+          "when": "Ab April 2027. In den Fiskaljahren 2027 und 2028 wird grundsätzlich einmal im Jahr gezahlt. Die erste Zahlung ist ab Herbst 2027 geplant, ein Datum steht noch aus.[50] Der Entwurf passierte am 6. November das Unterhaus. Der Sonderausschuss des Oberhauses lehnte ihn am 11. Dezember mit 19 zu 20 Stimmen ab, das Plenum nahm ihn aber am 14. Dezember mit 126 zu 117 an (Kyodo), er ist Gesetz. Verkündet am 18. Dezember (Gesetz Nr. 102). Die Sitzungsperiode wurde bis zum 23. Dezember verlängert.[7][45][13][42][43][1][39]",
+          "how": "Kein Antrag ist nötig, wenn der Lohnsteuerausgleich zum Jahresende gemacht oder eine Einkommen- oder Einwohnersteuererklärung abgegeben wurde und bis Ende Mai des Zahlungsjahres ein Konto für öffentliche Zahlungen registriert ist. Alle anderen stellen den Antrag bei der Wohngemeinde. Offizielles Callcenter: 0120-955-366, werktags 9 bis 17 Uhr.[1][50]"
         },
         {
           "id": "food",
@@ -68892,7 +69600,8 @@ module.exports = {
       "scam": [
         "Gemeinden und Staat verlangen nie, dass Sie für eine Zahlung einen Geldautomaten bedienen oder eine Gebühr überweisen (Merkblatt des Innenministeriums, der Verbraucherbehörde und der Nationalen Polizeibehörde).[23]",
         "„Zahlen Sie zuerst so und so viel Yen, um Ihre Hilfe zu erhalten“ ist ein typischer Betrug (Verbraucherbehörde, 11. September 2025). Hilfe gibt es unter der Verbraucher-Hotline 188 oder der Polizei-Beratungsnummer #9110.[24]",
-        "Für den Strom- und Gasrabatt ist kein Antrag nötig, und die Behörde für natürliche Ressourcen und Energie fragt nach eigenen Angaben nie nach persönlichen Daten oder Gebühren. Es gibt Anrufe und E-Mails, die ihren Namen missbrauchen.[11]"
+        "Für den Strom- und Gasrabatt ist kein Antrag nötig, und die Behörde für natürliche Ressourcen und Energie fragt nach eigenen Angaben nie nach persönlichen Daten oder Gebühren. Es gibt Anrufe und E-Mails, die ihren Namen missbrauchen.[11]",
+        "Bei der Entlastungszahlung für Erwerbstätige fragen Gemeinden und Dienstleister nie per Telefon oder E-Mail nach Name, Geburtsdatum, Adresse, My Number oder Kontodaten (Seite des Kabinettsbüros).[50]"
       ],
       "timelineH": "Ablauf und kommende Termine",
       "timeline": [
@@ -69140,7 +69849,7 @@ module.exports = {
       "wrpLink": "Andere Leistungen? Alle staatlichen Zahlungen und Zuschüsse in Japan 2026–2027",
       "hhLink": "Wann und wie viel? Alle staatlichen Zahlungen und Zuschüsse in Japan 2026",
       "about": "Wann und wie viel? Staatliche Zahlungen, Hilfen und Zuschüsse, sortiert in laufend, als Gesetz beschlossen aber noch nicht in Kraft, in Prüfung, nicht entschieden und beendet, mit Betrag, Berechtigten, Zeitpunkt, Antragsweg, Quellen und Prüfdatum. Wird bei jeder Neuigkeit aktualisiert.",
-      "tldr": "Eine einheitliche staatliche Geldzahlung an alle ist nicht beschlossen. Die nächste staatliche Zahlung ist die Entlastungszahlung für Erwerbstätige: bis zu 27.000 Yen pro Person und Jahr für alle, die mit Arbeit mehr als 560.000 und bis zu 4,8 Millionen Yen verdienen. Sie startet im April 2027, die erste Zahlung wird für den Herbst 2027 berichtet.[17][46][48]",
+      "tldr": "Eine einheitliche staatliche Geldzahlung an alle ist nicht beschlossen. Die nächste staatliche Zahlung ist die Entlastungszahlung für Erwerbstätige: bis zu 27.000 Yen pro Person und Jahr für alle, die mit Arbeit mehr als 560.000 und bis zu 4,8 Millionen Yen verdienen. Sie startet im April 2027, die erste Zahlung ist ab Herbst 2027 geplant.[17][46][50]",
       "nextH": "Was 2027 startet oder sich ändert",
       "next": [
         [
@@ -69154,9 +69863,9 @@ module.exports = {
           "bill"
         ],
         [
-          "Herbst 2027",
-          "Erste Entlastungszahlung. Das ist ein Pressebericht, keine Regierungsunterlage.[48]",
-          "reported"
+          "Ab Herbst 2027",
+          "Erste Entlastungszahlung, geplant laut offizieller Seite. Ein Datum gibt es noch nicht; im November 2026 hatte die Presse den Herbst 2027 genannt.[50][48]",
+          "bill"
         ],
         [
           "Bis Februar 2027",
@@ -69178,7 +69887,7 @@ module.exports = {
       "short": "إعانات اليابان في 2026-2027",
       "eb": "ملخص الإعانات",
       "desc": "ما المدفوعات التي تقدمها اليابان في 2026 و2027، ومتى وكم؟ لا توجد دفعة موحدة للجميع. التالية هي دفعة تخفيف العبء عن العاملين، حتى 27,000 ين للفرد، من أبريل 2027. وكذلك دعم البنزين وخصم الكهرباء والغاز وخفض ضريبة الدخل، بالمبالغ والمواعيد والمصادر.",
-      "asOf": "المعلومات حتى 28 ديسمبر 2026 (روجعت الكهرباء والغاز ودعم البنزين في 28 ديسمبر، ودفعة تخفيف العبء عن العاملين ومسألة وجود دفعة للجميع في 25 ديسمبر، وضريبة الغذاء في 21 ديسمبر، وبقية البنود في 23 نوفمبر).",
+      "asOf": "المعلومات حتى 2 يناير 2027 (روجعت دفعة تخفيف العبء عن العاملين في 2 يناير، والكهرباء والغاز ودعم البنزين في 28 ديسمبر، ومسألة وجود دفعة للجميع في 25 ديسمبر، وضريبة الغذاء في 21 ديسمبر، وبقية البنود في 23 نوفمبر).",
       "lead": [
         "للإجابة عن «متى الدفعة القادمة؟» و«هل هناك دفعة للجميع؟» تُرتّب هذه الصفحة المدفوعات والدعم والإعانات الوطنية بحسب المرحلة: محسومة ومطبَّقة، وأُقرّت قانونًا ولم تسرِ بعد، وقيد الدراسة، ولم تُحسم، وانتهت. ويذكر كل بند المبلغ والمستحقين والتوقيت وطريقة الاستلام ومصادره وتاريخ مراجعته.",
         "باختصار: لم تُقرَّر أي دفعة نقدية موحدة للجميع (روجع في 25 ديسمبر). المطبَّق الآن هو خصم على فواتير الكهرباء وغاز المدن، ودعم للبنزين وأنواع الوقود الأخرى، وخفض لضريبة الدخل يُسوّى في التسوية الضريبية آخر العام؛ أما النقد فتدفعه البلديات أساسًا. والدفعة الحكومية الجديدة، أي دفعة تخفيف العبء عن العاملين، أصبحت قانونًا في 14 ديسمبر وتبدأ في أبريل 2027. وتعرض وثائق وزارة المالية المؤرخة 25 ديسمبر حدًا أقصى قدره 27,000 ين وحدود الدخل.[17][1][7][45][46]"
@@ -69202,7 +69911,7 @@ module.exports = {
         ],
         [
           "لم يُحسم بعد",
-          "المرسوم الذي يحدد رسميًا مبلغ دفعة التخفيف، وموعد أول دفعة.[1][48]",
+          "المرسوم الذي يحدد رسميًا مبلغ دفعة التخفيف، وموعد أول دفعة.[1][50]",
           "none"
         ]
       ],
@@ -69217,7 +69926,7 @@ module.exports = {
       },
       "openH": "ما لم يُحسم بعد",
       "open": [
-        "المرسوم الذي يحدد رسميًا مبالغ دفعة تخفيف العبء عن العاملين وحدود دخلها، وموعد الدفعة الأولى الذي تضعه التقارير في خريف 2027.[1][48]",
+        "المرسوم الذي يحدد رسميًا مبالغ دفعة تخفيف العبء عن العاملين وحدود دخلها، وموعد الدفعة الأولى، المقرر في خريف 2027 أو بعده بحسب الموقع الرسمي.[1][50]",
         "مقدار الخصم على الكهرباء والغاز لاستهلاك مارس 2027. قالت رئيسة الوزراء في 18 ديسمبر إن الدعم سيستمر حتى استهلاك مارس، وإن المقدار سيُدرس في ضوء الأسعار (كيودو).[49]",
         "متى ينتهي دعم البنزين وأنواع الوقود الأخرى. قالت رئيسة الوزراء في 18 ديسمبر إن الزيادات الشهرية في السعر الأساسي بمقدار 5 ينات توقفت، وإنه سيبقى عند 175 ينًا من يناير حتى بداية الربيع (كيودو). ولم يُحدَّد موعد للنهاية.[49][13]",
         "تصميم الائتمان الضريبي القابل للاسترداد، الذي تريد الحكومة تطبيقه في السنة المالية 2029.[18]"
@@ -69239,8 +69948,8 @@ module.exports = {
           "gist": "مبلغ نقدي مرة في السنة للعاملين من ذوي الدخل المنخفض والمتوسط. في السنة المالية 2027 حتى 27,000 ين للفرد و5,000 ين لكل طفل. من أبريل 2027.",
           "amount": "السنة المالية 2027: حتى 27,000 ين سنويًا للفرد، و5,000 ين إضافية لكل طفل دون 16 عامًا، و5,000 ين ثابتة لذوي الدخل المنخفض (وزارة المالية، 25 ديسمبر). وفي نوفمبر ذكرت رئيسة الوزراء نحو 25,000 ين، أي 60,000 ين لزوجين مع طفلين. ويُقدَّر النظام الكامل من السنة المالية 2029 بنحو 100,000 ين للفرد و40,000 ين لكل طفل.[46][47][2][3][4] وكانت تقارير أسبق قد ذكرت مجموعًا للأسرة بنحو 270,000 ثم 280,000 ين سنويًا.[29][35][36][37]",
           "who": "من عمل وكسب دخلًا في السنة السابقة (كل فرد على حدة). في السنة المالية 2027 الرواتب من 560,000 إلى 4.8 ملايين ين (5.54 ملايين مع طفلين معالين)، أي نحو 34 مليون شخص.[46] وكانت إجابات سابقة قد ذكرت من مليون إلى 4.5 ملايين ين بوصفه «التصور التقريبي» وحدًا أدنى بنحو 560,000 ين.[5][6]",
-          "when": "من أبريل 2027. وفي السنتين الماليتين 2027 و2028 تُصرف مرة في السنة من حيث المبدأ. ولم يُحدَّد موعد الدفعة الأولى، وأفادت تقارير بأنها في خريف 2027. أقرّ مجلس النواب المشروع في 6 نوفمبر. ورفضته اللجنة الخاصة في مجلس المستشارين في 11 ديسمبر بـ 19 صوتًا مقابل 20، لكن الجلسة العامة أقرّته في 14 ديسمبر بـ 126 صوتًا مقابل 117 (كيودو) فأصبح قانونًا. وصدر في 18 ديسمبر (القانون رقم 102). وكانت الدورة قد مُدّدت حتى 23 ديسمبر.[7][45][13][42][43][1][39]",
-          "how": "تتحقق البلدية التي تسكن فيها من استحقاقك وتحوّل المبلغ. وإذا سجّلت حسابًا لاستلام الأموال العامة فلا حاجة من حيث المبدأ إلى تقديم طلب.[1]"
+          "when": "من أبريل 2027. وفي السنتين الماليتين 2027 و2028 تُصرف مرة في السنة من حيث المبدأ. ومن المقرر صرف الدفعة الأولى في خريف 2027 أو بعده، دون تاريخ محدد بعد.[50] أقرّ مجلس النواب المشروع في 6 نوفمبر. ورفضته اللجنة الخاصة في مجلس المستشارين في 11 ديسمبر بـ 19 صوتًا مقابل 20، لكن الجلسة العامة أقرّته في 14 ديسمبر بـ 126 صوتًا مقابل 117 (كيودو) فأصبح قانونًا. وصدر في 18 ديسمبر (القانون رقم 102). وكانت الدورة قد مُدّدت حتى 23 ديسمبر.[7][45][13][42][43][1][39]",
+          "how": "لا حاجة إلى طلب إذا أُجريت لك تسوية نهاية السنة أو قدّمت إقرار ضريبة الدخل أو ضريبة السكن، وسجّلت حسابًا لاستلام الأموال العامة قبل نهاية مايو من سنة الصرف. وغيرهم يقدّمون الطلب إلى بلديتهم. مركز الاتصال الرسمي: ⁦0120-955-366⁩، أيام العمل من 9:00 إلى 17:00.[1][50]"
         },
         {
           "id": "food",
@@ -69337,7 +70046,8 @@ module.exports = {
       "scam": [
         "لن تطلب منك البلديات ولا الحكومة أبدًا تشغيل جهاز الصراف الآلي أو دفع رسوم لتلقي دفعة (منشور وزارة الشؤون الداخلية ووكالة شؤون المستهلك ووكالة الشرطة الوطنية).[23]",
         "عبارة «ادفع كذا ينًا أولًا لتحصل على الإعانة» أسلوب احتيال معتاد (وكالة شؤون المستهلك، 11 سبتمبر 2025). وللمساعدة اتصل بخط المستهلك 188 أو بخط استشارات الشرطة #9110.[24]",
-        "لا يحتاج خصم الكهرباء والغاز إلى أي طلب، وتقول وكالة الموارد الطبيعية والطاقة إنها لا تطلب أبدًا بيانات شخصية أو رسومًا. وقد رُصدت مكالمات ورسائل بريد إلكتروني تنتحل اسمها.[11]"
+        "لا يحتاج خصم الكهرباء والغاز إلى أي طلب، وتقول وكالة الموارد الطبيعية والطاقة إنها لا تطلب أبدًا بيانات شخصية أو رسومًا. وقد رُصدت مكالمات ورسائل بريد إلكتروني تنتحل اسمها.[11]",
+        "بشأن دفعة تخفيف العبء عن العاملين، لا تسأل البلديات ولا وكلاء تقديم الطلبات أبدًا بالهاتف أو البريد الإلكتروني عن الاسم أو تاريخ الميلاد أو العنوان أو رقم ⁦My Number⁩ أو بيانات الحساب (موقع مكتب مجلس الوزراء).[50]"
       ],
       "timelineH": "التسلسل الزمني والمواعيد القادمة",
       "timeline": [
@@ -69585,7 +70295,7 @@ module.exports = {
       "wrpLink": "إعانات أخرى؟ كل المدفوعات والدعم الحكومي في اليابان، 2026-2027",
       "hhLink": "متى وكم؟ كل المدفوعات والدعم الحكومي في اليابان في 2026",
       "about": "متى وكم؟ المدفوعات والدعم والإعانات الوطنية مصنّفة إلى مطبَّقة، وأُقرّت قانونًا ولم تسرِ بعد، وقيد الدراسة، ولم تُحسم، وانتهت، مع المبلغ والمستحقين والتوقيت وطريقة الاستلام والمصادر وتواريخ المراجعة. وتُحدَّث كلما صدرت معلومات جديدة.",
-      "tldr": "لم تُقرَّر أي دفعة نقدية حكومية موحدة للجميع. الدفعة الحكومية التالية هي دفعة تخفيف العبء عن العاملين: حتى 27,000 ين سنويًا للفرد لمن يكسب من عمله أكثر من 560,000 ين وحتى 4.8 ملايين ين. يبدأ النظام في أبريل 2027، وتفيد التقارير بأن الدفعة الأولى ستكون في خريف 2027.[17][46][48]",
+      "tldr": "لم تُقرَّر أي دفعة نقدية حكومية موحدة للجميع. الدفعة الحكومية التالية هي دفعة تخفيف العبء عن العاملين: حتى 27,000 ين سنويًا للفرد لمن يكسب من عمله أكثر من 560,000 ين وحتى 4.8 ملايين ين. يبدأ النظام في أبريل 2027، ومن المقرر أن تُصرف الدفعة الأولى في خريف 2027 أو بعده.[17][46][50]",
       "nextH": "ما الذي يبدأ أو يتغير في 2027",
       "next": [
         [
@@ -69599,9 +70309,9 @@ module.exports = {
           "bill"
         ],
         [
-          "خريف 2027",
-          "أول دفعة تخفيف. هذا تقرير صحفي وليس وثيقة حكومية.[48]",
-          "reported"
+          "خريف 2027 أو بعده",
+          "أول دفعة تخفيف بحسب خطة الموقع الرسمي. لا يوجد تاريخ بعد، وكانت الصحافة قد ذكرت في نوفمبر 2026 خريف 2027.[50][48]",
+          "bill"
         ],
         [
           "حتى فبراير 2027",

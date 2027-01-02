@@ -5,7 +5,7 @@
   "repository": "https://github.com/eltociear/free-lunch-lab",
   "license": "CC BY 4.0 (referral links excluded)",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-  "generatedAt": "2026-12",
+  "generatedAt": "2027-01",
   "languages": [
     "en",
     "ja",
@@ -3223,7 +3223,7 @@
       },
       "ease": 4,
       "added": "2026-10-29",
-      "checked": "2026-12",
+      "checked": "2027-01",
       "pageUrl": "https://neteru-nyukin.eltociear.workers.dev/services/ubi4all/",
       "pageUrls": {
         "en": "https://neteru-nyukin.eltociear.workers.dev/services/ubi4all/",
@@ -3243,43 +3243,43 @@
       "descriptions": {
         "en": {
           "gain": "€9,600 if you win (in Japan: €800 a month for a year)",
-          "note": "A free raffle run by a German non-profit. Each time donations reach €9,600, a basic income worth €9,600 in total is raffled off, paid in cash with no strings attached. High-income countries such as Japan get €800 a month for 1 year, low-income countries €160 a month for 5 years. No referral bonus. The 11th raffle was scheduled for 27 December 2026; we have not found the result yet",
+          "note": "A free raffle run by a German non-profit. Each time donations reach €9,600, a basic income worth €9,600 in total is raffled off, paid in cash with no strings attached. High-income countries such as Japan get €800 a month for 1 year, low-income countries €160 a month for 5 years. No referral bonus. As of 2 January 2027 the official site is collecting for the 12th raffle; we have not found the result of the 11th (27 December 2026) there",
           "need": "Create a free account on the official site and register for each raffle (monthly donors from €1 are entered automatically). You must be 16 or older, and winners are verified with ID. Sign-up from Japan has not yet been tested by this site",
           "caution": "It’s a raffle, so the odds are low and depend on how many people take part. Raffles only happen when donations fill the €9,600 pot, so the timing is irregular. Unless you are a UBI Beaver, you have to register for each raffle. Residents of the previous winner’s country are excluded from the next draw. Payouts go to SEPA bank accounts; other methods have their fees taken from the prize. How the prize is taxed depends on your country"
         },
         "ja": {
           "gain": "当選すると総額9,600ユーロ（日本なら月800ユーロ×1年）",
-          "note": "ドイツの非営利団体が開く無料の抽選。寄付で9,600ユーロ集まるたびに抽選し、当選者は総額9,600ユーロのベーシックインカムを条件なしに現金で受け取る。日本など高所得国は月800ユーロを1年、低所得国は月160ユーロを5年。紹介特典はない。第11回は2026年12月27日の予定で、結果は未確認",
+          "note": "ドイツの非営利団体の無料抽選。寄付が9,600ユーロ集まるたびに抽選し、当選者に同額を条件なしの現金で渡す。日本など高所得国は月800ユーロを1年、低所得国は月160ユーロを5年。紹介特典なし。2027年1月2日時点で第12回の寄付を募集中。第11回（12月27日）の結果は未確認",
           "need": "公式サイトで無料登録し、抽選ごとに参加を登録する（月1ユーロからの定期寄付者は自動で参加）。16歳以上で、当選したら身分証で本人確認。日本からの登録は当サイトではまだ確かめていない",
           "caution": "抽選なので当たる確率は低く、参加者の数で変わる。抽選は寄付で9,600ユーロが集まったときだけ行われるので、時期は不定期。UBI Beaverでなければ抽選ごとに参加登録が必要。前回の当選者と同じ国の人は次の抽選に参加できない。振込はSEPA口座が基本で、ほかの方法だと手数料が賞金から引かれる。当選金の税金の扱いは住んでいる国による"
         },
         "zh": {
           "gain": "中奖后共得 9,600 欧元（在日本为每月 800 欧元，持续一年）",
-          "note": "由德国非营利组织举办的免费抽奖。每当捐款凑满 9,600 欧元就抽奖一次，中奖者无条件获得总计 9,600 欧元的现金基本收入。日本等高收入国家为每月 800 欧元、持续 1 年，低收入国家为每月 160 欧元、持续 5 年。没有推荐奖励。第 11 次抽奖原定于 2026 年 12 月 27 日，结果尚未确认",
+          "note": "由德国非营利组织举办的免费抽奖。每当捐款凑满 9,600 欧元就抽奖一次，中奖者无条件获得总计 9,600 欧元的现金基本收入。日本等高收入国家为每月 800 欧元、持续 1 年，低收入国家为每月 160 欧元、持续 5 年。没有推荐奖励。截至 2027 年 1 月 2 日，官网正在为第 12 次抽奖募款；第 11 次（2026 年 12 月 27 日）的结果尚未在官网看到",
           "need": "在官网免费注册，并为每次抽奖登记参加（每月捐款 1 欧元起的人自动参加）。需年满 16 岁，中奖后要用身份证件核实身份。本站尚未确认能否从日本注册",
           "caution": "这是抽奖，中奖概率低，并取决于参加人数。只有捐款凑满 9,600 欧元才会开奖，时间不固定。不是 UBI Beaver 的话，每次抽奖都要登记参加。与上一位中奖者同一国家的居民不能参加下一次抽奖。奖金汇入 SEPA 银行账户，其他方式的手续费会从奖金中扣除。奖金如何纳税取决于你所在的国家"
         },
         "hi": {
           "gain": "जीतने पर कुल €9,600 (जापान में: एक साल तक हर महीने €800)",
-          "note": "एक जर्मन नॉन-प्रॉफ़िट का मुफ़्त ड्रॉ। हर बार दान से €9,600 जमा होने पर कुल €9,600 की बेसिक इनकम का ड्रॉ होता है, जो बिना शर्त नकद मिलती है। जापान जैसे ऊँची आय वाले देशों को 1 साल तक €800 महीना, कम आय वाले देशों को 5 साल तक €160 महीना। कोई रेफ़रल बोनस नहीं। 11वाँ ड्रॉ 27 दिसंबर 2026 को तय था; नतीजा हमें अभी नहीं मिला",
+          "note": "एक जर्मन नॉन-प्रॉफ़िट का मुफ़्त ड्रॉ। हर बार दान से €9,600 जमा होने पर कुल €9,600 की बेसिक इनकम का ड्रॉ होता है, जो बिना शर्त नकद मिलती है। जापान जैसे ऊँची आय वाले देशों को 1 साल तक €800 महीना, कम आय वाले देशों को 5 साल तक €160 महीना। कोई रेफ़रल बोनस नहीं। 2 जनवरी 2027 तक आधिकारिक साइट 12वें ड्रॉ के लिए दान जुटा रही है; 11वें ड्रॉ (27 दिसंबर 2026) का नतीजा हमें वहाँ नहीं मिला",
           "need": "आधिकारिक साइट पर मुफ़्त अकाउंट बनाएँ और हर ड्रॉ के लिए रजिस्टर करें (€1 से मासिक दान करने वाले अपने-आप शामिल)। उम्र 16+ होनी चाहिए, और विजेताओं की ID से जाँच होती है। इस साइट ने जापान से साइन-अप अभी आज़माया नहीं है",
           "caution": "यह लॉटरी है, इसलिए जीतने की संभावना कम है और भाग लेने वालों की संख्या पर निर्भर है। ड्रॉ तभी होता है जब दान से €9,600 पूरे हो जाते हैं, इसलिए समय तय नहीं है। UBI Beaver न हों तो हर ड्रॉ के लिए रजिस्टर करना पड़ता है। पिछले विजेता के देश के निवासी अगले ड्रॉ में शामिल नहीं हो सकते। भुगतान SEPA बैंक खातों में होता है; दूसरे तरीकों की फ़ीस इनाम से काटी जाती है। इनाम पर टैक्स आपके देश पर निर्भर है"
         },
         "es": {
           "gain": "9.600 € si ganas (en Japón: 800 € al mes durante un año)",
-          "note": "Un sorteo gratuito de una organización sin ánimo de lucro alemana. Cada vez que las donaciones llegan a 9.600 €, se sortea una renta básica de 9.600 € en total, en efectivo y sin condiciones. Los países de renta alta como Japón reciben 800 € al mes durante 1 año; los de renta baja, 160 € al mes durante 5 años. Sin bono por referidos. El 11.º sorteo estaba previsto para el 27 de diciembre de 2026; aún no hemos encontrado el resultado",
+          "note": "Un sorteo gratuito de una organización sin ánimo de lucro alemana. Cada vez que las donaciones llegan a 9.600 €, se sortea una renta básica de 9.600 € en total, en efectivo y sin condiciones. Los países de renta alta como Japón reciben 800 € al mes durante 1 año; los de renta baja, 160 € al mes durante 5 años. Sin bono por referidos. A 2 de enero de 2027, la web oficial reúne fondos para el 12.º sorteo; no hemos encontrado en ella el resultado del 11.º (27 de diciembre de 2026)",
           "need": "Crea una cuenta gratuita en la web oficial e inscríbete en cada sorteo (quienes donan cada mes desde 1 € participan automáticamente). Debes tener 16 años o más, y a quien gana se le verifica con su documento. Este sitio aún no ha probado a registrarse desde Japón",
           "caution": "Es un sorteo, así que las probabilidades son bajas y dependen de cuánta gente participe. Solo hay sorteo cuando las donaciones llenan el bote de 9.600 €, así que las fechas son irregulares. Si no eres UBI Beaver, tienes que inscribirte en cada sorteo. Los residentes del país del último ganador quedan fuera del siguiente sorteo. Los pagos van a cuentas bancarias SEPA; con otros métodos, las comisiones se descuentan del premio. La tributación del premio depende de tu país"
         },
         "de": {
           "gain": "9.600 €, wenn du gewinnst (in Japan: 800 € im Monat ein Jahr lang)",
-          "note": "Eine kostenlose Verlosung eines deutschen gemeinnützigen Vereins. Jedes Mal, wenn Spenden 9.600 € erreichen, wird ein Grundeinkommen von insgesamt 9.600 € verlost, bar und ohne Bedingungen. Länder mit hohem Einkommen wie Japan erhalten 1 Jahr lang 800 € im Monat, Länder mit niedrigem Einkommen 5 Jahre lang 160 €. Kein Empfehlungsbonus. Die 11. Verlosung war für den 27. Dezember 2026 angesetzt; ein Ergebnis haben wir noch nicht gefunden",
+          "note": "Eine kostenlose Verlosung eines deutschen gemeinnützigen Vereins. Jedes Mal, wenn Spenden 9.600 € erreichen, wird ein Grundeinkommen von insgesamt 9.600 € verlost, bar und ohne Bedingungen. Länder mit hohem Einkommen wie Japan erhalten 1 Jahr lang 800 € im Monat, Länder mit niedrigem Einkommen 5 Jahre lang 160 €. Kein Empfehlungsbonus. Am 2. Januar 2027 sammelt die offizielle Seite für die 12. Verlosung; ein Ergebnis der 11. (27. Dezember 2026) haben wir dort nicht gefunden",
           "need": "Auf der offiziellen Seite ein kostenloses Konto anlegen und dich für jede Verlosung anmelden (monatliche Spender ab 1 € nehmen automatisch teil). Mindestalter 16, Gewinner werden per Ausweis geprüft. Eine Anmeldung aus Japan hat diese Seite noch nicht getestet",
           "caution": "Es ist eine Verlosung, die Gewinnchance ist also gering und hängt von der Zahl der Teilnehmenden ab. Verlost wird nur, wenn die Spenden den Topf von 9.600 € füllen, die Termine sind also unregelmäßig. Wenn du kein UBI-Biber bist, musst du dich für jede Verlosung anmelden. Wer im Land der letzten Gewinnerin oder des letzten Gewinners wohnt, ist von der nächsten Verlosung ausgeschlossen. Ausgezahlt wird auf SEPA-Bankkonten; bei anderen Wegen werden die Gebühren vom Gewinn abgezogen. Wie der Gewinn besteuert wird, hängt von deinem Land ab"
         },
         "ar": {
           "gain": "€9,600 إن فزت (في اليابان: €800 شهريًا لمدة سنة)",
-          "note": "سحب مجاني تنظّمه جمعية ألمانية غير ربحية. كلما بلغت التبرعات €9,600 يُسحب دخل أساسي بقيمة €9,600 إجمالًا، يُدفع نقدًا ودون شروط. الدول المرتفعة الدخل مثل اليابان تحصل على €800 شهريًا لمدة سنة، والدول المنخفضة الدخل على €160 شهريًا لمدة 5 سنوات. لا توجد مكافأة إحالة. السحب الحادي عشر كان مقررًا في 27 ديسمبر 2026، ولم نجد النتيجة بعد",
+          "note": "سحب مجاني تنظّمه جمعية ألمانية غير ربحية. كلما بلغت التبرعات €9,600 يُسحب دخل أساسي بقيمة €9,600 إجمالًا، يُدفع نقدًا ودون شروط. الدول المرتفعة الدخل مثل اليابان تحصل على €800 شهريًا لمدة سنة، والدول المنخفضة الدخل على €160 شهريًا لمدة 5 سنوات. لا توجد مكافأة إحالة. في 2 يناير 2027 كان الموقع الرسمي يجمع التبرعات للسحب الثاني عشر، ولم نجد فيه نتيجة السحب الحادي عشر (27 ديسمبر 2026)",
           "need": "أنشئ حسابًا مجانيًا في الموقع الرسمي وسجّل في كل سحب (المتبرعون الشهريون من €1 يشاركون تلقائيًا). يجب أن يكون عمرك 16 عامًا أو أكثر، ويُتحقق من هوية الفائزين. لم يجرّب هذا الموقع التسجيل من اليابان بعد",
           "caution": "إنه سحب، لذا فرص الفوز ضئيلة وتعتمد على عدد المشاركين. لا يُجرى السحب إلا عندما تملأ التبرعات مبلغ €9,600، لذا مواعيده غير منتظمة. إن لم تكن من UBI Beavers فعليك التسجيل في كل سحب. يُستبعد المقيمون في بلد الفائز السابق من السحب التالي. تُحوَّل المدفوعات إلى حسابات مصرفية SEPA، ورسوم الطرق الأخرى تُخصم من الجائزة. تختلف ضريبة الجائزة حسب بلدك"
         }

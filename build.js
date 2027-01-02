@@ -2954,6 +2954,7 @@ function wrpPage(lang) {
 <header class="orgs-head"><p class="eyebrow">${esc(W.eb)}</p><h1>${h1Html(updTitle(W.title, WRP.updated, lang), lang)}</h1><p class="byline">${esc(L.essayBy)} · <time datetime="${WRP.updated}">${esc(W.updatedL)} ${esc(longDate(WRP.updated, lang))}</time></p>
 ${shareRow(lang, W.title, url, { compact: true, mk: k => `${url}?s=${k}` })}</header>
 <section class="wr-ans" id="wr-answer" aria-labelledby="wr-ans-h"><h2 id="wr-ans-h">${esc(W.answerH)}</h2><p class="wr-tldr">${fn(W.tldr)}</p><p class="wr-go"><a class="btn wr-gob" href="#wr-calc">${esc(W.calcH)} ↓</a></p><dl>${W.answer.map(([k, v, st]) => `<div><dt>${esc(k)}</dt><dd>${fn(v)}${chip(st)}</dd></div>`).join('')}</dl></section>
+<p class="cx-idx"><a href="${esc(WRP.official)}" target="_blank" rel="noopener">${esc(W.officialL)} ↗</a></p>
 ${gToc(lang, toc)}
 <section class="g-sec" id="wr-calc"><h2>${esc(W.calcH)}</h2>
 <noscript><p class="hh-nojs">${esc(C.noJs)}</p></noscript>
@@ -3199,7 +3200,7 @@ function jbPage(lang) {
     const rows = [[F.amount, it.amount], [F.who, it.who], [F.when, it.when], [F.how, it.how]].map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${fn(v)}</dd></div>`).join('');
     const checked = `<div><dt>${esc(F.checked)}</dt><dd><time datetime="${m.checked}">${esc(longDate(m.checked, lang))}</time></dd></div>`;
     const more = (it.more || []).map(p => `<p>${fn(p)}</p>`).join('');
-    const link = m.link ? `<p class="cx-idx"><a href="${urlPath(lang)}${m.link.slice(1)}?s=jb-${it.id}">${esc(F.more)} ${arrow}</a></p>` : '';
+    const link = m.link ? `<p class="cx-idx"><a href="${urlPath(lang)}${m.link.slice(1)}?s=jb-${it.id}">${esc(F.more)} ${arrow}</a>${m.official ? ` · <a href="${esc(m.official)}" target="_blank" rel="noopener">${esc(WRP[lang].officialL)} ↗</a>` : ''}</p>` : '';
     return `<section class="g-sec jb-item" id="jb-${it.id}"><h2>${esc(it.name)}${chip(m.status)}</h2><dl class="jb-dl">${rows}${checked}</dl>${more}${link}</section>`;
   }).join('\n');
   const body = `<nav class="crumbs" aria-label="${esc(L.crumbLabel)}"><ol><li><a href="${home}">${esc(L.brandPlain)}</a></li><li aria-current="page">${esc(J.short)}</li></ol></nav>
@@ -3975,13 +3976,15 @@ function biNewsPage(lang) {
       { '@type': 'ListItem', position: 2, name: L.biNewsTitle, item: biNewsAbs(lang) },
     ],
   };
-  const weeks = BI_NEWS.map(b => {
+  // 同じ週に2回更新したときは、1つの週にまとめて見せる（見出しと #w- の id が重ならないように）
+  const byWeek = BI_NEWS.reduce((a, b) => { const p = a[a.length - 1]; if (p && weekOf(p.updated) === weekOf(b.updated)) p.items = [...p.items, ...b.items]; else a.push({ ...b }); return a; }, []);
+  const weeks = byWeek.map(b => {
     const w = weekOf(b.updated);
     return `<section class="org-group bn-week" id="w-${w}"><h2>${esc(L.biNewsWeek.replace('{date}', longDate(w, lang)))}<span class="dot">${b.items.length}</span></h2>
 <p class="oss-note"><time datetime="${b.updated}">${esc(L.biNewsUpdated.replace('{date}', longDate(b.updated, lang)))}</time></p>
 <ul class="org-list">${b.items.map(x => biNewsItem(x, lang)).join('\n')}</ul></section>`;
   }).join('\n');
-  const toc = BI_NEWS.map(b => { const w = weekOf(b.updated); return `<a href="#w-${w}">${esc(L.biNewsWeek.replace('{date}', longDate(w, lang)))}</a>`; }).join('');
+  const toc = byWeek.map(b => { const w = weekOf(b.updated); return `<a href="#w-${w}">${esc(L.biNewsWeek.replace('{date}', longDate(w, lang)))}</a>`; }).join('');
   const body = `<nav class="crumbs" aria-label="${esc(L.crumbLabel)}"><ol><li><a href="${home}">${esc(L.brandPlain)}</a></li><li aria-current="page">${esc(L.biNewsTitle)}</li></ol></nav>
 <main class="orgs">
 <header class="orgs-head"><p class="eyebrow">${esc(L.biNewsTitle)}</p><h1>${esc(L.biNewsH1)}</h1><p class="orgs-intro">${esc(L.biNewsIntro)}</p>

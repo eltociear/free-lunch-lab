@@ -7,7 +7,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "about": "Figures behind the data essay ireland-basic-income-arts-lottery (a basic income by lottery: is Ireland's arts scheme a basic income?). Each fact gives its value, the period or date it refers to, the source and the day it was checked. build.js checks that every language of the essay carries the digits listed under 'digits' (any one of the alternatives in a nested list), and recomputes the yearly and three-year amounts, the cost of the 2,000 places, the chance of a place in one round, the illustrative chances over three rounds under the official rule that recipients sit out the next round, the places still to fill and the cost of paying every applicant. The pilot's results (biaImpact, biaCba) are the same as in crafts-2026.json.",
   "essay": "ireland-basic-income-arts-lottery",
-  "retrieved": "2026-11-26",
+  "retrieved": "2027-01-02",
   "facts": [
     {
       "id": "bien",
@@ -254,6 +254,60 @@
         "58",
         "2017",
         "2018"
+      ]
+    },
+    {
+      "id": "applicantsDiscipline",
+      "value": 3210,
+      "unit": "applications from visual arts (32%), the largest discipline; music 2,723 (27.1%)",
+      "date": "2027-01-01",
+      "note": "The Journal, 1 January 2027; total 10,035, against 10,030 applications in EY's report, which counts 10,035 records including 5 placeholders; the figures describe applicants, not recipients",
+      "source": "https://www.thejournal.ie/data-applicants-basic-income-for-arts-7250866-Jan2027/",
+      "asOf": "2027-01-02",
+      "digits": [
+        "3210",
+        "32",
+        "2723",
+        "271",
+        "10035"
+      ]
+    },
+    {
+      "id": "applicantsStream",
+      "value": 9427,
+      "unit": "applications in the professional stream; 608 in the stream for recent graduates",
+      "date": "2027-01-01",
+      "note": "same article",
+      "source": "https://www.thejournal.ie/data-applicants-basic-income-for-arts-7250866-Jan2027/",
+      "asOf": "2027-01-02",
+      "digits": [
+        "9427",
+        "608"
+      ]
+    },
+    {
+      "id": "applicantsGender",
+      "value": 50.4,
+      "unit": "% of applicants who are women; 45.4% men",
+      "date": "2027-01-01",
+      "note": "same article; 5,055 women, 4,551 men",
+      "source": "https://www.thejournal.ie/data-applicants-basic-income-for-arts-7250866-Jan2027/",
+      "asOf": "2027-01-02",
+      "digits": [
+        "504",
+        "454"
+      ]
+    },
+    {
+      "id": "applicantsDublin",
+      "value": 37.9,
+      "unit": "% of applicants in Dublin city (3,052) and county (749)",
+      "date": "2027-01-01",
+      "note": "same article",
+      "source": "https://www.thejournal.ie/data-applicants-basic-income-for-arts-7250866-Jan2027/",
+      "asOf": "2027-01-02",
+      "digits": [
+        "379"
       ]
     }
   ]

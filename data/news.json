@@ -5,7 +5,7 @@
   "repository": "https://github.com/eltociear/free-lunch-lab",
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-  "generatedAt": "2026-12-27",
+  "generatedAt": "2027-01-02",
   "languages": [
     "en",
     "ja",
@@ -15,7 +15,7 @@
     "de",
     "ar"
   ],
-  "count": 31,
+  "count": 38,
   "tags": {
     "pilot": "Pilot",
     "policy": "Policy",
@@ -24,6 +24,313 @@
     "other": "Other"
   },
   "weeks": [
+    {
+      "weekOf": "2026-12-28",
+      "updated": "2027-01-02",
+      "items": [
+        {
+          "id": "tw-cash-first-payments",
+          "date": "2027-01-01",
+          "region": "tw",
+          "regionName": "Taiwan",
+          "tag": "policy",
+          "sources": [
+            {
+              "name": "UDN",
+              "url": "https://udn.com/news/story/7238/9974577"
+            },
+            {
+              "name": "Ministry of Finance, 23 Dec",
+              "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=6064a7b95432499a8fb315d761036e33"
+            },
+            {
+              "name": "Ministry of Finance, 30 Dec",
+              "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=3acdfc6682b547dda665d00e4f5b6c8d"
+            }
+          ],
+          "pageUrl": "https://neteru-nyukin.eltociear.workers.dev/news/#n-tw-cash-first-payments",
+          "timeline": [],
+          "essays": [],
+          "titles": {
+            "en": "Taiwan plans first NT$10,000 payments for 26 January; ministry warns of a fake sign-up site",
+            "ja": "台湾の1万台湾ドル給付、最初の支給は1月26日の予定　偽の登録サイトに注意",
+            "zh": "台湾普发1万元预计1月26日首批入账，财政部提醒防范假登记网站",
+            "hi": "ताइवान में NT$10,000 का पहला भुगतान 26 जनवरी को करने की योजना; नक़ली पंजीकरण साइट की चेतावनी",
+            "es": "Taiwán prevé los primeros pagos de 10.000 NT$ el 26 de enero y alerta de una web de registro falsa",
+            "de": "Taiwan plant erste Zahlungen von 10.000 NT$ am 26. Januar und warnt vor falscher Anmeldeseite",
+            "ar": "تايوان تخطط لأولى دفعات NT$10,000 في 26 يناير وتحذر من موقع تسجيل مزيف"
+          },
+          "summaries": {
+            "en": "This is a one-off payment, not a basic income. Under the preliminary plan, online pre-registration runs 20–24 January, and about 4.58 million people with benefit accounts are paid directly on 26 January. Registration is not open yet: the ministry had a fake sign-up site blocked. In doubt, call 165. The full 2027 budget has not passed.",
+            "ja": "1回だけの給付で、ベーシックインカムではありません。暫定案では1月20〜24日にネットで事前登録を受け付け、年金などの口座がある約458万人には26日に直接振り込みます。登録はまだ始まっていません。偽の登録サイトが見つかり、遮断されました。不審な場合は165番へ。2027年度予算の全体は未成立です。",
+            "zh": "这是一次性发放，不是基本收入。按初步规划，1月20日至24日网上预先登记，约458万名已有年金等账户的人26日直接入账。目前尚未开放登记；财政部发现假登记网站并已封锁，如有疑问可拨165。2027年度总预算尚未全部通过。",
+            "hi": "यह एक बार का भुगतान है, बेसिक इनकम नहीं। शुरुआती योजना में ऑनलाइन पूर्व-पंजीकरण 20–24 जनवरी को है, और पेंशन जैसे खातों वाले लगभग 45.8 लाख लोगों को 26 जनवरी को सीधे पैसा मिलेगा। पंजीकरण अभी खुला नहीं है; एक नक़ली साइट ब्लॉक की गई। शक हो तो 165 पर फ़ोन करें। 2027 का पूरा बजट अभी पारित नहीं हुआ।",
+            "es": "Es un pago único, no una renta básica. Según el plan preliminar, el prerregistro en línea será del 20 al 24 de enero y unos 4,58 millones de personas con cuentas de prestaciones cobrarán directamente el 26. El registro aún no está abierto: se bloqueó una web falsa. En caso de duda, llamar al 165. El presupuesto de 2027 no se ha aprobado entero.",
+            "de": "Es ist eine einmalige Zahlung, kein Grundeinkommen. Nach vorläufigem Plan läuft die Online-Voranmeldung vom 20. bis 24. Januar; rund 4,58 Millionen Menschen mit Leistungskonten erhalten das Geld am 26. direkt. Die Anmeldung ist noch nicht offen, eine falsche Seite wurde gesperrt. Im Zweifel hilft die 165. Der Haushalt 2027 ist noch nicht ganz beschlossen.",
+            "ar": "هذه دفعة لمرة واحدة وليست دخلًا أساسيًا. وفق الخطة الأولية يجري التسجيل المسبق عبر الإنترنت من 20 إلى 24 يناير، ويُحوَّل المال مباشرة في 26 يناير إلى نحو 4.58 مليون شخص لديهم حسابات إعانات. لم يُفتح التسجيل بعد، وقد حُجب موقع مزيف. عند الشك اتصل بالرقم 165. ولم تُقر موازنة 2027 كاملة بعد."
+          }
+        },
+        {
+          "id": "ie-arts-who-applied",
+          "date": "2027-01-01",
+          "region": "ie",
+          "regionName": "Ireland",
+          "tag": "policy",
+          "sources": [
+            {
+              "name": "The Journal",
+              "url": "https://www.thejournal.ie/data-applicants-basic-income-for-arts-7250866-Jan2027/"
+            }
+          ],
+          "pageUrl": "https://neteru-nyukin.eltociear.workers.dev/news/#n-ie-arts-who-applied",
+          "timeline": [],
+          "essays": [
+            {
+              "id": "ireland-basic-income-arts-lottery",
+              "url": "https://neteru-nyukin.eltociear.workers.dev/essays/ireland-basic-income-arts-lottery/"
+            }
+          ],
+          "titles": {
+            "en": "Who applied for Ireland’s Basic Income for the Arts: visual artists and musicians lead",
+            "ja": "アイルランドの芸術家向けベーシックインカム、応募者は視覚芸術と音楽が多数",
+            "zh": "爱尔兰艺术家基本收入的申请者：视觉艺术和音乐最多",
+            "hi": "आयरलैंड की कलाकार बेसिक इनकम के आवेदक: दृश्य कला और संगीत सबसे आगे",
+            "es": "Quién solicitó la renta básica para artistas de Irlanda: lideran artes visuales y música",
+            "de": "Wer sich um Irlands Grundeinkommen für Künstler bewarb: bildende Kunst und Musik vorn",
+            "ar": "من تقدّم لدخل الفنانين الأساسي في أيرلندا: الفنون البصرية والموسيقى في الصدارة"
+          },
+          "summaries": {
+            "en": "Of 10,035 applications for the 2,000 places, 32% came from visual arts and 27.1% from music, The Journal reports. Women made up 50.4%, and 37.9% of applicants were in Dublin. The figures describe people who applied, not those who will receive the €325 a week.",
+            "ja": "2,000人の枠に10,035件の応募があり、視覚芸術が32%、音楽が27.1%だったとThe Journalが報じました。女性は50.4%、ダブリンの人は37.9%です。応募した人の内訳で、週325ユーロを受け取る人の内訳ではありません。",
+            "zh": "据The Journal报道，2,000个名额共收到10,035份申请，其中视觉艺术占32%，音乐占27.1%。女性占50.4%，都柏林的申请者占37.9%。这些数字描述的是申请者，不是每周领取325欧元的人。",
+            "hi": "The Journal के अनुसार 2,000 जगहों के लिए 10,035 आवेदन आए: 32% दृश्य कला से और 27.1% संगीत से। महिलाएँ 50.4% थीं, और 37.9% आवेदक डबलिन से थे। ये आँकड़े आवेदकों के हैं, हफ़्ते के €325 पाने वालों के नहीं।",
+            "es": "De las 10.035 solicitudes para 2.000 plazas, el 32 % vino de las artes visuales y el 27,1 % de la música, según The Journal. Las mujeres eran el 50,4 % y el 37,9 % estaba en Dublín. Son datos de quienes se presentaron, no de quienes cobrarán los 325 € semanales.",
+            "de": "Von 10.035 Bewerbungen auf 2.000 Plätze kamen 32 % aus der bildenden Kunst und 27,1 % aus der Musik, berichtet The Journal. Frauen stellten 50,4 %, und 37,9 % lebten in Dublin. Die Zahlen beschreiben die Bewerber, nicht die Empfänger der 325 € pro Woche.",
+            "ar": "من بين 10,035 طلبًا على 2,000 مقعد جاء 32% من الفنون البصرية و27.1% من الموسيقى، بحسب The Journal. وشكّلت النساء 50.4%، وكان 37.9% من المتقدمين في دبلن. تصف الأرقام من تقدّموا، لا من سيتلقون €325 أسبوعيًا."
+          }
+        },
+        {
+          "id": "kr-rural-january-applications",
+          "date": "2026-12-30",
+          "region": "kr",
+          "regionName": "South Korea",
+          "tag": "pilot",
+          "sources": [
+            {
+              "name": "CC Today (Goesan)",
+              "url": "https://www.cctoday.co.kr/news/articleView.html?idxno=2242885"
+            },
+            {
+              "name": "Newspim (Yeongdong)",
+              "url": "https://www.newspim.com/news/view/20261229000235"
+            },
+            {
+              "name": "Nate News (Goheung)",
+              "url": "https://m.news.nate.com/view/20261230n23344"
+            }
+          ],
+          "pageUrl": "https://neteru-nyukin.eltociear.workers.dev/news/#n-kr-rural-january-applications",
+          "timeline": [
+            {
+              "id": "korea-rural",
+              "url": "https://neteru-nyukin.eltociear.workers.dev/timeline/#tl-korea-rural"
+            }
+          ],
+          "essays": [],
+          "titles": {
+            "en": "South Korea’s new rural basic income counties open applications in January",
+            "ja": "韓国の農漁村基本所得、新しく加わる郡が1月に申請受付を開始",
+            "zh": "韩国农渔村基本收入：新加入的郡1月开始受理申请",
+            "hi": "दक्षिण कोरिया की ग्रामीण बेसिक इनकम: नई काउंटियाँ जनवरी में आवेदन लेंगी",
+            "es": "Corea del Sur: los nuevos condados de la renta básica rural abren solicitudes en enero",
+            "de": "Südkorea: Neue Landkreise des ländlichen Grundeinkommens nehmen ab Januar Anträge an",
+            "ar": "كوريا الجنوبية: المقاطعات الجديدة في الدخل الأساسي الريفي تفتح الطلبات في يناير"
+          },
+          "summaries": {
+            "en": "Nineteen counties join in 2027. Goesan takes applications from 6 January (200,000 won a month with its own top-up), Goheung from 11 January (150,000 won) and Yeongdong from 18 January (160,000 won, first paid on 26 February). The money is paid in local vouchers to residents of at least 30 days.",
+            "ja": "2027年に19郡が加わります。槐山郡は1月6日から（郡の上乗せ込みで月20万ウォン）、高興郡は11日から（15万ウォン）、永同郡は18日から（16万ウォン、初回は2月26日）申請を受け付けます。30日以上住む住民に、地域で使う商品券などで支給します。",
+            "zh": "2027年有19个郡加入。槐山郡1月6日起受理（含郡加发，每月20万韩元），高兴郡11日起（15万韩元），永同郡18日起（16万韩元，2月26日首次发放）。以当地使用的地区货币等形式发给居住满30天的居民。",
+            "hi": "2027 में 19 काउंटियाँ जुड़ती हैं। ग्वेसान 6 जनवरी से आवेदन लेगी (अपनी अतिरिक्त राशि सहित महीने के 2,00,000 वॉन), गोहुंग 11 जनवरी से (1,50,000 वॉन) और योंगदोंग 18 जनवरी से (1,60,000 वॉन, पहला भुगतान 26 फ़रवरी)। पैसा स्थानीय वाउचर में उन्हें मिलता है जो कम से कम 30 दिन से वहाँ रहते हैं।",
+            "es": "En 2027 se suman 19 condados. Goesan admite solicitudes desde el 6 de enero (200.000 wones al mes con su propio suplemento), Goheung desde el 11 (150.000) y Yeongdong desde el 18 (160.000, primer pago el 26 de febrero). Se paga en vales locales a quienes residan allí desde hace al menos 30 días.",
+            "de": "2027 kommen 19 Landkreise hinzu. Goesan nimmt Anträge ab 6. Januar an (200.000 Won im Monat mit eigenem Aufschlag), Goheung ab 11. Januar (150.000) und Yeongdong ab 18. Januar (160.000, erste Zahlung am 26. Februar). Gezahlt wird in lokalen Gutscheinen an alle, die seit mindestens 30 Tagen dort wohnen.",
+            "ar": "تنضم 19 مقاطعة في 2027. تستقبل غويسان الطلبات من 6 يناير (200,000 وون شهريًا مع زيادتها الخاصة)، وغوهونغ من 11 يناير (150,000)، ويونغدونغ من 18 يناير (160,000، والدفعة الأولى في 26 فبراير). تُدفع بقسائم محلية لمن يقيمون هناك منذ 30 يومًا على الأقل."
+          }
+        },
+        {
+          "id": "roubini-marx-ubi",
+          "date": "2026-12-28",
+          "region": "global",
+          "regionName": "Worldwide",
+          "tag": "ai",
+          "sources": [
+            {
+              "name": "The Japan Times",
+              "url": "https://www.japantimes.co.jp/commentary/2026/12/28/world/ai-karl-marx/"
+            },
+            {
+              "name": "BIEN",
+              "url": "https://basicincome.org/news/2026/12/ai-karl-marx-and-the-future-of-basic-income-even-nouriel-roubini-sees-the-need-to-redistribute-wealth/"
+            }
+          ],
+          "pageUrl": "https://neteru-nyukin.eltociear.workers.dev/news/#n-roubini-marx-ubi",
+          "timeline": [],
+          "essays": [],
+          "titles": {
+            "en": "Opinion: Nouriel Roubini says AI wealth may have to be shared, possibly with a UBI",
+            "ja": "論説：ルービニ氏「AIの富は分け合う必要」　UBIも選択肢の一つに",
+            "zh": "观点：鲁比尼称AI创造的财富可能需要分享，UBI是选项之一",
+            "hi": "राय: नूरिएल रूबिनी के अनुसार AI की दौलत बाँटनी पड़ सकती है, शायद UBI से भी",
+            "es": "Opinión: Nouriel Roubini cree que habrá que repartir la riqueza de la IA, quizá con una renta básica",
+            "de": "Meinung: Nouriel Roubini hält es für nötig, KI-Wohlstand zu teilen, eventuell per Grundeinkommen",
+            "ar": "رأي: نورييل روبيني يرى أن ثروة الذكاء الاصطناعي قد تحتاج إلى تقاسم، وربما بدخل أساسي"
+          },
+          "summaries": {
+            "en": "In a commentary, the economist argues that AI could cut labour’s share of income and leave too little demand. As BIEN sums it up, he sees two routes: progressive taxes that fund social protection, public services and possibly a UBI, or public stakes in tech firms. This is an opinion, not a policy, and he does not call for replacing capitalism.",
+            "ja": "経済学者のルービニ氏が、AIで労働者の取り分が減り、需要が足りなくなるおそれを論じました。BIENのまとめでは、対策は二つ。累進課税で社会保障や公共サービス、場合によってはUBIをまかなう道と、公的にテック企業の株を持つ道です。政策ではなく個人の意見です。",
+            "zh": "这位经济学家在评论中认为，AI可能降低劳动收入占比，导致需求不足。据BIEN概括，他提出两条路：用累进税为社会保障、公共服务乃至UBI提供资金；或由公共部门持有科技公司股份。这是个人观点，不是政策，他也没有主张取代资本主义。",
+            "hi": "एक लेख में अर्थशास्त्री का तर्क है कि AI आय में मज़दूरों का हिस्सा घटा सकता है और माँग कम पड़ सकती है। BIEN के सार के अनुसार रास्ते दो हैं: प्रगतिशील कर, जिससे सामाजिक सुरक्षा, सार्वजनिक सेवाएँ और शायद UBI चले, या टेक कंपनियों में सार्वजनिक हिस्सेदारी। यह राय है, नीति नहीं।",
+            "es": "En un artículo de opinión, el economista sostiene que la IA podría reducir la parte de los salarios en la renta y dejar poca demanda. Según resume BIEN, ve dos vías: impuestos progresivos que financien protección social, servicios públicos y quizá una renta básica, o participaciones públicas en tecnológicas. Es una opinión, no una política.",
+            "de": "In einem Kommentar argumentiert der Ökonom, KI könne den Anteil der Arbeit am Einkommen senken und zu wenig Nachfrage lassen. Laut BIEN sieht er zwei Wege: progressive Steuern für soziale Sicherung, öffentliche Dienste und womöglich ein Grundeinkommen, oder öffentliche Beteiligungen an Tech-Firmen. Das ist eine Meinung, keine Politik.",
+            "ar": "في مقال رأي يرى الاقتصادي أن الذكاء الاصطناعي قد يخفض حصة العمل من الدخل فيضعف الطلب. وبحسب ملخص BIEN يطرح طريقين: ضرائب تصاعدية تموّل الحماية الاجتماعية والخدمات العامة وربما دخلًا أساسيًا، أو حصصًا عامة في شركات التقنية. هذا رأي وليس سياسة."
+          }
+        },
+        {
+          "id": "jp-relief-official-site",
+          "date": "2026-12-24",
+          "region": "jp",
+          "regionName": "Japan",
+          "tag": "policy",
+          "sources": [
+            {
+              "name": "Cabinet Office (official site)",
+              "url": "https://futankeigen-shienkin.go.jp/"
+            },
+            {
+              "name": "Cabinet Office (FAQ)",
+              "url": "https://futankeigen-shienkin.go.jp/faq.html"
+            }
+          ],
+          "pageUrl": "https://neteru-nyukin.eltociear.workers.dev/news/#n-jp-relief-official-site",
+          "timeline": [],
+          "essays": [],
+          "titles": {
+            "en": "Japan’s official site for the Worker Burden Relief Payment explains how to receive it",
+            "ja": "就業者負担軽減支援金の公式サイト、受け取り方と電話窓口を案内",
+            "zh": "日本就业者负担减轻支援金官方网站：说明领取方法和咨询电话",
+            "hi": "जापान के वर्कर बर्डन रिलीफ़ पेमेंट की आधिकारिक साइट बताती है कि भुगतान कैसे मिलेगा",
+            "es": "La web oficial del pago de alivio para trabajadores de Japón explica cómo cobrarlo",
+            "de": "Offizielle Seite zu Japans Entlastungszahlung für Erwerbstätige erklärt den Weg zum Geld",
+            "ar": "الموقع الرسمي لدفعة تخفيف العبء عن العاملين في اليابان يشرح طريقة الحصول عليها"
+          },
+          "summaries": {
+            "en": "Payment is planned for autumn 2027 or later. No application is needed if your income is declared by 15 March and a receipt account is registered by 31 May; others apply to their municipality. Call centre: 0120-955-366. A simulator is due around mid-January. It is for workers, so it is not a basic income.",
+            "ja": "支給は2027年秋以降の予定。年末調整か申告（3月15日まで）を済ませ、5月31日までに公金受取口座を登録すれば申請はいらず、ほかの人は市区町村に申請します。電話は0120-955-366。概算の計算ツールは1月中旬の予定。働く人向けで、ベーシックインカムではありません。",
+            "zh": "预定2027年秋季以后发放。完成年末调整或在3月15日前申报，并在5月31日前登记公款领取账户的人无需申请，其他人向市区町村申请。咨询电话0120-955-366。金额模拟器预定1月中旬上线。对象是在职者，不是基本收入。",
+            "hi": "भुगतान शरद 2027 या उसके बाद की योजना है। 15 मार्च तक आय घोषित हो और 31 मई तक खाता पंजीकृत हो तो आवेदन नहीं चाहिए; बाक़ी लोग नगरपालिका में आवेदन करेंगे। कॉल सेंटर: 0120-955-366। सिम्युलेटर जनवरी के मध्य तक आना है। यह कामगारों के लिए है, बेसिक इनकम नहीं।",
+            "es": "El pago está previsto a partir del otoño de 2027. No hay que solicitarlo si los ingresos se declaran hasta el 15 de marzo y la cuenta se registra hasta el 31 de mayo; los demás lo piden en su municipio. Teléfono: 0120-955-366. Habrá un simulador hacia mediados de enero. Es para quienes trabajan, no una renta básica.",
+            "de": "Gezahlt werden soll ab Herbst 2027. Kein Antrag ist nötig, wenn das Einkommen bis 15. März erklärt und das Konto bis 31. Mai registriert ist; alle anderen wenden sich an ihre Gemeinde. Callcenter: 0120-955-366. Ein Rechner soll etwa Mitte Januar kommen. Die Zahlung gilt Erwerbstätigen und ist kein Grundeinkommen.",
+            "ar": "الصرف مقرر في خريف 2027 أو بعده. لا حاجة إلى طلب إذا صُرّح بالدخل حتى 15 مارس وسُجّل الحساب حتى 31 مايو، وغيرهم يقدّمون الطلب إلى بلديتهم. مركز الاتصال: 0120-955-366. ويُنتظر محاكٍ في منتصف يناير تقريبًا. الدفعة للعاملين وليست دخلًا أساسيًا."
+          }
+        }
+      ]
+    },
+    {
+      "weekOf": "2026-12-28",
+      "updated": "2026-12-28",
+      "items": [
+        {
+          "id": "kr-basic-society-forum-seoul",
+          "date": "2026-12-14",
+          "region": "kr",
+          "regionName": "South Korea",
+          "tag": "policy",
+          "sources": [
+            {
+              "name": "FN News",
+              "url": "https://en.fnnews.com/news/202612141839448052"
+            },
+            {
+              "name": "BIEN",
+              "url": "https://basicincome.org/news/2026/12/south-korea-is-debating-a-new-social-contract-for-the-age-of-ai/"
+            }
+          ],
+          "pageUrl": "https://neteru-nyukin.eltociear.workers.dev/news/#n-kr-basic-society-forum-seoul",
+          "timeline": [
+            {
+              "id": "korea-rural",
+              "url": "https://neteru-nyukin.eltociear.workers.dev/timeline/#tl-korea-rural"
+            }
+          ],
+          "essays": [
+            {
+              "id": "ai-unemployment-basic-income",
+              "url": "https://neteru-nyukin.eltociear.workers.dev/essays/ai-unemployment-basic-income/"
+            }
+          ],
+          "titles": {
+            "en": "Seoul forum on a “basic society” discusses rural basic income, AI dividends and basic services",
+            "ja": "ソウルで「基本社会」国際フォーラム、農漁村の基本所得やAI配当、基本サービスを議論",
+            "zh": "首尔“基本社会”国际论坛讨论农渔村基本收入、AI红利与基本服务",
+            "hi": "सियोल के “बेसिक सोसाइटी” फ़ोरम में ग्रामीण बेसिक इनकम, AI लाभांश और बुनियादी सेवाओं पर चर्चा",
+            "es": "Un foro en Seúl sobre la «sociedad básica» debate la renta básica rural, los dividendos de la IA y los servicios básicos",
+            "de": "Seouler Forum zur „Basisgesellschaft“ diskutiert ländliches Grundeinkommen, KI-Dividenden und Basisdienste",
+            "ar": "منتدى في سيول حول «المجتمع الأساسي» يناقش الدخل الأساسي الريفي وأرباح الذكاء الاصطناعي والخدمات الأساسية"
+          },
+          "summaries": {
+            "en": "The Basic Society International Forum was held in Seoul on 14 December, co-hosted by the Presidential Committee on Basic Society and two other public bodies. Speakers including Guy Standing looked at the first year of rural basic income, shared-wealth dividends from AI and universal basic services. The reports mention no new payments.",
+            "ja": "12月14日、ソウルで「基本社会」国際フォーラムが開かれ、大統領直属の基本社会委員会などが主催しました。スタンディング氏らが農漁村の基本所得の初年度やAI利益の分配を論じました。報道に新しい給付の話は出ていません。",
+            "zh": "12月14日，“基本社会”国际论坛在首尔韩国新闻中心举行。盖伊·斯坦丁等发言者探讨了农渔村基本收入的第一年、AI带来的共享财富红利和全民基本服务。委员会表示将参考讨论内容制定政策。报道中没有提到新的发放。",
+            "hi": "14 दिसंबर को सियोल के कोरिया प्रेस सेंटर में “बेसिक सोसाइटी” अंतरराष्ट्रीय फ़ोरम हुआ, जिसे राष्ट्रपति की बेसिक सोसाइटी समिति, एक सरकारी शोध परिषद और संसद अध्यक्ष की सलाहकार समिति ने मिलकर आयोजित किया। गाय स्टैंडिंग समेत वक्ताओं ने ग्रामीण बेसिक इनकम के पहले साल, AI से मिले साझा धन के लाभांश और सार्वभौमिक बुनियादी सेवाओं पर बात की। समिति इन सुझावों को नीति बनाने में इस्तेमाल करेगी। ख़बरों में नए भुगतान का ज़िक्र नहीं है।",
+            "es": "El Foro Internacional de la Sociedad Básica 2026 se celebró el 14 de diciembre en el Korea Press Center de Seúl, organizado por el Comité Presidencial de Sociedad Básica, un consejo estatal de investigación y un comité asesor de la Asamblea Nacional. Guy Standing y otros ponentes trataron el primer año de la renta básica rural, los dividendos de riqueza compartida de la IA y los servicios básicos universales. El comité dice que usará las aportaciones para su política. Las noticias no mencionan nuevos pagos.",
+            "de": "Das internationale Forum zur Basisgesellschaft 2026 fand am 14. Dezember im Korea Press Center in Seoul statt, veranstaltet vom Präsidialausschuss für die Basisgesellschaft, einem staatlichen Forschungsrat und einem Beratungsausschuss der Nationalversammlung. Guy Standing und andere sprachen über das erste Jahr des ländlichen Grundeinkommens, Dividenden aus KI-Gewinnen und universelle Basisdienste. Der Ausschuss will die Beiträge für seine Politik nutzen. Die Berichte erwähnen keine neuen Zahlungen.",
+            "ar": "عُقد المنتدى الدولي «المجتمع الأساسي» 2026 في 14 ديسمبر في مركز الصحافة الكوري بسيول، بتنظيم اللجنة الرئاسية للمجتمع الأساسي ومجلس بحوث حكومي ولجنة استشارية لرئيس البرلمان. ناقش متحدثون، منهم Guy Standing، السنة الأولى من الدخل الأساسي الريفي وأرباح الثروة المشتركة من الذكاء الاصطناعي والخدمات الأساسية الشاملة. وتقول اللجنة إنها ستستفيد من المداخلات في سياستها. ولا تذكر التقارير مدفوعات جديدة."
+          }
+        },
+        {
+          "id": "ca-food-bank-ceos-call-for-gbi",
+          "date": "2026-12-10",
+          "region": "ca",
+          "regionName": "Canada",
+          "tag": "policy",
+          "sources": [
+            {
+              "name": "Halifax Examiner",
+              "url": "https://www.halifaxexaminer.ca/morning-file/canadian-food-bank-ceos-call-for-a-guaranteed-basic-income/"
+            },
+            {
+              "name": "BIEN",
+              "url": "https://basicincome.org/news/2026/12/canadas-food-bank-leaders-are-calling-for-guaranteed-basic-income/"
+            }
+          ],
+          "pageUrl": "https://neteru-nyukin.eltociear.workers.dev/news/#n-ca-food-bank-ceos-call-for-gbi",
+          "timeline": [
+            {
+              "id": "ontario",
+              "url": "https://neteru-nyukin.eltociear.workers.dev/timeline/#tl-ontario"
+            }
+          ],
+          "essays": [],
+          "titles": {
+            "en": "Canadian food bank leaders call on governments for a guaranteed basic income",
+            "ja": "カナダのフードバンク代表ら、政府に保障所得の導入を要請",
+            "zh": "加拿大食物银行负责人呼吁政府实行保障性基本收入",
+            "hi": "कनाडा के फ़ूड बैंक प्रमुखों ने सरकारों से गारंटीशुदा बेसिक इनकम की माँग की",
+            "es": "Responsables de bancos de alimentos de Canadá piden a los gobiernos una renta básica garantizada",
+            "de": "Kanadas Food-Bank-Chefs fordern von den Regierungen ein garantiertes Grundeinkommen",
+            "ar": "قادة بنوك الطعام في كندا يطالبون الحكومات بدخل أساسي مضمون"
+          },
+          "summaries": {
+            "en": "Food bank leaders, among them Feed Nova Scotia, joined the “Put Food Banks Out Of Business” campaign, which asks all levels of government for a liveable guaranteed income floor. The Halifax Examiner reported it on 10 December. It is a campaign demand, not a government decision.",
+            "ja": "フードバンクの代表者たち（フィード・ノバスコシアなど）が、あらゆるレベルの政府に生活できる水準の保障所得を求める「フードバンクを不要に」キャンペーンに加わりました。12月10日付の報道で、政府の決定ではなく団体の要求です。",
+            "zh": "包括 Feed Nova Scotia 在内的食物银行负责人加入“让食物银行无需存在”倡议，要求各级政府设立可维持生活的保障收入底线。Halifax Examiner 于12月10日报道。倡议还希望到2030年消除严重粮食不安全。这是倡议团体的诉求，并非政府决定，并提到S-206和C-253号法案。",
+            "hi": "Feed Nova Scotia समेत फ़ूड बैंक प्रमुख “Put Food Banks Out Of Business” अभियान से जुड़े हैं, जो सरकार के हर स्तर से जीने लायक गारंटीशुदा आय का न्यूनतम स्तर माँगता है। Halifax Examiner ने 10 दिसंबर को यह ख़बर दी। अभियान 2030 तक गंभीर खाद्य असुरक्षा ख़त्म करने की भी माँग करता है। यह अभियान की माँग है, सरकारी फ़ैसला नहीं; इसमें विधेयक S-206 और C-253 का ज़िक्र है।",
+            "es": "Responsables de bancos de alimentos, entre ellos Feed Nova Scotia, se sumaron a la campaña «Put Food Banks Out Of Business», que pide a todos los niveles de gobierno un piso de ingresos garantizado suficiente para vivir. Lo publicó el Halifax Examiner el 10 de diciembre. También piden acabar con la inseguridad alimentaria grave para 2030. Es una demanda de campaña, no una decisión del gobierno; menciona los proyectos S-206 y C-253.",
+            "de": "Leiter von Tafeln und Food Banks, darunter Feed Nova Scotia, schlossen sich der Kampagne „Put Food Banks Out Of Business“ an, die von allen Regierungsebenen eine existenzsichernde Einkommensuntergrenze fordert. Der Halifax Examiner berichtete am 10. Dezember. Bis 2030 soll zudem schwere Ernährungsunsicherheit enden. Das ist eine Forderung der Kampagne, kein Regierungsbeschluss; sie verweist auf die Gesetzentwürfe S-206 und C-253.",
+            "ar": "انضم قادة بنوك الطعام، ومنهم Feed Nova Scotia، إلى حملة «Put Food Banks Out Of Business» التي تطالب كل مستويات الحكومة بحدٍّ أدنى مضمون للدخل يكفي للعيش. نشرت Halifax Examiner الخبر في 10 ديسمبر. وتطالب الحملة أيضًا بإنهاء انعدام الأمن الغذائي الشديد بحلول 2030. هذا مطلب حملة وليس قرارًا حكوميًا، وتشير إلى مشروعي القانون S-206 وC-253."
+          }
+        }
+      ]
+    },
     {
       "weekOf": "2026-12-21",
       "updated": "2026-12-27",
@@ -57,13 +364,13 @@
             "ar": "UBI4ALL تحدد 27 ديسمبر موعدًا لسحبها الحادي عشر على دخل أساسي"
           },
           "summaries": {
-            "en": "The draw was scheduled for 14:00 UTC, live on YouTube. The prize is €9,600 in cash without conditions, paid over one to five years depending on the winner’s country. Entry is free from age 16. The money comes from donations. As of 28 December we had not found a result on the official site.",
-            "ja": "抽選は日本時間の午後11時から、YouTubeで生中継の予定でした。賞金は条件のない現金9,600ユーロで、当選者の国によって1〜5年に分けて払われます。16歳以上なら無料で参加でき、お金は寄付です。12月28日の時点で、結果は公式サイトで確認できていません。",
-            "zh": "抽奖原定于协调世界时14:00在YouTube直播。奖金为9600欧元无条件现金，按中奖者所在国家分1至5年发放。年满16岁可免费参加，资金来自捐款。截至12月28日，我们在官网上还没有看到结果。",
-            "hi": "ड्रॉ 14:00 UTC पर YouTube पर लाइव होना तय था। इनाम बिना शर्त €9,600 नकद है, जो विजेता के देश के हिसाब से एक से पाँच साल में मिलता है। 16 साल से ऊपर कोई भी मुफ़्त में भाग ले सकता है; पैसा दान से आता है। 28 दिसंबर तक आधिकारिक साइट पर हमें नतीजा नहीं मिला।",
-            "es": "El sorteo estaba previsto para las 14:00 UTC, en directo por YouTube. El premio son 9.600 € en efectivo sin condiciones, pagados en uno a cinco años según el país. Se participa gratis desde los 16 años y el dinero viene de donaciones. A 28 de diciembre no habíamos encontrado el resultado en la web oficial.",
-            "de": "Die Ziehung war für 14:00 UTC angesetzt, live auf YouTube. Der Preis sind 9.600 € in bar ohne Bedingungen, je nach Land über ein bis fünf Jahre ausgezahlt. Teilnehmen kann man kostenlos ab 16, das Geld stammt aus Spenden. Bis zum 28. Dezember fanden wir auf der offiziellen Seite kein Ergebnis.",
-            "ar": "كان السحب مقررًا الساعة 14:00 بالتوقيت العالمي مباشرة على YouTube. الجائزة €9,600 نقدًا دون شروط، تُدفع على سنة إلى خمس سنوات بحسب بلد الفائز. المشاركة مجانية من عمر 16 عامًا والمال من التبرعات. وحتى 28 ديسمبر لم نجد النتيجة على الموقع الرسمي."
+            "en": "The draw was scheduled for 14:00 UTC, live on YouTube. The prize is €9,600 in cash without conditions, paid over one to five years depending on the winner’s country. Entry is free from age 16. The money comes from donations. As of 2 January the official site was collecting for the 12th raffle; we had not found the 11th result there.",
+            "ja": "抽選は日本時間の午後11時から、YouTubeで生中継の予定でした。賞金は条件のない現金9,600ユーロで、当選者の国によって1〜5年に分けて払われます。16歳以上なら無料で参加でき、お金は寄付です。1月2日の時点で公式サイトは第12回に向けて寄付を集めており、第11回の結果は確認できていません。",
+            "zh": "抽奖原定于协调世界时14:00在YouTube直播。奖金为9600欧元无条件现金，按中奖者所在国家分1至5年发放。年满16岁可免费参加，资金来自捐款。截至1月2日，官网已在为第12次抽奖募款，我们还没有看到第11次的结果。",
+            "hi": "ड्रॉ 14:00 UTC पर YouTube पर लाइव होना तय था। इनाम बिना शर्त €9,600 नकद है, जो विजेता के देश के हिसाब से एक से पाँच साल में मिलता है। 16 साल से ऊपर कोई भी मुफ़्त में भाग ले सकता है; पैसा दान से आता है। 2 जनवरी तक आधिकारिक साइट 12वें ड्रॉ के लिए दान जुटा रही थी; 11वें का नतीजा हमें वहाँ नहीं मिला।",
+            "es": "El sorteo estaba previsto para las 14:00 UTC, en directo por YouTube. El premio son 9.600 € en efectivo sin condiciones, pagados en uno a cinco años según el país. Se participa gratis desde los 16 años y el dinero viene de donaciones. A 2 de enero la web oficial ya reunía fondos para el 12.º sorteo; no habíamos encontrado en ella el resultado del 11.º.",
+            "de": "Die Ziehung war für 14:00 UTC angesetzt, live auf YouTube. Der Preis sind 9.600 € in bar ohne Bedingungen, je nach Land über ein bis fünf Jahre ausgezahlt. Teilnehmen kann man kostenlos ab 16, das Geld stammt aus Spenden. Am 2. Januar sammelte die offizielle Seite bereits für die 12. Verlosung; ein Ergebnis der 11. fanden wir dort nicht.",
+            "ar": "كان السحب مقررًا الساعة 14:00 بالتوقيت العالمي مباشرة على YouTube. الجائزة €9,600 نقدًا دون شروط، تُدفع على سنة إلى خمس سنوات بحسب بلد الفائز. المشاركة مجانية من عمر 16 عامًا والمال من التبرعات. وفي 2 يناير كان الموقع الرسمي يجمع التبرعات للسحب الثاني عشر، ولم نجد فيه نتيجة الحادي عشر."
           }
         },
         {

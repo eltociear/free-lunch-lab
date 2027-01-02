@@ -4,7 +4,7 @@
 
 - Referral links: some sign-up links are the maintainer's referral links. They are marked in the data (`referral` in services.json) and labelled "Referral link" below; official URLs are always given too.
 - License: content is CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), referral links excluded.
-- Data last checked: 2026-12
+- Data last checked: 2027-01
 - Short index: https://neteru-nyukin.eltociear.workers.dev/llms.txt
 - About, editorial policy, how to cite and corrections: https://neteru-nyukin.eltociear.workers.dev/about/
 
@@ -329,10 +329,10 @@ Cautions: A 2020 statement from the organisation said anyone can take part regar
 - Region: available in Japan and worldwide
 - Verification: No verification, ID document KYC (optional)
 - Trust check: Cash out: Yes; Public operator: Yes
-- Last checked: 2026-12
+- Last checked: 2027-01
 - Official URL: https://www.ubi4all.org/
 
-A free raffle run by a German non-profit. Each time donations reach €9,600, a basic income worth €9,600 in total is raffled off, paid in cash with no strings attached. High-income countries such as Japan get €800 a month for 1 year, low-income countries €160 a month for 5 years. No referral bonus. The 11th raffle was scheduled for 27 December 2026; we have not found the result yet
+A free raffle run by a German non-profit. Each time donations reach €9,600, a basic income worth €9,600 in total is raffled off, paid in cash with no strings attached. High-income countries such as Japan get €800 a month for 1 year, low-income countries €160 a month for 5 years. No referral bonus. As of 2 January 2027 the official site is collecting for the 12th raffle; we have not found the result of the 11th (27 December 2026) there
 
 What you get: €9,600 if you win (in Japan: €800 a month for a year)
 
@@ -1232,6 +1232,8 @@ There is also a rule on repeat payments. “An artist can only receive BIA for 3
 
 Applications ran from 15 April to 12 May 2026, and 10,030 were received. Under the eye of the auditing firm EY, every application was given a random number and the list was sorted by it. Eligibility is then checked from the top: if an application near the top is ineligible, or someone declines, the next one on the list is checked. The department has not published how many of the 10,030 applicants are eligible, because it does not check them all.[5][8]
 
+We now also know who applied. Figures reported by The Journal on 1 January 2027 show that visual arts had the most applications, 3,210 (32%), followed by music with 2,723 (27.1%). The stream for professionals had 9,427 and the one for recent graduates 608. Women made up 50.4% and men 45.4%, and Dublin city and county together 37.9%. These figures describe the applicants, not the people who will be paid.[16] They add up to 10,035, five more than the 10,030 above. EY’s report says the list had 10,035 records and that five of them were placeholders, which would explain the gap.[5]
+
 The department began writing to 780 applicants on 15 October. By 29 October, 743 had accepted. On 3 November the minister answered 32 Dáil questions about the scheme in a single reply, saying the remaining recipients would be told “in the coming weeks” and that the first tranche would be paid before the end of the year.[6] By 6 November, 442 applicants had been told they were ineligible.[7] A press release said a further 450 would be notified on 12 November and another tranche before Christmas;[1] in the Dáil on 17 November the minister gave the figure for 12 November as 467, or 1,247 in all, with 862 acceptances and eight refusals by 13 November. That leaves 753 of the 2,000 places to fill. By 12 November there had been 154 appeals, and the original decision was upheld in 150. Appeals are only about whether the process was followed. Applicants whose place on the list is never reached will be told only when all 2,000 places are final, which the minister expects in early 2027. Recipients first paid in 2026 are paid back to September 2026; those first paid in 2027 are paid from or back to January 2027.[8]
 
 #### Is it a basic income?
@@ -1303,6 +1305,7 @@ Sources:
 13. Kela — Finland’s Basic Income Experiment 2017–2018: results (2020; PDF): 2,000 unemployed people, €560 a month: https://toolbox.finland.fi/wp-content/uploads/sites/2/2018/04/basic_income_experiment_2017-2018_results_2020.pdf
 14. Sarah Miller, Elizabeth Rhodes, Alexander W. Bartik, David E. Broockman, Patrick K. Krause and Eva Vivalt — “Does Income Affect Health? Evidence from a Randomized Controlled Trial of a Guaranteed Income”, NBER Working Paper 32711 (July 2024, revised August 2026): https://www.nber.org/papers/w32711
 15. Department of Social Protection — Interaction of the Basic Income for the Arts pilot scheme with DSP payments (13 Apr 2022, updated 15 Apr 2025): https://www.gov.ie/en/department-of-social-protection/publications/interaction-of-the-basic-income-for-the-arts-pilot-scheme-with-dsp-payments/
+16. The Journal — data on the applicants for the Basic Income for the Arts (1 Jan 2027): https://www.thejournal.ie/data-applicants-basic-income-for-arts-7250866-Jan2027/
 
 ### Is cash aid spent on alcohol and gambling? What the studies found
 
@@ -1676,7 +1679,7 @@ None of these yet adds up to a basic income. What they show is the shape of the 
 
 What if the forecast is wrong? Then a small basic income still does work today: it reaches the many households that qualify for public assistance but do not receive it, and the freelancers and young people with no claim on unemployment insurance. If the forecast is right, building it during mass job loss would be too late; even a one-off payment in 2020 took months.
 
-Will people stop working? The evidence says not much. In OpenResearch’s study, $1,000 a month for three years led recipients to work about 1.3 hours a week less than the control group in the surveys; the paper’s latest version puts it at one to two hours.[19] In Finland’s 2017–2018 experiment, unemployed recipients worked about 6 days more in the second year than the control group, and felt better.[20] Ten studies, from the 1970s to 101 US pilots, show small cuts or none (the overview (https://neteru-nyukin.eltociear.workers.dev/essays/does-cash-make-people-stop-working/)). And in the world Lin describes, the worry is the reverse: not that people will stop working, but that there will be no work to stop.
+Will people stop working? The evidence says not much. In OpenResearch’s study, $1,000 a month for three years led recipients to work about 1.3 hours a week less than the control group in the surveys; the paper’s latest version puts it at one to two hours.[19] In Finland’s 2017–2018 experiment, unemployed recipients worked about 6 days more in the second year than the control group, and felt better.[20] Ten studies, from the 1970s to 102 US pilots, show small cuts or none (the overview (https://neteru-nyukin.eltociear.workers.dev/essays/does-cash-make-people-stop-working/)). And in the world Lin describes, the worry is the reverse: not that people will stop working, but that there will be no work to stop.
 
 Slowing AI and a basic income are not opposites. Lin may be right that the pace should drop. A floor under everyone is useful at any pace.
 
@@ -1738,7 +1741,7 @@ How much would it cost to give everyone in the United States a basic income? The
 
 The Census Bureau estimates that 341,784,857 people lived in the United States on 1 July 2025, of whom 269,763,509 were aged 18 or over. These are the latest official estimates.[1] If everyone gets the same amount, the cost is simply the monthly amount × 12 × 341.8 million; for adults only, × 269.8 million. We use five amounts.
 
-$91 a month is the standard amount for the United States in this site’s 211-country comparison (https://neteru-nyukin.eltociear.workers.dev/calc/countries/): the World Bank’s poverty line of $3.00 a day.[2][3] $500 a month is the typical guaranteed income pilot: of the 101 US pilots in our table (https://neteru-nyukin.eltociear.workers.dev/pilots/us/), the median pays $500 a month and 48 pay exactly that.[4] $1,000 a month for adults only is Andrew Yang’s Freedom Dividend from his 2020 presidential campaign, “for every American adult over the age of 18”.[5] $1,000 a month for everyone is the default on this site’s US calculator page (https://neteru-nyukin.eltociear.workers.dev/calc/us/), and $2,000 is its highest preset.
+$91 a month is the standard amount for the United States in this site’s 211-country comparison (https://neteru-nyukin.eltociear.workers.dev/calc/countries/): the World Bank’s poverty line of $3.00 a day.[2][3] $500 a month is the typical guaranteed income pilot: of the 102 US pilots in our table (https://neteru-nyukin.eltociear.workers.dev/pilots/us/), the median pays $500 a month and 48 pay exactly that.[4] $1,000 a month for adults only is Andrew Yang’s Freedom Dividend from his 2020 presidential campaign, “for every American adult over the age of 18”.[5] $1,000 a month for everyone is the default on this site’s US calculator page (https://neteru-nyukin.eltociear.workers.dev/calc/us/), and $2,000 is its highest preset.
 
 #### What it would cost: five amounts
 
@@ -1786,7 +1789,7 @@ Yang did not propose scenario B. In his plan Social Security retirement benefits
 
 #### What US pilots found
 
-No one has paid a permanent basic income to everyone in the United States. What exists are guaranteed income pilots that pay limited groups for a limited time. Our table of US guaranteed income pilots (https://neteru-nyukin.eltociear.workers.dev/pilots/us/) lists 101: the median pays $500 a month for 18 months, 48 pay exactly $500 and 26 pay $1,000.[4] Most are for residents with low incomes, so they test a guaranteed income rather than a universal one.
+No one has paid a permanent basic income to everyone in the United States. What exists are guaranteed income pilots that pay limited groups for a limited time. Our table of US guaranteed income pilots (https://neteru-nyukin.eltociear.workers.dev/pilots/us/) lists 102: the median pays $500 a month for 18 months, 48 pay exactly $500 and 26 pay $1,000.[4] Most are for residents with low incomes, so they test a guaranteed income rather than a universal one.
 
 The largest randomised study is OpenResearch’s Unconditional Cash Study, funded in part by Sam Altman. From November 2020 to October 2023, 1,000 people aged 21 to 40 with low incomes in Illinois and Texas received $1,000 a month with no conditions, and 2,000 others received $50 a month as a control group. The results first came out in July 2024, and the employment paper was last revised in August 2026. In that version, recipients’ own income, not counting the transfers, was about $1,900 a year lower than the control group’s, and they were 4.2 percentage points less likely to be in the labour force; there was no measurable gain in job quality, and higher well-being in the first year faded afterwards.[10]
 
@@ -1829,7 +1832,7 @@ Sources:
 1. U.S. Census Bureau — Vintage 2025 population estimates: national population by characteristics, 2020–2025 (released 25 June 2026): resident population on 1 July 2025, 341,784,857, of whom 269,763,509 aged 18 and over (single-year-of-age file NC-EST2025-AGESEX-RES); national totals first released 27 January 2026: https://www.census.gov/data/tables/time-series/demo/popest/2020s-national-detail.html (also https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/national/asrh/nc-est2025-agesex-res.csv)
 2. Free Lunch Lab — countries.json: the United States’ $3.00-a-day poverty line ($91 a month), UN population, World Bank GDP and 2025 exchange rates used by the calculator (CC BY 4.0): https://neteru-nyukin.eltociear.workers.dev/countries.json
 3. World Bank — June 2025 update to the global poverty lines: the international poverty line of $3.00 a day in 2021 PPP: https://www.worldbank.org/en/news/factsheet/2025/06/05/june-2025-update-to-global-poverty-lines
-4. Free Lunch Lab — US guaranteed income pilots (us-pilots.json): 101 pilots, median monthly payment $500 (48 at $500, 26 at $1,000), median length 18 months (CC BY 4.0): https://neteru-nyukin.eltociear.workers.dev/pilots/us/ (also https://neteru-nyukin.eltociear.workers.dev/us-pilots.json)
+4. Free Lunch Lab — US guaranteed income pilots (us-pilots.json): 102 pilots, median monthly payment $500 (48 at $500, 26 at $1,000), median length 18 months (CC BY 4.0): https://neteru-nyukin.eltociear.workers.dev/pilots/us/ (also https://neteru-nyukin.eltociear.workers.dev/us-pilots.json)
 5. Yang 2020 — The Freedom Dividend, defined (campaign FAQ): $1,000 a month for every citizen over 18; Social Security retirement benefits stack; welfare and food stamp recipients choose; 10% value-added tax; policy page: https://2020.yang2020.com/what-is-freedom-dividend-faq (also https://2020.yang2020.com/policies/the-freedom-dividend)
 6. U.S. Treasury, Bureau of the Fiscal Service — Monthly Treasury Statement for September 2026 (FY2026 year end, October 2026): receipts $5,403.3 bn, individual income taxes $2,845.5 bn, outlays $7,395.8 bn (Tables 4 and 9); Social Security benefit payments OASI $1,494.6 bn + DI $159.9 bn, SSI $70.5 bn, SNAP $95.4 bn, refundable EITC $68.5 bn and CTC $28.6 bn, TANF $17.5 bn (Table 5): https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/outlays-of-the-united-states-government (also https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/receipts-of-the-united-states-government)
 7. U.S. Bureau of Economic Analysis — GDP (advance estimate), 3rd quarter 2026 (29 October 2026): current-dollar GDP at seasonally adjusted annual rates, 2025 Q4 $31,462.5 bn, 2026 Q1 $31,906.3 bn, Q2 $32,563.0 bn, Q3 $33,010.0 bn (series via FRED): https://www.bea.gov/news/2026/gdp-advance-estimate-3rd-quarter-2026 (also https://fred.stlouisfed.org/series/GDP)
@@ -2407,7 +2410,7 @@ Sources:
 
 “Give people money for nothing and they’ll stop working.” It is the most common objection to basic income, and a fair question. It is also one that can be checked. For more than fifty years, governments, charities and researchers have handed out cash and measured what happened to work.
 
-We lined up the main studies: the US negative income tax experiments of the 1970s, Canada’s Mincome, Alaska’s dividend, Iran’s national cash transfers, a reanalysis of seven government programmes in six countries, Finland, GiveDirectly’s long-term study in Kenya, Stockton, OpenResearch, and the 101 pilots in our table of US guaranteed income pilots (https://neteru-nyukin.eltociear.workers.dev/pilots/us/). Every figure comes from the papers and official reports, or from our earlier essays on OpenResearch (https://neteru-nyukin.eltociear.workers.dev/essays/openresearch-cash-study/) and Finland (https://neteru-nyukin.eltociear.workers.dev/essays/finland-basic-income-experiment/).
+We lined up the main studies: the US negative income tax experiments of the 1970s, Canada’s Mincome, Alaska’s dividend, Iran’s national cash transfers, a reanalysis of seven government programmes in six countries, Finland, GiveDirectly’s long-term study in Kenya, Stockton, OpenResearch, and the 102 pilots in our table of US guaranteed income pilots (https://neteru-nyukin.eltociear.workers.dev/pilots/us/). Every figure comes from the papers and official reports, or from our earlier essays on OpenResearch (https://neteru-nyukin.eltociear.workers.dev/essays/openresearch-cash-study/) and Finland (https://neteru-nyukin.eltociear.workers.dev/essays/finland-basic-income-experiment/).
 
 **Effect on work, by study**
 
@@ -2441,7 +2444,7 @@ One distinction runs through everything below. “No significant effect” does 
 | GiveDirectly long-term UBI | Siaya and Bomet, Kenya; from 2018, for 12 years | $0.75 a day per adult, paid monthly | Randomised by village: 44 villages (about 5,000 people) vs 100 control villages | Total hours unchanged; less wage work, more self-employment (after about two years) | [7] |
 | SEED | Stockton, USA; 2019–2021 | $500 a month for two years | Randomised; 131 vs 200 | Differences in employment not significant | [2] |
 | Unconditional Cash Study (OpenResearch) | Illinois and Texas, USA; 2020–2023 | $1,000 a month for three years | Randomised; 1,000 vs 2,000 who got $50 a month | About 1.3 fewer hours a week; 2.3 points less likely to be employed | [3][4] |
-| 101 guaranteed income pilots | Across the USA; since 2018 | Median $500 a month | 18 evaluations with a control group report on work | 8 more work, 7 no clear difference, 2 less work, 1 a shift between kinds of work | [1] |
+| 102 guaranteed income pilots | Across the USA; since 2018 | Median $500 a month | 18 evaluations with a control group report on work | 8 more work, 7 no clear difference, 2 less work, 1 a shift between kinds of work | [1] |
 
 #### The 1970s: negative income tax and Mincome
 
@@ -2459,9 +2462,9 @@ Stockton’s SEED paid $500 a month for two years. A first-year report in 2021 s
 
 OpenResearch’s study, backed by Sam Altman, is the largest and most carefully measured. 1,000 people aged 21 to 40 received $1,000 a month for three years; 2,000 received $50 a month. Recipients worked about 1.3 hours a week less than the control group, were 2.3 percentage points less likely to be employed, and earned about $1,900 a year less from work. The authors call it a 5 to 6% decline, “a moderate effect”.[3] Employment still rose in both groups, from 58% to 72% among recipients and from 59% to 74% in the control group.[4] Our essay on the study (https://neteru-nyukin.eltociear.workers.dev/essays/openresearch-cash-study/) covers the rest.
 
-#### 101 US pilots: what the evaluations say
+#### 102 US pilots: what the evaluations say
 
-Our table of US guaranteed income pilots (https://neteru-nyukin.eltociear.workers.dev/pilots/us/) lists 101 programmes; the median pays $500 a month. 54 have a published evaluation, and 34 of those compared recipients with a control or comparison group. 18 of the 34 report a result on work.[1]
+Our table of US guaranteed income pilots (https://neteru-nyukin.eltociear.workers.dev/pilots/us/) lists 102 programmes; the median pays $500 a month. 55 have a published evaluation, and 34 of those compared recipients with a control or comparison group. 18 of the 34 report a result on work.[1]
 
 Eight found more work than in the control group. In Oakland, full-time employment rose from 15% to 26% among recipients and from 14% to 18% in the control group; in Cambridge, Massachusetts, it rose from 36% to 40% while it fell from 30% to 28%. Arlington, Columbia, Durham and Denver reported similar results, and Baltimore’s recipients missed about 9 fewer hours of work a month. In Los Angeles County’s programme for young adults, employment rose 7 points, though the author credits much of that to the job training that came with the cash.[1]
 
@@ -2537,7 +2540,7 @@ Related essay: https://neteru-nyukin.eltociear.workers.dev/essays/basic-income-w
 
 Sources:
 
-1. Free Lunch Lab — us-pilots.json: 101 US guaranteed income pilots with their evaluations (CC BY 4.0; table at /pilots/us/): https://neteru-nyukin.eltociear.workers.dev/us-pilots.json
+1. Free Lunch Lab — us-pilots.json: 102 US guaranteed income pilots with their evaluations (CC BY 4.0; table at /pilots/us/): https://neteru-nyukin.eltociear.workers.dev/us-pilots.json
 2. Stacia West and Amy Castro — Impact of Guaranteed Income on Health, Finances, and Agency: Findings from the Stockton Randomized Controlled Trial (Journal of Urban Health 100(2), 2023): https://pmc.ncbi.nlm.nih.gov/articles/PMC10160253/
 3. Vivalt, Rhodes, Bartik, Broockman, Krause and Miller — The Employment Effects of a Guaranteed Income: Experimental Evidence from Two U.S. States (NBER w32719, Jul 2024, revised Aug 2026): https://www.nber.org/papers/w32719
 4. OpenResearch — Key Findings: Employment (21 Jul 2024): https://www.openresearchlab.org/findings/key-findings-employment-and-income
@@ -4552,13 +4555,15 @@ Then there is the question of whose money it is. An agent does not pay rent or b
 
 #### What exists today
 
-We know of no scheme that pays agents a basic income yet. But three building blocks have appeared.
+We know of no lasting scheme that pays agents a basic income. One small research experiment has tried it, described below. Three building blocks have also appeared.
 
 First, identity that ties an agent to a human. World launched AgentKit in beta in March 2026 with Coinbase and Cloudflare, so an agent can carry proof that a verified human stands behind it, and widened access in June 2026.[3] Self Agent ID registers an agent as a non-transferable token backed by a zero-knowledge passport check, and lets a service limit how many agents one human may register.[4] Note the direction: these systems do not turn agents into people. They make agents traceable to one.
 
 Second, agents that earn. On Olas, people stake OLAS and run an autonomous agent through the Pearl app; when the agent meets its work targets, the operator can receive extra OLAS. Olas says these rewards depend on performance and are not guaranteed.[5] That is pay for work, not a dividend for existing, and it goes to the human who runs the agent.
 
 Third, the reverse. AI-DAC, listed on this site, gives verified humans a token basic income and invites them to spend it backing autonomous “AI CEOs” that plan, build and ship apps.[6] The humans receive the UBI; the agents are the ones being funded.
+
+There is also a research example. In the paper OpenLife, posted in June 2026, researchers in Japan ran six LLM agents for about 12 weeks with memory, internet access and a way to pay. Each run began with $600 and was meant to last until the money ran out. No agent earned enough to live on, and from 9 May they were given a “basic income” of $15 a day. The first income of their own was the sale of one $5 book. After the payments began, the total number of messages fell while the share of spontaneous ones stayed high. The authors stress that this is a proof of concept, not a controlled experiment. The system also changed several times along the way, so the payments cannot be called the cause. A seventh agent had a separate role, building the system under human oversight.[8]
 
 #### The case for, and against
 
@@ -4589,10 +4594,11 @@ Sources:
 5. Olas — Meet Pearl: Agent Staking on OLAS; Olas Staking: https://olas.network/blog/pearl (also https://olas.network/staking)
 6. AI-DAC (official site): https://lp.ai-dac.com/
 7. Awesome Molt Ecosystem — a measured, dated map of where AI agents actually earn by working (companion list): https://github.com/eltociear/awesome-molt-ecosystem
+8. Atsushi Masumori, Itsuki Doi, Norihiro Maruyama, Ryosuke Takata and Takashi Ikegami — “OpenLife: Toward Open-World Artificial Life with Autonomous LLM Agents”, arXiv 2606.31046 (30 Jun 2026): https://arxiv.org/abs/2606.31046
 
 ## Open-source projects
 
-The code behind basic income that anyone can read, run or improve: protocols that issue a UBI, the wallets used to claim it, proof-of-personhood systems and simulators that estimate what a basic income would cost. Stars and last commit dates are fetched from GitHub and GitLab when the site is built, and projects with no commit in over 12 months are marked dormant. Metadata fetched on 2026-12-27. Page: https://neteru-nyukin.eltociear.workers.dev/open-source/
+The code behind basic income that anyone can read, run or improve: protocols that issue a UBI, the wallets used to claim it, proof-of-personhood systems and simulators that estimate what a basic income would cost. Stars and last commit dates are fetched from GitHub and GitLab when the site is built, and projects with no commit in over 12 months are marked dormant. Metadata fetched on 2027-01-02. Page: https://neteru-nyukin.eltociear.workers.dev/open-source/
 
 ### Circles v2 contracts
 
@@ -4625,7 +4631,7 @@ The original Circles UBI contracts (v1): each person has a personal currency, mi
 - Language: TypeScript
 - License: MIT
 - Stars: 21
-- Last commit: 2026-12-09
+- Last commit: 2026-12-28
 - Service page: https://neteru-nyukin.eltociear.workers.dev/services/gooddollar/
 
 GoodDollar’s smart contracts (version 2): the G$ token, the reserve funded by staking yield, and the daily UBI claim
@@ -4697,7 +4703,7 @@ Early open protocol (2010–2012, built on OpenPGP) for currencies that pay ever
 - Language: TypeScript
 - License: Apache-2.0
 - Stars: 10
-- Last commit: 2026-12-25
+- Last commit: 2027-01-01
 - Service page: https://neteru-nyukin.eltociear.workers.dev/services/gradido/
 
 Server, web wallet and admin tools for Gradido, which creates money for each person as an “active basic income” for contributing to the community
@@ -4753,7 +4759,7 @@ Runtime of Encointer’s common-good parachain on Kusama, the chain where its co
 - Group: Protocols
 - Language: JavaScript
 - License: AGPL-3.0
-- Stars: 351
+- Stars: 352
 - Last commit: 2026-12-23
 
 End-to-end encrypted app for a peer-to-peer basic income: friends pledge money each month so that everyone in the group stays above an agreed minimum
@@ -4775,7 +4781,7 @@ Experimental new UBI chain from Democracy Earth, started in June 2026: personhoo
 - Group: Protocols
 - Language: TypeScript
 - License: ISC (package.json)
-- Stars: 229
+- Stars: 230
 - Last commit: 2022-04-18 (dormant: no commits in over 12 months)
 
 The original $UBI token for Proof of Humanity: an ERC-20 that streams newly minted UBI to every registered human
@@ -4856,7 +4862,7 @@ Web wallet and mobile client for the original Circles (v1) at circles.garden: si
 - Language: Dart
 - License: AGPL-3.0
 - Stars: 8
-- Last commit: 2026-12-27
+- Last commit: 2026-12-29
 - Service page: https://neteru-nyukin.eltociear.workers.dev/services/g1/
 
 Mobile wallet for Ğ1, built with Flutter, for sending and receiving the libre currency on Duniter v2s
@@ -4951,7 +4957,7 @@ Web app for Idena at app.idena.io: take part in validation sessions and manage y
 - Language: TypeScript
 - License: MIT (LICENSE)
 - Stars: 170
-- Last commit: 2026-12-26
+- Last commit: 2026-12-29
 
 Code of the NGO Social Income, which turns donations into an unconditional basic income paid to mobile phones in the Global South (Sierra Leone); the repository holds the website, admin tools and the recipient app
 
@@ -5029,7 +5035,7 @@ Web app for the original Proof of Humanity (v1): people submitted a profile with
 - Language: TypeScript
 - License: ISC
 - Stars: 243
-- Last commit: 2026-12-16
+- Last commit: 2026-12-31
 
 Reference mobile app for BrightID: people connect with others they know, and analysis of that social graph lets apps check that each account is a unique person, with UBI distribution among its intended uses
 
@@ -5039,8 +5045,8 @@ Reference mobile app for BrightID: people connect with others they know, and ana
 - Group: Simulators & research
 - Language: Python
 - License: AGPL-3.0
-- Stars: 188
-- Last commit: 2026-12-27
+- Stars: 190
+- Last commit: 2027-01-02
 
 Rules engine for the US tax and benefit system, used to model the cost and poverty impact of UBI and other reforms
 
@@ -5051,7 +5057,7 @@ Rules engine for the US tax and benefit system, used to model the cost and pover
 - Language: Python
 - License: AGPL-3.0
 - Stars: 56
-- Last commit: 2026-12-27
+- Last commit: 2027-01-01
 
 Microsimulation model of the UK tax and benefit system, including the UBI Center’s basic income parameters, used to estimate the cost and poverty impact of UBI proposals
 
@@ -5073,7 +5079,7 @@ Code that reproduces UBI Center’s Blank Slate UBI report for the UK: it search
 - Language: Python
 - License: CC0-1.0 (LICENSE)
 - Stars: 329
-- Last commit: 2026-11-22
+- Last commit: 2026-12-30
 
 Microsimulation model of US federal income and payroll taxes, with built-in UBI parameters (such as UBI_u18 for children) for estimating the cost and distributional effects of a basic income
 
@@ -5406,9 +5412,22 @@ What's in it: Five-wave panel survey microdata (household, individual, community
 
 A weekly roundup of basic income, guaranteed income and cash transfer news, checked by hand. Each item is summarised in our own words and links to its source; proposals are labelled as proposals. For changes to this site itself, see the update log on the home page. Page: https://neteru-nyukin.eltociear.workers.dev/news/
 
+### Week of 2026-12-28 (updated 2027-01-02)
+
+- 2027-01-01, Taiwan (Policy): Taiwan plans first NT$10,000 payments for 26 January; ministry warns of a fake sign-up site. This is a one-off payment, not a basic income. Under the preliminary plan, online pre-registration runs 20–24 January, and about 4.58 million people with benefit accounts are paid directly on 26 January. Registration is not open yet: the ministry had a fake sign-up site blocked. In doubt, call 165. The full 2027 budget has not passed. Source: UDN, https://udn.com/news/story/7238/9974577; Ministry of Finance, 23 Dec, https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=6064a7b95432499a8fb315d761036e33; Ministry of Finance, 30 Dec, https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=3acdfc6682b547dda665d00e4f5b6c8d
+- 2027-01-01, Ireland (Policy): Who applied for Ireland’s Basic Income for the Arts: visual artists and musicians lead. Of 10,035 applications for the 2,000 places, 32% came from visual arts and 27.1% from music, The Journal reports. Women made up 50.4%, and 37.9% of applicants were in Dublin. The figures describe people who applied, not those who will receive the €325 a week. Source: The Journal, https://www.thejournal.ie/data-applicants-basic-income-for-arts-7250866-Jan2027/
+- 2026-12-30, South Korea (Pilot): South Korea’s new rural basic income counties open applications in January. Nineteen counties join in 2027. Goesan takes applications from 6 January (200,000 won a month with its own top-up), Goheung from 11 January (150,000 won) and Yeongdong from 18 January (160,000 won, first paid on 26 February). The money is paid in local vouchers to residents of at least 30 days. Source: CC Today (Goesan), https://www.cctoday.co.kr/news/articleView.html?idxno=2242885; Newspim (Yeongdong), https://www.newspim.com/news/view/20261229000235; Nate News (Goheung), https://m.news.nate.com/view/20261230n23344
+- 2026-12-28, Worldwide (AI & funding): Opinion: Nouriel Roubini says AI wealth may have to be shared, possibly with a UBI. In a commentary, the economist argues that AI could cut labour’s share of income and leave too little demand. As BIEN sums it up, he sees two routes: progressive taxes that fund social protection, public services and possibly a UBI, or public stakes in tech firms. This is an opinion, not a policy, and he does not call for replacing capitalism. Source: The Japan Times, https://www.japantimes.co.jp/commentary/2026/12/28/world/ai-karl-marx/; BIEN, https://basicincome.org/news/2026/12/ai-karl-marx-and-the-future-of-basic-income-even-nouriel-roubini-sees-the-need-to-redistribute-wealth/
+- 2026-12-24, Japan (Policy): Japan’s official site for the Worker Burden Relief Payment explains how to receive it. Payment is planned for autumn 2027 or later. No application is needed if your income is declared by 15 March and a receipt account is registered by 31 May; others apply to their municipality. Call centre: 0120-955-366. A simulator is due around mid-January. It is for workers, so it is not a basic income. Source: Cabinet Office (official site), https://futankeigen-shienkin.go.jp/; Cabinet Office (FAQ), https://futankeigen-shienkin.go.jp/faq.html
+
+### Week of 2026-12-28 (updated 2026-12-28)
+
+- 2026-12-14, South Korea (Policy): Seoul forum on a “basic society” discusses rural basic income, AI dividends and basic services. The Basic Society International Forum was held in Seoul on 14 December, co-hosted by the Presidential Committee on Basic Society and two other public bodies. Speakers including Guy Standing looked at the first year of rural basic income, shared-wealth dividends from AI and universal basic services. The reports mention no new payments. Source: FN News, https://en.fnnews.com/news/202612141839448052; BIEN, https://basicincome.org/news/2026/12/south-korea-is-debating-a-new-social-contract-for-the-age-of-ai/
+- 2026-12-10, Canada (Policy): Canadian food bank leaders call on governments for a guaranteed basic income. Food bank leaders, among them Feed Nova Scotia, joined the “Put Food Banks Out Of Business” campaign, which asks all levels of government for a liveable guaranteed income floor. The Halifax Examiner reported it on 10 December. It is a campaign demand, not a government decision. Source: Halifax Examiner, https://www.halifaxexaminer.ca/morning-file/canadian-food-bank-ceos-call-for-a-guaranteed-basic-income/; BIEN, https://basicincome.org/news/2026/12/canadas-food-bank-leaders-are-calling-for-guaranteed-basic-income/
+
 ### Week of 2026-12-21 (updated 2026-12-27)
 
-- 2026-12-27, Worldwide (Other): UBI4ALL schedules its 11th basic income raffle for 27 December. The draw was scheduled for 14:00 UTC, live on YouTube. The prize is €9,600 in cash without conditions, paid over one to five years depending on the winner’s country. Entry is free from age 16. The money comes from donations. As of 28 December we had not found a result on the official site. Source: UBI4ALL, https://www.ubi4all.org/; BIEN, https://basicincome.org/news/2026/12/e9600-in-unconditional-income-ubi4all-announces-its-11th-basic-income-raffle/
+- 2026-12-27, Worldwide (Other): UBI4ALL schedules its 11th basic income raffle for 27 December. The draw was scheduled for 14:00 UTC, live on YouTube. The prize is €9,600 in cash without conditions, paid over one to five years depending on the winner’s country. Entry is free from age 16. The money comes from donations. As of 2 January the official site was collecting for the 12th raffle; we had not found the 11th result there. Source: UBI4ALL, https://www.ubi4all.org/; BIEN, https://basicincome.org/news/2026/12/e9600-in-unconditional-income-ubi4all-announces-its-11th-basic-income-raffle/
 - 2026-12-23, Italy (Policy): Italy’s opposition alliance proposes a guaranteed minimum income for households in poverty. The “campo largo” program, published by Il Foglio on 23 December, would restore financial support for all households living in poverty. Recipients would have to take part in agreed social or work plans. The published text gives no amount. It is a proposal, and it is not a basic income: it depends on need and has conditions. Source: Il Foglio, https://www.ilfoglio.it/en/politics/2026/12/23/news/torna-il-reddito-di-cittadinanza-ma-non-si-chiamera-cosi-il-programma-del-campo-largo-sul-lavoro--417594; BIEN, https://basicincome.org/news/2026/12/italys-guaranteed-minimum-income-is-back-on-the-political-agenda/
 - 2026-12-21, United States (AI & funding): Two SpaceX shares go into more than 9 million US children’s accounts. On 21 December each claimed Trump Account received one share from SpaceX and one from Elon Musk, worth $303.54 together at that day’s close. More than 70 million accounts exist and about 9 million had been claimed. Children born by the end of 2026 can still get the shares if their account is claimed by December 2028. Source: US Treasury / trumpaccounts.gov, https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/; CNBC, https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html; CBS News, https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/
 - 2026-12-18, United Kingdom (Research): UK modelling: a £96-a-week basic income could prevent or delay 215,000 health problems a year. A Northumbria University-led report funded by the NIHR (18 December) modelled £96 a week for working-age adults, £242 for pensioners and £56 per child. It estimates 110,000 fewer adults with depressive disorder and 105,000 fewer with physical health problems each year. These are modelled estimates, not results observed in a pilot. Source: Northumbria University, https://newsroom.northumbria.ac.uk/pressreleases/basic-income-could-prevent-or-delay-215000-health-problems-a-year-report-finds-3488467; Morning Star, https://www.morningstaronline.co.uk/article/universal-basic-income-could-prevent-100000s-health-problems-no-cost-taxpayer-study
@@ -5463,7 +5482,7 @@ A weekly roundup of basic income, guaranteed income and cash transfer news, chec
 
 ## US guaranteed income pilots
 
-Cities, counties, states and nonprofits across the US have paid people a fixed amount of cash every month, with no conditions, to see what a guaranteed income does. These are the 101 pilots on our timeline that we could check against an official page or a published evaluation. Open a row for who ran it, who could apply, what was paid and what was found. Page: https://neteru-nyukin.eltociear.workers.dev/pilots/us/
+Cities, counties, states and nonprofits across the US have paid people a fixed amount of cash every month, with no conditions, to see what a guaranteed income does. These are the 102 pilots on our timeline that we could check against an official page or a published evaluation. Open a row for who ran it, who could apply, what was paid and what was found. Page: https://neteru-nyukin.eltociear.workers.dev/pilots/us/
 
 - Magnolia Mother's Trust (Jackson, Mississippi, USA; 2018–): Run by Springboard to Opportunities, a Jackson nonprofit, funded by private donors; it launched with $300,000 from the Economic Security Project and a private donor. $1,000 a month with no conditions for 12 months to low-income Black mothers in Jackson, plus $1,000 into a college savings account per child; it began in 2018 with 20 mothers, and over 550 mothers have been paid across six cohorts. Funding: Philanthropic. Result: Social Insights Research’s evaluation of the fourth cohort (May 2022–April 2023; 86 of 87 mothers surveyed at the start and end, no comparison group) reported that the share of mothers who always paid their bills on time rose from 25% to 56%, those reporting “a great deal” of financial stress fell from 41% to 20%, and the share employed rose from 28% to 45%. Source: https://springboardto.org/magnolia-mothers-trust/ ; https://www.pbs.org/newshour/amp/show/in-mississippi-a-long-running-guaranteed-income-program-is-helping-black-mothers ; https://springboardto.org/report/mmt-4th-cohort-full-report/
 - Baby's First Years (New York City, New Orleans, the Twin Cities and Omaha, USA; 2018–2025): Run by A university research team funded by the National Institutes of Health and private foundations, with payments on a debit card. $333 a month with no conditions, from the child's birth until three months after their sixth birthday (76 months), to low-income mothers in four US metro areas; 1,000 mothers recruited in 2018–2019 were randomly assigned to $333 or to $20 a month. Funding: Public (city, county or state), Philanthropic. Result: The researchers (NBER working paper, May 2025) reported no statistically significant effects at age four on language, executive function, social-emotional problems or brain activity, vs the $20 group (n = 891 children), and none on three secondary outcomes; they say effects may still appear later. Source: https://www.babysfirstyears.com/ ; https://www.nber.org/papers/w33844
@@ -5563,6 +5582,7 @@ Cities, counties, states and nonprofits across the US have paid people a fixed a
 - Ohio Mothers Trust (Columbus, Ohio, USA; 2024–2025): Run by Three nonprofits (RISE Together Innovation Institute, Motherful and UpTogether), paid with $211,200 of their own and donor money. $500 a month with no conditions for 12 months from December 2024 to 32 single mothers in Columbus. Funding: Philanthropic. Result: No published evaluation yet. Source: https://blog.uptogether.org/first-ever-unconditional-guaranteed-income-initiative-launches-in-columbus
 - Uplift Salem (Salem, Massachusetts, USA; 2024–2025): Run by City of Salem with the nonprofit UpTogether, paid from federal COVID relief and private money, studied by Salem State University. $500 a month with no conditions for a year (December 2024–November 2025) to 100 residents living at or below the poverty line, chosen by lottery. Funding: Federal pandemic relief (ARPA), Philanthropic. Result: Salem State University researchers' preliminary findings (March 2026), self-reported by participants: 37% strongly agreed they were better prepared for unexpected challenges at the end, up 10 points from August, and about three-quarters of parents spent more time with their children. A final report was due later. Source: https://www.bostonglobe.com/2024/10/17/metro/massachusetts-salem-basic-income-cash-poverty ; https://www.salemstate.edu/news/uplift-salem-north-shore-policy-lab-share-insights-findings-income-pilot
 - The Bridge Project (Appalachia) (Appalachian Kentucky, Ohio and West Virginia, USA; 2025–): Run by The Bridge Project, started by the New York-based Monarch Foundation. $1,125 during pregnancy, then $750 a month for 15 months and $375 a month for 21 months with no conditions, from April 2025, to 500 low-income mothers in Appalachian Kentucky, Ohio and West Virginia; 750 others get small payments for surveys. Funding: Philanthropic. Result: No published evaluation yet. Source: https://www.reviewonline.com/news/local-news/2025/01/bridge-project-offering-help-for-expecting-mothers/
+- Albuquerque Guaranteed Basic Income (Albuquerque, New Mexico, USA; 2025–): Run by The City of Albuquerque (Office of Equity & Inclusion), about $1 million a year, mainly from cannabis tax. $750 a month with no conditions, from April 2025, to 59 families with third graders at two elementary schools; 42 people aged 16–24 were added in December 2025 and 20 more in 2026. Funded year by year, with a stated goal of three years. The families were told payments would stop in May 2026; the council then set aside $1 million for the family group for fiscal 2027, but we have not confirmed whether their payments continued. Funding: Public (city, county or state). Result: In the city’s own surveys (50 of 59 families answered both, no control group mentioned), borrowing from family or friends for a $500 emergency fell from 58% to 12% and use of savings rose from 0% to 20%, but use of payday loans rose from 6% to 22%. Financial well-being improved for 22 families and declined for 22, and 66% still had some food insecurity. Source: https://www.cabq.gov/office-of-equity-inclusion/about-office-of-equity-inclusion/office-of-financial-empowerment-1/test ; https://www.yahoo.com/news/us/articles/one-city-albuquerque-touts-positive-030100485.html ; https://www.cabq.gov/council/documents/amendments-for-posting-on-council-page/r-17-amendments-cc-5-18-26.pdf
 - IndyEast Guaranteed Income Initiative (Indianapolis, Indiana, USA; 2025–): Run by Three east-side Indianapolis community centers, funded by a $2.5 million United Way of Central Indiana grant. $500 a month for 18 months from October 2025, with optional coaching, to 25 east-side households picked at random from the centers' clients; the goal is 125 households by 2026. Funding: Philanthropic. Result: No published evaluation yet. Source: https://www.wrtv.com/news/local-news/in-your-community/east-side-indy/indyeast-guaranteed-income-initiative-helps-families-with-500-monthly-payments
 - ROOTED (Resources & Opportunities for Ongoing Transition, Empowerment & Dignity) (Durham, North Carolina, USA; 2026–): Run by City of Durham (Community Safety Department), with $1 million from the city council after the Excel pilot; evaluated by Duke University researchers. $8,400 over a year with no conditions ($700 a month, or larger early payments that taper) in 2026 to 107 formerly incarcerated Durham residents chosen by lottery; unselected applicants form the comparison group. Funding: Public (city, county or state). Result: No published evaluation yet. Source: https://www.wunc.org/term/news/2026-07-08/guaranteed-income-reentry-incarceration-durham-mecklenburg ; https://www.northcarolinahealthnews.org/2026/07/06/two-nc-local-governments-test-guaranteed-income-formerly-incarcerated/
 - AI Dividend (Run by US nonprofits, for people whose work has been hurt by AI; 2026–): Run by What We Will (an advocacy group for AI-affected workers) and the AI Commons Project, part of the Fund for Guaranteed Income, which funds it. $1,000 a month with no strings attached for a year, alongside reskilling, to a first cohort of 25–50 workers hurt by AI, selected on a rolling basis; the first payments went out in March 2026. Funding: Philanthropic. Result: No published evaluation yet. Source: https://www.bloodinthemachine.com/p/the-first-basic-income-for-workers

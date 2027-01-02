@@ -7,7 +7,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "about": "Figures behind the roundup of Japan's national cash benefits and subsidies, /guides/japan-benefits-2026/. Each fact gives its value, the benefit it belongs to (item), the date or period it refers to, its status (running: decided and running; bill: in a bill before the Diet; considering: the government says it is considering it; reported: reported by the press only; none: not decided or not planned; ended), the source URL with its name in Japanese and English, and the day it was checked. Facts shared with the Worker Burden Relief Payment page name the fact in worker-relief-2026.json under 'wrp' and have the same value and source. build.js checks that every language of the page carries the digits listed under 'digits' (any one of the alternatives in each nested list).",
   "page": "guides/japan-benefits-2026/",
-  "retrieved": "2026-12-25",
+  "retrieved": "2026-12-28",
   "facts": [
     {
       "id": "wrpMaxPerWorker",
@@ -749,17 +749,17 @@
     {
       "id": "energyMarch",
       "item": "energy",
-      "value": "not decided",
+      "value": "extended to March 2027 usage; discount not decided",
       "unit": "support for March 2027 usage",
-      "status": "considering",
-      "date": "2026-10-29",
-      "note": "Prime Minister: to be considered in light of the weather and energy prices",
-      "source": "https://www.kantei.go.jp/jp/105/statement/2026/1029kaiken.html",
+      "status": "reported",
+      "date": "2026-12-18",
+      "note": "Prime Minister, 18 Dec 2026: support continues to March use; the size of the March discount to be considered in light of prices (Kyodo News report; the Prime Minister's Office record was not available)",
+      "source": "https://www.tokyo-np.co.jp/article/535844",
       "sourceLabel": {
-        "ja": "首相官邸「中東情勢を踏まえた『緊急的激変緩和措置』の今後の対応についての会見」（2026年10月29日）",
-        "en": "Prime Minister’s Office — Press conference on the emergency price measures in light of the Middle East situation (29 Oct 2026, in Japanese)"
+        "ja": "共同通信（東京新聞）「電気ガス代支援３月まで、首相 ガソリン補助は据え置き」（2026年12月18日）",
+        "en": "Kyodo News via Tokyo Shimbun — Power and gas support to March, petrol subsidy base price held (18 Dec 2026, in Japanese)"
       },
-      "asOf": "2026-11-26"
+      "asOf": "2026-12-28"
     },
     {
       "id": "fuelRate",
@@ -785,19 +785,39 @@
       "id": "fuelBaseStep",
       "item": "fuel",
       "value": 5,
-      "unit": "yen per month rise of the base price towards spring, from December 2026 (basic plan)",
-      "status": "running",
+      "unit": "yen per month rise of the base price towards spring (basic plan of 29 Oct 2026; stopped on 18 Dec 2026)",
+      "status": "ended",
       "date": "2026-10-29",
-      "note": "no end date given",
+      "note": "the Prime Minister stopped the monthly rise on 18 Dec 2026; see fuelBaseHold",
       "source": "https://www.kantei.go.jp/jp/105/statement/2026/1029kaiken.html",
       "sourceLabel": {
         "ja": "首相官邸「中東情勢を踏まえた『緊急的激変緩和措置』の今後の対応についての会見」（2026年10月29日）",
         "en": "Prime Minister’s Office — Press conference on the emergency price measures in light of the Middle East situation (29 Oct 2026, in Japanese)"
       },
-      "asOf": "2026-11-23",
+      "asOf": "2026-12-28",
       "digits": [
         [
           "5"
+        ]
+      ]
+    },
+    {
+      "id": "fuelBaseHold",
+      "item": "fuel",
+      "value": 175,
+      "unit": "yen per litre, base price of the petrol subsidy held from January 2027 until early spring",
+      "status": "reported",
+      "date": "2026-12-18",
+      "note": "Prime Minister, 18 Dec 2026: no further reduction for now; the base price stays at 175 yen from January until early spring, also for kerosene (Kyodo News report); no end date given",
+      "source": "https://www.tokyo-np.co.jp/article/535844",
+      "sourceLabel": {
+        "ja": "共同通信（東京新聞）「電気ガス代支援３月まで、首相 ガソリン補助は据え置き」（2026年12月18日）",
+        "en": "Kyodo News via Tokyo Shimbun — Power and gas support to March, petrol subsidy base price held (18 Dec 2026, in Japanese)"
+      },
+      "asOf": "2026-12-28",
+      "digits": [
+        [
+          "175"
         ]
       ]
     },
@@ -1319,6 +1339,27 @@
         [
           "100000",
           "10"
+        ]
+      ]
+    },
+    {
+      "id": "wrpOfficialFirstPayment",
+      "item": "wrp",
+      "value": "2027 autumn or later",
+      "unit": "planned time of payment",
+      "status": "bill",
+      "date": "2027-01-02",
+      "note": "FAQ 1-4 and 4-8 of the official site; no date given",
+      "source": "https://futankeigen-shienkin.go.jp/faq.html",
+      "sourceLabel": {
+        "ja": "内閣府「就業者負担軽減支援金」特設サイト：よくあるご質問（2027年1月2日確認）",
+        "en": "Cabinet Office — official site of the Worker Burden Relief Payment: FAQ (checked 2 Jan 2027, in Japanese)"
+      },
+      "asOf": "2027-01-02",
+      "wrp": "officialFirstPayment",
+      "digits": [
+        [
+          "2027"
         ]
       ]
     }

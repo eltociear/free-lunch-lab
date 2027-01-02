@@ -1511,6 +1511,10 @@
    {
     "file": "zen-kaku-gothic-new-400-ja-9ba00157ff.woff2",
     "chars": "丹咸敞槐舒莞"
+   },
+   {
+    "file": "zen-kaku-gothic-new-400-ja-1bf87657bc.woff2",
+    "chars": "包憶摂遮３"
    }
   ],
   "ja:body:700": [
@@ -1845,6 +1849,10 @@
    {
     "file": "zen-kaku-gothic-new-700-ja-1de345bb0c.woff2",
     "chars": "丹咸敞槐舒莞"
+   },
+   {
+    "file": "zen-kaku-gothic-new-700-ja-ec2514bd7a.woff2",
+    "chars": "包憶摂遮３"
    }
   ],
   "ja:display": [
@@ -2091,6 +2099,10 @@
    {
     "file": "dela-gothic-one-400-ja-d4d78fdf21.woff2",
     "chars": "判困届座批景歳背貧障"
+   },
+   {
+    "file": "dela-gothic-one-400-ja-c2301441db.woff2",
+    "chars": "偽富導択楽肢覚音"
    }
   ],
   "ja:dot": [
@@ -2579,6 +2591,10 @@
    {
     "file": "noto-sans-sc-400-zh-033b3224e0.woff2",
     "chars": "咸奉庁槐珊珍秀莞诗阔阳"
+   },
+   {
+    "file": "noto-sans-sc-400-zh-1ac99240e4.woff2",
+    "chars": "乃忆"
    }
   ],
   "zh:body:700": [
@@ -2941,6 +2957,10 @@
    {
     "file": "noto-sans-sc-700-zh-b285f87fd5.woff2",
     "chars": "咸奉庁槐珊珍秀莞诗阔阳"
+   },
+   {
+    "file": "noto-sans-sc-700-zh-6499cfaf37.woff2",
+    "chars": "乃忆"
    }
   ],
   "zh:display": [
@@ -3187,6 +3207,10 @@
    {
     "file": "noto-sans-sc-900-zh-9aed5b3678.woff2",
     "chars": "史困户派盟级诗贫"
+   },
+   {
+    "file": "noto-sans-sc-900-zh-e4341ce01d.woff2",
+    "chars": "乐吁咨坛官觉询责醒银音首"
    }
   ],
   "zh:dot": [

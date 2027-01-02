@@ -14,7 +14,7 @@
     "de",
     "ar"
   ],
-  "count": 101,
+  "count": 102,
   "fields": {
     "start": "Month (YYYY-MM) or year of the first payment",
     "end": "Month or year of the last payment; null if ongoing or not confirmed",
@@ -7274,6 +7274,83 @@
           "operator": "The Bridge Project، أطلقته Monarch Foundation ومقرها نيويورك",
           "paid": "$1,125 أثناء الحمل، ثم $750 شهريًا لمدة 15 شهرًا و$375 شهريًا لمدة 21 شهرًا بلا شروط، بدءًا من أبريل 2025، لـ500 أم منخفضة الدخل في منطقة الأبالاش في كنتاكي وأوهايو وفيرجينيا الغربية؛ ويتلقى 750 آخرون مبالغ صغيرة مقابل الاستطلاعات",
           "result": "لا يوجد تقييم منشور بعد"
+        }
+      }
+    },
+    {
+      "id": "us-albuquerque-gbi",
+      "name": "Albuquerque Guaranteed Basic Income",
+      "city": "Albuquerque",
+      "state": "NM",
+      "years": "2025–",
+      "start": "2025-04",
+      "end": null,
+      "endEstimated": false,
+      "ongoing": null,
+      "monthlyUsd": 750,
+      "months": 36,
+      "recipients": 59,
+      "unit": "households",
+      "eligibility": "First group: families with third graders at two elementary schools. Later groups: people aged 16 to 24 (42 from December 2025, 20 more in 2026). 36 months is the city’s goal; funding is decided year by year",
+      "funders": [
+        "public"
+      ],
+      "controlGroup": null,
+      "operatorType": "government",
+      "evaluation": {
+        "by": "City of Albuquerque, Office of Equity & Inclusion",
+        "year": 2026,
+        "type": "program report",
+        "url": "https://www.cabq.gov/office-of-equity-inclusion/about-office-of-equity-inclusion/office-of-financial-empowerment-1/test"
+      },
+      "sources": [
+        "https://www.cabq.gov/office-of-equity-inclusion/about-office-of-equity-inclusion/office-of-financial-empowerment-1/test",
+        "https://www.yahoo.com/news/us/articles/one-city-albuquerque-touts-positive-030100485.html",
+        "https://www.cabq.gov/council/documents/amendments-for-posting-on-council-page/r-17-amendments-cc-5-18-26.pdf"
+      ],
+      "pageUrl": "https://neteru-nyukin.eltociear.workers.dev/timeline/#tl-us-albuquerque-gbi",
+      "text": {
+        "en": {
+          "place": "Albuquerque, New Mexico, USA",
+          "operator": "The City of Albuquerque (Office of Equity & Inclusion), about $1 million a year, mainly from cannabis tax",
+          "paid": "$750 a month with no conditions, from April 2025, to 59 families with third graders at two elementary schools; 42 people aged 16–24 were added in December 2025 and 20 more in 2026. Funded year by year, with a stated goal of three years. The families were told payments would stop in May 2026; the council then set aside $1 million for the family group for fiscal 2027, but we have not confirmed whether their payments continued",
+          "result": "In the city’s own surveys (50 of 59 families answered both, no control group mentioned), borrowing from family or friends for a $500 emergency fell from 58% to 12% and use of savings rose from 0% to 20%, but use of payday loans rose from 6% to 22%. Financial well-being improved for 22 families and declined for 22, and 66% still had some food insecurity"
+        },
+        "ja": {
+          "place": "アメリカ・ニューメキシコ州アルバカーキ",
+          "operator": "アルバカーキ市（公平・包摂局）。年間約100万ドルで、主な財源は大麻税",
+          "paid": "2025年4月から、2つの小学校の3年生がいる59世帯に、条件なしで月750ドル。2025年12月に16〜24歳の42人、2026年にさらに20人を加えた。予算は1年ごとで、市は3年間を目標としている。59世帯には2026年5月で支給が終わると伝えられていた。その後、市議会は2027会計年度にこの世帯向けの100万ドルを計上したが、支給が続いたかは確認できていない",
+          "result": "市が自ら行った調査（59世帯のうち50世帯が2回とも回答。対照群の記載なし）では、500ドルの急な出費で家族や友人に借りる世帯が58%から12%に減り、貯蓄を使う世帯が0%から20%に増えた。一方、給料日ローンを使う世帯は6%から22%に増えた。家計の状態の点数は22世帯で良くなり、22世帯で悪くなった。66%には食料の不安が残っていた"
+        },
+        "zh": {
+          "place": "美国新墨西哥州阿尔伯克基",
+          "operator": "阿尔伯克基市政府（公平与包容办公室），每年约 100 万美元，主要来自大麻税",
+          "paid": "自 2025 年 4 月起，向两所小学三年级学生的 59 个家庭无条件每月发放 750 美元；2025 年 12 月增加 42 名 16 至 24 岁的年轻人，2026 年再增加 20 人。经费逐年批准，市政府的目标是持续三年。这些家庭曾被告知 2026 年 5 月停发；市议会随后在 2027 财年为这批家庭安排了 100 万美元，但发放是否继续，我们尚未确认",
+          "result": "据市政府自己的调查（59 个家庭中有 50 个两次都作答，未提及对照组），遇到 500 美元急用时向亲友借钱的比例从 58% 降到 12%，动用储蓄的比例从 0% 升到 20%，但使用发薪日贷款的比例从 6% 升到 22%。财务状况评分有 22 个家庭改善、22 个家庭变差，66% 仍有某种程度的食物不安全"
+        },
+        "hi": {
+          "place": "अल्बुकर्की, न्यू मेक्सिको, अमेरिका",
+          "operator": "अल्बुकर्की शहर (समता और समावेशन कार्यालय); सालाना लगभग $10 लाख, मुख्य रूप से कैनबिस टैक्स से",
+          "paid": "अप्रैल 2025 से दो प्राथमिक स्कूलों के तीसरी कक्षा के बच्चों वाले 59 परिवारों को बिना शर्त हर महीने $750; दिसंबर 2025 में 16–24 साल के 42 लोग और 2026 में 20 और जुड़े। पैसा साल-दर-साल मंज़ूर होता है, और शहर का लक्ष्य तीन साल है। परिवारों को बताया गया था कि भुगतान मई 2026 में रुक जाएगा; बाद में नगर परिषद ने वित्त वर्ष 2027 के लिए इन परिवारों के लिए $10 लाख रखे, पर भुगतान जारी रहा या नहीं, इसकी हम पुष्टि नहीं कर पाए",
+          "result": "शहर के अपने सर्वे में (59 में से 50 परिवारों ने दोनों बार जवाब दिया; नियंत्रण समूह का ज़िक्र नहीं) $500 की आपात ज़रूरत पर परिवार या दोस्तों से उधार लेना 58% से घटकर 12% हुआ और बचत का इस्तेमाल 0% से बढ़कर 20%, पर पेडे लोन का इस्तेमाल 6% से बढ़कर 22% हो गया। आर्थिक स्थिति 22 परिवारों में सुधरी और 22 में बिगड़ी; 66% को अब भी कुछ हद तक भोजन की असुरक्षा थी"
+        },
+        "es": {
+          "place": "Albuquerque, Nuevo México (EE. UU.)",
+          "operator": "El Ayuntamiento de Albuquerque (Oficina de Equidad e Inclusión), cerca de 1 millón de dólares al año, sobre todo del impuesto al cannabis",
+          "paid": "750 $ al mes sin condiciones, desde abril de 2025, para 59 familias con niños de tercer curso en dos escuelas primarias; en diciembre de 2025 se sumaron 42 jóvenes de 16 a 24 años y en 2026 otros 20. Se financia año a año, con el objetivo declarado de llegar a tres. A las familias se les dijo que los pagos acabarían en mayo de 2026; después el concejo reservó 1 millón de dólares para ese grupo en el año fiscal 2027, pero no hemos confirmado si los pagos continuaron",
+          "result": "Según las encuestas de la propia ciudad (50 de 59 familias respondieron a las dos; no se menciona grupo de control), pedir prestado a familiares o amigos ante una urgencia de 500 $ bajó del 58 % al 12 % y usar ahorros subió del 0 % al 20 %, pero recurrir a préstamos de día de pago subió del 6 % al 22 %. El bienestar financiero mejoró en 22 familias y empeoró en 22, y el 66 % seguía con cierta inseguridad alimentaria"
+        },
+        "de": {
+          "place": "Albuquerque, New Mexico (USA)",
+          "operator": "Die Stadt Albuquerque (Office of Equity & Inclusion), rund 1 Million Dollar im Jahr, vor allem aus der Cannabissteuer",
+          "paid": "750 $ im Monat ohne Bedingungen, ab April 2025, an 59 Familien mit Drittklässlern an zwei Grundschulen; im Dezember 2025 kamen 42 Personen von 16 bis 24 Jahren hinzu, 2026 weitere 20. Die Mittel werden Jahr für Jahr bewilligt, erklärtes Ziel sind drei Jahre. Den Familien war gesagt worden, die Zahlungen endeten im Mai 2026; danach stellte der Stadtrat für sie 1 Million Dollar für das Haushaltsjahr 2027 bereit. Ob weitergezahlt wurde, konnten wir nicht bestätigen",
+          "result": "In Befragungen der Stadt selbst (50 von 59 Familien antworteten beide Male, keine Kontrollgruppe erwähnt) sank der Anteil, der sich für einen Notfall von 500 $ bei Familie oder Freunden Geld leiht, von 58 % auf 12 %, und der Griff zu Ersparnissen stieg von 0 % auf 20 %; die Nutzung von Kurzzeitkrediten (Payday Loans) stieg aber von 6 % auf 22 %. Die finanzielle Lage verbesserte sich bei 22 Familien und verschlechterte sich bei 22, und 66 % hatten weiterhin eine gewisse Ernährungsunsicherheit"
+        },
+        "ar": {
+          "place": "ألباكركي، نيو مكسيكو، الولايات المتحدة",
+          "operator": "مدينة ألباكركي (مكتب الإنصاف والشمول)، نحو مليون دولار سنويًا، أساسًا من ضريبة القنب",
+          "paid": "$750 شهريًا بلا شروط، بدءًا من أبريل 2025، لـ59 أسرة لديها أطفال في الصف الثالث في مدرستين ابتدائيتين؛ وأُضيف 42 شابًا أعمارهم 16–24 عامًا في ديسمبر 2025، ثم 20 آخرون في 2026. التمويل يُقر سنة بسنة والهدف المعلن ثلاث سنوات. وكانت الأسر قد أُبلغت بأن الدفعات ستتوقف في مايو 2026، ثم خصص مجلس المدينة مليون دولار لهذه الأسر في السنة المالية 2027، لكننا لم نتأكد مما إذا كانت الدفعات قد استمرت",
+          "result": "في استطلاعات المدينة نفسها (أجابت 50 أسرة من 59 في المرتين، دون ذكر مجموعة ضابطة) انخفض الاقتراض من الأهل أو الأصدقاء لمواجهة طارئ بقيمة $500 من 58% إلى 12% وارتفع استخدام المدخرات من 0% إلى 20%، لكن استخدام قروض يوم الراتب ارتفع من 6% إلى 22%. وتحسّن الوضع المالي لدى 22 أسرة وتراجع لدى 22، وظل 66% يعانون قدرًا من انعدام الأمن الغذائي"
         }
       }
     },

@@ -5,15 +5,71 @@
     <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/</link>
     <description>世界のベーシックインカム、保障所得、現金給付のニュースを毎週まとめています。実験、政策、研究、AIと財源の動きを、出典を確かめたうえで自分たちの言葉で要約し、元の記事へのリンクを添えています。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://neteru-nyukin.eltociear.workers.dev/ja/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>台湾の1万台湾ドル給付、最初の支給は1月26日の予定　偽の登録サイトに注意</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/#n-tw-cash-first-payments</link>
+      <guid isPermaLink="false">bi-news-tw-cash-first-payments</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>政策</category>
+      <description>1回だけの給付で、ベーシックインカムではありません。暫定案では1月20〜24日にネットで事前登録を受け付け、年金などの口座がある約458万人には26日に直接振り込みます。登録はまだ始まっていません。偽の登録サイトが見つかり、遮断されました。不審な場合は165番へ。2027年度予算の全体は未成立です。 出典: UDN https://udn.com/news/story/7238/9974577, Ministry of Finance, 23 Dec https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=6064a7b95432499a8fb315d761036e33, Ministry of Finance, 30 Dec https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=3acdfc6682b547dda665d00e4f5b6c8d</description>
+    </item>
+    <item>
+      <title>アイルランドの芸術家向けベーシックインカム、応募者は視覚芸術と音楽が多数</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/#n-ie-arts-who-applied</link>
+      <guid isPermaLink="false">bi-news-ie-arts-who-applied</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>政策</category>
+      <description>2,000人の枠に10,035件の応募があり、視覚芸術が32%、音楽が27.1%だったとThe Journalが報じました。女性は50.4%、ダブリンの人は37.9%です。応募した人の内訳で、週325ユーロを受け取る人の内訳ではありません。 出典: The Journal https://www.thejournal.ie/data-applicants-basic-income-for-arts-7250866-Jan2027/</description>
+    </item>
+    <item>
+      <title>韓国の農漁村基本所得、新しく加わる郡が1月に申請受付を開始</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/#n-kr-rural-january-applications</link>
+      <guid isPermaLink="false">bi-news-kr-rural-january-applications</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>実験</category>
+      <description>2027年に19郡が加わります。槐山郡は1月6日から（郡の上乗せ込みで月20万ウォン）、高興郡は11日から（15万ウォン）、永同郡は18日から（16万ウォン、初回は2月26日）申請を受け付けます。30日以上住む住民に、地域で使う商品券などで支給します。 出典: CC Today (Goesan) https://www.cctoday.co.kr/news/articleView.html?idxno=2242885, Newspim (Yeongdong) https://www.newspim.com/news/view/20261229000235, Nate News (Goheung) https://m.news.nate.com/view/20261230n23344</description>
+    </item>
+    <item>
+      <title>論説：ルービニ氏「AIの富は分け合う必要」　UBIも選択肢の一つに</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/#n-roubini-marx-ubi</link>
+      <guid isPermaLink="false">bi-news-roubini-marx-ubi</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <category>AIと財源</category>
+      <description>経済学者のルービニ氏が、AIで労働者の取り分が減り、需要が足りなくなるおそれを論じました。BIENのまとめでは、対策は二つ。累進課税で社会保障や公共サービス、場合によってはUBIをまかなう道と、公的にテック企業の株を持つ道です。政策ではなく個人の意見です。 出典: The Japan Times https://www.japantimes.co.jp/commentary/2026/12/28/world/ai-karl-marx/, BIEN https://basicincome.org/news/2026/12/ai-karl-marx-and-the-future-of-basic-income-even-nouriel-roubini-sees-the-need-to-redistribute-wealth/</description>
+    </item>
+    <item>
+      <title>就業者負担軽減支援金の公式サイト、受け取り方と電話窓口を案内</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/#n-jp-relief-official-site</link>
+      <guid isPermaLink="false">bi-news-jp-relief-official-site</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <category>政策</category>
+      <description>支給は2027年秋以降の予定。年末調整か申告（3月15日まで）を済ませ、5月31日までに公金受取口座を登録すれば申請はいらず、ほかの人は市区町村に申請します。電話は0120-955-366。概算の計算ツールは1月中旬の予定。働く人向けで、ベーシックインカムではありません。 出典: Cabinet Office (official site) https://futankeigen-shienkin.go.jp/, Cabinet Office (FAQ) https://futankeigen-shienkin.go.jp/faq.html</description>
+    </item>
+    <item>
+      <title>ソウルで「基本社会」国際フォーラム、農漁村の基本所得やAI配当、基本サービスを議論</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/#n-kr-basic-society-forum-seoul</link>
+      <guid isPermaLink="false">bi-news-kr-basic-society-forum-seoul</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>政策</category>
+      <description>12月14日、ソウルで「基本社会」国際フォーラムが開かれ、大統領直属の基本社会委員会などが主催しました。スタンディング氏らが農漁村の基本所得の初年度やAI利益の分配を論じました。報道に新しい給付の話は出ていません。 出典: FN News https://en.fnnews.com/news/202612141839448052, BIEN https://basicincome.org/news/2026/12/south-korea-is-debating-a-new-social-contract-for-the-age-of-ai/</description>
+    </item>
+    <item>
+      <title>カナダのフードバンク代表ら、政府に保障所得の導入を要請</title>
+      <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/#n-ca-food-bank-ceos-call-for-gbi</link>
+      <guid isPermaLink="false">bi-news-ca-food-bank-ceos-call-for-gbi</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category>政策</category>
+      <description>フードバンクの代表者たち（フィード・ノバスコシアなど）が、あらゆるレベルの政府に生活できる水準の保障所得を求める「フードバンクを不要に」キャンペーンに加わりました。12月10日付の報道で、政府の決定ではなく団体の要求です。 出典: Halifax Examiner https://www.halifaxexaminer.ca/morning-file/canadian-food-bank-ceos-call-for-a-guaranteed-basic-income/, BIEN https://basicincome.org/news/2026/12/canadas-food-bank-leaders-are-calling-for-guaranteed-basic-income/</description>
+    </item>
     <item>
       <title>UBI4ALL、第11回ベーシックインカム抽選を12月27日に予定</title>
       <link>https://neteru-nyukin.eltociear.workers.dev/ja/news/#n-ubi4all-11th-raffle</link>
       <guid isPermaLink="false">bi-news-ubi4all-11th-raffle</guid>
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <category>その他</category>
-      <description>抽選は日本時間の午後11時から、YouTubeで生中継の予定でした。賞金は条件のない現金9,600ユーロで、当選者の国によって1〜5年に分けて払われます。16歳以上なら無料で参加でき、お金は寄付です。12月28日の時点で、結果は公式サイトで確認できていません。 出典: UBI4ALL https://www.ubi4all.org/, BIEN https://basicincome.org/news/2026/12/e9600-in-unconditional-income-ubi4all-announces-its-11th-basic-income-raffle/</description>
+      <description>抽選は日本時間の午後11時から、YouTubeで生中継の予定でした。賞金は条件のない現金9,600ユーロで、当選者の国によって1〜5年に分けて払われます。16歳以上なら無料で参加でき、お金は寄付です。1月2日の時点で公式サイトは第12回に向けて寄付を集めており、第11回の結果は確認できていません。 出典: UBI4ALL https://www.ubi4all.org/, BIEN https://basicincome.org/news/2026/12/e9600-in-unconditional-income-ubi4all-announces-its-11th-basic-income-raffle/</description>
     </item>
     <item>
       <title>イタリアの野党連合、貧困世帯向けの「最低所得保障」を提案</title>
